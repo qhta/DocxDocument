@@ -148,11 +148,15 @@ public static class WordprocessingHelper
   /// <returns>The core file properties class.</returns>
   public static DXPP.IPackageProperties? GetCoreProperties(this DXPP.WordprocessingDocument wordDocument, bool createIfNotExist)
   {
-    var coreFilePropertiesPart = wordDocument.CoreFilePropertiesPart ?? (createIfNotExist ? wordDocument.AddCoreFilePropertiesPart() : null);
+    var coreFilePropertiesPart = wordDocument.CoreFilePropertiesPart;// ?? (createIfNotExist ? wordDocument.AddCoreFilePropertiesPart() : null);
     var properties = coreFilePropertiesPart?.CoreFileProperties;
     if (properties == null && createIfNotExist)
     {
-      using var stream = coreFilePropertiesPart!.GetStream(FileMode.Create, FileAccess.Write);
+      if (coreFilePropertiesPart == null)
+      {
+        coreFilePropertiesPart = wordDocument.AddCoreFilePropertiesPart();
+      }
+      using var stream = coreFilePropertiesPart.GetStream(FileMode.Create, FileAccess.Write);
       using var writer = new StreamWriter(stream, System.Text.Encoding.UTF8);
       writer.Write("<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" " + "xmlns:dc=\"http://purl.org/dc/elements/1.1/\" " + "xmlns:dcterms=\"http://purl.org/dc/terms/\" " + "xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" " + "xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\">" + "</cp:coreProperties>");
       coreFilePropertiesPart.UnloadRootElement();

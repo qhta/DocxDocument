@@ -14,7 +14,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlProperty(nameof(DXDD.Whole.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= GetProperty<LineProperties?>(GetUpdatableElement()?.Outline);
+    get => _Outline ??= GetProperty<LineProperties?>(GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
   private LineProperties? _Outline;
@@ -25,7 +25,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetUpdatableElement());
+    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetBackstageElement());
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
   private EffectList? _EffectList;
@@ -36,7 +36,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetUpdatableElement());
+    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetBackstageElement());
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
   private EffectDag? _EffectDag;

@@ -16,7 +16,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   [Required]
   public ShadingPattern? Pattern
   {
-    get => _Pattern ??= GetProperty<ShadingPattern?>(GetUpdatableElement()?.Val);
+    get => _Pattern ??= GetProperty<ShadingPattern?>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Pattern, value, nameof(Pattern));
   }
 

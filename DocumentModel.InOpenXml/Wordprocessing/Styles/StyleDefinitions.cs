@@ -39,9 +39,9 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
   /// representing each defined style.
   /// </summary>
   /// <returns></returns>
-  public override object? GetUpdatableObject(object? context = null)
+  public override object? GetBackstageObject(object? context)
   {
-    return Styles?.GetUpdatableObject(context) as DXW.Styles;
+    return Styles?.GetBackstageObject(context) as DXW.Styles;
   }
 
 

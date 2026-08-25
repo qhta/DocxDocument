@@ -138,7 +138,7 @@ public class Sections : ModelElementCollection<Section>
   /// At the end, it recognized the last SectionProperties element as a section if it exists.
   /// </summary>
   /// <returns>true if the data was loaded successfully; otherwise, false.</returns>
-  public override bool LoadData()
+  public override bool LoadBackstageData(object? context)
   {
     if (DataSource is IStory modelBody)
     {
@@ -168,7 +168,7 @@ public class Sections : ModelElementCollection<Section>
   /// </summary>
   /// <returns></returns>
   /// <exception cref="NotImplementedException"></exception>
-  public override bool UpdateData(object? context = null)
+  public override bool UpdateBackstageObject(object? context)
   {
     throw new NotImplementedException();
   }

@@ -16,7 +16,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -30,7 +30,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
-    get => _FontKey ??= GetProperty<Guid?>(GetUpdatableElement()?.FontKey);
+    get => _FontKey ??= GetProperty<Guid?>(GetBackstageElement()?.FontKey);
     set => UpdateField(ref _FontKey, value, nameof(FontKey));
   }
 
@@ -46,7 +46,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Subsetted))]
   public bool? Subsetted
   {
-    get => _Subsetted ??= GetProperty<bool?>(GetUpdatableElement()?.Subsetted);
+    get => _Subsetted ??= GetProperty<bool?>(GetBackstageElement()?.Subsetted);
     set => UpdateField(ref _Subsetted, value, nameof(Subsetted));
   }
 
@@ -228,7 +228,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// <param name = "document">The Document from which to load data.</param>
   //public virtual void LoadData(DX.WordprocessingDocument document)
   //{
-  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetUpdatableElement();
+  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageElement();
   //  if (updatedElement != null)
   //  {
   //    Id = updatedElement.Id;
@@ -244,7 +244,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// <param name = "document">The Document to update with new relationship data. Cannot be null.</param>
   //public virtual void UpdateData(DX.WordprocessingDocument document)
   //{
-  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetUpdatableElement();
+  //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageElement();
   //  if (updatedElement != null)
   //  {
   //    updatedElement.Id = Id;

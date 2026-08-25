@@ -17,7 +17,7 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Scene3D.Camera))]
   public Camera? Camera
   {
-    get => _Camera ??= GetProperty<Camera?>(GetUpdatableElement()?.Camera);
+    get => _Camera ??= GetProperty<Camera?>(GetBackstageElement()?.Camera);
     set => UpdateField(ref _Camera, value, nameof(Camera));
   }
 
@@ -29,7 +29,7 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Scene3D.LightRig))]
   public LightRig? LightRig
   {
-    get => _LightRig ??= GetProperty<LightRig?>(GetUpdatableElement()?.LightRig);
+    get => _LightRig ??= GetProperty<LightRig?>(GetBackstageElement()?.LightRig);
     set => UpdateField(ref _LightRig, value, nameof(LightRig));
   }
 

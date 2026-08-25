@@ -52,7 +52,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
   /// Loads model elements from the specified Open XML composite element and populates the collection.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The Open XML composite element containing child elements to load.</param>
-  protected override bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection)
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected override bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context)
   {
     if (IsLoaded)
       return false;
@@ -72,7 +73,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
         //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and LoadData method.");
         modelObject = Activator.CreateInstance<ItemType>();
         if (modelObject is ILoadable loadable)
-          loadable.LoadData(openXmlElement);
+          loadable.LoadData(openXmlElement, context);
       }
 
       this.Add(modelObject);
@@ -85,9 +86,10 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
   /// Updates the Open XML composite element to reflect the current state of the collection.
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
-  protected override bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement)
+  /// <param name="context">An optional context object for the update operation.</param>
+  protected override bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context)
   {
-    SetUpdatableObject(openXmlCompositeElement, null);
+    SetBackstageObject(openXmlCompositeElement, context);
     var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
     foreach (var child in children)
     {
@@ -97,9 +99,27 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
     foreach (var item in this)
     {
       OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
-      item.UpdateData(openXmlElement);
       openXmlCompositeElement.AppendChild(openXmlElement);
+      item.UpdateData(openXmlElement);
     }
     return true;
+  }
+
+  /// <summary>
+  /// Copies the elements from the specified source collection into this collection, replacing any existing elements.
+  /// </summary>
+  /// <param name="source"></param>
+  /// <exception cref="ArgumentNullException"></exception>
+  public override void CopyFrom(IEnumerable<ItemType> source)
+  {
+    var sourceArray = source as ItemType[] ?? source.ToArray();
+    Clear();
+    foreach (var item in sourceArray)
+    {
+      var newItem = Activator.CreateInstance<ItemType>();
+      Add(newItem);
+      newItem.CopyFrom(item);
+
+    }
   }
 }

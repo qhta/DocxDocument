@@ -14,7 +14,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   [OpenXmlProperty(nameof(DXD.PresetShadow.Preset))]
   public PresetShadows? Preset
   {
-    get => _Preset ??= GetProperty<PresetShadows?>(GetUpdatableElement()?.Preset);
+    get => _Preset ??= GetProperty<PresetShadows?>(GetBackstageElement()?.Preset);
     set => UpdateField(ref _Preset, value, nameof(Preset));
   }
 
@@ -26,7 +26,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   [OpenXmlProperty(nameof(DXD.PresetShadow.Distance))]
   public Int64? Distance
   {
-    get => _Distance ??= GetProperty<Int64?>(GetUpdatableElement()?.Distance);
+    get => _Distance ??= GetProperty<Int64?>(GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value, nameof(Distance));
   }
 
@@ -38,7 +38,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   [OpenXmlProperty(nameof(DXD.PresetShadow.Direction))]
   public Int32? Direction
   {
-    get => _Direction ??= GetProperty<Int32?>(GetUpdatableElement()?.Direction);
+    get => _Direction ??= GetProperty<Int32?>(GetBackstageElement()?.Direction);
     set => UpdateField(ref _Direction, value, nameof(Direction));
   }
 
@@ -50,7 +50,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   [OpenXmlProperty(nameof(DXD.PresetShadow.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => _Color ??= GetProperty<ColorType?>(GetUpdatableElement()?.RgbColorModelPercentage);
+    get => _Color ??= GetProperty<ColorType?>(GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 

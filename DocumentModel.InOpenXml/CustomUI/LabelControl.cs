@@ -16,7 +16,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<String?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<String?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -28,7 +28,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<String?>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
 
@@ -40,7 +40,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetProperty<String?>(GetUpdatableElement()?.Tag);
+    get => _Tag ??= GetProperty<String?>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
 
@@ -52,7 +52,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetProperty<String?>(GetUpdatableElement()?.IdMso);
+    get => _IdMso ??= GetProperty<String?>(GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value, nameof(IdMso));
   }
 
@@ -64,7 +64,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetProperty<String?>(GetUpdatableElement()?.Screentip);
+    get => _Screentip ??= GetProperty<String?>(GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value, nameof(Screentip));
   }
 
@@ -76,7 +76,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= GetProperty<String?>(GetUpdatableElement()?.GetScreentip);
+    get => _GetScreentip ??= GetProperty<String?>(GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value, nameof(GetScreentip));
   }
 
@@ -88,7 +88,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetProperty<String?>(GetUpdatableElement()?.Supertip);
+    get => _Supertip ??= GetProperty<String?>(GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value, nameof(Supertip));
   }
 
@@ -100,7 +100,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= GetProperty<String?>(GetUpdatableElement()?.GetSupertip);
+    get => _GetSupertip ??= GetProperty<String?>(GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value, nameof(GetSupertip));
   }
 
@@ -112,7 +112,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetProperty<Boolean?>(GetUpdatableElement()?.Enabled);
+    get => _Enabled ??= GetProperty<Boolean?>(GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value, nameof(Enabled));
   }
 
@@ -124,7 +124,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetProperty<String?>(GetUpdatableElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<String?>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
 
@@ -136,7 +136,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Label))]
   public String? Label
   {
-    get => _Label ??= GetProperty<String?>(GetUpdatableElement()?.Label);
+    get => _Label ??= GetProperty<String?>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
 
@@ -148,7 +148,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetProperty<String?>(GetUpdatableElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<String?>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
 
@@ -160,7 +160,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetProperty<String?>(GetUpdatableElement()?.InsertAfterMso);
+    get => _InsertAfterMso ??= GetProperty<String?>(GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
   }
 
@@ -172,7 +172,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetProperty<String?>(GetUpdatableElement()?.InsertBeforeMso);
+    get => _InsertBeforeMso ??= GetProperty<String?>(GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
   }
 
@@ -184,7 +184,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.InsertAfterQulifiedId);
+    get => _InsertAfterQualifiedId ??= GetProperty<String?>(GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
   }
 
@@ -196,7 +196,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.InsertBeforeQulifiedId);
+    get => _InsertBeforeQualifiedId ??= GetProperty<String?>(GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
   }
 
@@ -208,7 +208,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetProperty<Boolean?>(GetUpdatableElement()?.Visible);
+    get => _Visible ??= GetProperty<Boolean?>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
 
@@ -220,7 +220,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetProperty<String?>(GetUpdatableElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<String?>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
 
@@ -232,7 +232,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => _ShowLabel ??= GetProperty<Boolean?>(GetUpdatableElement()?.ShowLabel);
+    get => _ShowLabel ??= GetProperty<Boolean?>(GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value, nameof(ShowLabel));
   }
 
@@ -244,7 +244,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => _GetShowLabel ??= GetProperty<String?>(GetUpdatableElement()?.GetShowLabel);
+    get => _GetShowLabel ??= GetProperty<String?>(GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value, nameof(GetShowLabel));
   }
 

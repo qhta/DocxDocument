@@ -28,9 +28,6 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     base.AttachAndLoad(wordprocessingDocument);
-    if (WordprocessingDocument == null)
-      return;
-    LoadData(WordprocessingDocument);
   }
 
   /// <summary>
@@ -40,24 +37,20 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     base.AttachAndUpdate(wordprocessingDocument);
-    if (WordprocessingDocument == null)
-      return;
-    UpdateData(WordprocessingDocument);
   }
 
   /// <summary>
-  /// Updates the internal data by loading information from the specified Open XML element.
+  /// Updates the backstage data in the WordprocessingDocument.
   /// </summary>
   /// <remarks>If the associated Document is not available, the method does not perform any
   /// update.</remarks>
-  /// <param name = "openXmlObject">The Open XML element from which to load data. This parameter must represent a valid Open XML element associated
-  ///   with a Document.</param>
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context)
+  public override bool UpdateBackstageObject(object? context)
   {
-    if (WordprocessingDocument == null)
+    var document = WordprocessingDocument;
+    if (document == null)
       return false;
-    return UpdateData(WordprocessingDocument, context);
+    return UpdateData(document, context);
   }
 
   /// <summary>
@@ -69,7 +62,7 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   /// <param name = "document">The Document from which to load data.</param>
   public virtual bool LoadData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetUpdatableElement();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageElement();
     if (updatedElement != null)
     {
       Id = updatedElement.Id;
@@ -87,7 +80,7 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   /// <param name = "document">The Document to update with new relationship data. Cannot be null.</param>
   public virtual bool UpdateData(DXPP.WordprocessingDocument document)
   {
-    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetUpdatableElement();
+    DXW.RelationshipType? updatedElement = (DXW.RelationshipType?)GetBackstageElement();
     if (updatedElement != null)
     {
       updatedElement.Id = Id;

@@ -30,7 +30,7 @@
 /// </remarks>
 [DataContract]
 [JsonConverter(typeof(HexBinaryJsonConverter))]
-public partial class HexBinary : IEquatable<HexBinary>
+public partial class HexBinary : IEquatable<HexBinary>, IEnumerable<byte>, IEnumerable
 {
   private readonly string value;
 
@@ -226,6 +226,7 @@ public partial class HexBinary : IEquatable<HexBinary>
   /// <param name="val">The 32-bit unsigned integer value to convert to a HexBinary.</param>
   public static implicit operator HexBinary(uint val) => new(val.ToString("X8"));
 
+
   /// <summary>
   /// Returns a hexadecimal string representation of the underlying byte array.
   /// </summary>
@@ -271,5 +272,21 @@ public partial class HexBinary : IEquatable<HexBinary>
     foreach (var item in value)
       result = HashCode.Combine(result, item);
     return result;
+  }
+
+  /// <summary>
+  /// Enumerates the bytes represented by this hexadecimal value.
+  /// </summary>
+  /// <returns>An enumerator that iterates through the bytes represented by this hexadecimal value.</returns>
+  public IEnumerator<byte> GetEnumerator()
+  {
+    var bytes = StringToBytes(value);
+    foreach (var b in bytes)
+      yield return b;
+  }
+
+  IEnumerator IEnumerable.GetEnumerator()
+  {
+    return GetEnumerator();
   }
 }

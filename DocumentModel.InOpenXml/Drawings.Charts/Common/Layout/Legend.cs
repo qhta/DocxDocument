@@ -14,7 +14,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXDC.Legend.LegendPosition))]
   public LegendPosition? LegendPosition
   {
-    get => _LegendPosition ??= GetProperty<LegendPosition?>(GetUpdatableElement()?.LegendPosition);
+    get => _LegendPosition ??= GetProperty<LegendPosition?>(GetBackstageElement()?.LegendPosition);
     set => UpdateField(ref _LegendPosition, value, nameof(LegendPosition));
   }
 
@@ -26,7 +26,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.LegendEntry))]
   public LegendEntries? LegendEntries
   {
-    get => _LegendEntries ??= GetElement<LegendEntries, DXDC.LegendEntry>(GetUpdatableElement());
+    get => _LegendEntries ??= GetElement<LegendEntries, DXDC.LegendEntry>(GetBackstageElement());
     set => UpdateField(ref _LegendEntries, value, nameof(LegendEntries));
   }
 
@@ -38,7 +38,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetUpdatableElement());
+    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetBackstageElement());
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -50,7 +50,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= GetElement<bool, DXDC.Overlay>(GetUpdatableElement());
+    get => _Overlay ??= GetElement<bool, DXDC.Overlay>(GetBackstageElement());
     set => UpdateField(ref _Overlay, value, nameof(Overlay));
   }
 
@@ -62,7 +62,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(GetUpdatableElement());
+    get => _ChartShapeProperties ??= GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -74,7 +74,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetUpdatableElement());
+    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 

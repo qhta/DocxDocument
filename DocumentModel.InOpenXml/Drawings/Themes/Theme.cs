@@ -31,8 +31,8 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   {
     base.AttachAndLoad(wordprocessingDocument);
     var theme = wordprocessingDocument.GetTheme();
-    SetUpdatableObject(theme, null);
-    LoadData(theme);
+    SetBackstageObject(theme, "AttachAndLoad");
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -43,8 +43,8 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   {
     base.AttachAndUpdate(wordprocessingDocument);
     var theme = wordprocessingDocument.GetTheme();
-    SetUpdatableObject(theme, null);
-    UpdateData(theme);
+    SetBackstageObject(theme, "AttachAndUpdate");
+    UpdateData(theme, "AttachAndUpdate");
   }
 
   /// <summary>
@@ -52,7 +52,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// </summary>
   [OpenXmlProperty(nameof(DXD.Theme.Name))]
   [XmlAttribute("name")]
-  public string? Name { get => _Name ??= GetProperty<string?>(GetUpdatableElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>
@@ -60,7 +60,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// </summary>
   [OpenXmlProperty(nameof(DXD.Theme.ThemeId))]
   [XmlAttribute("id")]
-  public string? ThemeId { get => _ThemeId ??= GetProperty<string?>(GetUpdatableElement()?.ThemeId); set => UpdateField(ref _ThemeId, value, nameof(ThemeId)); }
+  public string? ThemeId { get => _ThemeId ??= GetProperty<string?>(GetBackstageElement()?.ThemeId); set => UpdateField(ref _ThemeId, value, nameof(ThemeId)); }
   private string? _ThemeId;
 
   /// <summary>

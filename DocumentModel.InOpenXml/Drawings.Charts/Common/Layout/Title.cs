@@ -14,7 +14,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartText))]
   public ChartText? ChartText
   {
-    get => _ChartText ??= GetProperty<ChartText?>(GetUpdatableElement()?.ChartText);
+    get => _ChartText ??= GetProperty<ChartText?>(GetBackstageElement()?.ChartText);
     set => UpdateField(ref _ChartText, value, nameof(ChartText));
   }
 
@@ -26,7 +26,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetProperty<Layout?>(GetUpdatableElement()?.Layout);
+    get => _Layout ??= GetProperty<Layout?>(GetBackstageElement()?.Layout);
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -38,7 +38,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= GetProperty<bool?>(GetUpdatableElement()?.Overlay);
+    get => _Overlay ??= GetProperty<bool?>(GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value, nameof(Overlay));
   }
 
@@ -50,7 +50,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetUpdatableElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -62,7 +62,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetProperty<TextProperties?>(GetUpdatableElement()?.TextProperties);
+    get => _TextProperties ??= GetProperty<TextProperties?>(GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -74,7 +74,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -117,6 +117,16 @@ public partial class DocumentProperties : ModelElement, IWordprocessingDocumentA
   }
 
   /// <summary>
+  /// Determines whether the specified item type is accepted by the DocumentProperties collection. This method checks if the provided item type is assignable from the DocumentProperty type, indicating that it can be added to the collection. It returns true if the item type is compatible with DocumentProperty; otherwise, it returns false. This method allows for type checking before attempting to add an item to the collection, ensuring that only valid document properties are accepted.
+  /// </summary>
+  /// <param name="itemType">The type of the item to check.</param>
+  /// <returns>True if the item type is accepted; otherwise, false.</returns>
+  public bool AcceptItemType(Type itemType)
+  {
+    return typeof(DocumentProperty).IsAssignableFrom(itemType);
+  }
+
+  /// <summary>
   /// Attempts to add a document property to the collection. The method checks if the provided document property is a built-in property or a custom property and attempts to add it to the corresponding collection. If the property is successfully added, it returns true; otherwise, it returns false. This method allows for flexible addition of properties to the DocumentProperties collection while ensuring that they are categorized correctly based on their type (built-in or custom).
   /// </summary>
   /// <param name="documentProperty">The document property to add.</param>

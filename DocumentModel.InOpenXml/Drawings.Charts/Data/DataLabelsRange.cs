@@ -15,7 +15,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRange.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetProperty<string?>(GetUpdatableElement()?.Formula);
+    get => _Formula ??= GetProperty<string?>(GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value, nameof(Formula));
   }
 
@@ -28,7 +28,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   public DataLabelsRangeCache? DataLabelsRangeCache
   {
     get => _DataLabelsRangeCache ??=
-      GetElement<DataLabelsRangeCache, DXO13DC.DataLabelsRangeChache>(GetUpdatableElement());
+      GetElement<DataLabelsRangeCache, DXO13DC.DataLabelsRangeChache>(GetBackstageElement());
     set => UpdateField(ref _DataLabelsRangeCache, value, nameof(DataLabelsRangeCache));
   }
 

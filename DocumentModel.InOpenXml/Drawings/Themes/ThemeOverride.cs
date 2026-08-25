@@ -14,7 +14,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   [OpenXmlProperty(nameof(DXD.ThemeOverride.ColorScheme))]
   public ColorScheme? ColorScheme
   {
-    get => _ColorScheme ??= GetProperty<ColorScheme?>(GetUpdatableElement()?.ColorScheme);
+    get => _ColorScheme ??= GetProperty<ColorScheme?>(GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value, nameof(ColorScheme));
   }
 
@@ -26,7 +26,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   [OpenXmlProperty(nameof(DXD.ThemeOverride.FontScheme))]
   public FontScheme? FontScheme
   {
-    get => _FontScheme ??= GetProperty<FontScheme?>(GetUpdatableElement()?.FontScheme);
+    get => _FontScheme ??= GetProperty<FontScheme?>(GetBackstageElement()?.FontScheme);
     set => UpdateField(ref _FontScheme, value, nameof(FontScheme));
   }
 
@@ -38,7 +38,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   [OpenXmlProperty(nameof(DXD.ThemeOverride.FormatScheme))]
   public FormatScheme? FormatScheme
   {
-    get => _FormatScheme ??= GetProperty<FormatScheme?>(GetUpdatableElement()?.FormatScheme);
+    get => _FormatScheme ??= GetProperty<FormatScheme?>(GetBackstageElement()?.FormatScheme);
     set => UpdateField(ref _FormatScheme, value, nameof(FormatScheme));
   }
 

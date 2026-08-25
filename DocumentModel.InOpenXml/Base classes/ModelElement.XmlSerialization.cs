@@ -68,7 +68,7 @@ public partial class ModelElement : IXmlSerializable
           if (this is IDirectAccessElement directAccessElement)
           {
             if (directAccessElement.HasDirectAccess)
-              directAccessElement.SetDataSource(GetUpdatableElement());
+              directAccessElement.SetDataSource(GetBackstageElement());
           }
           property.SetValue(this, value);
         }
@@ -133,18 +133,22 @@ public partial class ModelElement : IXmlSerializable
     {
       var elementName = reader.LocalName;
       var prefix = reader.Prefix;
-      var elementType = XmlSerializationHelper.ResolveType(elementName, prefix);
+      var ns = reader.LookupNamespace(prefix);
+      var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
       if (!AcceptsXmlItem(elementType))
       {
         reader.Skip();
         continue;
       }
-      var item = (ModelElement)Activator.CreateInstance(elementType)!;
-      var thisOpenXmlElement = this.GetUpdatableObject(null) as DX.OpenXmlCompositeElement;
-      var itemOpenXmlElement = item.GetUpdatableObject(null) as DX.OpenXmlElement;
-      if (thisOpenXmlElement is not null && itemOpenXmlElement is not null)
+      var item = Activator.CreateInstance(elementType)!;
+      var thisOpenXmlElement = this.GetBackstageObject("ReadItems") as DX.OpenXmlCompositeElement;
+      if (item is ModelElement modelItem)
       {
-        thisOpenXmlElement.Append(itemOpenXmlElement);
+        var itemOpenXmlElement = modelItem.GetBackstageObject("ReadItems") as DX.OpenXmlElement;
+        if (thisOpenXmlElement is not null && itemOpenXmlElement is not null)
+        {
+          thisOpenXmlElement.Append(itemOpenXmlElement);
+        }
       }
 
       if (item is IXmlSerializable xmlSerializable)
@@ -366,6 +370,7 @@ public partial class ModelElement : IXmlSerializable
       "DocumentModel.Wordprocessing.Drawings" => "wd",
       "DocumentModel.Drawings.Wordprocessing" => "dw",
       "DocumentModel.Properties" => "pr",
+      "DocumentModel.Vml" => "v",
       _ => null,
     };
   }

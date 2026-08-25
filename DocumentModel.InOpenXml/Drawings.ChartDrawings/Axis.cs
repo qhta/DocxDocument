@@ -22,7 +22,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Id))]
   public UInt32? Id
   {
-    get => _Id ??= GetProperty<UInt32?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<UInt32?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -34,7 +34,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Hidden))]
   public bool? Hidden
   {
-    get => _Hidden ??= GetProperty<bool?>(GetUpdatableElement()?.Hidden);
+    get => _Hidden ??= GetProperty<bool?>(GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value, nameof(Hidden));
   }
 

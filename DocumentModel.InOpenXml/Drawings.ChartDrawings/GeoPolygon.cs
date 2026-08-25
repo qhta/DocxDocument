@@ -33,7 +33,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.PolygonId))]
   public string? PolygonId
   {
-    get => _PolygonId ??= GetProperty<string?>(GetUpdatableElement()?.PolygonId);
+    get => _PolygonId ??= GetProperty<string?>(GetBackstageElement()?.PolygonId);
     set => UpdateField(ref _PolygonId, value, nameof(PolygonId));
   }
 
@@ -45,7 +45,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.NumPoints))]
   public Int64? NumPoints
   {
-    get => _NumPoints ??= GetProperty<Int64?>(GetUpdatableElement()?.NumPoints);
+    get => _NumPoints ??= GetProperty<Int64?>(GetBackstageElement()?.NumPoints);
     set => UpdateField(ref _NumPoints, value, nameof(NumPoints));
   }
 
@@ -57,7 +57,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.PcaRings))]
   public string? PcaRings
   {
-    get => _PcaRings ??= GetProperty<string?>(GetUpdatableElement()?.PcaRings);
+    get => _PcaRings ??= GetProperty<string?>(GetBackstageElement()?.PcaRings);
     set => UpdateField(ref _PcaRings, value, nameof(PcaRings));
   }
 

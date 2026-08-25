@@ -14,7 +14,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Axis))]
   public List<AxisType>? Axis
   {
-    get => _Axis ??= GetProperty<List<AxisType>?>(GetUpdatableElement()?.Axis);
+    get => _Axis ??= GetProperty<List<AxisType>?>(GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value, nameof(Axis));
   }
 
@@ -26,7 +26,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.PointType))]
   public List<ElementType>? PointType
   {
-    get => _PointType ??= GetProperty<List<ElementType>?>(GetUpdatableElement()?.PointType);
+    get => _PointType ??= GetProperty<List<ElementType>?>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
 
@@ -38,7 +38,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.HideLastTrans))]
   public List<Boolean>? HideLastTrans
   {
-    get => _HideLastTrans ??= GetProperty<List<Boolean>?>(GetUpdatableElement()?.HideLastTrans);
+    get => _HideLastTrans ??= GetProperty<List<Boolean>?>(GetBackstageElement()?.HideLastTrans);
     set => UpdateField(ref _HideLastTrans, value, nameof(HideLastTrans));
   }
 
@@ -50,7 +50,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Start))]
   public List<Int32>? Start
   {
-    get => _Start ??= GetProperty<List<Int32>?>(GetUpdatableElement()?.Start);
+    get => _Start ??= GetProperty<List<Int32>?>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
 
@@ -62,7 +62,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Count))]
   public List<UInt32>? Count
   {
-    get => _Count ??= GetProperty<List<UInt32>?>(GetUpdatableElement()?.Count);
+    get => _Count ??= GetProperty<List<UInt32>?>(GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value, nameof(Count));
   }
 
@@ -74,7 +74,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Step))]
   public List<Int32>? Step
   {
-    get => _Step ??= GetProperty<List<Int32>?>(GetUpdatableElement()?.Step);
+    get => _Step ??= GetProperty<List<Int32>?>(GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value, nameof(Step));
   }
 
@@ -86,7 +86,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

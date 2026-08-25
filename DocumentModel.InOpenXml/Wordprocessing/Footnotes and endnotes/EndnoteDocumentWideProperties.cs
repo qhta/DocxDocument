@@ -15,7 +15,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.EndnotePosition))]
   public EndnotePosition? EndnotePosition
   {
-    get => _EndnotePosition ??= GetProperty<EndnotePosition?>(GetUpdatableElement()?.EndnotePosition);
+    get => _EndnotePosition ??= GetProperty<EndnotePosition?>(GetBackstageElement()?.EndnotePosition);
     set => UpdateField(ref _EndnotePosition, value, nameof(EndnotePosition));
   }
 
@@ -27,7 +27,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= GetProperty<NumberingFormat?>(GetUpdatableElement()?.NumberingFormat);
+    get => _NumberingFormat ??= GetProperty<NumberingFormat?>(GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 
@@ -39,7 +39,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
-    get => _NumberingStart ??= GetProperty<UInt16?>(GetUpdatableElement()?.NumberingStart);
+    get => _NumberingStart ??= GetProperty<UInt16?>(GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value, nameof(NumberingStart));
   }
 
@@ -51,7 +51,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
-    get => _NumberingRestart ??= GetProperty<RestartNumber?>(GetUpdatableElement()?.NumberingRestart);
+    get => _NumberingRestart ??= GetProperty<RestartNumber?>(GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value, nameof(NumberingRestart));
   }
 

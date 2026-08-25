@@ -16,7 +16,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<String?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<String?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -27,7 +27,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Label))]
   public String? Label
   {
-    get => _Label ??= GetProperty<String?>(GetUpdatableElement()?.Label);
+    get => _Label ??= GetProperty<String?>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -38,7 +38,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Image))]
   public String? Image
   {
-    get => _Image ??= GetProperty<String?>(GetUpdatableElement()?.Image);
+    get => _Image ??= GetProperty<String?>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -49,7 +49,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetProperty<String?>(GetUpdatableElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<String?>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -60,7 +60,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetProperty<String?>(GetUpdatableElement()?.Screentip);
+    get => _Screentip ??= GetProperty<String?>(GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value, nameof(Screentip));
   }
   private String? _Screentip;
@@ -71,7 +71,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetProperty<String?>(GetUpdatableElement()?.Supertip);
+    get => _Supertip ??= GetProperty<String?>(GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value, nameof(Supertip));
   }
   private String? _Supertip;

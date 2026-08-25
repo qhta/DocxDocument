@@ -14,7 +14,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.Embed))]
   public string? Embed
   {
-    get => _Embed ??= GetProperty<string?>(GetUpdatableElement()?.Embed);
+    get => _Embed ??= GetProperty<string?>(GetBackstageElement()?.Embed);
     set => UpdateField(ref _Embed, value, nameof(Embed));
   }
 
@@ -26,7 +26,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetUpdatableElement()?.Name);
+    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -38,7 +38,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.BuiltIn))]
   public bool? BuiltIn
   {
-    get => _BuiltIn ??= GetProperty<bool?>(GetUpdatableElement()?.BuiltIn);
+    get => _BuiltIn ??= GetProperty<bool?>(GetBackstageElement()?.BuiltIn);
     set => UpdateField(ref _BuiltIn, value, nameof(BuiltIn));
   }
 

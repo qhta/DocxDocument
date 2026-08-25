@@ -14,7 +14,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   [OpenXmlProperty(nameof(DXDC.ChartText.StringReference))]
   public StringReference? StringReference
   {
-    get => _StringReference ??= GetProperty<StringReference?>(GetUpdatableElement()?.StringReference);
+    get => _StringReference ??= GetProperty<StringReference?>(GetBackstageElement()?.StringReference);
     set => UpdateField(ref _StringReference, value, nameof(StringReference));
   }
 
@@ -26,7 +26,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   [OpenXmlProperty(nameof(DXDC.ChartText.RichText))]
   public RichText? RichText
   {
-    get => _RichText ??= GetProperty<RichText?>(GetUpdatableElement()?.RichText);
+    get => _RichText ??= GetProperty<RichText?>(GetBackstageElement()?.RichText);
     set => UpdateField(ref _RichText, value, nameof(RichText));
   }
 
@@ -38,7 +38,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   [OpenXmlProperty(nameof(DXDC.ChartText.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => _StringLiteral ??= GetProperty<StringLiteral?>(GetUpdatableElement()?.StringLiteral);
+    get => _StringLiteral ??= GetProperty<StringLiteral?>(GetBackstageElement()?.StringLiteral);
     set => UpdateField(ref _StringLiteral, value, nameof(StringLiteral));
   }
 

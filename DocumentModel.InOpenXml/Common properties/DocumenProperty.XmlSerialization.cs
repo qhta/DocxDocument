@@ -76,21 +76,31 @@ public partial class DocumentProperty : IXmlSerializable
     if (value == null)
       valueType = null;
 
-    var documentProperty = new CustomProperty
+    if (name!=null && (CoreProperties.KnownProperties.ContainsKey(name)
+        || ContentProperties.KnownProperties.ContainsKey(name)
+        || StatisticProperties.KnownProperties.ContainsKey(name)))
     {
-      PropertyId = propertyId,
-      Name = name,
-      Value = value,
-      ExpectedType = expectedType,
-      ValueType = valueType,
-      LinkTarget = linkTarget
-    };
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _propertyId) = propertyId;
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _name) = documentProperty.Name;
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _expectedType) = documentProperty.ExpectedType;
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _valueType) = documentProperty.ValueType;
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _value) = documentProperty.Value;
-    System.Runtime.CompilerServices.Unsafe.AsRef(in _linkTarget) = documentProperty.LinkTarget;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _name) = name;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _value) = value;
+    }
+    else
+    {
+      var customProperty = new CustomProperty
+      {
+        PropertyId = propertyId,
+        Name = name,
+        Value = value,
+        ExpectedType = expectedType,
+        ValueType = valueType,
+        LinkTarget = linkTarget
+      };
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _propertyId) = propertyId;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _name) = customProperty.Name;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _expectedType) = customProperty.ExpectedType;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _valueType) = customProperty.ValueType;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _value) = customProperty.Value;
+      System.Runtime.CompilerServices.Unsafe.AsRef(in _linkTarget) = customProperty.LinkTarget;
+    }
 
     if (reader.NodeType == XmlNodeType.Text) reader.Read(); // Move past text node
     if (reader.NodeType == XmlNodeType.EndElement) reader.Read(); // Move past end element

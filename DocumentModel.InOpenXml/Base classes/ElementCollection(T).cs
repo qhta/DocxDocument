@@ -134,9 +134,9 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
 
     if (!IsLoading)
     {
-      var openXmlElement = GetUpdatableObject(null);
+      var openXmlElement = GetBackstageObject(null);
       if (openXmlElement != null)
-        UpdateData(openXmlElement);
+        UpdateData(openXmlElement, args.Action.ToString());
     }
 
     CollectionChanged?.Invoke(this, args);
@@ -291,6 +291,16 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
   {
     //Debug.WriteLine($"Adding modelItem: {modelItem}");
     Items.Add(modelItem);
+  }
+
+  /// <summary>
+  /// Implements the AcceptItemType method to determine if the collection can accept a specific item type.
+  /// </summary>
+  /// <param name="itemType"></param>
+  /// <returns></returns>
+  public bool AcceptItemType(Type itemType)
+  {
+    return typeof(ItemType).IsAssignableFrom(itemType);
   }
 
   /// <summary>

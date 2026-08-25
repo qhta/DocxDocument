@@ -14,7 +14,7 @@ public class FieldCode : TextualElement<DXW.FieldCode>
   /// <returns>The text content of this element.</returns>
   public override string? GetText()
   {
-    return GetUpdatableElement()?.Text;
+    return GetBackstageElement()?.Text;
   }
 
   /// <summary>
@@ -23,7 +23,7 @@ public class FieldCode : TextualElement<DXW.FieldCode>
   /// <param name="text">The text content to set.</param>
   public override void SetText(string? text)
   {
-    var updatableElement = GetUpdatableElement();
+    var updatableElement = GetBackstageElement();
     if (updatableElement != null)
     {
       if (text != null && text.Length > 0)
@@ -34,7 +34,7 @@ public class FieldCode : TextualElement<DXW.FieldCode>
       else
       {
         updatableElement.Remove();
-        SetUpdatableObject(null, null);
+        SetBackstageObject(null, "SetText");
       }
     }
   }

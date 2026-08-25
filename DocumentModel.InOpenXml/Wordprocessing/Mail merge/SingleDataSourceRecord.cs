@@ -15,7 +15,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordIncluded))]
   public bool? RecordIncluded
   {
-    get => _RecordIncluded ??= GetProperty<bool?>(GetUpdatableElement()?.RecordIncluded);
+    get => _RecordIncluded ??= GetProperty<bool?>(GetBackstageElement()?.RecordIncluded);
     set => UpdateField(ref _RecordIncluded, value, nameof(RecordIncluded));
   }
 
@@ -27,7 +27,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordHashCode))]
   public Int64? RecordHashCode
   {
-    get => _RecordHashCode ??= GetProperty<Int64?>(GetUpdatableElement()?.RecordHashCode);
+    get => _RecordHashCode ??= GetProperty<Int64?>(GetBackstageElement()?.RecordHashCode);
     set => UpdateField(ref _RecordHashCode, value, nameof(RecordHashCode));
   }
 

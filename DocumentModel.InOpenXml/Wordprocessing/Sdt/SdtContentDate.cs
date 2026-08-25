@@ -15,7 +15,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.FullDate))]
   public DateTime? FullDate
   {
-    get => _FullDate ??= GetProperty<DateTime?>(GetUpdatableElement()?.FullDate);
+    get => _FullDate ??= GetProperty<DateTime?>(GetBackstageElement()?.FullDate);
     set => UpdateField(ref _FullDate, value, nameof(FullDate));
   }
 
@@ -27,7 +27,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.DateFormat))]
   public string? DateFormat
   {
-    get => _DateFormat ??= GetProperty<string?>(GetUpdatableElement()?.DateFormat);
+    get => _DateFormat ??= GetProperty<string?>(GetBackstageElement()?.DateFormat);
     set => UpdateField(ref _DateFormat, value, nameof(DateFormat));
   }
 
@@ -39,7 +39,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.LanguageId))]
   public string? LanguageId
   {
-    get => _LanguageId ??= GetProperty<string?>(GetUpdatableElement()?.LanguageId);
+    get => _LanguageId ??= GetProperty<string?>(GetBackstageElement()?.LanguageId);
     set => UpdateField(ref _LanguageId, value, nameof(LanguageId));
   }
 
@@ -51,7 +51,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.SdtDateMappingType))]
   public DateFormat? SdtDateMappingType
   {
-    get => _SdtDateMappingType ??= GetProperty<DateFormat?>(GetUpdatableElement()?.SdtDateMappingType);
+    get => _SdtDateMappingType ??= GetProperty<DateFormat?>(GetBackstageElement()?.SdtDateMappingType);
     set => UpdateField(ref _SdtDateMappingType, value, nameof(SdtDateMappingType));
   }
 
@@ -63,7 +63,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.Calendar))]
   public Calendar? Calendar
   {
-    get => _Calendar ??= GetProperty<Calendar?>(GetUpdatableElement()?.Calendar);
+    get => _Calendar ??= GetProperty<Calendar?>(GetBackstageElement()?.Calendar);
     set => UpdateField(ref _Calendar, value, nameof(Calendar));
   }
 

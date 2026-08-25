@@ -15,7 +15,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
-    get => _Id ??= GetProperty<Int32?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<Int32?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -27,7 +27,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
-    get => _Combine ??= GetProperty<bool?>(GetUpdatableElement()?.Combine);
+    get => _Combine ??= GetProperty<bool?>(GetBackstageElement()?.Combine);
     set => UpdateField(ref _Combine, value, nameof(Combine));
   }
 
@@ -39,7 +39,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
-    get => _CombineBrackets ??= GetProperty<CombineBracket?>(GetUpdatableElement()?.CombineBrackets);
+    get => _CombineBrackets ??= GetProperty<CombineBracket?>(GetBackstageElement()?.CombineBrackets);
     set => UpdateField(ref _CombineBrackets, value, nameof(CombineBrackets));
   }
 
@@ -51,7 +51,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
-    get => _Vertical ??= GetProperty<bool?>(GetUpdatableElement()?.Vertical);
+    get => _Vertical ??= GetProperty<bool?>(GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value, nameof(Vertical));
   }
 
@@ -63,7 +63,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {
-    get => _VerticalCompress ??= GetProperty<bool?>(GetUpdatableElement()?.VerticalCompress);
+    get => _VerticalCompress ??= GetProperty<bool?>(GetBackstageElement()?.VerticalCompress);
     set => UpdateField(ref _VerticalCompress, value, nameof(VerticalCompress));
   }
 

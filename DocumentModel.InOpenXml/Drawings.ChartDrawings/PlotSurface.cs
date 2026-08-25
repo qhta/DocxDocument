@@ -14,7 +14,7 @@ public partial class PlotSurface: ModelElement<DXO16DCD.PlotSurface>
   [OpenXmlProperty(nameof(DXO16DCD.PlotSurface.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties?>(GetUpdatableElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -26,7 +26,7 @@ public partial class PlotSurface: ModelElement<DXO16DCD.PlotSurface>
   [OpenXmlProperty(nameof(DXO16DCD.PlotSurface.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

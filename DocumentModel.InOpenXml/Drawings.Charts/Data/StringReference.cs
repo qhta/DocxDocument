@@ -15,7 +15,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetProperty<string?>(GetUpdatableElement()?.Formula);
+    get => _Formula ??= GetProperty<string?>(GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value, nameof(Formula));
   }
 
@@ -27,7 +27,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]
   public StringCache? StringCache
   {
-    get => _StringCache ??= GetProperty<StringCache?>(GetUpdatableElement()?.StringCache);
+    get => _StringCache ??= GetProperty<StringCache?>(GetBackstageElement()?.StringCache);
     set => UpdateField(ref _StringCache, value, nameof(StringCache));
   }
 
@@ -39,7 +39,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlElement(typeof(DXDC.StrRefExtensionList))]
   public StrRefExtension? StrRefExtension
   {
-    get => _StrRefExtension ??= GetElement<StrRefExtension, DXDC.StrRefExtensionList>(GetUpdatableElement());
+    get => _StrRefExtension ??= GetElement<StrRefExtension, DXDC.StrRefExtensionList>(GetBackstageElement());
     set => UpdateField(ref _StrRefExtension, value, nameof(StrRefExtension));
   }
 

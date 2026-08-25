@@ -137,7 +137,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   {
     get
     {
-      var result = _Items ??= new StoryItemsCollection(this, GetUpdatableElement());
+      var result = _Items ??= new StoryItemsCollection(this, GetBackstageElement());
       result.SetHasDirectAccess(this.HasDirectAccess);
       return result;
     }
@@ -189,7 +189,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   /// </summary>
   public void Clear()
   {
-    GetUpdatableElement()?.RemoveAllChildren();
+    GetBackstageElement()?.RemoveAllChildren();
     _Items = null;
     _Paragraphs = null;
     _Sections = null;

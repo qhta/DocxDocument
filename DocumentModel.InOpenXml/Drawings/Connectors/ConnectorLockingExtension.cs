@@ -21,7 +21,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   [OpenXmlProperty(nameof(DXD.ConnectorLockingExtension.Uri))]
   public UriString? Uri
   {
-    get => _Uri ??= GetProperty<UriString?>(GetUpdatableElement()?.Uri);
+    get => _Uri ??= GetProperty<UriString?>(GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value, nameof(Uri));
   }
 

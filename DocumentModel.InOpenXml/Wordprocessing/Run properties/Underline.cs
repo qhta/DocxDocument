@@ -15,7 +15,7 @@ public partial class Underline: ModelElement<DXW.Underline>
   [OpenXmlProperty(nameof(DXW.Underline.Val))]
   public UnderlineType? Type
   {
-    get => _Type ??= GetProperty<UnderlineType?>(GetUpdatableElement()?.Val);
+    get => _Type ??= GetProperty<UnderlineType?>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 

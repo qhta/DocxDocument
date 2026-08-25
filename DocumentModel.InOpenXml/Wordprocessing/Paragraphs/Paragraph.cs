@@ -34,7 +34,14 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
   /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the Paragraph.</param>
   public Paragraph(DX.OpenXmlCompositeElement openXmlElement): base(openXmlElement) { }
 
-  private DXW.Paragraph? _openXmlParagraph => GetUpdatableElement();
+  private DXW.Paragraph? _openXmlParagraph => GetBackstageElement();
+
+  /// <summary>
+  /// Loads the paragraph data from the underlying OpenXmlCompositeElement, using the provided context if necessary.
+  /// </summary>
+  /// <param name="context">An optional context object for the load operation.</param>
+  /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
+  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(context)!, context);
 
   /// <summary>
   /// If this object has direct access to the underlying OpenXml element,
@@ -42,15 +49,16 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
   /// However, it does not perform any additional data loading, as the properties are accessed directly from the OpenXml element.
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the Paragraph.</param>
+  /// <param name="context">An optional context object for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public override bool LoadData(object openXmlElement)
+  public override bool LoadData(object openXmlElement, object? context)
   {
     if (HasDirectAccess)
     {
-      SetUpdatableObject(openXmlElement, null);
+      SetBackstageObject(openXmlElement, "LoadData");
       return false;
     }
-    return base.LoadData(openXmlElement);
+    return base.LoadData(openXmlElement, context);
   }
 
   /// <summary>
@@ -240,7 +248,7 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
   [XmlArrayItem("CustomXmlMoveToRangeStart", typeof(DMW.CustomXmlMoveToRangeStart))]
   [XmlArrayItem("CustomXmlConflictInsertionRangeStart", typeof(DMW.CustomXmlConflictInsertionRangeStart))]
   [XmlArrayItem("CustomXmlConflictDeletionRangeStart", typeof(DMW.CustomXmlConflictDeletionRangeStart))]
-  public ParagraphItemsCollection Items => _Items ??= new ParagraphItemsCollection(this, GetUpdatableElement());
+  public ParagraphItemsCollection Items => _Items ??= new ParagraphItemsCollection(this, GetBackstageElement());
 
   private ParagraphItemsCollection? _Items;
 

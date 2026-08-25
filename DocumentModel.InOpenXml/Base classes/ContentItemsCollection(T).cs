@@ -62,7 +62,8 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
   /// Loads model elements from the specified Open XML composite element and populates the collection.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The Open XML composite element containing child elements to load.</param>
-  protected override bool LoadDataCollection(DX.OpenXmlCompositeElement openXmlModeledCollection)
+  /// <param name="context">An optional context object for the load operation.  </param>
+  protected override bool LoadDataCollection(DX.OpenXmlCompositeElement openXmlModeledCollection, object? context)
   {
     if (IsLoaded)
       return false;
@@ -83,7 +84,7 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
       {
         //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and LoadData method.");
         modelObject = (ItemType)Activator.CreateInstance(modelItemType)!;
-        (modelObject as ILoadable)?.LoadData(openXmlElement);
+        (modelObject as ILoadable)?.LoadData(openXmlElement, context);
       }
 
       this.Add(modelObject);
@@ -97,9 +98,10 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
   /// Updates the Open XML composite element to reflect the current state of the collection.
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
-  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement)
+  /// <param name="context">An optional context object for the update operation.</param>
+  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
-    SetUpdatableObject(openXmlCompositeElement, null);
+    SetBackstageObject(openXmlCompositeElement, null);
 
     foreach (var modelItem in this)
     {

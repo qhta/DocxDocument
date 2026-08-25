@@ -14,7 +14,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.Grouping))]
   public Grouping? Grouping
   {
-    get => _Grouping ??= GetProperty<Grouping?>(GetUpdatableElement()?.Grouping);
+    get => _Grouping ??= GetProperty<Grouping?>(GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value, nameof(Grouping));
   }
 
@@ -26,7 +26,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetUpdatableElement()?.VaryColors);
+    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 
@@ -38,7 +38,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
-    get => _LineChartSeries ??= GetElement<LineChartSeriesList, DXDC.LineChartSeries>(GetUpdatableElement());
+    get => _LineChartSeries ??= GetElement<LineChartSeriesList, DXDC.LineChartSeries>(GetBackstageElement());
     set => UpdateField(ref _LineChartSeries, value, nameof(LineChartSeries));
   }
 
@@ -50,7 +50,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetUpdatableElement());
+    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -62,7 +62,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetUpdatableElement());
+    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetBackstageElement());
     set => UpdateField(ref _DropLines, value, nameof(DropLines));
   }
 
@@ -74,7 +74,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
-    get => _HighLowLines ??= GetElement<HighLowLines, DXDC.HighLowLines>(GetUpdatableElement());
+    get => _HighLowLines ??= GetElement<HighLowLines, DXDC.HighLowLines>(GetBackstageElement());
     set => UpdateField(ref _HighLowLines, value, nameof(HighLowLines));
   }
 
@@ -86,7 +86,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
-    get => _UpDownBars ??= GetElement<UpDownBars, DXDC.UpDownBars>(GetUpdatableElement());
+    get => _UpDownBars ??= GetElement<UpDownBars, DXDC.UpDownBars>(GetBackstageElement());
     set => UpdateField(ref _UpDownBars, value, nameof(UpDownBars));
   }
 
@@ -98,7 +98,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.ShowMarker))]
   public bool? ShowMarker
   {
-    get => _ShowMarker ??= GetElement<bool, DXDC.ShowMarker>(GetUpdatableElement());
+    get => _ShowMarker ??= GetElement<bool, DXDC.ShowMarker>(GetBackstageElement());
     set => UpdateField(ref _ShowMarker, value, nameof(ShowMarker));
   }
 
@@ -110,7 +110,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
-    get => _Smooth ??= GetElement<bool, DXDC.Smooth>(GetUpdatableElement());
+    get => _Smooth ??= GetElement<bool, DXDC.Smooth>(GetBackstageElement());
     set => UpdateField(ref _Smooth, value, nameof(Smooth));
   }
 
@@ -122,7 +122,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetUpdatableElement());
+    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -135,7 +135,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public LineChartExtensionList? LineChartExtensionList
   {
     get => _LineChartExtensionList ??=
-      GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(GetUpdatableElement());
+      GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(GetBackstageElement());
     set => UpdateField(ref _LineChartExtensionList, value, nameof(LineChartExtensionList));
   }
 

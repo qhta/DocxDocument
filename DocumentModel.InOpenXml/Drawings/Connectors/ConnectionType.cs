@@ -14,7 +14,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   [OpenXmlProperty(nameof(DXD.ConnectionType.Id))]
   public UInt32? Id
   {
-    get => _Id ??= GetProperty<UInt32?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<UInt32?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -26,7 +26,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   [OpenXmlProperty(nameof(DXD.ConnectionType.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetProperty<UInt32?>(GetUpdatableElement()?.Index);
+    get => _Index ??= GetProperty<UInt32?>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 

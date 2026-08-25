@@ -28,9 +28,11 @@ public class CorePropertiesTest : _AbstractModelTestClass<CoreProperties>
   /// <param name="document">The document from which to extract the core file properties XML. Must not be null and must contain a valid
   /// WordprocessingDocument with a CoreFilePropertiesPart.</param>
   /// <returns>A string containing the outer XML of the core file properties part of the document.</returns>
-  protected override string GetOpenXmlFromDocument(Document document)
+  protected override string? GetOpenXmlFromDocument(Document document)
   {
-    var corePart = document.WordprocessingDocument!.CoreFilePropertiesPart!;
+    var corePart = document.WordprocessingDocument!.CoreFilePropertiesPart;
+    if (corePart == null)
+      return null;
     using (var stream = corePart.GetStream())
     using (var reader = new StreamReader(stream))
       return reader.ReadToEnd();

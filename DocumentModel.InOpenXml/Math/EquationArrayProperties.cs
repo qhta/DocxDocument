@@ -14,7 +14,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.BaseJustification))]
   public VertAlignmentType? BaseJustification
   {
-    get => _BaseJustification ??= GetProperty<VertAlignmentType?>(GetUpdatableElement()?.BaseJustification);
+    get => _BaseJustification ??= GetProperty<VertAlignmentType?>(GetBackstageElement()?.BaseJustification);
     set => UpdateField(ref _BaseJustification, value, nameof(BaseJustification));
   }
 
@@ -26,7 +26,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.MaxDistribution))]
   public bool? MaxDistribution
   {
-    get => _MaxDistribution ??= GetProperty<bool?>(GetUpdatableElement()?.MaxDistribution);
+    get => _MaxDistribution ??= GetProperty<bool?>(GetBackstageElement()?.MaxDistribution);
     set => UpdateField(ref _MaxDistribution, value, nameof(MaxDistribution));
   }
 
@@ -38,7 +38,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ObjectDistribution))]
   public bool? ObjectDistribution
   {
-    get => _ObjectDistribution ??= GetProperty<bool?>(GetUpdatableElement()?.ObjectDistribution);
+    get => _ObjectDistribution ??= GetProperty<bool?>(GetBackstageElement()?.ObjectDistribution);
     set => UpdateField(ref _ObjectDistribution, value, nameof(ObjectDistribution));
   }
 
@@ -50,7 +50,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.RowSpacing))]
   public RowSpacing? RowSpacing
   {
-    get => _RowSpacing ??= GetProperty<RowSpacing?>(GetUpdatableElement()?.RowSpacing);
+    get => _RowSpacing ??= GetProperty<RowSpacing?>(GetBackstageElement()?.RowSpacing);
     set => UpdateField(ref _RowSpacing, value, nameof(RowSpacing));
   }
 
@@ -62,7 +62,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetUpdatableElement()?.ControlProperties);
+    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

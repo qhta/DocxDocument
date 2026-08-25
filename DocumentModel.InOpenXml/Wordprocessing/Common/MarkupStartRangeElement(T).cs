@@ -16,7 +16,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   public DisplacedByCustomXml? DisplacedByCustomXml 
   { 
     get => _DisplacedByCustomXml 
-      ??= GetProperty<DisplacedByCustomXml>(GetUpdatableElement(),"DisplacedByCustomXml"); 
+      ??= GetProperty<DisplacedByCustomXml>(GetBackstageElement(),"DisplacedByCustomXml"); 
     set => UpdateField(ref _DisplacedByCustomXml, value, nameof(DisplacedByCustomXml)); 
   }
   private DisplacedByCustomXml? _DisplacedByCustomXml;
@@ -32,7 +32,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// </summary>
   public int? Id
   {
-    get => _Id ??= GetProperty<int>(GetUpdatableElement(),"Id"); 
+    get => _Id ??= GetProperty<int>(GetBackstageElement(),"Id"); 
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private int? _Id;
@@ -42,7 +42,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// </summary>
   public string? Author
   {
-    get => _Author ??= GetProperty<string>(GetUpdatableElement(),"Author"); 
+    get => _Author ??= GetProperty<string>(GetBackstageElement(),"Author"); 
     set => UpdateField(ref _Author, value, nameof(Author));
   }
   private string? _Author;
@@ -52,7 +52,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// </summary>
   public DateTime? Date
   {
-    get => _Date ??= GetProperty<DateTime>(GetUpdatableElement(),"Date"); 
+    get => _Date ??= GetProperty<DateTime>(GetBackstageElement(),"Date"); 
     set => UpdateField(ref _Date, value, nameof(Date));
   }
   private DateTime? _Date;

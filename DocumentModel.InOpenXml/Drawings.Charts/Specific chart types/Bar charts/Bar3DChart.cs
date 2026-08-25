@@ -14,7 +14,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarDirection))]
   public BarDirection? BarDirection
   {
-    get => _BarDirection ??= GetProperty<BarDirection?>(GetUpdatableElement()?.BarDirection);
+    get => _BarDirection ??= GetProperty<BarDirection?>(GetBackstageElement()?.BarDirection);
     set => UpdateField(ref _BarDirection, value, nameof(BarDirection));
   }
 
@@ -26,7 +26,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
-    get => _BarGrouping ??= GetProperty<BarGrouping?>(GetUpdatableElement()?.BarGrouping);
+    get => _BarGrouping ??= GetProperty<BarGrouping?>(GetBackstageElement()?.BarGrouping);
     set => UpdateField(ref _BarGrouping, value, nameof(BarGrouping));
   }
 
@@ -38,7 +38,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetUpdatableElement()?.VaryColors);
+    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 
@@ -50,7 +50,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
-    get => _BarChartSeries ??= GetElement<BarChartSeriesList, DXDC.BarChartSeries>(GetUpdatableElement());
+    get => _BarChartSeries ??= GetElement<BarChartSeriesList, DXDC.BarChartSeries>(GetBackstageElement());
     set => UpdateField(ref _BarChartSeries, value, nameof(BarChartSeries));
   }
 
@@ -62,7 +62,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetUpdatableElement());
+    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -74,7 +74,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetElement<UInt16, DXDC.GapWidth>(GetUpdatableElement());
+    get => _GapWidth ??= GetElement<UInt16, DXDC.GapWidth>(GetBackstageElement());
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
 
@@ -86,7 +86,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.GapDepth))]
   public UInt16? GapDepth
   {
-    get => _GapDepth ??= GetElement<UInt16, DXDC.GapDepth>(GetUpdatableElement());
+    get => _GapDepth ??= GetElement<UInt16, DXDC.GapDepth>(GetBackstageElement());
     set => UpdateField(ref _GapDepth, value, nameof(GapDepth));
   }
 
@@ -98,7 +98,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDC.Shape>(GetUpdatableElement());
+    get => _Shape ??= GetElement<Shape, DXDC.Shape>(GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -110,7 +110,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetUpdatableElement());
+    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -123,7 +123,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public Bar3DChartExtensionList? Bar3DChartExtensionList
   {
     get => _Bar3DChartExtensionList ??=
-      GetElement<Bar3DChartExtensionList, DXDC.Bar3DChartExtensionList>(GetUpdatableElement());
+      GetElement<Bar3DChartExtensionList, DXDC.Bar3DChartExtensionList>(GetBackstageElement());
     set => UpdateField(ref _Bar3DChartExtensionList, value, nameof(Bar3DChartExtensionList));
   }
 

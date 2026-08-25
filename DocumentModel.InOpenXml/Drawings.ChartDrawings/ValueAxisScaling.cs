@@ -14,7 +14,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Max))]
   public string? Max
   {
-    get => _Max ??= GetProperty<string?>(GetUpdatableElement()?.Max);
+    get => _Max ??= GetProperty<string?>(GetBackstageElement()?.Max);
     set => UpdateField(ref _Max, value, nameof(Max));
   }
 
@@ -26,7 +26,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Min))]
   public string? Min
   {
-    get => _Min ??= GetProperty<string?>(GetUpdatableElement()?.Min);
+    get => _Min ??= GetProperty<string?>(GetBackstageElement()?.Min);
     set => UpdateField(ref _Min, value, nameof(Min));
   }
 
@@ -38,7 +38,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MajorUnit))]
   public string? MajorUnit
   {
-    get => _MajorUnit ??= GetProperty<string?>(GetUpdatableElement()?.MajorUnit);
+    get => _MajorUnit ??= GetProperty<string?>(GetBackstageElement()?.MajorUnit);
     set => UpdateField(ref _MajorUnit, value, nameof(MajorUnit));
   }
 
@@ -50,7 +50,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MinorUnit))]
   public string? MinorUnit
   {
-    get => _MinorUnit ??= GetProperty<string?>(GetUpdatableElement()?.MinorUnit);
+    get => _MinorUnit ??= GetProperty<string?>(GetBackstageElement()?.MinorUnit);
     set => UpdateField(ref _MinorUnit, value, nameof(MinorUnit));
   }
 

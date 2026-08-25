@@ -13,7 +13,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Markup))]
   public bool? Markup 
   { 
-    get => _Markup ?? GetProperty<bool?>(GetUpdatableElement()?.Markup); 
+    get => _Markup ?? GetProperty<bool?>(GetBackstageElement()?.Markup); 
     set => UpdateField(ref _Markup, value, nameof(Markup));
   }
   private bool? _Markup;
@@ -24,7 +24,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Comments))]
   public bool? Comments 
   { 
-    get => _Comments ?? GetProperty<bool?>(GetUpdatableElement()?.Comments); 
+    get => _Comments ?? GetProperty<bool?>(GetBackstageElement()?.Comments); 
     set => UpdateField(ref _Comments, value, nameof(Comments));
   }
   private bool? _Comments;
@@ -35,7 +35,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.DisplayRevision))]
   public bool? DisplayRevision
   {
-    get => _DisplayRevision ?? GetProperty<bool?>(GetUpdatableElement()?.DisplayRevision);
+    get => _DisplayRevision ?? GetProperty<bool?>(GetBackstageElement()?.DisplayRevision);
     set => UpdateField(ref _DisplayRevision, value, nameof(DisplayRevision));
   }
   private bool? _DisplayRevision;
@@ -46,7 +46,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Formatting))]
   public bool? Formatting
   {
-    get => _Formatting ?? GetProperty<bool?>(GetUpdatableElement()?.Formatting);
+    get => _Formatting ?? GetProperty<bool?>(GetBackstageElement()?.Formatting);
     set => UpdateField(ref _Formatting, value, nameof(Formatting));
   }
   private bool? _Formatting;
@@ -57,7 +57,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.InkAnnotations))]
   public bool? InkAnnotations 
   {
-    get => _InkAnnotations ?? GetProperty<bool?>(GetUpdatableElement()?.InkAnnotations);
+    get => _InkAnnotations ?? GetProperty<bool?>(GetBackstageElement()?.InkAnnotations);
     set => UpdateField(ref _InkAnnotations, value, nameof(InkAnnotations));
   }
   private bool? _InkAnnotations;

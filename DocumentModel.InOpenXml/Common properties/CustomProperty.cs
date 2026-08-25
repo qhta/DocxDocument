@@ -18,12 +18,22 @@ public sealed partial class CustomProperty : DocumentProperty
   /// </summary>
   public CustomProperty() : base()
   {
+    OpenXmlCustomProperty = new DXCP.CustomDocumentProperty();
   }
 
   private DXCP.CustomDocumentProperty? OpenXmlCustomProperty
   {
-    get => GetUpdatableObject(null) as DXCP.CustomDocumentProperty;
-    set => SetUpdatableObject(value, null);
+    get => GetBackstageObject("OpenXmlCustomProperty") as DXCP.CustomDocumentProperty;
+    set => SetBackstageObject(value, "OpenXmlCustomProperty");
+  }
+
+  /// <summary>
+  /// Initialization constructor.
+  /// </summary>
+  /// <param name = "propertiesCollection">Collection that contains this property</param>
+  public CustomProperty(CustomProperties propertiesCollection) : this()
+  {
+    SetCollection(propertiesCollection);
   }
 
   /// <summary>
@@ -35,7 +45,7 @@ public sealed partial class CustomProperty : DocumentProperty
   {
     SetCollection(propertiesCollection);
     OpenXmlCustomProperty = openXmlOpenXmlCustomProperty;
-    LoadData(openXmlOpenXmlCustomProperty);
+    LoadData(openXmlOpenXmlCustomProperty, "Create");
   }
 
   /// <summary>
@@ -48,7 +58,7 @@ public sealed partial class CustomProperty : DocumentProperty
   public DXCP.CustomDocumentProperty CreateOpenCustomDocumentProperty()
   {
     OpenXmlCustomProperty ??= new DXCP.CustomDocumentProperty();
-    UpdateData(OpenXmlCustomProperty);
+    UpdateData(OpenXmlCustomProperty, "Create");
     return OpenXmlCustomProperty!;
   }
 
@@ -96,9 +106,13 @@ public sealed partial class CustomProperty : DocumentProperty
   {
     get
     {
-      if (OpenXmlCustomProperty == null)
+      if (base.Value!=null)
         return base.Value;
-      return GetAttachedPropertyInfo();
+
+      if (OpenXmlCustomProperty != null)
+        return GetAttachedPropertyValue();
+
+      return null;
     }
     set
     {
@@ -120,19 +134,20 @@ public sealed partial class CustomProperty : DocumentProperty
   {
     if (OpenXmlCustomProperty != null)
     {
-      try
-      {
+      //try
+      //{
+      ContentProperties.RegisterOpenXmlConversion();
         var valElement = VariantConverter.CreateOpenXmlElement(value);
         var openXmlElement = OpenXmlCustomProperty.FirstChild;
         if (openXmlElement != null)
           openXmlElement.Remove();
         OpenXmlCustomProperty.Append(valElement);
-      }
-      catch (Exception e)
-      {
-        throw new InvalidOperationException(
-          $"Failed to set the value of the custom property '{Name}'.", e);
-      }
+      //}
+      //catch (Exception e)
+      //{
+      //  throw new InvalidOperationException(
+      //    $"Failed to set the value of the custom property '{Name}'.", e);
+      //}
     }
   }
 
@@ -141,7 +156,7 @@ public sealed partial class CustomProperty : DocumentProperty
   /// </summary>
   /// <returns>The string representation of the built-in property's value.</returns>
   /// <exception cref="InvalidOperationException">Thrown when the conversion or retrieval of the value fails.</exception>
-  internal object? GetAttachedPropertyInfo()
+  internal object? GetAttachedPropertyValue()
   {
     if (OpenXmlCustomProperty != null)
     {
@@ -180,7 +195,7 @@ public sealed partial class CustomProperty : DocumentProperty
     get
     {
       var value = new Variant(base.Value);
-      var openXmlElement = (GetUpdatableObject(null) as DXCP.CustomDocumentProperty)?.FirstChild;
+      var openXmlElement = (GetBackstageObject("VariantValue") as DXCP.CustomDocumentProperty)?.FirstChild;
       if (openXmlElement != null)
       {
         var vtVariant = openXmlElement.AsVTVariant();
@@ -197,7 +212,7 @@ public sealed partial class CustomProperty : DocumentProperty
       {
         base.Value = value;
         base.ValueType = value?.GetType();
-        if (GetUpdatableObject(null) is DXCP.CustomDocumentProperty openXmlElement)
+        if (GetBackstageObject("VariantValue") is DXCP.CustomDocumentProperty openXmlElement)
         {
           openXmlElement.RemoveAllChildren();
           if (value != null)
@@ -242,7 +257,7 @@ public sealed partial class CustomProperty : DocumentProperty
         var value = VariantConverter.GetValue(firstChild);
         base.Value = value;
         base.ValueType = value?.GetType();
-        SetUpdatableObject(openXmlElement.Parent, null);
+        SetBackstageObject(openXmlElement.Parent, "LoadValueFromOpenXml");
       }
     }
   }

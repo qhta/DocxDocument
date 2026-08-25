@@ -16,5 +16,5 @@ public class NumberingInstances: ModelElementCollection<NumberingInstance, DXW.N
   /// Initializing constructor.
   /// </summary>
   /// <param name = "numbering">The parent numbering element.</param>
-  public NumberingInstances(Numbering numbering): base(numbering, numbering?.GetUpdatableElement()) { }
+  public NumberingInstances(Numbering numbering): base(numbering, numbering?.GetBackstageElement()) { }
 }

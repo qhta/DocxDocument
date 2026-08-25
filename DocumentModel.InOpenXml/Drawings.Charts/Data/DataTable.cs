@@ -16,7 +16,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowHorizontalBorder))]
   public bool? ShowHorizontalBorder
   {
-    get => _ShowHorizontalBorder ??= GetProperty<bool?>(GetUpdatableElement()?.ShowHorizontalBorder);
+    get => _ShowHorizontalBorder ??= GetProperty<bool?>(GetBackstageElement()?.ShowHorizontalBorder);
     set => UpdateField(ref _ShowHorizontalBorder, value, nameof(ShowHorizontalBorder));
   }
 
@@ -28,7 +28,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowVerticalBorder))]
   public bool? ShowVerticalBorder
   {
-    get => _ShowVerticalBorder ??= GetProperty<bool?>(GetUpdatableElement()?.ShowVerticalBorder);
+    get => _ShowVerticalBorder ??= GetProperty<bool?>(GetBackstageElement()?.ShowVerticalBorder);
     set => UpdateField(ref _ShowVerticalBorder, value, nameof(ShowVerticalBorder));
   }
 
@@ -40,7 +40,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowOutlineBorder))]
   public bool? ShowOutlineBorder
   {
-    get => _ShowOutlineBorder ??= GetProperty<bool?>(GetUpdatableElement()?.ShowOutlineBorder);
+    get => _ShowOutlineBorder ??= GetProperty<bool?>(GetBackstageElement()?.ShowOutlineBorder);
     set => UpdateField(ref _ShowOutlineBorder, value, nameof(ShowOutlineBorder));
   }
 
@@ -52,7 +52,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowKeys))]
   public bool? ShowKeys
   {
-    get => _ShowKeys ??= GetProperty<bool?>(GetUpdatableElement()?.ShowKeys);
+    get => _ShowKeys ??= GetProperty<bool?>(GetBackstageElement()?.ShowKeys);
     set => UpdateField(ref _ShowKeys, value, nameof(ShowKeys));
   }
 
@@ -64,7 +64,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetUpdatableElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -76,7 +76,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetProperty<TextProperties?>(GetUpdatableElement()?.TextProperties);
+    get => _TextProperties ??= GetProperty<TextProperties?>(GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -88,7 +88,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

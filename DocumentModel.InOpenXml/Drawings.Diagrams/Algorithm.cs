@@ -14,7 +14,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlProperty(nameof(DXDD.Algorithm.Type))]
   public AlgorithmType? Type
   {
-    get => _Type ??= GetProperty<AlgorithmType?>(GetUpdatableElement()?.Type);
+    get => _Type ??= GetProperty<AlgorithmType?>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
   private AlgorithmType? _Type;
@@ -25,7 +25,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlProperty(nameof(DXDD.Algorithm.Revision))]
   public UInt32? Revision
   {
-    get => _Revision ??= GetProperty<UInt32?>(GetUpdatableElement()?.Revision);
+    get => _Revision ??= GetProperty<UInt32?>(GetBackstageElement()?.Revision);
     set => UpdateField(ref _Revision, value, nameof(Revision));
   }
   private UInt32? _Revision;
@@ -36,7 +36,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.Parameter))]
   public Parameters? Parameters
   {
-    get => _Parameters ??= GetElement<Parameters, DXDD.Parameter>(GetUpdatableElement());
+    get => _Parameters ??= GetElement<Parameters, DXDD.Parameter>(GetBackstageElement());
     set => UpdateField(ref _Parameters, value, nameof(Parameters));
   }
   private Parameters? _Parameters;
@@ -47,7 +47,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetUpdatableElement());
+    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private IExtensionList? _ExtensionList;

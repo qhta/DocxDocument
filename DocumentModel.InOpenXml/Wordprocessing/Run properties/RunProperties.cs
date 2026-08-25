@@ -16,7 +16,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.RunStyle))]
   public string? RunStyle
   {
-    get => _RunStyle ??= GetElement<string?, DXW.RunStyle>(GetUpdatableElement());
+    get => _RunStyle ??= GetElement<string?, DXW.RunStyle>(GetBackstageElement());
     set => UpdateField(ref _RunStyle, value, nameof(RunStyle));
   }
 
@@ -28,7 +28,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.Highlight))]
   public HighlightColors? Highlight
   {
-    get => _Highlight ??= GetElement<HighlightColors?, DXW.Highlight>(GetUpdatableElement());
+    get => _Highlight ??= GetElement<HighlightColors?, DXW.Highlight>(GetBackstageElement());
     set => UpdateField(ref _Highlight, value, nameof(Highlight));
   }
 
@@ -40,7 +40,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.RightToLeftText))]
   public bool? RightToLeftText
   {
-    get => _RightToLeftText ??= GetElement<bool?, DXW.RightToLeftText>(GetUpdatableElement());
+    get => _RightToLeftText ??= GetElement<bool?, DXW.RightToLeftText>(GetBackstageElement());
     set => UpdateField(ref _RightToLeftText, value, nameof(RightToLeftText));
   }
 
@@ -52,7 +52,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.ComplexScript))]
   public bool? ComplexScript
   {
-    get => _ComplexScript ??= GetElement<bool?, DXW.ComplexScript>(GetUpdatableElement());
+    get => _ComplexScript ??= GetElement<bool?, DXW.ComplexScript>(GetBackstageElement());
     set => UpdateField(ref _ComplexScript, value, nameof(ComplexScript));
   }
 
@@ -64,7 +64,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.Glow))]
   public DMWD.Glow? Glow
   {
-    get => _Glow ??= GetElement<DMWD.Glow?, DXO10W.Glow>(GetUpdatableElement());
+    get => _Glow ??= GetElement<DMWD.Glow?, DXO10W.Glow>(GetBackstageElement());
     set => UpdateField(ref _Glow, value, nameof(Glow));
   }
 
@@ -76,7 +76,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.Shadow))]
   public DMWD.Shadow? Shadow
   {
-    get => _Shadow ??= GetElement<DMWD.Shadow?, DXW.Shadow>(GetUpdatableElement());
+    get => _Shadow ??= GetElement<DMWD.Shadow?, DXW.Shadow>(GetBackstageElement());
     set => UpdateField(ref _Shadow, value, nameof(Shadow));
   }
 
@@ -88,7 +88,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.Reflection))]
   public DMWD.Reflection? Reflection
   {
-    get => _Reflection ??= GetElement<DMWD.Reflection?, DXO10W.Reflection>(GetUpdatableElement());
+    get => _Reflection ??= GetElement<DMWD.Reflection?, DXO10W.Reflection>(GetBackstageElement());
     set => UpdateField(ref _Reflection, value, nameof(Reflection));
   }
 
@@ -100,7 +100,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.TextOutlineEffect))]
   public DMWD.TextOutlineEffect? TextOutlineEffect
   {
-    get => _TextOutlineEffect ??= GetElement<DMWD.TextOutlineEffect?, DXO10W.TextOutlineEffect>(GetUpdatableElement());
+    get => _TextOutlineEffect ??= GetElement<DMWD.TextOutlineEffect?, DXO10W.TextOutlineEffect>(GetBackstageElement());
     set => UpdateField(ref _TextOutlineEffect, value, nameof(TextOutlineEffect));
   }
 
@@ -112,7 +112,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.FillTextEffect))]
   public DMWD.FillTextEffect? FillTextEffect
   {
-    get => _FillTextEffect ??= GetElement<DMWD.FillTextEffect?, DXO10W.FillTextEffect>(GetUpdatableElement());
+    get => _FillTextEffect ??= GetElement<DMWD.FillTextEffect?, DXO10W.FillTextEffect>(GetBackstageElement());
     set => UpdateField(ref _FillTextEffect, value, nameof(FillTextEffect));
   }
 
@@ -124,7 +124,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.Scene3D))]
   public DMWD.Scene3D? Scene3D
   {
-    get => _Scene3D ??= GetElement<DMWD.Scene3D?, DXO10W.Scene3D>(GetUpdatableElement());
+    get => _Scene3D ??= GetElement<DMWD.Scene3D?, DXO10W.Scene3D>(GetBackstageElement());
     set => UpdateField(ref _Scene3D, value, nameof(Scene3D));
   }
 
@@ -136,7 +136,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.Properties3D))]
   public DMWD.Properties3D? Properties3D
   {
-    get => _Properties3D ??= GetElement<DMWD.Properties3D?, DXO10W.Properties3D>(GetUpdatableElement());
+    get => _Properties3D ??= GetElement<DMWD.Properties3D?, DXO10W.Properties3D>(GetBackstageElement());
     set => UpdateField(ref _Properties3D, value, nameof(Properties3D));
   }
 
@@ -148,7 +148,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.Ligatures))]
   public Ligatures? Ligatures
   {
-    get => _Ligatures ??= GetElement<Ligatures?, DXO10W.Ligatures>(GetUpdatableElement());
+    get => _Ligatures ??= GetElement<Ligatures?, DXO10W.Ligatures>(GetBackstageElement());
     set => UpdateField(ref _Ligatures, value, nameof(Ligatures));
   }
 
@@ -160,7 +160,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.NumberingFormat))]
   public NumberForm? NumberingFormat
   {
-    get => _NumberingFormat ??= GetElement<NumberForm?, DXO10W.NumberingFormat>(GetUpdatableElement());
+    get => _NumberingFormat ??= GetElement<NumberForm?, DXO10W.NumberingFormat>(GetBackstageElement());
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 
@@ -172,7 +172,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.NumberSpacing))]
   public NumberSpacing? NumberSpacing
   {
-    get => _NumberSpacing ??= GetElement<NumberSpacing?, DXO10W.NumberSpacing>(GetUpdatableElement());
+    get => _NumberSpacing ??= GetElement<NumberSpacing?, DXO10W.NumberSpacing>(GetBackstageElement());
     set => UpdateField(ref _NumberSpacing, value, nameof(NumberSpacing));
   }
 
@@ -184,7 +184,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.StylisticSets))]
   public StylisticSets? StylisticSets
   {
-    get => _StylisticSets ??= GetElement<StylisticSets?, DXO10W.StylisticSets>(GetUpdatableElement());
+    get => _StylisticSets ??= GetElement<StylisticSets?, DXO10W.StylisticSets>(GetBackstageElement());
     set => UpdateField(ref _StylisticSets, value, nameof(StylisticSets));
   }
 
@@ -196,7 +196,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXO10W.ContextualAlternatives))]
   public Boolean? ContextualAlternatives
   {
-    get => _ContextualAlternatives ??= GetElement<Boolean?, DXO10W.ContextualAlternatives>(GetUpdatableElement());
+    get => _ContextualAlternatives ??= GetElement<Boolean?, DXO10W.ContextualAlternatives>(GetBackstageElement());
     set => UpdateField(ref _ContextualAlternatives, value, nameof(ContextualAlternatives));
   }
 
@@ -208,7 +208,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   [OpenXmlElement(typeof(DXW.RunPropertiesChange))]
   public RunPropertiesChange? RunPropertiesChange
   {
-    get => _RunPropertiesChange ??= GetElement<RunPropertiesChange?, DXW.RunPropertiesChange>(GetUpdatableElement());
+    get => _RunPropertiesChange ??= GetElement<RunPropertiesChange?, DXW.RunPropertiesChange>(GetBackstageElement());
     set => UpdateField(ref _RunPropertiesChange, value, nameof(RunPropertiesChange));
   }
 

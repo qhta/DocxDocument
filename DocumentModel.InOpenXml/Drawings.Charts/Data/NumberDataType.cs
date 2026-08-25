@@ -14,7 +14,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   [OpenXmlProperty(nameof(DXDC.NumberDataType.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= GetProperty<string?>(GetUpdatableElement()?.FormatCode);
+    get => _FormatCode ??= GetProperty<string?>(GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value, nameof(FormatCode));
   }
 
@@ -26,7 +26,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   [OpenXmlProperty(nameof(DXDC.NumberDataType.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetProperty<UInt32?>(GetUpdatableElement()?.PointCount);
+    get => _PointCount ??= GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value, nameof(PointCount));
   }
 

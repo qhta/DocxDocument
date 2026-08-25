@@ -14,7 +14,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => _NoGrouping ??= GetProperty<bool?>(GetUpdatableElement()?.NoGrouping);
+    get => _NoGrouping ??= GetProperty<bool?>(GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value, nameof(NoGrouping));
   }
 
@@ -26,7 +26,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => _NoSelection ??= GetProperty<bool?>(GetUpdatableElement()?.NoSelection);
+    get => _NoSelection ??= GetProperty<bool?>(GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value, nameof(NoSelection));
   }
 
@@ -38,7 +38,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoRotation))]
   public bool? NoRotation
   {
-    get => _NoRotation ??= GetProperty<bool?>(GetUpdatableElement()?.NoRotation);
+    get => _NoRotation ??= GetProperty<bool?>(GetBackstageElement()?.NoRotation);
     set => UpdateField(ref _NoRotation, value, nameof(NoRotation));
   }
 
@@ -50,7 +50,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => _NoChangeAspect ??= GetProperty<bool?>(GetUpdatableElement()?.NoChangeAspect);
+    get => _NoChangeAspect ??= GetProperty<bool?>(GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value, nameof(NoChangeAspect));
   }
 
@@ -62,7 +62,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoMove))]
   public bool? NoMove
   {
-    get => _NoMove ??= GetProperty<bool?>(GetUpdatableElement()?.NoMove);
+    get => _NoMove ??= GetProperty<bool?>(GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value, nameof(NoMove));
   }
 
@@ -74,7 +74,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoResize))]
   public bool? NoResize
   {
-    get => _NoResize ??= GetProperty<bool?>(GetUpdatableElement()?.NoResize);
+    get => _NoResize ??= GetProperty<bool?>(GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value, nameof(NoResize));
   }
 
@@ -86,7 +86,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
-    get => _NoEditPoints ??= GetProperty<bool?>(GetUpdatableElement()?.NoEditPoints);
+    get => _NoEditPoints ??= GetProperty<bool?>(GetBackstageElement()?.NoEditPoints);
     set => UpdateField(ref _NoEditPoints, value, nameof(NoEditPoints));
   }
 
@@ -98,7 +98,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
-    get => _NoAdjustHandles ??= GetProperty<bool?>(GetUpdatableElement()?.NoAdjustHandles);
+    get => _NoAdjustHandles ??= GetProperty<bool?>(GetBackstageElement()?.NoAdjustHandles);
     set => UpdateField(ref _NoAdjustHandles, value, nameof(NoAdjustHandles));
   }
 
@@ -110,7 +110,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
-    get => _NoChangeArrowheads ??= GetProperty<bool?>(GetUpdatableElement()?.NoChangeArrowheads);
+    get => _NoChangeArrowheads ??= GetProperty<bool?>(GetBackstageElement()?.NoChangeArrowheads);
     set => UpdateField(ref _NoChangeArrowheads, value, nameof(NoChangeArrowheads));
   }
 
@@ -122,7 +122,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
-    get => _NoChangeShapeType ??= GetProperty<bool?>(GetUpdatableElement()?.NoChangeShapeType);
+    get => _NoChangeShapeType ??= GetProperty<bool?>(GetBackstageElement()?.NoChangeShapeType);
     set => UpdateField(ref _NoChangeShapeType, value, nameof(NoChangeShapeType));
   }
 
@@ -135,7 +135,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   public ConnectorLockingExtensionList? ConnectorLockingExtensionList
   {
     get => _ConnectorLockingExtensionList ??=
-      GetProperty<ConnectorLockingExtensionList?>(GetUpdatableElement()?.ConnectorLockingExtensionList);
+      GetProperty<ConnectorLockingExtensionList?>(GetBackstageElement()?.ConnectorLockingExtensionList);
     set => UpdateField(ref _ConnectorLockingExtensionList, value, nameof(ConnectorLockingExtensionList));
   }
 

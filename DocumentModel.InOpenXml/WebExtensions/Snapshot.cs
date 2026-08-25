@@ -14,7 +14,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Embed))]
   public string? Embed
   {
-    get => _Embed ??= GetProperty<string?>(GetUpdatableElement()?.Embed);
+    get => _Embed ??= GetProperty<string?>(GetBackstageElement()?.Embed);
     set => UpdateField(ref _Embed, value, nameof(Embed));
   }
 
@@ -26,7 +26,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Link))]
   public string? Link
   {
-    get => _Link ??= GetProperty<string?>(GetUpdatableElement()?.Link);
+    get => _Link ??= GetProperty<string?>(GetBackstageElement()?.Link);
     set => UpdateField(ref _Link, value, nameof(Link));
   }
 
@@ -38,7 +38,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.CompressionState))]
   public DMD.BlipCompression? CompressionState
   {
-    get => _CompressionState ??= GetProperty<DMD.BlipCompression?>(GetUpdatableElement()?.CompressionState);
+    get => _CompressionState ??= GetProperty<DMD.BlipCompression?>(GetBackstageElement()?.CompressionState);
     set => UpdateField(ref _CompressionState, value, nameof(CompressionState));
   }
 

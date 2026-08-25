@@ -14,7 +14,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   [OpenXmlProperty(nameof(DXDD.Adjust.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetProperty<UInt32?>(GetUpdatableElement()?.Index);
+    get => _Index ??= GetProperty<UInt32?>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
   private UInt32? _Index;
@@ -25,7 +25,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   [OpenXmlProperty(nameof(DXDD.Adjust.Val))]
   public Double? Val
   {
-    get => _Val ??= GetProperty<Double?>(GetUpdatableElement()?.Val);
+    get => _Val ??= GetProperty<Double?>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
   private Double? _Val;

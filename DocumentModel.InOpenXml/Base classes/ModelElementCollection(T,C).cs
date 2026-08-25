@@ -1,6 +1,7 @@
 #pragma warning disable CS0659 // Type overrides Object.Equals(object o) but does not override Object.GetHashCode()
 
 namespace DocumentModel;
+
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, providing synchronization between the document model and OpenXml elements.
 ///   Supports loading, updating, and detaching data from WordprocessingML or other OpenXml-based collections.
@@ -9,15 +10,17 @@ namespace DocumentModel;
 /// <typeparam name = "OpenXmlCollectionType">Specifies the type of the associated OpenXml element being wrapped and synchronized.</typeparam>
 [DataContract]
 [XmlRoot("ModelElementCollection", Namespace = "DocumentModel")]
-public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> : 
-  ModelElementCollection<ItemType>, IWordprocessingDocumentAware, IUpdatableElement 
-  where ItemType : ModelElement where OpenXmlCollectionType : DX.OpenXmlCompositeElement
+public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: ModelElementCollection<ItemType>,
+  IWordprocessingDocumentAware, IUpdatableElement
+  where ItemType: ModelElement
+  where OpenXmlCollectionType: DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// OpenXml collection element that this model element collection wraps and synchronizes with. Can be null if not attached to an OpenXml element.
   /// </summary>
-  protected OpenXmlCollectionType? SourceOpenXmlCompositeElement 
-  { get => DataSource as OpenXmlCollectionType;
+  protected OpenXmlCollectionType? SourceOpenXmlCompositeElement
+  {
+    get => DataSource as OpenXmlCollectionType;
     set => SetDataSource(value);
   }
 
@@ -29,7 +32,6 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   [NotMapped]
   public DXPP.WordprocessingDocument? WordprocessingDocument { get; protected set; }
 
-
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElementCollection{ItemType, OpenXmlCollectionType}"/> class.
   ///   Subscribes to collection change events to synchronize with the underlying OpenXml collection.
@@ -37,6 +39,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   /// <remarks>
   /// It must be public to fulfill JsonSerialization requirements.
   /// </remarks>
+
   // ReSharper disable once PublicConstructorInAbstractClass
   public ModelElementCollection()
   {
@@ -48,7 +51,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   /// </summary>
   /// <param name="parent">The parent model element that owns this collection. Cannot be null.</param>
   /// <param name="openXmlCollection">The OpenXml collection element to wrap and synchronize with. Can be null.</param>
-  protected ModelElementCollection(ModelElement parent, DX.OpenXmlElement? openXmlCollection = null) : base(parent, openXmlCollection)
+  protected ModelElementCollection
+    (ModelElement parent, DX.OpenXmlElement? openXmlCollection = null): base(parent, openXmlCollection)
   {
     SourceOpenXmlCompositeElement = openXmlCollection as OpenXmlCollectionType;
     if (SourceOpenXmlCompositeElement != null && !IsLazyLoadEnabled && !HasDirectAccess)
@@ -66,10 +70,12 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
       //Debug.WriteLine($"CollectionChanged event triggered. Action: {e.Action}, IsLoading: {IsLoading}, OpenXmlCollection: {SourceOpenXmlCompositeElement}");
       if (IsLoading || SourceOpenXmlCompositeElement == null)
         return;
-      if (e.Action == NotifyCollectionChangedAction.Add || e.Action == NotifyCollectionChangedAction.Remove || e.Action == NotifyCollectionChangedAction.Replace || e.Action == NotifyCollectionChangedAction.Reset)
+
+      if (e.Action == NotifyCollectionChangedAction.Add || e.Action == NotifyCollectionChangedAction.Remove ||
+          e.Action == NotifyCollectionChangedAction.Replace || e.Action == NotifyCollectionChangedAction.Reset)
       {
         //Debug.WriteLine($"Updating data for OpenXmlCollection: {SourceOpenXmlCompositeElement}");
-        UpdateData(SourceOpenXmlCompositeElement);
+        UpdateData(SourceOpenXmlCompositeElement, "Init");
       }
     };
   }
@@ -93,7 +99,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    LoadData();
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -103,7 +109,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    UpdateData(null);
+    UpdateBackstageObject("AttachAndUpdate");
   }
 
   /// <summary>
@@ -113,17 +119,17 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   public virtual void Detach()
   {
     WordprocessingDocument = null;
-    SetUpdatableObject(null, null);
+    SetBackstageObject(null, "Detach");
   }
 
   /// <summary>
   /// Override of LoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
-  public override bool LoadData()
+  public override bool LoadBackstageData(object? context)
   {
     if (SourceOpenXmlCompositeElement != null)
     {
-      LoadData(SourceOpenXmlCompositeElement);
+      LoadData(SourceOpenXmlCompositeElement, context);
       return true;
     }
     return false;
@@ -132,7 +138,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   /// <summary>
   /// Override of UpdateData that updates the attached OpenXmlCollection with current data. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
-  public override bool UpdateData(object? context)
+  public override bool UpdateBackstageObject(object? context)
   {
     if (SourceOpenXmlCompositeElement != null)
     {
@@ -142,14 +148,13 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
     return false;
   }
 
-
   /// <summary>
   ///   Returns the OpenXml collection element instance for update operations, or null if not set.
   /// </summary>
   /// <returns>The OpenXml collection element instance, or null if not set.</returns>
-  public override object? GetUpdatableObject(object? context)
+  public override object? GetBackstageObject(object? context)
   {
-    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetUpdatableObject(context);
+    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetBackstageObject(context);
   }
 
   /// <summary>
@@ -157,9 +162,9 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, no updates will be performed.
   /// </summary>
-  public override OpenXmlCollectionType? GetUpdatableElement(object? context = null)
+  public override OpenXmlCollectionType? GetBackstageElement(object? context = null)
   {
-    return base.GetUpdatableObject(context) as OpenXmlCollectionType;
+    return base.GetBackstageObject(context) as OpenXmlCollectionType;
   }
 
   /// <summary>
@@ -167,13 +172,14 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   ///   Sets the isLoading flag to true while loading data to avoid unnecessary updates by collection change events.
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to load data from.</param>
-  public override bool LoadData(object openXmlObject)
+  /// <param name="context">An optional context object for the load operation.</param>
+  public override bool LoadData(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
       var ok = false;
-      if (LoadCollectionProperties(openXmlModeledElement)) ok = true;
-      if (LoadDataCollection(openXmlModeledElement)) ok = true;
+      if (LoadCollectionProperties(openXmlModeledElement, context)) ok = true;
+      if (LoadDataCollection(openXmlModeledElement, context)) ok = true;
       return ok;
     }
     return false;
@@ -183,7 +189,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   ///   Loads properties data from the modeled OpenXml collection into this model element collection instance.
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml collection to load data from.</param>
-  protected virtual bool LoadCollectionProperties(OpenXmlCollectionType openXmlObject)
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected virtual bool LoadCollectionProperties(OpenXmlCollectionType openXmlObject, object? context)
   {
     SetIsLoaded(true);
     var ok = OpenXmlModelConverter.TryLoadModelProperties(this, openXmlObject, this.GetType(), openXmlObject.GetType());
@@ -196,7 +203,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   ///   Must be implemented by derived classes to define the mapping logic.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The OpenXml collection to load data from.</param>
-  protected abstract bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection);
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected abstract bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context);
 
   /// <summary>
   ///   Stores data from this model element collection to the specified OpenXml element.
@@ -204,11 +212,11 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to store data to.</param>
   /// <param name = "context">An optional context object for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context = null)
+  public override bool UpdateData(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
-      return UpdateDataCollection(openXmlModeledElement);
+      return UpdateDataCollection(openXmlModeledElement, context);
     }
     return false;
   }
@@ -218,6 +226,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType> :
   ///   Must be implemented by derived classes to define the mapping logic.
   /// </summary>
   /// <param name = "openXmlCompositeElement">The OpenXml collection to store data to.</param>
+  /// <param name="context">An optional context object for the update operation.</param>
   /// <returns>True if the update was successful; otherwise, false.</returns>
-  protected abstract bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement);
+  protected abstract bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context);
 }

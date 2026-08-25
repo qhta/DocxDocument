@@ -31,8 +31,8 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   {
     base.AttachAndLoad(wordprocessingDocument);
     var numbering = wordprocessingDocument.GetNumbering();
-    SetUpdatableObject(numbering, null);
-    LoadData(numbering);
+    SetBackstageObject(numbering, "AttachAndLoad");
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -43,8 +43,8 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   {
     base.AttachAndUpdate(wordprocessingDocument);
     var numbering = wordprocessingDocument.GetNumbering();
-    SetUpdatableObject(numbering, null);
-    UpdateData(numbering);
+    SetBackstageObject(numbering, "AttachAndUpdate");
+    UpdateData(numbering, "AttachAndUpdate");
   }
 
   /// <summary>
@@ -56,7 +56,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   [OpenXmlElement(typeof(DXW.NumberingIdMacAtCleanup))]
   public int? LastRevAbstractNumbering
   {
-    get => _lastRevAbstractNumbering ??= GetElement<int, DXW.NumberingIdMacAtCleanup>(GetUpdatableElement());
+    get => _lastRevAbstractNumbering ??= GetElement<int, DXW.NumberingIdMacAtCleanup>(GetBackstageElement());
     set => UpdateField(ref _lastRevAbstractNumbering, value, nameof(LastRevAbstractNumbering));
   }
 

@@ -19,25 +19,28 @@ public interface ILoadable
   public void SetIsLoading(bool isLoading);
 
   /// <summary>
-  /// Loads data into the current object, updating its state accordingly.
+  /// Loads backstage data into the current object, updating its state accordingly.
   /// </summary>
+  /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public bool LoadData();
+  public bool LoadBackstageData(object? context);
 
   /// <summary>
   /// Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
   /// </summary>
   /// <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+  /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public bool LoadData(object openXmlElement);
+  public bool LoadData(object openXmlElement, object? context);
 
   /// <summary>
   /// Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
   /// If the data cannot be loaded in current context, the method returns false and can load data later.
   /// </summary>
   /// <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+  /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public bool TryLoadData(object openXmlElement);
+  public bool TryLoadData(object openXmlElement, object? context);
 
 
 }

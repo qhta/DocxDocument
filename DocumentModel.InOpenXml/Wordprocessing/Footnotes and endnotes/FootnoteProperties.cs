@@ -15,7 +15,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.FootnotePosition))]
   public FootnotePosition? FootnotePosition
   {
-    get => _FootnotePosition ??= GetProperty<FootnotePosition?>(GetUpdatableElement()?.FootnotePosition);
+    get => _FootnotePosition ??= GetProperty<FootnotePosition?>(GetBackstageElement()?.FootnotePosition);
     set => UpdateField(ref _FootnotePosition, value, nameof(FootnotePosition));
   }
 
@@ -27,7 +27,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= GetProperty<NumberingFormat?>(GetUpdatableElement()?.NumberingFormat);
+    get => _NumberingFormat ??= GetProperty<NumberingFormat?>(GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 
@@ -39,7 +39,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
-    get => _NumberingStart ??= GetProperty<UInt16?>(GetUpdatableElement()?.NumberingStart);
+    get => _NumberingStart ??= GetProperty<UInt16?>(GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value, nameof(NumberingStart));
   }
 
@@ -51,7 +51,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
-    get => _NumberingRestart ??= GetProperty<RestartNumber?>(GetUpdatableElement()?.NumberingRestart);
+    get => _NumberingRestart ??= GetProperty<RestartNumber?>(GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value, nameof(NumberingRestart));
   }
 

@@ -15,7 +15,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   [OpenXmlProperty(nameof(DXO10W.FillTextEffect.NoFillEmpty))]
   public bool? NoFillEmpty
   {
-    get => _NoFillEmpty ??= GetProperty<bool?>(GetUpdatableElement()?.NoFillEmpty);
+    get => _NoFillEmpty ??= GetProperty<bool?>(GetBackstageElement()?.NoFillEmpty);
     set => UpdateField(ref _NoFillEmpty, value, nameof(NoFillEmpty));
   }
 
@@ -28,7 +28,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   public SolidColorFillProperties? SolidColorFillProperties
   {
     get => _SolidColorFillProperties ??=
-      GetProperty<SolidColorFillProperties?>(GetUpdatableElement()?.SolidColorFillProperties);
+      GetProperty<SolidColorFillProperties?>(GetBackstageElement()?.SolidColorFillProperties);
     set => UpdateField(ref _SolidColorFillProperties, value, nameof(SolidColorFillProperties));
   }
 
@@ -41,7 +41,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   public GradientFillProperties? GradientFillProperties
   {
     get => _GradientFillProperties ??=
-      GetProperty<GradientFillProperties?>(GetUpdatableElement()?.GradientFillProperties);
+      GetProperty<GradientFillProperties?>(GetBackstageElement()?.GradientFillProperties);
     set => UpdateField(ref _GradientFillProperties, value, nameof(GradientFillProperties));
   }
 

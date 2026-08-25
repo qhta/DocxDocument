@@ -33,7 +33,7 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the SdtBlock.</param>
   public SdtBlock(DX.OpenXmlCompositeElement openXmlElement): base(openXmlElement) { }
 
-  private DXW.SdtBlock? _openXmlBlock => GetUpdatableElement();
+  private DXW.SdtBlock? _openXmlBlock => GetBackstageElement();
 
   /// <summary>
   /// Gets the hexadecimal identifier of the structured document tag, which is used to uniquely identify the SDT within the document.

@@ -14,7 +14,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
-    get => _LineChartSeries ??= GetElement<LineChartSeriesList, DXDC.LineChartSeries>(GetUpdatableElement());
+    get => _LineChartSeries ??= GetElement<LineChartSeriesList, DXDC.LineChartSeries>(GetBackstageElement());
     set => UpdateField(ref _LineChartSeries, value, nameof(LineChartSeries));
   }
 
@@ -26,7 +26,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetUpdatableElement());
+    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -38,7 +38,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetUpdatableElement());
+    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetBackstageElement());
     set => UpdateField(ref _DropLines, value, nameof(DropLines));
   }
 
@@ -50,7 +50,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
-    get => _HighLowLines ??= GetElement<HighLowLines, DXDC.HighLowLines>(GetUpdatableElement());
+    get => _HighLowLines ??= GetElement<HighLowLines, DXDC.HighLowLines>(GetBackstageElement());
     set => UpdateField(ref _HighLowLines, value, nameof(HighLowLines));
   }
 
@@ -62,7 +62,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
-    get => _UpDownBars ??= GetElement<UpDownBars, DXDC.UpDownBars>(GetUpdatableElement());
+    get => _UpDownBars ??= GetElement<UpDownBars, DXDC.UpDownBars>(GetBackstageElement());
     set => UpdateField(ref _UpDownBars, value, nameof(UpDownBars));
   }
 
@@ -74,7 +74,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetUpdatableElement());
+    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -87,7 +87,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public StockChartExtensionList? StockChartExtensionList
   {
     get => _StockChartExtensionList ??=
-      GetElement<StockChartExtensionList, DXDC.StockChartExtensionList>(GetUpdatableElement());
+      GetElement<StockChartExtensionList, DXDC.StockChartExtensionList>(GetBackstageElement());
     set => UpdateField(ref _StockChartExtensionList, value, nameof(StockChartExtensionList));
   }
 

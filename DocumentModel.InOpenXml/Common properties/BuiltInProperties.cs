@@ -160,6 +160,17 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   }
 
   /// <summary>
+  /// Determines whether the specified item type is accepted by the collection. 
+  /// </summary>
+  /// <param name="itemType">The type of the item to check.</param>
+  /// <returns>True if the item type is accepted; otherwise, false.</returns>
+  /// <exception cref="NotImplementedException"></exception>
+  bool IElementCollection<BuiltInProperty>.AcceptItemType(Type itemType)
+  {
+    return typeof(BuiltInProperty).IsAssignableFrom(itemType);
+  }
+
+  /// <summary>
   /// Tries to add a new built-in property to the collection.
   /// The method tries to add the property to the core properties, content properties, or statistic properties.
   /// </summary>
@@ -365,5 +376,10 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
     if (StatisticProperties.TrySetProperty(index, property))
       return true;
     return false;
+  }
+
+  bool IElementCollection<DocumentProperty>.AcceptItemType(Type itemType)
+  {
+    throw new NotImplementedException();
   }
 }

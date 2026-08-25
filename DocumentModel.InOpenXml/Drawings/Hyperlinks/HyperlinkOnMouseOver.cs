@@ -15,7 +15,7 @@ public partial class HyperlinkOnMouseOver: ModelElement<DXD.HyperlinkOnMouseOver
   [OpenXmlProperty(nameof(DXD.HyperlinkOnMouseOver.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType?>(GetUpdatableElement()?.HyperlinkSound);
+    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType?>(GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value, nameof(HyperlinkSound));
   }
 
@@ -28,7 +28,7 @@ public partial class HyperlinkOnMouseOver: ModelElement<DXD.HyperlinkOnMouseOver
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
     get => _HyperlinkExtensionList ??=
-      GetProperty<HyperlinkExtensionList?>(GetUpdatableElement()?.HyperlinkExtensionList);
+      GetProperty<HyperlinkExtensionList?>(GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value, nameof(HyperlinkExtensionList));
   }
 

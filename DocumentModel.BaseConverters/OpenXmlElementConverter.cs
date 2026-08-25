@@ -79,7 +79,7 @@ public static class OpenXmlElementConverter
       return result;
     }
     var modelObject = Activator.CreateInstance(modelType)!;
-    (modelObject as ILoadable)?.TryLoadData(openXmlElement);
+    (modelObject as ILoadable)?.TryLoadData(openXmlElement, null);
     return modelObject;
   }
 

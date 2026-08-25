@@ -14,7 +14,7 @@ public partial class AlphaBiLevel : ModelElement<DXD.AlphaBiLevel>
   [OpenXmlProperty(nameof(DXD.AlphaBiLevel.Threshold))]
   public Int32? Threshold
   {
-    get => _Threshold ??= GetProperty<Int32?>(GetUpdatableElement()?.Threshold);
+    get => _Threshold ??= GetProperty<Int32?>(GetBackstageElement()?.Threshold);
     set => UpdateField(ref _Threshold, value, nameof(Threshold));
   }
 

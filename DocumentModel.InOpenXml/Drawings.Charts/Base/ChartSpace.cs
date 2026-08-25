@@ -14,7 +14,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.Date1904))]
   public bool? Date1904
   {
-    get => _Date1904 ??= GetProperty<bool?>(GetUpdatableElement()?.Date1904);
+    get => _Date1904 ??= GetProperty<bool?>(GetBackstageElement()?.Date1904);
     set => UpdateField(ref _Date1904, value, nameof(Date1904));
   }
 
@@ -26,7 +26,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.EditingLanguage))]
   public string? EditingLanguage
   {
-    get => _EditingLanguage ??= GetProperty<string?>(GetUpdatableElement()?.EditingLanguage);
+    get => _EditingLanguage ??= GetProperty<string?>(GetBackstageElement()?.EditingLanguage);
     set => UpdateField(ref _EditingLanguage, value, nameof(EditingLanguage));
   }
 
@@ -38,7 +38,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.RoundedCorners))]
   public bool? RoundedCorners
   {
-    get => _RoundedCorners ??= GetProperty<bool?>(GetUpdatableElement()?.RoundedCorners);
+    get => _RoundedCorners ??= GetProperty<bool?>(GetBackstageElement()?.RoundedCorners);
     set => UpdateField(ref _RoundedCorners, value, nameof(RoundedCorners));
   }
 
@@ -50,7 +50,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Style))]
   public Byte? Style
   {
-    get => _Style ??= GetElement<Byte, DXDC.Style>(GetUpdatableElement());
+    get => _Style ??= GetElement<Byte, DXDC.Style>(GetBackstageElement());
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -62,7 +62,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ColorMapOverride))]
   public ColorMapOverride? ColorMapOverride
   {
-    get => _ColorMapOverride ??= GetElement<ColorMapOverride, DXDC.ColorMapOverride>(GetUpdatableElement());
+    get => _ColorMapOverride ??= GetElement<ColorMapOverride, DXDC.ColorMapOverride>(GetBackstageElement());
     set => UpdateField(ref _ColorMapOverride, value, nameof(ColorMapOverride));
   }
 
@@ -74,7 +74,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PivotSource))]
   public PivotSource? PivotSource
   {
-    get => _PivotSource ??= GetElement<PivotSource, DXDC.PivotSource>(GetUpdatableElement());
+    get => _PivotSource ??= GetElement<PivotSource, DXDC.PivotSource>(GetBackstageElement());
     set => UpdateField(ref _PivotSource, value, nameof(PivotSource));
   }
 
@@ -86,7 +86,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Protection))]
   public Protection? Protection
   {
-    get => _Protection ??= GetElement<Protection, DXDC.Protection>(GetUpdatableElement());
+    get => _Protection ??= GetElement<Protection, DXDC.Protection>(GetBackstageElement());
     set => UpdateField(ref _Protection, value, nameof(Protection));
   }
 
@@ -98,7 +98,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Chart))]
   public Chart? Chart
   {
-    get => _Chart ??= GetElement<Chart, DXDC.Chart>(GetUpdatableElement());
+    get => _Chart ??= GetElement<Chart, DXDC.Chart>(GetBackstageElement());
     set => UpdateField(ref _Chart, value, nameof(Chart));
   }
 
@@ -110,7 +110,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ShapeProperties>(GetUpdatableElement());
+    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -122,7 +122,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetUpdatableElement());
+    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -134,7 +134,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ExternalData))]
   public ExternalData? ExternalData
   {
-    get => _ExternalData ??= GetElement<ExternalData, DXDC.ExternalData>(GetUpdatableElement());
+    get => _ExternalData ??= GetElement<ExternalData, DXDC.ExternalData>(GetBackstageElement());
     set => UpdateField(ref _ExternalData, value, nameof(ExternalData));
   }
 
@@ -146,7 +146,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PrintSettings))]
   public PrintSettings? PrintSettings
   {
-    get => _PrintSettings ??= GetElement<PrintSettings, DXDC.PrintSettings>(GetUpdatableElement());
+    get => _PrintSettings ??= GetElement<PrintSettings, DXDC.PrintSettings>(GetBackstageElement());
     set => UpdateField(ref _PrintSettings, value, nameof(PrintSettings));
   }
 
@@ -158,7 +158,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.UserShapesReference))]
   public RelationshipIdType? UserShapesReference
   {
-    get => _UserShapesReference ??= GetElement<RelationshipIdType, DXDC.UserShapesReference>(GetUpdatableElement());
+    get => _UserShapesReference ??= GetElement<RelationshipIdType, DXDC.UserShapesReference>(GetBackstageElement());
     set => UpdateField(ref _UserShapesReference, value, nameof(UserShapesReference));
   }
 
@@ -171,7 +171,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public ChartSpaceExtensionList? ChartSpaceExtensionList
   {
     get => _ChartSpaceExtensionList ??=
-      GetElement<ChartSpaceExtensionList, DXDC.ChartSpaceExtensionList>(GetUpdatableElement());
+      GetElement<ChartSpaceExtensionList, DXDC.ChartSpaceExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ChartSpaceExtensionList, value, nameof(ChartSpaceExtensionList));
   }
 

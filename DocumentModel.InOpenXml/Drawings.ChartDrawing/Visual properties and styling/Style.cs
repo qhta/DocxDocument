@@ -14,7 +14,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.LineReference))]
   public LineReference? LineReference
   {
-    get => _LineReference ??= GetProperty<LineReference?>(GetUpdatableElement()?.LineReference);
+    get => _LineReference ??= GetProperty<LineReference?>(GetBackstageElement()?.LineReference);
     set => UpdateField(ref _LineReference, value, nameof(LineReference));
   }
 
@@ -26,7 +26,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.FillReference))]
   public FillReference? FillReference
   {
-    get => _FillReference ??= GetProperty<FillReference?>(GetUpdatableElement()?.FillReference);
+    get => _FillReference ??= GetProperty<FillReference?>(GetBackstageElement()?.FillReference);
     set => UpdateField(ref _FillReference, value, nameof(FillReference));
   }
 
@@ -38,7 +38,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.EffectReference))]
   public EffectReference? EffectReference
   {
-    get => _EffectReference ??= GetProperty<EffectReference?>(GetUpdatableElement()?.EffectReference);
+    get => _EffectReference ??= GetProperty<EffectReference?>(GetBackstageElement()?.EffectReference);
     set => UpdateField(ref _EffectReference, value, nameof(EffectReference));
   }
 
@@ -50,7 +50,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.FontReference))]
   public FontReference? FontReference
   {
-    get => _FontReference ??= GetProperty<FontReference?>(GetUpdatableElement()?.FontReference);
+    get => _FontReference ??= GetProperty<FontReference?>(GetBackstageElement()?.FontReference);
     set => UpdateField(ref _FontReference, value, nameof(FontReference));
   }
 

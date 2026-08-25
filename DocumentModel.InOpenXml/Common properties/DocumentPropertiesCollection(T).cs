@@ -11,6 +11,17 @@ public abstract partial class DocumentPropertiesCollection<T> :
 where T : DocumentProperty
 {
   /// <summary>
+  /// Determines whether the collection accepts a specific type of document property.
+  /// </summary>
+  /// <param name="itemType"></param>
+  /// <returns></returns>
+  /// <exception cref="NotImplementedException"></exception>
+  public bool AcceptItemType(Type itemType)
+  {
+    return typeof(T).IsAssignableFrom(itemType);
+  }
+
+  /// <summary>
   /// Attempts to add a document property to the collection.
   /// </summary>
   /// <param name="item">The document property to add.</param>

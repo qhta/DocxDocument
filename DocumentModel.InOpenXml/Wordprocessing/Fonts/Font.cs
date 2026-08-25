@@ -13,21 +13,21 @@ public partial class Font : ModelElement<DXW.Font>
   /// Primary name of the font, used to link font information with uses in the rFonts element in document content.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.Name))]
-  public string? Typeface { get => _typeface ??= GetProperty<string?>(GetUpdatableElement()?.Name); set => UpdateField(ref _typeface, value, nameof(Typeface)); }
+  public string? Typeface { get => _typeface ??= GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _typeface, value, nameof(Typeface)); }
   private string? _typeface;
 
   /// <summary>
   /// Set of alternative names for the font, stored as a comma-delimited list, used to locate the font if the primary name is unavailable.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.AltName))]
-  public StringList? Aliases { get => _Aliases ??= GetProperty<StringList?>(GetUpdatableElement()?.AltName); set => UpdateField(ref _Aliases, value, nameof(Aliases)); }
+  public StringList? Aliases { get => _Aliases ??= GetProperty<StringList?>(GetBackstageElement()?.AltName); set => UpdateField(ref _Aliases, value, nameof(Aliases)); }
   private StringList? _Aliases;
 
   /// <summary>
   /// Panose-1 classification number, used for font substitution logic to locate appropriate substitute fonts.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.Panose1Number))]
-  public HexBinary? Panose { get => _panose ??= GetProperty<HexBinary?>(GetUpdatableElement()?.Panose1Number); set => UpdateField(ref _panose, value, nameof(Panose)); }
+  public HexBinary? Panose { get => _panose ??= GetProperty<HexBinary?>(GetBackstageElement()?.Panose1Number); set => UpdateField(ref _panose, value, nameof(Panose)); }
   private HexBinary? _panose;
 
   /// <summary>
@@ -36,35 +36,35 @@ public partial class Font : ModelElement<DXW.Font>
   //[OpenXmlProperty(nameof(DXW.Font.FontCharSet))]
   [OpenXmlLoadData(nameof(LoadCharset))]
   [OpenXmlUpdateData(nameof(UpdateCharset))]
-  public HexByte? Charset { get => _charset ??= GetProperty<HexByte?>(GetUpdatableElement()?.FontCharSet); set => UpdateField(ref _charset, value, nameof(Charset)); }
+  public HexByte? Charset { get => _charset ??= GetProperty<HexByte?>(GetBackstageElement()?.FontCharSet); set => UpdateField(ref _charset, value, nameof(Charset)); }
   private HexByte? _charset;
 
   /// <summary>
   /// TextFormat family classification (e.g., Roman, Swiss, Modern).
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.FontFamily))]
-  public FontFamily? FontFamily { get => _fontFamily ??= GetProperty<FontFamily?>(GetUpdatableElement()?.FontFamily); set => UpdateField(ref _fontFamily, value, nameof(FontFamily)); }
+  public FontFamily? FontFamily { get => _fontFamily ??= GetProperty<FontFamily?>(GetBackstageElement()?.FontFamily); set => UpdateField(ref _fontFamily, value, nameof(FontFamily)); }
   private FontFamily? _fontFamily;
 
   /// <summary>
   /// Pitch of the font (e.g., fixed, variable).
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.Pitch))]
-  public FontPitch? Pitch { get => _Pitch ??= GetProperty<FontPitch?>(GetUpdatableElement()?.Pitch); set => UpdateField(ref _Pitch, value, nameof(Pitch)); }
+  public FontPitch? Pitch { get => _Pitch ??= GetProperty<FontPitch?>(GetBackstageElement()?.Pitch); set => UpdateField(ref _Pitch, value, nameof(Pitch)); }
   private FontPitch? _Pitch;
 
   /// <summary>
   /// TextFormat signature information, including Unicode subset and code page bitfields.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.FontSignature))]
-  public HexBinary? FontSignature { get => _FontSignature ??= GetProperty<HexBinary?>(GetUpdatableElement()?.FontSignature); set => UpdateField(ref _FontSignature, value, nameof(FontSignature)); }
+  public HexBinary? FontSignature { get => _FontSignature ??= GetProperty<HexBinary?>(GetBackstageElement()?.FontSignature); set => UpdateField(ref _FontSignature, value, nameof(FontSignature)); }
   private HexBinary? _FontSignature;
 
   /// <summary>
   /// Indicates whether the font is not a TrueType font.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.NotTrueType))]
-  public bool? NotTrueType { get => _NotTrueType ??= GetProperty<bool?>(GetUpdatableElement()?.NotTrueType); set => UpdateField(ref _NotTrueType, value, nameof(NotTrueType)); }
+  public bool? NotTrueType { get => _NotTrueType ??= GetProperty<bool?>(GetBackstageElement()?.NotTrueType); set => UpdateField(ref _NotTrueType, value, nameof(NotTrueType)); }
   private bool? _NotTrueType;
 
   /// <summary>
@@ -72,7 +72,7 @@ public partial class Font : ModelElement<DXW.Font>
   /// used for embedding font data within the document package.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.EmbedRegularFont))]
-  public EmbedFont? EmbedRegularFont { get => _EmbedRegularFont ??= GetProperty<EmbedFont?>(GetUpdatableElement()?.EmbedRegularFont); set => UpdateField(ref _EmbedRegularFont, value, nameof(EmbedRegularFont)); }
+  public EmbedFont? EmbedRegularFont { get => _EmbedRegularFont ??= GetProperty<EmbedFont?>(GetBackstageElement()?.EmbedRegularFont); set => UpdateField(ref _EmbedRegularFont, value, nameof(EmbedRegularFont)); }
   private EmbedFont? _EmbedRegularFont;
 
   /// <summary>
@@ -80,7 +80,7 @@ public partial class Font : ModelElement<DXW.Font>
   /// used for embedding font data within the document package.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldFont))]
-  public EmbedFont? EmbedBoldFont { get => _EmbedBoldFont ??= GetProperty<EmbedFont?>(GetUpdatableElement()?.EmbedBoldFont); set => UpdateField(ref _EmbedBoldFont, value, nameof(EmbedBoldFont)); }
+  public EmbedFont? EmbedBoldFont { get => _EmbedBoldFont ??= GetProperty<EmbedFont?>(GetBackstageElement()?.EmbedBoldFont); set => UpdateField(ref _EmbedBoldFont, value, nameof(EmbedBoldFont)); }
   private EmbedFont? _EmbedBoldFont;
 
   /// <summary>
@@ -88,7 +88,7 @@ public partial class Font : ModelElement<DXW.Font>
   /// used for embedding font data within the document package.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.EmbedItalicFont))]
-  public EmbedFont? EmbedItalicFont { get => _EmbedItalicFont ??= GetProperty<EmbedFont?>(GetUpdatableElement()?.EmbedItalicFont); set => UpdateField(ref _EmbedItalicFont, value, nameof(EmbedItalicFont)); }
+  public EmbedFont? EmbedItalicFont { get => _EmbedItalicFont ??= GetProperty<EmbedFont?>(GetBackstageElement()?.EmbedItalicFont); set => UpdateField(ref _EmbedItalicFont, value, nameof(EmbedItalicFont)); }
   private EmbedFont? _EmbedItalicFont;
 
   /// <summary>
@@ -96,7 +96,7 @@ public partial class Font : ModelElement<DXW.Font>
   /// used for embedding font data within the document package.
   /// </summary>
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldItalicFont))]
-  public EmbedFont? EmbedBoldItalicFont { get => _EmbedBoldItalicFont ??= GetProperty<EmbedFont?>(GetUpdatableElement()?.EmbedBoldItalicFont); set => UpdateField(ref _EmbedBoldItalicFont, value, nameof(EmbedBoldItalicFont)); }
+  public EmbedFont? EmbedBoldItalicFont { get => _EmbedBoldItalicFont ??= GetProperty<EmbedFont?>(GetBackstageElement()?.EmbedBoldItalicFont); set => UpdateField(ref _EmbedBoldItalicFont, value, nameof(EmbedBoldItalicFont)); }
   private EmbedFont? _EmbedBoldItalicFont;
 
   /// <summary>

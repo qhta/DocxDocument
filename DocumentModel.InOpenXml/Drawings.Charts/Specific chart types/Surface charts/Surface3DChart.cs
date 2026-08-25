@@ -14,7 +14,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.Wireframe))]
   public bool? Wireframe
   {
-    get => _Wireframe ??= GetProperty<bool?>(GetUpdatableElement()?.Wireframe);
+    get => _Wireframe ??= GetProperty<bool?>(GetBackstageElement()?.Wireframe);
     set => UpdateField(ref _Wireframe, value, nameof(Wireframe));
   }
 
@@ -26,7 +26,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetUpdatableElement()?.VaryColors);
+    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 
@@ -38,7 +38,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
-    get => _SurfaceChartSeries ??= GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(GetUpdatableElement());
+    get => _SurfaceChartSeries ??= GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(GetBackstageElement());
     set => UpdateField(ref _SurfaceChartSeries, value, nameof(SurfaceChartSeries));
   }
 
@@ -50,7 +50,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
-    get => _BandFormats ??= GetElement<BandFormats, DXDC.BandFormats>(GetUpdatableElement());
+    get => _BandFormats ??= GetElement<BandFormats, DXDC.BandFormats>(GetBackstageElement());
     set => UpdateField(ref _BandFormats, value, nameof(BandFormats));
   }
 
@@ -62,7 +62,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetUpdatableElement());
+    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -75,7 +75,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public Surface3DChartExtensionList? Surface3DChartExtensionList
   {
     get => _Surface3DChartExtensionList ??=
-      GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(GetUpdatableElement());
+      GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(GetBackstageElement());
     set => UpdateField(ref _Surface3DChartExtensionList, value, nameof(Surface3DChartExtensionList));
   }
 

@@ -105,7 +105,7 @@ public abstract partial class ColorHolder<T> : ModelElement<T> where T : DX.Open
 
     if (color is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetUpdatableObject(null) as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject(null) as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (color is RgbColorModelPercentage)

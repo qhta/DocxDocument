@@ -21,8 +21,11 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     _HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>()?.IsEnabled == true;
     if (_HasDirectAccess)
     {
-      var openXmlElement = Activator.CreateInstance<OpenXmlType>();
-      SetUpdatableObject(openXmlElement, null);
+      if (!typeof(OpenXmlType).IsAbstract)
+      {
+        var openXmlElement = Activator.CreateInstance<OpenXmlType>();
+        SetBackstageObject(openXmlElement, null);
+      }
     }
   }
 
@@ -43,7 +46,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
     _HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>()?.IsEnabled == true;
-    SetUpdatableObject((OpenXmlType?)openXmlElement, null);
+    SetBackstageObject((OpenXmlType?)openXmlElement, null);
   }
 
 
@@ -54,7 +57,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   protected ModelElement(DX.OpenXmlElement openXmlElement)
   {
     _HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>()?.IsEnabled == true;
-    SetUpdatableObject((OpenXmlType)openXmlElement, null);
+    SetBackstageObject((OpenXmlType)openXmlElement, null);
   }
 
   ///// <summary>
@@ -65,7 +68,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   //{
   //  base.SetParent(parent);
   //  if (parent is IUpdatable parentUpdatable)
-  //    SetUpdatableObject(parentUpdatable.GetUpdatableObject());
+  //    SetBackstageObject(parentUpdatable.GetBackstageObject());
   //  if (parent is IWordprocessingDocumentAware parentAware)
   //    WordprocessingDocument = parentAware.WordprocessingDocument;
   //}
@@ -73,13 +76,13 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <summary>
   ///  Gets the underlying Open XML element as a DataSource.
   /// </summary>
-  public object? DataSource => GetUpdatableObject(null);
+  public object? DataSource => GetBackstageObject("DataSource");
 
   /// <summary>
   ///  Sets the underlying Open XML element as a DataSource.
   /// </summary>
   /// <param name="dataSource">The data source to set.</param>
-  public void SetDataSource(object? dataSource) => SetUpdatableObject(dataSource, null);
+  public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource, "DataSource");
 
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
@@ -97,9 +100,9 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public override OpenXmlType? GetUpdatableElement(object? context = null)
+  public override OpenXmlType? GetBackstageElement(object? context = null)
   {
-    var openXmlElement = base.GetUpdatableObject(context) as OpenXmlType;
+    var openXmlElement = base.GetBackstageObject(context) as OpenXmlType;
     if (openXmlElement == null)
     {
       var modelItemType = this.GetType();
@@ -108,9 +111,9 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
         throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
       var openXmlItemType = openXmlItemTypes.First();
       if (openXmlItemType.IsAbstract)
-        throw new InvalidOperationException($"Cannot create an instance of abstract OpenXml element type {openXmlItemType}.");
+        return null;
       openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlType;
-      base.SetUpdatableObject(openXmlElement, context);
+      base.SetBackstageObject(openXmlElement, context);
     }
     return openXmlElement;
   }
@@ -123,7 +126,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   //{
   //  base.CopyFrom(otherInstance);
 
-  //  var updatableElement = GetUpdatableElement();
+  //  var updatableElement = GetBackstageElement();
   //  if (updatableElement != null)
   //    UpdateData(updatableElement);
   //}
@@ -142,11 +145,20 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     get
     {
       if (_WordprocessingDocument != null)
+      {
         return _WordprocessingDocument;
+      }
+
       if (Collection is IWordprocessingDocumentAware collectionAware)
-        return collectionAware.WordprocessingDocument;
+      {
+        var result = collectionAware.WordprocessingDocument;
+        return result;
+      }
       if (Parent is IWordprocessingDocumentAware parentAware)
-        return parentAware.WordprocessingDocument;
+      {
+        var result = parentAware.WordprocessingDocument;
+        return result;
+      }
       return null;
     }
 
@@ -171,7 +183,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    LoadData();
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -181,7 +193,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    UpdateData(null);
+    UpdateBackstageObject("AttachAndUpdate");
   }
 
   /// <summary>
@@ -191,52 +203,53 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   public virtual void Detach()
   {
     WordprocessingDocument = null;
-    SetUpdatableObject(null, null);
+    SetBackstageObject(null, "Detach");
   }
 
   /// <summary>
   /// Override of LoadData that loads data from the attached OpenXmlElement.
   /// </summary>
-  public override bool LoadData()
+  public override bool LoadBackstageData(object? context)
   {
-    var updatableObject = GetUpdatableObject(null);
+    var updatableObject = GetBackstageObject(context);
     if (updatableObject != null)
     {
-      LoadData(updatableObject);
+      LoadData(updatableObject, context);
       return true;
     }
-    return base.LoadData();
+    return base.LoadBackstageData(context);
   }
 
   /// <summary>
   /// Tries to load data from the specified OpenXmlElement if direct access is enabled and the element is of the expected type.
   /// </summary>
   /// <param name="openXmlElement">The Open XML element to load data from.</param>
+  /// <param name="context">An optional context object for the load operation.</param>
   /// <returns>True if the data was successfully loaded or if direct access is enabled; otherwise, false.</returns>
-  public override bool TryLoadData(object openXmlElement)
+  public override bool TryLoadData(object openXmlElement, object? context)
   {
     //if (openXmlElement is not OpenXmlType typedElement)
     // throw new ApplicationException("The provided object is not of the expected OpenXmlType.");
     if (HasDirectAccess)
     {
-      SetUpdatableObject(openXmlElement, null);
+      SetBackstageObject(openXmlElement, "TryLoadData");
       return true;
     }
-    return base.LoadData(openXmlElement);
+    return base.LoadData(openXmlElement, context);
   }
 
   /// <summary>
-  /// Override of UpdateData that updates the attached OpenXmlElement with current data. 
+  /// Updates the attached OpenXmlElement with current data. 
   /// </summary>
-  public override bool UpdateData(object? context)
+  public override bool UpdateBackstageObject(object? context)
   {
-    var updatableObject = GetUpdatableObject(context);
+    var updatableObject = GetBackstageObject(context);
     if (updatableObject != null)
     {
       UpdateData(updatableObject, context);
       return true;
     }
-    return base.UpdateData(context);
+    return false;
   }
 
   /// <summary>

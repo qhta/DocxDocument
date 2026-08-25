@@ -15,7 +15,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -27,7 +27,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Author))]
   public string? Author
   {
-    get => _Author ??= GetProperty<string?>(GetUpdatableElement()?.Author);
+    get => _Author ??= GetProperty<string?>(GetBackstageElement()?.Author);
     set => UpdateField(ref _Author, value, nameof(Author));
   }
 
@@ -39,7 +39,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Initials))]
   public string? Initials
   {
-    get => _Initials ??= GetProperty<string?>(GetUpdatableElement()?.Initials);
+    get => _Initials ??= GetProperty<string?>(GetBackstageElement()?.Initials);
     set => UpdateField(ref _Initials, value, nameof(Initials));
   }
 
@@ -51,7 +51,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Date))]
   public DateTime? Date
   {
-    get => _Date ??= GetProperty<DateTime?>(GetUpdatableElement()?.Date);
+    get => _Date ??= GetProperty<DateTime?>(GetBackstageElement()?.Date);
     set => UpdateField(ref _Date, value, nameof(Date));
   }
 

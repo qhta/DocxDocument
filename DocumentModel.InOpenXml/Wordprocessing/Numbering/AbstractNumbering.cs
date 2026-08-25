@@ -35,7 +35,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [Required]
   public Int32? AbstractNumId
   {
-    get => _abstractNumId ??= GetProperty<Int32?>(GetUpdatableElement()?.AbstractNumberId);
+    get => _abstractNumId ??= GetProperty<Int32?>(GetBackstageElement()?.AbstractNumberId);
     set => UpdateField(ref _abstractNumId, value, nameof(AbstractNumId));
   }
   private Int32? _abstractNumId;
@@ -48,7 +48,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.Nsid))]
   public HexInt? NsId
   {
-    get => _NsId ??= GetProperty<HexInt?>(GetUpdatableElement()?.Nsid);
+    get => _NsId ??= GetProperty<HexInt?>(GetBackstageElement()?.Nsid);
     set => UpdateField(ref _NsId, value, nameof(NsId));
   }
   private HexInt? _NsId;
@@ -61,7 +61,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.AbstractNumDefinitionName))]
   public string? Name
   {
-    get => _name ??= GetProperty<string?>(GetUpdatableElement()?.AbstractNumDefinitionName);
+    get => _name ??= GetProperty<string?>(GetBackstageElement()?.AbstractNumDefinitionName);
     set => UpdateField(ref _name, value, nameof(Name));
   }
   private string? _name;
@@ -75,7 +75,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.MultiLevelType))]
   public MultiLevel? MultiLevelType
   {
-    get => _MultiLevelType ??= GetProperty<MultiLevel?>(GetUpdatableElement()?.MultiLevelType);
+    get => _MultiLevelType ??= GetProperty<MultiLevel?>(GetBackstageElement()?.MultiLevelType);
     set => UpdateField(ref _MultiLevelType, value, nameof(MultiLevelType));
   }
   private MultiLevel? _MultiLevelType;
@@ -87,7 +87,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.TemplateCode))]
   public HexInt? TemplateCode
   {
-    get => _TemplateCode ??= GetProperty<HexInt?>(GetUpdatableElement()?.TemplateCode);
+    get => _TemplateCode ??= GetProperty<HexInt?>(GetBackstageElement()?.TemplateCode);
     set => UpdateField(ref _TemplateCode, value, nameof(TemplateCode));
   }
   private HexInt? _TemplateCode;
@@ -99,7 +99,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.StyleLink))]
   public string? StyleLink
   {
-    get => _StyleLink ??= GetProperty<string?>(GetUpdatableElement()?.StyleLink);
+    get => _StyleLink ??= GetProperty<string?>(GetBackstageElement()?.StyleLink);
     set => UpdateField(ref _StyleLink, value, nameof(StyleLink));
   }
   private string? _StyleLink;
@@ -112,7 +112,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.NumberingStyleLink))]
   public string? NumberingStyleLink
   {
-    get => _NumberingStyleLink ??= GetProperty<string?>(GetUpdatableElement()?.NumberingStyleLink);
+    get => _NumberingStyleLink ??= GetProperty<string?>(GetBackstageElement()?.NumberingStyleLink);
     set => UpdateField(ref _NumberingStyleLink, value, nameof(NumberingStyleLink));
   }
   private string? _NumberingStyleLink;

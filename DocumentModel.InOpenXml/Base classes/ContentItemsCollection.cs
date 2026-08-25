@@ -102,7 +102,7 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
 
     modelElement.SetParent(Parent);
     if (modelItem is IUpdatableElement updatableModelItem)
-      updatableModelItem.SetUpdatableObject(openXmlChildElement, null);
+      updatableModelItem.SetBackstageObject(openXmlChildElement, null);
 
     return (ItemType)modelItem!;
   }
@@ -112,7 +112,8 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
   /// Loads model elements from the specified Open XML composite element and populates the collection.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The Open XML composite element containing child elements to load.</param>
-  protected override bool LoadDataCollection(DX.OpenXmlCompositeElement openXmlModeledCollection)
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected override bool LoadDataCollection(DX.OpenXmlCompositeElement openXmlModeledCollection, object? context)
   {
     if (IsLoaded)
       return false;
@@ -133,7 +134,7 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
       {
         //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and LoadData method.");
         modelObject = (ModelElement)Activator.CreateInstance(modelItemType)!;
-        (modelObject as ILoadable)?.TryLoadData(openXmlElement);
+        (modelObject as ILoadable)?.TryLoadData(openXmlElement, context);
       }
 
       this.Add(modelObject);
@@ -147,9 +148,10 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
   /// Updates the Open XML composite element to reflect the current state of the collection.
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
-  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement)
+  /// <param name="context">An optional context object for the update operation.</param>
+  protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
-    SetUpdatableObject(openXmlCompositeElement, null);
+    SetBackstageObject(openXmlCompositeElement, context);
 
     foreach (var modelItem in this)
     {
@@ -187,16 +189,16 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
   {
     if (modelItem is DMW.BookmarkStart)
       Debug.Assert(true);
-    var updatableElement = GetUpdatableObject(null);
-    if (updatableElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
-      throw new ApplicationException("Updatable element of content modelItem collection must be a OpenXmlCompositeElement");
+    var backstageElement = GetBackstageObject(null);
+    if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
+      throw new ApplicationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
 
-    var openXmlElement = (modelItem as IUpdatableElement).GetUpdatableObject(null) as DX.OpenXmlElement;
+    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject(null) as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
-      openXmlElement = modelItem.GetUpdatableElement();
+      openXmlElement = modelItem.GetBackstageElement();
       if (openXmlElement is null)
-        throw new ApplicationException("Updatable element of modelItem must be a OpenXmlElement");
+        throw new ApplicationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");
     }
     if (openXmlElement is not DXW.TextType)

@@ -311,7 +311,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     var property = typeof(Document).GetProperties().FirstOrDefault(p => p.PropertyType == typeof(ModelDataType));
     if (property == null) throw new InvalidOperationException($"Type {typeof(ModelDataType).Name} not found.");
     var result = (ModelDataType)property.GetValue(document)!;
-    (result as ILoadable)?.LoadData();
+    (result as ILoadable)?.LoadBackstageData("GetDataFromDocument");
     return result;
   }
 

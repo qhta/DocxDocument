@@ -44,7 +44,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   [OpenXmlProperty(nameof(DXW.Run.RsidRunProperties))]
   public HexInt? RsidProps
   {
-    get => _RsidProps ??= GetProperty<HexInt?>(GetUpdatableElement()?.RsidRunProperties);
+    get => _RsidProps ??= GetProperty<HexInt?>(GetBackstageElement()?.RsidRunProperties);
     set => UpdateField(ref _RsidProps, value, nameof(RsidProps));
   }
 
@@ -56,7 +56,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   [OpenXmlProperty(nameof(DXW.Run.RsidRunDeletion))]
   public HexInt? RsidDel
   {
-    get => _RsidDel ??= GetProperty<HexInt?>(GetUpdatableElement()?.RsidRunDeletion);
+    get => _RsidDel ??= GetProperty<HexInt?>(GetBackstageElement()?.RsidRunDeletion);
     set => UpdateField(ref _RsidDel, value, nameof(RsidDel));
   }
 
@@ -68,7 +68,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   [OpenXmlProperty(nameof(DXW.Run.RsidRunAddition))]
   public HexInt? RsidAdd
   {
-    get => _RsidAdd ??= GetProperty<HexInt?>(GetUpdatableElement()?.RsidRunAddition);
+    get => _RsidAdd ??= GetProperty<HexInt?>(GetBackstageElement()?.RsidRunAddition);
     set => UpdateField(ref _RsidAdd, value, nameof(RsidAdd));
   }
 
@@ -82,7 +82,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   [OpenXmlProperty(nameof(DXW.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetProperty<RunProperties?>(GetUpdatableElement()?.RunProperties);
+    get => _RunProperties ??= GetProperty<RunProperties?>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 
@@ -125,7 +125,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   [XmlArrayItem("DeletedText", typeof(DMW.DeletedText))]
   [XmlArrayItem("FieldCode", typeof(DMW.FieldCode))]
   [XmlArrayItem("DeletedFieldCode", typeof(DMW.DeletedFieldCode))]
-  public RunItemsCollection Items => _Items ??= new RunItemsCollection(this, GetUpdatableElement());
+  public RunItemsCollection Items => _Items ??= new RunItemsCollection(this, GetBackstageElement());
 
   private RunItemsCollection? _Items;
 
@@ -146,7 +146,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// excluding any elements that are not accepted by the AcceptSourceItem method.
   /// </summary>
   private IEnumerable<DX.OpenXmlElement> SourceElements =>
-    GetUpdatableElement()!.Elements().Where(AcceptSourceItem);
+    GetBackstageElement()!.Elements().Where(AcceptSourceItem);
 
   /// <summary>
   /// Mapping of specific OpenXml element types to their corresponding character representations.
@@ -253,7 +253,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// <param name="value">The text content to set</param>
   public void SetText(string? value)
   {
-    if (GetUpdatableElement() is null)
+    if (GetBackstageElement() is null)
       throw new ApplicationException("The run element can't set textas it has no updatable element.");
 
     value ??= string.Empty;
@@ -402,7 +402,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
     }
     else
     {
-      var updatableElement = GetUpdatableElement()!;
+      var updatableElement = GetBackstageElement()!;
       foreach (var element in textElement)
       {
         // Assuming there's a method to append elements at the end of the parent

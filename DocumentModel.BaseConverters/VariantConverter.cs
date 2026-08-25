@@ -185,16 +185,16 @@ public static class VariantConverter
       return new Variant(VariantType.Integer, decimal.Parse(vUInteger.Text));
 
     if (openXmlElement is DXVT.VTFloat vFloat)
-      return new Variant(VariantType.Single, float.Parse(vFloat.Text));
+      return new Variant(VariantType.Single, float.Parse(vFloat.Text, CultureInfo.InvariantCulture));
 
     if (openXmlElement is DXVT.VTDouble vDouble)
-      return new Variant(VariantType.Double, double.Parse(vDouble.Text));
+      return new Variant(VariantType.Double, double.Parse(vDouble.Text, CultureInfo.InvariantCulture));
 
     if (openXmlElement is DXVT.VTDecimal vDecimal)
-      return new Variant(VariantType.Decimal, decimal.Parse(vDecimal.Text));
+      return new Variant(VariantType.Decimal, decimal.Parse(vDecimal.Text, CultureInfo.InvariantCulture));
 
     if (openXmlElement is DXVT.VTCurrency vCurrency)
-      return new Variant(VariantType.Currency, decimal.Parse(vCurrency.Text));
+      return new Variant(VariantType.Currency, decimal.Parse(vCurrency.Text, CultureInfo.InvariantCulture));
 
     if (openXmlElement is DXVT.VTDate vDate)
       return new Variant(VariantType.Date, DateOnly.FromDateTime(DateTime.Parse(vDate.Text)));
@@ -380,7 +380,20 @@ public static class VariantConverter
           return vtArray;
         }
         throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT array");
+      case VariantType.Object:
+        if (variant.Value is Variant varObject)
+        {
+          var vtVariant = new VTVariant();
+          vtVariant.AppendChild(CreateOpenXmlElement(varObject));
+          return vtVariant;
+        }
+        if (variant.Value == null)
+          return new DXVT.VTNull();
+
+        if (OpenXmlModelConverter.ConvertToOpenXmlDelegates.TryGetValue(variant.Value!.GetType(), out var convertToOpenXmlDelegate))
+            return (DX.OpenXmlElement)convertToOpenXmlDelegate(variant.Value, typeof(DocumentFormat.OpenXml.VariantTypes.Variant))!;
+        throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT object");
     }
-    throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT array");
+    throw new InvalidOperationException($"Can't convert value of type {variant.GetType()} to VT type");
   }
 }

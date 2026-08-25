@@ -15,7 +15,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.Dpi))]
   public UInt32? Dpi
   {
-    get => _Dpi ??= GetProperty<UInt32?>(GetUpdatableElement()?.Dpi);
+    get => _Dpi ??= GetProperty<UInt32?>(GetBackstageElement()?.Dpi);
     set => UpdateField(ref _Dpi, value, nameof(Dpi));
   }
 
@@ -27,7 +27,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => _RotateWithShape ??= GetProperty<bool?>(GetUpdatableElement()?.RotateWithShape);
+    get => _RotateWithShape ??= GetProperty<bool?>(GetBackstageElement()?.RotateWithShape);
     set => UpdateField(ref _RotateWithShape, value, nameof(RotateWithShape));
   }
 
@@ -39,7 +39,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.Blip))]
   public Blip? Blip
   {
-    get => _Blip ??= GetProperty<Blip?>(GetUpdatableElement()?.Blip);
+    get => _Blip ??= GetProperty<Blip?>(GetBackstageElement()?.Blip);
     set => UpdateField(ref _Blip, value, nameof(Blip));
   }
 
@@ -51,7 +51,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.SourceRectangle))]
   public RelativeRectangleType? SourceRectangle
   {
-    get => _SourceRectangle ??= GetProperty<RelativeRectangleType?>(GetUpdatableElement()?.SourceRectangle);
+    get => _SourceRectangle ??= GetProperty<RelativeRectangleType?>(GetBackstageElement()?.SourceRectangle);
     set => UpdateField(ref _SourceRectangle, value, nameof(SourceRectangle));
   }
 

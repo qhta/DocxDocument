@@ -14,7 +14,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.PieChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetUpdatableElement()?.VaryColors);
+    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 
@@ -26,7 +26,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetUpdatableElement());
+    get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetBackstageElement());
     set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
   }
 
@@ -38,7 +38,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetUpdatableElement());
+    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -50,7 +50,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
   public UInt16? FirstSliceAngle
   {
-    get => _FirstSliceAngle ??= GetElement<UInt16, DXDC.FirstSliceAngle>(GetUpdatableElement());
+    get => _FirstSliceAngle ??= GetElement<UInt16, DXDC.FirstSliceAngle>(GetBackstageElement());
     set => UpdateField(ref _FirstSliceAngle, value, nameof(FirstSliceAngle));
   }
 
@@ -63,7 +63,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public PieChartExtensionList? PieChartExtensionList
   {
     get => _PieChartExtensionList ??=
-      GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(GetUpdatableElement());
+      GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(GetBackstageElement());
     set => UpdateField(ref _PieChartExtensionList, value, nameof(PieChartExtensionList));
   }
 

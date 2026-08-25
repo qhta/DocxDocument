@@ -4453,25 +4453,25 @@
             which can be used for synchronization or updating operations in the context of Open XML document manipulation.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXml.IUpdatableElement.GetUpdatableObject(System.Object)">
+        <member name="M:DocumentModel.OpenXml.IUpdatableElement.GetBackstageObject(System.Object)">
             <summary>
-            Gets an object that can be used for updating the state of the implementing object.
+            Gets a backstage object that can be used for updating the state of the implementing object.
             The returned object may be null if there is no relevant object to provide.
             </summary>
-            <param name="context">The context in which to retrieve the updatable object.</param>
+            <param name="context">The context in which to retrieve the backstage object.</param>
         </member>
-        <member name="M:DocumentModel.OpenXml.IUpdatableElement.SetUpdatableObject(System.Object,System.Object)">
+        <member name="M:DocumentModel.OpenXml.IUpdatableElement.SetBackstageObject(System.Object,System.Object)">
             <summary>
-            Sets an object that can be used for updating the state of the implementing object.
+            Sets a backstage object that can be used for updating the state of the implementing object.
             </summary>
-            <param name="element">The object to set as the updatable object. Can be null to clear the current updatable object.</param>
-            <param name="context">The context in which to set the updatable object.</param>
+            <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
+            <param name="context">The context in which to set the backstage object.</param>
         </member>
         <member name="M:DocumentModel.OpenXml.IUpdatableElement.UpdateData(System.Object,System.Object)">
             <summary>
-            Updates the specified object with new data or changes.
+            Updates the specified backstage object with new data or changes.
             </summary>
-            <param name="updatableObject">The object to update. Cannot be null.</param>
+            <param name="updatableObject">The backstage object to update. Cannot be null.</param>
             <param name="context">The context in which to perform the update.</param>
             <returns>True if the update was successful; otherwise, false.</returns>
         </member>
@@ -7982,25 +7982,28 @@
             </summary>
             <param name="isLoading">true to indicate that the component is loading; otherwise, false.</param>
         </member>
-        <member name="M:DocumentModel.ILoadable.LoadData">
+        <member name="M:DocumentModel.ILoadable.LoadBackstageData(System.Object)">
             <summary>
-            Loads data into the current object, updating its state accordingly.
+            Loads backstage data into the current object, updating its state accordingly.
             </summary>
+            <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
             <returns>True if the data was successfully loaded; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.ILoadable.LoadData(System.Object)">
+        <member name="M:DocumentModel.ILoadable.LoadData(System.Object,System.Object)">
             <summary>
             Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
             </summary>
             <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+            <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
             <returns>True if the data was successfully loaded; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.ILoadable.TryLoadData(System.Object)">
+        <member name="M:DocumentModel.ILoadable.TryLoadData(System.Object,System.Object)">
             <summary>
             Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
             If the data cannot be loaded in current context, the method returns false and can load data later.
             </summary>
             <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
+            <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
             <returns>True if the data was successfully loaded; otherwise, false.</returns>
         </member>
         <member name="T:DocumentModel.IModifiable">

@@ -8,23 +8,23 @@
 public interface IUpdatableElement
 {
   /// <summary>
-  /// Gets an object that can be used for updating the state of the implementing object.
+  /// Gets a backstage object that can be used for updating the state of the implementing object.
   /// The returned object may be null if there is no relevant object to provide.
   /// </summary>
-  /// <param name="context">The context in which to retrieve the updatable object.</param>
-  public object? GetUpdatableObject(object? context);
+  /// <param name="context">The context in which to retrieve the backstage object.</param>
+  public object? GetBackstageObject(object? context);
 
   /// <summary>
-  /// Sets an object that can be used for updating the state of the implementing object.
+  /// Sets a backstage object that can be used for updating the state of the implementing object.
   /// </summary>
-  /// <param name="element">The object to set as the updatable object. Can be null to clear the current updatable object.</param>
-  /// <param name="context">The context in which to set the updatable object.</param>
-  public void SetUpdatableObject(object? element, object? context);
+  /// <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
+  /// <param name="context">The context in which to set the backstage object.</param>
+  public void SetBackstageObject(object? element, object? context);
 
   /// <summary>
-  /// Updates the specified object with new data or changes.
+  /// Updates the specified backstage object with new data or changes.
   /// </summary>
-  /// <param name="updatableObject">The object to update. Cannot be null.</param>
+  /// <param name="updatableObject">The backstage object to update. Cannot be null.</param>
   /// <param name="context">The context in which to perform the update.</param>
   /// <returns>True if the update was successful; otherwise, false.</returns>
   public bool UpdateData(object updatableObject, object? context);
@@ -42,7 +42,7 @@ public static class UpdatableExtensions
   /// <param name="context">The context in which to perform the update.</param>
   public static void UpdateData(this IUpdatableElement updatable, object? context)
   {
-    var updatableObject = updatable.GetUpdatableObject(context);
+    var updatableObject = updatable.GetBackstageObject(context);
     if (updatableObject != null)
       updatable.UpdateData(updatableObject, context);
   }

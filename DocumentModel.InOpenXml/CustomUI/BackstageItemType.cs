@@ -16,7 +16,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<String?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<String?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -27,7 +27,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.Label))]
   public String? Label
   {
-    get => _Label ??= GetProperty<String?>(GetUpdatableElement()?.Label);
+    get => _Label ??= GetProperty<String?>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -38,7 +38,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetProperty<String?>(GetUpdatableElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<String?>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;

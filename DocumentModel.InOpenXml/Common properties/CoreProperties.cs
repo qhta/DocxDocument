@@ -9,7 +9,7 @@ namespace DocumentModel;
 [XmlRoot("CoreProperties", Namespace = "DocumentModel")]
 public partial class CoreProperties : BaseBuiltInProperties
 {
-  private PackageProperties? _PackageProperties;
+  private DXPP.IPackageProperties? _PackageProperties;
 
   /// <summary>
   /// Default constructor.
@@ -34,7 +34,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   /// <returns>An object representing the updatable Open XML package properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetUpdatableObject(object? context)
+  public override object? GetBackstageObject(object? context)
   {
     if (WordprocessingDocument != null)
       return WordprocessingDocument.GetPackageProperties();
@@ -46,14 +46,14 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   /// <param name = "element">The OpenXml element to assign.</param>
   /// <param name = "context">The context for the operation.</param>
-  public new void SetUpdatableObject(object? element, object? context)
+  public new void SetBackstageObject(object? element, object? context)
   {
     if (element == null)
       _PackageProperties = null;
-    else if (element is PackageProperties packageProperties)
+    else if (element is DXPP.IPackageProperties packageProperties)
       _PackageProperties = packageProperties;
     else
-      throw new ArgumentException($"Expected an element of type {typeof(PackageProperties).FullName}, but received {element.GetType().FullName}.");
+      throw new ArgumentException($"Expected an element of type {typeof(DXPP.IPackageProperties).FullName}, but received {element.GetType().FullName}.");
   }
 
   /// <summary>
@@ -63,27 +63,34 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public sealed override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    var packageProperties = wordprocessingDocument.GetCoreProperties(false);
+    var packageProperties = wordprocessingDocument.GetCoreProperties(true);
     if (packageProperties != null)
     {
-      SetUpdatableObject(packageProperties, null);
-      LoadData(packageProperties);
+      SetBackstageObject(packageProperties, "AttachAndLoad");
+      LoadBackstageData("AttachAndLoad");
     }
   }
 
   /// <summary>
   /// Override of UpdateData that updates the attached OpenXmlElement with current data. 
   /// </summary>
-  public override bool UpdateData(object? context)
+  public override bool UpdateBackstageObject(object? context)
   {
-    var updatableObject = GetUpdatableObject(context);
-    if (updatableObject != null)
+    var backstageObject = GetBackstageObject(context);
+    if (backstageObject != null)
     {
-      UpdateData(updatableObject, context);
+      UpdateData(backstageObject, context);
       return true;
     }
     return false;
   }
+
+  /// <summary>
+  /// Loads data from the attached OpenXmlElement into the current instance.
+  /// </summary>
+  /// <param name="context">An optional context object for the load operation.</param>
+  /// <returns>A boolean indicating whether the data was successfully loaded.</returns>
+  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(context)!, context);
 
   /// <summary>
   /// Populates the properties of the current instance with values from the specified Open XML element.
@@ -92,11 +99,12 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// Only writable properties are set. Type conversion is performed if the property types do not match
   /// exactly.</remarks>
   /// <param name = "openXmlObject">The Open XML element containing property values to load. Must be an instance of the expected Open XML type.</param>
-  public override bool LoadData(object openXmlObject)
+  /// <param name="context">An optional context object for the load operation.</param>
+  public override bool LoadData(object openXmlObject, object? context)
   {
     SetIsLoading(true);
     var currentType = GetType();
-    var openXmlType = typeof(PackageProperties);
+    var openXmlType = typeof(DXPP.IPackageProperties);
     foreach (var openXmlProperty in openXmlType.GetOpenXmlProperties())
     {
       var modelProperty = currentType.GetProperty(openXmlProperty.Name);
@@ -121,10 +129,10 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// <param name = "openXmlObject">The Open XML element to update. Must be an instance of the expected Open XML type that supports writable
   ///   properties corresponding to this model.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context = null)
+  public override bool UpdateData(object openXmlObject, object? context)
   {
     var modelType = GetType();
-    var openXmlType = typeof(PackageProperties);
+    var openXmlType = typeof(DXPP.IPackageProperties);
     foreach (var modelProperty in modelType.GetModelProperties())
     {
       var openXmlProperty = openXmlType.GetProperty(modelProperty.Name);
@@ -149,13 +157,13 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// property defined on this instance.</param>
   public override void UpdatePropertyData(string propertyName)
   {
-    var openXmlElement = GetUpdatableElement(propertyName);
+    var openXmlElement = GetBackstageObject("UpdatePropertyData");
     if (openXmlElement == null)
       return;
     var modelProperty = this.GetType().GetProperty(propertyName);
     if (modelProperty == null)
       return;
-    var openXmlType = typeof(PackageProperties);
+    var openXmlType = typeof(DXPP.IPackageProperties);
     var openXmlProperty = openXmlType.GetProperty(modelProperty.Name);
     if (openXmlProperty == null)
       return;
@@ -182,9 +190,9 @@ public partial class CoreProperties : BaseBuiltInProperties
       modelProperty.SetValue(this, value);
     }
 
-    var updatableElement = GetUpdatableElement("CoreProperties");
-    if (updatableElement != null)
-      UpdateData(updatableElement);
+    var backstageObject = GetBackstageObject(null);
+    if (backstageObject != null)
+      UpdateData(backstageObject, "Copy");
   }
 
   /// <summary>

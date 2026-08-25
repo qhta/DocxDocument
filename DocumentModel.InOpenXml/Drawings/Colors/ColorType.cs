@@ -137,7 +137,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
 
     if (color is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetUpdatableObject(null) as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject(null) as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (color is RgbColorModelPercentage)
@@ -204,7 +204,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       (InternalColor as ModelElement)!.SetParent(parent);
       if (InternalColor is IColor iColor2)
         iColor2.RGBAComponents = rgba;
-      var updatableElement = GetUpdatableElement();
+      var updatableElement = GetBackstageElement();
       if (updatableElement is DX.OpenXmlElement openXmlElement)
         UpdateColorInOpenXml(openXmlElement);
     }
@@ -222,48 +222,48 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new RgbColorModelPercentage();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(rgbPercentage, null);
-        color.LoadData(rgbPercentage);
+        ((IUpdatableElement)color).SetBackstageObject(rgbPercentage, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
       if (element is DXD.RgbColorModelHex rgbHex)
       {
         var color = new RgbColorModelHex();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(rgbHex, null);
-        color.LoadData(rgbHex);
+        ((IUpdatableElement)color).SetBackstageObject(rgbHex, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
       if (element is DXD.HslColor hslColor)
       {
         var color = new HslColor();
             color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(hslColor, null);
-        color.LoadData(hslColor);
+        ((IUpdatableElement)color).SetBackstageObject(hslColor, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
       if (element is DXD.SystemColor systemColor)
       {
         var color = new SystemColor();
           color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(systemColor, null);
-        color.LoadData(systemColor);
+        ((IUpdatableElement)color).SetBackstageObject(systemColor, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
       if (element is DXD.PresetColor presetColor)
       {
         var color = new PresetColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(presetColor, null);
-        color.LoadData(presetColor);
+        ((IUpdatableElement)color).SetBackstageObject(presetColor, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
       if (element is DXD.SchemeColor schemeColor)
       {
         var color = new SchemeColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetUpdatableObject(schemeColor, null);
-        color.LoadData(schemeColor);
+        ((IUpdatableElement)color).SetBackstageObject(schemeColor, null);
+        color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
     }
@@ -294,7 +294,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
 
     if (InternalColor is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetUpdatableObject(null) as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject(null) as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (InternalColor is RgbColorModelPercentage)
@@ -312,7 +312,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
         else
           throw new ApplicationException("Unsupported color model.");
         openXmlElement.Append(updatableElement!);
-        updatableColor.SetUpdatableObject(updatableElement, null);
+        updatableColor.SetBackstageObject(updatableElement, null);
         updatableColor.UpdateData(null);
       }
       else

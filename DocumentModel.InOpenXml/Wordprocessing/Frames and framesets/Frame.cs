@@ -15,7 +15,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameSize))]
   public UInt32? FrameSize
   {
-    get => _FrameSize ??= GetProperty<UInt32?>(GetUpdatableElement()?.FrameSize);
+    get => _FrameSize ??= GetProperty<UInt32?>(GetBackstageElement()?.FrameSize);
     set => UpdateField(ref _FrameSize, value, nameof(FrameSize));
   }
 
@@ -27,7 +27,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
-    get => _FrameName ??= GetProperty<string?>(GetUpdatableElement()?.FrameName);
+    get => _FrameName ??= GetProperty<string?>(GetBackstageElement()?.FrameName);
     set => UpdateField(ref _FrameName, value, nameof(FrameName));
   }
 
@@ -39,7 +39,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.SourceFileReference))]
   public SourceReference? SourceFileReference
   {
-    get => _SourceFileReference ??= GetProperty<SourceReference?>(GetUpdatableElement()?.SourceFileReference);
+    get => _SourceFileReference ??= GetProperty<SourceReference?>(GetBackstageElement()?.SourceFileReference);
     set => UpdateField(ref _SourceFileReference, value, nameof(SourceFileReference));
   }
 
@@ -51,7 +51,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginWidth))]
   public UInt32? MarginWidth
   {
-    get => _MarginWidth ??= GetProperty<UInt32?>(GetUpdatableElement()?.MarginWidth);
+    get => _MarginWidth ??= GetProperty<UInt32?>(GetBackstageElement()?.MarginWidth);
     set => UpdateField(ref _MarginWidth, value, nameof(MarginWidth));
   }
 
@@ -63,7 +63,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginHeight))]
   public UInt32? MarginHeight
   {
-    get => _MarginHeight ??= GetProperty<UInt32?>(GetUpdatableElement()?.MarginHeight);
+    get => _MarginHeight ??= GetProperty<UInt32?>(GetBackstageElement()?.MarginHeight);
     set => UpdateField(ref _MarginHeight, value, nameof(MarginHeight));
   }
 
@@ -75,7 +75,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.ScrollbarVisibility))]
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
-    get => _ScrollbarVisibility ??= GetProperty<FrameScrollbarVisibility?>(GetUpdatableElement()?.ScrollbarVisibility);
+    get => _ScrollbarVisibility ??= GetProperty<FrameScrollbarVisibility?>(GetBackstageElement()?.ScrollbarVisibility);
     set => UpdateField(ref _ScrollbarVisibility, value, nameof(ScrollbarVisibility));
   }
 
@@ -87,7 +87,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.NoResizeAllowed))]
   public bool? NoResizeAllowed
   {
-    get => _NoResizeAllowed ??= GetProperty<bool?>(GetUpdatableElement()?.NoResizeAllowed);
+    get => _NoResizeAllowed ??= GetProperty<bool?>(GetBackstageElement()?.NoResizeAllowed);
     set => UpdateField(ref _NoResizeAllowed, value, nameof(NoResizeAllowed));
   }
 
@@ -99,7 +99,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.LinkedToFile))]
   public bool? LinkedToFile
   {
-    get => _LinkedToFile ??= GetProperty<bool?>(GetUpdatableElement()?.LinkedToFile);
+    get => _LinkedToFile ??= GetProperty<bool?>(GetBackstageElement()?.LinkedToFile);
     set => UpdateField(ref _LinkedToFile, value, nameof(LinkedToFile));
   }
 

@@ -16,7 +16,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [Obsolete]
   public string? Left
   {
-    get => _Left ??= GetProperty<string?>(GetUpdatableElement()?.Left);
+    get => _Left ??= GetProperty<string?>(GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value, nameof(Left));
   }
 
@@ -28,7 +28,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.Start))]
   public string? Start
   {
-    get => _Start ??= GetProperty<string?>(GetUpdatableElement()?.Start);
+    get => _Start ??= GetProperty<string?>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
 
@@ -41,7 +41,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [Obsolete]
   public Int32? LeftChars
   {
-    get => _LeftChars ??= GetProperty<Int32?>(GetUpdatableElement()?.LeftChars);
+    get => _LeftChars ??= GetProperty<Int32?>(GetBackstageElement()?.LeftChars);
     set => UpdateField(ref _LeftChars, value, nameof(LeftChars));
   }
 
@@ -53,7 +53,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.StartCharacters))]
   public Int32? StartCharacters
   {
-    get => _StartCharacters ??= GetProperty<Int32?>(GetUpdatableElement()?.StartCharacters);
+    get => _StartCharacters ??= GetProperty<Int32?>(GetBackstageElement()?.StartCharacters);
     set => UpdateField(ref _StartCharacters, value, nameof(StartCharacters));
   }
 
@@ -66,7 +66,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [Obsolete]
   public string? Right
   {
-    get => _Right ??= GetProperty<string?>(GetUpdatableElement()?.Right);
+    get => _Right ??= GetProperty<string?>(GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value, nameof(Right));
   }
 
@@ -78,7 +78,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.End))]
   public string? End
   {
-    get => _End ??= GetProperty<string?>(GetUpdatableElement()?.End);
+    get => _End ??= GetProperty<string?>(GetBackstageElement()?.End);
     set => UpdateField(ref _End, value, nameof(End));
   }
 
@@ -91,7 +91,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [Obsolete]
   public Int32? RightChars
   {
-    get => _RightChars ??= GetProperty<Int32?>(GetUpdatableElement()?.RightChars);
+    get => _RightChars ??= GetProperty<Int32?>(GetBackstageElement()?.RightChars);
     set => UpdateField(ref _RightChars, value, nameof(RightChars));
   }
 
@@ -103,7 +103,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.EndCharacters))]
   public Int32? EndCharacters
   {
-    get => _EndCharacters ??= GetProperty<Int32?>(GetUpdatableElement()?.EndCharacters);
+    get => _EndCharacters ??= GetProperty<Int32?>(GetBackstageElement()?.EndCharacters);
     set => UpdateField(ref _EndCharacters, value, nameof(EndCharacters));
   }
 
@@ -115,7 +115,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.Hanging))]
   public string? Hanging
   {
-    get => _Hanging ??= GetProperty<string?>(GetUpdatableElement()?.Hanging);
+    get => _Hanging ??= GetProperty<string?>(GetBackstageElement()?.Hanging);
     set => UpdateField(ref _Hanging, value, nameof(Hanging));
   }
 
@@ -127,7 +127,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.HangingChars))]
   public Int32? HangingChars
   {
-    get => _HangingChars ??= GetProperty<Int32?>(GetUpdatableElement()?.HangingChars);
+    get => _HangingChars ??= GetProperty<Int32?>(GetBackstageElement()?.HangingChars);
     set => UpdateField(ref _HangingChars, value, nameof(HangingChars));
   }
 
@@ -139,7 +139,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.FirstLine))]
   public string? FirstLine
   {
-    get => _FirstLine ??= GetProperty<string?>(GetUpdatableElement()?.FirstLine);
+    get => _FirstLine ??= GetProperty<string?>(GetBackstageElement()?.FirstLine);
     set => UpdateField(ref _FirstLine, value, nameof(FirstLine));
   }
 
@@ -151,7 +151,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   [OpenXmlProperty(nameof(DXW.Indentation.FirstLineChars))]
   public Int32? FirstLineChars
   {
-    get => _FirstLineChars ??= GetProperty<Int32?>(GetUpdatableElement()?.FirstLineChars);
+    get => _FirstLineChars ??= GetProperty<Int32?>(GetBackstageElement()?.FirstLineChars);
     set => UpdateField(ref _FirstLineChars, value, nameof(FirstLineChars));
   }
 

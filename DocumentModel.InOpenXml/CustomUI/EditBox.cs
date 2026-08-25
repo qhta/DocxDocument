@@ -16,7 +16,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetProperty<Boolean?>(GetUpdatableElement()?.Enabled);
+    get => _Enabled ??= GetProperty<Boolean?>(GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value, nameof(Enabled));
   }
   private Boolean? _Enabled;
@@ -27,7 +27,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetProperty<String?>(GetUpdatableElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<String?>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -38,7 +38,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Image))]
   public String? Image
   {
-    get => _Image ??= GetProperty<String?>(GetUpdatableElement()?.Image);
+    get => _Image ??= GetProperty<String?>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -49,7 +49,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetProperty<String?>(GetUpdatableElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<String?>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -60,7 +60,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetProperty<String?>(GetUpdatableElement()?.GetImage);
+    get => _GetImage ??= GetProperty<String?>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;
@@ -71,7 +71,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.MaxLength))]
   public int? MaxLength
   {
-    get => _MaxLength ??= GetProperty<int?>(GetUpdatableElement()?.MaxLength);
+    get => _MaxLength ??= GetProperty<int?>(GetBackstageElement()?.MaxLength);
     set => UpdateField(ref _MaxLength, value, nameof(MaxLength));
   }
   private int? _MaxLength;
@@ -82,7 +82,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetText))]
   public String? GetText
   {
-    get => _GetText ??= GetProperty<String?>(GetUpdatableElement()?.GetText);
+    get => _GetText ??= GetProperty<String?>(GetBackstageElement()?.GetText);
     set => UpdateField(ref _GetText, value, nameof(GetText));
   }
   private String? _GetText;
@@ -93,7 +93,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.OnChange))]
   public String? OnChange
   {
-    get => _OnChange ??= GetProperty<String?>(GetUpdatableElement()?.OnChange);
+    get => _OnChange ??= GetProperty<String?>(GetBackstageElement()?.OnChange);
     set => UpdateField(ref _OnChange, value, nameof(OnChange));
   }
   private String? _OnChange;
@@ -104,7 +104,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.SizeString))]
   public String? SizeString
   {
-    get => _SizeString ??= GetProperty<String?>(GetUpdatableElement()?.SizeString);
+    get => _SizeString ??= GetProperty<String?>(GetBackstageElement()?.SizeString);
     set => UpdateField(ref _SizeString, value, nameof(SizeString));
   }
   private String? _SizeString;
@@ -115,7 +115,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<String?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<String?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -126,7 +126,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<String?>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -137,7 +137,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetProperty<String?>(GetUpdatableElement()?.Tag);
+    get => _Tag ??= GetProperty<String?>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -148,7 +148,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetProperty<String?>(GetUpdatableElement()?.IdMso);
+    get => _IdMso ??= GetProperty<String?>(GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value, nameof(IdMso));
   }
   private String? _IdMso;
@@ -159,7 +159,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetProperty<String?>(GetUpdatableElement()?.Screentip);
+    get => _Screentip ??= GetProperty<String?>(GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value, nameof(Screentip));
   }
   private String? _Screentip;
@@ -170,7 +170,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= GetProperty<String?>(GetUpdatableElement()?.GetScreentip);
+    get => _GetScreentip ??= GetProperty<String?>(GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value, nameof(GetScreentip));
   }
   private String? _GetScreentip;
@@ -181,7 +181,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetProperty<String?>(GetUpdatableElement()?.Supertip);
+    get => _Supertip ??= GetProperty<String?>(GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value, nameof(Supertip));
   }
   private String? _Supertip;
@@ -192,7 +192,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= GetProperty<String?>(GetUpdatableElement()?.GetSupertip);
+    get => _GetSupertip ??= GetProperty<String?>(GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value, nameof(GetSupertip));
   }
   private String? _GetSupertip;
@@ -203,7 +203,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Label))]
   public String? Label
   {
-    get => _Label ??= GetProperty<String?>(GetUpdatableElement()?.Label);
+    get => _Label ??= GetProperty<String?>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -214,7 +214,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetProperty<String?>(GetUpdatableElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<String?>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;
@@ -225,7 +225,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetProperty<String?>(GetUpdatableElement()?.InsertAfterMso);
+    get => _InsertAfterMso ??= GetProperty<String?>(GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
   }
   private String? _InsertAfterMso;
@@ -236,7 +236,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetProperty<String?>(GetUpdatableElement()?.InsertBeforeMso);
+    get => _InsertBeforeMso ??= GetProperty<String?>(GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
   }
   private String? _InsertBeforeMso;
@@ -247,7 +247,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.InsertAfterQulifiedId);
+    get => _InsertAfterQualifiedId ??= GetProperty<String?>(GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
   }
   private String? _InsertAfterQualifiedId;
@@ -258,7 +258,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.InsertBeforeQulifiedId);
+    get => _InsertBeforeQualifiedId ??= GetProperty<String?>(GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
   }
   private String? _InsertBeforeQualifiedId;
@@ -269,7 +269,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetProperty<Boolean?>(GetUpdatableElement()?.Visible);
+    get => _Visible ??= GetProperty<Boolean?>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
   private Boolean? _Visible;
@@ -280,7 +280,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetProperty<String?>(GetUpdatableElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<String?>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -291,7 +291,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetProperty<String?>(GetUpdatableElement()?.Keytip);
+    get => _Keytip ??= GetProperty<String?>(GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value, nameof(Keytip));
   }
   private String? _Keytip;
@@ -302,7 +302,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetProperty<String?>(GetUpdatableElement()?.GetKeytip);
+    get => _GetKeytip ??= GetProperty<String?>(GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
   }
   private String? _GetKeytip;
@@ -313,7 +313,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => _ShowLabel ??= GetProperty<Boolean?>(GetUpdatableElement()?.ShowLabel);
+    get => _ShowLabel ??= GetProperty<Boolean?>(GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value, nameof(ShowLabel));
   }
   private Boolean? _ShowLabel;
@@ -324,7 +324,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => _GetShowLabel ??= GetProperty<String?>(GetUpdatableElement()?.GetShowLabel);
+    get => _GetShowLabel ??= GetProperty<String?>(GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value, nameof(GetShowLabel));
   }
   private String? _GetShowLabel;
@@ -335,7 +335,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowImage))]
   public Boolean? ShowImage
   {
-    get => _ShowImage ??= GetProperty<Boolean?>(GetUpdatableElement()?.ShowImage);
+    get => _ShowImage ??= GetProperty<Boolean?>(GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value, nameof(ShowImage));
   }
   private Boolean? _ShowImage;
@@ -346,7 +346,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowImage))]
   public String? GetShowImage
   {
-    get => _GetShowImage ??= GetProperty<String?>(GetUpdatableElement()?.GetShowImage);
+    get => _GetShowImage ??= GetProperty<String?>(GetBackstageElement()?.GetShowImage);
     set => UpdateField(ref _GetShowImage, value, nameof(GetShowImage));
   }
   private String? _GetShowImage;

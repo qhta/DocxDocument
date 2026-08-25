@@ -17,7 +17,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.BlurRadius))]
   public Int64? BlurRadius
   {
-    get => _BlurRadius ??= GetProperty<Int64?>(GetUpdatableElement()?.BlurRadius);
+    get => _BlurRadius ??= GetProperty<Int64?>(GetBackstageElement()?.BlurRadius);
     set => UpdateField(ref _BlurRadius, value, nameof(BlurRadius));
   }
 
@@ -29,7 +29,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartingOpacity))]
   public Int32? StartingOpacity
   {
-    get => _StartingOpacity ??= GetProperty<Int32?>(GetUpdatableElement()?.StartingOpacity);
+    get => _StartingOpacity ??= GetProperty<Int32?>(GetBackstageElement()?.StartingOpacity);
     set => UpdateField(ref _StartingOpacity, value, nameof(StartingOpacity));
   }
 
@@ -41,7 +41,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartPosition))]
   public Int32? StartPosition
   {
-    get => _StartPosition ??= GetProperty<Int32?>(GetUpdatableElement()?.StartPosition);
+    get => _StartPosition ??= GetProperty<Int32?>(GetBackstageElement()?.StartPosition);
     set => UpdateField(ref _StartPosition, value, nameof(StartPosition));
   }
 
@@ -53,7 +53,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndingOpacity))]
   public Int32? EndingOpacity
   {
-    get => _EndingOpacity ??= GetProperty<Int32?>(GetUpdatableElement()?.EndingOpacity);
+    get => _EndingOpacity ??= GetProperty<Int32?>(GetBackstageElement()?.EndingOpacity);
     set => UpdateField(ref _EndingOpacity, value, nameof(EndingOpacity));
   }
 
@@ -65,7 +65,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndPosition))]
   public Int32? EndPosition
   {
-    get => _EndPosition ??= GetProperty<Int32?>(GetUpdatableElement()?.EndPosition);
+    get => _EndPosition ??= GetProperty<Int32?>(GetBackstageElement()?.EndPosition);
     set => UpdateField(ref _EndPosition, value, nameof(EndPosition));
   }
 
@@ -77,7 +77,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.DistanceFromText))]
   public Int64? DistanceFromText
   {
-    get => _DistanceFromText ??= GetProperty<Int64?>(GetUpdatableElement()?.DistanceFromText);
+    get => _DistanceFromText ??= GetProperty<Int64?>(GetBackstageElement()?.DistanceFromText);
     set => UpdateField(ref _DistanceFromText, value, nameof(DistanceFromText));
   }
 
@@ -89,7 +89,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.DirectionAngle))]
   public Int32? DirectionAngle
   {
-    get => _DirectionAngle ??= GetProperty<Int32?>(GetUpdatableElement()?.DirectionAngle);
+    get => _DirectionAngle ??= GetProperty<Int32?>(GetBackstageElement()?.DirectionAngle);
     set => UpdateField(ref _DirectionAngle, value, nameof(DirectionAngle));
   }
 
@@ -101,7 +101,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.FadeDirection))]
   public Int32? FadeDirection
   {
-    get => _FadeDirection ??= GetProperty<Int32?>(GetUpdatableElement()?.FadeDirection);
+    get => _FadeDirection ??= GetProperty<Int32?>(GetBackstageElement()?.FadeDirection);
     set => UpdateField(ref _FadeDirection, value, nameof(FadeDirection));
   }
 
@@ -113,7 +113,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalScalingFactor))]
   public Int32? HorizontalScalingFactor
   {
-    get => _HorizontalScalingFactor ??= GetProperty<Int32?>(GetUpdatableElement()?.HorizontalScalingFactor);
+    get => _HorizontalScalingFactor ??= GetProperty<Int32?>(GetBackstageElement()?.HorizontalScalingFactor);
     set => UpdateField(ref _HorizontalScalingFactor, value, nameof(HorizontalScalingFactor));
   }
 
@@ -125,7 +125,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalScalingFactor))]
   public Int32? VerticalScalingFactor
   {
-    get => _VerticalScalingFactor ??= GetProperty<Int32?>(GetUpdatableElement()?.VerticalScalingFactor);
+    get => _VerticalScalingFactor ??= GetProperty<Int32?>(GetBackstageElement()?.VerticalScalingFactor);
     set => UpdateField(ref _VerticalScalingFactor, value, nameof(VerticalScalingFactor));
   }
 
@@ -137,7 +137,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalSkewAngle))]
   public Int32? HorizontalSkewAngle
   {
-    get => _HorizontalSkewAngle ??= GetProperty<Int32?>(GetUpdatableElement()?.HorizontalSkewAngle);
+    get => _HorizontalSkewAngle ??= GetProperty<Int32?>(GetBackstageElement()?.HorizontalSkewAngle);
     set => UpdateField(ref _HorizontalSkewAngle, value, nameof(HorizontalSkewAngle));
   }
 
@@ -149,7 +149,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalSkewAngle))]
   public Int32? VerticalSkewAngle
   {
-    get => _VerticalSkewAngle ??= GetProperty<Int32?>(GetUpdatableElement()?.VerticalSkewAngle);
+    get => _VerticalSkewAngle ??= GetProperty<Int32?>(GetBackstageElement()?.VerticalSkewAngle);
     set => UpdateField(ref _VerticalSkewAngle, value, nameof(VerticalSkewAngle));
   }
 
@@ -161,7 +161,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   [OpenXmlProperty(nameof(DXO10W.Reflection.Alignment))]
   public RectangleAlignment? Alignment
   {
-    get => _Alignment ??= GetProperty<RectangleAlignment?>(GetUpdatableElement()?.Alignment);
+    get => _Alignment ??= GetProperty<RectangleAlignment?>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 

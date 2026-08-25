@@ -18,7 +18,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   [OpenXmlProperty(nameof(DXD.HslColor.HueValue))]
   public Degrees Hue
   {
-    get => _Hue ??= GetProperty<Degrees>(GetUpdatableElement()?.HueValue);
+    get => _Hue ??= GetProperty<Degrees>(GetBackstageElement()?.HueValue);
     set => UpdateField(ref _Hue, value, nameof(Hue));
   }
   private Degrees? _Hue;
@@ -33,7 +33,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   [OpenXmlProperty(nameof(DXD.HslColor.SatValue))]
   public Percentage Saturation
   {
-    get => _Saturation ??= GetProperty<Percentage>(GetUpdatableElement()?.SatValue);
+    get => _Saturation ??= GetProperty<Percentage>(GetBackstageElement()?.SatValue);
     set => UpdateField(ref _Saturation, value, nameof(Saturation));
   }
   private Percentage? _Saturation;
@@ -48,7 +48,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   [OpenXmlProperty(nameof(DXD.HslColor.LumValue))]
   public Percentage Luminance
   {
-    get => _Luminance ??= GetProperty<Percentage>(GetUpdatableElement()?.LumValue);
+    get => _Luminance ??= GetProperty<Percentage>(GetBackstageElement()?.LumValue);
     set => UpdateField(ref _Luminance, value, nameof(Luminance));
   }
   private Percentage? _Luminance;

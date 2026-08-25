@@ -14,7 +14,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetProperty<ExtensionHandlingBehavior?>(GetUpdatableElement()?.Extension);
+    get => _Extension ??= GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -26,7 +26,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -38,7 +38,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.On))]
   public bool? On
   {
-    get => _On ??= GetProperty<bool?>(GetUpdatableElement()?.On);
+    get => _On ??= GetProperty<bool?>(GetBackstageElement()?.On);
     set => UpdateField(ref _On, value, nameof(On));
   }
 
@@ -50,7 +50,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Offset))]
   public string? Offset
   {
-    get => _Offset ??= GetProperty<string?>(GetUpdatableElement()?.Offset);
+    get => _Offset ??= GetProperty<string?>(GetBackstageElement()?.Offset);
     set => UpdateField(ref _Offset, value, nameof(Offset));
   }
 
@@ -62,7 +62,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Origin))]
   public string? Origin
   {
-    get => _Origin ??= GetProperty<string?>(GetUpdatableElement()?.Origin);
+    get => _Origin ??= GetProperty<string?>(GetBackstageElement()?.Origin);
     set => UpdateField(ref _Origin, value, nameof(Origin));
   }
 
@@ -74,7 +74,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Matrix))]
   public string? Matrix
   {
-    get => _Matrix ??= GetProperty<string?>(GetUpdatableElement()?.Matrix);
+    get => _Matrix ??= GetProperty<string?>(GetBackstageElement()?.Matrix);
     set => UpdateField(ref _Matrix, value, nameof(Matrix));
   }
 

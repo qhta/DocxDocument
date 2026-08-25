@@ -22,7 +22,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetProperty<string?>(GetUpdatableElement()?.Macro);
+    get => _Macro ??= GetProperty<string?>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 
@@ -34,7 +34,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Published))]
   public bool? Published
   {
-    get => _Published ??= GetProperty<bool?>(GetUpdatableElement()?.Published);
+    get => _Published ??= GetProperty<bool?>(GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value, nameof(Published));
   }
 
@@ -47,7 +47,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
     get => _NonVisualGraphicFrameProperties ??=
-      GetElement<NonVisualGraphicFrameProperties, DXDCD.NonVisualGraphicFrameProperties>(GetUpdatableElement());
+      GetElement<NonVisualGraphicFrameProperties, DXDCD.NonVisualGraphicFrameProperties>(GetBackstageElement());
     set => UpdateField(ref _NonVisualGraphicFrameProperties, value, nameof(NonVisualGraphicFrameProperties));
   }
 
@@ -59,7 +59,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXDCD.Transform))]
   public Transform? Transform
   {
-    get => _Transform ??= GetElement<Transform, DXDCD.Transform>(GetUpdatableElement());
+    get => _Transform ??= GetElement<Transform, DXDCD.Transform>(GetBackstageElement());
     set => UpdateField(ref _Transform, value, nameof(Transform));
   }
 
@@ -71,7 +71,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic
   {
-    get => _Graphic ??= GetElement<Graphic, DXD.Graphic>(GetUpdatableElement());
+    get => _Graphic ??= GetElement<Graphic, DXD.Graphic>(GetBackstageElement());
     set => UpdateField(ref _Graphic, value, nameof(Graphic));
   }
 

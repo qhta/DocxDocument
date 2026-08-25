@@ -14,7 +14,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ShapeDefault))]
   public ShapeDefault? ShapeDefault
   {
-    get => _ShapeDefault ??= GetProperty<ShapeDefault?>(GetUpdatableElement()?.ShapeDefault);
+    get => _ShapeDefault ??= GetProperty<ShapeDefault?>(GetBackstageElement()?.ShapeDefault);
     set => UpdateField(ref _ShapeDefault, value, nameof(ShapeDefault));
   }
 
@@ -26,7 +26,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.LineDefault))]
   public LineDefault? LineDefault
   {
-    get => _LineDefault ??= GetProperty<LineDefault?>(GetUpdatableElement()?.LineDefault);
+    get => _LineDefault ??= GetProperty<LineDefault?>(GetBackstageElement()?.LineDefault);
     set => UpdateField(ref _LineDefault, value, nameof(LineDefault));
   }
 
@@ -38,7 +38,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.TextDefault))]
   public TextDefault? TextDefault
   {
-    get => _TextDefault ??= GetProperty<TextDefault?>(GetUpdatableElement()?.TextDefault);
+    get => _TextDefault ??= GetProperty<TextDefault?>(GetBackstageElement()?.TextDefault);
     set => UpdateField(ref _TextDefault, value, nameof(TextDefault));
   }
 
@@ -50,7 +50,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

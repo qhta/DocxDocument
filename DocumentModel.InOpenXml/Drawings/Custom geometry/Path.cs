@@ -14,7 +14,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Width))]
   public Int64? Width
   {
-    get => _Width ??= GetProperty<Int64?>(GetUpdatableElement()?.Width);
+    get => _Width ??= GetProperty<Int64?>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -26,7 +26,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Height))]
   public Int64? Height
   {
-    get => _Height ??= GetProperty<Int64?>(GetUpdatableElement()?.Height);
+    get => _Height ??= GetProperty<Int64?>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 
@@ -38,7 +38,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Fill))]
   public PathFillMode? Fill
   {
-    get => _Fill ??= GetProperty<PathFillMode?>(GetUpdatableElement()?.Fill);
+    get => _Fill ??= GetProperty<PathFillMode?>(GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 
@@ -50,7 +50,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Stroke))]
   public bool? Stroke
   {
-    get => _Stroke ??= GetProperty<bool?>(GetUpdatableElement()?.Stroke);
+    get => _Stroke ??= GetProperty<bool?>(GetBackstageElement()?.Stroke);
     set => UpdateField(ref _Stroke, value, nameof(Stroke));
   }
 
@@ -62,7 +62,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.ExtrusionOk))]
   public bool? ExtrusionOk
   {
-    get => _ExtrusionOk ??= GetProperty<bool?>(GetUpdatableElement()?.ExtrusionOk);
+    get => _ExtrusionOk ??= GetProperty<bool?>(GetBackstageElement()?.ExtrusionOk);
     set => UpdateField(ref _ExtrusionOk, value, nameof(ExtrusionOk));
   }
 

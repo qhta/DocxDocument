@@ -14,7 +14,7 @@ public partial class Drawing: ModelElement<DXOD.Drawing>
   [OpenXmlProperty(nameof(DXOD.Drawing.ShapeTree))]
   public ShapeTree? ShapeTree
   {
-    get => _ShapeTree ??= GetProperty<ShapeTree?>(GetUpdatableElement()?.ShapeTree);
+    get => _ShapeTree ??= GetProperty<ShapeTree?>(GetBackstageElement()?.ShapeTree);
     set => UpdateField(ref _ShapeTree, value, nameof(ShapeTree));
   }
 

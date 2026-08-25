@@ -15,7 +15,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   public MultiLevelStringReference? MultiLevelStringReference
   {
     get => _MultiLevelStringReference ??=
-      GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(GetUpdatableElement());
+      GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(GetBackstageElement());
     set => UpdateField(ref _MultiLevelStringReference, value, nameof(MultiLevelStringReference));
   }
 
@@ -27,7 +27,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => _NumberReference ??= GetElement<NumberReference, DXDC.NumberReference>(GetUpdatableElement());
+    get => _NumberReference ??= GetElement<NumberReference, DXDC.NumberReference>(GetBackstageElement());
     set => UpdateField(ref _NumberReference, value, nameof(NumberReference));
   }
 
@@ -39,7 +39,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => _NumberLiteral ??= GetElement<NumberLiteral, DXDC.NumberLiteral>(GetUpdatableElement());
+    get => _NumberLiteral ??= GetElement<NumberLiteral, DXDC.NumberLiteral>(GetBackstageElement());
     set => UpdateField(ref _NumberLiteral, value, nameof(NumberLiteral));
   }
 
@@ -51,7 +51,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.StringReference))]
   public StringReference? StringReference
   {
-    get => _StringReference ??= GetElement<StringReference, DXDC.StringReference>(GetUpdatableElement());
+    get => _StringReference ??= GetElement<StringReference, DXDC.StringReference>(GetBackstageElement());
     set => UpdateField(ref _StringReference, value, nameof(StringReference));
   }
 
@@ -63,7 +63,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   [OpenXmlElement(typeof(DXDC.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => _StringLiteral ??= GetElement<StringLiteral, DXDC.StringLiteral>(GetUpdatableElement());
+    get => _StringLiteral ??= GetElement<StringLiteral, DXDC.StringLiteral>(GetBackstageElement());
     set => UpdateField(ref _StringLiteral, value, nameof(StringLiteral));
   }
 

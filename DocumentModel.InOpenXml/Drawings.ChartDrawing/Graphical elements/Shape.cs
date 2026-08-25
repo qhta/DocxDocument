@@ -23,7 +23,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetProperty<string?>(GetUpdatableElement()?.Macro);
+    get => _Macro ??= GetProperty<string?>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 
@@ -35,7 +35,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.TextLink))]
   public string? TextLink
   {
-    get => _TextLink ??= GetProperty<string?>(GetUpdatableElement()?.TextLink);
+    get => _TextLink ??= GetProperty<string?>(GetBackstageElement()?.TextLink);
     set => UpdateField(ref _TextLink, value, nameof(TextLink));
   }
 
@@ -47,7 +47,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.LockText))]
   public bool? LockText
   {
-    get => _LockText ??= GetProperty<bool?>(GetUpdatableElement()?.LockText);
+    get => _LockText ??= GetProperty<bool?>(GetBackstageElement()?.LockText);
     set => UpdateField(ref _LockText, value, nameof(LockText));
   }
 
@@ -59,7 +59,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Published))]
   public bool? Published
   {
-    get => _Published ??= GetProperty<bool?>(GetUpdatableElement()?.Published);
+    get => _Published ??= GetProperty<bool?>(GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value, nameof(Published));
   }
 
@@ -72,7 +72,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public NonVisualShapeProperties? NonVisualShapeProperties
   {
     get => _NonVisualShapeProperties ??=
-      GetElement<NonVisualShapeProperties, DXDCD.NonVisualShapeProperties>(GetUpdatableElement());
+      GetElement<NonVisualShapeProperties, DXDCD.NonVisualShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _NonVisualShapeProperties, value, nameof(NonVisualShapeProperties));
   }
 
@@ -84,7 +84,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDCD.ShapeProperties>(GetUpdatableElement());
+    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDCD.ShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -96,7 +96,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
-    get => _Style ??= GetElement<Style, DXDCD.Style>(GetUpdatableElement());
+    get => _Style ??= GetElement<Style, DXDCD.Style>(GetBackstageElement());
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -108,7 +108,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlElement(typeof(DXDCD.TextBody))]
   public TextBody? TextBody
   {
-    get => _TextBody ??= GetElement<TextBody, DXDCD.TextBody>(GetUpdatableElement());
+    get => _TextBody ??= GetElement<TextBody, DXDCD.TextBody>(GetBackstageElement());
     set => UpdateField(ref _TextBody, value, nameof(TextBody));
   }
 

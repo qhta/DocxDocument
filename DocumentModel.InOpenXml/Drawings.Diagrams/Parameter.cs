@@ -14,7 +14,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   [OpenXmlProperty(nameof(DXDD.Parameter.Type))]
   public ParameterId? Type
   {
-    get => _Type ??= GetProperty<ParameterId?>(GetUpdatableElement()?.Type);
+    get => _Type ??= GetProperty<ParameterId?>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -26,7 +26,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   [OpenXmlProperty(nameof(DXDD.Parameter.Val))]
   public string? Val
   {
-    get => _Val ??= GetProperty<string?>(GetUpdatableElement()?.Val);
+    get => _Val ??= GetProperty<string?>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

@@ -490,10 +490,10 @@ public static class XmlSerializationHelper
   /// If the type is not found in the cache, it throws a TypeLoadException. This method is useful for resolving types during deserialization when only the type name is available.
   /// </summary>
   /// <param name="typeName">The name of the type to resolve.</param>
-  /// <param name="prefix">The prefix to use when resolving the type. If multiple types with the same name exist, the type in the namespace corresponding to the prefix will be returned.</param>
+  /// <param name="preferredNamespace">The @namespace to use when resolving the type. If multiple types with the same name exist, the type in the namespace corresponding to the @namespace will be returned.</param>
   /// <returns>The resolved type.</returns>
   /// <exception cref="TypeLoadException"></exception>
-  public static Type ResolveType(string typeName, string prefix)
+  public static Type ResolveType(string typeName, string? preferredNamespace)
   {
     if (!_typeCache.Any())
       InitTypeCache();
@@ -503,13 +503,7 @@ public static class XmlSerializationHelper
         return foundTypes[0];
       else
       {
-        var preferredNamespace = Namespaces.ToArray().FirstOrDefault(ns => ns.Name == prefix)?.Namespace;
-        foreach (var type in foundTypes)
-        {
-          if (type.Namespace == preferredNamespace)
-            return type;
-        }
-        preferredNamespace = "DocumentModel.Wordprocessing";
+        //var preferredNamespace = Namespaces.ToArray().FirstOrDefault(ns => ns.Name == @namespace)?.Namespace;
         foreach (var type in foundTypes)
         {
           if (type.Namespace == preferredNamespace)

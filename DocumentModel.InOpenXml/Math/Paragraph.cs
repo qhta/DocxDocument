@@ -15,8 +15,17 @@ public partial class Paragraph : ModelElement<DXM.Paragraph>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties;
+    get => _ParagraphProperties ??= GetProperty<ParagraphProperties>(GetBackstageElement()?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
   private ParagraphProperties? _ParagraphProperties;
+
+  /// <summary>
+  ///  Collection of Paragraph items, which can include various mathematical elements.
+  /// </summary>
+  public ParagraphItemsCollection Items => _Items ??= new ParagraphItemsCollection(this, GetBackstageElement());
+
+  private ParagraphItemsCollection? _Items;
+
+
 }

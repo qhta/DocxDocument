@@ -14,7 +14,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Width))]
   public Int32? Width
   {
-    get => _Width ??= GetProperty<Int32?>(GetUpdatableElement()?.Width);
+    get => _Width ??= GetProperty<Int32?>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -26,7 +26,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CapType))]
   public LineCap? CapType
   {
-    get => _CapType ??= GetProperty<LineCap?>(GetUpdatableElement()?.CapType);
+    get => _CapType ??= GetProperty<LineCap?>(GetBackstageElement()?.CapType);
     set => UpdateField(ref _CapType, value, nameof(CapType));
   }
 
@@ -38,7 +38,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CompoundLineType))]
   public CompoundLine? CompoundLineType
   {
-    get => _CompoundLineType ??= GetProperty<CompoundLine?>(GetUpdatableElement()?.CompoundLineType);
+    get => _CompoundLineType ??= GetProperty<CompoundLine?>(GetBackstageElement()?.CompoundLineType);
     set => UpdateField(ref _CompoundLineType, value, nameof(CompoundLineType));
   }
 
@@ -50,7 +50,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Alignment))]
   public PenAlignment? Alignment
   {
-    get => _Alignment ??= GetProperty<PenAlignment?>(GetUpdatableElement()?.Alignment);
+    get => _Alignment ??= GetProperty<PenAlignment?>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 

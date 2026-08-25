@@ -15,7 +15,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   [OpenXmlProperty(nameof(DXO10W.LightRig.LightRigType))]
   public DMD.LightRigType? LightRigType
   {
-    get => _LightRigType ??= GetProperty<DMD.LightRigType?>(GetUpdatableElement()?.LightRigType);
+    get => _LightRigType ??= GetProperty<DMD.LightRigType?>(GetBackstageElement()?.LightRigType);
     set => UpdateField(ref _LightRigType, value, nameof(LightRigType));
   }
 
@@ -27,7 +27,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   [OpenXmlProperty(nameof(DXO10W.LightRig.LightDirectionType))]
   public DMD.LightRigDirection? LightDirectionType
   {
-    get => _LightDirectionType ??= GetProperty<DMD.LightRigDirection?>(GetUpdatableElement()?.LightDirectionType);
+    get => _LightDirectionType ??= GetProperty<DMD.LightRigDirection?>(GetBackstageElement()?.LightDirectionType);
     set => UpdateField(ref _LightDirectionType, value, nameof(LightDirectionType));
   }
 
@@ -39,7 +39,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   [OpenXmlProperty(nameof(DXO10W.LightRig.SphereCoordinates))]
   public SphereCoordinates? SphereCoordinates
   {
-    get => _SphereCoordinates ??= GetProperty<SphereCoordinates?>(GetUpdatableElement()?.SphereCoordinates);
+    get => _SphereCoordinates ??= GetProperty<SphereCoordinates?>(GetBackstageElement()?.SphereCoordinates);
     set => UpdateField(ref _SphereCoordinates, value, nameof(SphereCoordinates));
   }
 

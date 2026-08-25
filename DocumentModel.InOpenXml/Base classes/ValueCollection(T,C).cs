@@ -113,7 +113,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    LoadData();
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -123,7 +123,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
-    UpdateData();
+    UpdateBackstageObject("AttachAndUpdate");
   }
 
   /// <summary>
@@ -133,17 +133,17 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   public virtual void Detach()
   {
     WordprocessingDocument = null;
-    SetUpdatableObject(null);
+    SetBackstageObject(null, "Detach");
   }
 
   /// <summary>
   /// Override of LoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
-  public override bool LoadData()
+  public override bool LoadBackstageData(object? context)
   {
     if (SourceOpenXmlCompositeElement != null)
     {
-      LoadData(SourceOpenXmlCompositeElement);
+      LoadData(SourceOpenXmlCompositeElement, context);
       return true;
     }
     return false;
@@ -152,7 +152,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// <summary>
   /// Override of UpdateData that updates the attached OpenXmlCollection with current data. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
-  public override bool UpdateData(object? context = null)
+  public override bool UpdateBackstageObject(object? context)
   {
     if (SourceOpenXmlCompositeElement != null)
     {
@@ -167,9 +167,9 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Returns the wrapped OpenXml collection element instance, or null if not set.
   /// </summary>
   /// <returns>The OpenXml collection element instance, or null if not set.</returns>
-  public override object? GetUpdatableObject(object? context = null)
+  public override object? GetBackstageObject(object? context)
   {
-    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetUpdatableObject(context) as OpenXmlCollectionType;
+    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetBackstageObject(context) as OpenXmlCollectionType;
   }
 
   /// <summary>
@@ -177,7 +177,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   /// <param name = "element">The OpenXml collection element to assign.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  public void SetUpdatableObject(OpenXmlCollectionType? element, object? context = null)
+  public void SetBackstageObject(OpenXmlCollectionType? element, object? context = null)
   {
     if (element is null)
       SourceOpenXmlCompositeElement = null;

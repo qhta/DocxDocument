@@ -18,7 +18,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -30,7 +30,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Type))]
   public string? Type
   {
-    get => _Type ??= GetProperty<string?>(GetUpdatableElement()?.Type);
+    get => _Type ??= GetProperty<string?>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -42,7 +42,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetProperty<RunProperties?>(GetUpdatableElement()?.RunProperties);
+    get => _RunProperties ??= GetProperty<RunProperties?>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 
@@ -54,7 +54,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties ??= GetProperty<ParagraphProperties?>(GetUpdatableElement()?.ParagraphProperties);
+    get => _ParagraphProperties ??= GetProperty<ParagraphProperties?>(GetBackstageElement()?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
 
@@ -66,7 +66,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Text))]
   public string? Text
   {
-    get => _Text ??= GetProperty<string?>(GetUpdatableElement()?.Text);
+    get => _Text ??= GetProperty<string?>(GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value, nameof(Text));
   }
 

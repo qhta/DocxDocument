@@ -15,7 +15,7 @@ public partial class SdtRunRuby: ModelElement<DXW.SdtRunRuby>, IRubyContent
   [OpenXmlProperty(nameof(DXW.SdtRunRuby.SdtProperties))]
   public SdtProperties? SdtProperties
   {
-    get => _SdtProperties ??= GetProperty<SdtProperties?>(GetUpdatableElement()?.SdtProperties);
+    get => _SdtProperties ??= GetProperty<SdtProperties?>(GetBackstageElement()?.SdtProperties);
     set => UpdateField(ref _SdtProperties, value, nameof(SdtProperties));
   }
 
@@ -27,7 +27,7 @@ public partial class SdtRunRuby: ModelElement<DXW.SdtRunRuby>, IRubyContent
   [OpenXmlProperty(nameof(DXW.SdtRunRuby.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {
-    get => _SdtEndCharProperties ??= GetProperty<SdtEndCharProperties?>(GetUpdatableElement()?.SdtEndCharProperties);
+    get => _SdtEndCharProperties ??= GetProperty<SdtEndCharProperties?>(GetBackstageElement()?.SdtEndCharProperties);
     set => UpdateField(ref _SdtEndCharProperties, value, nameof(SdtEndCharProperties));
   }
 

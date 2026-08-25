@@ -16,7 +16,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<String?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<String?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -27,7 +27,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetProperty<String?>(GetUpdatableElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<String?>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -38,7 +38,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetProperty<String?>(GetUpdatableElement()?.Tag);
+    get => _Tag ??= GetProperty<String?>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -49,7 +49,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetProperty<Boolean?>(GetUpdatableElement()?.Enabled);
+    get => _Enabled ??= GetProperty<Boolean?>(GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value, nameof(Enabled));
   }
   private Boolean? _Enabled;
@@ -60,7 +60,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetProperty<String?>(GetUpdatableElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<String?>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -71,7 +71,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetProperty<Boolean?>(GetUpdatableElement()?.Visible);
+    get => _Visible ??= GetProperty<Boolean?>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
   private Boolean? _Visible;
@@ -82,7 +82,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetProperty<String?>(GetUpdatableElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<String?>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -93,7 +93,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Image))]
   public String? Image
   {
-    get => _Image ??= GetProperty<String?>(GetUpdatableElement()?.Image);
+    get => _Image ??= GetProperty<String?>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -104,7 +104,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetProperty<String?>(GetUpdatableElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<String?>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -115,7 +115,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetProperty<String?>(GetUpdatableElement()?.GetImage);
+    get => _GetImage ??= GetProperty<String?>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;
@@ -126,7 +126,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.AltText))]
   public String? AltText
   {
-    get => _AltText ??= GetProperty<String?>(GetUpdatableElement()?.AltText);
+    get => _AltText ??= GetProperty<String?>(GetBackstageElement()?.AltText);
     set => UpdateField(ref _AltText, value, nameof(AltText));
   }
   private String? _AltText;
@@ -137,7 +137,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetAltText))]
   public String? GetAltText
   {
-    get => _GetAltText ??= GetProperty<String?>(GetUpdatableElement()?.GetAltText);
+    get => _GetAltText ??= GetProperty<String?>(GetBackstageElement()?.GetAltText);
     set => UpdateField(ref _GetAltText, value, nameof(GetAltText));
   }
   private String? _GetAltText;

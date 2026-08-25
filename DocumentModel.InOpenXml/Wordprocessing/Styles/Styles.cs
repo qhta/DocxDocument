@@ -35,8 +35,8 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   {
     base.AttachAndLoad(wordprocessingDocument);
     var styles = wordprocessingDocument.GetStyles();
-    SetUpdatableObject(styles, null);
-    LoadData(styles);
+    SetBackstageObject(styles, "AttachAndLoad");
+    LoadBackstageData("AttachAndLoad");
   }
 
   /// <summary>
@@ -47,8 +47,8 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   {
     base.AttachAndUpdate(wordprocessingDocument);
     var styles = wordprocessingDocument.GetStyles();
-    SetUpdatableObject(styles, null);
-    UpdateData(styles);
+    SetBackstageObject(styles, "AttachAndUpdate");
+    UpdateBackstageObject("AttachAndUpdate");
   }
 
   /// <summary>
@@ -74,7 +74,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   [OpenXmlProperty(nameof(DXW.Styles.LatentStyles))]
   public LatentStyles LatentStyles
   {
-    get => _LatentStyles ??= new LatentStyles(this, GetUpdatableElement()?.LatentStyles);
+    get => _LatentStyles ??= new LatentStyles(this, GetBackstageElement()?.LatentStyles);
     set => LatentStyles.CopyFrom(value);
   }
   private LatentStyles? _LatentStyles;
@@ -85,7 +85,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   [OpenXmlElementCollection(typeof(DXW.Style))]
   public StyleDefinitions StyleDefinitions
   {
-    get => _StyleDefinitions ??= new StyleDefinitions(this, GetUpdatableElement());
+    get => _StyleDefinitions ??= new StyleDefinitions(this, GetBackstageElement());
     set => StyleDefinitions.CopyFrom(value);
   }
   private StyleDefinitions? _StyleDefinitions;

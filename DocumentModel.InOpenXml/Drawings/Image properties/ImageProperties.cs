@@ -14,7 +14,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   [OpenXmlProperty(nameof(DXO10D.ImageProperties.ImageLayer))]
   public ImageLayer? ImageLayer
   {
-    get => _ImageLayer ??= GetProperty<ImageLayer?>(GetUpdatableElement()?.ImageLayer);
+    get => _ImageLayer ??= GetProperty<ImageLayer?>(GetBackstageElement()?.ImageLayer);
     set => UpdateField(ref _ImageLayer, value, nameof(ImageLayer));
   }
 

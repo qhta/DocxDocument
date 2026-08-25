@@ -25,7 +25,7 @@ public partial class ArtisticPlasticWrap: ModelElement<DXO10D.ArtisticPlasticWra
   [OpenXmlProperty(nameof(DXO10D.ArtisticPlasticWrap.Smoothness))]
   public Int32? Smoothness
   {
-    get => _Smoothness ??= GetProperty<Int32?>(GetUpdatableElement()?.Smoothness);
+    get => _Smoothness ??= GetProperty<Int32?>(GetBackstageElement()?.Smoothness);
     set => UpdateField(ref _Smoothness, value, nameof(Smoothness));
   }
 

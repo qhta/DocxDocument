@@ -14,7 +14,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseElse.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetUpdatableElement()?.Name);
+    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -26,7 +26,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
-    get => _Algorithm ??= GetElement<Algorithm, DXDD.Algorithm>(GetUpdatableElement());
+    get => _Algorithm ??= GetElement<Algorithm, DXDD.Algorithm>(GetBackstageElement());
     set => UpdateField(ref _Algorithm, value, nameof(Algorithm));
   }
 
@@ -38,7 +38,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDD.Shape>(GetUpdatableElement());
+    get => _Shape ??= GetElement<Shape, DXDD.Shape>(GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -50,7 +50,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
-    get => _PresentationOf ??= GetElement<PresentationOf, DXDD.PresentationOf>(GetUpdatableElement());
+    get => _PresentationOf ??= GetElement<PresentationOf, DXDD.PresentationOf>(GetBackstageElement());
     set => UpdateField(ref _PresentationOf, value, nameof(PresentationOf));
   }
 
@@ -62,7 +62,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
-    get => _Constraints ??= GetElement<Constraints, DXDD.Constraints>(GetUpdatableElement());
+    get => _Constraints ??= GetElement<Constraints, DXDD.Constraints>(GetBackstageElement());
     set => UpdateField(ref _Constraints, value, nameof(Constraints));
   }
 
@@ -74,7 +74,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
-    get => _RuleList ??= GetElement<RuleList, DXDD.RuleList>(GetUpdatableElement());
+    get => _RuleList ??= GetElement<RuleList, DXDD.RuleList>(GetBackstageElement());
     set => UpdateField(ref _RuleList, value, nameof(RuleList));
   }
 
@@ -86,7 +86,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ForEach
   {
-    get => _ForEach ??= GetElement<ForEach, DXDD.ForEach>(GetUpdatableElement());
+    get => _ForEach ??= GetElement<ForEach, DXDD.ForEach>(GetBackstageElement());
     set => UpdateField(ref _ForEach, value, nameof(ForEach));
   }
 
@@ -98,7 +98,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => _LayoutNode ??= GetElement<LayoutNode, DXDD.LayoutNode>(GetUpdatableElement());
+    get => _LayoutNode ??= GetElement<LayoutNode, DXDD.LayoutNode>(GetBackstageElement());
     set => UpdateField(ref _LayoutNode, value, nameof(LayoutNode));
   }
 
@@ -110,7 +110,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
-    get => _Choose ??= GetElement<Choose, DXDD.Choose>(GetUpdatableElement());
+    get => _Choose ??= GetElement<Choose, DXDD.Choose>(GetBackstageElement());
     set => UpdateField(ref _Choose, value, nameof(Choose));
   }
 
@@ -122,7 +122,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetUpdatableElement());
+    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

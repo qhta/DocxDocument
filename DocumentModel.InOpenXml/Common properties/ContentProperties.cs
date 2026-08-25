@@ -36,14 +36,14 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// <summary>
   /// Represents the underlying Open XML element associated with this instance, or null if no element is present.
   /// </summary>
-  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetUpdatableObject(null);
+  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetBackstageObject(null);
 
   /// <summary>
   /// Retrieves the Open XML element that represents the updatable content properties for the current instance.
   /// </summary>
   /// <returns>An object representing the updatable Open XML content properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetUpdatableObject(object? context)
+  public override object? GetBackstageObject(object? context)
   {
     if (WordprocessingDocument != null)
       return WordprocessingDocument.GetExtendedFileProperties(true);
@@ -61,8 +61,8 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
     var properties = wordprocessingDocument.GetExtendedFileProperties(true);
     if (properties != null)
     {
-      SetUpdatableObject(properties, null);
-      LoadData(properties);
+      SetBackstageObject(properties, null);
+      LoadBackstageData("AttachAndLoad");
     }
   }
 
@@ -79,9 +79,9 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
       modelProperty.SetValue(this, value);
     }
 
-    var updatableElement = GetUpdatableObject(null);
-    if (updatableElement != null)
-      UpdateData(updatableElement);
+    var backstageObject = GetBackstageObject(null);
+    if (backstageObject != null)
+      UpdateData(backstageObject, "Copy");
   }
 
   /// <summary>
@@ -181,12 +181,12 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [MultiCategory("Structure")]
   [OpenXmlType(typeof(DXEP.TitlesOfParts))]
   [OpenXmlProperty(nameof(DXEP.Properties.TitlesOfParts))]
-  public StringList? TitlesOfParts
+  public TitlesOfParts? TitlesOfParts
   {
-    get => _TitlesOfParts ??= GetProperty<StringList?>(OpenXmlProperties?.TitlesOfParts);
+    get => _TitlesOfParts ??= GetProperty<TitlesOfParts?>(OpenXmlProperties?.TitlesOfParts);
     set => UpdateField(ref _TitlesOfParts, value, nameof(TitlesOfParts));
   }
-  private StringList? _TitlesOfParts;
+  private TitlesOfParts? _TitlesOfParts;
 
   /// <summary>
   ///   Indicates whether hyperlinks in a document are up-to-date.
@@ -285,12 +285,12 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [MultiCategory("Security")]
   [OpenXmlType(typeof(DXEP.DigitalSignature))]
   [OpenXmlProperty(nameof(DXEP.Properties.DigitalSignature))]
-  public HexBinary? DigitalSignature
+  public DigitalSignature? DigitalSignature
   {
-    get => _DigitalSignature ??= GetProperty<HexBinary?>(OpenXmlProperties?.DigitalSignature);
+    get => _DigitalSignature ??= GetProperty<DigitalSignature?>(OpenXmlProperties?.DigitalSignature);
     set => UpdateField(ref _DigitalSignature, value, nameof(DigitalSignature));
   }
-  private HexBinary? _DigitalSignature;
+  private DigitalSignature? _DigitalSignature;
 
   /// <summary>
   ///   Specifies the name of the application that created this document.

@@ -30,7 +30,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetProperty<BlackWhiteMode?>(GetUpdatableElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -42,7 +42,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
-    get => _TransformGroup ??= GetProperty<TransformGroup?>(GetUpdatableElement()?.TransformGroup);
+    get => _TransformGroup ??= GetProperty<TransformGroup?>(GetBackstageElement()?.TransformGroup);
     set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
   }
 
@@ -54,7 +54,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => _Fill ??= GetElement<Fill, DXD.Fill>(GetUpdatableElement());
+    get => _Fill ??= GetElement<Fill, DXD.Fill>(GetBackstageElement());
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 
@@ -66,7 +66,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetUpdatableElement());
+    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetBackstageElement());
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
 
@@ -78,7 +78,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetUpdatableElement());
+    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetBackstageElement());
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
 
@@ -90,7 +90,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => _Scene3DType ??= GetElement<Scene3DType, DXD.Scene3DType>(GetUpdatableElement());
+    get => _Scene3DType ??= GetElement<Scene3DType, DXD.Scene3DType>(GetBackstageElement());
     set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
   }
 
@@ -102,7 +102,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXD.ExtensionList>(GetUpdatableElement());
+    get => _ExtensionList ??= GetElement<IExtensionList, DXD.ExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -88,9 +88,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
     }
 
-    var updatableElement = GetUpdatableObject(null);
+    var updatableElement = ((IUpdatableElement)this).GetBackstageObject(null);
     if (updatableElement != null)
-      UpdateData(updatableElement);
+      UpdateData(updatableElement, "Copy");
   }
 
   /// <summary>
@@ -260,7 +260,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (modelValue is ModelElement modelElement)
       modelElement.Parent = this;
     if (modelValue is IUpdatableElement updatable)
-      updatable.SetUpdatableObject(openXmlElement, null);
+      updatable.SetBackstageObject(openXmlElement, null);
     return modelValue;
   }
 
@@ -301,7 +301,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (modelValue is ModelElement modelElement)
       modelElement.Parent = this;
     if (modelValue is IUpdatableElement updatable)
-      updatable.SetUpdatableObject(openXmlValue, null);
+      updatable.SetBackstageObject(openXmlValue, null);
     return modelValue;
   }
 
@@ -515,12 +515,12 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
   /// <exception cref="NotImplementedException"></exception>
-  public virtual bool LoadData()
+  public virtual bool LoadBackstageData(object? context)
   {
-    var updatedObject = GetUpdatableObject(null);
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(context);
     if (updatedObject != null)
     {
-      return LoadData(updatedObject);
+      return LoadData(updatedObject, context);
     }
     return false;
   }
@@ -530,8 +530,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// This method calls the LoadData method and returns its result, allowing for a more flexible approach to data loading that can be overridden in derived classes.
   /// </summary>
   /// <param name="openXmlObject">The Open XML object to load data from.</param>
+  /// <param name="context">An optional context object for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public virtual bool TryLoadData(object openXmlObject) => LoadData(openXmlObject);
+  public virtual bool TryLoadData(object openXmlObject, object? context) => LoadData(openXmlObject, context);
 
   /// <summary>
   /// This method wraps the virtual LoadData method to be called on initialization of the model element. 
@@ -540,7 +541,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
   public bool LoadDataOnInit(DX.OpenXmlElement openXmlElement)
   {
-    return LoadData(openXmlElement);
+    return LoadData(openXmlElement, "Init");
   }
 
   /// <summary>
@@ -551,13 +552,14 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// data loading behavior.</remarks>
   /// <param name = "openXmlObject">The Open XML element or other object containing the data to load into the model element.
   /// Must be compatible with the current model element type.</param>
+  /// <param name="context"></param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public virtual bool LoadData(object openXmlObject)
+  public virtual bool LoadData(object openXmlObject, object? context)
   {
     if (IsLoaded)
       return false;
     SetIsLoading(true);
-    SetUpdatableObject(openXmlObject, null);
+    SetBackstageObject(openXmlObject, context);
     OpenXmlModelConverter.LoadData(this, openXmlObject);
     SetIsLoading(false);
     SetIsLoaded(true);
@@ -569,9 +571,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// Updates the current model element's data in an external source. This method is intended to be overridden in derived classes to implement specific data updating logic. The base implementation throws a NotImplementedException, indicating that derived classes must provide their own implementation.
   /// </summary>
   /// <returns>True if the data was successfully updated; otherwise, false.</returns>
-  public virtual bool UpdateData(object? context)
+  public virtual bool UpdateBackstageObject(object? context)
   {
-    var updatedObject = GetUpdatableObject(context);
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(context);
     if (updatedObject != null)
     {
       UpdateData(updatedObject, context);
@@ -604,7 +606,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "propertyName">The name of the property to update. This value cannot be null.</param>
   public virtual void UpdatePropertyData(string propertyName)
   {
-    var updatableObject = GetUpdatableObject(null);
+    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(null);
     if (updatableObject == null)
       return;
 
@@ -621,17 +623,11 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   }
 
   /// <summary>
-  /// Gets the underlying Open XML element that can be updated by this model element. This method returns the object that represents the data source for this model, which may be an OpenXmlElement or another type of object. If no updatable element is associated with this model, the method returns null.
-  /// </summary>
-  /// <returns></returns>
-  public virtual object? GetUpdatableObject(object? context) => _UpdatableObject;
-
-  /// <summary>
   /// Sets the underlying Open XML element that can be updated by this model element. This method allows the model to be associated with a specific data source, which may be an OpenXmlElement or another type of object. If null is passed, the model will not have an updatable element.
   /// </summary>
   /// <param name="element">The Open XML element or other object to associate with this model element. Can be null to clear the current association.</param>
   /// <param name="context">The context in which to set the updatable element.</param>
-  public void SetUpdatableObject(object? element, object? context) => _UpdatableObject = element;
+  public void SetBackstageObject(object? element, object? context) => _UpdatableObject = element;
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
@@ -647,7 +643,18 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns></returns>
-  public virtual DX.OpenXmlElement? GetUpdatableElement(object? context = null) => null;
+  public virtual DX.OpenXmlElement? GetBackstageElement(object? context = null) => null;
+
+  /// <summary>
+  /// Gets the underlying Open XML element in the specified context.
+  /// This method returns the object that represents the data source for this model,
+  /// which may be an OpenXmlElement or another type of object.
+  /// If no updatable element is associated with this model, the method returns null.
+  /// Interpretation of the context parameter is implementation-specific and may be used to determine which updatable element to return.
+  /// </summary>
+  /// <param name="context">The context in which to retrieve the updatable element.</param>
+  /// <returns>The underlying Open XML element or other object that represents the data source for this model, or null if no updatable element is associated.</returns>
+  public virtual object? GetBackstageObject(object? context) =>  null;
 
   /// <summary>
   /// Parent object that contains this item.

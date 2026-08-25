@@ -24,7 +24,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   public SharedControlsQatItems? SharedControlsQatItems
   {
     get => _SharedControlsQatItems ??=
-      GetProperty<SharedControlsQatItems?>(GetUpdatableElement()?.SharedControlsQatItems);
+      GetProperty<SharedControlsQatItems?>(GetBackstageElement()?.SharedControlsQatItems);
     set => UpdateField(ref _SharedControlsQatItems, value, nameof(SharedControlsQatItems));
   }
   private SharedControlsQatItems? _SharedControlsQatItems;
@@ -36,7 +36,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   public DocumentControlsQatItems? DocumentControlsQatItems
   {
     get => _DocumentControlsQatItems ??=
-      GetProperty<DocumentControlsQatItems?>(GetUpdatableElement()?.DocumentControlsQatItems);
+      GetProperty<DocumentControlsQatItems?>(GetBackstageElement()?.DocumentControlsQatItems);
     set => UpdateField(ref _DocumentControlsQatItems, value, nameof(DocumentControlsQatItems));
   }
   private DocumentControlsQatItems? _DocumentControlsQatItems;

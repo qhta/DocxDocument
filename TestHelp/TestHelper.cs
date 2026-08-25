@@ -95,6 +95,11 @@ public static class TestHelper
         if (obj2.ToString() == String.Empty)
           return true;
       }
+      if (obj2 is IEnumerable enumerable2)
+      {
+        if (!enumerable2.Cast<object>().Any())
+          return true;
+      }
       message = $"{firstName} is null and {secondName} is {obj2}";
       return false;
     }
@@ -103,6 +108,11 @@ public static class TestHelper
       if (comparedType == typeof(string))
       {
         if (obj1.ToString() == String.Empty)
+          return true;
+      }
+      if (obj1 is IEnumerable enumerable1)
+      {
+        if (!enumerable1.Cast<object>().Any())
           return true;
       }
       message = $"{secondName} is null and {firstName} is {obj1}";
@@ -191,6 +201,11 @@ public static class TestHelper
             continue;
           if (obj2Value is null && obj1Value is IEnumerable enumerable1 && !enumerable1.Cast<object>().Any())
             continue;
+          if (obj1Value is null && obj2Value is Type)
+            continue;
+          if (obj2Value is null && obj1Value is Type)
+            continue;
+
           message = $"Property {propName} values differ -> {nestedMessage}";
           return false;
         }

@@ -14,7 +14,7 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
   [OpenXmlProperty(nameof(DXO10D.HiddenEffectsProperties.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetProperty<EffectList?>(GetUpdatableElement()?.EffectList);
+    get => _EffectList ??= GetProperty<EffectList?>(GetBackstageElement()?.EffectList);
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
 
@@ -26,7 +26,7 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
   [OpenXmlProperty(nameof(DXO10D.HiddenEffectsProperties.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetProperty<EffectDag?>(GetUpdatableElement()?.EffectDag);
+    get => _EffectDag ??= GetProperty<EffectDag?>(GetBackstageElement()?.EffectDag);
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
 

@@ -16,7 +16,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Pos))]
   public SidePos? Pos
   {
-    get => _Pos ??= GetProperty<SidePos?>(GetUpdatableElement()?.Pos);
+    get => _Pos ??= GetProperty<SidePos?>(GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value, nameof(Pos));
   }
 
@@ -28,7 +28,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Align))]
   public PosAlign? Align
   {
-    get => _Align ??= GetProperty<PosAlign?>(GetUpdatableElement()?.Align);
+    get => _Align ??= GetProperty<PosAlign?>(GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value, nameof(Align));
   }
 
@@ -40,7 +40,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= GetProperty<bool?>(GetUpdatableElement()?.Overlay);
+    get => _Overlay ??= GetProperty<bool?>(GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value, nameof(Overlay));
   }
 
@@ -52,7 +52,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties?>(GetUpdatableElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -64,7 +64,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => _TxPrTextBody ??= GetProperty<TxPrTextBody?>(GetUpdatableElement()?.TxPrTextBody);
+    get => _TxPrTextBody ??= GetProperty<TxPrTextBody?>(GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value, nameof(TxPrTextBody));
   }
 

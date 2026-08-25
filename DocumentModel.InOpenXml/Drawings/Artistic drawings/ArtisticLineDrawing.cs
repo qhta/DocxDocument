@@ -25,7 +25,7 @@ public partial class ArtisticLineDrawing: ModelElement<DXO10D.ArtisticLineDrawin
   [OpenXmlProperty(nameof(DXO10D.ArtisticLineDrawing.PencilSize))]
   public Int32? PencilSize
   {
-    get => _PencilSize ??= GetProperty<Int32?>(GetUpdatableElement()?.PencilSize);
+    get => _PencilSize ??= GetProperty<Int32?>(GetBackstageElement()?.PencilSize);
     set => UpdateField(ref _PencilSize, value, nameof(PencilSize));
   }
 

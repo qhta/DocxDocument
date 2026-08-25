@@ -14,7 +14,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   [OpenXmlProperty(nameof(DXDC.UpDownBars.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetProperty<UInt16?>(GetUpdatableElement()?.GapWidth);
+    get => _GapWidth ??= GetProperty<UInt16?>(GetBackstageElement()?.GapWidth);
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
 
@@ -26,7 +26,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   [OpenXmlProperty(nameof(DXDC.UpDownBars.UpBars))]
   public UpBars? UpBars
   {
-    get => _UpBars ??= GetProperty<UpBars?>(GetUpdatableElement()?.UpBars);
+    get => _UpBars ??= GetProperty<UpBars?>(GetBackstageElement()?.UpBars);
     set => UpdateField(ref _UpBars, value, nameof(UpBars));
   }
 
@@ -38,7 +38,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   [OpenXmlProperty(nameof(DXDC.UpDownBars.DownBars))]
   public DownBars? DownBars
   {
-    get => _DownBars ??= GetProperty<DownBars?>(GetUpdatableElement()?.DownBars);
+    get => _DownBars ??= GetProperty<DownBars?>(GetBackstageElement()?.DownBars);
     set => UpdateField(ref _DownBars, value, nameof(DownBars));
   }
 
@@ -50,7 +50,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   [OpenXmlProperty(nameof(DXDC.UpDownBars.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

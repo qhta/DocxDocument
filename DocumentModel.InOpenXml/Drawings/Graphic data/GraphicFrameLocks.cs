@@ -14,7 +14,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => _NoGrouping ??= GetProperty<bool?>(GetUpdatableElement()?.NoGrouping);
+    get => _NoGrouping ??= GetProperty<bool?>(GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value, nameof(NoGrouping));
   }
 
@@ -26,7 +26,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoDrilldown))]
   public bool? NoDrilldown
   {
-    get => _NoDrilldown ??= GetProperty<bool?>(GetUpdatableElement()?.NoDrilldown);
+    get => _NoDrilldown ??= GetProperty<bool?>(GetBackstageElement()?.NoDrilldown);
     set => UpdateField(ref _NoDrilldown, value, nameof(NoDrilldown));
   }
 
@@ -38,7 +38,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => _NoSelection ??= GetProperty<bool?>(GetUpdatableElement()?.NoSelection);
+    get => _NoSelection ??= GetProperty<bool?>(GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value, nameof(NoSelection));
   }
 
@@ -50,7 +50,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => _NoChangeAspect ??= GetProperty<bool?>(GetUpdatableElement()?.NoChangeAspect);
+    get => _NoChangeAspect ??= GetProperty<bool?>(GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value, nameof(NoChangeAspect));
   }
 
@@ -62,7 +62,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoMove))]
   public bool? NoMove
   {
-    get => _NoMove ??= GetProperty<bool?>(GetUpdatableElement()?.NoMove);
+    get => _NoMove ??= GetProperty<bool?>(GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value, nameof(NoMove));
   }
 
@@ -74,7 +74,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoResize))]
   public bool? NoResize
   {
-    get => _NoResize ??= GetProperty<bool?>(GetUpdatableElement()?.NoResize);
+    get => _NoResize ??= GetProperty<bool?>(GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value, nameof(NoResize));
   }
 
@@ -86,7 +86,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetUpdatableElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

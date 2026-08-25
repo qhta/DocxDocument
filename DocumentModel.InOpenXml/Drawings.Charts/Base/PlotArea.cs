@@ -43,7 +43,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetUpdatableElement());
+    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetBackstageElement());
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -55,7 +55,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.BarChart))]
   public Charts? Charts
   {
-    get => _Charts ??= GetElement<Charts, DXDC.BarChart>(GetUpdatableElement());
+    get => _Charts ??= GetElement<Charts, DXDC.BarChart>(GetBackstageElement());
     set => UpdateField(ref _Charts, value, nameof(Charts));
   }
 
@@ -67,7 +67,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DateAxis))]
   public AxisList? Axes
   {
-    get => _Axes ??= GetElement<AxisList, DXDC.DateAxis>(GetUpdatableElement());
+    get => _Axes ??= GetElement<AxisList, DXDC.DateAxis>(GetBackstageElement());
     set => UpdateField(ref _Axes, value, nameof(Axes));
   }
 
@@ -79,7 +79,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DataTable))]
   public DataTable? DataTable
   {
-    get => _DataTable ??= GetElement<DataTable, DXDC.DataTable>(GetUpdatableElement());
+    get => _DataTable ??= GetElement<DataTable, DXDC.DataTable>(GetBackstageElement());
     set => UpdateField(ref _DataTable, value, nameof(DataTable));
   }
 
@@ -91,7 +91,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ShapeProperties>(GetUpdatableElement());
+    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -103,7 +103,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetUpdatableElement());
+    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

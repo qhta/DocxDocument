@@ -15,7 +15,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.TextBox))]
   public bool? TextBox
   {
-    get => _TextBox ??= GetProperty<bool?>(GetUpdatableElement()?.TextBox);
+    get => _TextBox ??= GetProperty<bool?>(GetBackstageElement()?.TextBox);
     set => UpdateField(ref _TextBox, value, nameof(TextBox));
   }
 
@@ -27,7 +27,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.ShapeLocks))]
   public ShapeLocks? ShapeLocks
   {
-    get => _ShapeLocks ??= GetProperty<ShapeLocks?>(GetUpdatableElement()?.ShapeLocks);
+    get => _ShapeLocks ??= GetProperty<ShapeLocks?>(GetBackstageElement()?.ShapeLocks);
     set => UpdateField(ref _ShapeLocks, value, nameof(ShapeLocks));
   }
 

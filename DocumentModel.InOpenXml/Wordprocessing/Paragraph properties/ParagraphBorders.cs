@@ -15,7 +15,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.TopBorder))]
   public Border? TopBorder
   {
-    get => _TopBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(TopBorder))?.TopBorder);
+    get => _TopBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(TopBorder))?.TopBorder);
     set => UpdateField(ref _TopBorder, value, nameof(TopBorder));
   }
 
@@ -27,7 +27,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.LeftBorder))]
   public Border? LeftBorder
   {
-    get => _LeftBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(LeftBorder))?.LeftBorder);
+    get => _LeftBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(LeftBorder))?.LeftBorder);
     set => UpdateField(ref _LeftBorder, value, nameof(LeftBorder));
   }
 
@@ -39,7 +39,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BottomBorder))]
   public Border? BottomBorder
   {
-    get => _BottomBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(BottomBorder))?.BottomBorder);
+    get => _BottomBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(BottomBorder))?.BottomBorder);
     set => UpdateField(ref _BottomBorder, value, nameof(BottomBorder));
   }
 
@@ -51,7 +51,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.RightBorder))]
   public Border? RightBorder
   {
-    get => _RightBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(RightBorder))?.RightBorder);
+    get => _RightBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(RightBorder))?.RightBorder);
     set => UpdateField(ref _RightBorder, value, nameof(RightBorder));
   }
 
@@ -63,7 +63,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BetweenBorder))]
   public Border? BetweenBorder
   {
-    get => _BetweenBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(BetweenBorder))?.BetweenBorder);
+    get => _BetweenBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(BetweenBorder))?.BetweenBorder);
     set => UpdateField(ref _BetweenBorder, value, nameof(BetweenBorder));
   }
 
@@ -75,7 +75,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BarBorder))]
   public Border? BarBorder
   {
-    get => _BarBorder ??= GetProperty<Border?>(GetUpdatableElement(nameof(BarBorder))?.BarBorder);
+    get => _BarBorder ??= GetProperty<Border?>(GetBackstageElement(nameof(BarBorder))?.BarBorder);
     set => UpdateField(ref _BarBorder, value, nameof(BarBorder));
   }
 
@@ -87,8 +87,8 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public override DXW.ParagraphBorders? GetUpdatableObject(object? context)
+  public override DXW.ParagraphBorders? GetBackstageObject(object? context)
   {
-    return base.GetUpdatableObject(context) as DXW.ParagraphBorders;
+    return base.GetBackstageObject(context) as DXW.ParagraphBorders;
   }
 }

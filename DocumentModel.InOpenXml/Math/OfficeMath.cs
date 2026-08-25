@@ -19,4 +19,11 @@ namespace DocumentModel.Math;
 [XmlRoot("OfficeMath", Namespace = "DocumentModel.Math")]
 public class OfficeMath : ModelElement<DXM.OfficeMath>, /*IElementCollection<IOfficeMathContent>, */ ICommonMathContent, IMathParagraphContent
 {
+
+  /// <summary>
+  ///  Collection of Paragraph items, which can include various mathematical elements.
+  /// </summary>
+  public OpenMathItemsCollection Items => _Items ??= new OpenMathItemsCollection(this, GetBackstageElement());
+
+  private OpenMathItemsCollection? _Items;
 }

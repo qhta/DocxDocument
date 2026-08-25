@@ -25,7 +25,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   [OpenXmlProperty(nameof(DXO16DCD.ChartData.ExternalData))]
   public ExternalData? ExternalData
   {
-    get => _ExternalData ??= GetProperty<ExternalData?>(GetUpdatableElement()?.ExternalData);
+    get => _ExternalData ??= GetProperty<ExternalData?>(GetBackstageElement()?.ExternalData);
     set => UpdateField(ref _ExternalData, value, nameof(ExternalData));
   }
 

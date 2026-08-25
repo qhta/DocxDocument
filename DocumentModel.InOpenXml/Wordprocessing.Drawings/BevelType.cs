@@ -15,7 +15,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   [OpenXmlProperty(nameof(DXO10W.BevelType.Width))]
   public Int64? Width
   {
-    get => _Width ??= GetProperty<Int64?>(GetUpdatableElement()?.Width);
+    get => _Width ??= GetProperty<Int64?>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -27,7 +27,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   [OpenXmlProperty(nameof(DXO10W.BevelType.Height))]
   public Int64? Height
   {
-    get => _Height ??= GetProperty<Int64?>(GetUpdatableElement()?.Height);
+    get => _Height ??= GetProperty<Int64?>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 
@@ -39,7 +39,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   [OpenXmlProperty(nameof(DXO10W.BevelType.PresetProfileType))]
   public DMD.BevelPresets? PresetProfileType
   {
-    get => _PresetProfileType ??= GetProperty<DMD.BevelPresets?>(GetUpdatableElement()?.PresetProfileType);
+    get => _PresetProfileType ??= GetProperty<DMD.BevelPresets?>(GetBackstageElement()?.PresetProfileType);
     set => UpdateField(ref _PresetProfileType, value, nameof(PresetProfileType));
   }
 

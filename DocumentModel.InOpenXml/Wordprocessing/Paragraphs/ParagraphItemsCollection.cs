@@ -27,6 +27,6 @@ public class ParagraphItemsCollection : ContentItemsCollection
   /// <returns></returns>
   public override bool AcceptSourceItem(DX.OpenXmlElement item)
   {
-    return item.GetType() != typeof(DXW.ParagraphProperties);
+    return item.GetType() != typeof(DXD.ParagraphProperties);
   }
 }

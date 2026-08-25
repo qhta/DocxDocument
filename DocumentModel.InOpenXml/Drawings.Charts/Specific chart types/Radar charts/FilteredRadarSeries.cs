@@ -15,7 +15,7 @@ public partial class FilteredRadarSeries: ModelElement<DXO13DC.FilteredRadarSeri
   [OpenXmlType(typeof(DXO13DC.RadarChartSeries))]
   public RadarChartSeries? RadarChartSeries
   {
-    get => _RadarChartSeries ??= GetElement<RadarChartSeries, DXO13DC.RadarChartSeries>(GetUpdatableElement());
+    get => _RadarChartSeries ??= GetElement<RadarChartSeries, DXO13DC.RadarChartSeries>(GetBackstageElement());
     set => UpdateField(ref _RadarChartSeries, value, nameof(RadarChartSeries));
   }
 

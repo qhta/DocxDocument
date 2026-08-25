@@ -14,7 +14,7 @@ public partial class LimitLowerProperties: ModelElement<DXM.LimitLowerProperties
   [OpenXmlProperty(nameof(DXM.LimitLowerProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetUpdatableElement()?.ControlProperties);
+    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

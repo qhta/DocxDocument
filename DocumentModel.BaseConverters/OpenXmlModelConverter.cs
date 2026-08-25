@@ -121,7 +121,7 @@ public static partial class OpenXmlModelConverter
     {
       var modelObject = Activator.CreateInstance(modelType)!;
       if (modelObject is ILoadable loadable)
-        loadable.TryLoadData(openXmlObject);
+        loadable.TryLoadData(openXmlObject, null);
       return modelObject;
     }
   }
@@ -297,7 +297,7 @@ public static partial class OpenXmlModelConverter
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
       if (modelObject is IUpdatableElement updatableElement)
-        updatableElement.SetUpdatableObject(openXmlObject, null);
+        updatableElement.SetBackstageObject(openXmlObject, null);
       
       var modelValue = modelProperty.GetValue(modelObject);
       object? openXmlValue = null;
@@ -308,7 +308,7 @@ public static partial class OpenXmlModelConverter
       openXmlProperty.SetValue(openXmlObject, openXmlValue);
       if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
       {
-        updatable.SetUpdatableObject(openXmlValue, null);
+        updatable.SetBackstageObject(openXmlValue, null);
         updatable.UpdateData(openXmlValue, null);
       }
       return true;
@@ -753,7 +753,7 @@ public static partial class OpenXmlModelConverter
         else
         {
           var modelValue = Activator.CreateInstance(modelProperty.PropertyType)!;
-          (modelValue as ILoadable)?.TryLoadData(openXmlValue);
+          (modelValue as ILoadable)?.TryLoadData(openXmlValue, null);
           modelProperty.SetValue(modelObject, modelValue);
           return true;
         }

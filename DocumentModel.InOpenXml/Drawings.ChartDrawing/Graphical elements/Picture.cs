@@ -23,7 +23,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetProperty<string?>(GetUpdatableElement()?.Macro);
+    get => _Macro ??= GetProperty<string?>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 
@@ -35,7 +35,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Published))]
   public bool? Published
   {
-    get => _Published ??= GetProperty<bool?>(GetUpdatableElement()?.Published);
+    get => _Published ??= GetProperty<bool?>(GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value, nameof(Published));
   }
 
@@ -47,7 +47,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
-    get => _Style ??= GetElement<Style, DXDCD.Style>(GetUpdatableElement());
+    get => _Style ??= GetElement<Style, DXDCD.Style>(GetBackstageElement());
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -60,7 +60,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
     get => _NonVisualPictureProperties ??=
-      GetElement<NonVisualPictureProperties, DXDCD.NonVisualPictureProperties>(GetUpdatableElement());
+      GetElement<NonVisualPictureProperties, DXDCD.NonVisualPictureProperties>(GetBackstageElement());
     set => UpdateField(ref _NonVisualPictureProperties, value, nameof(NonVisualPictureProperties));
   }
 
@@ -72,7 +72,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.BlipFill))]
   public BlipFill? BlipFill
   {
-    get => _BlipFill ??= GetElement<BlipFill, DXDCD.BlipFill>(GetUpdatableElement());
+    get => _BlipFill ??= GetElement<BlipFill, DXDCD.BlipFill>(GetBackstageElement());
     set => UpdateField(ref _BlipFill, value, nameof(BlipFill));
   }
 
@@ -84,7 +84,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDCD.ShapeProperties>(GetUpdatableElement());
+    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDCD.ShapeProperties>(GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 

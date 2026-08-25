@@ -14,7 +14,7 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
   [OpenXmlProperty(nameof(DXO10DC.SketchOptions.InSketchMode))]
   public bool? InSketchMode
   {
-    get => _InSketchMode ??= GetProperty<bool?>(GetUpdatableElement()?.InSketchMode);
+    get => _InSketchMode ??= GetProperty<bool?>(GetBackstageElement()?.InSketchMode);
     set => UpdateField(ref _InSketchMode, value, nameof(InSketchMode));
   }
 
@@ -26,7 +26,7 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
   [OpenXmlProperty(nameof(DXO10DC.SketchOptions.ShowSketchButton))]
   public bool? ShowSketchButton
   {
-    get => _ShowSketchButton ??= GetProperty<bool?>(GetUpdatableElement()?.ShowSketchButton);
+    get => _ShowSketchButton ??= GetProperty<bool?>(GetBackstageElement()?.ShowSketchButton);
     set => UpdateField(ref _ShowSketchButton, value, nameof(ShowSketchButton));
   }
 

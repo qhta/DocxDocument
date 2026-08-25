@@ -14,7 +14,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetProperty<BlackWhiteMode?>(GetUpdatableElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -26,7 +26,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
-    get => _TransformGroup ??= GetProperty<TransformGroup?>(GetUpdatableElement()?.TransformGroup);
+    get => _TransformGroup ??= GetProperty<TransformGroup?>(GetBackstageElement()?.TransformGroup);
     set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
   }
 

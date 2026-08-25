@@ -12,14 +12,14 @@ public partial class ContentProperties
   /// elements.</remarks>
   public new static void RegisterOpenXmlConversion()
   {
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HeadingPairs)] = ConvertFromOpenXmlHeadingPairs;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.TitlesOfParts)] = ConvertFromOpenXmlTitlesOfParts;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HyperlinkList)] = ConvertFromOpenXmlHyperlinkList;
-    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.DigitalSignature)] = ConvertFromOpenXmlDigitalSignature;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXEP.HeadingPairs)] = ConvertToOpenXmlHeadingPairs;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXEP.TitlesOfParts)] = ConvertToOpenXmlTitlesOfParts;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXEP.HyperlinkList)] = ConvertToOpenXmlHyperlinkList;
-    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DXEP.DigitalSignature)] = ConvertToOpenXmlDigitalSignature;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HeadingPairs)] = ConvertHeadingPairsFromOpenXml;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.TitlesOfParts)] = ConvertTitlesOfPartsFromOpenXml;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HyperlinkList)] = ConvertHyperlinkListFromOpenXml;
+    OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.DigitalSignature)] = ConvertDigitalSignatureFromOpenXml;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.HeadingPairs)] = ConvertHeadingPairsToOpenXml;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.TitlesOfParts)] = ConvertTitlesOfPartsToOpenXml;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.HyperlinkList)] = ConvertHyperlinkListToOpenXml;
+    OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.DigitalSignature)] = ConvertDigitalSignatureToOpenXml;
   }
 
   /// <summary>
@@ -28,12 +28,16 @@ public partial class ContentProperties
   /// <param name = "openXmlElement"></param>
   /// <param name = "modelType"></param>
   /// <returns></returns>
-  private static object? ConvertFromOpenXmlHeadingPairs(object? openXmlElement, Type modelType)
+  private static object? ConvertHeadingPairsFromOpenXml(object? openXmlElement, Type modelType)
   {
     if (openXmlElement is DXEP.HeadingPairs headingPairs)
     {
       var variant = headingPairs.VTVector;
-      return VTVectorToHeadingPairs(variant);
+      return ConvertVTVectorToHeadingPairs(variant);
+    }
+    else if (openXmlElement is DXVT.VTVector vtVector)
+    {
+      return ConvertVTVectorToHeadingPairs(vtVector);
     }
 
     return null;
@@ -44,7 +48,7 @@ public partial class ContentProperties
   /// </summary>
   /// <param name = "element">VTVector element to convert.</param>
   /// <returns>HeadingPairs representation of the VTVector.</returns>
-  public static HeadingPairs? VTVectorToHeadingPairs(DXVT.VTVector? element)
+  public static HeadingPairs? ConvertVTVectorToHeadingPairs(DXVT.VTVector? element)
   {
     var array = element?.AsArray();
     if (array != null)
@@ -57,7 +61,6 @@ public partial class ContentProperties
         if (item1 is string str && item2 is int num)
           result.Add(new HeadingPair { Name = str, Number = num });
       }
-
       return result;
     }
 
@@ -75,12 +78,14 @@ public partial class ContentProperties
   /// otherwise, the method returns null.</param>
   /// <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXEP.HeadingPairs).</param>
   /// <returns>An Open XML HeadingPairs object if the conversion is successful; otherwise, null.</returns>
-  private static object? ConvertToOpenXmlHeadingPairs(object? modelObject, Type openXmlType)
+  private static object? ConvertHeadingPairsToOpenXml(object? modelObject, Type openXmlType)
   {
-    if (openXmlType == typeof(DXEP.HeadingPairs))
+    if (modelObject is DocumentModel.HeadingPairs headingPairs)
     {
-      if (modelObject is DocumentModel.HeadingPairs headingPairs)
-        return new DXEP.HeadingPairs(ConvertVTVectorToHeadingPairs(headingPairs)!);
+      if (openXmlType == typeof(DXEP.HeadingPairs))
+        return new DXEP.HeadingPairs(ConvertHeadingPairsToVTVector(headingPairs)!);
+      if (openXmlType == typeof(DXVT.VTVector) || openXmlType == typeof(DXVT.Variant))
+        return ConvertHeadingPairsToVTVector(headingPairs);
     }
 
     return null;
@@ -91,7 +96,7 @@ public partial class ContentProperties
   /// </summary>
   /// <param name = "value">The HeadingPairs value to convert.</param>
   /// <returns>VTVector representation of the HeadingPairs.</returns>
-  public static DXVT.VTVector? ConvertVTVectorToHeadingPairs(HeadingPairs? value)
+  public static DXVT.VTVector? ConvertHeadingPairsToVTVector(HeadingPairs? value)
   {
     if (value == null)
       return null;
@@ -119,12 +124,23 @@ public partial class ContentProperties
   /// current conversion logic.</param>
   /// <returns>A list of strings representing the titles contained in the OpenXml TitlesOfParts element; or null if the input is
   /// not a valid TitlesOfParts element or contains no titles.</returns>
-  private static object? ConvertFromOpenXmlTitlesOfParts(object? openXmlElement, Type modelType)
+  private static object? ConvertTitlesOfPartsFromOpenXml(object? openXmlElement, Type modelType)
   {
     if (openXmlElement is DXEP.TitlesOfParts titlesOfParts)
     {
       var variant = titlesOfParts.VTVector;
-      return variant?.AsStringList();
+      if (variant != null)
+      {
+        var stringList = variant.AsStringList();
+        if (stringList != null)
+          return new TitlesOfParts();
+      }
+    }
+    if (openXmlElement is DXVT.VTVector vtVector)
+    {
+      var stringList = vtVector.AsStringList();
+      if (stringList != null)
+        return new TitlesOfParts(stringList);
     }
 
     return null;
@@ -139,12 +155,14 @@ public partial class ContentProperties
   /// <param name = "modelObject">The model object to convert. Must be a DocumentModel.StringList representing the titles of parts, or null.</param>
   /// <param name = "openXmlType">The target OpenXml type. Conversion is performed only if this is typeof(DXEP.TitlesOfParts).</param>
   /// <returns>An instance of DXEP.TitlesOfParts if conversion is successful; otherwise, null.</returns>
-  private static object? ConvertToOpenXmlTitlesOfParts(object? modelObject, Type openXmlType)
+  private static object? ConvertTitlesOfPartsToOpenXml(object? modelObject, Type openXmlType)
   {
-    if (openXmlType == typeof(DXEP.TitlesOfParts))
+    if (modelObject is DM.TitlesOfParts titlesOfParts)
     {
-      if (modelObject is DocumentModel.StringList titlesOfParts)
+      if (openXmlType == typeof(DXEP.TitlesOfParts))
         return new DXEP.TitlesOfParts(titlesOfParts.AsVTVector()!);
+      if (openXmlType == typeof(DXVT.VTVector) || openXmlType == typeof(DXVT.Variant))
+        return titlesOfParts.AsVTVector();
     }
 
     return null;
@@ -156,13 +174,17 @@ public partial class ContentProperties
   /// <param name = "openXmlElement">The Open XML element to convert. This should be an instance of a HyperlinkList or null.</param>
   /// <param name = "modelType">The target model type to which the Open XML element should be converted.</param>
   /// <returns>An object representing the converted HyperlinkList, or null if the input is not a valid HyperlinkList element.</returns>
-  private static object? ConvertFromOpenXmlHyperlinkList(object? openXmlElement, Type modelType)
+  private static object? ConvertHyperlinkListFromOpenXml(object? openXmlElement, Type modelType)
   {
     if (openXmlElement is DXEP.HyperlinkList hyperlinkList)
     {
       var variant = hyperlinkList.VTVector;
       return VTVectorToHyperlinkList(variant);
     }
+    if (openXmlElement is DXVT.VTVector vtVector)
+    {
+      return VTVectorToHyperlinkList(vtVector);
+    } 
 
     return null;
   }
@@ -235,12 +257,14 @@ public partial class ContentProperties
   /// be null.</param>
   /// <param name = "openXmlType">The target Open XML type. Conversion is performed only if this is typeof(DXEP.HyperlinkList).</param>
   /// <returns>An instance of DXEP.HyperlinkList if the conversion is successful; otherwise, null.</returns>
-  private static object? ConvertToOpenXmlHyperlinkList(object? modelObject, Type openXmlType)
+  private static object? ConvertHyperlinkListToOpenXml(object? modelObject, Type openXmlType)
   {
-    if (openXmlType == typeof(DXEP.HyperlinkList))
+    if (modelObject is DocumentModel.HyperlinkList hyperlinkList)
     {
-      if (modelObject is DocumentModel.HyperlinkList hyperlinkList)
-        return new DXEP.HyperlinkList(HyperlinkListToVTVector(hyperlinkList)!);
+      if (openXmlType == typeof(DXEP.HyperlinkList))
+        return new DXEP.HyperlinkList(HyperlinkListToVTVector(hyperlinkList)!);  
+      if (openXmlType == typeof(DXVT.VTVector) || openXmlType == typeof(DXVT.Variant))
+        return HyperlinkListToVTVector(hyperlinkList);
     }
 
     return null;
@@ -284,13 +308,21 @@ public partial class ContentProperties
   /// used.</param>
   /// <returns>A byte array containing the digital signature data if the input is a valid digital signature element with a value;
   /// otherwise, null.</returns>
-  private static object? ConvertFromOpenXmlDigitalSignature(object? openXmlElement, Type modelType)
+  private static object? ConvertDigitalSignatureFromOpenXml(object? openXmlElement, Type modelType)
   {
     if (openXmlElement is DXEP.DigitalSignature digitalSignature)
     {
       var variant = digitalSignature.VTBlob;
       if (variant != null)
-        return new HexBinary(variant.AsByteArray()!);
+      {
+        var byteArray = variant.AsByteArray()!; 
+        return new DigitalSignature(byteArray);
+      }
+    }
+    else if (openXmlElement is DXVT.VTBlob vtBlob)
+    {
+      var byteArray = vtBlob.AsByteArray()!;
+      return new DigitalSignature(byteArray);
     }
 
     return null;
@@ -303,13 +335,15 @@ public partial class ContentProperties
   /// <param name = "openXmlType">The target Open XML type for conversion. Must be typeof(DigitalSignature) to perform the conversion.</param>
   /// <returns>An instance of DigitalSignature if the model object is a byte array and the target type is DigitalSignature;
   /// otherwise, null.</returns>
-  private static object? ConvertToOpenXmlDigitalSignature(object? modelObject, Type openXmlType)
+  private static object? ConvertDigitalSignatureToOpenXml(object? modelObject, Type openXmlType)
   {
-    if (openXmlType == typeof(DXEP.DigitalSignature) && modelObject is HexBinary digitalSignature)
-      return new DXEP.DigitalSignature
-      {
-        VTBlob = new DXVT.VTBlob(new Base64Binary((byte[])digitalSignature))
-      };
+    if (modelObject is HexBinary digitalSignature)
+    {
+      if (openXmlType == typeof(DXEP.DigitalSignature))
+        return new DXEP.DigitalSignature { VTBlob = new DXVT.VTBlob(new Base64Binary((byte[])digitalSignature)) };
+      if (openXmlType == typeof(DXVT.VTBlob) || openXmlType == typeof(DXVT.Variant))
+        return new DXVT.VTBlob(new Base64Binary((byte[])digitalSignature));
+    }
     return null;
   }
 }

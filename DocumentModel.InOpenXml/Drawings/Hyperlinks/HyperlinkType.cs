@@ -15,7 +15,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetUpdatableElement()?.Id);
+    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -27,7 +27,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.InvalidUrl))]
   public string? InvalidUrl
   {
-    get => _InvalidUrl ??= GetProperty<string?>(GetUpdatableElement()?.InvalidUrl);
+    get => _InvalidUrl ??= GetProperty<string?>(GetBackstageElement()?.InvalidUrl);
     set => UpdateField(ref _InvalidUrl, value, nameof(InvalidUrl));
   }
 
@@ -39,7 +39,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Action))]
   public string? Action
   {
-    get => _Action ??= GetProperty<string?>(GetUpdatableElement()?.Action);
+    get => _Action ??= GetProperty<string?>(GetBackstageElement()?.Action);
     set => UpdateField(ref _Action, value, nameof(Action));
   }
 
@@ -51,7 +51,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.TargetFrame))]
   public string? TargetFrame
   {
-    get => _TargetFrame ??= GetProperty<string?>(GetUpdatableElement()?.TargetFrame);
+    get => _TargetFrame ??= GetProperty<string?>(GetBackstageElement()?.TargetFrame);
     set => UpdateField(ref _TargetFrame, value, nameof(TargetFrame));
   }
 
@@ -63,7 +63,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Tooltip))]
   public string? Tooltip
   {
-    get => _Tooltip ??= GetProperty<string?>(GetUpdatableElement()?.Tooltip);
+    get => _Tooltip ??= GetProperty<string?>(GetBackstageElement()?.Tooltip);
     set => UpdateField(ref _Tooltip, value, nameof(Tooltip));
   }
 
@@ -75,7 +75,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.History))]
   public bool? History
   {
-    get => _History ??= GetProperty<bool?>(GetUpdatableElement()?.History);
+    get => _History ??= GetProperty<bool?>(GetBackstageElement()?.History);
     set => UpdateField(ref _History, value, nameof(History));
   }
 
@@ -87,7 +87,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HighlightClick))]
   public bool? HighlightClick
   {
-    get => _HighlightClick ??= GetProperty<bool?>(GetUpdatableElement()?.HighlightClick);
+    get => _HighlightClick ??= GetProperty<bool?>(GetBackstageElement()?.HighlightClick);
     set => UpdateField(ref _HighlightClick, value, nameof(HighlightClick));
   }
 
@@ -99,7 +99,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.EndSound))]
   public bool? EndSound
   {
-    get => _EndSound ??= GetProperty<bool?>(GetUpdatableElement()?.EndSound);
+    get => _EndSound ??= GetProperty<bool?>(GetBackstageElement()?.EndSound);
     set => UpdateField(ref _EndSound, value, nameof(EndSound));
   }
 
@@ -111,7 +111,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType?>(GetUpdatableElement()?.HyperlinkSound);
+    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType?>(GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value, nameof(HyperlinkSound));
   }
 
@@ -124,7 +124,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
     get => _HyperlinkExtensionList ??=
-      GetProperty<HyperlinkExtensionList?>(GetUpdatableElement()?.HyperlinkExtensionList);
+      GetProperty<HyperlinkExtensionList?>(GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value, nameof(HyperlinkExtensionList));
   }
 

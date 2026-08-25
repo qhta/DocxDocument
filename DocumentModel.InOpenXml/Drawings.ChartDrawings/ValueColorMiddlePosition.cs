@@ -14,7 +14,7 @@ public partial class ValueColorMiddlePosition: ModelElement<DXO16DCD.ValueColorM
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorMiddlePosition.NumberColorPosition))]
   public Double? NumberColorPosition
   {
-    get => _NumberColorPosition ??= GetProperty<Double?>(GetUpdatableElement()?.NumberColorPosition);
+    get => _NumberColorPosition ??= GetProperty<Double?>(GetBackstageElement()?.NumberColorPosition);
     set => UpdateField(ref _NumberColorPosition, value, nameof(NumberColorPosition));
   }
 
@@ -26,7 +26,7 @@ public partial class ValueColorMiddlePosition: ModelElement<DXO16DCD.ValueColorM
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorMiddlePosition.PercentageColorPosition))]
   public Double? PercentageColorPosition
   {
-    get => _PercentageColorPosition ??= GetProperty<Double?>(GetUpdatableElement()?.PercentageColorPosition);
+    get => _PercentageColorPosition ??= GetProperty<Double?>(GetBackstageElement()?.PercentageColorPosition);
     set => UpdateField(ref _PercentageColorPosition, value, nameof(PercentageColorPosition));
   }
 

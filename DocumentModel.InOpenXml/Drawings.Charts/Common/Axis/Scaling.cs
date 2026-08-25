@@ -14,7 +14,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.LogBase))]
   public Double? LogBase
   {
-    get => _LogBase ??= GetElement<Double, DXDC.LogBase>(GetUpdatableElement());
+    get => _LogBase ??= GetElement<Double, DXDC.LogBase>(GetBackstageElement());
     set => UpdateField(ref _LogBase, value, nameof(LogBase));
   }
 
@@ -26,7 +26,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.Orientation))]
   public Orientation? Orientation
   {
-    get => _Orientation ??= GetElement<Orientation, DXDC.Orientation>(GetUpdatableElement());
+    get => _Orientation ??= GetElement<Orientation, DXDC.Orientation>(GetBackstageElement());
     set => UpdateField(ref _Orientation, value, nameof(Orientation));
   }
 
@@ -38,7 +38,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MaxAxisValue))]
   public Double? MaxAxisValue
   {
-    get => _MaxAxisValue ??= GetElement<Double, DXDC.MaxAxisValue>(GetUpdatableElement());
+    get => _MaxAxisValue ??= GetElement<Double, DXDC.MaxAxisValue>(GetBackstageElement());
     set => UpdateField(ref _MaxAxisValue, value, nameof(MaxAxisValue));
   }
 
@@ -50,7 +50,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MinAxisValue))]
   public Double? MinAxisValue
   {
-    get => _MinAxisValue ??= GetElement<Double, DXDC.MinAxisValue>(GetUpdatableElement());
+    get => _MinAxisValue ??= GetElement<Double, DXDC.MinAxisValue>(GetBackstageElement());
     set => UpdateField(ref _MinAxisValue, value, nameof(MinAxisValue));
   }
 
@@ -62,7 +62,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetUpdatableElement());
+    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 
