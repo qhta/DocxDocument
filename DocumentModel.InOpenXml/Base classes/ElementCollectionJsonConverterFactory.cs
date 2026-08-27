@@ -19,7 +19,7 @@ namespace DocumentModel
       if (!typeToConvert.IsGenericType)
         return false;
       var genericDef = typeToConvert.GetGenericTypeDefinition();
-      Debug.WriteLine($"genericDef = {genericDef.FullName}");
+      //Debug.WriteLine($"genericDef = {genericDef.FullName}");
       if (genericDef == typeof(ElementCollection<>))
         return true;
       var result = genericDef == typeof(ElementCollection<>) || typeToConvert.BaseType != null && typeToConvert.BaseType.IsGenericType && typeToConvert.BaseType.GetGenericTypeDefinition() == typeof(ElementCollection<>);

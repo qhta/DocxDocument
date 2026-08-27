@@ -3,7 +3,7 @@ namespace DocumentModel.Wordprocessing;
 /// Represents the collection of footnote elements in a WordprocessingML document.
 /// This class provides access to and management of <see cref = "Footnote"/> objects, enabling advanced organization, referencing, and formatting of footnotes throughout the document.
 /// </summary>
-[OpenXmlType(typeof(Footnote))]
+[OpenXmlType(typeof(DXW.Footnotes))]
 [DataContract]
 [XmlRoot("Footnotes", Namespace = "DocumentModel.Wordprocessing")]
 public class Footnotes : ElementCollection<Footnote> //, DXW.Footnotes, DXW.Footnote>

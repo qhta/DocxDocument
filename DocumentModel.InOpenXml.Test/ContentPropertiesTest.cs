@@ -5,6 +5,8 @@
 /// </summary>
 public class ContentPropertiesTest : _AbstractModelTestClass<ContentProperties>
 {
+  /// <inheritdoc />
+  protected override bool TestXmlSerialization() => base.TestXmlSerialization();
 
 
   /// <summary>

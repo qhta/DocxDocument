@@ -3,14 +3,16 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="HexColor"/> structure.
 /// </summary>
-public partial struct HexColor : IXmlSerializable
+public partial struct HexColor : IXmlSerializableObject
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => true;
 
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <returns>Always returns null.</returns>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

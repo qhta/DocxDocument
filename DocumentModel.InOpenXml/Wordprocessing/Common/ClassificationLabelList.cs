@@ -208,7 +208,7 @@ namespace DocumentModel;
 /// };
 /// </code>
 /// </example>
-[OpenXmlType(typeof(ClassificationLabel))]
+[OpenXmlType(typeof(DXO21MLMD.ClassificationLabelList))]
 [DataContract]
 [XmlRoot("ClassificationLabelList", Namespace = "DocumentModel")]
 public partial class ClassificationLabelList : ModelElementCollection<ClassificationLabel, DXO21MLMD.ClassificationLabelList, DXO21MLMD.ClassificationLabel>

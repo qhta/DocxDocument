@@ -3,14 +3,16 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="EMU"/> structure.
 /// </summary>
-public partial class EMU : IXmlSerializable
+public partial class EMU : IXmlSerializableObject
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => true;
 
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <returns>Always returns null.</returns>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

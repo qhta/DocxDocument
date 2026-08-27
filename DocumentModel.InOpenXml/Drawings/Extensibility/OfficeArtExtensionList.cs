@@ -5,7 +5,7 @@ namespace DocumentModel;
 /// This specialized extension list focuses on extending Office Art (DrawingML) capabilities while maintaining
 /// backward compatibility with older Office versions.
 /// </summary>
-[OpenXmlType(typeof(OfficeArtExtension))]
+[OpenXmlType(typeof(DXOD.OfficeArtExtensionList))]
 [DataContract]
 [XmlRoot("OfficeArtExtensionList", Namespace = "DocumentModel")]
 public class OfficeArtExtensionList : ModelElementCollection<OfficeArtExtension, DXOD.OfficeArtExtensionList, DXD.Extension>

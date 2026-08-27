@@ -3,8 +3,6 @@ namespace DocumentModel;
 ///   Represents an extension element for adding additional information to other elements.
 /// </summary>
 [OpenXmlType(typeof(DXD.Extension))]
-[DataContract]
-[XmlRoot("Extension", Namespace = "DocumentModel")]
 public partial class Extension<T> : ModelElement<T>, IExtension where T : DX.OpenXmlElement
 {
   /// <summary>

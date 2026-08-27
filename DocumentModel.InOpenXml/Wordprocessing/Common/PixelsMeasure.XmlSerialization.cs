@@ -2,13 +2,18 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref = "PixelsMeasure"/> structure.
 /// </summary>
-public partial class PixelsMeasure : IXmlSerializable
+public partial class PixelsMeasure : IXmlSerializableObject
 {
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
+  bool IXmlSerializableObject.ShouldSerialize() => true;
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
+
   /// <summary>
   /// Deserializes the <see cref = "PixelsMeasure"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).

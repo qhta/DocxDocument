@@ -8,8 +8,6 @@ namespace DocumentModel;
 ///   Supports initialization from an existing collection and advanced collection management for WordprocessingML or other OpenXml-based elements.
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
-[DataContract]
-[XmlRoot("ModelElementCollection", Namespace = "DocumentModel")]
 [LazyLoad]
 public partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement
   where ItemType : ModelElement
@@ -78,7 +76,8 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   {
     get
     {
-      TryLazyLoad();
+      if (IsLazyLoadEnabled)
+        TryLazyLoad();
       return base.Items;
     }
   }
@@ -92,13 +91,11 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
     get
     {
       if (HasDirectAccess)
-      {
         return GetSourceElements().Count(AcceptSourceItem);
-      }
+
       if (IsLazyLoadEnabled)
-      {
         TryLazyLoad();
-      }
+      
       return Items.Count;
     }
   }
@@ -114,14 +111,11 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   public override bool IsEmpty()
   {
     if (HasDirectAccess)
-    {
-
       return !GetSourceElements().Any(AcceptSourceItem);
-    }
+
     if (IsLazyLoadEnabled)
-    {
       TryLazyLoad();
-    }
+
     return !Items.Any();
   }
 
@@ -136,16 +130,20 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
     {
       if (HasDirectAccess)
         throw new ApplicationException("Cannot access item by integer index when HasDirectAccess is true.");
+
       if (IsLazyLoadEnabled)
         TryLazyLoad(index);
+
       return Items[index];
     }
     set
     {
       if (HasDirectAccess)
         throw new ApplicationException("Cannot access item by integer index when HasDirectAccess is true.");
+
       if (IsLazyLoadEnabled)
         TryLazyLoad(index);
+
       Items[index] = value;
     }
   }
@@ -171,13 +169,8 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   {
     if (SourceCollection is null)
       throw new ApplicationException("Can't enumerate source elements because the source collection is null.");
-    //int elementIndex = 0;
     foreach (var element in SourceCollection)
     {
-      //var str = $"Yielding element[{elementIndex++}]: {element.GetType().Name}";
-      //if (element.GetType().Name == "Paragraph")
-      //  str += " " + element.GetAttribute("paraId", "http://schemas.microsoft.com/office/word/2010/wordml").Value;
-      //Debug.WriteLine(str);
       yield return element;
     }
   }
@@ -189,12 +182,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   {
     OpenXmlModelConverter.Init();
 
-    //// yield already-loaded items first
-    //foreach (var existing in base.Items)
-    //  yield return existing;
-
-
-    //int alreadyLoaded = base.Items.Count;
     var sourceCollection = GetSourceElements();  
     foreach (var openXmlItem in sourceCollection)
     {

@@ -192,7 +192,12 @@ public static class XmlSerializationHelper
   /// <param name="visitedTypes">A list of types that have already been visited to prevent infinite recursion.</param>
   private static void GetKnownTypesRecursive(Type? aType, HashSet<Type> knownTypes, List<Type> visitedTypes)
   {
-    if (aType != null && aType != typeof(object))
+    if (aType == null) return;
+    if (aType.ContainsGenericParameters) return;
+    if (aType.IsGenericTypeDefinition) return;
+    if (aType.IsInterface) return;
+    if (aType.IsAbstract && aType != typeof(string)) return;
+    if (aType != typeof(object))
     {
       if (visitedTypes.Contains(aType))
         return;
@@ -438,6 +443,10 @@ public static class XmlSerializationHelper
     var knownTypes = GetModelTypes();
     foreach (var type in knownTypes)
     {
+      if (type.ContainsGenericParameters)
+        throw new ApplicationException($"In InitTypeCache {type} contains generic parameters");
+      if (type.IsAbstract)
+        throw new ApplicationException($"In InitTypeCache {type} is an abstract type");
       var elementName = type.GetElementName();
       if (elementName == null)
         continue;

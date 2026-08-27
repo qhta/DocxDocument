@@ -12,6 +12,10 @@ public partial class ContentProperties
   /// elements.</remarks>
   public new static void RegisterOpenXmlConversion()
   {
+    if (registered)
+      return;
+
+    registered = true;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HeadingPairs)] = ConvertHeadingPairsFromOpenXml;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.TitlesOfParts)] = ConvertTitlesOfPartsFromOpenXml;
     OpenXmlModelConverter.ConvertFromOpenXmlDelegates[typeof(DXEP.HyperlinkList)] = ConvertHyperlinkListFromOpenXml;
@@ -21,6 +25,8 @@ public partial class ContentProperties
     OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.HyperlinkList)] = ConvertHyperlinkListToOpenXml;
     OpenXmlModelConverter.ConvertToOpenXmlDelegates[typeof(DM.DigitalSignature)] = ConvertDigitalSignatureToOpenXml;
   }
+
+  private static bool registered;
 
   /// <summary>
   /// Converts an Open XML HeadingPairs element to its corresponding domain model representation.
@@ -133,7 +139,7 @@ public partial class ContentProperties
       {
         var stringList = variant.AsStringList();
         if (stringList != null)
-          return new TitlesOfParts();
+          return new TitlesOfParts(stringList);
       }
     }
     if (openXmlElement is DXVT.VTVector vtVector)

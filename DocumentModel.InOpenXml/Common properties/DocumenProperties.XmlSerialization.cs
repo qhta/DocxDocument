@@ -7,19 +7,17 @@ namespace DocumentModel;
 /// <summary>
 /// Provides XML serialization support for the <see cref="DocumentProperty"/> class.
 /// </summary>
-public partial class DocumentProperties : IXmlSerializable
+public partial class DocumentProperties : IXmlSerializableObject
 {
   static DocumentProperties()
   {
     // Register known types for XML serialization
     TypeToStringConverter.RegisterType(typeof(DocumentProperty));
   }
-
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
-  XmlSchema? IXmlSerializable.GetSchema() => null;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   void IXmlSerializable.ReadXml(XmlReader reader)
   {

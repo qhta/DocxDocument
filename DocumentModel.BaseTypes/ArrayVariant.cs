@@ -97,6 +97,12 @@ public partial class ArrayVariant : Variant, ICollection<object?>, IEquatable<Ar
   }
 
   /// <summary>
+  /// Checks if the array is empty (i.e., has no elements).
+  /// </summary>
+  /// <returns></returns>
+  public override bool IsEmpty() => base.IsEmpty() ||_items == null || _items.Length == 0;
+
+  /// <summary>
   /// Gets the variant type of the value represented by this instance.
   /// </summary>
   [XmlIgnore] public new VariantType VariantType => VariantType.Array;

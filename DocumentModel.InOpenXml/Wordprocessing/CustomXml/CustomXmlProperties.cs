@@ -3,7 +3,7 @@ namespace DocumentModel.Wordprocessing;
 /// Represents the set of properties applied to a parent custom XML element in a WordprocessingML document.
 /// This class extends <see cref = "ElementCollection{CustomXmlAttribute}"/> and provides a property for placeholder text, enabling advanced schema-based processing, annotation, and user guidance for custom XML markup.
 /// </summary>
-[OpenXmlType(typeof(CustomXmlAttribute))]
+[OpenXmlType(typeof(DXW.CustomXmlProperties))]
 [DataContract]
 [XmlRoot("CustomXmlProperties", Namespace = "DocumentModel.Wordprocessing")]
 public partial class CustomXmlProperties : ModelElementCollection<CustomXmlAttribute, DXW.CustomXmlProperties, DX.OpenXmlElement>

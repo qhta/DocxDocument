@@ -404,7 +404,7 @@ public sealed partial class TableMeasure : UniversalMeasure, IComparable<TableMe
   public bool Equals(TableMeasure? other)
   {
     if (other == null)
-      return IsEmpty;
+      return IsEmpty();
     if (other.Type != Type)
       throw new ArgumentException($"Cannot compare TableMeasure of type {Type} to TableMeasure of type {other.Type}.");
     if (Type == TableMeasureType.Auto || Type == TableMeasureType.Nil)

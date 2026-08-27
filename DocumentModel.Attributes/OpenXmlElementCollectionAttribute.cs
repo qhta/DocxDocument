@@ -7,7 +7,7 @@
 /// This parameter is mandatory.</param>
 /// <param name="order">Optional order of the Open XML element in the parent element.
 /// Default is 0.</param>
-[AttributeUsage(AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
+[AttributeUsage(AttributeTargets.Property | AttributeTargets.Class, Inherited = true, AllowMultiple = false)]
 public class OpenXmlElementCollectionAttribute(Type openXmlType) : Attribute
 {
 

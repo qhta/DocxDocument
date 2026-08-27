@@ -3,13 +3,18 @@ namespace DocumentModel.Drawings;
 /// <summary>
 /// Provides XML serialization support for the <see cref = "PercentageTransformation"/> structure.
 /// </summary>
-public partial class PercentageTransformation<T>: IXmlSerializable
+public partial class PercentageTransformation<T>: IXmlSerializableObject
 {
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
+
   /// <summary>
   /// Deserializes the instance from XML.
   /// </summary>

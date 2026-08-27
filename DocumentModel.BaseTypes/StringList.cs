@@ -71,6 +71,12 @@ public partial class StringList : ICollection, ICollection<string>, IEquatable<S
   }
 
   /// <summary>
+  /// Checks if the StringList is empty (contains no items).
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => _list.Count == 0;
+
+  /// <summary>
   /// Attempts to parse the specified string into a new StringList instance.
   /// </summary>
   /// <param name="str">The string to parse into a StringList.</param>
@@ -165,6 +171,17 @@ public partial class StringList : ICollection, ICollection<string>, IEquatable<S
   /// </summary>
   /// <value>Always returns <see langword="false"/> as this collection is not read-only.</value>
   public bool IsReadOnly => false;
+
+  /// <summary>
+  /// Gets or sets the item at the specified index.
+  /// </summary>
+  /// <param name="index">The zero-based index of the item to get or set.</param>
+  /// <returns>The string value at the specified index.</returns>
+  public string this[int index]
+  {
+    get => _list[index];
+    set => _list[index] = value;
+  }
 
   /// <summary>
   /// Returns a string that represents the current object.

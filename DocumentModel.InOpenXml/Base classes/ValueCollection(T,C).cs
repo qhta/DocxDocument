@@ -5,8 +5,6 @@ namespace DocumentModel;
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of items contained in the value collection.</typeparam>
 /// <typeparam name = "OpenXmlCollectionType">Specifies the type of the OpenXml collection element being wrapped and synchronized.</typeparam>
-[DataContract]
-[XmlRoot("ValueCollection", Namespace = "DocumentModel")]
 public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : ElementCollection<ItemType>, IWordprocessingDocumentAware where ItemType : notnull where OpenXmlCollectionType : DX.OpenXmlElement
 {
   /// <summary>
@@ -47,7 +45,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public DXPP.WordprocessingDocument? WordprocessingDocument { get; private set; }
+  public override DXPP.WordprocessingDocument? WordprocessingDocument { get; protected set; }
 
 
   /// <summary>
@@ -72,7 +70,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   {
     DataSource = openXmlElement;
     if (SourceOpenXmlCompositeElement != null && this.GetType().GetCustomAttribute<DirectAccessAttribute>() == null)
-      LoadData(SourceOpenXmlCompositeElement);
+      LoadData(SourceOpenXmlCompositeElement, "Create");
     InitCollectionChangedEventHandler();
   }
 
@@ -89,7 +87,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
       if (e.Action == NotifyCollectionChangedAction.Add || e.Action == NotifyCollectionChangedAction.Remove || e.Action == NotifyCollectionChangedAction.Replace || e.Action == NotifyCollectionChangedAction.Reset)
       {
         //Debug.WriteLine($"Updating data for OpenXmlCollection: {SourceOpenXmlCompositeElement}");
-        UpdateData(SourceOpenXmlCompositeElement);
+        UpdateData(SourceOpenXmlCompositeElement, "Init");
       }
     };
   }
@@ -98,7 +96,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Attaches this value collection to the specified WordprocessingDocument.
   /// </summary>
   /// <param name = "wordprocessingDocument">The WordprocessingDocument to attach to.</param>
-  public virtual void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
   }
@@ -110,7 +108,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// ensuring that the current instance is initialized and ready for further operations. If the document is already
   /// attached, calling this method will reload its data.</remarks>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and load data from. Cannot be null.</param>
-  public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
     LoadBackstageData("AttachAndLoad");
@@ -120,7 +118,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// Attaches the specified WordprocessingDocument to the current instance and updates its data.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and update. Cannot be null.</param>
-  public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
     UpdateBackstageObject("AttachAndUpdate");
@@ -130,7 +128,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Detaches this value collection from the attached document, clearing the underlying OpenXml element reference.
   ///   After detaching, further access to OpenXml properties is not possible until re-attached.
   /// </summary>
-  public virtual void Detach()
+  public override void Detach()
   {
     WordprocessingDocument = null;
     SetBackstageObject(null, "Detach");
@@ -192,11 +190,12 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Sets the isLoading flag to true while loading data to avoid unnecessary updates by collection change events.
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to load data from.</param>
-  public new bool LoadData(object openXmlObject)
+  /// <param name="context">An optional context object for the load operation.</param>
+  public override bool LoadData(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
-      return LoadDataCollection(openXmlModeledElement);
+      return LoadDataCollection(openXmlModeledElement, context);
     }
     return false;
   }
@@ -206,7 +205,8 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Must be implemented by derived classes to define the mapping logic.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The OpenXml collection to load data from.</param>
-  protected abstract bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection);
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected abstract bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context);
 
   /// <summary>
   ///   Stores data from this value collection to the specified OpenXml element.
@@ -214,11 +214,11 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   /// <param name = "openXmlObject">The OpenXml element to store data to.</param>
   /// <param name = "context">An optional context object for the update operation.</param>
-  public override bool UpdateData(object openXmlObject, object? context = null)
+  public override bool UpdateData(object openXmlObject, object? context)
   {
     if (openXmlObject is OpenXmlCollectionType openXmlModeledElement)
     {
-      return UpdateDataCollection(openXmlModeledElement);
+      return UpdateDataCollection(openXmlModeledElement, context);
     }
     return false;
   }
@@ -228,5 +228,6 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Must be implemented by derived classes to define the mapping logic.
   /// </summary>
   /// <param name = "openXmlModeledCollection">The OpenXml collection to store data to.</param>
-  protected abstract bool UpdateDataCollection(OpenXmlCollectionType openXmlModeledCollection);
+  /// <param name="context">An optional context object for the update operation.</param>
+  protected abstract bool UpdateDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context);
 }

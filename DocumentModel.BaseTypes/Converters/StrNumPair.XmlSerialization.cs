@@ -3,14 +3,16 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="StrNumPair"/> structure.
 /// </summary>
-public partial struct StrNumPair : IXmlSerializable
+public partial struct StrNumPair : IXmlSerializableObject
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <returns>Always returns null.</returns>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

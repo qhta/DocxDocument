@@ -735,6 +735,8 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = OpenXmlPropertyMap.GetOpenXmlProperty(modelProperty, openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanRead)
     {
+      if (modelProperty.Name=="HeadingPairs")
+        Debug.Assert(true);
       var openXmlValue = openXmlProperty.GetValue(openXmlObject);
       if (openXmlValue != null)
       {

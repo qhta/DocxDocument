@@ -12,7 +12,7 @@ namespace DocumentModel.CustomXml;
 ///   <see cref = "SchemaLibrary"/> or from external schema sources, providing flexibility in schema management
 ///   and enabling both self-contained documents and documents that reference standard industry schemas.
 /// </remarks>
-[OpenXmlType(typeof(SchemaReference))]
+[OpenXmlElementCollection(typeof(DXCXDP.SchemaReference))]
 [DataContract]
 [XmlRoot("SchemaReferences", Namespace = "DocumentModel.CustomXml")]
 public class SchemaReferences : ElementCollection<SchemaReference>

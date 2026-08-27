@@ -56,6 +56,12 @@ public partial class Base64Binary : IEquatable<Base64Binary>
   }
 
   /// <summary>
+  /// Checks if the underlying byte array is empty (has zero length).
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => value.Length == 0;
+
+  /// <summary>
   ///   Gets the number of bytes represented by this value.
   /// </summary>
   public int Length => value?.Length ?? 0;

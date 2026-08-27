@@ -34,6 +34,7 @@ public sealed partial class CustomProperty : DocumentProperty
   public CustomProperty(CustomProperties propertiesCollection) : this()
   {
     SetCollection(propertiesCollection);
+    OpenXmlCustomProperty = new DXCP.CustomDocumentProperty();
   }
 
   /// <summary>
@@ -73,7 +74,9 @@ public sealed partial class CustomProperty : DocumentProperty
   /// Format identifier (FormatId) for the custom document property in OpenXml.
   /// </summary>
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.FormatId))]
-  public Guid? FormatId { get => _FormatId;
+  public Guid? FormatId
+  {
+    get => _FormatId;
     // ReSharper disable once ValueParameterNotUsed
     set { /* this setter is intentionally left blank */}
   }
@@ -106,7 +109,7 @@ public sealed partial class CustomProperty : DocumentProperty
   {
     get
     {
-      if (base.Value!=null)
+      if (base.Value != null)
         return base.Value;
 
       if (OpenXmlCustomProperty != null)
@@ -134,20 +137,13 @@ public sealed partial class CustomProperty : DocumentProperty
   {
     if (OpenXmlCustomProperty != null)
     {
-      //try
-      //{
       ContentProperties.RegisterOpenXmlConversion();
-        var valElement = VariantConverter.CreateOpenXmlElement(value);
-        var openXmlElement = OpenXmlCustomProperty.FirstChild;
-        if (openXmlElement != null)
-          openXmlElement.Remove();
-        OpenXmlCustomProperty.Append(valElement);
-      //}
-      //catch (Exception e)
-      //{
-      //  throw new InvalidOperationException(
-      //    $"Failed to set the value of the custom property '{Name}'.", e);
-      //}
+      var valElement = VariantConverter.CreateOpenXmlElement(value);
+      var openXmlElement = OpenXmlCustomProperty.FirstChild;
+      if (openXmlElement != null)
+        openXmlElement.Remove();
+      OpenXmlCustomProperty.Append(valElement);
+
     }
   }
 

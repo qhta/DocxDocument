@@ -3,12 +3,16 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="DocumentProperty"/> class.
 /// </summary>
-public partial class ModelElement : IXmlSerializable
+public partial class ModelElement : IXmlSerializableObject
 {
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   private static void RegisterStringConverters()
@@ -257,6 +261,8 @@ public partial class ModelElement : IXmlSerializable
     {
       foreach (var property in elementProperties)
       {
+        if (property.Name== "DigitalSignature")
+          Debug.Assert(true);
         var value = property.GetValue(this);
         if (value != null)
         {
@@ -276,14 +282,11 @@ public partial class ModelElement : IXmlSerializable
           }
           else
           {
-            if (value is IXmlSerializable xmlSerializable)
+            if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
             {
-              if (value is ModelElement modelElement && !modelElement.IsEmpty())
-              {
-                writer.WriteStartElement(elementName);
-                xmlSerializable.WriteXml(writer);
-                writer.WriteEndElement();
-              }
+              writer.WriteStartElement(elementName);
+              xmlSerializable.WriteXml(writer);
+              writer.WriteEndElement();
             }
           }
         }

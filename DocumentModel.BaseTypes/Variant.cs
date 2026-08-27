@@ -275,10 +275,16 @@ public partial class Variant : IConvertible, IEquatable<Variant>
   }
 
   /// <summary>
+  /// Determines whether the variant is empty (i.e., has no value).
+  /// </summary>
+  /// <returns></returns>
+  public virtual bool IsEmpty() => _variantType == VariantType.Empty || _value == null;
+
+  /// <summary>
   /// Returns the variant type of the value.
   /// </summary>
   [XmlIgnore]
-  public virtual VariantType VariantType { get => _variantType; }
+  public virtual VariantType VariantType => _variantType;
 
   /// <summary>
   /// Returns the type name of the value.

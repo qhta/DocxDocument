@@ -2,13 +2,18 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref = "HeightMeasure"/> structure.
 /// </summary>
-public partial class HeightMeasure : IXmlSerializable
+public partial class HeightMeasure : IXmlSerializableObject
 {
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
+
   /// <summary>
   /// Deserializes the <see cref = "HeightMeasure"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).

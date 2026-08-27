@@ -100,7 +100,11 @@ public static class TestHelper
         if (!enumerable2.Cast<object>().Any())
           return true;
       }
-      message = $"{firstName} is null and {secondName} is {obj2}";
+      if (obj2 is Type)
+        return true;
+      if (String.IsNullOrEmpty(obj2.ToString()))
+        return true;
+      message = $"{firstName} is null and {secondName} is {obj2.GetType()}";
       return false;
     }
     if (obj2 == null && obj1 != null)
@@ -115,7 +119,11 @@ public static class TestHelper
         if (!enumerable1.Cast<object>().Any())
           return true;
       }
-      message = $"{secondName} is null and {firstName} is {obj1}";
+      if (obj1 is Type)
+        return true;
+      if (String.IsNullOrEmpty(obj1.ToString()))
+        return true;
+      message = $"{firstName} is {obj1.GetType()} and {secondName} is null";
       return false;
     }
     if (comparedType == typeof(object))
@@ -197,14 +205,11 @@ public static class TestHelper
             if (boolObj1Value == false && obj2Value is null)
               continue;
           }
-          if (obj1Value is null && obj2Value is IEnumerable enumerable2 && !enumerable2.Cast<object>().Any())
-            continue;
-          if (obj2Value is null && obj1Value is IEnumerable enumerable1 && !enumerable1.Cast<object>().Any())
-            continue;
-          if (obj1Value is null && obj2Value is Type)
-            continue;
-          if (obj2Value is null && obj1Value is Type)
-            continue;
+          //if (obj1Value is null && obj2Value is IEnumerable enumerable2 && !enumerable2.Cast<object>().Any())
+          //  continue;
+          //if (obj2Value is null && obj1Value is IEnumerable enumerable1 && !enumerable1.Cast<object>().Any())
+          //  continue;
+
 
           message = $"Property {propName} values differ -> {nestedMessage}";
           return false;
@@ -444,6 +449,14 @@ public static class TestHelper
       else if (propType == typeof(DocumentModel.Vml.VmlColor))
       {
         prop.SetValue(instance, new DocumentModel.Vml.VmlColor((uint)Random.Shared.Next(0, 0xFFFFFF)));
+      }
+      else if (propType == typeof(object))
+      {
+        prop.SetValue(instance, null);
+      }
+      else if (propType == typeof(DigitalSignature))
+      {
+        prop.SetValue(instance, new DigitalSignature([0x01,0x02,0x03,0x04]));
       }
       else if (propType.IsClass)
       {

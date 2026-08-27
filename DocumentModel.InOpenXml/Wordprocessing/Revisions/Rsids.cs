@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("Rsids")]
-[OpenXmlType(typeof(HexInt))]
+[OpenXmlType(typeof(DXW.Rsids))]
 public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
 {
   /// <summary>
@@ -13,6 +13,7 @@ public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
   public Rsids()
   {
   }
+
   /// <summary>
   /// Initializing constructor.
   /// </summary>
@@ -29,7 +30,8 @@ public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
   /// <remarks>If the collection is empty or the first element does not match the root revision save ID from the
   /// provided Rsids object, the method inserts the root revision save ID at the beginning of the collection.</remarks>
   /// <param name="rsids">The Rsids object containing the root revision save ID to be loaded into the collection.</param>
-  protected override bool LoadDataCollection(DXW.Rsids rsids)
+  /// <param name="context">An optional context object for the load operation.</param>
+  protected override bool LoadDataCollection(DXW.Rsids rsids, object? context)
   {
     if (!IsLoading)
     {
@@ -59,7 +61,8 @@ public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
   /// Store data from this instance to the specified wordprocessingDocument. Data is stored to the wordprocessingDocument's DocumentSettings.
   /// </summary>
   /// <param name="rsids"></param>
-  protected override bool UpdateDataCollection(DXW.Rsids rsids)
+  /// <param name="context">An optional context object for the update operation.</param>
+  protected override bool UpdateDataCollection(DXW.Rsids rsids, object? context)
   {
     if (this.Count > 0)
     {

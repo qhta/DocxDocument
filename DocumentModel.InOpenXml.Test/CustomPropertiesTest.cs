@@ -107,7 +107,8 @@ public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
   /// <returns>The updated collection of custom properties from the document after the new data has been added.</returns>
   public static CustomProperties UpdateCustomProperties(Document document, CustomProperties data)
   {
-    data.Add(new CustomProperty { Name = "CustomTitle", Value = "Updated Title" });
+    var newItem = new CustomProperty { Name = "CustomTitle", Value = "Updated Title" };
+    data.Add(newItem);
     return document.CustomProperties;
   }
 

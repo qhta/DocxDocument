@@ -6,8 +6,6 @@ namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
-[DataContract]
-[XmlRoot("ContentItemsCollection", Namespace = "DocumentModel")]
 [LazyLoad]
 public abstract partial class ContentItemsCollection<ItemType> : ModelElementCollection<ItemType, DX.OpenXmlCompositeElement>
   where ItemType : ModelElement

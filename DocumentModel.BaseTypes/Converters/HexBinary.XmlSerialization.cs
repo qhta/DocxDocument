@@ -1,15 +1,15 @@
 ﻿namespace DocumentModel;
 
-public partial class HexBinary : IXmlSerializable
+public partial class HexBinary : IXmlSerializableObject
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   /// <summary>
-  ///   Returns null to indicate this type has no XML schema.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <remarks>
-  ///   HexBinary is serialized as simple string content, so no XML schema definition is required.
-  /// </remarks>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

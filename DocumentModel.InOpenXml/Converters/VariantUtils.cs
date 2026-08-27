@@ -780,9 +780,10 @@ public static class VariantUtils
             baseType = DXVT.VectorBaseValues.Variant;
         }
       }
-      else
-        if (TypeToVectorBase.TryGetValue(value.GetType(), out var values))
-          baseType = values;
+      else if (value.GetType() == typeof(object))
+        return null;
+      if (TypeToVectorBase.TryGetValue(value!.GetType(), out var values))
+        baseType = values;
     }
 
     if (baseType == DXVT.VectorBaseValues.Variant)

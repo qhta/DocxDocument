@@ -4,8 +4,6 @@ namespace DocumentModel;
 /// <summary>
 /// Represents a collection of model elements.
 /// </summary>
-/// <typeparam name = "ItemType">The type of elements contained in the collection.</typeparam>
-[DataContract]
 [XmlRoot("ElementCollection", Namespace = "DocumentModel")]
 
 public abstract partial class ElementCollection<ItemType> : ModelElement, IElementCollection<ItemType>,
@@ -134,9 +132,9 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
 
     if (!IsLoading)
     {
-      var openXmlElement = GetBackstageObject(null);
+      var openXmlElement = GetBackstageObject(args);
       if (openXmlElement != null)
-        UpdateData(openXmlElement, args.Action.ToString());
+        UpdateData(openXmlElement, args);
     }
 
     CollectionChanged?.Invoke(this, args);

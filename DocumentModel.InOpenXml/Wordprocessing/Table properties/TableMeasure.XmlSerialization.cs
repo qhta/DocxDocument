@@ -2,13 +2,18 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref = "TableMeasure"/> structure.
 /// </summary>
-public partial class TableMeasure : IXmlSerializable
+public partial class TableMeasure : IXmlSerializableObject
 {
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
+
   /// <summary>
   /// Deserializes the <see cref = "TableMeasure"/> value from XML.
   /// Accepts numeric values and values with unit suffixes (mm, cm, pt, in).

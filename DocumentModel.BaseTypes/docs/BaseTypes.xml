@@ -87,6 +87,12 @@
             </remarks>
             <exception cref="T:System.ArgumentException">Thrown when <paramref name="upperBounds"/> is less than <paramref name="lowerBounds"/>.</exception>
         </member>
+        <member name="M:DocumentModel.ArrayVariant.IsEmpty">
+            <summary>
+            Checks if the array is empty (i.e., has no elements).
+            </summary>
+            <returns></returns>
+        </member>
         <member name="P:DocumentModel.ArrayVariant.VariantType">
             <summary>
             Gets the variant type of the value represented by this instance.
@@ -447,11 +453,10 @@
             </para>
             </remarks>
         </member>
-        <member name="M:DocumentModel.ArrayVariant.System#Xml#Serialization#IXmlSerializable#GetSchema">
+        <member name="M:DocumentModel.ArrayVariant.DocumentModel#IXmlSerializableObject#ShouldSerialize">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Checks if the instance is empty and should be serialized.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.ArrayVariant.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -560,6 +565,12 @@
               Initializes a new instance of the <see cref="T:DocumentModel.Base64Binary"/> class from a byte array.
             </summary>
             <param name="val">The byte array to wrap.</param>
+        </member>
+        <member name="M:DocumentModel.Base64Binary.IsEmpty">
+            <summary>
+            Checks if the underlying byte array is empty (has zero length).
+            </summary>
+            <returns></returns>
         </member>
         <member name="P:DocumentModel.Base64Binary.Length">
             <summary>
@@ -705,15 +716,15 @@
               </para>
             </remarks>
         </member>
-        <member name="M:DocumentModel.Base64Binary.GetSchema">
+        <member name="M:DocumentModel.Base64Binary.DocumentModel#IXmlSerializableObject#ShouldSerialize">
             <summary>
-              Returns the XML schema for Base64Binary serialization.
+            Checks if the instance is empty and should be serialized.
             </summary>
-            <returns>Always returns <see langword="null"/> as no custom schema is required.</returns>
-            <remarks>
-              Base64Binary uses the standard xs:base64Binary schema type defined in XML Schema.
-              No custom schema definition is necessary.
-            </remarks>
+        </member>
+        <member name="M:DocumentModel.Base64Binary.System#Xml#Serialization#IXmlSerializable#GetSchema">
+            <summary>
+            Gets the XML schema for the object. This method is not implemented and returns null.
+            </summary>
         </member>
         <member name="M:DocumentModel.Base64Binary.ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -1101,11 +1112,15 @@
             </summary>
             <returns>A double value representing the percentage.</returns>
         </member>
+        <member name="M:DocumentModel.BytePercent.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.BytePercent.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.BytePercent.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -1443,11 +1458,15 @@
             Note: 1 hundredth-point = 0.01 points = 1/7200 inch.
             </remarks>
         </member>
+        <member name="M:DocumentModel.CPS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.CPS.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.CPS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -1674,11 +1693,15 @@
             Supports implicit conversions to/from numeric types and string representations with an optional "°" suffix.
             </summary>
         </member>
+        <member name="M:DocumentModel.Degrees.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.Degrees.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.Degrees.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -2120,11 +2143,15 @@
               There are 914400 EMUs per inch.
             </summary>
         </member>
+        <member name="M:DocumentModel.EMU.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.EMU.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.EMU.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -2374,13 +2401,15 @@
               </para>
             </remarks>
         </member>
+        <member name="M:DocumentModel.HexBinary.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexBinary.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexBinary is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexBinary.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -2453,6 +2482,12 @@
             <exception cref="T:System.InvalidOperationException">
               Thrown when the string length is odd.
             </exception>
+        </member>
+        <member name="M:DocumentModel.HexBinary.IsEmpty">
+            <summary>
+            Checks if the underlying hexadecimal string is empty or null.
+            </summary>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.HexBinary.Parse(System.String)">
             <summary>
@@ -2626,13 +2661,15 @@
               Represents a byte value encoded as a hexadecimal string (2 hex digits) for use in Office Open XML documents.
             </summary>
         </member>
+        <member name="M:DocumentModel.HexByte.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexByte.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexByte is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexByte.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -3151,13 +3188,15 @@
               </para>
             </remarks>
         </member>
+        <member name="M:DocumentModel.HexChar.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexChar.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexChar is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexChar.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -3741,11 +3780,15 @@
             The 0xFFFFFFFF is a special value named "auto"
             </remarks>
         </member>
+        <member name="M:DocumentModel.HexColor.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexColor.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.HexColor.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -4135,13 +4178,15 @@
               </para>
             </remarks>
         </member>
+        <member name="M:DocumentModel.HexInt.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexInt.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexInt is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexInt.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -4732,13 +4777,15 @@
             Ensures consistent 16-character formatting, seamless .NET type integration, and efficient equality checks.
             </summary>
         </member>
+        <member name="M:DocumentModel.HexLong.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexLong.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexInt is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexLong.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -5175,13 +5222,15 @@
             </para>
             </summary>
         </member>
+        <member name="M:DocumentModel.HexPercent.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HexPercent.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-              Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-              HexPercent is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.HexPercent.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -5452,11 +5501,15 @@
             Note: 1 half-point = 0.5 points = 1/144 inch.
             </remarks>
         </member>
+        <member name="M:DocumentModel.HPS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.HPS.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.HPS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -5712,11 +5765,15 @@
             </list>
             </remarks>
         </member>
+        <member name="M:DocumentModel.ListOf`1.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.ListOf`1.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.ListOf`1.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -5789,6 +5846,12 @@
             </list>
             <para>Parsing is deferred until the list is accessed or <see cref="P:DocumentModel.ListOf`1.InnerText"/> is read.</para>
             </remarks>
+        </member>
+        <member name="M:DocumentModel.ListOf`1.IsEmpty">
+            <summary>
+            Determines whether the list is empty (contains no items).
+            </summary>
+            <returns></returns>
         </member>
         <member name="P:DocumentModel.ListOf`1.InnerText">
             <summary>
@@ -6626,11 +6689,15 @@
             Conversion to/from double and single precision floating-point types involves scaling by 100 to support fractional percentages.
             </summary>
         </member>
+        <member name="M:DocumentModel.Percentage.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.Percentage.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.Percentage.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -6935,11 +7002,15 @@
             Note: 1 point = 1/72 inch.
             </remarks>
         </member>
+        <member name="M:DocumentModel.PTS.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.PTS.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.PTS.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -7295,11 +7366,15 @@
             </list>
             </remarks>
         </member>
+        <member name="M:DocumentModel.StringList.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.StringList.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.StringList.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -7358,6 +7433,12 @@
             </summary>
             <param name="str">The comma-separated string to parse.</param>
             <returns>A new <see cref="T:DocumentModel.StringList"/> instance containing the parsed strings.</returns>
+        </member>
+        <member name="M:DocumentModel.StringList.IsEmpty">
+            <summary>
+            Checks if the StringList is empty (contains no items).
+            </summary>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.StringList.TryParse(System.String,DocumentModel.StringList@)">
             <summary>
@@ -7421,6 +7502,13 @@
             Gets a value indicating whether the collection is read-only.
             </summary>
             <value>Always returns <see langword="false"/> as this collection is not read-only.</value>
+        </member>
+        <member name="P:DocumentModel.StringList.Item(System.Int32)">
+            <summary>
+            Gets or sets the item at the specified index.
+            </summary>
+            <param name="index">The zero-based index of the item to get or set.</param>
+            <returns>The string value at the specified index.</returns>
         </member>
         <member name="M:DocumentModel.StringList.ToString">
             <summary>
@@ -7700,11 +7788,15 @@
             commonly used in document models where formatting or content can accept multiple representations.
             </remarks>
         </member>
+        <member name="M:DocumentModel.StrNumPair.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.StrNumPair.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.StrNumPair.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -7759,6 +7851,12 @@
             </summary>
             <param name="str">The string value.</param>
             <param name="num">The numeric value.</param>
+        </member>
+        <member name="M:DocumentModel.StrNumPair.IsEmpty">
+            <summary>
+            Checks if both the string and numeric values are null or empty.
+            </summary>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.StrNumPair.SetValue(System.String,System.Nullable{System.Int32})">
             <summary>
@@ -7901,11 +7999,15 @@
             This supports implicit conversions to/from various integer types and string representations with unit suffixes.
             </remarks>
         </member>
+        <member name="M:DocumentModel.Twips.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.Twips.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.Twips.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -8340,13 +8442,15 @@
             useful when you need to distinguish between an unset Uri (null) and an empty or specific Uri value, and when you
             want to use value semantics for Uri strings in collections or equality checks.</remarks>
         </member>
+        <member name="M:DocumentModel.UriString.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.UriString.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            Returns null to indicate this type has no XML schema.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <remarks>
-            <see cref="T:DocumentModel.UriString"/> is serialized as simple string content, so no XML schema definition is required.
-            </remarks>
         </member>
         <member name="M:DocumentModel.UriString.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -8366,11 +8470,32 @@
             </summary>
             <param name="value">The UriString string to be encapsulated. Can be null to represent an empty or unspecified UriString.</param>
         </member>
+        <member name="M:DocumentModel.UriString.IsEmpty">
+            <summary>
+            Determines whether the current UriString instance is empty (i.e., has no value).
+            </summary>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.UriString.ToString">
             <summary>
             Returns the string representation of the current object.
             </summary>
             <returns>A string that represents the current value, or null if the value is not set.</returns>
+        </member>
+        <member name="M:DocumentModel.UriString.Parse(System.String)">
+            <summary>
+            Parses the specified string value into a UriString instance.
+            </summary>
+            <param name="value">The string value to parse into a UriString.</param>
+            <returns>A UriString instance representing the specified value.</returns>
+        </member>
+        <member name="M:DocumentModel.UriString.TryParse(System.String,DocumentModel.UriString@)">
+            <summary>
+            Attempts to parse the specified string value into a UriString instance.
+            </summary>
+            <param name="value">The string value to parse into a UriString.</param>
+            <param name="result">When this method returns, contains the UriString value equivalent to the string contained in <paramref name="value"/>, if the conversion succeeded, or an empty UriString if the conversion failed.</param>
+            <returns>true if the string was converted successfully; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.UriString.Equals(DocumentModel.UriString)">
             <summary>
@@ -8422,11 +8547,15 @@
             Represents a variant value that can hold any supported type, similar to a COM VARIANT.
             </summary>
         </member>
+        <member name="M:DocumentModel.Variant.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.Variant.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.Variant.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -8551,6 +8680,12 @@
             <param name="variantType">The variant type.</param>
             <param name="valueType">The .NET type of the value.</param>
             <param name="value">The value to store.</param>
+        </member>
+        <member name="M:DocumentModel.Variant.IsEmpty">
+            <summary>
+            Determines whether the variant is empty (i.e., has no value).
+            </summary>
+            <returns></returns>
         </member>
         <member name="P:DocumentModel.Variant.VariantType">
             <summary>
@@ -8985,11 +9120,15 @@
             </code>
             </example>
         </member>
+        <member name="M:DocumentModel.VClipboardData.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.VClipboardData.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.VClipboardData.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -9062,6 +9201,12 @@
             </list>
             </para>
             </remarks>
+        </member>
+        <member name="M:DocumentModel.VClipboardData.IsEmpty">
+            <summary>
+            Determines whether the clipboard data is empty (i.e., contains no data).
+            </summary>
+            <returns></returns>
         </member>
         <member name="P:DocumentModel.VClipboardData.Format">
             <summary>
@@ -9326,11 +9471,15 @@
             </code>
             </example>
         </member>
+        <member name="M:DocumentModel.VectorVariant.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.VectorVariant.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.VectorVariant.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -9922,11 +10071,15 @@
             </code>
             </example>
         </member>
+        <member name="M:DocumentModel.VStreamData.DocumentModel#IXmlSerializableObject#ShouldSerialize">
+            <summary>
+            Checks if the instance is empty and should be serialized.
+            </summary>
+        </member>
         <member name="M:DocumentModel.VStreamData.System#Xml#Serialization#IXmlSerializable#GetSchema">
             <summary>
-            This method is reserved and should not be used. Returns null as no schema is required.
+            Gets the XML schema for the object. This method is not implemented and returns null.
             </summary>
-            <returns>Always returns null.</returns>
         </member>
         <member name="M:DocumentModel.VStreamData.System#Xml#Serialization#IXmlSerializable#ReadXml(System.Xml.XmlReader)">
             <summary>
@@ -10015,6 +10168,12 @@
             </list>
             </para>
             </remarks>
+        </member>
+        <member name="M:DocumentModel.VStreamData.IsEmpty">
+            <summary>
+            Checks if the <see cref="T:DocumentModel.VStreamData"/> instance is empty, meaning it has no version GUID and no binary data.
+            </summary>
+            <returns></returns>
         </member>
         <member name="P:DocumentModel.VStreamData.Version">
             <summary>
@@ -10256,6 +10415,18 @@
             </summary>
             <returns>The double representation of the percentage value as a factor.</returns> 
         </member>
+        <member name="T:DocumentModel.IXmlSerializableObject">
+            <summary>
+            This interface defines methods for XML serialization and deserialization of objects.
+            It replaces the standard IXmlSerializable interface by adding a method to determine whether the object should be serialized.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.IXmlSerializableObject.ShouldSerialize">
+            <summary>
+            Determines whether the current object should be serialized.
+            </summary>
+            <returns><see langword="true"/> if the object should be serialized; otherwise, <see langword="false"/>.</returns>
+        </member>
         <member name="T:DocumentModel.MeasureUnit">
             <summary>
             Enumeration of length units supported by ToString or Parse methods of length-related base types.
@@ -10343,7 +10514,7 @@
             or left null if the unit is not specified.
             </summary>
         </member>
-        <member name="P:DocumentModel.UniversalMeasure.IsEmpty">
+        <member name="M:DocumentModel.UniversalMeasure.IsEmpty">
             <summary>
             Checks if the instance is empty, meaning it has not been initialized with a value.
             </summary>

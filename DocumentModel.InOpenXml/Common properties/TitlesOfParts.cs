@@ -4,10 +4,9 @@
 /// Represents a collection of titles of parts, typically used for document property metadata.
 /// </summary>
 [SimpleType]
-[OpenXmlType(typeof(TitlesOfParts))]
 [DataContract]
 [XmlRoot("TitlesOfParts", Namespace = "DocumentModel")]
-public class TitlesOfParts: StringList, IEquatable<TitlesOfParts>
+public class TitlesOfParts: StringList, IEquatable<TitlesOfParts>, ICollection, ICollection<string>, IEquatable<StringList>, IConvertible
 {
   /// <summary>
   /// Default constructor. Needed to allow adding items.

@@ -3,10 +3,9 @@ namespace DocumentModel;
 ///   Represents a collection of heading pair values, typically used for document property metadata.
 /// </summary>
 [SimpleType]
-[OpenXmlType(typeof(HeadingPair))]
 [DataContract]
 [XmlRoot("HeadingPairs", Namespace = "DocumentModel")]
-public class HeadingPairs : ModelElementCollection<HeadingPair>, IEquatable<HeadingPairs>
+public class HeadingPairs : ElementCollection<HeadingPair>, IEquatable<HeadingPairs>
 {
  /// <summary>
  /// Default constructor. Needed to allow adding items.
@@ -36,6 +35,13 @@ public class HeadingPairs : ModelElementCollection<HeadingPair>, IEquatable<Head
  {
   if (other == null)
    return false;
-  return this.SequenceEqual(other);
+  if (this.Items.Count != other.Items.Count)
+   return false;
+  for (int i = 0; i < this.Items.Count; i++)
+  {
+   if (!this.Items[i].Equals(other.Items[i]))
+    return false;
+  }
+  return true;
  }
 }

@@ -22,12 +22,40 @@ public readonly partial struct UriString : IEquatable<UriString>
   }
 
   /// <summary>
+  /// Determines whether the current UriString instance is empty (i.e., has no value).
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => String.IsNullOrEmpty(value);
+
+  /// <summary>
   /// Returns the string representation of the current object.
   /// </summary>
   /// <returns>A string that represents the current value, or null if the value is not set.</returns>
   public override string? ToString()
   {
     return value;
+  }
+
+  /// <summary>
+  /// Parses the specified string value into a UriString instance.
+  /// </summary>
+  /// <param name="value">The string value to parse into a UriString.</param>
+  /// <returns>A UriString instance representing the specified value.</returns>
+  public static UriString Parse(string? value)
+  {
+    return new UriString(value);
+
+  }
+  /// <summary>
+  /// Attempts to parse the specified string value into a UriString instance.
+  /// </summary>
+  /// <param name="value">The string value to parse into a UriString.</param>
+  /// <param name="result">When this method returns, contains the UriString value equivalent to the string contained in <paramref name="value"/>, if the conversion succeeded, or an empty UriString if the conversion failed.</param>
+  /// <returns>true if the string was converted successfully; otherwise, false.</returns>
+  public static bool TryParse(string? value, out UriString result)
+  {
+    result = new UriString(value);
+    return true;
   }
 
   #region IEquatable<UriString> Members

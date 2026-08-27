@@ -73,6 +73,12 @@ public partial struct StrNumPair : IEquatable<StrNumPair>
   }
 
   /// <summary>
+  /// Checks if both the string and numeric values are null or empty.
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => string.IsNullOrEmpty(Str) && Num == null;
+
+  /// <summary>
   /// Creates a new instance with the specified values. Used for deserialization.
   /// </summary>
   /// <param name="str">The string value.</param>

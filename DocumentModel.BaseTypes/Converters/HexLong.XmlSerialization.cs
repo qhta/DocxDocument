@@ -1,15 +1,15 @@
 ﻿namespace DocumentModel;
 
-public partial struct HexLong : IXmlSerializable
+public partial struct HexLong : IXmlSerializableObject
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => true;
 
   /// <summary>
-  ///   Returns null to indicate this type has no XML schema.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <remarks>
-  ///   HexInt is serialized as simple string content, so no XML schema definition is required.
-  /// </remarks>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

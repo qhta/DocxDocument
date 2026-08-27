@@ -52,13 +52,13 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public DXPP.WordprocessingDocument? WordprocessingDocument { [DebuggerStepThrough] get; [DebuggerStepThrough] private set; }
+  public override DXPP.WordprocessingDocument? WordprocessingDocument { [DebuggerStepThrough] get; [DebuggerStepThrough] protected set; }
 
   /// <summary>
   /// Attaches the collection of built-in properties to the provided WordprocessingDocument. This method sets the WordprocessingDocument property of the collection to the provided document, allowing the collection to interact with the document's properties. It does not load or update any property values; it simply establishes the association between the collection and the document. To load or update property values, use the AttachAndLoad or AttachAndUpdate methods, respectively.
-  /// </summary>
+  /// </summary>    
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach to the collection.</param>
-  public void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
   }
@@ -67,7 +67,7 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   /// Attaches the collection of built-in properties to the provided WordprocessingDocument and loads the property values from the document. This method sets the WordprocessingDocument property of the collection to the provided document and then calls the AttachAndLoad method on each of the subordinate properties (core, content, and statistic) to load their values from the document. This allows the collection to be populated with the current property values from the associated WordprocessingDocument.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and load the properties from.</param>
-  public void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
     CoreProperties.AttachAndLoad(wordprocessingDocument);
@@ -79,7 +79,7 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   /// Attaches the collection of built-in properties to the provided WordprocessingDocument and updates the property values in the document based on the current state of the collection. This method sets the WordprocessingDocument property of the collection to the provided document and then calls the AttachAndUpdate method on each of the subordinate properties (core, content, and statistic) to update their values in the document based on the current values in the collection. This allows any changes made to the properties in the collection to be reflected in the associated WordprocessingDocument.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and update the properties in.</param>
-  public void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
     CoreProperties.AttachAndUpdate(wordprocessingDocument);
@@ -90,7 +90,7 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   /// <summary>
   /// Detaches the collection of built-in properties from the associated WordprocessingDocument. This method sets the WordprocessingDocument property of the collection to null and calls the Detach method on each of the subordinate properties (core, content, and statistic) to clear their associations with the document. After calling this method, the collection will no longer be associated with any WordprocessingDocument, and any changes made to the properties in the collection will not affect any document until it is attached again.
   /// </summary>
-  public void Detach()
+  public override void Detach()
   {
     WordprocessingDocument = null;
     CoreProperties.Detach();

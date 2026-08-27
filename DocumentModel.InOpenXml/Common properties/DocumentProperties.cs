@@ -35,19 +35,19 @@ public partial class DocumentProperties : ModelElement, IWordprocessingDocumentA
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public DXPP.WordprocessingDocument? WordprocessingDocument
+  public override DXPP.WordprocessingDocument? WordprocessingDocument
   {
     [DebuggerStepThrough]
     get;
     [DebuggerStepThrough]
-    private set;
+    protected set;
   }
 
   /// <summary>
   /// Attaches the DocumentProperties to the provided WordprocessingDocument. This method sets the WordprocessingDocument property to the provided document, allowing the DocumentProperties to interact with the document's properties and metadata. It does not perform any loading or updating of properties; it simply establishes the association between the DocumentProperties and the WordprocessingDocument.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach to the DocumentProperties.</param>
-  public void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
 
@@ -57,7 +57,7 @@ public partial class DocumentProperties : ModelElement, IWordprocessingDocumentA
   /// Attaches the DocumentProperties to the provided WordprocessingDocument and loads the properties from the document. This method sets the WordprocessingDocument property to the provided document and then calls the AttachAndLoad method on both the BuiltInProperties and CustomProperties collections, allowing them to load their respective properties from the document. This establishes the association between the DocumentProperties and the WordprocessingDocument and populates the properties based on the document's current state.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and load the properties from.</param>
-  public void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
     BuiltInProperties.AttachAndLoad(wordprocessingDocument);

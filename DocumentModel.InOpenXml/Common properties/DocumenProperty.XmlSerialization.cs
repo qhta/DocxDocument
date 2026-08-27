@@ -3,7 +3,7 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="DocumentProperty"/> class.
 /// </summary>
-public partial class DocumentProperty : IXmlSerializable
+public partial class DocumentProperty : IXmlSerializableObject
 {
   static DocumentProperty()
   {
@@ -11,11 +11,7 @@ public partial class DocumentProperty : IXmlSerializable
     TypeToStringConverter.RegisterType(typeof(DocumentProperty));
   }
 
-  /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
-  /// </summary>
-  /// <returns>Always returns null.</returns>
-  XmlSchema? IXmlSerializable.GetSchema() => null;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   void IXmlSerializable.ReadXml(XmlReader reader)
   {

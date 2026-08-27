@@ -4,7 +4,7 @@ namespace DocumentModel.Drawings;
 /// in DrawingML. These extensions enable enhanced image features, modern image formats, and advanced
 /// image processing capabilities while maintaining backward compatibility with older Office versions.
 /// </summary>
-[OpenXmlType(typeof(BlipExtension))]
+[OpenXmlElementCollection(typeof(DXD.BlipExtension))]
 [DataContract]
 [XmlRoot("BlipExtensionList", Namespace = "DocumentModel.Drawings")]
 public class BlipExtensionList : ElementCollection<BlipExtension>

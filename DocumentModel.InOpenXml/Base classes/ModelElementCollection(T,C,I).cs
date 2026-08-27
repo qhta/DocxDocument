@@ -5,8 +5,6 @@ namespace DocumentModel;
 /// <typeparam name = "ItemType">Type of the model element contained in the collection.</typeparam>
 /// <typeparam name = "OpenXmlCollectionType">Type of the Open XML composite element representing the collection.</typeparam>
 /// <typeparam name = "OpenXmlItemType">Type of the Open XML element representing individual items.</typeparam>
-[DataContract]
-[XmlRoot("ModelElementCollection", Namespace = "DocumentModel")]
 public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, OpenXmlItemType> :
   ModelElementCollection<ItemType, OpenXmlCollectionType>
   where ItemType : ModelElement
@@ -90,19 +88,88 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
   protected override bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context)
   {
     SetBackstageObject(openXmlCompositeElement, context);
-    var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
-    foreach (var child in children)
-    {
-      child.Remove();
-    }
 
-    foreach (var item in this)
+    if (context is NotifyCollectionChangedEventArgs args)
     {
-      OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
-      openXmlCompositeElement.AppendChild(openXmlElement);
-      item.UpdateData(openXmlElement);
+      if (args.Action == NotifyCollectionChangedAction.Add)
+      {
+        var itemsAdded = 0;
+        foreach (var item in args.NewItems!.Cast<ItemType>())
+        {
+          var itemBackstage = item.GetBackstageObject(context);
+          if (itemBackstage == null)
+          {
+            itemBackstage = item.GetBackstageElement(context);
+            if (itemBackstage != null)
+              item.UpdateData(itemBackstage, context);
+          }
+          if (itemBackstage is OpenXmlItemType openXmlElement)
+          {
+            openXmlCompositeElement.AppendChild(openXmlElement);
+            itemsAdded++;
+          }
+        }
+        if (itemsAdded==0) 
+          throw new ApplicationException($"No items were added to the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name}).");
+        return itemsAdded>0;
+      }
+      else if (args.Action == NotifyCollectionChangedAction.Remove)
+      {
+        var itemsRemoved = 0;
+        foreach (var item in args.OldItems!.Cast<ItemType>())
+        {
+          var itemBackstage = item.GetBackstageObject(context);
+          if (itemBackstage is DX.OpenXmlElement openXmlElement)
+          {
+            openXmlElement.Remove();
+            itemsRemoved++;
+          }
+        }
+        if (itemsRemoved == 0)
+          throw new ApplicationException($"No items were removed from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name}).");
+        return itemsRemoved > 0;
+      }
+      if (args.Action == NotifyCollectionChangedAction.Replace)
+      {
+        throw new NotSupportedException($"The Replace action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+      }
+      if (args.Action == NotifyCollectionChangedAction.Move)
+      {
+        throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+      }
+      if (args.Action == NotifyCollectionChangedAction.Reset)
+      {
+        throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+      }
     }
-    return true;
+    else
+    {
+      if (context is string contextString)
+      {
+        Debug.WriteLine($"Context is \"{contextString}\"");
+        if (contextString == "Init")
+          return true;
+      } 
+      else if (context is null)
+        Debug.WriteLine("Context is null");
+      else
+        Debug.WriteLine($"Context is of type {context?.GetType().Name}");
+
+      var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
+      foreach (var child in children)
+      {
+        child.Remove();
+      }
+
+      foreach (var item in this)
+      {
+        OpenXmlItemType openXmlElement = Activator.CreateInstance<OpenXmlItemType>();
+        openXmlCompositeElement.AppendChild(openXmlElement);
+        item.UpdateData(openXmlElement, context);
+      }
+      return true;
+    }
+    return false;
   }
 
   /// <summary>
@@ -117,8 +184,8 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
     foreach (var item in sourceArray)
     {
       var newItem = Activator.CreateInstance<ItemType>();
-      Add(newItem);
       newItem.CopyFrom(item);
+      Add(newItem);
 
     }
   }

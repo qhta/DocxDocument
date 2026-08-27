@@ -57,11 +57,11 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public DXPP.WordprocessingDocument? WordprocessingDocument
+  public override DXPP.WordprocessingDocument? WordprocessingDocument
   {
     [DebuggerStepThrough]
     get => _WordprocessingDocument;
-    set => _WordprocessingDocument = value;
+    protected set => _WordprocessingDocument = value;
   }
   private DXPP.WordprocessingDocument? _WordprocessingDocument;
 
@@ -69,7 +69,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   /// Implements the IWordprocessingDocumentAware interface to attach this instance to the specified word processing document.
   /// </summary>
   /// <param name="wordprocessingDocument"></param>
-  public void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     AttachAndLoad(wordprocessingDocument);
   }
@@ -78,7 +78,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   ///   Attaches this instance to the specified word processing document and loads data from its package properties and settings.
   /// </summary>
   /// <param name = "wordprocessingDocument">The word processing document to attach and load from.</param>
-  public void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     _IsNotificationEnabled = false;
     _WordprocessingDocument = wordprocessingDocument;
@@ -91,7 +91,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   ///   Attaches this instance to the specified word processing document and updates its package properties and settings with current data.
   /// </summary>
   /// <param name = "wordprocessingDocument">The word processing document to attach and update.</param>
-  public void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     _WordprocessingDocument = wordprocessingDocument;
     //CoreProperties.AttachAndUpdate(wordprocessingDocument);
@@ -102,7 +102,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   ///   After calling this method, the document and its property objects are no longer connected to their original data.
   ///   Further operations on these objects may not be valid until they are reattached or reinitialized.
   /// </summary>
-  public void Detach()
+  public override void Detach()
   {
     _WordprocessingDocument = null;
     _CoreProperties?.Detach();

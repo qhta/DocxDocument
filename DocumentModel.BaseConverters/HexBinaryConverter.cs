@@ -5,8 +5,6 @@
 /// </summary>
 public static class HexBinaryConverter
 {
-
-
   private static readonly ConversionMethodInfo[] supportedConversions =
   [
     new(typeof(DX.HexBinaryValue), nameof(ConvertFromHexBinaryValue), nameof(ConvertToHexBinaryValue)),

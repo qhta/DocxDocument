@@ -31,7 +31,7 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <summary>
   /// Checks if the instance is empty, meaning it has not been initialized with a value.
   /// </summary>
-  public bool IsEmpty => value == null;
+  public bool IsEmpty() => value == null;
 
   /// <summary>
   /// Checks if the instance has been initialized with a value.
@@ -738,7 +738,7 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   public bool Equals(UniversalMeasure? other)
   {
     if (other == null)
-      return IsEmpty;
+      return IsEmpty();
     return System.Math.Abs(ToInch() - other.ToInch()) < 1e-10m;
 
   }

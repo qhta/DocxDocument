@@ -4,13 +4,13 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Provides XML serialization and deserialization logic for the <see cref="Zoom"/> class, supporting both preset zoom kinds and percentage values in WordprocessingML settings.
 /// </summary>
-public partial class Zoom : IXmlSerializable
+public partial class Zoom : IXmlSerializableObject
 {
   /// <summary>
-  ///   Returns null as no custom XML schema is provided for <see cref="Zoom"/> serialization.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
-  public XmlSchema? GetSchema() => null;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
   /// <summary>
   ///   Serializes the <see cref="Zoom"/> object to XML, writing either the preset kind as a string or the percentage value as a string.
   /// </summary>

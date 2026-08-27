@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings;
 /// connection management, routing constraints, and attachment rules that go beyond standard
 /// connector properties, supporting complex diagram scenarios and future connector enhancements.
 /// </summary>
-[OpenXmlType(typeof(ConnectorLockingExtension))]
+[OpenXmlType(typeof(DXD.ConnectorLockingExtension))]
 [DataContract]
 [XmlRoot("ConnectorLockingExtensionList", Namespace = "DocumentModel.Drawings")]
 public class ConnectorLockingExtensionList : ModelElementCollection<ConnectorLockingExtension, DXD.ConnectorLockingExtensionList, DXD.ConnectorLockingExtension>

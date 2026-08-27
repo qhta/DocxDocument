@@ -1,6 +1,6 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
-public partial class Paragraph: IXmlSerializable
+public partial class Paragraph: IXmlSerializableObject
 {
 
   private static readonly Type[] acceptedTypes =

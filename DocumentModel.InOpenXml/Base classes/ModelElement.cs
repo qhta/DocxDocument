@@ -8,11 +8,9 @@ namespace DocumentModel;
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
 /// </summary>
-[DataContract]
-[XmlRoot("ModelElement", Namespace = "DocumentModel")]
 public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>, IChildItem,
   ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
-  IPropertiesProvider, IModelObject
+  IPropertiesProvider, IWordprocessingDocumentAware
 {
   static ModelElement()
   {
@@ -350,14 +348,24 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         NotifyPropertyChanged(propertyName, oldValue, newValue);
 
       if (!IsLoading)
+      {
+        bool updated = false;
         if (this is IWordprocessingDocumentAware wordprocessingDocumentAware)
         {
           var wordprocessingDocument = wordprocessingDocumentAware.WordprocessingDocument;
           if (wordprocessingDocument != null)
           {
             wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
+            updated = true;
           }
         }
+        if (!updated)
+        {
+          var backstageObject = ((IUpdatableElement)this).GetBackstageObject("UpdateField");
+          if (backstageObject != null)
+            UpdateData(backstageObject, "UpdateField");
+        }
+      }
     }
 
   }
@@ -627,12 +635,12 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="element">The Open XML element or other object to associate with this model element. Can be null to clear the current association.</param>
   /// <param name="context">The context in which to set the updatable element.</param>
-  public void SetBackstageObject(object? element, object? context) => _UpdatableObject = element;
+  public void SetBackstageObject(object? element, object? context) => _BackstageObject = element;
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
-  private object? _UpdatableObject;
+  protected object? _BackstageObject;
 
   /// <summary>
   /// Gets the underlying Open XML element in the specified context.
@@ -654,7 +662,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns>The underlying Open XML element or other object that represents the data source for this model, or null if no updatable element is associated.</returns>
-  public virtual object? GetBackstageObject(object? context) =>  null;
+  public virtual object? GetBackstageObject(object? context) =>  _BackstageObject;
 
   /// <summary>
   /// Parent object that contains this item.
@@ -840,6 +848,80 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
       return null;
     }
+  }
+
+  /// <summary>
+  ///   The WordprocessingDocument instance to which this model element is attached, or null if not attached.
+  ///   This property resolves the document context by checking the current element, its collection, or its parent.
+  /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  public virtual DXPP.WordprocessingDocument? WordprocessingDocument
+  {
+    //[DebuggerStepThrough]
+    get
+    {
+      if (_WordprocessingDocument != null)
+      {
+        return _WordprocessingDocument;
+      }
+
+      if (Collection is IWordprocessingDocumentAware collectionAware)
+      {
+        var result = collectionAware.WordprocessingDocument;
+        return result;
+      }
+      if (Parent is IWordprocessingDocumentAware parentAware)
+      {
+        var result = parentAware.WordprocessingDocument;
+        return result;
+      }
+      return null;
+    }
+
+    [DebuggerStepThrough]
+    protected set => _WordprocessingDocument = value;
+  }
+  private DXPP.WordprocessingDocument? _WordprocessingDocument;
+
+  /// <summary>
+  ///   Attaches this model element to the specified WordprocessingDocument.
+  /// </summary>
+  /// <param name = "wordprocessingDocument">The WordprocessingDocument to attach to.</param>
+  public virtual void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  {
+    WordprocessingDocument = wordprocessingDocument;
+  }
+
+  /// <summary>
+  ///   Attaches this model element to the specified WordprocessingDocument and loads data from the document's package properties or OpenXml part.
+  /// </summary>
+  /// <param name = "wordprocessingDocument">The WordprocessingDocument to attach to and load data from.</param>
+  public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  {
+    Attach(wordprocessingDocument);
+    LoadBackstageData("AttachAndLoad");
+  }
+
+  /// <summary>
+  ///   Attaches this model element to the specified WordprocessingDocument and updates the document's package properties or OpenXml part with current data.
+  /// </summary>
+  /// <param name = "wordprocessingDocument">The WordprocessingDocument to attach to and update.</param>
+  public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
+  {
+    Attach(wordprocessingDocument);
+    UpdateBackstageObject("AttachAndUpdate");
+  }
+
+  /// <summary>
+  ///   Detaches this model element from the attached document, clearing the underlying OpenXml element reference.
+  ///   After detaching, further access to OpenXml properties is not possible until re-attached.
+  /// </summary>
+  public virtual void Detach()
+  {
+    WordprocessingDocument = null;
+    SetBackstageObject(null, "Detach");
   }
 
   /// <summary>

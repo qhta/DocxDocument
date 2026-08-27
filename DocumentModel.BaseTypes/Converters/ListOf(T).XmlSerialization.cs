@@ -1,14 +1,16 @@
 ﻿namespace DocumentModel;
 
-public partial class ListOf<T> : IXmlSerializable
+public partial class ListOf<T> : IXmlSerializableObject
   where T : IConvertible
 {
-
+  /// <summary>
+  /// Checks if the instance is empty and should be serialized.
+  /// </summary>
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
   /// </summary>
-  /// <returns>Always returns null.</returns>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

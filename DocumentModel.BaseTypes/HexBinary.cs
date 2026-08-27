@@ -30,9 +30,9 @@
 /// </remarks>
 [DataContract]
 [JsonConverter(typeof(HexBinaryJsonConverter))]
-public partial class HexBinary : IEquatable<HexBinary>, IEnumerable<byte>, IEnumerable
+public partial class HexBinary : IEquatable<HexBinary>
 {
-  private readonly string value;
+  private string value;
 
   /// <summary>
   ///   Initializes a new instance of the <see cref="HexBinary"/> class with an empty byte array.
@@ -65,6 +65,12 @@ public partial class HexBinary : IEquatable<HexBinary>, IEnumerable<byte>, IEnum
   {
     value = str;
   }
+
+  /// <summary>
+  /// Checks if the underlying hexadecimal string is empty or null.
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => string.IsNullOrEmpty(value);
 
   /// <summary>
   ///  Parses a hexadecimal string and returns a new instance of the <see cref="HexBinary"/> class.
@@ -283,10 +289,5 @@ public partial class HexBinary : IEquatable<HexBinary>, IEnumerable<byte>, IEnum
     var bytes = StringToBytes(value);
     foreach (var b in bytes)
       yield return b;
-  }
-
-  IEnumerator IEnumerable.GetEnumerator()
-  {
-    return GetEnumerator();
   }
 }

@@ -5,6 +5,7 @@ global using DX = DocumentFormat.OpenXml;
 global using DXB = DocumentFormat.OpenXml.Bibliography;
 global using DXCP = DocumentFormat.OpenXml.CustomProperties;
 global using DXCXSR = DocumentFormat.OpenXml.CustomXmlSchemaReferences;
+global using DXCXDP = DocumentFormat.OpenXml.CustomXmlDataProperties;
 global using DXD = DocumentFormat.OpenXml.Drawing;
 global using DXDC = DocumentFormat.OpenXml.Drawing.Charts;
 global using DXDCD = DocumentFormat.OpenXml.Drawing.ChartDrawing;

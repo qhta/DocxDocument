@@ -1,6 +1,6 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
-public partial class Run : IXmlSerializable
+public partial class Run : IXmlSerializableObject
 {
   private static readonly Type[] acceptedTypes =
   [ typeof(RunText), typeof(LastRenderedPageBreak), typeof(FieldChar), typeof(FieldCode),

@@ -5,18 +5,15 @@
 /// Represents a DigitalSignature, typically used for document property metadata.
 /// </summary>
 [SimpleType]
-[OpenXmlType(typeof(DigitalSignature))]
 [DataContract]
 [XmlRoot("DigitalSignature", Namespace = "DocumentModel")]
 [JsonConverter(typeof(HexBinaryJsonConverter))]
-public class DigitalSignature: HexBinary, IEquatable<DigitalSignature>
+public partial class DigitalSignature: HexBinary, IEquatable<DigitalSignature>
 {
   /// <summary>
   /// Default constructor. Needed to allow adding items.
   /// </summary>
-  public DigitalSignature()
-  {
-  }
+  public DigitalSignature() { }
 
   /// <summary>
   ///  Initializes a new instance of the DigitalSignature class with the specified byte array.
@@ -33,6 +30,7 @@ public class DigitalSignature: HexBinary, IEquatable<DigitalSignature>
   {
     if (obj is DigitalSignature other)
       return Equals(other);
+
     return false;
   }
 
@@ -45,6 +43,7 @@ public class DigitalSignature: HexBinary, IEquatable<DigitalSignature>
   {
     if (other == null)
       return false;
+
     return ((Byte[])this).SequenceEqual((Byte[])other);
   }
 }

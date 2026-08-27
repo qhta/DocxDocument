@@ -46,8 +46,8 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public override object? GetBackstageObject(object? context)
   {
     if (WordprocessingDocument != null)
-      return WordprocessingDocument.GetExtendedFileProperties(true);
-    return null;
+      _BackstageObject = WordprocessingDocument.GetExtendedFileProperties(true);
+    return _BackstageObject;
   }
 
   /// <summary>
@@ -57,11 +57,10 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// <param name = "wordprocessingDocument">Document to attach to.</param>
   public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
-    base.AttachAndLoad(wordprocessingDocument);
     var properties = wordprocessingDocument.GetExtendedFileProperties(true);
     if (properties != null)
     {
-      SetBackstageObject(properties, null);
+      SetBackstageObject(properties, "AttachAndLoad");
       LoadBackstageData("AttachAndLoad");
     }
   }

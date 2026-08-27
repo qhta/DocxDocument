@@ -3,15 +3,12 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref="ArrayVariant"/> class.
 /// </summary>
-public partial class ArrayVariant : IXmlSerializable
+public partial class ArrayVariant : IXmlSerializableObject
 {
-
-
   /// <summary>
-  /// This method is reserved and should not be used. Returns null as no schema is required.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns null.</returns>
-  XmlSchema? IXmlSerializable.GetSchema() => null;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
 
   /// <summary>
   /// Deserializes the <see cref="ArrayVariant"/> value from XML.

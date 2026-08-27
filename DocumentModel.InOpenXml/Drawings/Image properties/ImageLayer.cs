@@ -2,7 +2,7 @@ namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents an image layer, which includes an embedded image reference, a collection of image effects, and additional properties.
 /// </summary>
-[OpenXmlType(typeof(ImageEffect))]
+[OpenXmlType(typeof(DXO10D.ImageLayer))]
 [DataContract]
 [XmlRoot("ImageLayer", Namespace = "DocumentModel.Drawings")]
 public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.ImageLayer, DXO10D.ImageEffect>, IExtendableElement

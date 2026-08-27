@@ -8,8 +8,6 @@ namespace DocumentModel;
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
 /// <typeparam name = "OpenXmlCollectionType">Specifies the type of the associated OpenXml element being wrapped and synchronized.</typeparam>
-[DataContract]
-[XmlRoot("ModelElementCollection", Namespace = "DocumentModel")]
 public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: ModelElementCollection<ItemType>,
   IWordprocessingDocumentAware, IUpdatableElement
   where ItemType: ModelElement
@@ -30,7 +28,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public DXPP.WordprocessingDocument? WordprocessingDocument { get; protected set; }
+  public override DXPP.WordprocessingDocument? WordprocessingDocument { get; protected set; }
 
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElementCollection{ItemType, OpenXmlCollectionType}"/> class.
@@ -84,7 +82,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   ///   Attaches this model element collection to the specified WordprocessingDocument.
   /// </summary>
   /// <param name = "wordprocessingDocument">The WordprocessingDocument to attach to.</param>
-  public virtual void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void Attach(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     WordprocessingDocument = wordprocessingDocument;
   }
@@ -96,7 +94,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// ensuring that the current instance is initialized and ready for further operations. If the document is already
   /// attached, calling this method will reload its data.</remarks>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and load data from. Cannot be null.</param>
-  public virtual void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndLoad(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
     LoadBackstageData("AttachAndLoad");
@@ -106,7 +104,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   /// Attaches the specified WordprocessingDocument to the current instance and updates its data.
   /// </summary>
   /// <param name="wordprocessingDocument">The WordprocessingDocument to attach and update. Cannot be null.</param>
-  public virtual void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
+  public override void AttachAndUpdate(DXPP.WordprocessingDocument wordprocessingDocument)
   {
     Attach(wordprocessingDocument);
     UpdateBackstageObject("AttachAndUpdate");
@@ -116,7 +114,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   ///   Detaches this model element collection from the attached document, clearing the underlying OpenXml element reference.
   ///   After detaching, further access to OpenXml properties is not possible until re-attached.
   /// </summary>
-  public virtual void Detach()
+  public override void Detach()
   {
     WordprocessingDocument = null;
     SetBackstageObject(null, "Detach");

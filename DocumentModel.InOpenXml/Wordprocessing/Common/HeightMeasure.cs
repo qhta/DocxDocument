@@ -410,7 +410,7 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   public bool Equals(HeightMeasure? other)
   {
     if (other == null)
-      return IsEmpty;
+      return IsEmpty();
     if (other.Type != Type)
       throw new ArgumentException($"Cannot compare HeightMeasure of type {Type} to HeightMeasure of type {other.Type}.");
     if (Type == HeightMeasureType.Auto)

@@ -847,6 +847,9 @@
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.ContentProperties"/>.
             </summary>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.TestXmlSerialization">
+            <inheritdoc />
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.ContentProperties)">
             <summary>
             Updates the specified document with the provided content properties.

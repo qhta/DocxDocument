@@ -15,7 +15,6 @@
 /// </list>
 /// </remarks>
 [DebuggerDisplay("{InnerText}")]
-[DataContract]
 [JsonConverter(typeof(ListOfJsonConverterFactory))]
 public partial class ListOf<T> : ObservableCollection<T>, IEquatable<ListOf<T>>, IConvertible
   where T : IConvertible
@@ -81,6 +80,12 @@ public partial class ListOf<T> : ObservableCollection<T>, IEquatable<ListOf<T>>,
     TextValue = str;
     ParseTextValueToItems();
   }
+
+  /// <summary>
+  /// Determines whether the list is empty (contains no items).
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => String.IsNullOrEmpty(TextValue) && Count == 0;
 
   /// <summary>
   /// Gets or sets the text representation of the list.

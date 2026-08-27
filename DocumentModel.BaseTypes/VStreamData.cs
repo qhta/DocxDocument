@@ -78,6 +78,12 @@ public readonly partial struct VStreamData : IEquatable<VStreamData>
   }
 
   /// <summary>
+  /// Checks if the <see cref="VStreamData"/> instance is empty, meaning it has no version GUID and no binary data.
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => version == Guid.Empty && data.Length == 0;
+
+  /// <summary>
   /// Gets the version GUID that identifies the format or version of the stream data.
   /// </summary>
   /// <value>

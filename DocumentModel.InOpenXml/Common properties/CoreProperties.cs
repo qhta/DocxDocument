@@ -4,7 +4,7 @@ namespace DocumentModel;
 ///   Collection of core properties, which represents document properties defined in Dublin Core standard
 /// and Open Packaging Conventions
 /// </summary>
-[OpenXmlType(typeof(PackageProperties))]
+[OpenXmlType(typeof(DXPP.IPackageProperties))]
 [DataContract]
 [XmlRoot("CoreProperties", Namespace = "DocumentModel")]
 public partial class CoreProperties : BaseBuiltInProperties

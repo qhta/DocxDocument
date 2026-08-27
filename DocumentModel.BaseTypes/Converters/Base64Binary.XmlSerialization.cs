@@ -1,16 +1,16 @@
 ﻿namespace DocumentModel;
 
-public partial class Base64Binary : IXmlSerializable
+public partial class Base64Binary : IXmlSerializableObject
 {
   /// <summary>
-  ///   Returns the XML schema for Base64Binary serialization.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <returns>Always returns <see langword="null"/> as no custom schema is required.</returns>
-  /// <remarks>
-  ///   Base64Binary uses the standard xs:base64Binary schema type defined in XML Schema.
-  ///   No custom schema definition is necessary.
-  /// </remarks>
-  public XmlSchema? GetSchema() => null;
+  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
+  XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>
   ///   Deserializes a Base64Binary value from XML.

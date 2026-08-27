@@ -4,7 +4,7 @@ namespace DocumentModel.CustomUI;
 /// <para>This class is available in Office 2010 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is :.</para>
 /// </summary>
-/// <remark>
+/// <remarks>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">
 ///   <item><description><see cref="T:DocumentFormat.OpenXml.Office2010.CustomUI.BackstageCheckBox"/> <c>&lt;mso14:checkBox&gt;</c></description></item>
@@ -19,9 +19,7 @@ namespace DocumentModel.CustomUI;
 ///   <item><description><see cref="T:DocumentFormat.OpenXml.Office2010.CustomUI.LayoutContainer"/> <c>&lt;mso14:layoutContainer&gt;</c></description></item>
 ///   <item><description><see cref="T:DocumentFormat.OpenXml.Office2010.CustomUI.RadioGroup"/> <c>&lt;mso14:radioGroup&gt;</c></description></item>
 /// </list>
-/// </remark>
-[DataContract]
-[XmlRoot("GroupControlsType", Namespace = "DocumentModel.CustomUI")]
+/// </remarks>  
 public abstract class GroupControlsType
 {
 }

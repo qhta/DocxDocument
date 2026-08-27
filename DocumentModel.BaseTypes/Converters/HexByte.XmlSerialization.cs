@@ -1,14 +1,16 @@
 ﻿namespace DocumentModel;
 
-public readonly partial struct HexByte : IXmlSerializable
+public readonly partial struct HexByte : IXmlSerializableObject
 {
 
   /// <summary>
-  ///   Returns null to indicate this type has no XML schema.
+  /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  /// <remarks>
-  ///   HexByte is serialized as simple string content, so no XML schema definition is required.
-  /// </remarks>
+  bool IXmlSerializableObject.ShouldSerialize() => true;
+
+  /// <summary>
+  /// Gets the XML schema for the object. This method is not implemented and returns null.
+  /// </summary>
   XmlSchema? IXmlSerializable.GetSchema() => null;
 
   /// <summary>

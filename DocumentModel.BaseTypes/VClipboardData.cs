@@ -71,6 +71,12 @@ public partial struct VClipboardData : IEquatable<VClipboardData>
   }
 
   /// <summary>
+  /// Determines whether the clipboard data is empty (i.e., contains no data).
+  /// </summary>
+  /// <returns></returns>
+  public bool IsEmpty() => data == null || data.Length == 0;
+
+  /// <summary>
   /// Gets or sets the clipboard format identifier.
   /// </summary>
   /// <value>
