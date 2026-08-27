@@ -12,7 +12,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   /// <summary>
   /// Default constructor for the Story class, initializing a new instance of the Story class.
   /// </summary>
-  protected Story() { }
+  protected Story(): base() { }
 
   /// <summary>
   /// Initializes a new instance of the Story class with the specified parent element.

@@ -15,11 +15,9 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   {
     Console.WriteLine("=== Body Sections Enumeration Test ===\n");
     var t0 = DateTime.Now;
-    //if (!TestEnumerateBodySectionPropertiesRead(true, true, 1)) return false;
-    //if (!TestEnumerateBodySectionPropertiesRead(false, false, 2)) return false;
+    if (!TestEnumerateBodySectionPropertiesRead(true)) return false;
 
-    //if (!TestEnumerateBodySectionsRead(true, true, 1)) return false;
-    if (!TestEnumerateBodySectionsRead(false, false, 1)) return false;
+    if (!TestEnumerateBodySectionsRead(true)) return false;
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
@@ -32,9 +30,9 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Section Properties data read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodySectionPropertiesRead(bool directAccess, bool verbatim, int times = 1)
+  private bool TestEnumerateBodySectionPropertiesRead(bool verbatim)
   {
-    Console.WriteLine($"--- Enumerate Body Section Properties with direct access = {directAccess} ---");
+    Console.WriteLine($"--- Enumerate Body Section Properties test ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -58,63 +56,49 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     var t2 = DateTime.Now;
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    modelBody.SetHasDirectAccess(directAccess);
     var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    var lastParagraphsCount = 0;
-    int lastSectionPropertiesCount = 0;
-    for (int trial = 0; trial < times; trial++)
+    if (verbatim)
+      Console.WriteLine("-------------------------------------------------");
+    int paragraphIndex = 0;
+    int sectionPropertiesCount = 0;
+    List<TimeSpan> paraTimeSpan = new List<TimeSpan>();
+    foreach (var item in modelBody.Paragraphs)
     {
-      if (verbatim)
-        Console.WriteLine("-------------------------------------------------");
-      int paragraphIndex = 0;
-      int sectPropertiesCount = 0;
-      List<TimeSpan> paraTimeSpan = new List<TimeSpan>();
-      foreach (var item in modelBody.Paragraphs)
+      // get shallow data for Paragraph items
+      if (item is Paragraph paragraph)
       {
-        // get shallow data for Paragraph items
-        if (item is Paragraph paragraph)
+        var paraId = paragraph.ParagraphId;
+        var t5 = DateTime.Now;
+        var paraProperties = paragraph.ParagraphProperties;
+        var t6 = DateTime.Now;
+        paraTimeSpan.Add(t6 - t5);
+        if (paraProperties?.SectionProperties != null)
         {
-          var paraId = paragraph.ParagraphId;
-          var t5 = DateTime.Now;
-          var paraProperties = paragraph.ParagraphProperties;
-          var t6 = DateTime.Now;
-          paraTimeSpan.Add(t6 - t5);
-          if (paraProperties?.SectionProperties != null)
-          {
-            sectPropertiesCount++;
+          sectionPropertiesCount++;
 
-            if (verbatim)
+          if (verbatim)
+          {
+            Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId}");
             {
-              Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId}");
-              {
-                string paraPropertiesString = SerializeObjectToXml(paraProperties!, omitXmlDeclaration: true);
-                if (paraPropertiesString != string.Empty)
-                  Console.WriteLine(paraPropertiesString);
-              }
+              string paraPropertiesString = SerializeObjectToXml(paraProperties!, omitXmlDeclaration: true);
+              if (paraPropertiesString != string.Empty)
+                Console.WriteLine(paraPropertiesString);
             }
-            else
-            {
-              if (paragraphIndex % 100 == 0)
-                Console.Write(".");
-            }
-            paragraphIndex++;
           }
+          else
+          {
+            if (paragraphIndex % 100 == 0)
+              Console.Write(".");
+          }
+          paragraphIndex++;
         }
       }
-      Console.WriteLine($"\nEnumerated: {sectPropertiesCount} Section Properties");
+
+      Console.WriteLine($"\nEnumerated: {sectionPropertiesCount} Section Properties");
       if (paraTimeSpan.Any())
         Console.WriteLine($"Mean Section Properties read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
-      if (trial == 0)
-      {
-        lastParagraphsCount = paragraphIndex;
-        lastSectionPropertiesCount = sectPropertiesCount;
-      }
-      else if (paragraphIndex != lastParagraphsCount)
-      {
-        Console.WriteLine($"✗ Body items count mismatch between iterations: {lastParagraphsCount} vs {paragraphIndex}");
-        return false;
-      }
+      
 
       var t4 = DateTime.Now;
       //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
@@ -123,13 +107,13 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
         Console.WriteLine("-------------------------------------------------");
     }
 
-    if (lastSectionPropertiesCount == 0)
+    if (sectionPropertiesCount == 0)
     {
       Console.WriteLine($"✗ Body Section Properties count is zero");
       return false;
     }
 
-    Console.WriteLine($"✓ Enumerate Body Section Properties with direct access = {directAccess} test passed\n");
+    Console.WriteLine($"✓ Enumerate Body Section Properties test passed\n");
     return true;
   }
 
@@ -138,9 +122,9 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Sections collection read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodySectionsRead(bool directAccess, bool verbatim, int times = 1)
+  private bool TestEnumerateBodySectionsRead(bool verbatim)
   {
-    Console.WriteLine($"--- Enumerate Body Sections with direct access = {directAccess} ---");
+    Console.WriteLine($"--- Enumerate Body Sections test---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -164,66 +148,55 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     var t2 = DateTime.Now;
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    modelBody.SetHasDirectAccess(directAccess);
     var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    int lastSectionsCount = 0;
-    for (int trial = 0; trial < times; trial++)
+    if (verbatim)
+      Console.WriteLine("-------------------------------------------------");
+    int sectionIndex = 0;
+    int sectionsCount = 0;
+    int totalRangeItemsCount = 0;
+    foreach (var section in modelBody.Sections)
     {
+      //Debug.WriteLine($"Section {sectionIndex}");
+      DMW.Range range = section.Range;
+      var rangeItems = range.Items;
+      var rangeItemsCount = rangeItems.Count();
+      totalRangeItemsCount += rangeItemsCount;
+      Console.WriteLine($"Section {sectionIndex}");
+      if (section.Paragraph != null)
+        Console.WriteLine($"Paragraph ID: {section.Paragraph.ParagraphId}");
       if (verbatim)
-        Console.WriteLine("-------------------------------------------------");
-      int sectionIndex = 0;
-      int sectionsCount = 0;
-      int totalRangeItemsCount = 0;
-      foreach (var section in modelBody.Sections)
       {
-        //Debug.WriteLine($"Section {sectionIndex}");
-        DMW.Range range = section.Range;
-        var rangeItems = range.Items;
-        var rangeItemsCount = rangeItems.Count();
-        totalRangeItemsCount += rangeItemsCount;
-        Console.WriteLine($"Section {sectionIndex}");
-        if (section.Paragraph != null)
-          Console.WriteLine($"Paragraph ID: {section.Paragraph.ParagraphId}");
-        if (verbatim)
-        {
-          string sectionString = SerializeObjectToXml(section, omitXmlDeclaration: true);
-          if (sectionString != string.Empty)
-            Console.WriteLine(sectionString);
-        }
-        Console.WriteLine($"Range: Start={range.Start}, End={range.End}, ItemsCount={rangeItemsCount}");
-        sectionIndex++;
-        sectionsCount++;
-
+        string sectionString = SerializeObjectToXml(section, omitXmlDeclaration: true);
+        if (sectionString != string.Empty)
+          Console.WriteLine(sectionString);
       }
-      Console.WriteLine($"\nEnumerated: {sectionsCount} Sections with total {totalRangeItemsCount} Range Items");
-      var bodyItemsCount = modelBody.Items.Count();
-      if (totalRangeItemsCount != bodyItemsCount)
-      {
-        Console.WriteLine($"✗ Body items count mismatch: {bodyItemsCount} vs {totalRangeItemsCount}");
-        return false;
-      }
+      Console.WriteLine($"Range: Start={range.Start}, End={range.End}, ItemsCount={rangeItemsCount}");
+      sectionIndex++;
+      sectionsCount++;
 
-      if (trial == 0)
-      {
-        lastSectionsCount = sectionsCount;
-      }
-
-      var t4 = DateTime.Now;
-      //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
-      t3 = t4;
-      if (verbatim)
-        Console.WriteLine("-------------------------------------------------");
     }
+    Console.WriteLine($"\nEnumerated: {sectionsCount} Sections with total {totalRangeItemsCount} Range Items");
+    var bodyItemsCount = modelBody.Items.Count();
+    if (totalRangeItemsCount != bodyItemsCount)
+    {
+      Console.WriteLine($"✗ Body items count mismatch: {bodyItemsCount} vs {totalRangeItemsCount}");
+      return false;
+    }
+    var t4 = DateTime.Now;
+    //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    t3 = t4;
+    if (verbatim)
+      Console.WriteLine("-------------------------------------------------");
 
-    if (lastSectionsCount == 0)
+    if (sectionsCount == 0)
     {
       Console.WriteLine($"✗ Body Sections count is zero");
       return false;
     }
 
 
-    Console.WriteLine($"✓ Enumerate Body Sections with direct access = {directAccess} test passed\n");
+    Console.WriteLine($"✓ Enumerate Body Sections test passed\n");
     return true;
   }
 

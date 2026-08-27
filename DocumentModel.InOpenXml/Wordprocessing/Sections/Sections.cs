@@ -144,17 +144,19 @@ public class Sections : ModelElementCollection<Section>
       foreach (var item in modelBody.Items)
       {
         if (item is Paragraph paragraph)
+        {
           if (paragraph.ParagraphProperties?.SectionProperties is SectionProperties sectionProperties)
           {
             var section = new Section((Parent as ModelElement)!, sectionProperties);
             Add(section);
           }
-          else if (item is SectionProperties lastSectionProperties)
-          {
-            var section = new Section((Parent as ModelElement)!, lastSectionProperties);
-            Add(section);
-            break;
-          }
+        }
+        else if (item is SectionProperties lastSectionProperties)
+        {
+          var section = new Section((Parent as ModelElement)!, lastSectionProperties);
+          Add(section);
+          break;
+        }
       }
       return true;
 

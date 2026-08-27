@@ -532,19 +532,19 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCountBodyItems(System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCountBodyItems">
             <summary>
             Tests checking document body items count.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCheckBodyEmpty(System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCheckBodyEmpty">
             <summary>
             Tests checking if the document body is empty.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestEnumerateBodyItems(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestEnumerateBodyItems(System.Boolean)">
             <summary>
             Tests enumerating the document body items (shallow enumeration).
             </summary>
@@ -561,13 +561,13 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.TestEnumerateBodyParagraphWithShallowDataRead(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.TestEnumerateBodyParagraphWithShallowDataRead(System.Boolean)">
             <summary>
             Tests enumerating the document body Paragraph items with shallow data read (without loading full data for each Paragraph).
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.TestEnumerateBodyParagraphPropertiesRead(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.TestEnumerateBodyParagraphPropertiesRead(System.Boolean)">
             <summary>
             Tests enumerating the document body Paragraph Properties data read.
             </summary>
@@ -584,7 +584,7 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.TestEnumerateBodyParagraphItems(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.TestEnumerateBodyParagraphItems(System.Boolean)">
             <summary>
             Tests enumerating the document body Paragraph Properties data read.
             </summary>
@@ -601,7 +601,7 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.TestEnumerateBodyRunItems(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.TestEnumerateBodyRunItems(System.Boolean)">
             <summary>
             Tests enumerating the document body Paragraph Properties data read.
             </summary>
@@ -618,7 +618,7 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.TestModifyBodyRunItemsText(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.TestModifyBodyRunItemsText(System.Boolean)">
             <summary>
             Tests modifying the document body Run items text.
             First, it opens the copy of the sample file and loads the document body into a model.
@@ -627,7 +627,7 @@
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.TestVerifyBodyRunItemsText(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.TestVerifyBodyRunItemsText(System.Boolean)">
             <summary>
             Tests verifying the document body Run items text.
             First, it opens the copy of the sample file and loads the document body into a model.
@@ -646,13 +646,13 @@
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.TestEnumerateBodySectionPropertiesRead(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.TestEnumerateBodySectionPropertiesRead(System.Boolean)">
             <summary>
             Tests enumerating the document body Section Properties data read.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.TestEnumerateBodySectionsRead(System.Boolean,System.Boolean,System.Int32)">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.TestEnumerateBodySectionsRead(System.Boolean)">
             <summary>
             Tests enumerating the document body Sections collection read.
             </summary>

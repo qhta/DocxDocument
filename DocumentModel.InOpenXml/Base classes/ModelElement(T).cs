@@ -158,11 +158,11 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
 
   private bool _HasDirectAccess;
 
-  /// <summary>
-  /// Sets the HasDirectAccess property to the specified value, indicating whether the model element has direct access to its underlying OpenXml element.
-  /// </summary>
-  /// <param name="value"></param>
-  public void SetHasDirectAccess(bool value) => _HasDirectAccess = value;
+  ///// <summary>
+  ///// Sets the HasDirectAccess property to the specified value, indicating whether the model element has direct access to its underlying OpenXml element.
+  ///// </summary>
+  ///// <param name="value"></param>
+  //public void SetHasDirectAccess(bool value) => _HasDirectAccess = value;
 
   /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.

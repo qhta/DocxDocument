@@ -7892,12 +7892,6 @@
             Gets a value indicating whether the element has direct access to its underlying OpenXml representation.
             </summary>
         </member>
-        <member name="M:DocumentModel.IDirectAccessElement.SetHasDirectAccess(System.Boolean)">
-            <summary>
-            Sets the direct access state of the component.
-            </summary>
-            <param name="hasDirectAccess">true to indicate that the component has direct access; otherwise, false.</param>
-        </member>
         <member name="P:DocumentModel.IDirectAccessElement.DataSource">
             <summary>
             Gets the underlying data source associated with the element, which may be an OpenXml element or other relevant data structure.
