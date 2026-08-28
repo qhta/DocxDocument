@@ -11,13 +11,12 @@ public class RunTest : _AbstractTestClass
   /// Runs all Run read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Run Read Test ===\n");
     //if (!TestReadOpenXmlRunFromSampleFile()) return false;
     if (!TestGetRunFromSampleFile()) return false;
     //if (!TestCreateAndSerializeRunElements()) return false;
-    Console.WriteLine("All Run read tests passed.\n");
+
     return true;
   }
 

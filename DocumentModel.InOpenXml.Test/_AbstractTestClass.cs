@@ -56,11 +56,25 @@ public abstract class _AbstractTestClass
   /// Total number of edge cases encountered during tests across all instances of this test class.
   /// </summary>
   public static double TotalEdgeCases = 0;
+
   /// <summary>
   /// Runs a test and returns its result.
   /// </summary>
   /// <returns>True if test passed, false otherwise</returns>
-  public abstract bool Run();
+  public virtual bool Run() 
+  {
+    var testName = TestName;
+    Console.WriteLine($"=== {TestName} test ===\n");
+    var result = Run(false);
+    Console.WriteLine($"=== {TestName} test {(result ? "passed" : "failed")} ===\n");
+    return result;
+  }
+
+  /// <summary>
+  /// Runs a test and returns its result.
+  /// </summary>
+  /// <returns>True if test passed, false otherwise</returns>
+  public abstract bool Run(bool verbose);
 
   /// <summary>
   /// Returns the XML representation of the given data object.
@@ -139,18 +153,18 @@ public abstract class _AbstractTestClass
   protected ModelElement? DeserializeModelElement(XElement xmlElement)
   {
     var rootName = xmlElement.Name.LocalName;              // Paragraph
-    var prefix = xmlElement.GetPrefixOfNamespace(xmlElement.Name.Namespace) ?? "";           // DocumentModel.Wordprocessing
+    var rootNamespace = xmlElement.Name.Namespace.NamespaceName;
 
-    var concreteType = XmlSerializationHelper.ResolveType(rootName, prefix);
+    var concreteType = XmlSerializationHelper.ResolveType(rootName, rootNamespace);
     if (!typeof(ModelElement).IsAssignableFrom(concreteType))
       throw new InvalidOperationException($"Resolved type {concreteType.FullName} is not a ModelElement.");
 
-    //var xmlSerializer = CreateXmlSerializer(concreteType, out _);
     using var xmlReader = xmlElement.CreateReader();
     var modelElement = (ModelElement)Activator.CreateInstance(concreteType)!;
     modelElement.ReadXml(xmlReader);
     return modelElement;
   }
+
 
   /// <summary>
   /// Deserializes the specified XML element into an object of the given type.
@@ -250,10 +264,16 @@ public abstract class _AbstractTestClass
   protected string SerializeObjectToXml(object data, bool omitXmlDeclaration = false)
   {
     var xmlSerializer = CreateXmlSerializer(data);
+    var namespaces = new XmlSerializerNamespaces(
+      XmlSerializationHelper.Namespaces
+        .ToArray()
+        .Where(ns => !string.IsNullOrEmpty(ns.Name))
+        .ToArray());
+    namespaces.Add(string.Empty, string.Empty);
     using (var stringWriter = new StringWriter())
     using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = omitXmlDeclaration }))
     {
-      xmlSerializer.Serialize(xmlWriter, data, XmlSerializationHelper.Namespaces);
+      xmlSerializer.Serialize(xmlWriter, data, namespaces);
       return stringWriter.ToString();
     }
   }

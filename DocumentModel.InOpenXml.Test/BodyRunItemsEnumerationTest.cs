@@ -11,9 +11,8 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Run Items Enumeration Test ===\n");
     var t0 = DateTime.Now;
 
     if (!TestEnumerateBodyRunItems(false)) return false;
@@ -21,7 +20,6 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
-    Console.WriteLine("All Body Run Items Enumeration passed.\n");
     return true;
   }
 
@@ -31,9 +29,10 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Paragraph Properties data read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodyRunItems(bool verbatim)
+  private bool TestEnumerateBodyRunItems(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body Run Items test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -44,7 +43,8 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
     var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(SampleFilePath, false);
     var t1 = DateTime.Now;
-    Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
     var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
     if (openXmlBody == null)
@@ -58,9 +58,10 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var paragraphsCount = 0;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int totalParaItemsCount = 0;
@@ -76,7 +77,7 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
 
         var paraItemsCount = paraItems.Count();
         totalParaItemsCount += paraItemsCount;
-        if (verbatim)
+        if (verbose)
           Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId} ItemsCount={paraItemsCount}");
         if (!paraItems.IsEmpty())
         {
@@ -87,27 +88,27 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
 
             if (paraItem is Run run)
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex++}] {paraItemStr}");
               if (run.Items.Count > 1 || run.Items.FirstOrDefault() is not RunText)
               {
                 foreach (var runItem in run.Items)
                 {
                   var runItemStr = runItem.ToString();
-                  if (verbatim)
+                  if (verbose)
                     Console.WriteLine($"    RunItem[{itemIndex++}] {runItemStr}");
                 }
               }
             }
             else
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex++}] {paraItemStr}");
             }
           }
         }
 
-        if (!verbatim)
+        if (!verbose)
         {
           if (paragraphIndex % 100 == 0)
             Console.Write(".");
@@ -119,13 +120,15 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
     }
     paragraphsCount = paragraphIndex;
     Console.WriteLine($"\nEnumerated: {paragraphsCount} paragraphs, total {totalParaItemsCount} paragraph items");
-    if (paraTimeSpan.Any())
-      Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
+    if (verbose)
+      if (paraTimeSpan.Any())
+        Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
 
     var t4 = DateTime.Now;
-    Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     if (paragraphsCount == 0)
     {
@@ -139,7 +142,7 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
       return false;
     }
 
-    Console.WriteLine($"✓ Enumerate Body Run Items test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

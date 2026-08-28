@@ -1,6 +1,42 @@
 ﻿namespace DocumentModel.InOpenXml.Test;
 
 /// <summary>
+/// Specifies the types of tests that can be run in the test suite. Each flag represents a specific test category, allowing for flexible test execution by combining multiple flags as needed.
+/// </summary>
+[Flags]
+public enum WhichTest
+{
+  /// <summary>
+  /// Test for JSON serialization and deserialization of the model collection.
+  /// </summary>
+  JsonSerialization = 1 << 0,
+  /// <summary>
+  /// Test for XML serialization and deserialization of the model collection.
+  /// </summary>
+  XmlSerialization = 1 << 1,
+  /// <summary>
+  /// Test for edge cases, such as empty model collections or other special scenarios that may arise during testing.
+  /// </summary>
+  EdgeCases = 1 << 2,
+  /// <summary>
+  /// Test for storing the model collection data in an OpenXml document and verifying its correctness.
+  /// </summary>
+  StoreInOpenXml = 1 << 3,
+  /// <summary>
+  /// Test for updating the model collection data in an OpenXml document and verifying its correctness.
+  /// </summary>
+  UpdateInOpenXml = 1 << 4,
+  /// <summary>
+  /// Test for validating the model collection data in an OpenXml document.
+  /// </summary>
+  ValidateInOpenXml = 1 << 5,
+  /// <summary>
+  /// Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.
+  /// </summary>
+  All = 0xFF,
+}
+
+/// <summary>
 /// Comprehensive test for DocumentModel.Numbering.
 /// </summary>
 public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClass
@@ -14,30 +50,46 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   protected string TestFileName => Path.Combine(TestFileDir, $"{TestName}Test.docx");
 
   /// <summary>
-  /// Runs all tests.
+  /// Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
   /// </summary>
-  /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+  /// <returns>true if all tests pass; otherwise, false.</returns>
+  public override bool Run(bool verbose) => Run(WhichTest.All, verbose);
+
+  /// <summary>
+  /// Runs the specified tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
+  /// </summary>
+  /// <param name="whichTests">A bitwise combination of WhichTest values indicating which tests to run.</param>
+  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+  /// <returns>true if all specified tests pass; otherwise, false.</returns>
+  public virtual bool Run(WhichTest whichTests, bool verbose)
   {
-    Console.WriteLine($"=== {TestName} test ===\n");
     var t0 = DateTime.Now;
-    if (!TestJsonSerialization()) return false;
+    if (whichTests.HasFlag(WhichTest.JsonSerialization))
+      if (!TestJsonSerialization(verbose)) return false;
     var t1 = DateTime.Now;
     TotalJsonSerialization += (t1 - t0).TotalMilliseconds;
-    if (!TestXmlSerialization()) return false;
+    if (whichTests.HasFlag(WhichTest.XmlSerialization))
+      if (!TestXmlSerialization(verbose)) return false;
     var t2 = DateTime.Now;
     TotalXmlSerialization += (t2 - t1).TotalMilliseconds;
-    if (!TestEdgeCases()) return false;
+    if (whichTests.HasFlag(WhichTest.EdgeCases))
+      if (!TestEdgeCases(verbose)) return false;
     var t3 = DateTime.Now;
     TotalEdgeCases += (t3 - t2).TotalMilliseconds;
-    if (!TestStoreDataInOpenXmlDocument()) return false;
+    if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
+      if (!TestStoreDataInOpenXmlDocument(verbose)) return false;
     var t4 = DateTime.Now;
-    TotalStoreInOpenXml += (t4 - t3).TotalMilliseconds;
-    if (!TestUpdateDataInOpenXmlDocument()) return false;
+    if (whichTests.HasFlag(WhichTest.StoreInOpenXml))
+      TotalStoreInOpenXml += (t4 - t3).TotalMilliseconds;
+    if (whichTests.HasFlag(WhichTest.UpdateInOpenXml))
+      if (!TestUpdateDataInOpenXmlDocument(verbose)) return false;
     var t5 = DateTime.Now;
     TotalUpdateInOpenXml += (t5 - t4).TotalMilliseconds;
-    //if (!TestStoreDataInXmlDocument()) return false;
-    Console.WriteLine($"All {TestName} tests passed.\n");
+    if (whichTests.HasFlag(WhichTest.ValidateInOpenXml))
+      if (!TestValidateOpenXml(verbose)) return false;
+    var t6 = DateTime.Now;
+    TotalValidateInOpenXml += (t6 - t5).TotalMilliseconds;
     return true;
   }
 
@@ -45,7 +97,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// Tests XML serialization and deserialization of the model collection.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  protected virtual bool TestXmlSerialization()
+  protected virtual bool TestXmlSerialization(bool verbose)
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
@@ -58,7 +110,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, testData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine($"{TestName} Serialized XML:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine($"{TestName} Serialized XML:\n" + xmlString);
 
     ModelDataType? deserialized;
     using (var stringReader = new StringReader(xmlString))
@@ -83,13 +136,14 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// Tests JSON serialization and deserialization of the model collection.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  protected virtual bool TestJsonSerialization()
+  protected virtual bool TestJsonSerialization(bool verbose)
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var testData = CreateSampleData();
     string jsonString = SerializeToJson(testData);
-    Console.WriteLine($"{TestName} Serialized JSON:\n" + jsonString);
+    if (verbose)
+      Console.WriteLine($"{TestName} Serialized JSON:\n" + jsonString);
     var deserialized = DeserializeFromJson<ModelDataType>(jsonString);
     if (deserialized == null)
     {
@@ -109,12 +163,14 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// Tests edge cases like empty model collection.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  protected virtual bool TestEdgeCases()
+  protected virtual bool TestEdgeCases(bool verbose)
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var empty = new ModelDataType();
     string xml = SerializeToXml(empty);
+    if (verbose)
+      Console.WriteLine($"{TestName} Serialized XML of empty object:\n" + xml);
     var xmlDeserialized = DeserializeFromXml<ModelDataType>(xml);
     if (xmlDeserialized == null)
     {
@@ -122,6 +178,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       return false;
     }
     string json = SerializeToJson(empty);
+    if (verbose)
+      Console.WriteLine($"{TestName} Serialized JSON of empty object:\n" + json);
     var jsonDeserialized = DeserializeFromJson<ModelDataType>(json);
     if (jsonDeserialized == null)
     {
@@ -133,36 +191,6 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   }
 
 
-  /// <summary>
-  /// Tests setting sample model collection to a new OpenXml document and outputs the result to the console.
-  /// </summary>
-  /// <remarks>This method is intended for use in test scenarios to verify that OpenXml document model collection can
-  /// be set and serialized correctly. It writes status messages and the serialized properties to the console for
-  /// inspection.</remarks>
-  /// <returns>true if the OpenXml document model collection is successfully stored and verified; otherwise, false.</returns>
-  protected virtual bool TestStoreDataInXmlDocument()
-  {
-    var testMethodName = GetInvokingMethodName();
-    Console.WriteLine($"--- {TestName} {testMethodName} ---");
-    ModelDataType testData = CreateSampleData();
-    string xmlString;
-    using (var document = Document.Open(TestFileName, FileMode.CreateNew))
-    {
-      SetDataToDocument(document, testData);
-      xmlString = document.GetModelXml();
-    }
-
-
-    Console.WriteLine($"{TestName} {testMethodName} Xml data is:\n" + xmlString);
-    //    Debug.WriteLine($"XmlLength: {xmlString.Length}");
-    if (xmlString.Length < 500)
-    {
-      Console.WriteLine($"✗ {TestName} {testMethodName} failed: XML data is too short\n");
-      return false;
-    }
-    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
-    return true;
-  }
 
   /// <summary>
   /// Tests setting sample model collection to a new OpenXml document and outputs the result to the console.
@@ -171,7 +199,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// be set and serialized correctly. It writes status messages and the serialized properties to the console for
   /// inspection.</remarks>
   /// <returns>true if the OpenXml document model collection is successfully stored and verified; otherwise, false.</returns>
-  protected virtual bool TestStoreDataInOpenXmlDocument()
+  protected virtual bool TestStoreDataInOpenXmlDocument(bool verbose)
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
@@ -187,7 +215,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       if (openXml != null)
       {
         var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-        Console.WriteLine(formattedOpenXml);
+        if (verbose)
+          Console.WriteLine(formattedOpenXml);
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
         if (!validationResult.IsValid)
         {
@@ -212,7 +241,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, storedData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine($"{TestName} {testMethodName} reloaded data is:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine($"{TestName} {testMethodName} reloaded data is:\n" + xmlString);
 
     if (!CompareTestData(testData, storedData, "testData", "storedData", out var message))
     {
@@ -231,7 +261,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// be set and serialized correctly. It writes status messages and the serialized properties to the console for
   /// inspection.</remarks>
   /// <returns>true if the document Numbering are successfully updated and verified; otherwise, false.</returns>
-  protected virtual bool TestUpdateDataInOpenXmlDocument()
+  protected virtual bool TestUpdateDataInOpenXmlDocument(bool verbose)
   {
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {TestName} {testMethodName} ---");
@@ -253,7 +283,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       if (openXml != null)
       {
         var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-        Console.WriteLine(formattedOpenXml);
+        if (verbose)
+          Console.WriteLine(formattedOpenXml);
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
         if (!validationResult.IsValid)
         {
@@ -278,7 +309,8 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       xmlSerializer.Serialize(xmlWriter, restoredData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine($"{TestName} {testMethodName} updated data is:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine($"{TestName} {testMethodName} updated data is:\n" + xmlString);
 
     if (!CompareTestData(updatedData, restoredData, "storedData", "updatedData", out var message))
     {
@@ -287,6 +319,16 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
     }
 
     Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
+    return true;
+  }
+
+  /// <summary>
+  /// Tests validating the OpenXml representation of the model collection in the document.
+  /// Not implemented in the base class; derived classes can override this method to provide specific validation logic.
+  /// </summary>
+  /// <returns></returns>
+  protected virtual bool TestValidateOpenXml(bool verbose)
+  {
     return true;
   }
 
@@ -333,14 +375,18 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
   /// </summary>
   /// <param name="document">The document in which the data is to be set.</param>
   /// <param name="data">The model data for which the document property is to be set.</param>
-  protected abstract ModelDataType UpdateDataInDocument(Document document, ModelDataType data);
+  protected virtual ModelDataType UpdateDataInDocument(Document document, ModelDataType data)
+  {
+    TestHelper.UpdateTestData(data);
+    return data;
+  }
 
   /// <summary>
   /// Gets the OpenXml representation of the model collection from the specified document.
   /// </summary>
   /// <param name="document">The document from which to retrieve the OpenXml representation.</param>
   /// <returns>The OpenXml representation of the model collection.</returns>
-  protected abstract string? GetOpenXmlFromDocument(Document document);
+  protected virtual string? GetOpenXmlFromDocument(Document document) => null;
 
   /// <summary>
   /// Compares two objects of type T and returns a boolean indicating whether they are equal, along with an optional message describing the comparison result.

@@ -11,17 +11,15 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Sections Enumeration Test ===\n");
     var t0 = DateTime.Now;
-    if (!TestEnumerateBodySectionPropertiesRead(true)) return false;
+    if (!TestEnumerateBodySectionPropertiesRead(false)) return false;
 
-    if (!TestEnumerateBodySectionsRead(true)) return false;
+    if (!TestEnumerateBodySectionsRead(false)) return false;
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
-    Console.WriteLine("All Body Sections Enumeration Test passed.\n");
     return true;
   }
 
@@ -30,9 +28,10 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Section Properties data read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodySectionPropertiesRead(bool verbatim)
+  private bool TestEnumerateBodySectionPropertiesRead(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body Section Properties test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -58,7 +57,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int sectionPropertiesCount = 0;
@@ -77,7 +76,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
         {
           sectionPropertiesCount++;
 
-          if (verbatim)
+          if (verbose)
           {
             Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId}");
             {
@@ -87,25 +86,23 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
             }
           }
           else
-          {
-            if (paragraphIndex % 100 == 0)
-              Console.Write(".");
-          }
+            Console.Write(".");
           paragraphIndex++;
         }
       }
-
-      Console.WriteLine($"\nEnumerated: {sectionPropertiesCount} Section Properties");
+    }
+    Console.WriteLine($"\nEnumerated: {sectionPropertiesCount} Section Properties");
+    if (verbose)
       if (paraTimeSpan.Any())
         Console.WriteLine($"Mean Section Properties read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
-      
 
-      var t4 = DateTime.Now;
-      //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
-      t3 = t4;
-      if (verbatim)
-        Console.WriteLine("-------------------------------------------------");
-    }
+
+    var t4 = DateTime.Now;
+    //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    t3 = t4;
+    if (verbose)
+      Console.WriteLine("-------------------------------------------------");
+
 
     if (sectionPropertiesCount == 0)
     {
@@ -113,7 +110,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
       return false;
     }
 
-    Console.WriteLine($"✓ Enumerate Body Section Properties test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -122,9 +119,10 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Sections collection read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodySectionsRead(bool verbatim)
+  private bool TestEnumerateBodySectionsRead(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body Sections test---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -150,7 +148,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int sectionIndex = 0;
     int sectionsCount = 0;
@@ -162,16 +160,18 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
       var rangeItems = range.Items;
       var rangeItemsCount = rangeItems.Count();
       totalRangeItemsCount += rangeItemsCount;
-      Console.WriteLine($"Section {sectionIndex}");
-      if (section.Paragraph != null)
-        Console.WriteLine($"Paragraph ID: {section.Paragraph.ParagraphId}");
-      if (verbatim)
+      if (verbose)
       {
+        Console.WriteLine($"Section {sectionIndex}");
+        if (section.Paragraph != null)
+          Console.WriteLine($"Paragraph ID: {section.Paragraph.ParagraphId}");
         string sectionString = SerializeObjectToXml(section, omitXmlDeclaration: true);
         if (sectionString != string.Empty)
           Console.WriteLine(sectionString);
+        Console.WriteLine($"Range: Start={range.Start}, End={range.End}, ItemsCount={rangeItemsCount}");
       }
-      Console.WriteLine($"Range: Start={range.Start}, End={range.End}, ItemsCount={rangeItemsCount}");
+      else
+        Console.Write(".");
       sectionIndex++;
       sectionsCount++;
 
@@ -186,7 +186,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     var t4 = DateTime.Now;
     //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
     if (sectionsCount == 0)
@@ -196,7 +196,7 @@ public class BodySectionsEnumerationTest : _AbstractTestClass
     }
 
 
-    Console.WriteLine($"✓ Enumerate Body Sections test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

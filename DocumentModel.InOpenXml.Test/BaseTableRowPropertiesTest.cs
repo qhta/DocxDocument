@@ -3,127 +3,26 @@ namespace DocumentModel.InOpenXml.Test
   /// <summary>
   /// Comprehensive test for BaseTableRowProperties.
   /// </summary>
-  public class BaseTableRowPropertiesTest : _AbstractTestClass
+  public class BaseTableRowPropertiesTest : _AbstractModelTestClass<BaseTableRowProperties>
   {
     /// <summary>
     /// Paragraphs all BaseTableRowProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run()
+    public override bool Run(bool verbose)
     {
-      Console.WriteLine("=== BaseTableRowProperties Test ===\n");
-      var t0 = DateTime.Now;
-      if (!TestXmlSerialization()) return false;
-      var t1 = DateTime.Now;
-      TotalXmlSerialization += (t1 - t0).TotalMilliseconds;
-      if (!TestJsonSerialization()) return false;
-      var t2 = DateTime.Now;
-      TotalJsonSerialization += (t2 - t1).TotalMilliseconds;
-      if (!TestEdgeCases()) return false;
-      var t3 = DateTime.Now;
-      TotalEdgeCases += (t3 - t2).TotalMilliseconds;
-
-      Console.WriteLine("All BaseTableRowProperties tests passed.\n");
-      return true;
+      return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, false);
     }
 
     /// <summary>
-    /// Tests XML serialization and deserialization of BaseTableRowProperties.
+    /// Creates a sample BaseTableRowProperties object with test data for serialization tests.
     /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestXmlSerialization()
+    /// <returns></returns>
+    protected override BaseTableRowProperties CreateSampleData()
     {
-      Console.WriteLine("--- XML Serialization ---");
-      var testData = CreateSampleProperties();
-      var xmlSerializer = new XmlSerializer(typeof(BaseTableRowProperties));
-      string xmlString;
-      using (var stringWriter = new StringWriter())
-      using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
-      {
-        xmlSerializer.Serialize(xmlWriter, testData);
-        xmlString = stringWriter.ToString();
-      }
-      Console.WriteLine("Serialized XML:\n" + xmlString);
-
-      BaseTableRowProperties? deserialized;
-      using (var stringReader = new StringReader(xmlString))
-      {
-        deserialized = (BaseTableRowProperties?)xmlSerializer.Deserialize(stringReader);
-      }
-      if (deserialized == null)
-      {
-        Console.WriteLine("✗ XML Deserialization returned null");
-        return false;
-      }
-      if (!TestHelper.CompareTestData(typeof(BaseTableRowProperties), (object)testData, (object)deserialized, "testData", "deserialized", out var message))
-      {
-        Console.WriteLine($"✗ XML Serialization/Deserialization test FAILED: {message}");
-        return false;
-      }
-      Console.WriteLine("✓ XML Serialization/Deserialization test passed\n");
-      return true;
+      return CreateBaseTableRowProperties(false);
     }
 
-    /// <summary>
-    /// Tests JSON serialization and deserialization of BaseTableRowProperties.
-    /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestJsonSerialization()
-    {
-      Console.WriteLine("--- JSON Serialization ---");
-      var testData = CreateSampleProperties();
-      var jsonOptions = JsonConfig.Options;
-      string jsonString = JsonSerializer.Serialize(testData, jsonOptions);
-      Console.WriteLine("Serialized JSON:\n" + jsonString);
-
-      var deserialized = JsonSerializer.Deserialize<BaseTableRowProperties>(jsonString, jsonOptions);
-      if (deserialized == null)
-      {
-        Console.WriteLine("✗ JSON Deserialization returned null");
-        return false;
-      }
-      if (!TestHelper.CompareTestData(typeof(BaseTableRowProperties), (object)testData, (object)deserialized, "testData", "deserialized", out var message))
-      {
-        Console.WriteLine($"✗ XML Serialization/Deserialization test FAILED: {message}");
-        return false;
-      }
-      Console.WriteLine("✓ JSON Serialization/Deserialization test passed\n");
-      return true;
-    }
-
-    /// <summary>
-    /// Tests edge cases like empty Styles object.
-    /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestEdgeCases()
-    {
-      Console.WriteLine("--- Edge Cases ---");
-      var empty = new Styles();
-      string xml = SerializeToXml(empty);
-      var xmlDeserialized = DeserializeFromXml(xml);
-      if (xmlDeserialized == null)
-      {
-        Console.WriteLine("✗ Edge Cases: XML deserialization of empty object failed");
-        return false;
-      }
-      string json = SerializeToJson(empty);
-      var jsonDeserialized = DeserializeFromJson(json);
-      if (jsonDeserialized == null)
-      {
-        Console.WriteLine("✗ Edge Cases: JSON deserialization of empty object failed");
-        return false;
-      }
-      Console.WriteLine("✓ Edge case tests passed\n");
-      return true;
-    }
-    /// <summary>
-    /// Creates a sample Styles object with BaseTableRowProperties.
-    /// </summary>
-    /// <returns>A populated Styles object.</returns>
-    private BaseTableRowProperties CreateSampleProperties(bool isUpdated = false)
-    {
-      return CreateBaseTableRowProperties(isUpdated);
-    }
 
     /// <summary>
     /// Creates a sample BaseTableRowProperties object with test data for all properties,

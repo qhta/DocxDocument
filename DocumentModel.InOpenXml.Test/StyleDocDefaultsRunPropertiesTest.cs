@@ -3,36 +3,30 @@ namespace DocumentModel.InOpenXml.Test;
 /// <summary>
 /// Comprehensive test for Styles DocDefaults DefaultRunProperties.
 /// </summary>
-public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
+public class StyleDocDefaultsRunPropertiesTest : _AbstractModelTestClass<Styles>
 {
-  private readonly string TestFileName = Path.Combine(TestFileDir, "StyleDocDefaultsRunPropertiesTest.docx");
+  private new readonly string TestFileName = Path.Combine(TestFileDir, "StyleDocDefaultsRunPropertiesTest.docx");
 
   /// <summary>
   /// Runs all Styles DocDefaults DefaultRunProperties tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    //DXW.CharacterScale
-    Console.WriteLine("=== Styles DocDefaults DefaultRunProperties Test ===\n");
-    //if (!TestXmlSerialization()) return false;
-    //if (!TestJsonSerialization()) return false;
-    //if (!TestEdgeCases()) return false;
-    if (!TestStoreInDocument()) return false;
-    if (!TestUpdateInDocument()) return false;
-    if (!TestValidateOpenXml()) return false;
-    Console.WriteLine("All Styles DocDefaults DefaultRunProperties tests passed.\n");
-    return true;
+    return base.Run(WhichTest.XmlSerialization | WhichTest.JsonSerialization 
+                                               | WhichTest.StoreInOpenXml | WhichTest.ValidateInOpenXml, verbose);
   }
 
   /// <summary>
   /// Tests XML serialization and deserialization of Styles DocDefaults DefaultRunProperties.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestXmlSerialization()
+  protected override bool TestXmlSerialization(bool verbose)
   {
-    Console.WriteLine("--- XML Serialization ---");
-    var testData = CreateSampleStyles();
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+
+    var testData = CreateSampleData();
     var xmlSerializer = new XmlSerializer(typeof(Styles));
     string xmlString;
     using (var stringWriter = new StringWriter())
@@ -41,7 +35,8 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
       xmlSerializer.Serialize(xmlWriter, testData);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Serialized XML:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine("Serialized XML:\n" + xmlString);
 
     Styles? deserialized;
     using (var stringReader = new StringReader(xmlString))
@@ -50,15 +45,15 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
     }
     if (deserialized == null)
     {
-      Console.WriteLine("✗ XML Deserialization returned null");
+      Console.WriteLine($"✗ {TestName} {testMethodName} XML Deserialization returned null");
       return false;
     }
     if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
     {
-      Console.WriteLine($"✗ XML Serialization/Deserialization test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} test FAILED: {message}");
       return false;
     }
-    Console.WriteLine("✓ XML Serialization/Deserialization test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -66,52 +61,28 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
   /// Tests JSON serialization and deserialization of Styles DocDefaults DefaultRunProperties.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestJsonSerialization()
+  protected override bool TestJsonSerialization(bool verbose)
   {
-    Console.WriteLine("--- JSON Serialization ---");
-    var testData = CreateSampleStyles();
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    var testData = CreateSampleData();
     var jsonOptions = JsonConfig.Options;
     string jsonString = JsonSerializer.Serialize(testData, jsonOptions);
-    Console.WriteLine("Serialized JSON:\n" + jsonString);
+    if (verbose)
+      Console.WriteLine("Serialized JSON:\n" + jsonString);
 
     var deserialized = JsonSerializer.Deserialize<Styles>(jsonString, jsonOptions);
     if (deserialized == null)
     {
-      Console.WriteLine("✗ JSON Deserialization returned null");
+      Console.WriteLine($"✗ {TestName} {testMethodName} JSON Deserialization returned null");
       return false;
     }
     if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
     {
-      Console.WriteLine($"✗ JSON Serialization/Deserialization test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} test FAILED: {message}");
       return false;
     }
-    Console.WriteLine("✓ JSON Serialization/Deserialization test passed\n");
-    return true;
-  }
-
-  /// <summary>
-  /// Tests edge cases like empty Styles object.
-  /// </summary>
-  /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEdgeCases()
-  {
-    Console.WriteLine("--- Edge Cases ---");
-    var empty = new Styles();
-    string xml = SerializeToXml(empty);
-    var xmlDeserialized = DeserializeFromXml(xml);
-    if (xmlDeserialized == null)
-    {
-      Console.WriteLine("✗ Edge Cases: XML deserialization of empty object failed");
-      return false;
-    }
-    string json = SerializeToJson(empty);
-    var jsonDeserialized = DeserializeFromJson(json);
-    if (jsonDeserialized == null)
-    {
-      Console.WriteLine("✗ Edge Cases: JSON deserialization of empty object failed");
-      return false;
-    }
-    Console.WriteLine("✓ Edge case tests passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -119,10 +90,11 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
   /// Tests setting sample Styles to a new document and outputs the result to the console.
   /// </summary>
   /// <returns>true if the document Styles are successfully stored and verified; otherwise, false.</returns>
-  private bool TestStoreInDocument()
+  protected override bool TestStoreDataInOpenXmlDocument(bool verbose)
   {
-    Console.WriteLine("--- Store sample doc defaults run properties in new document---");
-    Styles testData = CreateSampleStyles();
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    Styles testData = CreateSampleData();
     using (var document = Document.Open(TestFileName, FileMode.CreateNew))
     {
       document.Styles = testData;
@@ -142,15 +114,16 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
       xmlSerializer.Serialize(xmlWriter, storedData);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Styles stored to new document and reloaded from it:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine("Styles reloaded from document:\n" + xmlString);
 
     if (!TestHelper.CompareTestData(testData, storedData, "testData", "storedData", out var message))
     {
-      Console.WriteLine($"✗ Store sample doc defaults run properties test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} test FAILED: {message}");
       return false;
     }
 
-    Console.WriteLine("✓ Store sample doc defaults run properties test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -158,10 +131,11 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
   /// Tests updating the Styles of a document and outputs the result to the console.
   /// </summary>
   /// <returns>true if the document Styles are successfully updated and verified; otherwise, false.</returns>
-  private bool TestUpdateInDocument()
+  protected override bool TestUpdateDataInOpenXmlDocument(bool verbose)
   {
-    Console.WriteLine("--- Update document doc defaults run properties ---");
-    Styles testData = CreateSampleStyles();
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    Styles testData = CreateSampleData();
     using (var document = Document.Open(TestFileName, FileMode.CreateNew))
     {
       document.Styles = testData;
@@ -173,7 +147,7 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
     using (var document = Document.Open(TestFileName))
     {
       storedData = document.Styles;
-      if (storedData?.DocDefaults != null && testData.DocDefaults != null)
+      if (storedData?.DocDefaults != null)
       {
         TestHelper.CopyTestData(testData.DocDefaults, storedData.DocDefaults);
       }
@@ -187,21 +161,22 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
       xmlSerializer.Serialize(xmlWriter, storedData);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Updated document doc defaults run properties:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine($"Updated document doc defaults run properties:\n{xmlString}");
 
     if (storedData == null)
     {
-      Console.WriteLine("✗ XML Deserialization returned null");
+      Console.WriteLine($"✗ {TestName} {testMethodName} XML Deserialization returned null");
       return false;
     }
 
     if (!TestHelper.CompareTestData(testData, storedData, "testData", "storedData", out var message))
     {
-      Console.WriteLine($"✗ Updated document doc defaults run properties test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} test FAILED: {message}");
       return false;
     }
 
-    Console.WriteLine("✓ Updated document doc defaults run properties test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -209,11 +184,12 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
   /// Tests validating the OpenXml generated from the document containing sample Styles against the OpenXml schema.
   /// </summary>
   /// <returns>true if the OpenXml is valid according to the schema; otherwise, false.</returns>
-  private bool TestValidateOpenXml()
+  protected override bool TestValidateOpenXml(bool verbose)
   {
-    Console.WriteLine("--- Validate sample doc defaults run properties stored in new document against OpenXml schema ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
     {
-      Styles testData = CreateSampleStyles();
+      Styles testData = CreateSampleData();
       using (var document = Document.Open(TestFileName, FileMode.CreateNew))
       {
         document.Styles = testData;
@@ -223,11 +199,12 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
       {
         var openXml = document.WordprocessingDocument!.MainDocumentPart!.StyleDefinitionsPart!.Styles!.OuterXml;
         var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-        Console.WriteLine(formattedOpenXml);
+        if (verbose)
+          Console.WriteLine(formattedOpenXml);
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
         if (!validationResult.IsValid)
         {
-          Console.WriteLine("✗ OpenXml schema validation FAILED - issues found:");
+          Console.WriteLine($"✗ {TestName} {testMethodName} testFAILED - issues found:");
           foreach (var message in validationResult.Messages)
           {
             Console.WriteLine($" {message}");
@@ -236,7 +213,7 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
         }
       }
 
-      Console.WriteLine("✓ Validate sample doc defaults run properties test passed\n");
+      Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
       return true;
     }
   }
@@ -245,7 +222,7 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
   /// Creates a sample Styles object with DocDefaults DefaultRunProperties.
   /// </summary>
   /// <returns>A populated Styles object.</returns>
-  private Styles CreateSampleStyles()
+  protected override Styles CreateSampleData()
   {
     var styles = StyleDefinitionsTest.CreateSampleStyles();
     styles.LatentStyles = LatentStylesTest.CreateSampleLatentStyles();
@@ -278,39 +255,4 @@ public class StyleDocDefaultsRunPropertiesTest : _AbstractTestClass
     }
   }
 
-  /// <summary>
-  /// Deserializes a Styles object from an XML string.
-  /// </summary>
-  /// <param name="xml">The XML string to deserialize.</param>
-  /// <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-  private Styles? DeserializeFromXml(string xml)
-  {
-    var xmlSerializer = new XmlSerializer(typeof(Styles));
-    using (var stringReader = new StringReader(xml))
-    {
-      return (Styles?)xmlSerializer.Deserialize(stringReader);
-    }
-  }
-
-  /// <summary>
-  /// Serializes a Styles object to a JSON string.
-  /// </summary>
-  /// <param name="props">The Styles object to serialize.</param>
-  /// <returns>The serialized JSON string.</returns>
-  private string SerializeToJson(Styles props)
-  {
-    var jsonOptions = new JsonSerializerOptions { WriteIndented = true };
-    return JsonSerializer.Serialize(props, jsonOptions);
-  }
-
-  /// <summary>
-  /// Deserializes a Styles object from a JSON string.
-  /// </summary>
-  /// <param name="json">The JSON string to deserialize.</param>
-  /// <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-  private Styles? DeserializeFromJson(string json)
-  {
-    var jsonOptions = new JsonSerializerOptions { WriteIndented = true };
-    return JsonSerializer.Deserialize<Styles>(json, jsonOptions);
-  }
 }

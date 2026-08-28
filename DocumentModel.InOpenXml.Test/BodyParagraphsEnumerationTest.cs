@@ -11,9 +11,8 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Paragraphs Enumeration Test ===\n");
     var t0 = DateTime.Now;
 
     if (!TestEnumerateBodyParagraphWithShallowDataRead(false)) return false;
@@ -23,7 +22,6 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
-    Console.WriteLine("All Body Paragraphs Enumeration passed.\n");
     return true;
   }
 
@@ -31,9 +29,10 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Paragraph items with shallow data read (without loading full data for each Paragraph).
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodyParagraphWithShallowDataRead(bool verbatim)
+  private bool TestEnumerateBodyParagraphWithShallowDataRead(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body Paragraphs test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -44,7 +43,8 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(SampleFilePath, false);
     var t1 = DateTime.Now;
-    Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
     var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
     if (openXmlBody == null)
@@ -58,8 +58,9 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int paragraphsCount = 0;
@@ -74,7 +75,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     List<HexInt> paraIds = new List<HexInt>();
     foreach (var item in modelBody.Paragraphs)
     {
-      if (verbatim)
+      if (verbose)
       {
         Console.WriteLine($"{paragraphIndex}: {item.GetType().Name}");
       }
@@ -106,7 +107,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
         if (noSpellError != null)
           noSpellErrorsCount++;
 
-        if (verbatim)
+        if (verbose)
           Console.WriteLine($"Paragraph: ID={paraId}, TextID={textId}, AddID={additionId}, DelID={deletionId}, PropsID={propertiesId}, RunAddID={runAdditionId}, MarkID={markId}, NoSpellError={noSpellError}");
         if (paraIds.Contains((HexInt)paraId!))
         {
@@ -121,35 +122,36 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     }
     paragraphsCount = paragraphIndex;
     Console.WriteLine($"Enumerated: {paragraphsCount} paragraphs, {paraIdsCount} parIDs, {textIdsCount} textIDs" +
-                      $", {additionIdsCount} addIDs, {deletionIdsCount} delIDs, {propertiesIdsCount} propIDs, {runAdditionIdsCount} runAddIDs, {markIdsCount} markIDs, {noSpellErrorsCount} noSpellErrors");
+                        $", {additionIdsCount} addIDs, {deletionIdsCount} delIDs, {propertiesIdsCount} propIDs, {runAdditionIdsCount} runAddIDs, {markIdsCount} markIDs, {noSpellErrorsCount} noSpellErrors");
 
     var t4 = DateTime.Now;
-    Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     if (paragraphsCount == 0)
     {
-      Console.WriteLine($"✗ Body paragraphs count is zero");
+      Console.WriteLine($"✗ {TestName} {testMethodName} Body paragraphs count is zero");
       return false;
     }
 
     if (paraIdsCount == 0)
     {
-      Console.WriteLine($"✗ Body paragraph IDs count is zero");
+      Console.WriteLine($"✗ {TestName} {testMethodName} Body paragraph IDs count is zero");
       return false;
     }
     if (paraIdsCount != paragraphsCount)
     {
-      Console.WriteLine($"✗ Body paragraph IDs count mismatch: {paraIdsCount} vs {paragraphsCount}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} Body paragraph IDs count mismatch: {paraIdsCount} vs {paragraphsCount}");
       return false;
     }
     if (textIdsCount == 0)
     {
-      Console.WriteLine($"✗ Body text IDs count is zero");
+      Console.WriteLine($"✗ {TestName} {testMethodName} Body text IDs count is zero");
       return false;
     }
-    Console.WriteLine($"✓ Enumerate Body Paragraphs test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -158,9 +160,10 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body Paragraph Properties data read.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodyParagraphPropertiesRead(bool verbatim)
+  private bool TestEnumerateBodyParagraphPropertiesRead(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body Paragraphs Properties test---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -186,7 +189,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
     Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int paragraphsCount = 0;
@@ -205,7 +208,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
         {
           paraPropertiesCount++;
         }
-        if (verbatim)
+        if (verbose)
         {
           Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId}");
           if (paraProperties != null)
@@ -227,13 +230,15 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     }
     paragraphsCount = paragraphIndex;
     Console.WriteLine($"\nEnumerated: {paragraphsCount} paragraphs, {paraPropertiesCount} Paragraph Properties");
-    if (paraTimeSpan.Any())
-      Console.WriteLine($"Mean Paragraph Properties read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
+    if (verbose)
+     if (paraTimeSpan.Any())
+       Console.WriteLine($"Mean Paragraph Properties read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
 
     var t4 = DateTime.Now;
-    Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     if (paragraphsCount == 0)
     {
@@ -247,7 +252,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
       return false;
     }
 
-    Console.WriteLine($"✓ Enumerate Body Paragraphs Properties test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

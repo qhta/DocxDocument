@@ -177,6 +177,7 @@ public static class OpenXmlElementMapper
     { typeof(DXW.Text), [typeof(DMW.RunText)] },
     { typeof(DXW.YearLong), [typeof(DMW.YearLong)] },
     { typeof(DXW.YearShort), [typeof(DMW.YearShort)] },
+    //{ typeof(DXW.LatentStyleExceptionInfo), [typeof(DMW.Style)] }
   };
 
   /// <summary>
@@ -285,5 +286,7 @@ public static class OpenXmlElementMapper
     { typeof(DMW.Table), [typeof(DXW.Table)] },
     { typeof(DMW.YearLong), [typeof(DXW.YearLong)] },
     { typeof(DMW.YearShort), [typeof(DXW.YearShort)] },
+    //{ typeof(DMW.Style), [typeof(DXW.Style), typeof(DXW.LatentStyleExceptionInfo)] }
+
   };
 }

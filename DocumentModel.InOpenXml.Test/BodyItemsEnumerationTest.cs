@@ -11,13 +11,12 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Items Enumeration Test ===\n");
     var t0 = DateTime.Now;
-    if (!TestCountBodyItems()) return false;
+    if (!TestCountBodyItems(verbose)) return false;
 
-    if (!TestCheckBodyEmpty()) return false;
+    if (!TestCheckBodyEmpty(verbose)) return false;
 
     if (!TestEnumerateBodyItems(false)) return false;
 
@@ -25,7 +24,6 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
 
-    Console.WriteLine("All Body Items Enumeration passed.\n");
     return true;
   }
 
@@ -33,10 +31,11 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
   /// Tests checking document body items count.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestCountBodyItems()
+  private bool TestCountBodyItems(bool verbose)
   {
-    Console.WriteLine($"--- Count Body items test ---");
-
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    
     if (!File.Exists(SampleFilePath))
     {
       Console.WriteLine($"✗ Sample file not found: {SampleFilePath}");
@@ -58,7 +57,8 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
 
     var openXmlCount = openXmlBody.ChildElements.Count;
     var t2 = DateTime.Now;
-    Console.WriteLine($"OpenXml body elements count: {openXmlCount}");
+    if (verbose)
+      Console.WriteLine($"OpenXml body elements count: {openXmlCount}");
     //Console.WriteLine($"Get OpenXml body elements count duration: {(t2 - t1).TotalMilliseconds} ms");
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
@@ -66,16 +66,17 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var modelCount = modelBody.Items.Count;
     var t4 = DateTime.Now;
-    Console.WriteLine($"Model body elements count: {modelCount}");
+    if (verbose)
+      Console.WriteLine($"Model body elements count: {modelCount}");
     //Console.WriteLine($"Get Model items elements count duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
     if (modelCount != openXmlCount)
     {
-      Console.WriteLine($"✗ Body items count mismatch: model={modelCount}, openXml={openXmlCount}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} items count mismatch: model={modelCount}, openXml={openXmlCount}");
       return false;
     }
 
-    Console.WriteLine($"✓ Count Body items test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -83,9 +84,10 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
   /// Tests checking if the document body is empty.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestCheckBodyEmpty()
+  private bool TestCheckBodyEmpty(bool verbose)
   {
-    Console.WriteLine($"--- Check if Body is empty test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -108,7 +110,8 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
 
     var openXmlIsEmpty = !openXmlBody.ChildElements.Any();
     var t2 = DateTime.Now;
-    Console.WriteLine($"OpenXml body is empty: {openXmlIsEmpty}");
+    if (verbose)
+      Console.WriteLine($"OpenXml body is empty: {openXmlIsEmpty}");
     //Console.WriteLine($"Check OpenXml body elements is empty duration: {(t2 - t1).TotalMilliseconds} ms");
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
@@ -116,16 +119,17 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var modelCountIsEmpty = modelBody.Items.IsEmpty();
     var t4 = DateTime.Now;
-    Console.WriteLine($"Model body is empty: {modelCountIsEmpty}");
+    if (verbose)
+      Console.WriteLine($"Model body is empty: {modelCountIsEmpty}");
     //Console.WriteLine($"Get Model items is empty duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
     if (modelCountIsEmpty != openXmlIsEmpty)
     {
-      Console.WriteLine($"✗ Body items count mismatch: model={modelCountIsEmpty}, openXml={openXmlIsEmpty}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} items count mismatch: model={modelCountIsEmpty}, openXml={openXmlIsEmpty}");
       return false;
     }
 
-    Console.WriteLine($"✓ Check if Body is empty test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -134,9 +138,10 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
   /// Tests enumerating the document body items (shallow enumeration).
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEnumerateBodyItems(bool verbatim)
+  private bool TestEnumerateBodyItems(bool verbose)
   {
-    Console.WriteLine($"--- Enumerate Body items ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -163,12 +168,12 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     var t3 = DateTime.Now;
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var itemsCount = 0;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int itemIndex = 0;
     foreach (var item in modelBody.Items)
     {
-      if (verbatim)
+      if (verbose)
         Console.WriteLine($"{itemIndex}: {item.GetType().Name}");
       itemIndex++;
     }
@@ -178,7 +183,7 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
     var t4 = DateTime.Now;
     //Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
     if (itemsCount == 0)
@@ -186,7 +191,7 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
       Console.WriteLine($"✗ Body items count is zero");
       return false;
     }
-    Console.WriteLine($"✓ Enumerate Body items test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

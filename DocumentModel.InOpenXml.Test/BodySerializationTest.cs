@@ -13,14 +13,11 @@ public class BodySerializationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Serialization Test ===\n");
-
     if (!TestBodyItemsSerialization(false)) return false;
-    if (!TestBodyItemsDeserialization(true)) return false;
+    if (!TestBodyItemsDeserialization(false)) return false;
 
-    Console.WriteLine("All Body Serialization Test passed.\n");
     return true;
   }
 
@@ -29,9 +26,10 @@ public class BodySerializationTest : _AbstractTestClass
   /// Tests body items serialization. Xml output is written to a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestBodyItemsSerialization(bool verbatim)
+  private bool TestBodyItemsSerialization(bool verbose)
   {
-    Console.WriteLine($"--- Body items serialization test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -57,14 +55,14 @@ public class BodySerializationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var totalItemsCount = 0;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int itemIndex = 0;
     outputFile.WriteLine("<?xml version=\"1.0\" encoding=\"utf-8\"?>");
     outputFile.WriteLine("<Body>");
     foreach (var item in modelBody.Items)
     {
-      if (verbatim)
+      if (verbose)
         Console.WriteLine($"Item[{itemIndex}] {item}");
       else
         if (itemIndex % 100 == 0)
@@ -72,12 +70,14 @@ public class BodySerializationTest : _AbstractTestClass
       if (item is DMW.Paragraph || item is DMW.SectionProperties)
       {
         var t2 = DateTime.Now;
-        string sectionString = SerializeObjectToXml(item, omitXmlDeclaration: true);
+        string itemString = SerializeObjectToXml(item, omitXmlDeclaration: true);
         var t3 = DateTime.Now;
         TotalXmlSerialization += (t3 - t2).TotalMilliseconds;
-        if (sectionString != string.Empty)
+        if (itemString != string.Empty)
         {
-          outputFile.WriteLine(sectionString);
+          outputFile.WriteLine(itemString);
+          if (verbose)
+            Console.WriteLine(itemString);
         }
       }
       itemIndex++;
@@ -87,7 +87,7 @@ public class BodySerializationTest : _AbstractTestClass
     totalItemsCount = itemIndex;
     var t4 = DateTime.Now;
     Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
     if (totalItemsCount == 0)
@@ -95,7 +95,7 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Body items count is zero");
       return false;
     }
-    Console.WriteLine($"✓ Body items serialization test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -103,9 +103,10 @@ public class BodySerializationTest : _AbstractTestClass
   /// Tests body items deserialization. Xml input is read from a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
   /// A temporary copy of the sample file is created with the deserialized body items.
   /// </summary>
-  private bool TestBodyItemsDeserialization(bool verbatim)
+  private bool TestBodyItemsDeserialization(bool verbose)
   {
-    Console.WriteLine($"--- Body items deserialization test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -129,11 +130,9 @@ public class BodySerializationTest : _AbstractTestClass
       return false;
     }
 
-
-
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     var xDocument = XDocument.Load(inputFileName);
     var root = xDocument.Root;
@@ -152,28 +151,29 @@ public class BodySerializationTest : _AbstractTestClass
     int itemIndex = 0;
     foreach (var element in root.Elements())
     {
-      //if (verbatim)
+      //if (verbose)
       //  Console.WriteLine($"Deserializing element: {element.Name}");
 
       var modelElement = DeserializeModelElement(element)!;
-      if (verbatim)
+      if (verbose)
         Console.WriteLine($"Item[{itemIndex}]: {modelElement}");
+      else
+      {
+        if (itemIndex % 100 == 0)
+          Console.Write(".");
+      }
       itemIndex++;
       modelBody.Add(modelElement);
     }
     var itemsCount = modelBody.Items.Count();
     Console.WriteLine($"\nDeserialized: {itemsCount} Items. Xml file items count was: {xmlFileItemsCount}");
     var t4 = DateTime.Now;
-    Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
+      Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
-    //if (itemsCount != xmlFileItemsCount)
-    //{
-    //  Console.WriteLine($"✗ Body items count mismatch: {itemsCount} vs {xmlFileItemsCount}");
-    //  return false;
-    //}
-    Console.WriteLine($"✓ Serialize Body Sections test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -181,9 +181,10 @@ public class BodySerializationTest : _AbstractTestClass
   /// Tests serializing the document body Sections collection.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestBodySectionsSerialization(bool verbatim)
+  private bool TestBodySectionsSerialization(bool verbose)
   {
-    Console.WriteLine($"--- Serialize Body Sections");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -205,10 +206,8 @@ public class BodySerializationTest : _AbstractTestClass
       return false;
     }
 
-
-
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int sectionIndex = 0;
     int sectionsCount = 0;
@@ -222,9 +221,13 @@ public class BodySerializationTest : _AbstractTestClass
       var rangeItems = range.Items;
       var rangeItemsCount = rangeItems.Count();
       totalRangeItemsCount += rangeItemsCount;
-      Console.WriteLine($"Section {sectionIndex}");
-      if (verbatim)
+      if (verbose)
+      {
+        Console.WriteLine($"Section {sectionIndex}");
         Console.WriteLine($"Range: Start={range.Start}, End={range.End}, ItemsCount={rangeItemsCount}");
+      }
+      else
+        Console.Write(".");
       var t2 = DateTime.Now;
       string sectionString = SerializeObjectToXml(section, omitXmlDeclaration: true);
       var t3 = DateTime.Now;
@@ -247,7 +250,7 @@ public class BodySerializationTest : _AbstractTestClass
     outputFile.WriteLine("</Body>");
     var t4 = DateTime.Now;
     Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
 
 
@@ -258,7 +261,7 @@ public class BodySerializationTest : _AbstractTestClass
     }
 
 
-    Console.WriteLine($"✓ Serialize Body Sections test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

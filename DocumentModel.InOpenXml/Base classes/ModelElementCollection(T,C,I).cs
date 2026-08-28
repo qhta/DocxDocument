@@ -3,12 +3,12 @@ namespace DocumentModel;
 /// Represents a collection of model elements that can be synchronized with an Open XML composite element and its child elements.
 /// </summary>
 /// <typeparam name = "ItemType">Type of the model element contained in the collection.</typeparam>
-/// <typeparam name = "OpenXmlCollectionType">Type of the Open XML composite element representing the collection.</typeparam>
+/// <typeparam name = "OpenXmlCompositeElement">Type of the Open XML composite element representing the collection.</typeparam>
 /// <typeparam name = "OpenXmlItemType">Type of the Open XML element representing individual items.</typeparam>
-public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, OpenXmlItemType> :
-  ModelElementCollection<ItemType, OpenXmlCollectionType>
+public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, OpenXmlItemType> :
+  ModelElementCollection<ItemType, OpenXmlCompositeElement>
   where ItemType : ModelElement
-  where OpenXmlCollectionType : DX.OpenXmlCompositeElement
+  where OpenXmlCompositeElement : DX.OpenXmlCompositeElement
   where OpenXmlItemType : DX.OpenXmlElement
 {
   /// <summary>
@@ -51,7 +51,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
   /// </summary>
   /// <param name = "openXmlModeledCollection">The Open XML composite element containing child elements to load.</param>
   /// <param name="context">An optional context object for the load operation.</param>
-  protected override bool LoadDataCollection(OpenXmlCollectionType openXmlModeledCollection, object? context)
+  protected override bool LoadDataCollection(OpenXmlCompositeElement openXmlModeledCollection, object? context)
   {
     if (IsLoaded)
       return false;
@@ -85,7 +85,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
   /// </summary>
   /// <param name = "openXmlCompositeElement">The Open XML composite element to update.</param>
   /// <param name="context">An optional context object for the update operation.</param>
-  protected override bool UpdateDataCollection(OpenXmlCollectionType openXmlCompositeElement, object? context)
+  protected override bool UpdateDataCollection(OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
     SetBackstageObject(openXmlCompositeElement, context);
 
@@ -109,9 +109,9 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
             itemsAdded++;
           }
         }
-        if (itemsAdded==0) 
-          throw new ApplicationException($"No items were added to the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name}).");
-        return itemsAdded>0;
+        if (itemsAdded == 0)
+          throw new ApplicationException($"No items were added to the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
+        return itemsAdded > 0;
       }
       else if (args.Action == NotifyCollectionChangedAction.Remove)
       {
@@ -126,34 +126,35 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType, Op
           }
         }
         if (itemsRemoved == 0)
-          throw new ApplicationException($"No items were removed from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name}).");
+          throw new ApplicationException($"No items were removed from the Open XML composite element in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name}).");
         return itemsRemoved > 0;
       }
       if (args.Action == NotifyCollectionChangedAction.Replace)
       {
-        throw new NotSupportedException($"The Replace action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+        throw new NotSupportedException($"The Replace action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
       }
       if (args.Action == NotifyCollectionChangedAction.Move)
       {
-        throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+        throw new NotSupportedException($"The Move action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
       }
       if (args.Action == NotifyCollectionChangedAction.Reset)
       {
-        throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCollectionType).Name})");
+        throw new NotSupportedException($"The Reset action is not supported in ModelElementCollection({typeof(ItemType).Name},{typeof(OpenXmlItemType).Name},{typeof(OpenXmlCompositeElement).Name})");
       }
     }
     else
     {
       if (context is string contextString)
       {
-        Debug.WriteLine($"Context is \"{contextString}\"");
+        //Debug.WriteLine($"Context is \"{contextString}\"");
         if (contextString == "Init")
           return true;
-      } 
-      else if (context is null)
-        Debug.WriteLine("Context is null");
-      else
-        Debug.WriteLine($"Context is of type {context?.GetType().Name}");
+      }
+      else if (context is not null)
+        Debug.WriteLine($"ModelElementCollection<{typeof(ItemType)},{typeof(OpenXmlCompositeElement)},{typeof(OpenXmlItemType)}>.UpdateDataCollection context is of type {context?.GetType().Name}");
+      // else
+      //  Debug.WriteLine("Context is null");
+
 
       var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
       foreach (var child in children)

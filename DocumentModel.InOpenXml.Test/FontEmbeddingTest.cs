@@ -9,18 +9,20 @@ public class FontEmbeddingTestClass : _AbstractTestClass
   /// Executes the test including EmbedFont tests, 
   /// </summary>
   /// <returns></returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine($"=== {TestName} test ===\n");
     var t0 = DateTime.Now;
-    if (!TestEmbedFontsFull()) return false;
+    if (!TestEmbedFontsFull(verbose)) return false;
     var t1 = DateTime.Now;
     TotalLoadFromOpenXml += (t1 - t0).TotalMilliseconds;
-    Console.WriteLine($"All {TestName} tests passed.\n");
     return true;
   }
 
-  private bool TestEmbedFontsFull()
+  /// <summary>
+  /// Tests the font embedding functionality by opening a Word document, retrieving the font table, serializing it to XML, and verifying that the "Times New Roman" font is present and has embedded font data. If successful, it writes the embedded font data to a file.
+  /// </summary>
+  /// <returns>True if the test passes; otherwise, false</returns>
+  private bool TestEmbedFontsFull(bool verbose)
   {
 
     var testMethodName = GetInvokingMethodName();
@@ -32,8 +34,8 @@ public class FontEmbeddingTestClass : _AbstractTestClass
       var openXml = GetOpenXmlFromDocument(document);
       if (openXml != null)
       {
-        var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-        Console.WriteLine(formattedOpenXml);
+        if (verbose)
+          Console.WriteLine(openXml.FormatXmlWithLineNumbers());
       }
       FontTable testData = document.FontTable;
       var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(testData);
@@ -44,7 +46,8 @@ public class FontEmbeddingTestClass : _AbstractTestClass
         xmlSerializer.Serialize(xmlWriter, testData, XmlSerializationHelper.Namespaces);
         xmlString = stringWriter.ToString();
       }
-      Console.WriteLine($"{TestName} Serialized XML:\n" + xmlString);
+      if (verbose)
+        Console.WriteLine($"{TestName} Serialized XML:\n" + xmlString);
       var timesNewRomanFont = testData.FirstOrDefault(f => f.Typeface == "Times New Roman");
       if (timesNewRomanFont == null)
       {

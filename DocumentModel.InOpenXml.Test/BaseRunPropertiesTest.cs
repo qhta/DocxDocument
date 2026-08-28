@@ -3,125 +3,25 @@ namespace DocumentModel.InOpenXml.Test
   /// <summary>
   /// Comprehensive test for BaseRunProperties.
   /// </summary>
-  public class BaseRunPropertiesTest : _AbstractTestClass
+  public class BaseRunPropertiesTest : _AbstractModelTestClass<BaseRunProperties>
   {
+
     /// <summary>
     /// Runs all BaseRUnProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run()
+    public override bool Run(bool verbose)
     {
-      Console.WriteLine("=== BaseRunProperties Test ===\n");
-      var t0 = DateTime.Now;
-      if (!TestXmlSerialization()) return false;
-      var t1 = DateTime.Now;
-      TotalXmlSerialization += (t1 - t0).TotalMilliseconds;
-      if (!TestJsonSerialization()) return false;
-      var t2 = DateTime.Now;
-      TotalJsonSerialization += (t2 - t1).TotalMilliseconds;
-      if (!TestEdgeCases()) return false;
-      var t3 = DateTime.Now;
-      TotalEdgeCases += (t3 - t2).TotalMilliseconds;
-
-      Console.WriteLine("All BaseRunProperties tests passed.\n");
-      return true;
+      return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, verbose);
     }
 
     /// <summary>
-    /// Tests XML serialization and deserialization of BaseRunProperties.
+    /// Creates sample data for testing BaseRunProperties.
     /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestXmlSerialization()
+    /// <returns></returns>
+    protected override BaseRunProperties CreateSampleData()
     {
-      Console.WriteLine("--- XML Serialization ---");
-      var testData = CreateSampleProperties();
-      var xmlSerializer = new XmlSerializer(typeof(BaseRunProperties));
-      string xmlString;
-      using (var stringWriter = new StringWriter())
-      using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
-      {
-        xmlSerializer.Serialize(xmlWriter, testData);
-        xmlString = stringWriter.ToString();
-      }
-      Console.WriteLine("Serialized XML:\n" + xmlString);
-
-      BaseRunProperties? deserialized;
-      using (var stringReader = new StringReader(xmlString))
-      {
-        deserialized = (BaseRunProperties?)xmlSerializer.Deserialize(stringReader);
-      }
-      if (deserialized == null)
-      {
-        Console.WriteLine("✗ XML Deserialization returned null");
-        return false;
-      }
-      if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
-      {
-        Console.WriteLine($"✗ XML Serialization/Deserialization test FAILED: {message}");
-        return false;
-      }
-      Console.WriteLine("✓ XML Serialization/Deserialization test passed\n");
-      return true;
-    }
-
-    /// <summary>
-    /// Tests JSON serialization and deserialization of BaseRunProperties.
-    /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestJsonSerialization()
-    {
-      Console.WriteLine("--- JSON Serialization ---");
-      var testData = CreateSampleProperties();
-      string jsonString = SerializeToJson(testData);
-      Console.WriteLine("Serialized JSON:\n" + jsonString);
-
-      var deserialized = DeserializeFromJson<BaseRunProperties>(jsonString);
-      if (deserialized == null)
-      {
-        Console.WriteLine("✗ JSON Deserialization returned null");
-        return false;
-      }
-      if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
-      {
-        Console.WriteLine($"✗ JSON Serialization/Deserialization test FAILED: {message}");
-        return false;
-      }
-      Console.WriteLine("✓ JSON Serialization/Deserialization test passed\n");
-      return true;
-    }
-
-    /// <summary>
-    /// Tests edge cases like empty Styles object.
-    /// </summary>
-    /// <returns>True if the test passes; otherwise, false.</returns>
-    private bool TestEdgeCases()
-    {
-      Console.WriteLine("--- Edge Cases ---");
-      var empty = new Styles();
-      string xml = SerializeToXml(empty);
-      var xmlDeserialized = DeserializeFromXml<Styles>(xml);
-      if (xmlDeserialized == null)
-      {
-        Console.WriteLine("✗ Edge Cases: XML deserialization of empty object failed");
-        return false;
-      }
-      string json = SerializeToJson(empty);
-      var jsonDeserialized = DeserializeFromJson<Styles>(json);
-      if (jsonDeserialized == null)
-      {
-        Console.WriteLine("✗ Edge Cases: JSON deserialization of empty object failed");
-        return false;
-      }
-      Console.WriteLine("✓ Edge case tests passed\n");
-      return true;
-    }
-    /// <summary>
-    /// Creates a sample Styles object with BaseRUnProperties.
-    /// </summary>
-    /// <returns>A populated Styles object.</returns>
-    private BaseRunProperties CreateSampleProperties(bool isUpdated = false)
-    {
-      return CreateSampleRunProperties(isUpdated);
+      return CreateSampleRunProperties(false);
     }
 
     /// <summary>

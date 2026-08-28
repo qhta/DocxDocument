@@ -156,7 +156,10 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   [JsonIgnore]
   public bool HasDirectAccess => _HasDirectAccess;
 
-  private bool _HasDirectAccess;
+  /// <summary>
+  /// Indicates whether the model element has direct access to its underlying OpenXml element, allowing for direct manipulation of the OpenXml data without going through the model's data binding and synchronization mechanisms.
+  /// </summary>
+  protected bool _HasDirectAccess;
 
   ///// <summary>
   ///// Sets the HasDirectAccess property to the specified value, indicating whether the model element has direct access to its underlying OpenXml element.
@@ -167,35 +170,32 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.
   /// </summary>
-  public override ModelElement? Next
+  public override ModelElement? GetNext()
   {
-    get
+    if (Collection is IList list)
     {
-      if (Collection is IList list)
-      {
-        int index = list.IndexOf(this);
-        if (index >= 0 && index < list.Count - 1)
-          return list[index + 1] as ModelElement;
-      }
-      if (DataSource is DX.OpenXmlCompositeElement sourceCompositeElement)
-      {
-        var nextElement = sourceCompositeElement.NextElement();
-        if (nextElement != null)
-          return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, GetTargetModelItemType(nextElement));
-      }
-
-      if (Parent is IDirectAccessElement directAccessElement && directAccessElement.HasDirectAccess)
-      {
-        var dataSource = directAccessElement.DataSource;
-        if (dataSource is DX.OpenXmlCompositeElement compositeElement)
-        {
-          var nextElement = compositeElement.NextElement();
-          if (nextElement != null)
-            return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, directAccessElement.GetTargetModelItemType(nextElement));
-        }
-
-      }
-      return base.Next;
+      int index = list.IndexOf(this);
+      if (index >= 0 && index < list.Count - 1)
+        return list[index + 1] as ModelElement;
     }
+    if (DataSource is DX.OpenXmlCompositeElement sourceCompositeElement)
+    {
+      var nextElement = sourceCompositeElement.NextElement();
+      if (nextElement != null)
+        return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, GetTargetModelItemType(nextElement));
+    }
+
+    if (Parent is IDirectAccessElement directAccessElement && directAccessElement.HasDirectAccess)
+    {
+      var dataSource = directAccessElement.DataSource;
+      if (dataSource is DX.OpenXmlCompositeElement compositeElement)
+      {
+        var nextElement = compositeElement.NextElement();
+        if (nextElement != null)
+          return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, directAccessElement.GetTargetModelItemType(nextElement));
+      }
+
+    }
+    return base.GetNext();
   }
 }

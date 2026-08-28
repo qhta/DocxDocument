@@ -87,7 +87,7 @@ public class Section: ModelElement
       if (sectionIndex == 0)
         sectionStart = (Collection as Sections)?.ParentItemsCollection?.FirstOrDefault();
       else
-        sectionStart = sectionArray[sectionIndex - 1].Paragraph?.Next;
+        sectionStart = sectionArray[sectionIndex - 1].Paragraph?.GetNext();
 
       if (sectionStart is null)
         throw new InvalidOperationException("Section start not found.");

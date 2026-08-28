@@ -15,29 +15,29 @@ public class ColorTypesTest : BaseThemeTest
   /// Runs all IColor implementation tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Color Implementations Test ===\n");
-    if (!TestColorTypeDiscovery()) return false;
+    if (!TestColorTypeDiscovery(verbose)) return false;
     var t0 = DateTime.Now;
-    if (!TestXmlSerialization()) return false;
+    if (!TestXmlSerialization(verbose)) return false;
     var t1 = DateTime.Now;
     TotalXmlSerialization += (t1 - t0).TotalMilliseconds;
-    if (!TestJsonSerialization()) return false;
+    if (!TestJsonSerialization(verbose)) return false;
     var t2 = DateTime.Now;
     TotalJsonSerialization += (t2 - t1).TotalMilliseconds;
-    if (!TestColorAccessors()) return false;
-    if (!TestEdgeCases()) return false;
-    if (!TestColorModelsConversion()) return false;
+    if (!TestColorAccessors(verbose)) return false;
     var t3 = DateTime.Now;
-    if (!TestStoreThemeInDocument()) return false;
-    var t4 = DateTime.Now;
-    TotalStoreInOpenXml += (t4 - t3).TotalMilliseconds;
-    if (!TestChangeColorsInDocument()) return false;
+    if (!TestEdgeCases(verbose)) return false;
+    TotalEdgeCases += (t3 - t2).TotalMilliseconds;
+    if (!TestColorModelsConversion(verbose)) return false;
     var t5 = DateTime.Now;
-    TotalUpdateInOpenXml = (t5 - t3).TotalMilliseconds;
+    if (!TestStoreThemeInDocument(verbose)) return false;
+    var t6 = DateTime.Now;
+    TotalStoreInOpenXml += (t6 - t5).TotalMilliseconds;
+    if (!TestChangeColorsInDocument(verbose)) return false;
+    var t7 = DateTime.Now;
+    TotalUpdateInOpenXml = (t7 - t6).TotalMilliseconds;
 
-    Console.WriteLine("All Color implementation tests passed.\n");
     return true;
   }
 
@@ -45,16 +45,17 @@ public class ColorTypesTest : BaseThemeTest
   /// Verifies that all known IColor implementations are discovered.
   /// </summary>
   /// <returns>True if discovery is correct; otherwise, false.</returns>
-  private bool TestColorTypeDiscovery()
+  private bool TestColorTypeDiscovery(bool verbose)
   {
-    Console.WriteLine("--- Color Type Discovery ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var discovered = GetColorTypes();
     var expected = colorTypes.OrderBy(item => item.FullName).ToList();
 
     if (!discovered.SequenceEqual(expected))
 
     {
-      Console.WriteLine("✗ Color type discovery FAILED");
+      Console.WriteLine($"✗ {TestName} {testMethodName} FAILED");
       Console.WriteLine("Discovered:");
       foreach (var item in discovered) Console.WriteLine($"  {item}");
       Console.WriteLine("Expected:");
@@ -62,7 +63,7 @@ public class ColorTypesTest : BaseThemeTest
       return false;
     }
 
-    Console.WriteLine("✓ Color type discovery passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -108,22 +109,24 @@ public class ColorTypesTest : BaseThemeTest
   /// Tests XML serialization and deserialization for all IColor implementations.
   /// </summary>
   /// <returns>True if all XML tests pass; otherwise, false.</returns>
-  private bool TestXmlSerialization()
+  private bool TestXmlSerialization(bool verbose)
   {
-    Console.WriteLine("--- Theme/Color XML Serialization ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
     var xmlString = SerializeObjectToXml(theme);
-    Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
+    if (verbose)
+      Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
     var deserializedTheme = DeserializeObjectFromXml(typeof(Theme), xmlString);
     if (deserializedTheme == null)
     {
-      Console.WriteLine($"✗ Xml theme deserialization returned null for '{theme.GetType().Name}'");
+      Console.WriteLine($"✗ {TestName} {testMethodName} returned null for '{theme.GetType().Name}'");
       return false;
     }
     if (!TestHelper.CompareTestData(typeof(Theme), theme, deserializedTheme, "testTheme", "deserialized", out var message))
     {
-      Console.WriteLine($"✗ Theme/Color XML Serialization/Deserialization test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
       return false;
     }
 
@@ -132,24 +135,25 @@ public class ColorTypesTest : BaseThemeTest
       var color = CreateSampleColor(type);
       AttachToDocumentContext(color, document);
       xmlString = SerializeObjectToXml(color);
-      Console.WriteLine($"\nSerialized XML ({type.Name}):\n{xmlString}");
+      if (verbose)
+        Console.WriteLine($"\nSerialized XML ({type.Name}):\n{xmlString}");
 
       var deserialized = DeserializeObjectFromXml(color.GetType(), xmlString);
       if (deserialized == null)
       {
-        Console.WriteLine($"✗ Theme/Color XML Deserialization returned null for '{type.Name}'");
+        Console.WriteLine($"✗ {TestName} {testMethodName} returned null for '{type.Name}'");
         return false;
       }
       AttachToDocumentContext(deserialized, document);
 
       if (!TestHelper.CompareTestData(type, color, deserialized, "testColor", "deserialized", out message))
       {
-        Console.WriteLine($"✗ Theme/Color XML Serialization/Deserialization test FAILED: {message}");
+        Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
         return false;
       }
     }
 
-    Console.WriteLine("✓ Theme/Color XML serialization tests passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -157,22 +161,25 @@ public class ColorTypesTest : BaseThemeTest
   /// Tests JSON serialization and deserialization for all IColor implementations.
   /// </summary>
   /// <returns>True if all JSON tests pass; otherwise, false.</returns>
-  private bool TestJsonSerialization()
+  private bool TestJsonSerialization(bool verbose)
   {
-    Console.WriteLine("--- Theme/Color Json Serialization ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
     var JsonString = SerializeToJson(theme);
-    Console.WriteLine($"\nSerialized Json (theme):\n{JsonString}");
+    if (verbose)
+      Console.WriteLine($"\nSerialized Json (theme):\n{JsonString}");
     var deserializedTheme = DeserializeFromJson<Theme>(JsonString);
     if (deserializedTheme == null)
     {
-      Console.WriteLine($"✗ Json theme deserialization returned null for '{theme.GetType().Name}'");
+      Console.WriteLine($"✗ {TestName} {testMethodName} returned null for '{theme.GetType().Name}'");
       return false;
     }
     if (!TestHelper.CompareTestData(typeof(Theme), theme, deserializedTheme, "testTheme", "deserialized", out var message))
     {
-      Console.WriteLine($"✗ Theme/Color Json Serialization/Deserialization test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
       return false;
     }
 
@@ -181,24 +188,25 @@ public class ColorTypesTest : BaseThemeTest
       var color = CreateSampleColor(type);
       AttachToDocumentContext(color, document);
       JsonString = SerializeToJson(color);
-      Console.WriteLine($"\nSerialized Json ({type.Name}):\n{JsonString}");
+      if (verbose)
+        Console.WriteLine($"\nSerialized Json ({type.Name}):\n{JsonString}");
 
       var deserialized = DeserializeFromJson(color.GetType(), JsonString);
       if (deserialized == null)
       {
-        Console.WriteLine($"✗ Theme/Color Json Deserialization returned null for '{type.Name}'");
+        Console.WriteLine($"✗ {TestName} {testMethodName} returned null for '{type.Name}'");
         return false;
       }
       AttachToDocumentContext(deserialized, document);
 
       if (!TestHelper.CompareTestData(type, color, deserialized, "testColor", "deserialized", out message))
       {
-        Console.WriteLine($"✗ Theme/Color Json Serialization/Deserialization test FAILED: {message}");
+        Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
         return false;
       }
     }
 
-    Console.WriteLine("✓ Theme/Color Json serialization tests passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -206,9 +214,10 @@ public class ColorTypesTest : BaseThemeTest
   /// Tests common IColor accessors for all implementations.
   /// </summary>
   /// <returns>True if all accessor tests pass; otherwise, false.</returns>
-  private bool TestColorAccessors()
+  private bool TestColorAccessors(bool verbose)
   {
-    Console.WriteLine("--- Color Accessors ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
     var document = CreateDocumentWithInitializedThemePart();
     foreach (var type in colorTypes)
     {
@@ -250,7 +259,7 @@ public class ColorTypesTest : BaseThemeTest
       }
     }
 
-    Console.WriteLine("✓ Color accessor tests passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -258,9 +267,10 @@ public class ColorTypesTest : BaseThemeTest
   /// Tests edge cases using empty instances for all IColor implementations.
   /// </summary>
   /// <returns>True if all edge case tests pass; otherwise, false.</returns>
-  private bool TestEdgeCases()
+  private bool TestEdgeCases(bool verbose)
   {
-    Console.WriteLine("--- Edge Cases ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var jsonOptions = JsonConfig.Options;
     var document = CreateDocumentWithInitializedThemePart();
     foreach (var type in colorTypes)
@@ -277,7 +287,7 @@ public class ColorTypesTest : BaseThemeTest
       var xmlDeserialized = DeserializeObjectFromXml(type, xml);
       if (xmlDeserialized == null)
       {
-        Console.WriteLine($"✗ Edge case XML deserialization failed for '{type.Name}'");
+        Console.WriteLine($"✗ {TestName} {testMethodName} XML deserialization returned null for '{type.Name}'");
         return false;
       }
       AttachToDocumentContext(xmlDeserialized, document);
@@ -286,13 +296,13 @@ public class ColorTypesTest : BaseThemeTest
       var jsonDeserialized = DeserializeFromJson(type, json);
       if (jsonDeserialized == null)
       {
-        Console.WriteLine($"✗ Edge case JSON deserialization failed for '{type.Name}'");
+        Console.WriteLine($"✗ {TestName} {testMethodName} JSON deserialization returned null for '{type.Name}'");
         return false;
       }
       AttachToDocumentContext(jsonDeserialized, document);
     }
 
-    Console.WriteLine("✓ Edge case tests passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -307,34 +317,42 @@ public class ColorTypesTest : BaseThemeTest
   };
 
 
-  private bool TestColorModelsConversion()
+  /// <summary>
+  /// Tests conversion between different IColor implementations by setting the ARGB value and verifying that the resulting color is equivalent.
+  /// </summary>
+  /// <param name="verbose"></param>
+  /// <returns></returns>
+  private bool TestColorModelsConversion(bool verbose)
   {
-    Console.WriteLine("--- TestColorModelsConversion ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName}  ---");
 
     foreach (var baseType in typesToConvert)
     {
       IColor baseColor = CreateSampleColor(baseType);
 
       var xmlString = SerializeObjectToXml(baseColor);
-      Console.WriteLine($"\nBase color model ({baseType.Name}):{xmlString}");
+      if (verbose)
+        Console.WriteLine($"\nBase color model ({baseType.Name}):{xmlString}");
 
       foreach (var otherType in typesToConvert)
       {
         IColor otherColor = (IColor)Activator.CreateInstance(otherType)!;
         otherColor.ARGB = baseColor.ARGB;
         xmlString = SerializeObjectToXml(otherColor);
-        Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
+        if (verbose)
+          Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
 
         if (!TestHelper.CompareTestData(typeof(IColor), baseColor, otherColor, "testColor", "otherColor", out var message))
         {
-          Console.WriteLine($"✗ TestColorModelsConversion FAILED: {message}");
+          Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
           return false;
         }
       }
 
     }
 
-    Console.WriteLine("✓ TestColorModelsConversion passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
 
   }
@@ -452,7 +470,7 @@ public class ColorTypesTest : BaseThemeTest
   /// </summary>
   /// <returns></returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private bool TestStoreThemeInDocument()
+  private bool TestStoreThemeInDocument(bool verbose)
   {
     Console.WriteLine("\n --- Store Theme in document ---");
     Theme testData = CreateThemeWithColorScheme();
@@ -469,7 +487,8 @@ public class ColorTypesTest : BaseThemeTest
       //openXml = openXml.Replace("http://schemas.openxmlformats.org/wordprocessingml/2006/main",
       //  "http://purl.oclc.org/ooxml/wordprocessingml/main");
       var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-      Console.WriteLine(formattedOpenXml);
+      if (verbose)
+        Console.WriteLine(formattedOpenXml);
       var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
       if (!validationResult.IsValid)
       {
@@ -492,7 +511,8 @@ public class ColorTypesTest : BaseThemeTest
       xmlSerializer.Serialize(xmlWriter, storedData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Theme loaded from document:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine("Theme loaded from document:\n" + xmlString);
     if (!TestHelper.CompareTestData(typeof(Theme), testData, storedData, "testData", "storedData", out var message2))
     {
       Console.WriteLine($"✗ XML test FAILED: {message2}");
@@ -513,12 +533,11 @@ public class ColorTypesTest : BaseThemeTest
   /// Temporary file has a name like "Colors test updated.docx" in the same directory as the original.
   /// Finds run text "RED" and changes it to blue. Finds run text "ACCENT1" and changes it to theme Accent2.
   /// </summary>
-  /// <param name="filePath">Path to the .docx/.zip OpenXml package.</param>
   /// <returns>True if both target runs were found and updated; otherwise, false.</returns>
-  private bool TestChangeColorsInDocument(string filePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\Colors test.docx")
+  private bool TestChangeColorsInDocument(bool verbose)
   {
     Console.WriteLine("\n--- Change Colors in Document ---");
-
+    string filePath = @"D:\OneDrive\VS\Projects\DocxDocument\Samples\Colors test.docx";
     if (!File.Exists(filePath))
     {
       Console.WriteLine($"✗ File not found: {filePath}");

@@ -833,13 +833,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Get next element in the collection. If the current element is not part of a collection, or it is the last element, returns null.
   /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public virtual ModelElement? Next
+  public virtual ModelElement? GetNext()
   {
-    get
-    {
       if (Collection is IList list)
       {
         int index = list.IndexOf(this);
@@ -847,7 +842,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           return list[index + 1] as ModelElement;
       }
       return null;
-    }
   }
 
   /// <summary>

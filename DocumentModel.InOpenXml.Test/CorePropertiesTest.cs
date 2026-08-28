@@ -7,19 +7,6 @@ public class CorePropertiesTest : _AbstractModelTestClass<CoreProperties>
 {
 
   /// <summary>
-  /// Updates the specified document with the provided core properties data.
-  /// </summary>
-  /// <param name="document">The document to update with new data.</param>
-  /// <param name="data">The core properties data to apply to the document.</param>
-  /// <returns>The updated core properties data after applying changes to the document.</returns>
-  protected override CoreProperties UpdateDataInDocument(Document document, CoreProperties data)
-  {
-    TestHelper.UpdateTestData(data);
-    return data;
-
-  }
-
-  /// <summary>
   /// Retrieves the XML markup of the core file properties part from the specified WordprocessingML document.
   /// </summary>
   /// <remarks>The returned XML represents the metadata properties of the WordprocessingML document, such as

@@ -7,28 +7,14 @@ namespace DocumentModel.InOpenXml.Test;
 /// </summary>
 public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties>
 {
-
-
   /// <summary>
-  /// Runs all tests.
+  /// Now runs only selected tests for <see cref="DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
   /// </summary>
-  /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  /// <param name="verbose"></param>
+  /// <returns></returns>
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine($"=== {TestName} test ===\n");
-    var t0 = DateTime.Now;
-    if (!TestJsonSerialization()) return false;
-    var t1 = DateTime.Now;
-    TotalJsonSerialization += (t1 - t0).TotalMilliseconds;
-    if (!TestXmlSerialization()) return false;
-    var t2 = DateTime.Now;
-    TotalXmlSerialization += (t2 - t1).TotalMilliseconds;
-    //if (!TestEdgeCases()) return false;
-    //if (!TestStoreDataInOpenXmlDocument()) return false;
-    //if (!TestUpdateDataInOpenXmlDocument()) return false;
-    //if (!TestStoreDataInXmlDocument()) return false;
-    Console.WriteLine($"All {TestName} tests passed.\n");
-    return true;
+    return base.Run(WhichTest.JsonSerialization | WhichTest.XmlSerialization | WhichTest.EdgeCases, verbose);
   }
 
   /// <summary>

@@ -13,15 +13,12 @@ public class ColorTransformationsTest : BaseThemeTest
   /// Runs all IColor implementation tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Color Transformations Test ===\n");
-    if (!TestTransformationTypeDiscovery()) return false;
-    if (!TestColorModelConversion()) return false;
-    if (!TestColorTransformations()) return false;
+    if (!TestTransformationTypeDiscovery(verbose)) return false;
+    if (!TestColorModelConversion(verbose)) return false;
+    if (!TestColorTransformations(verbose)) return false;
 
-
-    Console.WriteLine("All Color transformation tests passed.\n");
     return true;
   }
 
@@ -29,16 +26,17 @@ public class ColorTransformationsTest : BaseThemeTest
   /// Verifies that all known IColor implementations are discovered.
   /// </summary>
   /// <returns>True if discovery is correct; otherwise, false.</returns>
-  private bool TestTransformationTypeDiscovery()
+  private bool TestTransformationTypeDiscovery(bool verbose)
   {
-    Console.WriteLine("--- ColorTransformations Type Discovery ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var discovered = GetIColorTransformationTypes();
     var expected = colorTransformationsToTest.Select(t => t.GetType()).OrderBy(t => t.FullName).ToArray();
 
     if (!discovered.SequenceEqual(expected))
 
     {
-      Console.WriteLine("✗ ColorTransformations type discovery FAILED");
+      Console.WriteLine($"✗ {TestName} {testMethodName} FAILED");
       Console.WriteLine("Discovered:");
       foreach (var item in discovered) Console.WriteLine($"  {item}");
       Console.WriteLine("Expected:");
@@ -46,7 +44,7 @@ public class ColorTransformationsTest : BaseThemeTest
       return false;
     }
 
-    Console.WriteLine("✓ ColorTransformations type discovery passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 
@@ -97,22 +95,24 @@ public class ColorTransformationsTest : BaseThemeTest
   /// Tests conversion between all IColor implementations by serializing and deserializing each type to XML and comparing the results.
   /// </summary>
   /// <returns>True if all conversions pass; otherwise, false.</returns>
-  private bool TestColorModelConversion()
+  private bool TestColorModelConversion(bool verbose)
   {
-    Console.WriteLine("--- TestColorModelConversion ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
     var xmlString = SerializeObjectToXml(theme);
-    Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
+    if (verbose)
+      Console.WriteLine($"\nSerialized XML (theme):\n{xmlString}");
     var deserializedTheme = DeserializeObjectFromXml(typeof(Theme), xmlString);
     if (deserializedTheme == null)
     {
-      Console.WriteLine($"✗ Xml theme deserialization returned null for '{theme.GetType().Name}'");
+      Console.WriteLine($"✗ {TestName} {testMethodName} XML deserialization returned null for '{theme.GetType().Name}'");
       return false;
     }
     if (!TestHelper.CompareTestData(typeof(Theme), theme, deserializedTheme, "testTheme", "deserialized", out var message))
     {
-      Console.WriteLine($"✗ Theme/Color XML Serialization/Deserialization test FAILED: {message}");
+      Console.WriteLine($"✗ {TestName} {testMethodName} XML Serialization/Deserialization test FAILED: {message}");
       return false;
     }
 
@@ -121,7 +121,8 @@ public class ColorTransformationsTest : BaseThemeTest
       IColor baseColor = CreateSampleColor(baseType);
 
       xmlString = SerializeObjectToXml(baseColor);
-      Console.WriteLine($"\nBase color model ({baseType.Name}):\n{xmlString}");
+      if (verbose)
+        Console.WriteLine($"\nBase color model ({baseType.Name}):\n{xmlString}");
 
       foreach (var otherType in typesToConvert)
       {
@@ -137,31 +138,32 @@ public class ColorTransformationsTest : BaseThemeTest
           tintableOther.Shade = tintableBase.Shade;
         }
         xmlString = SerializeObjectToXml(otherColor);
-        Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
+        if (verbose)
+          Console.WriteLine($"\n  Color model conversion ({baseType.Name} -> {otherType.Name}):\n{xmlString}");
 
         if (!TestHelper.CompareTestData(typeof(IColor), baseColor, otherColor, "testColor", "otherColor", out message))
         {
-          Console.WriteLine($"✗ TestColorModelConversion FAILED: {message}");
+          Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
           return false;
         }
         if (otherColor is INamedColor && baseColor is INamedColor)
           if (!TestHelper.CompareTestData(typeof(INamedColor), baseColor, otherColor, "testColor", "otherColor", out message))
           {
-            Console.WriteLine($"✗ TestColorModelConversion FAILED: {message}");
+            Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
             return false;
           }
 
         if (otherColor is ITransformableColor && baseColor is ITransformableColor)
           if (!TestHelper.CompareTestData(typeof(ITransformableColor), baseColor, otherColor, "testColor", "otherColor", out message))
           {
-            Console.WriteLine($"✗ TestColorModelConversion FAILED: {message}");
+            Console.WriteLine($"✗ {TestName} {testMethodName} FAILED: {message}");
             return false;
           }
       }
 
     }
 
-    Console.WriteLine("✓ TestColorModelConversion passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
 
   }
@@ -170,24 +172,27 @@ public class ColorTransformationsTest : BaseThemeTest
   /// Tests the GetEffectiveColor method for all ITransformableColor implementations by creating sample colors, applying transformations, and verifying the effective color matches expectations.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  private bool TestColorTransformations()
+  private bool TestColorTransformations(bool verbose)
   {
-    Console.WriteLine("--- TestColorTransformations ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName}  ---");
     var document = CreateDocumentWithInitializedThemePart();
     var theme = document.Theme!;
 #pragma warning disable IDE0018 // Inline variable declaration
-    string? message;
-
     foreach (var type in typesToConvert)
     {
       var baseColor = CreateSampleColor(type);
       AttachToDocumentContext(baseColor, document);
       var xmlString = SerializeObjectToXml(baseColor);
-      Console.WriteLine($"\nBaseColor ({type.Name}):\n{xmlString}");
+      if (verbose)
+        Console.WriteLine($"\nBaseColor ({type.Name}):\n{xmlString}");
       var previousRGBA = baseColor.RGBAComponents;
       var previousHSLA = baseColor.HSLAComponents;
-      Console.WriteLine($"   Base R: {previousRGBA.R}, G: {previousRGBA.G}, B: {previousRGBA.B}, A: {previousRGBA.A}");
-      Console.WriteLine($"   Base H: {previousHSLA.H}, S: {previousHSLA.S}, L: {previousHSLA.L}, A: {previousHSLA.A}");
+      if (verbose)
+      {
+        Console.WriteLine($"   Base R: {previousRGBA.R}, G: {previousRGBA.G}, B: {previousRGBA.B}, A: {previousRGBA.A}");
+        Console.WriteLine($"   Base H: {previousHSLA.H}, S: {previousHSLA.S}, L: {previousHSLA.L}, A: {previousHSLA.A}");
+      }
 
 
       if (baseColor is ITransformableColor transformableColor)
@@ -199,20 +204,25 @@ public class ColorTransformationsTest : BaseThemeTest
         var effectiveColor = baseColor;
         foreach (var transformation in transformableColor.GetTransformations())
         {
-          Console.WriteLine($"Applying transformation: {transformation.GetType().Name}");
+          if (verbose)
+            Console.WriteLine($"Applying transformation: {transformation.GetType().Name}");
 
           var checkColor = CreateCheckColor(transformation, effectiveColor);
           effectiveColor = transformation.Transform(effectiveColor);
 
           var effectiveRGBA = effectiveColor.RGBAComponents;
           var effectiveHSLA = effectiveColor.HSLAComponents;
-          Console.WriteLine(
-            $"   Effective R: {effectiveRGBA.R}, G: {effectiveRGBA.G}, B: {effectiveRGBA.B}, A: {effectiveRGBA.A}");
-          Console.WriteLine(
-            $"   Effective H: {effectiveHSLA.H}, S: {effectiveHSLA.S}, L: {effectiveHSLA.L}, A: {effectiveHSLA.A}");
+          if (verbose)
+          {
+            Console.WriteLine(
+              $"   Effective R: {effectiveRGBA.R}, G: {effectiveRGBA.G}, B: {effectiveRGBA.B}, A: {effectiveRGBA.A}");
+            Console.WriteLine(
+              $"   Effective H: {effectiveHSLA.H}, S: {effectiveHSLA.S}, L: {effectiveHSLA.L}, A: {effectiveHSLA.A}");
+          }
 
           var checkRGBA = checkColor.RGBAComponents;
           var checkHSLA = checkColor.HSLAComponents;
+          string? message;
           if (!TestHelper.CompareTestData(checkHSLA, effectiveHSLA, "checkHSLA", "effectiveHSLA",
                 out message))
           {
@@ -225,14 +235,14 @@ public class ColorTransformationsTest : BaseThemeTest
             Console.WriteLine($"✗ Color {transformation.GetType().Name} transformation test FAILED: {message}");
             return false;
           }
-          previousRGBA = effectiveColor.RGBAComponents;
-          previousHSLA = effectiveColor.HSLAComponents;
+          //previousRGBA = effectiveColor.RGBAComponents;
+          //previousHSLA = effectiveColor.HSLAComponents;
         }
       }
 
     }
 
-    Console.WriteLine("✓ TestColorTransformations passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} passed\n");
     return true;
   }
 

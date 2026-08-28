@@ -11,20 +11,18 @@ public class BodyRunTextModificationTest : _AbstractTestClass
   /// Runs all body read tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Body Run Text Modification Test ===\n");
     var t0 = DateTime.Now;
 
     if (!TestModifyBodyRunItemsText(false)) return false;
 
     var t1 = DateTime.Now;
     TotalUpdateInOpenXml += (t1 - t0).TotalMilliseconds;
-    if (!TestVerifyBodyRunItemsText(true)) return false;
+    if (!TestVerifyBodyRunItemsText(false)) return false;
     var t2 = DateTime.Now;
     TotalLoadFromOpenXml += (t2 - t1).TotalMilliseconds;
 
-    Console.WriteLine("All Body Run Text Modification passed.\n");
     return true;
   }
 
@@ -37,9 +35,10 @@ public class BodyRunTextModificationTest : _AbstractTestClass
   /// The modified data is then saved back to the OpenXml document.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestModifyBodyRunItemsText(bool verbatim)
+  private bool TestModifyBodyRunItemsText(bool verbose)
   {
-    Console.WriteLine($"--- Modify Body Run Items Text ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -53,7 +52,8 @@ public class BodyRunTextModificationTest : _AbstractTestClass
     var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(TempFilePath, true);
     var t1 = DateTime.Now;
-    Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
     var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
     if (openXmlBody == null)
@@ -67,9 +67,10 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var paragraphsCount = 0;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int totalParaItemsCount = 0;
@@ -85,7 +86,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
         var paraItemsCount = paraItems.Count();
         totalParaItemsCount += paraItemsCount;
-        if (verbatim)
+        if (verbose)
           Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId} ItemsCount={paraItemsCount}");
         if (!paraItems.IsEmpty())
         {
@@ -96,14 +97,14 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
             if (paraItem is Run run)
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex++}] {paraItemStr}");
               if (run.Items.Count > 1 || run.Items.FirstOrDefault() is not RunText)
               {
                 foreach (var runItem in run.Items)
                 {
                   var runItemStr = runItem.ToString();
-                  if (verbatim)
+                  if (verbose)
                     Console.WriteLine($"    RunItem[{itemIndex++}] {runItemStr}");
                 }
               }
@@ -121,13 +122,13 @@ public class BodyRunTextModificationTest : _AbstractTestClass
             }
             else
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex++}] {paraItemStr}");
             }
           }
         }
 
-        if (!verbatim)
+        if (!verbose)
         {
           if (paragraphIndex % 100 == 0)
             Console.Write(".");
@@ -139,13 +140,15 @@ public class BodyRunTextModificationTest : _AbstractTestClass
     }
     paragraphsCount = paragraphIndex;
     Console.WriteLine($"\nEnumerated: {paragraphsCount} paragraphs, total {totalParaItemsCount} paragraph items");
-    if (paraTimeSpan.Any())
-      Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
+    if (verbose)
+      if (paraTimeSpan.Any())
+        Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
 
     var t4 = DateTime.Now;
-    Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     if (paragraphsCount == 0)
     {
@@ -158,7 +161,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
       Console.WriteLine($"✗ Total paragraph items count is zero");
       return false;
     }
-    Console.WriteLine($"✓ Modify Body Run Items Text test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
@@ -168,9 +171,10 @@ public class BodyRunTextModificationTest : _AbstractTestClass
   /// Then, it enumerates through the paragraphs and their items, verifying each Run Text for each item.
   /// </summary>
   /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestVerifyBodyRunItemsText(bool verbatim)
+  private bool TestVerifyBodyRunItemsText(bool verbose)
   {
-    Console.WriteLine($"--- Verify Body Run Items Text test ---");
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
 
     if (!File.Exists(SampleFilePath))
     {
@@ -179,12 +183,14 @@ public class BodyRunTextModificationTest : _AbstractTestClass
     }
 
     var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
-    Console.WriteLine($"Temporary file read: {TempFilePath}");
+    if (verbose)
+      Console.WriteLine($"Temporary file read: {TempFilePath}");
 
     var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(TempFilePath, false);
     var t1 = DateTime.Now;
-    Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
     var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
     if (openXmlBody == null)
@@ -198,9 +204,10 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var paragraphsCount = 0;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
     int totalParaItemsCount = 0;
@@ -216,7 +223,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
         var paraItemsCount = paraItems.Count();
         totalParaItemsCount += paraItemsCount;
-        if (verbatim)
+        if (verbose)
           Console.WriteLine($"Paragraph[{paragraphIndex}]: ID={paraId} ItemsCount={paraItemsCount}");
         if (!paraItems.IsEmpty())
         {
@@ -227,14 +234,14 @@ public class BodyRunTextModificationTest : _AbstractTestClass
 
             if (paraItem is Run run)
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex}] {paraItemStr}");
               if (run.Items.Count > 1 || run.Items.FirstOrDefault() is not RunText)
               {
                 foreach (var runItem in run.Items)
                 {
                   var runItemStr = runItem.ToString();
-                  if (verbatim)
+                  if (verbose)
                     Console.WriteLine($"    RunItem[{itemIndex}] {runItemStr}");
                 }
               }
@@ -250,13 +257,13 @@ public class BodyRunTextModificationTest : _AbstractTestClass
             }
             else
             {
-              if (verbatim)
+              if (verbose)
                 Console.WriteLine($"  Item[{itemIndex}] {paraItemStr}");
             }
           }
         }
 
-        if (!verbatim)
+        if (!verbose)
         {
           if (paragraphIndex % 100 == 0)
             Console.Write(".");
@@ -268,13 +275,15 @@ public class BodyRunTextModificationTest : _AbstractTestClass
     }
     paragraphsCount = paragraphIndex;
     Console.WriteLine($"\nEnumerated: {paragraphsCount} paragraphs, total {totalParaItemsCount} paragraph items");
-    if (paraTimeSpan.Any())
-      Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
+    if (verbose)
+      if (paraTimeSpan.Any())
+        Console.WriteLine($"Mean Paragraph read duration: {paraTimeSpan.Average(t => t.TotalMilliseconds)} ms");
 
     var t4 = DateTime.Now;
-    Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
+    if (verbose)
+      Console.WriteLine($"Get Model items duration: {(t4 - t3).TotalMilliseconds} ms");
     t3 = t4;
-    if (verbatim)
+    if (verbose)
       Console.WriteLine("-------------------------------------------------");
     if (paragraphsCount == 0)
     {
@@ -288,7 +297,7 @@ public class BodyRunTextModificationTest : _AbstractTestClass
       return false;
     }
 
-    Console.WriteLine($"✓ Verify Body Run Items Text test passed\n");
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 

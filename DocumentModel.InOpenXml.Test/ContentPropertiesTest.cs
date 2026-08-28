@@ -5,21 +5,15 @@
 /// </summary>
 public class ContentPropertiesTest : _AbstractModelTestClass<ContentProperties>
 {
-  /// <inheritdoc />
-  protected override bool TestXmlSerialization() => base.TestXmlSerialization();
-
 
   /// <summary>
-  /// Updates the specified document with the provided content properties.
+  /// Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
   /// </summary>
-  /// <param name="document">The document to update with new content properties.</param>
-  /// <param name="data">The content properties to apply to the document.</param>
-  /// <returns>The updated content properties after applying changes to the document.</returns>
-  protected override ContentProperties UpdateDataInDocument(Document document, ContentProperties data)
-  {
-    TestHelper.UpdateTestData(data);
-    return data;
-  }
+  /// <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+  /// <returns>true if all tests pass; otherwise, false.</returns>
+  public override bool Run(bool verbose) => Run(WhichTest.All, verbose);
+
+
 
   /// <summary>
   /// Retrieves the XML markup representing the extended file properties from the specified Wordprocessing document.

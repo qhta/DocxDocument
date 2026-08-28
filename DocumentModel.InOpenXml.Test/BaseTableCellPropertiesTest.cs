@@ -5,13 +5,13 @@ namespace DocumentModel.InOpenXml.Test
   /// </summary>
   public class BaseTableCellPropertiesTest : _AbstractTestClass
   {
+
     /// <summary>
     /// Paragraphs all BaseTableCellProperties tests.
     /// </summary>
     /// <returns>True if all tests pass; otherwise, false.</returns>
-    public override bool Run()
+    public override bool Run(bool verbose)
     {
-      Console.WriteLine("=== BaseTableCellProperties Test ===\n");
       var t0 = DateTime.Now;
       if (!TestXmlSerialization()) return false;
       var t1 = DateTime.Now;
@@ -23,7 +23,6 @@ namespace DocumentModel.InOpenXml.Test
       var t3 = DateTime.Now;
       TotalEdgeCases += (t3 - t2).TotalMilliseconds;
 
-      Console.WriteLine("All BaseTableCellProperties tests passed.\n");
       return true;
     }
 

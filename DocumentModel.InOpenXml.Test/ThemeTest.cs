@@ -14,11 +14,14 @@ public class ThemeTest : _AbstractTestClass
   /// Runs all IColor implementation tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== Document Theme Test ===\n");
-    if (!StoreThemeInDocument()) return false;
-    Console.WriteLine("All Document Theme tests passed.\n");
+    var t0 = DateTime.Now;
+    if (!StoreThemeInDocument(verbose)) return false;
+    var t1 = DateTime.Now;
+    TotalStoreInOpenXml += (t1 - t0).TotalMilliseconds;
+    Console.WriteLine($"Store Theme In Document Time: {(t1 - t0).TotalMilliseconds} ms");
+
     return true;
   }
 
@@ -27,7 +30,7 @@ public class ThemeTest : _AbstractTestClass
   /// </summary>
   /// <returns></returns>
   /// <exception cref="InvalidOperationException"></exception>
-  private bool StoreThemeInDocument()
+  private bool StoreThemeInDocument(bool verbose)
   {
     Console.WriteLine("\n --- Store Theme in document ---");
     Theme testData = CreateThemeWithColorScheme();
@@ -44,7 +47,8 @@ public class ThemeTest : _AbstractTestClass
       //openXml = openXml.Replace("http://schemas.openxmlformats.org/wordprocessingml/2006/main",
       //  "http://purl.oclc.org/ooxml/wordprocessingml/main");
       var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-      Console.WriteLine(formattedOpenXml);
+      if (verbose)
+        Console.WriteLine(formattedOpenXml);
       var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
       if (!validationResult.IsValid)
       {
@@ -67,7 +71,8 @@ public class ThemeTest : _AbstractTestClass
       xmlSerializer.Serialize(xmlWriter, storedData, XmlSerializationHelper.Namespaces);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Theme loaded from document:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine("Theme loaded from document:\n" + xmlString);
     if (!TestHelper.CompareTestData(typeof(Theme), testData, storedData, "testData", "storedData", out var message2))
     {
       Console.WriteLine($"✗ XML test FAILED: {message2}");

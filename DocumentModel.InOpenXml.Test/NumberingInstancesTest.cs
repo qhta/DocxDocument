@@ -3,189 +3,17 @@
 /// <summary>
 /// Comprehensive test for DocumentModel.Numbering.
 /// </summary>
-public class NumberingInstancesTest : _AbstractTestClass
+public class NumberingInstancesTest : _AbstractModelTestClass<Numbering>
 {
-  private readonly string TestFileName = Path.Combine(TestFileDir, "NumberingInstancesTest.docx");
-
   /// <summary>
   /// Runs all Numbering serialization tests.
   /// </summary>
   /// <returns>True if all tests pass; otherwise, false.</returns>
-  public override bool Run()
+  public override bool Run(bool verbose)
   {
-    Console.WriteLine("=== NumberingInstances test ===\n");
-    var t0 = DateTime.Now;
-    if (!TestJsonSerialization()) return false;
-    var t1 = DateTime.Now;
-    TotalJsonSerialization += (t1 - t0).TotalMilliseconds;
-    if (!TestXmlSerialization()) return false;
-    var t2 = DateTime.Now;
-    TotalXmlSerialization += (t2 - t1).TotalMilliseconds;
-    if (!TestEdgeCases()) return false;
-    var t3 = DateTime.Now;
-    TotalEdgeCases += (t3 - t2).TotalMilliseconds;
-    if (!TestStoreDataInOpenXmlDocument()) return false;
-    var t4 = DateTime.Now;
-    TotalStoreInOpenXml += (t4 - t3).TotalMilliseconds;
-    if (!TestUpdateDataInOpenXmlDocument()) return false;
-    var t5 = DateTime.Now;
-    TotalUpdateInOpenXml += (t5 - t4).TotalMilliseconds;
-    //if (!TestValidateOpenXml()) return false;
-    //var t6 = DateTime.Now;
-    //TotalValidateInOpenXml += (t6 - t5).TotalMilliseconds;
-    Console.WriteLine("All NumberingInstances tests passed.\n");
-    return true;
+    return base.Run(WhichTest.StoreInOpenXml | WhichTest.UpdateInOpenXml | WhichTest.ValidateInOpenXml, verbose);
   }
-
-  /// <summary>
-  /// Tests XML serialization and deserialization of Numbering.
-  /// </summary>
-  /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestXmlSerialization()
-  {
-    Console.WriteLine("--- NumberingInstances XML Serialization ---");
-    var testData = CreateSampleNumbering();
-    var xmlSerializer = new XmlSerializer(typeof(Numbering));
-    string xmlString;
-    using (var stringWriter = new StringWriter())
-    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
-    {
-      xmlSerializer.Serialize(xmlWriter, testData);
-      xmlString = stringWriter.ToString();
-    }
-    Console.WriteLine("NumberingInstances Serialized XML:\n" + xmlString);
-
-    Numbering? deserialized;
-    using (var stringReader = new StringReader(xmlString))
-    {
-      deserialized = (Numbering?)xmlSerializer.Deserialize(stringReader);
-    }
-    if (deserialized == null)
-    {
-      Console.WriteLine("✗ NumberingInstances XML Deserialization returned null");
-      return false;
-    }
-    if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
-    {
-      Console.WriteLine($"✗ NumberingInstances XML Serialization/Deserialization test FAILED: {message}");
-      return false;
-    }
-    Console.WriteLine("✓ NumberingInstances XML Serialization/Deserialization test passed\n");
-    return true;
-  }
-
-  /// <summary>
-  /// Tests JSON serialization and deserialization of Numbering.
-  /// </summary>
-  /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestJsonSerialization()
-  {
-    Console.WriteLine("--- NumberingInstances JSON Serialization ---");
-    var testData = CreateSampleNumbering();
-    var jsonOptions = JsonConfig.Options;
-    string jsonString = JsonSerializer.Serialize(testData, jsonOptions);
-    Console.WriteLine("Serialized JSON:\n" + jsonString);
-
-    var deserialized = JsonSerializer.Deserialize<Numbering>(jsonString, jsonOptions);
-    if (deserialized == null)
-    {
-      Console.WriteLine("✗ NumberingInstances JSON Deserialization returned null");
-      return false;
-    }
-    if (!TestHelper.CompareTestData(testData, deserialized, "testData", "deserialized", out var message))
-    {
-      Console.WriteLine($"✗ NumberingInstances JSON Serialization/Deserialization test FAILED: {message}");
-      return false;
-    }
-    Console.WriteLine("✓ NumberingInstances JSON Serialization/Deserialization test passed\n");
-    return true;
-  }
-
-  /// <summary>
-  /// Tests edge cases like empty Numbering object.
-  /// </summary>
-  /// <returns>True if the test passes; otherwise, false.</returns>
-  private bool TestEdgeCases()
-  {
-    Console.WriteLine("--- NumberingInstances Edge Cases ---");
-    var empty = new Numbering();
-    string xml = SerializeToXml(empty);
-    var xmlDeserialized = DeserializeFromXml(xml);
-    if (xmlDeserialized == null)
-    {
-      Console.WriteLine("✗ NumberingInstances Edge Cases: XML deserialization of empty object failed");
-      return false;
-    }
-    string json = SerializeToJson(empty);
-    var jsonDeserialized = DeserializeFromJson(json);
-    if (jsonDeserialized == null)
-    {
-      Console.WriteLine("✗ NumberingInstances Edge Cases: JSON deserialization of empty object failed");
-      return false;
-    }
-    Console.WriteLine("✓ NumberingInstances Edge case tests passed\n");
-    return true;
-  }
-
-  /// <summary>
-  /// Tests setting sample Numbering to a new document and outputs the result to the console.
-  /// </summary>
-  /// <remarks>This method is intended for use in test scenarios to verify that document Numbering can
-  /// be set and serialized correctly. It writes status messages and the serialized properties to the console for
-  /// inspection.</remarks>
-  /// <returns>true if the document Numbering are successfully stored and verified; otherwise, false.</returns>
-  private bool TestStoreDataInOpenXmlDocument()
-  {
-    Console.WriteLine("--- Store sample NumberingInstances in new document---");
-    Numbering testData = CreateSampleNumbering();
-    using (var document = Document.Open(TestFileName, FileMode.CreateNew))
-    {
-      document.Numbering = testData;
-    }
-
-    using (var document = Document.Open(TestFileName))
-    {
-      var openXml = document.WordprocessingDocument!.MainDocumentPart!.NumberingDefinitionsPart!.Numbering!.OuterXml;
-      var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-      Console.WriteLine(formattedOpenXml);
-      var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
-      if (!validationResult.IsValid)
-      {
-        Console.WriteLine("✗ NumberingInstances OpenXml schema validation FAILED - issues found:");
-        foreach (var msg in validationResult.Messages)
-        {
-          Console.WriteLine($" {msg}");
-        }
-        return false;
-      }
-    }
-
-    Numbering storedData;
-    using (var document = Document.Open(TestFileName))
-    {
-      storedData = document.Numbering ?? throw new InvalidOperationException("Numbering not found.");
-    }
-
-    var xmlSerializer = new XmlSerializer(typeof(Numbering));
-    string xmlString;
-    using (var stringWriter = new StringWriter())
-    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
-    {
-      xmlSerializer.Serialize(xmlWriter, storedData);
-      xmlString = stringWriter.ToString();
-    }
-    Console.WriteLine("NumberingInstances stored to new document and reloaded from it:\n" + xmlString);
-
-    if (!TestHelper.CompareTestData(testData, storedData, "testData", "storedData", out var message))
-    {
-      Console.WriteLine($"✗ Store sample NumberingInstances test FAILED: {message}");
-      return false;
-    }
-
-    Console.WriteLine("✓ Store sample abstract numbering test passed\n");
-    return true;
-  }
-
+  
   /// <summary>
   /// Tests updating the Numbering of a document and outputs the result to the console.
   /// </summary>
@@ -193,10 +21,10 @@ public class NumberingInstancesTest : _AbstractTestClass
   /// be set and serialized correctly. It writes status messages and the serialized properties to the console for
   /// inspection.</remarks>
   /// <returns>true if the document Numbering are successfully updated and verified; otherwise, false.</returns>
-  private bool TestUpdateDataInOpenXmlDocument()
+  protected override bool TestUpdateDataInOpenXmlDocument(bool verbose)
   {
-    Console.WriteLine("--- Update document NumberingInstances ---");
-    Numbering testData = CreateSampleNumbering();
+    Console.WriteLine($"--- {TestName} {GetInvokingMethodName()} ---");
+    Numbering testData = CreateSampleData();
     var initialCount = testData.NumberingInstances.Count;
     using (var document = Document.Open(TestFileName, FileMode.CreateNew))
     {
@@ -211,11 +39,12 @@ public class NumberingInstancesTest : _AbstractTestClass
     {
       var openXml = document.WordprocessingDocument!.MainDocumentPart!.NumberingDefinitionsPart!.Numbering!.OuterXml;
       var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
-      Console.WriteLine(formattedOpenXml);
+      if (verbose)
+        Console.WriteLine(formattedOpenXml);
       var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
       if (!validationResult.IsValid)
       {
-        Console.WriteLine("✗ NumberingInstances OpenXml schema validation FAILED - issues found:");
+        Console.WriteLine($"✗ {TestName} {GetInvokingMethodName()} schema validation FAILED - issues found:");
         foreach (var msg in validationResult.Messages)
         {
           Console.WriteLine($" {msg}");
@@ -238,16 +67,17 @@ public class NumberingInstancesTest : _AbstractTestClass
       xmlSerializer.Serialize(xmlWriter, storedData);
       xmlString = stringWriter.ToString();
     }
-    Console.WriteLine("Updated document NumberingInstances:\n" + xmlString);
+    if (verbose)
+      Console.WriteLine($"Updated document NumberingInstances:\n{xmlString}");
 
     var storedCount = storedData.NumberingInstances.Count;
     if (storedCount != initialCount + 1)
     {
-      Console.WriteLine($"✗ Updated document NumberingInstances test FAILED  - new property count is {storedCount}, expected {initialCount + 1}");
+      Console.WriteLine($"✗ {TestName} {GetInvokingMethodName()} test FAILED  - new property count is {storedCount}, expected {initialCount + 1}");
       return false;
     }
 
-    Console.WriteLine("✓ Updated document NumberingInstances test passed\n");
+    Console.WriteLine($"✓ {TestName} {GetInvokingMethodName()} test passed\n");
     return true;
   }
 
@@ -255,7 +85,7 @@ public class NumberingInstancesTest : _AbstractTestClass
   /// Creates a sample Numbering object with various property types.
   /// </summary>
   /// <returns>A populated Numbering object.</returns>
-  private Numbering CreateSampleNumbering()
+  protected override Numbering CreateSampleData()
   {
     var Numbering = new Numbering
     {

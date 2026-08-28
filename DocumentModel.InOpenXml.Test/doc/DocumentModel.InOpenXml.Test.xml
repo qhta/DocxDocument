@@ -9,40 +9,13 @@
             Comprehensive test for DocumentModel.Numbering.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.Run(System.Boolean)">
             <summary>
             Runs all tests and reports the results.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestXmlSerialization">
-            <summary>
-            Tests XML serialization and deserialization of Numbering.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of Numbering.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Numbering object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestStoreDataInOpenXmlDocument">
-            <summary>
-            Tests setting sample Numbering to a new document and outputs the result to the console.
-            </summary>
-            <remarks>This method is intended for use in test scenarios to verify that document Numbering can
-            be set and serialized correctly. It writes status messages and the serialized properties to the console for
-            inspection.</remarks>
-            <returns>true if the document Numbering are successfully stored and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestUpdateDataInOpenXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the Numbering of a document and outputs the result to the console.
             </summary>
@@ -51,7 +24,7 @@
             inspection.</remarks>
             <returns>true if the document Numbering are successfully updated and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestValidateOpenXml">
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.TestValidateOpenXml(System.Boolean)">
             <summary>
             Tests validating the OpenXml generated from the document containing sample Numbering against the OpenXml schema.
             </summary>
@@ -60,7 +33,7 @@
             inspection.</remarks>
             <returns>true if the OpenXml is valid according to the schema; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.CreateSampleNumbering">
+        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.CreateSampleData">
             <summary>
             Creates a sample Numbering object with various property types.
             </summary>
@@ -74,64 +47,18 @@
             status and UI priority, to facilitate consistent document styling.</remarks>
             <returns>A AbstractNumberings object containing predefined abstract numbering, including primary numbering and annotations.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.SerializeToXml(DocumentModel.Wordprocessing.Numbering)">
-            <summary>
-            Serializes a Numbering object to an XML string.
-            </summary>
-            <param name="props">The Numbering object to serialize.</param>
-            <returns>The serialized XML string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.DeserializeFromXml(System.String)">
-            <summary>
-            Deserializes a Numbering object from an XML string.
-            </summary>
-            <param name="xml">The XML string to deserialize.</param>
-            <returns>The deserialized Numbering object, or null if deserialization fails.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.SerializeToJson(DocumentModel.Wordprocessing.Numbering)">
-            <summary>
-            Serializes a Numbering object to a JSON string.
-            </summary>
-            <param name="props">The Numbering object to serialize.</param>
-            <returns>The serialized JSON string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.AbstractNumberingsTest.DeserializeFromJson(System.String)">
-            <summary>
-            Deserializes a Numbering object from a JSON string.
-            </summary>
-            <param name="json">The JSON string to deserialize.</param>
-            <returns>The deserialized Numbering object, or null if deserialization fails.</returns>
-        </member>
         <member name="T:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest">
             <summary>
             Comprehensive test for BaseParagraphProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.Run(System.Boolean)">
             <summary>
             Run all BaseParagraphProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.TestXmlSerialization">
-            <summary>
-            Tests XML serialization and deserialization of BaseParagraphProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of BaseParagraphProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.CreateSampleProperties(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseParagraphPropertiesTest.CreateSampleData">
             <summary>
             Creates a sample Styles object with BaseParagraphProperties.
             </summary>
@@ -177,35 +104,17 @@
             Comprehensive test for BaseRunProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.Run(System.Boolean)">
             <summary>
             Runs all BaseRUnProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.CreateSampleData">
             <summary>
-            Tests XML serialization and deserialization of BaseRunProperties.
+            Creates sample data for testing BaseRunProperties.
             </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of BaseRunProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.CreateSampleProperties(System.Boolean)">
-            <summary>
-            Creates a sample Styles object with BaseRUnProperties.
-            </summary>
-            <returns>A populated Styles object.</returns>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseRunPropertiesTest.CreateSampleRunProperties(System.Boolean)">
             <summary>
@@ -219,31 +128,13 @@
             Comprehensive test for Styles BaseSectionProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.Run(System.Boolean)">
             <summary>
             Paragraphs all Styles BaseSectionProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.TestXmlSerialization">
-            <summary>
-            Tests XML serialization and deserialization of Styles BaseSectionProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of Styles BaseSectionProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.CreateSampleProperties(System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseSectionPropertiesTest.CreateSampleData">
             <summary>
             Creates a sample Styles object with BaseSectionProperties.
             </summary>
@@ -290,7 +181,7 @@
             Comprehensive test for BaseTableCellProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableCellPropertiesTest.Run(System.Boolean)">
             <summary>
             Paragraphs all BaseTableCellProperties tests.
             </summary>
@@ -361,35 +252,17 @@
             Comprehensive test for BaseTableProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.Run(System.Boolean)">
             <summary>
             Paragraphs all BaseTableProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.CreateSampleData">
             <summary>
-            Tests XML serialization and deserialization of BaseTableProperties.
+            Creates a sample BaseTableProperties object with test data for all properties.
             </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of BaseTableProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.CreateSampleProperties(System.Boolean)">
-            <summary>
-            Creates a sample Styles object with BaseTableProperties.
-            </summary>
-            <returns>A populated Styles object.</returns>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTablePropertiesTest.CreateBaseTableProperties(System.Boolean)">
             <summary>
@@ -432,35 +305,17 @@
             Comprehensive test for BaseTableRowProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.Run(System.Boolean)">
             <summary>
             Paragraphs all BaseTableRowProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.CreateSampleData">
             <summary>
-            Tests XML serialization and deserialization of BaseTableRowProperties.
+            Creates a sample BaseTableRowProperties object with test data for serialization tests.
             </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of BaseTableRowProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.CreateSampleProperties(System.Boolean)">
-            <summary>
-            Creates a sample Styles object with BaseTableRowProperties.
-            </summary>
-            <returns>A populated Styles object.</returns>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BaseTableRowPropertiesTest.CreateBaseTableRowProperties(System.Boolean)">
             <summary>
@@ -526,19 +381,19 @@
             Tests enumerating the document body items;
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCountBodyItems">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCountBodyItems(System.Boolean)">
             <summary>
             Tests checking document body items count.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCheckBodyEmpty">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyItemsEnumerationTest.TestCheckBodyEmpty(System.Boolean)">
             <summary>
             Tests checking if the document body is empty.
             </summary>
@@ -555,7 +410,7 @@
             Tests enumerating the document body Paragraphs.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsEnumerationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -578,7 +433,7 @@
             Tests enumerating the document body Paragraph items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyParagraphsItemsEnumerationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -595,7 +450,7 @@
             Tests enumerating the document body Run items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunItemsEnumerationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -612,7 +467,7 @@
             Tests modifying the document body Run items.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodyRunTextModificationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -640,7 +495,7 @@
             Tests reading document sections from a sample file.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySectionsEnumerationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -663,7 +518,7 @@
             Tests reading document sections from a sample file.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.Run(System.Boolean)">
             <summary>
             Runs all body read tests.
             </summary>
@@ -734,25 +589,25 @@
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.Run(System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestTransformationTypeDiscovery">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestTransformationTypeDiscovery(System.Boolean)">
             <summary>
             Verifies that all known IColor implementations are discovered.
             </summary>
             <returns>True if discovery is correct; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestColorModelConversion">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestColorModelConversion(System.Boolean)">
             <summary>
             Tests conversion between all IColor implementations by serializing and deserializing each type to XML and comparing the results.
             </summary>
             <returns>True if all conversions pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestColorTransformations">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTransformationsTest.TestColorTransformations(System.Boolean)">
             <summary>
             Tests the GetEffectiveColor method for all ITransformableColor implementations by creating sample colors, applying transformations, and verifying the effective color matches expectations.
             </summary>
@@ -776,41 +631,48 @@
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.Run(System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestColorTypeDiscovery">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestColorTypeDiscovery(System.Boolean)">
             <summary>
             Verifies that all known IColor implementations are discovered.
             </summary>
             <returns>True if discovery is correct; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestXmlSerialization(System.Boolean)">
             <summary>
             Tests XML serialization and deserialization for all IColor implementations.
             </summary>
             <returns>True if all XML tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestJsonSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestJsonSerialization(System.Boolean)">
             <summary>
             Tests JSON serialization and deserialization for all IColor implementations.
             </summary>
             <returns>True if all JSON tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestColorAccessors">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestColorAccessors(System.Boolean)">
             <summary>
             Tests common IColor accessors for all implementations.
             </summary>
             <returns>True if all accessor tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestEdgeCases">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestEdgeCases(System.Boolean)">
             <summary>
             Tests edge cases using empty instances for all IColor implementations.
             </summary>
             <returns>True if all edge case tests pass; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestColorModelsConversion(System.Boolean)">
+            <summary>
+            Tests conversion between different IColor implementations by setting the ARGB value and verifying that the resulting color is equivalent.
+            </summary>
+            <param name="verbose"></param>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.GetColorTypes">
             <summary>
@@ -825,21 +687,20 @@
             <param name="colorType">The concrete color implementation type.</param>
             <returns>A populated color instance.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestStoreThemeInDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestStoreThemeInDocument(System.Boolean)">
             <summary>
             Tests that a Theme with a color scheme can be stored in a document and loaded back with all data intact.
             </summary>
             <returns></returns>
             <exception cref="T:System.InvalidOperationException"></exception>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestChangeColorsInDocument(System.String)">
+        <member name="M:DocumentModel.InOpenXml.Test.ColorTypesTest.TestChangeColorsInDocument(System.Boolean)">
             <summary>
             Changes colors of two specific run texts in the specified document.
             First copies the document to a temporary file to avoid modifying the original.
             Temporary file has a name like "Colors test updated.docx" in the same directory as the original.
             Finds run text "RED" and changes it to blue. Finds run text "ACCENT1" and changes it to theme Accent2.
             </summary>
-            <param name="filePath">Path to the .docx/.zip OpenXml package.</param>
             <returns>True if both target runs were found and updated; otherwise, false.</returns>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.ContentPropertiesTest">
@@ -847,16 +708,12 @@
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.ContentProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.TestXmlSerialization">
-            <inheritdoc />
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.ContentProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.Run(System.Boolean)">
             <summary>
-            Updates the specified document with the provided content properties.
+            Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
             </summary>
-            <param name="document">The document to update with new content properties.</param>
-            <param name="data">The content properties to apply to the document.</param>
-            <returns>The updated content properties after applying changes to the document.</returns>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+            <returns>true if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
@@ -870,14 +727,6 @@
             <summary>
             Comprehensive test for DocumentModel.CoreProperties.
             </summary>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.CorePropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.CoreProperties)">
-            <summary>
-            Updates the specified document with the provided core properties data.
-            </summary>
-            <param name="document">The document to update with new data.</param>
-            <param name="data">The core properties data to apply to the document.</param>
-            <returns>The updated core properties data after applying changes to the document.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.CorePropertiesTest.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
@@ -900,12 +749,6 @@
             Creates a sample CustomProperties object with various property types.
             </summary>
             <returns>A populated CustomProperties object.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.Run">
-            <summary>
-            Runs all tests.
-            </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.CreateCustomProperties">
             <summary>
@@ -964,11 +807,12 @@
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.Run(System.Boolean)">
             <summary>
-            Runs all tests.
+            Now runs only selected tests for <see cref="T:DocumentModel.DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
             </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
+            <param name="verbose"></param>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.CreateSampleData">
             <summary>
@@ -1070,10 +914,11 @@
             Comprehensive test for DocumentModel.BaseInterfaces implementation.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.Run(System.Boolean)">
             <summary>
-            Runs all tests and reports the results.
+            Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
             </summary>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
             <returns>true if all tests pass; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ElementCollectionTest.TestIModelCollectionIndexerGetByInt">
@@ -1131,11 +976,17 @@
             Test of font embedding functionality in DocumentModel, including reading and serializing the font table from a Word document.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.Run(System.Boolean)">
             <summary>
             Executes the test including EmbedFont tests, 
             </summary>
             <returns></returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.TestEmbedFontsFull(System.Boolean)">
+            <summary>
+            Tests the font embedding functionality by opening a Word document, retrieving the font table, serializing it to XML, and verifying that the "Times New Roman" font is present and has embedded font data. If successful, it writes the embedded font data to a file.
+            </summary>
+            <returns>True if the test passes; otherwise, false</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.FontEmbeddingTestClass.GetOpenXmlFromDocument(DocumentModel.Wordprocessing.Document)">
             <summary>
@@ -1175,7 +1026,7 @@
             Provides comprehensive serialization tests for <see cref="T:DocumentModel.KnownProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.KnownPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.KnownPropertiesTest.Run(System.Boolean)">
             <summary>
             Runs all serialization tests for the <see cref="T:DocumentModel.KnownProperties"/> class and reports the results to the console.
             </summary>
@@ -1239,40 +1090,13 @@
             Comprehensive test for DocumentModel.Numbering.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.Run(System.Boolean)">
             <summary>
             Runs all Numbering serialization tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestXmlSerialization">
-            <summary>
-            Tests XML serialization and deserialization of Numbering.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of Numbering.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Numbering object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestStoreDataInOpenXmlDocument">
-            <summary>
-            Tests setting sample Numbering to a new document and outputs the result to the console.
-            </summary>
-            <remarks>This method is intended for use in test scenarios to verify that document Numbering can
-            be set and serialized correctly. It writes status messages and the serialized properties to the console for
-            inspection.</remarks>
-            <returns>true if the document Numbering are successfully stored and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestUpdateDataInOpenXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the Numbering of a document and outputs the result to the console.
             </summary>
@@ -1281,7 +1105,7 @@
             inspection.</remarks>
             <returns>true if the document Numbering are successfully updated and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.CreateSampleNumbering">
+        <member name="M:DocumentModel.InOpenXml.Test.NumberingInstancesTest.CreateSampleData">
             <summary>
             Creates a sample Numbering object with various property types.
             </summary>
@@ -1363,7 +1187,7 @@
             Tests reading document Run from a sample file and serializing created DocumentModel elements.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.RunTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.RunTest.Run(System.Boolean)">
             <summary>
             Runs all Run read tests.
             </summary>
@@ -1465,49 +1289,31 @@
             Comprehensive test for Styles DocDefaults DefaultParagraphProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.Run(System.Boolean)">
             <summary>
             Paragraphs all Styles DocDefaults DefaultParagraphProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestXmlSerialization">
-            <summary>
-            Tests XML serialization and deserialization of Styles DocDefaults DefaultParagraphProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestJsonSerialization">
-            <summary>
-            Tests JSON serialization and deserialization of Styles DocDefaults DefaultParagraphProperties.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestStoreDataInOpenXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestStoreDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests setting sample Styles to a new document and outputs the result to the console.
             </summary>
             <returns>true if the document Styles are successfully stored and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestUpdateDataInOpenXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the Styles of a document and outputs the result to the console.
             </summary>
             <returns>true if the document Styles are successfully updated and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestValidateOpenXml">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.TestValidateOpenXml(System.Boolean)">
             <summary>
             Tests validating the OpenXml generated from the document containing sample Styles against the OpenXml schema.
             </summary>
             <returns>true if the OpenXml is valid according to the schema; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.CreateSampleStyles">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsParagraphPropertiesTest.CreateSampleData">
             <summary>
             Creates a sample Styles object with DocDefaults DefaultParagraphProperties.
             </summary>
@@ -1546,49 +1352,43 @@
             Comprehensive test for Styles DocDefaults DefaultRunProperties.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.Run(System.Boolean)">
             <summary>
             Runs all Styles DocDefaults DefaultRunProperties tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestXmlSerialization(System.Boolean)">
             <summary>
             Tests XML serialization and deserialization of Styles DocDefaults DefaultRunProperties.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestJsonSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestJsonSerialization(System.Boolean)">
             <summary>
             Tests JSON serialization and deserialization of Styles DocDefaults DefaultRunProperties.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestEdgeCases">
-            <summary>
-            Tests edge cases like empty Styles object.
-            </summary>
-            <returns>True if the test passes; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestStoreInDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestStoreDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests setting sample Styles to a new document and outputs the result to the console.
             </summary>
             <returns>true if the document Styles are successfully stored and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestUpdateInDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the Styles of a document and outputs the result to the console.
             </summary>
             <returns>true if the document Styles are successfully updated and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestValidateOpenXml">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.TestValidateOpenXml(System.Boolean)">
             <summary>
             Tests validating the OpenXml generated from the document containing sample Styles against the OpenXml schema.
             </summary>
             <returns>true if the OpenXml is valid according to the schema; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.CreateSampleStyles">
+        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.CreateSampleData">
             <summary>
             Creates a sample Styles object with DocDefaults DefaultRunProperties.
             </summary>
@@ -1601,39 +1401,18 @@
             <param name="props">The Styles object to serialize.</param>
             <returns>The serialized XML string.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.DeserializeFromXml(System.String)">
-            <summary>
-            Deserializes a Styles object from an XML string.
-            </summary>
-            <param name="xml">The XML string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.SerializeToJson(DocumentModel.Wordprocessing.Styles)">
-            <summary>
-            Serializes a Styles object to a JSON string.
-            </summary>
-            <param name="props">The Styles object to serialize.</param>
-            <returns>The serialized JSON string.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StyleDocDefaultsRunPropertiesTest.DeserializeFromJson(System.String)">
-            <summary>
-            Deserializes a Styles object from a JSON string.
-            </summary>
-            <param name="json">The JSON string to deserialize.</param>
-            <returns>The deserialized Styles object, or null if deserialization fails.</returns>
-        </member>
         <member name="T:DocumentModel.InOpenXml.Test.ThemeTest">
             <summary>
             Comprehensive tests for all DocumentModel types implementing IColor.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.Run">
+        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.Run(System.Boolean)">
             <summary>
             Runs all IColor implementation tests.
             </summary>
             <returns>True if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.StoreThemeInDocument">
+        <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.StoreThemeInDocument(System.Boolean)">
             <summary>
             Tests that a Theme with a color scheme can be stored in a document and loaded back with all data intact.
             </summary>
@@ -1643,6 +1422,46 @@
         <member name="M:DocumentModel.InOpenXml.Test.ThemeTest.CreateThemeWithColorScheme">
             <summary>
             Creates a Theme with a basic content.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.InOpenXml.Test.WhichTest">
+            <summary>
+            Specifies the types of tests that can be run in the test suite. Each flag represents a specific test category, allowing for flexible test execution by combining multiple flags as needed.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.JsonSerialization">
+            <summary>
+            Test for JSON serialization and deserialization of the model collection.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.XmlSerialization">
+            <summary>
+            Test for XML serialization and deserialization of the model collection.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.EdgeCases">
+            <summary>
+            Test for edge cases, such as empty model collections or other special scenarios that may arise during testing.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.StoreInOpenXml">
+            <summary>
+            Test for storing the model collection data in an OpenXml document and verifying its correctness.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.UpdateInOpenXml">
+            <summary>
+            Test for updating the model collection data in an OpenXml document and verifying its correctness.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.ValidateInOpenXml">
+            <summary>
+            Test for validating the model collection data in an OpenXml document.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.InOpenXml.Test.WhichTest.All">
+            <summary>
+            Test for all aspects of the model collection, including serialization, edge cases, and OpenXml document interactions.
             </summary>
         </member>
         <member name="T:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1">
@@ -1655,31 +1474,40 @@
             Test file name for storing the document during tests.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.Run">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.Run(System.Boolean)">
             <summary>
-            Runs all tests.
+            Runs all tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
             </summary>
-            <returns>True if all tests pass; otherwise, false.</returns>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+            <returns>true if all tests pass; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestXmlSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.Run(DocumentModel.InOpenXml.Test.WhichTest,System.Boolean)">
+            <summary>
+            Runs the specified tests and reports the results. verbose parameter is currently unused but may be used in future implementations to control output formatting or verbosity.
+            </summary>
+            <param name="whichTests">A bitwise combination of WhichTest values indicating which tests to run.</param>
+            <param name="verbose">A boolean flag indicating whether to run the tests in verbose mode. Currently unused.</param>
+            <returns>true if all specified tests pass; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestXmlSerialization(System.Boolean)">
             <summary>
             Tests XML serialization and deserialization of the model collection.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestJsonSerialization">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestJsonSerialization(System.Boolean)">
             <summary>
             Tests JSON serialization and deserialization of the model collection.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestEdgeCases">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestEdgeCases(System.Boolean)">
             <summary>
             Tests edge cases like empty model collection.
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestStoreDataInXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestStoreDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests setting sample model collection to a new OpenXml document and outputs the result to the console.
             </summary>
@@ -1688,16 +1516,7 @@
             inspection.</remarks>
             <returns>true if the OpenXml document model collection is successfully stored and verified; otherwise, false.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestStoreDataInOpenXmlDocument">
-            <summary>
-            Tests setting sample model collection to a new OpenXml document and outputs the result to the console.
-            </summary>
-            <remarks>This method is intended for use in test scenarios to verify that OpenXml document model collection can
-            be set and serialized correctly. It writes status messages and the serialized properties to the console for
-            inspection.</remarks>
-            <returns>true if the OpenXml document model collection is successfully stored and verified; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestUpdateDataInOpenXmlDocument">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestUpdateDataInOpenXmlDocument(System.Boolean)">
             <summary>
             Tests updating the sample collection in a document and outputs the result to the console.
             </summary>
@@ -1705,6 +1524,13 @@
             be set and serialized correctly. It writes status messages and the serialized properties to the console for
             inspection.</remarks>
             <returns>true if the document Numbering are successfully updated and verified; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.TestValidateOpenXml(System.Boolean)">
+            <summary>
+            Tests validating the OpenXml representation of the model collection in the document.
+            Not implemented in the base class; derived classes can override this method to provide specific validation logic.
+            </summary>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractModelTestClass`1.CreateSampleData">
             <summary>
@@ -1823,6 +1649,12 @@
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Run">
+            <summary>
+            Runs a test and returns its result.
+            </summary>
+            <returns>True if test passed, false otherwise</returns>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.Run(System.Boolean)">
             <summary>
             Runs a test and returns its result.
             </summary>
