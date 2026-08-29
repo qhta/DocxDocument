@@ -195,6 +195,20 @@ public partial class ModelElement : IXmlSerializableObject
   }
 
   /// <summary>
+  /// Writes the XML representation of the current instance to the specified <see cref="XmlWriter"/>, including the root element.
+  /// </summary>
+  /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
+  public virtual void WriteRootElement(XmlWriter writer)
+  {
+    var (elementName, elementNamespace) = GetElementNameAndNamespace(this.GetType(), this.GetType().Name);
+    WriteStartElement(writer, elementName, elementNamespace);
+    foreach (var ns in XmlSerializationHelper.Namespaces.ToArray())
+      writer.WriteAttributeString("xmlns", ns.Name, null, ns.Namespace);
+    WriteXml(writer);
+    writer.WriteEndElement();
+  }
+
+  /// <summary>
   /// Writes the XML representation of the current instance to the specified <see cref="XmlWriter"/>.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>

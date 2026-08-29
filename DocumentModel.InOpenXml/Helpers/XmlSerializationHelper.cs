@@ -33,13 +33,51 @@ public static class XmlSerializationHelper
   /// <returns>Serialized XML text.</returns>
   public static string SerializeObjectToXml(object data, Type[]? modelTypes = null)
   {
-    var xmlSerializer = CreateXmlSerializer(data, modelTypes);
     using (var stringWriter = new StringWriter())
     using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
     {
-      xmlSerializer.Serialize(xmlWriter, data, Namespaces);
+      if (data is IXmlSerializable xmlSerializable)
+      {
+        WriteRootElement(xmlWriter, xmlSerializable);
+        xmlWriter.Flush();
+      }
+      else
+      {
+        var xmlSerializer = CreateXmlSerializer(data, modelTypes);
+        xmlSerializer.Serialize(xmlWriter, data, Namespaces);
+      }
       return stringWriter.ToString();
     }
+  }
+
+  /// <summary>
+  /// Writes the XML representation of the current instance to the specified <see cref="XmlWriter"/>, including the root element.
+  /// </summary>
+  /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
+  /// <param name="instance">The <see cref="IXmlSerializable"/> instance to be written as the root element.</param>
+  public static void WriteRootElement(XmlWriter writer, IXmlSerializable instance)
+  {
+    var (elementName, elementNamespace) = GetElementNameAndNamespace(instance.GetType(), instance.GetType().Name);
+    var prefix = Namespaces.ToArray().FirstOrDefault(ns => ns.Namespace == elementNamespace)?.Name ?? "";
+    writer.WriteStartElement(prefix, elementName, elementNamespace);
+    foreach (var ns in XmlSerializationHelper.Namespaces.ToArray())
+      writer.WriteAttributeString("xmlns",ns.Name,null,ns.Namespace);
+    instance.WriteXml(writer);
+    writer.WriteEndElement();
+  }
+
+  /// <summary>
+  /// Gets the element name and namespace for a given type, using the XmlRootAttribute if present, or falling back to the provided fallback name.
+  /// </summary>
+  /// <param name="elementType"></param>
+  /// <param name="fallbackName"></param>
+  /// <returns></returns>
+  public static (string ElementName, string Namespace) GetElementNameAndNamespace(Type elementType, string fallbackName)
+  {
+    var xmlRoot = elementType.GetCustomAttribute<XmlRootAttribute>();
+    var elementName = string.IsNullOrEmpty(xmlRoot?.ElementName) ? fallbackName : xmlRoot!.ElementName;
+    var elementNamespace = string.IsNullOrEmpty(xmlRoot?.Namespace) ? "" : xmlRoot.Namespace;
+    return (elementName, elementNamespace);
   }
 
   /// <summary>

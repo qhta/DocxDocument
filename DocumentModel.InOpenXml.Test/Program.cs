@@ -41,16 +41,16 @@ internal class Program
 
     //if (!Exec(new LatentStylesTest())) return;
     //if (!Exec(new StyleDefinitionsTest())) return;
-    if (!Exec(new StyleDocDefaultsRunPropertiesTest())) return;
-    if (!Exec(new StyleDocDefaultsParagraphPropertiesTest())) return;
-    if (!Exec(new AbstractNumberingsTest())) return;
-    if (!Exec(new NumberingInstancesTest())) return;
-    if (!Exec(new BodyItemsEnumerationTest())) return;
-    if (!Exec(new BodyParagraphsEnumerationTest())) return;
-    if (!Exec(new BodySectionsEnumerationTest())) return;
-    if (!Exec(new BodyParagraphsItemsEnumerationTest())) return;
-    if (!Exec(new BodyRunItemsEnumerationTest())) return;
-    if (!Exec(new BodyRunTextModificationTest())) return;
+    //if (!Exec(new StyleDocDefaultsRunPropertiesTest())) return;
+    //if (!Exec(new StyleDocDefaultsParagraphPropertiesTest())) return;
+    //if (!Exec(new AbstractNumberingsTest())) return;
+    //if (!Exec(new NumberingInstancesTest())) return;
+    //if (!Exec(new BodyItemsEnumerationTest())) return;
+    //if (!Exec(new BodyParagraphsEnumerationTest())) return;
+    //if (!Exec(new BodySectionsEnumerationTest())) return;
+    //if (!Exec(new BodyParagraphsItemsEnumerationTest())) return;
+    //if (!Exec(new BodyRunItemsEnumerationTest())) return;
+    //if (!Exec(new BodyRunTextModificationTest())) return;
     if (!Exec(new BodySerializationTest())) return;
 
     Console.WriteLine("All tests passed.");

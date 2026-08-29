@@ -263,6 +263,9 @@ public abstract class _AbstractTestClass
   /// <returns>Serialized XML text.</returns>
   protected string SerializeObjectToXml(object data, bool omitXmlDeclaration = false)
   {
+    if (data is ModelElement modelElement)
+     return XmlSerializationHelper.SerializeObjectToXml(modelElement);
+
     var xmlSerializer = CreateXmlSerializer(data);
     var namespaces = new XmlSerializerNamespaces(
       XmlSerializationHelper.Namespaces
