@@ -12,9 +12,9 @@ public partial class HslColor : IColor
   {
     get
     {
-      var h = Hue.NormalizeHue();
-      var s = Saturation.Clamp01();
-      var l = Luminance.Clamp01();
+      var h = (Hue ?? 0.0).NormalizeHue();
+      var s = (Saturation ?? 0.0).Clamp01();
+      var l = (Luminance ?? 0.0).Clamp01();
       var c = (1.0 - System.Math.Abs(2.0 * l - 1.0)) * s;
       var x = c * (1.0 - System.Math.Abs((h / 60.0) % 2.0 - 1.0));
       var m = l - c / 2.0;
@@ -71,7 +71,7 @@ public partial class HslColor : IColor
   {
     get
     {
-      (double R, double G, double B) rgb = Hsl2Rgb.FromHSL((Hue / 360.0).Clamp01(), Saturation.Clamp01(), Luminance.Clamp01());
+      (double R, double G, double B) rgb = Hsl2Rgb.FromHSL(((Hue ?? 0.0) / 360.0).Clamp01(), (Saturation ?? 0.0).Clamp01(), (Luminance ?? 0.0).Clamp01());
       rgb.R = rgb.R.Clamp01();
       rgb.G = rgb.G.Clamp01();
       rgb.B = rgb.B.Clamp01();
@@ -95,7 +95,7 @@ public partial class HslColor : IColor
   [JsonIgnore]
   public override (double H, double S, double L, double A) HSLAComponents
   {
-    get => (Hue / 360.0, Saturation, Luminance, AlphaFactor);
+    get => ((Hue ?? 0.0) / 360.0, (Saturation ?? 0.0), (Luminance ?? 0.0), (AlphaFactor));
     set
     {
       Hue = value.H * 360.0;

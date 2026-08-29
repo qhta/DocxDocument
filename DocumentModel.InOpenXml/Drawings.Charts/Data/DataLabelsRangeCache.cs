@@ -16,7 +16,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRangeChache.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
+    get => _PointCount ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value, nameof(PointCount));
   }
 

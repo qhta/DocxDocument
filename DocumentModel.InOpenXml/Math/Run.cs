@@ -17,7 +17,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.MathRunProperties))]
   public RunProperties? MathRunProperties
   {
-    get => _MathRunProperties ??= GetProperty<RunProperties?>(GetBackstageElement()?.MathRunProperties);
+    get => _MathRunProperties ??= (RunProperties?)GetProperty<RunProperties?>(GetBackstageElement()?.MathRunProperties);
     set => UpdateField(ref _MathRunProperties, value, nameof(MathRunProperties));
   }
 
@@ -29,7 +29,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.RunProperties))]
   public Wordprocessing.RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetProperty<Wordprocessing.RunProperties?>(GetBackstageElement()?.RunProperties);
+    get => _RunProperties ??= (Wordprocessing.RunProperties?)GetProperty<Wordprocessing.RunProperties?>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 

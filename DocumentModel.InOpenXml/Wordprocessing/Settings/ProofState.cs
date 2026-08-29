@@ -15,7 +15,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   [OpenXmlProperty(nameof(DXW.ProofState.Spelling))]
   public ProofingState? Spelling
   {
-    get => _Spelling ??= GetProperty<ProofingState?>(GetBackstageElement()?.Spelling);
+    get => _Spelling ??= (ProofingState?)GetProperty<ProofingState?>(GetBackstageElement()?.Spelling);
     set => UpdateField(ref _Spelling, value, nameof(Spelling));
   }
 
@@ -27,7 +27,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   [OpenXmlProperty(nameof(DXW.ProofState.Grammar))]
   public ProofingState? Grammar
   {
-    get => _Grammar ??= GetProperty<ProofingState?>(GetBackstageElement()?.Grammar);
+    get => _Grammar ??= (ProofingState?)GetProperty<ProofingState?>(GetBackstageElement()?.Grammar);
     set => UpdateField(ref _Grammar, value, nameof(Grammar));
   }
 

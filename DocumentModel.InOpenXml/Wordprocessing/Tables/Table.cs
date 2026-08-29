@@ -17,7 +17,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
   [OpenXmlProperty(nameof(DXW.Table.TableProperties))]
   public TableProperties? TableProperties
   {
-    get => _TableProperties ??= GetProperty<TableProperties?>(GetBackstageElement()?.TableProperties);
+    get => _TableProperties ??= (TableProperties?)GetProperty<TableProperties?>(GetBackstageElement()?.TableProperties);
     set => UpdateField(ref _TableProperties, value, nameof(TableProperties));
   }
 
@@ -29,7 +29,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
   [OpenXmlProperty(nameof(DXW.Table.TableGrid))]
   public TableGrid? TableGrid
   {
-    get => _TableGrid ??= GetProperty<TableGrid?>(GetBackstageElement()?.TableGrid);
+    get => _TableGrid ??= (TableGrid?)GetProperty<TableGrid?>(GetBackstageElement()?.TableGrid);
     set => UpdateField(ref _TableGrid, value, nameof(TableGrid));
   }
 

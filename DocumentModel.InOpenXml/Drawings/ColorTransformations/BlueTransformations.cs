@@ -17,7 +17,7 @@ public class Blue: PercentageTransformation<DXD.Blue>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    b = Value.AsDouble();
+    b = Value?.AsDouble() ?? b;
     b = Math.Clamp(b, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -43,7 +43,7 @@ public class BlueOffset : PercentageTransformation<DXD.BlueOffset>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    b += Value.AsDouble();
+    b += Value?.AsDouble() ?? 0.0;
     b = Math.Clamp(b, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -67,7 +67,7 @@ public class BlueModulation : PercentageTransformation<DXD.BlueModulation>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    b *= Value.AsDouble();
+    b *= Value?.AsDouble() ?? 1.0;
     b = Math.Clamp(b, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }

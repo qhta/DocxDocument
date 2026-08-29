@@ -15,7 +15,7 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartProperties))]
   public DocPartProperties? DocPartProperties
   {
-    get => _DocPartProperties ??= GetProperty<DocPartProperties?>(GetBackstageElement()?.DocPartProperties);
+    get => _DocPartProperties ??= (DocPartProperties?)GetProperty<DocPartProperties?>(GetBackstageElement()?.DocPartProperties);
     set => UpdateField(ref _DocPartProperties, value, nameof(DocPartProperties));
   }
 
@@ -27,7 +27,7 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartBody))]
   public DocPartBody? DocPartBody
   {
-    get => _DocPartBody ??= GetProperty<DocPartBody?>(GetBackstageElement()?.DocPartBody);
+    get => _DocPartBody ??= (DocPartBody?)GetProperty<DocPartBody?>(GetBackstageElement()?.DocPartBody);
     set => UpdateField(ref _DocPartBody, value, nameof(DocPartBody));
   }
 

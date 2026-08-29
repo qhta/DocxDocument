@@ -17,7 +17,7 @@ public class Green: PercentageTransformation<DXD.Green>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    g = Value.AsDouble();
+    g = Value?.AsDouble() ?? g;
     g = Math.Clamp(g, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -43,7 +43,7 @@ public class GreenOffset : PercentageTransformation<DXD.GreenOffset>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    g += Value.AsDouble();
+    g += Value?.AsDouble() ?? 0.0;
     g = Math.Clamp(g, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -67,7 +67,7 @@ public class GreenModulation : PercentageTransformation<DXD.GreenModulation>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    g *= Value.AsDouble();
+    g *= Value?.AsDouble() ?? 1.0;
     g = Math.Clamp(g, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }

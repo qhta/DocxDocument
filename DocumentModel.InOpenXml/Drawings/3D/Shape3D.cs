@@ -14,7 +14,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.Z))]
   public Int64? Z
   {
-    get => _Z ??= GetProperty<Int64?>(GetBackstageElement()?.Z);
+    get => _Z ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value, nameof(Z));
   }
 
@@ -26,7 +26,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => _ExtrusionHeight ??= GetProperty<Int64?>(GetBackstageElement()?.ExtrusionHeight);
+    get => _ExtrusionHeight ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ExtrusionHeight);
     set => UpdateField(ref _ExtrusionHeight, value, nameof(ExtrusionHeight));
   }
 
@@ -38,7 +38,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => _ContourWidth ??= GetProperty<Int64?>(GetBackstageElement()?.ContourWidth);
+    get => _ContourWidth ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ContourWidth);
     set => UpdateField(ref _ContourWidth, value, nameof(ContourWidth));
   }
 
@@ -50,7 +50,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => _PresetMaterial ??= GetProperty<PresetMaterial?>(GetBackstageElement()?.PresetMaterial);
+    get => _PresetMaterial ??= (PresetMaterial?)GetProperty<PresetMaterial?>(GetBackstageElement()?.PresetMaterial);
     set => UpdateField(ref _PresetMaterial, value, nameof(PresetMaterial));
   }
 
@@ -62,7 +62,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.BevelTop))]
   public Bevel? BevelTop
   {
-    get => _BevelTop ??= GetProperty<Bevel?>(GetBackstageElement()?.BevelTop);
+    get => _BevelTop ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelTop);
     set => UpdateField(ref _BevelTop, value, nameof(BevelTop));
   }
 
@@ -74,7 +74,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.BevelBottom))]
   public Bevel? BevelBottom
   {
-    get => _BevelBottom ??= GetProperty<Bevel?>(GetBackstageElement()?.BevelBottom);
+    get => _BevelBottom ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelBottom);
     set => UpdateField(ref _BevelBottom, value, nameof(BevelBottom));
   }
 
@@ -86,7 +86,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
-    get => _ExtrusionColor ??= GetProperty<ExtrusionColor?>(GetBackstageElement()?.ExtrusionColor);
+    get => _ExtrusionColor ??= (ExtrusionColor?)GetProperty<ExtrusionColor?>(GetBackstageElement()?.ExtrusionColor);
     set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
   }
 
@@ -98,7 +98,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ContourColor))]
   public ContourColor? ContourColor
   {
-    get => _ContourColor ??= GetProperty<ContourColor?>(GetBackstageElement()?.ContourColor);
+    get => _ContourColor ??= (ContourColor?)GetProperty<ContourColor?>(GetBackstageElement()?.ContourColor);
     set => UpdateField(ref _ContourColor, value, nameof(ContourColor));
   }
 
@@ -110,7 +110,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

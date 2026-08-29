@@ -15,7 +15,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   [OpenXmlProperty(nameof(DXO10W.GradientStop.StopPosition))]
   public Int32? StopPosition
   {
-    get => _StopPosition ??= GetProperty<Int32?>(GetBackstageElement()?.StopPosition);
+    get => _StopPosition ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.StopPosition);
     set => UpdateField(ref _StopPosition, value, nameof(StopPosition));
   }
 
@@ -34,7 +34,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   [OpenXmlProperty(nameof(DXO10W.GradientStop.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => _SchemeColor ??= GetProperty<SchemeColor?>(GetBackstageElement()?.SchemeColor);
+    get => _SchemeColor ??= (SchemeColor?)GetProperty<SchemeColor?>(GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor));
   }
 

@@ -11,9 +11,9 @@ public abstract partial class PercentageTransformation<T> : ColorTransformation,
   /// <summary>
   /// Gets or sets the percentage parameter for the color transformation.
   /// </summary>
-  public Percentage Value
+  public Percentage? Value
   {
-    get => _Val ??= GetProperty<Percentage>((GetBackstageObject("Value") as T), "Val");
+    get => _Val ??= (Percentage?)GetProperty<Percentage?>((GetBackstageObject("Value") as T), "Val");
     set => UpdateField(ref _Val, value, nameof(Value));
   }
   private Percentage? _Val;

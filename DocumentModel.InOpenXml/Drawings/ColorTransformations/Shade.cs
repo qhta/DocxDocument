@@ -14,7 +14,7 @@ public class Shade : PercentageTransformation<DXD.Shade>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    l = l * Value.AsDouble();
+    l = l * (Value?.AsDouble() ?? 1.0);
     l = l.Clamp01();
     var result = new EffectiveColor { HSLAComponents = (h, s, l, a) };
     return result;

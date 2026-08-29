@@ -15,7 +15,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -27,7 +27,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Locked))]
   public bool? Locked
   {
-    get => _Locked ??= GetProperty<bool?>(GetBackstageElement()?.Locked);
+    get => _Locked ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Locked);
     set => UpdateField(ref _Locked, value, nameof(Locked));
   }
 
@@ -39,7 +39,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UiPriority))]
   public Int32? UiPriority
   {
-    get => _UiPriority ??= GetProperty<Int32?>(GetBackstageElement()?.UiPriority);
+    get => _UiPriority ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.UiPriority);
     set => UpdateField(ref _UiPriority, value, nameof(UiPriority));
   }
 
@@ -51,7 +51,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.SemiHidden))]
   public bool? SemiHidden
   {
-    get => _SemiHidden ??= GetProperty<bool?>(GetBackstageElement()?.SemiHidden);
+    get => _SemiHidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.SemiHidden);
     set => UpdateField(ref _SemiHidden, value, nameof(SemiHidden));
   }
 
@@ -63,7 +63,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UnhideWhenUsed))]
   public bool? UnhideWhenUsed
   {
-    get => _UnhideWhenUsed ??= GetProperty<bool?>(GetBackstageElement()?.UnhideWhenUsed);
+    get => _UnhideWhenUsed ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UnhideWhenUsed);
     set => UpdateField(ref _UnhideWhenUsed, value, nameof(UnhideWhenUsed));
   }
 
@@ -75,7 +75,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.PrimaryStyle))]
   public bool? PrimaryStyle
   {
-    get => _PrimaryStyle ??= GetProperty<bool?>(GetBackstageElement()?.PrimaryStyle);
+    get => _PrimaryStyle ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.PrimaryStyle);
     set => UpdateField(ref _PrimaryStyle, value, nameof(PrimaryStyle));
   }
 

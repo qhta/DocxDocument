@@ -14,7 +14,7 @@ public partial class Text: ModelElement<DXO16DCD.Text>
   [OpenXmlProperty(nameof(DXO16DCD.Text.TextData))]
   public TextData? TextData
   {
-    get => _TextData ??= GetProperty<TextData?>(GetBackstageElement()?.TextData);
+    get => _TextData ??= (TextData?)GetProperty<TextData?>(GetBackstageElement()?.TextData);
     set => UpdateField(ref _TextData, value, nameof(TextData));
   }
 
@@ -26,7 +26,7 @@ public partial class Text: ModelElement<DXO16DCD.Text>
   [OpenXmlProperty(nameof(DXO16DCD.Text.RichTextBody))]
   public RichTextBody? RichTextBody
   {
-    get => _RichTextBody ??= GetProperty<RichTextBody?>(GetBackstageElement()?.RichTextBody);
+    get => _RichTextBody ??= (RichTextBody?)GetProperty<RichTextBody?>(GetBackstageElement()?.RichTextBody);
     set => UpdateField(ref _RichTextBody, value, nameof(RichTextBody));
   }
 

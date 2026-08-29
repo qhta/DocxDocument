@@ -25,7 +25,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   [OpenXmlProperty(nameof(DXD.ThemeElements.ColorScheme))]
   public ColorScheme? ColorScheme
   {
-    get => _ColorScheme ??= GetProperty<ColorScheme?>(GetBackstageElement()?.ColorScheme);
+    get => _ColorScheme ??= (ColorScheme?)GetProperty<ColorScheme?>(GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value, nameof(ColorScheme));
   }
 
@@ -37,7 +37,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   [OpenXmlProperty(nameof(DXD.ThemeElements.FontScheme))]
   public FontScheme? FontScheme
   {
-    get => _FontScheme ??= GetProperty<FontScheme?>(GetBackstageElement()?.FontScheme);
+    get => _FontScheme ??= (FontScheme?)GetProperty<FontScheme?>(GetBackstageElement()?.FontScheme);
     set => UpdateField(ref _FontScheme, value, nameof(FontScheme));
   }
 
@@ -49,7 +49,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   [OpenXmlProperty(nameof(DXD.ThemeElements.FormatScheme))]
   public FormatScheme? FormatScheme
   {
-    get => _FormatScheme ??= GetProperty<FormatScheme?>(GetBackstageElement()?.FormatScheme);
+    get => _FormatScheme ??= (FormatScheme?)GetProperty<FormatScheme?>(GetBackstageElement()?.FormatScheme);
     set => UpdateField(ref _FormatScheme, value, nameof(FormatScheme));
   }
 
@@ -61,7 +61,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   [OpenXmlProperty(nameof(DXD.ThemeElements.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

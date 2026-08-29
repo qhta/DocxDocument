@@ -14,7 +14,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.BlurRadius))]
   public Int64? BlurRadius
   {
-    get => _BlurRadius ??= GetProperty<Int64?>(GetBackstageElement()?.BlurRadius);
+    get => _BlurRadius ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.BlurRadius);
     set => UpdateField(ref _BlurRadius, value, nameof(BlurRadius));
   }
 
@@ -26,7 +26,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.StartOpacity))]
   public Int32? StartOpacity
   {
-    get => _StartOpacity ??= GetProperty<Int32?>(GetBackstageElement()?.StartOpacity);
+    get => _StartOpacity ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.StartOpacity);
     set => UpdateField(ref _StartOpacity, value, nameof(StartOpacity));
   }
 
@@ -38,7 +38,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.StartPosition))]
   public Int32? StartPosition
   {
-    get => _StartPosition ??= GetProperty<Int32?>(GetBackstageElement()?.StartPosition);
+    get => _StartPosition ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.StartPosition);
     set => UpdateField(ref _StartPosition, value, nameof(StartPosition));
   }
 
@@ -50,7 +50,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.EndAlpha))]
   public Int32? EndAlpha
   {
-    get => _EndAlpha ??= GetProperty<Int32?>(GetBackstageElement()?.EndAlpha);
+    get => _EndAlpha ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.EndAlpha);
     set => UpdateField(ref _EndAlpha, value, nameof(EndAlpha));
   }
 
@@ -62,7 +62,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.EndPosition))]
   public Int32? EndPosition
   {
-    get => _EndPosition ??= GetProperty<Int32?>(GetBackstageElement()?.EndPosition);
+    get => _EndPosition ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.EndPosition);
     set => UpdateField(ref _EndPosition, value, nameof(EndPosition));
   }
 
@@ -74,7 +74,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.Distance))]
   public Int64? Distance
   {
-    get => _Distance ??= GetProperty<Int64?>(GetBackstageElement()?.Distance);
+    get => _Distance ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value, nameof(Distance));
   }
 
@@ -86,7 +86,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.Direction))]
   public Int32? Direction
   {
-    get => _Direction ??= GetProperty<Int32?>(GetBackstageElement()?.Direction);
+    get => _Direction ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Direction);
     set => UpdateField(ref _Direction, value, nameof(Direction));
   }
 
@@ -98,7 +98,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.FadeDirection))]
   public Int32? FadeDirection
   {
-    get => _FadeDirection ??= GetProperty<Int32?>(GetBackstageElement()?.FadeDirection);
+    get => _FadeDirection ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.FadeDirection);
     set => UpdateField(ref _FadeDirection, value, nameof(FadeDirection));
   }
 
@@ -110,7 +110,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.HorizontalRatio))]
   public Int32? HorizontalRatio
   {
-    get => _HorizontalRatio ??= GetProperty<Int32?>(GetBackstageElement()?.HorizontalRatio);
+    get => _HorizontalRatio ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.HorizontalRatio);
     set => UpdateField(ref _HorizontalRatio, value, nameof(HorizontalRatio));
   }
 
@@ -122,7 +122,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.VerticalRatio))]
   public Int32? VerticalRatio
   {
-    get => _VerticalRatio ??= GetProperty<Int32?>(GetBackstageElement()?.VerticalRatio);
+    get => _VerticalRatio ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.VerticalRatio);
     set => UpdateField(ref _VerticalRatio, value, nameof(VerticalRatio));
   }
 
@@ -134,7 +134,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.HorizontalSkew))]
   public Int32? HorizontalSkew
   {
-    get => _HorizontalSkew ??= GetProperty<Int32?>(GetBackstageElement()?.HorizontalSkew);
+    get => _HorizontalSkew ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.HorizontalSkew);
     set => UpdateField(ref _HorizontalSkew, value, nameof(HorizontalSkew));
   }
 
@@ -146,7 +146,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.VerticalSkew))]
   public Int32? VerticalSkew
   {
-    get => _VerticalSkew ??= GetProperty<Int32?>(GetBackstageElement()?.VerticalSkew);
+    get => _VerticalSkew ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.VerticalSkew);
     set => UpdateField(ref _VerticalSkew, value, nameof(VerticalSkew));
   }
 
@@ -158,7 +158,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.Alignment))]
   public RectangleAlignment? Alignment
   {
-    get => _Alignment ??= GetProperty<RectangleAlignment?>(GetBackstageElement()?.Alignment);
+    get => _Alignment ??= (RectangleAlignment?)GetProperty<RectangleAlignment?>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 
@@ -170,7 +170,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => _RotateWithShape ??= GetProperty<bool?>(GetBackstageElement()?.RotateWithShape);
+    get => _RotateWithShape ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RotateWithShape);
     set => UpdateField(ref _RotateWithShape, value, nameof(RotateWithShape));
   }
 

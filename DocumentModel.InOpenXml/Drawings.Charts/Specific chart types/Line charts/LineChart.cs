@@ -14,7 +14,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.Grouping))]
   public Grouping? Grouping
   {
-    get => _Grouping ??= GetProperty<Grouping?>(GetBackstageElement()?.Grouping);
+    get => _Grouping ??= (Grouping?)GetProperty<Grouping?>(GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value, nameof(Grouping));
   }
 
@@ -26,7 +26,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

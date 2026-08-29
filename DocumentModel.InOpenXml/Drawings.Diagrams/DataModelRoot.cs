@@ -14,7 +14,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.PointList))]
   public PointList? PointList
   {
-    get => _PointList ??= GetProperty<PointList?>(GetBackstageElement()?.PointList);
+    get => _PointList ??= (PointList?)GetProperty<PointList?>(GetBackstageElement()?.PointList);
     set => UpdateField(ref _PointList, value, nameof(PointList));
   }
 
@@ -26,7 +26,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.ConnectionList))]
   public ConnectionList? ConnectionList
   {
-    get => _ConnectionList ??= GetProperty<ConnectionList?>(GetBackstageElement()?.ConnectionList);
+    get => _ConnectionList ??= (ConnectionList?)GetProperty<ConnectionList?>(GetBackstageElement()?.ConnectionList);
     set => UpdateField(ref _ConnectionList, value, nameof(ConnectionList));
   }
 
@@ -38,7 +38,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Background))]
   public Background? Background
   {
-    get => _Background ??= GetProperty<Background?>(GetBackstageElement()?.Background);
+    get => _Background ??= (Background?)GetProperty<Background?>(GetBackstageElement()?.Background);
     set => UpdateField(ref _Background, value, nameof(Background));
   }
 
@@ -50,7 +50,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Whole))]
   public Whole? Whole
   {
-    get => _Whole ??= GetProperty<Whole?>(GetBackstageElement()?.Whole);
+    get => _Whole ??= (Whole?)GetProperty<Whole?>(GetBackstageElement()?.Whole);
     set => UpdateField(ref _Whole, value, nameof(Whole));
   }
 
@@ -63,7 +63,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public DataModelExtensionList? DataModelExtensionList
   {
     get => _DataModelExtensionList ??=
-      GetProperty<DataModelExtensionList?>(GetBackstageElement()?.DataModelExtensionList);
+      (DataModelExtensionList?)GetProperty<DataModelExtensionList?>(GetBackstageElement()?.DataModelExtensionList);
     set => UpdateField(ref _DataModelExtensionList, value, nameof(DataModelExtensionList));
   }
 

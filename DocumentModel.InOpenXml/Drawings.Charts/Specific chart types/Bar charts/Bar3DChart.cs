@@ -14,7 +14,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarDirection))]
   public BarDirection? BarDirection
   {
-    get => _BarDirection ??= GetProperty<BarDirection?>(GetBackstageElement()?.BarDirection);
+    get => _BarDirection ??= (BarDirection?)GetProperty<BarDirection?>(GetBackstageElement()?.BarDirection);
     set => UpdateField(ref _BarDirection, value, nameof(BarDirection));
   }
 
@@ -26,7 +26,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
-    get => _BarGrouping ??= GetProperty<BarGrouping?>(GetBackstageElement()?.BarGrouping);
+    get => _BarGrouping ??= (BarGrouping?)GetProperty<BarGrouping?>(GetBackstageElement()?.BarGrouping);
     set => UpdateField(ref _BarGrouping, value, nameof(BarGrouping));
   }
 
@@ -38,7 +38,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

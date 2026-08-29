@@ -14,7 +14,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private string? _Id;
@@ -25,7 +25,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Version))]
   public string? Version
   {
-    get => _Version ??= GetProperty<string?>(GetBackstageElement()?.Version);
+    get => _Version ??= (string?)GetProperty<string?>(GetBackstageElement()?.Version);
     set => UpdateField(ref _Version, value, nameof(Version));
   }
   private string? _Version;
@@ -36,7 +36,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Store))]
   public string? Store
   {
-    get => _Store ??= GetProperty<string?>(GetBackstageElement()?.Store);
+    get => _Store ??= (string?)GetProperty<string?>(GetBackstageElement()?.Store);
     set => UpdateField(ref _Store, value, nameof(Store));
   }
   private string? _Store;
@@ -47,7 +47,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.StoreType))]
   public string? StoreType
   {
-    get => _StoreType ??= GetProperty<string?>(GetBackstageElement()?.StoreType);
+    get => _StoreType ??= (string?)GetProperty<string?>(GetBackstageElement()?.StoreType);
     set => UpdateField(ref _StoreType, value, nameof(StoreType));
   }
   private string? _StoreType;
@@ -59,7 +59,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList ??=
-      GetProperty<OfficeArtExtensionList?>(GetBackstageElement()?.OfficeArtExtensionList);
+      (OfficeArtExtensionList?)GetProperty<OfficeArtExtensionList?>(GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

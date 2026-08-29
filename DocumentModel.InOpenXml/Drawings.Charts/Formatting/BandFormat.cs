@@ -15,7 +15,7 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
   [OpenXmlProperty(nameof(DXDC.BandFormat.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetProperty<UInt32?>(GetBackstageElement()?.Index);
+    get => _Index ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 
@@ -27,7 +27,7 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
   [OpenXmlProperty(nameof(DXDC.BandFormat.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= (ChartShapeProperties?)GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 

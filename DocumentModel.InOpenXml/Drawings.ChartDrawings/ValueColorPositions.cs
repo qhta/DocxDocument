@@ -11,28 +11,28 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   /// Specifies the count.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.Count))]
-  public Int32? Count { get => _Count ??= GetProperty<Int32?>(GetBackstageElement()?.Count); set => UpdateField(ref _Count, value, nameof(Count)); }
+  public Int32? Count { get => _Count ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Count); set => UpdateField(ref _Count, value, nameof(Count)); }
 
   private Int32? _Count;
   /// <summary>
   /// Specifies the min value color end position.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MinValueColorEndPosition))]
-  public MinValueColorEndPosition? MinValueColorEndPosition { get => _MinValueColorEndPosition ??= GetProperty<MinValueColorEndPosition?>(GetBackstageElement()?.MinValueColorEndPosition); set => UpdateField(ref _MinValueColorEndPosition, value, nameof(MinValueColorEndPosition)); }
+  public MinValueColorEndPosition? MinValueColorEndPosition { get => _MinValueColorEndPosition ??= (MinValueColorEndPosition?)GetProperty<MinValueColorEndPosition?>(GetBackstageElement()?.MinValueColorEndPosition); set => UpdateField(ref _MinValueColorEndPosition, value, nameof(MinValueColorEndPosition)); }
 
   private MinValueColorEndPosition? _MinValueColorEndPosition;
   /// <summary>
   /// Specifies the value color middle position.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.ValueColorMiddlePosition))]
-  public ValueColorMiddlePosition? ValueColorMiddlePosition { get => _ValueColorMiddlePosition ??= GetProperty<ValueColorMiddlePosition?>(GetBackstageElement()?.ValueColorMiddlePosition); set => UpdateField(ref _ValueColorMiddlePosition, value, nameof(ValueColorMiddlePosition)); }
+  public ValueColorMiddlePosition? ValueColorMiddlePosition { get => _ValueColorMiddlePosition ??= (ValueColorMiddlePosition?)GetProperty<ValueColorMiddlePosition?>(GetBackstageElement()?.ValueColorMiddlePosition); set => UpdateField(ref _ValueColorMiddlePosition, value, nameof(ValueColorMiddlePosition)); }
 
   private ValueColorMiddlePosition? _ValueColorMiddlePosition;
   /// <summary>
   /// Specifies the max value color end position.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MaxValueColorEndPosition))]
-  public MaxValueColorEndPosition? MaxValueColorEndPosition { get => _MaxValueColorEndPosition ??= GetProperty<MaxValueColorEndPosition?>(GetBackstageElement()?.MaxValueColorEndPosition); set => UpdateField(ref _MaxValueColorEndPosition, value, nameof(MaxValueColorEndPosition)); }
+  public MaxValueColorEndPosition? MaxValueColorEndPosition { get => _MaxValueColorEndPosition ??= (MaxValueColorEndPosition?)GetProperty<MaxValueColorEndPosition?>(GetBackstageElement()?.MaxValueColorEndPosition); set => UpdateField(ref _MaxValueColorEndPosition, value, nameof(MaxValueColorEndPosition)); }
 
   private MaxValueColorEndPosition? _MaxValueColorEndPosition;
 }

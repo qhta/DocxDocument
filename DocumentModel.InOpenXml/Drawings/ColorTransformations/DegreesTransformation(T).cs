@@ -11,9 +11,9 @@ public abstract partial class DegreesTransformation<T> : ColorTransformation, ID
   /// <summary>
   /// Gets or sets the degrees parameter for the color transformation.
   /// </summary>
-  public Degrees Value
+  public Degrees? Value
   {
-    get => _Val ??= GetProperty<Degrees>((GetBackstageObject("Value") as T), "Val");
+    get => _Val ??= (Degrees?)GetProperty<Degrees?>((GetBackstageObject("Value") as T), "Val");
     set => UpdateField(ref _Val, value, nameof(Value));
   }
   private Degrees? _Val;

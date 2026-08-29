@@ -15,7 +15,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
-    get => _ConnectionShapeLocks ??= GetProperty<ConnectionShapeLocks?>(GetBackstageElement()?.ConnectionShapeLocks);
+    get => _ConnectionShapeLocks ??= (ConnectionShapeLocks?)GetProperty<ConnectionShapeLocks?>(GetBackstageElement()?.ConnectionShapeLocks);
     set => UpdateField(ref _ConnectionShapeLocks, value, nameof(ConnectionShapeLocks));
   }
 
@@ -27,7 +27,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
-    get => _StartConnection ??= GetProperty<ConnectionType?>(GetBackstageElement()?.StartConnection);
+    get => _StartConnection ??= (ConnectionType?)GetProperty<ConnectionType?>(GetBackstageElement()?.StartConnection);
     set => UpdateField(ref _StartConnection, value, nameof(StartConnection));
   }
 
@@ -39,7 +39,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.EndConnection))]
   public ConnectionType? EndConnection
   {
-    get => _EndConnection ??= GetProperty<ConnectionType?>(GetBackstageElement()?.EndConnection);
+    get => _EndConnection ??= (ConnectionType?)GetProperty<ConnectionType?>(GetBackstageElement()?.EndConnection);
     set => UpdateField(ref _EndConnection, value, nameof(EndConnection));
   }
 

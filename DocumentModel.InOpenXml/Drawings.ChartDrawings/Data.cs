@@ -27,7 +27,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlProperty(nameof(DXO16DCD.Data.Id))]
   public UInt32? Id
   {
-    get => _Id ??= GetProperty<UInt32?>(GetBackstageElement()?.Id);
+    get => _Id ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 

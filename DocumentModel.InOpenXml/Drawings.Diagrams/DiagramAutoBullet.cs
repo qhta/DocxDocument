@@ -15,7 +15,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoBulletPrefix))]
   public string? AutoBulletPrefix
   {
-    get => _AutoBulletPrefix ??= GetProperty<string?>(GetBackstageElement()?.AutoBulletPrefix);
+    get => _AutoBulletPrefix ??= (string?)GetProperty<string?>(GetBackstageElement()?.AutoBulletPrefix);
     set => UpdateField(ref _AutoBulletPrefix, value, nameof(AutoBulletPrefix));
   }
 
@@ -27,7 +27,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.LeadZeros))]
   public bool? LeadZeros
   {
-    get => _LeadZeros ??= GetProperty<bool?>(GetBackstageElement()?.LeadZeros);
+    get => _LeadZeros ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.LeadZeros);
     set => UpdateField(ref _LeadZeros, value, nameof(LeadZeros));
   }
 
@@ -39,7 +39,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.NoBullet))]
   public bool? NoBullet
   {
-    get => _NoBullet ??= GetProperty<bool?>(GetBackstageElement()?.NoBullet);
+    get => _NoBullet ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NoBullet);
     set => UpdateField(ref _NoBullet, value, nameof(NoBullet));
   }
 
@@ -51,7 +51,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoNumberedBullet))]
   public AutoNumberedBullet? AutoNumberedBullet
   {
-    get => _AutoNumberedBullet ??= GetProperty<AutoNumberedBullet?>(GetBackstageElement()?.AutoNumberedBullet);
+    get => _AutoNumberedBullet ??= (AutoNumberedBullet?)GetProperty<AutoNumberedBullet?>(GetBackstageElement()?.AutoNumberedBullet);
     set => UpdateField(ref _AutoNumberedBullet, value, nameof(AutoNumberedBullet));
   }
 
@@ -63,7 +63,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.CharacterBullet))]
   public CharacterBullet? CharacterBullet
   {
-    get => _CharacterBullet ??= GetProperty<CharacterBullet?>(GetBackstageElement()?.CharacterBullet);
+    get => _CharacterBullet ??= (CharacterBullet?)GetProperty<CharacterBullet?>(GetBackstageElement()?.CharacterBullet);
     set => UpdateField(ref _CharacterBullet, value, nameof(CharacterBullet));
   }
 
@@ -75,7 +75,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.PictureBullet))]
   public PictureBullet? PictureBullet
   {
-    get => _PictureBullet ??= GetProperty<PictureBullet?>(GetBackstageElement()?.PictureBullet);
+    get => _PictureBullet ??= (PictureBullet?)GetProperty<PictureBullet?>(GetBackstageElement()?.PictureBullet);
     set => UpdateField(ref _PictureBullet, value, nameof(PictureBullet));
   }
 

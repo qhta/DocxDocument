@@ -18,7 +18,7 @@ public class Saturation : PercentageTransformation<DXD.Saturation>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    s = Value.AsDouble();
+    s = Value?.AsDouble() ?? s;
     s = Math.Clamp(s, 0.0, 1.0);
     return new EffectiveColor(new Degrees(h * 360), s, l, a);
   }
@@ -44,7 +44,7 @@ public class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    s += Value.AsDouble();
+    s += Value?.AsDouble() ?? 0.0;
     s = Math.Clamp(s, 0.0, 1.0);
     return new EffectiveColor(new Degrees(h * 360), s, l, a);
   }
@@ -68,7 +68,7 @@ public class SaturationModulation : PercentageTransformation<DXD.SaturationModul
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    s *= Value.AsDouble();
+    s *= Value?.AsDouble() ?? 1.0;
     s = Math.Clamp(s, 0.0, 1.0);
     return new EffectiveColor(new Degrees(h * 360), s, l, a);
   }

@@ -19,9 +19,9 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.RedPortion))]
-  public Percentage Red
+  public Percentage? Red
   {
-    get => _RedPercentage ??= GetProperty<Percentage>(GetBackstageElement()?.RedPortion);
+    get => _RedPercentage ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.RedPortion);
     set => UpdateField(ref _RedPercentage, value, nameof(Red));
   }
   private Percentage? _RedPercentage;
@@ -34,9 +34,9 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.GreenPortion))]
-  public Percentage Green
+  public Percentage? Green
   {
-    get => _GreenPercentage ??= GetProperty<Percentage>(GetBackstageElement()?.GreenPortion);
+    get => _GreenPercentage ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.GreenPortion);
     set => UpdateField(ref _GreenPercentage, value, nameof(Green));
   }
   private Percentage? _GreenPercentage;
@@ -49,9 +49,9 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.BluePortion))]
-  public Percentage Blue
+  public Percentage? Blue
   {
-    get => _BluePercentage ??= GetProperty<Percentage>(GetBackstageElement()?.BluePortion);
+    get => _BluePercentage ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.BluePortion);
     set => UpdateField(ref _BluePercentage, value, nameof(Blue));
   }
   private Percentage? _BluePercentage;

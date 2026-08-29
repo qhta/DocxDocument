@@ -15,7 +15,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.MacroName))]
   public string? MacroName
   {
-    get => _MacroName ??= GetProperty<string?>(GetBackstageElement()?.MacroName);
+    get => _MacroName ??= (string?)GetProperty<string?>(GetBackstageElement()?.MacroName);
     set => UpdateField(ref _MacroName, value, nameof(MacroName));
   }
 
@@ -27,7 +27,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -39,7 +39,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.MenuHelp))]
   public string? MenuHelp
   {
-    get => _MenuHelp ??= GetProperty<string?>(GetBackstageElement()?.MenuHelp);
+    get => _MenuHelp ??= (string?)GetProperty<string?>(GetBackstageElement()?.MenuHelp);
     set => UpdateField(ref _MenuHelp, value, nameof(MenuHelp));
   }
 
@@ -51,7 +51,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.BEncrypt))]
   public HexChar? BEncrypt
   {
-    get => _BEncrypt ??= GetProperty<HexChar?>(GetBackstageElement()?.BEncrypt);
+    get => _BEncrypt ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.BEncrypt);
     set => UpdateField(ref _BEncrypt, value, nameof(BEncrypt));
   }
 
@@ -63,7 +63,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.Cmg))]
   public HexChar? Cmg
   {
-    get => _Cmg ??= GetProperty<HexChar?>(GetBackstageElement()?.Cmg);
+    get => _Cmg ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.Cmg);
     set => UpdateField(ref _Cmg, value, nameof(Cmg));
   }
 

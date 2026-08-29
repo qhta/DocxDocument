@@ -14,7 +14,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetProperty<UInt32?>(GetBackstageElement()?.Index);
+    get => _Index ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 
@@ -26,7 +26,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Order))]
   public UInt32? Order
   {
-    get => _Order ??= GetProperty<UInt32?>(GetBackstageElement()?.Order);
+    get => _Order ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value, nameof(Order));
   }
 
@@ -38,7 +38,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => _SeriesText ??= GetProperty<SeriesText?>(GetBackstageElement()?.SeriesText);
+    get => _SeriesText ??= (SeriesText?)GetProperty<SeriesText?>(GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
   }
 
@@ -50,7 +50,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= (ChartShapeProperties?)GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -62,7 +62,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => _InvertIfNegative ??= GetProperty<bool?>(GetBackstageElement()?.InvertIfNegative);
+    get => _InvertIfNegative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value, nameof(InvertIfNegative));
   }
 
@@ -74,7 +74,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= (PictureOptions?)GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 

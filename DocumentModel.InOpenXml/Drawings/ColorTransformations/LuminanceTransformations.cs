@@ -17,7 +17,7 @@ public class Luminance: PercentageTransformation<DXD.Luminance>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    l = Value.AsDouble();
+    l = Value?.AsDouble() ?? l;
     l = Math.Clamp(l, 0.0, 1.0);
     return new EffectiveColor( new Degrees(h * 360), s, l, a );
   }
@@ -43,7 +43,7 @@ public class LuminanceOffset : PercentageTransformation<DXD.LuminanceOffset>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    l += Value.AsDouble();
+    l += Value?.AsDouble() ?? 0.0;
     l = Math.Clamp(l, 0.0, 1.0);
     return new EffectiveColor( new Degrees(h * 360), s, l, a );
   }
@@ -67,7 +67,7 @@ public class LuminanceModulation : PercentageTransformation<DXD.LuminanceModulat
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    l *= Value.AsDouble();
+    l *= Value?.AsDouble() ?? 1.0;
     l = Math.Clamp(l, 0.0, 1.0);
     return new EffectiveColor( new Degrees(h * 360), s, l, a );
   }

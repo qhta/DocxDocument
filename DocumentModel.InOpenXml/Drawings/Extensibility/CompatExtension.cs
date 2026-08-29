@@ -15,7 +15,7 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   [OpenXmlProperty(nameof(DXO10D.CompatExtension.ShapeId))]
   public string? ShapeId
   {
-    get => _ShapeId ??= GetProperty<string?>(GetBackstageElement()?.ShapeId);
+    get => _ShapeId ??= (string?)GetProperty<string?>(GetBackstageElement()?.ShapeId);
     set => UpdateField(ref _ShapeId, value, nameof(ShapeId));
   }
 

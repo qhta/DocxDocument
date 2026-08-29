@@ -14,7 +14,7 @@ public partial class EffectReference: ModelElement<DXD.EffectReference>
   [OpenXmlProperty(nameof(DXD.EffectReference.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => _Color ??= GetProperty<ColorType?>(GetBackstageElement()?.RgbColorModelPercentage);
+    get => _Color ??= (ColorType?)GetProperty<ColorType?>(GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
   private ColorType? _Color;

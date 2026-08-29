@@ -17,10 +17,10 @@ public class Hue : DegreesTransformation<DXD.Hue>
   /// <returns>The transformed color.</returns>
   public override IColor Transform(IColor color)
   {
-    var (h, s, l, a) = color.HSLAComponents;
-    h = Value.AsDouble();
+    var HSLA = color.HSLAComponents;
+    var h = Value?.AsDouble() ?? HSLA.H / 360.0;
     h = Math.Clamp(h, 0.0, 1.0);
-    return new EffectiveColor(new Degrees(h * 360), s, l, a);
+    return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
   }
 }
 
@@ -42,10 +42,10 @@ public class HueOffset : DegreesTransformation<DXD.HueOffset>
   /// <returns>The transformed color.</returns>
   public override IColor Transform(IColor color)
   {
-    var (h, s, l, a) = color.HSLAComponents;
-    h += Value.AsDouble();
+    var HSLA = color.HSLAComponents;
+    var h = HSLA.H / 360.0 + (Value?.AsDouble() ?? 0.0);
     h = Math.Clamp(h, 0.0, 1.0);
-    return new EffectiveColor(new Degrees(h * 360), s, l, a);
+    return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
   }
 }
 /// <summary>
@@ -65,9 +65,9 @@ public class HueModulation : PercentageTransformation<DXD.HueModulation>
   /// <returns>The transformed color.</returns>
   public override IColor Transform(IColor color)
   {
-    var (h, s, l, a) = color.HSLAComponents;
-    h *= Value.AsDouble();
+    var HSLA = color.HSLAComponents;
+    var h = HSLA.H * (Value?.AsDouble() ?? 1.0);
     h = Math.Clamp(h, 0.0, 1.0);
-    return new EffectiveColor(new Degrees(h * 360), s, l, a);
+    return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
   }
 }

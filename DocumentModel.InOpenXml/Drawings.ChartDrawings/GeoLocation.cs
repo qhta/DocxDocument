@@ -37,7 +37,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Latitude))]
   public Double? Latitude
   {
-    get => _Latitude ??= GetProperty<Double?>(GetBackstageElement()?.Latitude);
+    get => _Latitude ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Latitude);
     set => UpdateField(ref _Latitude, value, nameof(Latitude));
   }
 
@@ -49,7 +49,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Longitude))]
   public Double? Longitude
   {
-    get => _Longitude ??= GetProperty<Double?>(GetBackstageElement()?.Longitude);
+    get => _Longitude ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Longitude);
     set => UpdateField(ref _Longitude, value, nameof(Longitude));
   }
 
@@ -61,7 +61,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityName))]
   public string? EntityName
   {
-    get => _EntityName ??= GetProperty<string?>(GetBackstageElement()?.EntityName);
+    get => _EntityName ??= (string?)GetProperty<string?>(GetBackstageElement()?.EntityName);
     set => UpdateField(ref _EntityName, value, nameof(EntityName));
   }
 
@@ -73,7 +73,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => _EntityType ??= GetProperty<EntityTypeEnum?>(GetBackstageElement()?.EntityType);
+    get => _EntityType ??= (EntityTypeEnum?)GetProperty<EntityTypeEnum?>(GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value, nameof(EntityType));
   }
 
@@ -85,7 +85,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Address))]
   public Address? Address
   {
-    get => _Address ??= GetProperty<Address?>(GetBackstageElement()?.Address);
+    get => _Address ??= (Address?)GetProperty<Address?>(GetBackstageElement()?.Address);
     set => UpdateField(ref _Address, value, nameof(Address));
   }
 

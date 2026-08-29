@@ -14,7 +14,7 @@ public partial class NormalAutoFit: ModelElement<DXD.NormalAutoFit>
   [OpenXmlProperty(nameof(DXD.NormalAutoFit.FontScale))]
   public Int32? FontScale
   {
-    get => _FontScale ??= GetProperty<Int32?>(GetBackstageElement()?.FontScale);
+    get => _FontScale ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.FontScale);
     set => UpdateField(ref _FontScale, value, nameof(FontScale));
   }
 
@@ -26,7 +26,7 @@ public partial class NormalAutoFit: ModelElement<DXD.NormalAutoFit>
   [OpenXmlProperty(nameof(DXD.NormalAutoFit.LineSpaceReduction))]
   public Int32? LineSpaceReduction
   {
-    get => _LineSpaceReduction ??= GetProperty<Int32?>(GetBackstageElement()?.LineSpaceReduction);
+    get => _LineSpaceReduction ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.LineSpaceReduction);
     set => UpdateField(ref _LineSpaceReduction, value, nameof(LineSpaceReduction));
   }
 

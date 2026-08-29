@@ -25,7 +25,7 @@ public partial class ArtisticPaintStrokes: ModelElement<DXO10D.ArtisticPaintStro
   [OpenXmlProperty(nameof(DXO10D.ArtisticPaintStrokes.Intensity))]
   public Int32? Intensity
   {
-    get => _Intensity ??= GetProperty<Int32?>(GetBackstageElement()?.Intensity);
+    get => _Intensity ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Intensity);
     set => UpdateField(ref _Intensity, value, nameof(Intensity));
   }
 

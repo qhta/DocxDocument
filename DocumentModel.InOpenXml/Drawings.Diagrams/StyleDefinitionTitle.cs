@@ -14,7 +14,7 @@ public partial class StyleDefinitionTitle: ModelElement<DXDD.StyleDefinitionTitl
   [OpenXmlProperty(nameof(DXDD.StyleDefinitionTitle.Language))]
   public string? Language
   {
-    get => _Language ??= GetProperty<string?>(GetBackstageElement()?.Language);
+    get => _Language ??= (string?)GetProperty<string?>(GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value, nameof(Language));
   }
 
@@ -26,7 +26,7 @@ public partial class StyleDefinitionTitle: ModelElement<DXDD.StyleDefinitionTitl
   [OpenXmlProperty(nameof(DXDD.StyleDefinitionTitle.Val))]
   public string? Val
   {
-    get => _Val ??= GetProperty<string?>(GetBackstageElement()?.Val);
+    get => _Val ??= (string?)GetProperty<string?>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

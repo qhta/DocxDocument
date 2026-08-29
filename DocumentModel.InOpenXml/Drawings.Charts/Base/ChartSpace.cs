@@ -14,7 +14,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.Date1904))]
   public bool? Date1904
   {
-    get => _Date1904 ??= GetProperty<bool?>(GetBackstageElement()?.Date1904);
+    get => _Date1904 ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Date1904);
     set => UpdateField(ref _Date1904, value, nameof(Date1904));
   }
 
@@ -26,7 +26,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.EditingLanguage))]
   public string? EditingLanguage
   {
-    get => _EditingLanguage ??= GetProperty<string?>(GetBackstageElement()?.EditingLanguage);
+    get => _EditingLanguage ??= (string?)GetProperty<string?>(GetBackstageElement()?.EditingLanguage);
     set => UpdateField(ref _EditingLanguage, value, nameof(EditingLanguage));
   }
 
@@ -38,7 +38,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.RoundedCorners))]
   public bool? RoundedCorners
   {
-    get => _RoundedCorners ??= GetProperty<bool?>(GetBackstageElement()?.RoundedCorners);
+    get => _RoundedCorners ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RoundedCorners);
     set => UpdateField(ref _RoundedCorners, value, nameof(RoundedCorners));
   }
 

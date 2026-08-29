@@ -14,7 +14,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -26,7 +26,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.FillColorList))]
   public FillColor? FillColorList
   {
-    get => _FillColorList ??= GetProperty<FillColor?>(GetBackstageElement()?.FillColorList);
+    get => _FillColorList ??= (FillColor?)GetProperty<FillColor?>(GetBackstageElement()?.FillColorList);
     set => UpdateField(ref _FillColorList, value, nameof(FillColorList));
   }
 
@@ -38,7 +38,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
   public LineColorList? LineColorList
   {
-    get => _LineColorList ??= GetProperty<LineColorList?>(GetBackstageElement()?.LineColorList);
+    get => _LineColorList ??= (LineColorList?)GetProperty<LineColorList?>(GetBackstageElement()?.LineColorList);
     set => UpdateField(ref _LineColorList, value, nameof(LineColorList));
   }
 
@@ -50,7 +50,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.EffectColorList))]
   public EffectColorList? EffectColorList
   {
-    get => _EffectColorList ??= GetProperty<EffectColorList?>(GetBackstageElement()?.EffectColorList);
+    get => _EffectColorList ??= (EffectColorList?)GetProperty<EffectColorList?>(GetBackstageElement()?.EffectColorList);
     set => UpdateField(ref _EffectColorList, value, nameof(EffectColorList));
   }
 
@@ -62,7 +62,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]
   public TextLineColorList? TextLineColorList
   {
-    get => _TextLineColorList ??= GetProperty<TextLineColorList?>(GetBackstageElement()?.TextLineColorList);
+    get => _TextLineColorList ??= (TextLineColorList?)GetProperty<TextLineColorList?>(GetBackstageElement()?.TextLineColorList);
     set => UpdateField(ref _TextLineColorList, value, nameof(TextLineColorList));
   }
 
@@ -74,7 +74,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextFillColorList))]
   public TextFillColorList? TextFillColorList
   {
-    get => _TextFillColorList ??= GetProperty<TextFillColorList?>(GetBackstageElement()?.TextFillColorList);
+    get => _TextFillColorList ??= (TextFillColorList?)GetProperty<TextFillColorList?>(GetBackstageElement()?.TextFillColorList);
     set => UpdateField(ref _TextFillColorList, value, nameof(TextFillColorList));
   }
 
@@ -86,7 +86,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextEffectColorList))]
   public TextEffectColorList? TextEffectColorList
   {
-    get => _TextEffectColorList ??= GetProperty<TextEffectColorList?>(GetBackstageElement()?.TextEffectColorList);
+    get => _TextEffectColorList ??= (TextEffectColorList?)GetProperty<TextEffectColorList?>(GetBackstageElement()?.TextEffectColorList);
     set => UpdateField(ref _TextEffectColorList, value, nameof(TextEffectColorList));
   }
 
@@ -98,7 +98,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

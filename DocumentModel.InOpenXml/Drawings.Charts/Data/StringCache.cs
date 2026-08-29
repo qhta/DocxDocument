@@ -15,7 +15,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlProperty(nameof(DXDC.StringCache.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
+    get => _PointCount ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value, nameof(PointCount));
   }
 

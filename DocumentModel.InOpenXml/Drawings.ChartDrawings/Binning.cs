@@ -25,7 +25,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.IntervalClosed))]
   public IntervalClosedSide? IntervalClosed
   {
-    get => _IntervalClosed ??= GetProperty<IntervalClosedSide?>(GetBackstageElement()?.IntervalClosed);
+    get => _IntervalClosed ??= (IntervalClosedSide?)GetProperty<IntervalClosedSide?>(GetBackstageElement()?.IntervalClosed);
     set => UpdateField(ref _IntervalClosed, value, nameof(IntervalClosed));
   }
 
@@ -37,7 +37,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Underflow))]
   public string? Underflow
   {
-    get => _Underflow ??= GetProperty<string?>(GetBackstageElement()?.Underflow);
+    get => _Underflow ??= (string?)GetProperty<string?>(GetBackstageElement()?.Underflow);
     set => UpdateField(ref _Underflow, value, nameof(Underflow));
   }
 
@@ -49,7 +49,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Overflow))]
   public string? Overflow
   {
-    get => _Overflow ??= GetProperty<string?>(GetBackstageElement()?.Overflow);
+    get => _Overflow ??= (string?)GetProperty<string?>(GetBackstageElement()?.Overflow);
     set => UpdateField(ref _Overflow, value, nameof(Overflow));
   }
 
@@ -61,7 +61,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Xsddouble))]
   public string? Xsddouble
   {
-    get => _Xsddouble ??= GetProperty<string?>(GetBackstageElement()?.Xsddouble);
+    get => _Xsddouble ??= (string?)GetProperty<string?>(GetBackstageElement()?.Xsddouble);
     set => UpdateField(ref _Xsddouble, value, nameof(Xsddouble));
   }
 
@@ -73,7 +73,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.BinCountXsdunsignedInt))]
   public string? BinCountXsdunsignedInt
   {
-    get => _BinCountXsdunsignedInt ??= GetProperty<string?>(GetBackstageElement()?.BinCountXsdunsignedInt);
+    get => _BinCountXsdunsignedInt ??= (string?)GetProperty<string?>(GetBackstageElement()?.BinCountXsdunsignedInt);
     set => UpdateField(ref _BinCountXsdunsignedInt, value, nameof(BinCountXsdunsignedInt));
   }
 

@@ -19,7 +19,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ShowPhantom))]
   public bool? ShowPhantom
   {
-    get => _ShowPhantom ??= GetProperty<bool?>(GetBackstageElement()?.ShowPhantom);
+    get => _ShowPhantom ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShowPhantom);
     set => UpdateField(ref _ShowPhantom, value, nameof(ShowPhantom));
   }
 
@@ -36,7 +36,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroWidth))]
   public bool? ZeroWidth
   {
-    get => _ZeroWidth ??= GetProperty<bool?>(GetBackstageElement()?.ZeroWidth);
+    get => _ZeroWidth ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroWidth);
     set => UpdateField(ref _ZeroWidth, value, nameof(ZeroWidth));
   }
 
@@ -53,7 +53,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroAscent))]
   public bool? ZeroAscent
   {
-    get => _ZeroAscent ??= GetProperty<bool?>(GetBackstageElement()?.ZeroAscent);
+    get => _ZeroAscent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroAscent);
     set => UpdateField(ref _ZeroAscent, value, nameof(ZeroAscent));
   }
 
@@ -70,7 +70,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroDescent))]
   public bool? ZeroDescent
   {
-    get => _ZeroDescent ??= GetProperty<bool?>(GetBackstageElement()?.ZeroDescent);
+    get => _ZeroDescent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroDescent);
     set => UpdateField(ref _ZeroDescent, value, nameof(ZeroDescent));
   }
 
@@ -90,7 +90,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.Transparent))]
   public bool? Transparent
   {
-    get => _Transparent ??= GetProperty<bool?>(GetBackstageElement()?.Transparent);
+    get => _Transparent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Transparent);
     set => UpdateField(ref _Transparent, value, nameof(Transparent));
   }
 
@@ -102,7 +102,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= (ControlProperties?)GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

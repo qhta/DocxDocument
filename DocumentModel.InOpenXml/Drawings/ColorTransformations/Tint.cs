@@ -14,7 +14,7 @@ public class Tint : PercentageTransformation<DXD.Tint>
   public override IColor Transform(IColor color)
   {
     var (h, s, l, a) = color.HSLAComponents;
-    var tint = Value.AsDouble();
+    var tint = Value?.AsDouble() ?? 1.0;
     l = l * tint + (1 - tint);
     l = l.Clamp01();
     var result = new EffectiveColor { HSLAComponents = (h, s, l, a) };

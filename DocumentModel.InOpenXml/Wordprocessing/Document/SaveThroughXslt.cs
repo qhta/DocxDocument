@@ -15,7 +15,7 @@ public partial class SaveThroughXslt: ModelElement<DXW.SaveThroughXslt>
   [OpenXmlProperty(nameof(DXW.SaveThroughXslt.SolutionId))]
   public string? SolutionId
   {
-    get => _SolutionId ??= GetProperty<string?>(GetBackstageElement()?.SolutionId);
+    get => _SolutionId ??= (string?)GetProperty<string?>(GetBackstageElement()?.SolutionId);
     set => UpdateField(ref _SolutionId, value, nameof(SolutionId));
   }
 

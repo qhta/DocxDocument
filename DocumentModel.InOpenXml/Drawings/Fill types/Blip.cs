@@ -11,21 +11,21 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// Gets or sets the reference to an embedded picture.
   /// </summary>
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
-  public string? Embed { get => _Embed ??= GetProperty<string?>(GetBackstageElement()?.Embed); set => UpdateField(ref _Embed, value, nameof(Embed)); }
+  public string? Embed { get => _Embed ??= (string?)GetProperty<string?>(GetBackstageElement()?.Embed); set => UpdateField(ref _Embed, value, nameof(Embed)); }
   private string? _Embed;
 
   /// <summary>
   /// Gets or sets the reference to a linked picture.
   /// </summary>
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
-  public string? Link { get => _Link ??= GetProperty<string?>(GetBackstageElement()?.Link); set => UpdateField(ref _Link, value, nameof(Link)); }
+  public string? Link { get => _Link ??= (string?)GetProperty<string?>(GetBackstageElement()?.Link); set => UpdateField(ref _Link, value, nameof(Link)); }
   private string? _Link;
 
   /// <summary>
   /// Gets or sets the compression state for the blip.
   /// </summary>
   [OpenXmlProperty(nameof(DXD.Blip.CompressionState))]
-  public BlipCompression? CompressionState { get => _CompressionState ??= GetProperty<BlipCompression?>(GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value, nameof(CompressionState)); }
+  public BlipCompression? CompressionState { get => _CompressionState ??= (BlipCompression?)GetProperty<BlipCompression?>(GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value, nameof(CompressionState)); }
   private BlipCompression? _CompressionState;
 
   /// <summary>

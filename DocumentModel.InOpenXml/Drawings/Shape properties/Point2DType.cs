@@ -14,7 +14,7 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
   [OpenXmlProperty(nameof(DXD.Point2DType.X))]
   public Int64? X
   {
-    get => _X ??= GetProperty<Int64?>(GetBackstageElement()?.X);
+    get => _X ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.X);
     set => UpdateField(ref _X, value, nameof(X));
   }
 
@@ -26,7 +26,7 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
   [OpenXmlProperty(nameof(DXD.Point2DType.Y))]
   public Int64? Y
   {
-    get => _Y ??= GetProperty<Int64?>(GetBackstageElement()?.Y);
+    get => _Y ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Y);
     set => UpdateField(ref _Y, value, nameof(Y));
   }
 

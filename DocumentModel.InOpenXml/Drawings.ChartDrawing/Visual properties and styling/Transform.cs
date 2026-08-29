@@ -14,7 +14,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Rotation))]
   public Int32? Rotation
   {
-    get => _Rotation ??= GetProperty<Int32?>(GetBackstageElement()?.Rotation);
+    get => _Rotation ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
 
@@ -26,7 +26,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => _HorizontalFlip ??= GetProperty<bool?>(GetBackstageElement()?.HorizontalFlip);
+    get => _HorizontalFlip ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HorizontalFlip);
     set => UpdateField(ref _HorizontalFlip, value, nameof(HorizontalFlip));
   }
 
@@ -38,7 +38,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => _VerticalFlip ??= GetProperty<bool?>(GetBackstageElement()?.VerticalFlip);
+    get => _VerticalFlip ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VerticalFlip);
     set => UpdateField(ref _VerticalFlip, value, nameof(VerticalFlip));
   }
 
@@ -50,7 +50,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Offset))]
   public Point2DType? Offset
   {
-    get => _Offset ??= GetProperty<Point2DType?>(GetBackstageElement()?.Offset);
+    get => _Offset ??= (Point2DType?)GetProperty<Point2DType?>(GetBackstageElement()?.Offset);
     set => UpdateField(ref _Offset, value, nameof(Offset));
   }
 
@@ -62,7 +62,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Extents))]
   public PositiveSize2DType? Extents
   {
-    get => _Extents ??= GetProperty<PositiveSize2DType?>(GetBackstageElement()?.Extents);
+    get => _Extents ??= (PositiveSize2DType?)GetProperty<PositiveSize2DType?>(GetBackstageElement()?.Extents);
     set => UpdateField(ref _Extents, value, nameof(Extents));
   }
 

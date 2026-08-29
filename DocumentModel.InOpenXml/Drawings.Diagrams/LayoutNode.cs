@@ -11,28 +11,28 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   ///   Name
   /// </summary>
   [OpenXmlProperty(nameof(DXDD.LayoutNode.Name))]
-  public string? Name { get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>
   ///   Style Label
   /// </summary>
   [OpenXmlProperty(nameof(DXDD.LayoutNode.StyleLabel))]
-  public string? StyleLabel { get => _StyleLabel ??= GetProperty<string?>(GetBackstageElement()?.StyleLabel); set => UpdateField(ref _StyleLabel, value, nameof(StyleLabel)); }
+  public string? StyleLabel { get => _StyleLabel ??= (string?)GetProperty<string?>(GetBackstageElement()?.StyleLabel); set => UpdateField(ref _StyleLabel, value, nameof(StyleLabel)); }
   private string? _StyleLabel;
 
   /// <summary>
   ///   Child Order
   /// </summary>
   [OpenXmlProperty(nameof(DXDD.LayoutNode.ChildOrder))]
-  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetProperty<ChildOrder?>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value, nameof(ChildOrder)); }
+  public ChildOrder? ChildOrder { get => _ChildOrder ??= (ChildOrder?)GetProperty<ChildOrder?>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value, nameof(ChildOrder)); }
   private ChildOrder? _ChildOrder;
 
   /// <summary>
   ///   Move With
   /// </summary>
   [OpenXmlProperty(nameof(DXDD.LayoutNode.MoveWith))]
-  public string? MoveWith { get => _MoveWith ??= GetProperty<string?>(GetBackstageElement()?.MoveWith); set => UpdateField(ref _MoveWith, value, nameof(MoveWith)); }
+  public string? MoveWith { get => _MoveWith ??= (string?)GetProperty<string?>(GetBackstageElement()?.MoveWith); set => UpdateField(ref _MoveWith, value, nameof(MoveWith)); }
   private string? _MoveWith;
 
   /// <summary>

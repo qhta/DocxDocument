@@ -16,9 +16,9 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// Hue represents the color's position on the color wheel: 0=red, 60=yellow, 120=green, 180=cyan, 240=blue, 300=magenta.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.HslColor.HueValue))]
-  public Degrees Hue
+  public Degrees? Hue
   {
-    get => _Hue ??= GetProperty<Degrees>(GetBackstageElement()?.HueValue);
+    get => _Hue ??= (Degrees?)GetProperty<Degrees?>(GetBackstageElement()?.HueValue);
     set => UpdateField(ref _Hue, value, nameof(Hue));
   }
   private Degrees? _Hue;
@@ -31,9 +31,9 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// Saturation determines the intensity or vividness of the color.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.HslColor.SatValue))]
-  public Percentage Saturation
+  public Percentage? Saturation
   {
-    get => _Saturation ??= GetProperty<Percentage>(GetBackstageElement()?.SatValue);
+    get => _Saturation ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.SatValue);
     set => UpdateField(ref _Saturation, value, nameof(Saturation));
   }
   private Percentage? _Saturation;
@@ -46,9 +46,9 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// and 100% is white. Luminance determines how light or dark the color appears.
   /// </remarks>
   [OpenXmlProperty(nameof(DXD.HslColor.LumValue))]
-  public Percentage Luminance
+  public Percentage? Luminance
   {
-    get => _Luminance ??= GetProperty<Percentage>(GetBackstageElement()?.LumValue);
+    get => _Luminance ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.LumValue);
     set => UpdateField(ref _Luminance, value, nameof(Luminance));
   }
   private Percentage? _Luminance;

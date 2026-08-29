@@ -14,7 +14,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   [OpenXmlProperty(nameof(DXD.TabStop.Position))]
   public EMU? Position
   {
-    get => _Position ??= GetProperty<EMU?>(GetBackstageElement()?.Position);
+    get => _Position ??= (EMU?)GetProperty<EMU?>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 
@@ -26,7 +26,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   [OpenXmlProperty(nameof(DXD.TabStop.Alignment))]
   public TextTabAlignment? Alignment
   {
-    get => _Alignment ??= GetProperty<TextTabAlignment?>(GetBackstageElement()?.Alignment);
+    get => _Alignment ??= (TextTabAlignment?)GetProperty<TextTabAlignment?>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 

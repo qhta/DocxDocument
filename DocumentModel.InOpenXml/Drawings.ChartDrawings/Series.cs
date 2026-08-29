@@ -16,7 +16,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.LayoutId))]
   public SeriesLayout? LayoutId
   {
-    get => _LayoutId ??= GetProperty<SeriesLayout?>(GetBackstageElement()?.LayoutId);
+    get => _LayoutId ??= (SeriesLayout?)GetProperty<SeriesLayout?>(GetBackstageElement()?.LayoutId);
     set => UpdateField(ref _LayoutId, value, nameof(LayoutId));
   }
 
@@ -28,7 +28,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.Hidden))]
   public bool? Hidden
   {
-    get => _Hidden ??= GetProperty<bool?>(GetBackstageElement()?.Hidden);
+    get => _Hidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value, nameof(Hidden));
   }
 
@@ -40,7 +40,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.OwnerIdx))]
   public UInt32? OwnerIdx
   {
-    get => _OwnerIdx ??= GetProperty<UInt32?>(GetBackstageElement()?.OwnerIdx);
+    get => _OwnerIdx ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.OwnerIdx);
     set => UpdateField(ref _OwnerIdx, value, nameof(OwnerIdx));
   }
 
@@ -52,7 +52,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= GetProperty<string?>(GetBackstageElement()?.UniqueId);
+    get => _UniqueId ??= (string?)GetProperty<string?>(GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
   }
 
@@ -64,7 +64,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.FormatIdx))]
   public UInt32? FormatIdx
   {
-    get => _FormatIdx ??= GetProperty<UInt32?>(GetBackstageElement()?.FormatIdx);
+    get => _FormatIdx ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.FormatIdx);
     set => UpdateField(ref _FormatIdx, value, nameof(FormatIdx));
   }
 
@@ -76,7 +76,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.Text))]
   public Text? Text
   {
-    get => _Text ??= GetProperty<Text?>(GetBackstageElement()?.Text);
+    get => _Text ??= (Text?)GetProperty<Text?>(GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value, nameof(Text));
   }
 
@@ -88,7 +88,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -100,7 +100,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColors))]
   public ValueColors? ValueColors
   {
-    get => _ValueColors ??= GetProperty<ValueColors?>(GetBackstageElement()?.ValueColors);
+    get => _ValueColors ??= (ValueColors?)GetProperty<ValueColors?>(GetBackstageElement()?.ValueColors);
     set => UpdateField(ref _ValueColors, value, nameof(ValueColors));
   }
 
@@ -112,7 +112,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColorPositions))]
   public ValueColorPositions? ValueColorPositions
   {
-    get => _ValueColorPositions ??= GetProperty<ValueColorPositions?>(GetBackstageElement()?.ValueColorPositions);
+    get => _ValueColorPositions ??= (ValueColorPositions?)GetProperty<ValueColorPositions?>(GetBackstageElement()?.ValueColorPositions);
     set => UpdateField(ref _ValueColorPositions, value, nameof(ValueColorPositions));
   }
 

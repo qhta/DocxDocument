@@ -26,7 +26,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.SymbolChar.Font))]
   public string? Font
   {
-    get => _Font ??= GetProperty<string?>(GetBackstageElement()?.Font);
+    get => _Font ??= (string?)GetProperty<string?>(GetBackstageElement()?.Font);
     set => UpdateField(ref _Font, value, nameof(Font));
   }
 
@@ -38,7 +38,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.SymbolChar.Char))]
   public HexChar? Char
   {
-    get => _Char ??= GetProperty<HexChar?>(GetBackstageElement()?.Char);
+    get => _Char ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.Char);
     set => UpdateField(ref _Char, value, nameof(Char));
   }
 

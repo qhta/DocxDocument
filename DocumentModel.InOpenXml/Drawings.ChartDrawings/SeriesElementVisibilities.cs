@@ -14,7 +14,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.ConnectorLines))]
   public bool? ConnectorLines
   {
-    get => _ConnectorLines ??= GetProperty<bool?>(GetBackstageElement()?.ConnectorLines);
+    get => _ConnectorLines ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ConnectorLines);
     set => UpdateField(ref _ConnectorLines, value, nameof(ConnectorLines));
   }
 
@@ -26,7 +26,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanLine))]
   public bool? MeanLine
   {
-    get => _MeanLine ??= GetProperty<bool?>(GetBackstageElement()?.MeanLine);
+    get => _MeanLine ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.MeanLine);
     set => UpdateField(ref _MeanLine, value, nameof(MeanLine));
   }
 
@@ -38,7 +38,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanMarker))]
   public bool? MeanMarker
   {
-    get => _MeanMarker ??= GetProperty<bool?>(GetBackstageElement()?.MeanMarker);
+    get => _MeanMarker ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.MeanMarker);
     set => UpdateField(ref _MeanMarker, value, nameof(MeanMarker));
   }
 
@@ -50,7 +50,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Nonoutliers))]
   public bool? Nonoutliers
   {
-    get => _Nonoutliers ??= GetProperty<bool?>(GetBackstageElement()?.Nonoutliers);
+    get => _Nonoutliers ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Nonoutliers);
     set => UpdateField(ref _Nonoutliers, value, nameof(Nonoutliers));
   }
 
@@ -62,7 +62,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Outliers))]
   public bool? Outliers
   {
-    get => _Outliers ??= GetProperty<bool?>(GetBackstageElement()?.Outliers);
+    get => _Outliers ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Outliers);
     set => UpdateField(ref _Outliers, value, nameof(Outliers));
   }
 

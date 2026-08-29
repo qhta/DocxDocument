@@ -17,7 +17,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -29,7 +29,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Style))]
   public string? Style
   {
-    get => _Style ??= GetProperty<string?>(GetBackstageElement()?.Style);
+    get => _Style ??= (string?)GetProperty<string?>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -41,7 +41,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Href))]
   public string? Href
   {
-    get => _Href ??= GetProperty<string?>(GetBackstageElement()?.Href);
+    get => _Href ??= (string?)GetProperty<string?>(GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value, nameof(Href));
   }
 
@@ -53,7 +53,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Target))]
   public string? Target
   {
-    get => _Target ??= GetProperty<string?>(GetBackstageElement()?.Target);
+    get => _Target ??= (string?)GetProperty<string?>(GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value, nameof(Target));
   }
 
@@ -65,7 +65,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Class))]
   public string? Class
   {
-    get => _Class ??= GetProperty<string?>(GetBackstageElement()?.Class);
+    get => _Class ??= (string?)GetProperty<string?>(GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value, nameof(Class));
   }
 
@@ -77,7 +77,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Title))]
   public string? Title
   {
-    get => _Title ??= GetProperty<string?>(GetBackstageElement()?.Title);
+    get => _Title ??= (string?)GetProperty<string?>(GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value, nameof(Title));
   }
 
@@ -89,7 +89,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= GetProperty<string?>(GetBackstageElement()?.Alternate);
+    get => _Alternate ??= (string?)GetProperty<string?>(GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value, nameof(Alternate));
   }
 
@@ -101,7 +101,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= GetProperty<string?>(GetBackstageElement()?.CoordinateSize);
+    get => _CoordinateSize ??= (string?)GetProperty<string?>(GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize));
   }
 
@@ -113,7 +113,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => _WrapCoordinates ??= GetProperty<string?>(GetBackstageElement()?.WrapCoordinates);
+    get => _WrapCoordinates ??= (string?)GetProperty<string?>(GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates));
   }
 
@@ -125,7 +125,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Print))]
   public bool? Print
   {
-    get => _Print ??= GetProperty<bool?>(GetBackstageElement()?.Print);
+    get => _Print ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Print);
     set => UpdateField(ref _Print, value, nameof(Print));
   }
 
@@ -137,7 +137,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= GetProperty<string?>(GetBackstageElement()?.OptionalString);
+    get => _OptionalString ??= (string?)GetProperty<string?>(GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value, nameof(OptionalString));
   }
 
@@ -149,7 +149,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Oned))]
   public bool? Oned
   {
-    get => _Oned ??= GetProperty<bool?>(GetBackstageElement()?.Oned);
+    get => _Oned ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Oned);
     set => UpdateField(ref _Oned, value, nameof(Oned));
   }
 
@@ -161,7 +161,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.RegroupId))]
   public Int64? RegroupId
   {
-    get => _RegroupId ??= GetProperty<Int64?>(GetBackstageElement()?.RegroupId);
+    get => _RegroupId ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.RegroupId);
     set => UpdateField(ref _RegroupId, value, nameof(RegroupId));
   }
 
@@ -173,7 +173,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => _DoubleClickNotify ??= GetProperty<bool?>(GetBackstageElement()?.DoubleClickNotify);
+    get => _DoubleClickNotify ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DoubleClickNotify);
     set => UpdateField(ref _DoubleClickNotify, value, nameof(DoubleClickNotify));
   }
 
@@ -185,7 +185,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Button))]
   public bool? Button
   {
-    get => _Button ??= GetProperty<bool?>(GetBackstageElement()?.Button);
+    get => _Button ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Button);
     set => UpdateField(ref _Button, value, nameof(Button));
   }
 
@@ -197,7 +197,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.UserHidden))]
   public bool? UserHidden
   {
-    get => _UserHidden ??= GetProperty<bool?>(GetBackstageElement()?.UserHidden);
+    get => _UserHidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UserHidden);
     set => UpdateField(ref _UserHidden, value, nameof(UserHidden));
   }
 
@@ -209,7 +209,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Bullet))]
   public bool? Bullet
   {
-    get => _Bullet ??= GetProperty<bool?>(GetBackstageElement()?.Bullet);
+    get => _Bullet ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bullet);
     set => UpdateField(ref _Bullet, value, nameof(Bullet));
   }
 
@@ -221,7 +221,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Horizontal))]
   public bool? Horizontal
   {
-    get => _Horizontal ??= GetProperty<bool?>(GetBackstageElement()?.Horizontal);
+    get => _Horizontal ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Horizontal);
     set => UpdateField(ref _Horizontal, value, nameof(Horizontal));
   }
 
@@ -233,7 +233,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => _HorizontalStandard ??= GetProperty<bool?>(GetBackstageElement()?.HorizontalStandard);
+    get => _HorizontalStandard ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HorizontalStandard);
     set => UpdateField(ref _HorizontalStandard, value, nameof(HorizontalStandard));
   }
 
@@ -245,7 +245,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => _HorizontalNoShade ??= GetProperty<bool?>(GetBackstageElement()?.HorizontalNoShade);
+    get => _HorizontalNoShade ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HorizontalNoShade);
     set => UpdateField(ref _HorizontalNoShade, value, nameof(HorizontalNoShade));
   }
 
@@ -257,7 +257,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => _HorizontalPercentage ??= GetProperty<Single?>(GetBackstageElement()?.HorizontalPercentage);
+    get => _HorizontalPercentage ??= (Single?)GetProperty<Single?>(GetBackstageElement()?.HorizontalPercentage);
     set => UpdateField(ref _HorizontalPercentage, value, nameof(HorizontalPercentage));
   }
 
@@ -269,7 +269,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => _HorizontalAlignment ??= GetProperty<HorizontalRuleAlignment?>(GetBackstageElement()?.HorizontalAlignment);
+    get => _HorizontalAlignment ??= (HorizontalRuleAlignment?)GetProperty<HorizontalRuleAlignment?>(GetBackstageElement()?.HorizontalAlignment);
     set => UpdateField(ref _HorizontalAlignment, value, nameof(HorizontalAlignment));
   }
 
@@ -281,7 +281,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.AllowInCell))]
   public bool? AllowInCell
   {
-    get => _AllowInCell ??= GetProperty<bool?>(GetBackstageElement()?.AllowInCell);
+    get => _AllowInCell ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value, nameof(AllowInCell));
   }
 
@@ -293,7 +293,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => _AllowOverlap ??= GetProperty<bool?>(GetBackstageElement()?.AllowOverlap);
+    get => _AllowOverlap ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value, nameof(AllowOverlap));
   }
 
@@ -305,7 +305,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.UserDrawn))]
   public bool? UserDrawn
   {
-    get => _UserDrawn ??= GetProperty<bool?>(GetBackstageElement()?.UserDrawn);
+    get => _UserDrawn ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UserDrawn);
     set => UpdateField(ref _UserDrawn, value, nameof(UserDrawn));
   }
 
@@ -317,7 +317,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => _BorderTopColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.BorderTopColor);
+    get => _BorderTopColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value, nameof(BorderTopColor));
   }
 
@@ -329,7 +329,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => _BorderLeftColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.BorderLeftColor);
+    get => _BorderLeftColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value, nameof(BorderLeftColor));
   }
 
@@ -341,7 +341,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => _BorderBottomColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.BorderBottomColor);
+    get => _BorderBottomColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value, nameof(BorderBottomColor));
   }
 
@@ -353,7 +353,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => _BorderRightColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.BorderRightColor);
+    get => _BorderRightColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value, nameof(BorderRightColor));
   }
 
@@ -365,7 +365,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => _DiagramLayout ??= GetProperty<Int64?>(GetBackstageElement()?.DiagramLayout);
+    get => _DiagramLayout ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayout);
     set => UpdateField(ref _DiagramLayout, value, nameof(DiagramLayout));
   }
 
@@ -377,7 +377,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => _DiagramNodeKind ??= GetProperty<Int64?>(GetBackstageElement()?.DiagramNodeKind);
+    get => _DiagramNodeKind ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramNodeKind);
     set => UpdateField(ref _DiagramNodeKind, value, nameof(DiagramNodeKind));
   }
 
@@ -389,7 +389,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => _DiagramLayoutMostRecentUsed ??= GetProperty<Int64?>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    get => _DiagramLayoutMostRecentUsed ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
     set => UpdateField(ref _DiagramLayoutMostRecentUsed, value, nameof(DiagramLayoutMostRecentUsed));
   }
 
@@ -401,7 +401,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= GetProperty<InsetMargin?>(GetBackstageElement()?.InsetMode);
+    get => _InsetMode ??= (InsetMargin?)GetProperty<InsetMargin?>(GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value, nameof(InsetMode));
   }
 
@@ -413,7 +413,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Filled))]
   public bool? Filled
   {
-    get => _Filled ??= GetProperty<bool?>(GetBackstageElement()?.Filled);
+    get => _Filled ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value, nameof(Filled));
   }
 
@@ -425,7 +425,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.FillColor))]
   public VmlColor? FillColor
   {
-    get => _FillColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
 
@@ -437,7 +437,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Stroked))]
   public bool? Stroked
   {
-    get => _Stroked ??= GetProperty<bool?>(GetBackstageElement()?.Stroked);
+    get => _Stroked ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Stroked);
     set => UpdateField(ref _Stroked, value, nameof(Stroked));
   }
 
@@ -449,7 +449,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= GetProperty<VmlColor?>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
@@ -461,7 +461,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.StrokeWeight))]
   public VmlColor? StrokeWeight
   {
-    get => _StrokeWeight ??= GetProperty<VmlColor?>(GetBackstageElement()?.StrokeWeight);
+    get => _StrokeWeight ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight));
   }
 
@@ -473,7 +473,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.InsetPen))]
   public bool? InsetPen
   {
-    get => _InsetPen ??= GetProperty<bool?>(GetBackstageElement()?.InsetPen);
+    get => _InsetPen ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InsetPen);
     set => UpdateField(ref _InsetPen, value, nameof(InsetPen));
   }
 
@@ -485,7 +485,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => _OptionalNumber ??= GetProperty<Int32?>(GetBackstageElement()?.OptionalNumber);
+    get => _OptionalNumber ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.OptionalNumber);
     set => UpdateField(ref _OptionalNumber, value, nameof(OptionalNumber));
   }
 
@@ -497,7 +497,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => _ConnectorType ??= GetProperty<ConnectorType?>(GetBackstageElement()?.ConnectorType);
+    get => _ConnectorType ??= (ConnectorType?)GetProperty<ConnectorType?>(GetBackstageElement()?.ConnectorType);
     set => UpdateField(ref _ConnectorType, value, nameof(ConnectorType));
   }
 
@@ -509,7 +509,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -521,7 +521,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => _PureBlackWhiteMode ??= GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.PureBlackWhiteMode);
+    get => _PureBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value, nameof(PureBlackWhiteMode));
   }
 
@@ -533,7 +533,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => _NormalBlackWhiteMode ??= GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.NormalBlackWhiteMode);
+    get => _NormalBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value, nameof(NormalBlackWhiteMode));
   }
 
@@ -545,7 +545,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ForceDash))]
   public bool? ForceDash
   {
-    get => _ForceDash ??= GetProperty<bool?>(GetBackstageElement()?.ForceDash);
+    get => _ForceDash ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value, nameof(ForceDash));
   }
 
@@ -557,7 +557,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OleIcon))]
   public bool? OleIcon
   {
-    get => _OleIcon ??= GetProperty<bool?>(GetBackstageElement()?.OleIcon);
+    get => _OleIcon ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.OleIcon);
     set => UpdateField(ref _OleIcon, value, nameof(OleIcon));
   }
 
@@ -569,7 +569,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Ole))]
   public bool? Ole
   {
-    get => _Ole ??= GetProperty<bool?>(GetBackstageElement()?.Ole);
+    get => _Ole ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Ole);
     set => UpdateField(ref _Ole, value, nameof(Ole));
   }
 
@@ -581,7 +581,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.PreferRelative))]
   public bool? PreferRelative
   {
-    get => _PreferRelative ??= GetProperty<bool?>(GetBackstageElement()?.PreferRelative);
+    get => _PreferRelative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.PreferRelative);
     set => UpdateField(ref _PreferRelative, value, nameof(PreferRelative));
   }
 
@@ -593,7 +593,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ClipToWrap))]
   public bool? ClipToWrap
   {
-    get => _ClipToWrap ??= GetProperty<bool?>(GetBackstageElement()?.ClipToWrap);
+    get => _ClipToWrap ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ClipToWrap);
     set => UpdateField(ref _ClipToWrap, value, nameof(ClipToWrap));
   }
 
@@ -605,7 +605,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Clip))]
   public bool? Clip
   {
-    get => _Clip ??= GetProperty<bool?>(GetBackstageElement()?.Clip);
+    get => _Clip ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Clip);
     set => UpdateField(ref _Clip, value, nameof(Clip));
   }
 
@@ -617,7 +617,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => _GfxData ??= GetProperty<Base64Binary?>(GetBackstageElement()?.Gfxdata);
+    get => _GfxData ??= (Base64Binary?)GetProperty<Base64Binary?>(GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value, nameof(GfxData));
   }
 
@@ -629,7 +629,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ArcSize))]
   public string? ArcSize
   {
-    get => _ArcSize ??= GetProperty<string?>(GetBackstageElement()?.ArcSize);
+    get => _ArcSize ??= (string?)GetProperty<string?>(GetBackstageElement()?.ArcSize);
     set => UpdateField(ref _ArcSize, value, nameof(ArcSize));
   }
 

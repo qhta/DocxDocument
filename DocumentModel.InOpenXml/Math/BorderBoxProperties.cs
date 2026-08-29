@@ -14,7 +14,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideTop))]
   public bool? HideTop
   {
-    get => _HideTop ??= GetProperty<bool?>(GetBackstageElement()?.HideTop);
+    get => _HideTop ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HideTop);
     set => UpdateField(ref _HideTop, value, nameof(HideTop));
   }
 
@@ -26,7 +26,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideBottom))]
   public bool? HideBottom
   {
-    get => _HideBottom ??= GetProperty<bool?>(GetBackstageElement()?.HideBottom);
+    get => _HideBottom ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HideBottom);
     set => UpdateField(ref _HideBottom, value, nameof(HideBottom));
   }
 
@@ -38,7 +38,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideLeft))]
   public bool? HideLeft
   {
-    get => _HideLeft ??= GetProperty<bool?>(GetBackstageElement()?.HideLeft);
+    get => _HideLeft ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HideLeft);
     set => UpdateField(ref _HideLeft, value, nameof(HideLeft));
   }
 
@@ -50,7 +50,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideRight))]
   public bool? HideRight
   {
-    get => _HideRight ??= GetProperty<bool?>(GetBackstageElement()?.HideRight);
+    get => _HideRight ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HideRight);
     set => UpdateField(ref _HideRight, value, nameof(HideRight));
   }
 
@@ -62,7 +62,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeHorizontal))]
   public bool? StrikeHorizontal
   {
-    get => _StrikeHorizontal ??= GetProperty<bool?>(GetBackstageElement()?.StrikeHorizontal);
+    get => _StrikeHorizontal ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.StrikeHorizontal);
     set => UpdateField(ref _StrikeHorizontal, value, nameof(StrikeHorizontal));
   }
 
@@ -74,7 +74,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeVertical))]
   public bool? StrikeVertical
   {
-    get => _StrikeVertical ??= GetProperty<bool?>(GetBackstageElement()?.StrikeVertical);
+    get => _StrikeVertical ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.StrikeVertical);
     set => UpdateField(ref _StrikeVertical, value, nameof(StrikeVertical));
   }
 
@@ -86,7 +86,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeBottomLeftToTopRight))]
   public bool? StrikeBottomLeftToTopRight
   {
-    get => _StrikeBottomLeftToTopRight ??= GetProperty<bool?>(GetBackstageElement()?.StrikeBottomLeftToTopRight);
+    get => _StrikeBottomLeftToTopRight ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.StrikeBottomLeftToTopRight);
     set => UpdateField(ref _StrikeBottomLeftToTopRight, value, nameof(StrikeBottomLeftToTopRight));
   }
 
@@ -98,7 +98,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeTopLeftToBottomRight))]
   public bool? StrikeTopLeftToBottomRight
   {
-    get => _StrikeTopLeftToBottomRight ??= GetProperty<bool?>(GetBackstageElement()?.StrikeTopLeftToBottomRight);
+    get => _StrikeTopLeftToBottomRight ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.StrikeTopLeftToBottomRight);
     set => UpdateField(ref _StrikeTopLeftToBottomRight, value, nameof(StrikeTopLeftToBottomRight));
   }
 
@@ -110,7 +110,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= (ControlProperties?)GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

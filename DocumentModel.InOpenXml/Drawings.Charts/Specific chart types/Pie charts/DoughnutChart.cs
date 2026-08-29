@@ -11,7 +11,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  ///   Indicates whether colors should vary between chart series.
  /// </summary>
  [OpenXmlProperty(nameof(DXDC.DoughnutChart.VaryColors))]
- public bool? VaryColors { get => _VaryColors ??= GetProperty<bool?>(GetBackstageElement()?.VaryColors); set => UpdateField(ref _VaryColors, value, nameof(VaryColors)); }
+ public bool? VaryColors { get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors); set => UpdateField(ref _VaryColors, value, nameof(VaryColors)); }
  private bool? _VaryColors;
 
  /// <summary>

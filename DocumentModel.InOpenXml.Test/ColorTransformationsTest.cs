@@ -251,170 +251,194 @@ public class ColorTransformationsTest : BaseThemeTest
   {
     if (transformation is Shade shade)
     {
-      var l = baseColor.HSLAComponents.L * shade.Value.AsDouble();
+      var l = baseColor.HSLAComponents.L * (shade.Value?.AsDouble() ?? 1.0);
       return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), baseColor.HSLAComponents.S, l, baseColor.HSLAComponents.A);
     }
     if (transformation is Tint tint)
     {
-      var l = baseColor.HSLAComponents.L * tint.Value.AsDouble() + (1 - tint.Value.AsDouble());
+      var l = baseColor.HSLAComponents.L * (tint.Value?.AsDouble() ?? 1.0) + (1 - (tint.Value?.AsDouble() ?? 1.0));
       return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), baseColor.HSLAComponents.S, l, baseColor.HSLAComponents.A);
     }
 
     if (transformation is Hue hue)
     {
-      var h = hue.Value.AsDouble();
-      return new EffectiveColor(new Degrees(h * 360), baseColor.HSLAComponents.S, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var h = hue.Value?.AsDouble() ?? HSLA.H;
+      return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
     }
     if (transformation is HueOffset hueOffset)
     {
-      var h = baseColor.HSLAComponents.H;
-      h += hueOffset.Value.AsDouble();
-      return new EffectiveColor(new Degrees(h * 360), baseColor.HSLAComponents.S, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var h = HSLA.H;
+      h += hueOffset.Value?.AsDouble() ?? 0.0;
+      return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
     }
     if (transformation is HueModulation hueModulation)
     {
-      var h = baseColor.HSLAComponents.H;
-      h *= hueModulation.Value.AsDouble();
-      return new EffectiveColor(new Degrees(h * 360), baseColor.HSLAComponents.S, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var h = HSLA.H;
+      h *= hueModulation.Value?.AsDouble() ?? 1.0;
+      return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
     }
 
     if (transformation is Alpha alpha)
     {
-      var a = alpha.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = a };
+      var RGBA = baseColor.RGBAComponents;
+      var a = alpha.Value?.AsDouble() ?? RGBA.A;
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = RGBA.B, Alpha = a };
     }
     if (transformation is AlphaOffset alphaOffset)
     {
-      var a = baseColor.RGBAComponents.A + alphaOffset.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = a };
+      var RGBA = baseColor.RGBAComponents;
+      var a = RGBA.A + (alphaOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = RGBA.B, Alpha = a };
     }
     if (transformation is AlphaModulation alphaModulation)
     {
-      var a = baseColor.RGBAComponents.A * alphaModulation.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = a };
+      var RGBA = baseColor.RGBAComponents;
+      var a = RGBA.A * (alphaModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = RGBA.B, Alpha = a };
     }
 
     if (transformation is Blue blue)
     {
-      var b = blue.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = b, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var b = blue.Value?.AsDouble() ?? RGBA.B;
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = b, Alpha = RGBA.A };
     }
     if (transformation is BlueOffset blueOffset)
     {
-      var b = baseColor.RGBAComponents.B + blueOffset.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = b, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var b = RGBA.B + (blueOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = b, Alpha = RGBA.A };
     }
     if (transformation is BlueModulation blueModulation)
     {
-      var b = baseColor.RGBAComponents.B * blueModulation.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = baseColor.RGBAComponents.G, Blue = b, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var b = RGBA.B * (blueModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = RGBA.G, Blue = b, Alpha = RGBA.A };
     }
 
     if (transformation is Green green)
     {
-      var g = green.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = g, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var g = green.Value?.AsDouble() ?? RGBA.G;
+      return new EffectiveColor() { Red = RGBA.R, Green = g, Blue = RGBA.B, Alpha = RGBA.A };
     }
     if (transformation is GreenOffset greenOffset)
     {
-      var g = baseColor.RGBAComponents.G + greenOffset.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = g, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var g = RGBA.G + (greenOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = g, Blue = RGBA.B, Alpha = RGBA.A };
     }
     if (transformation is GreenModulation greenModulation)
     {
-      var g = baseColor.RGBAComponents.G * greenModulation.Value.AsDouble();
-      return new EffectiveColor() { Red = baseColor.RGBAComponents.R, Green = g, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var g = RGBA.G * (greenModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor() { Red = RGBA.R, Green = g, Blue = RGBA.B, Alpha = RGBA.A };
     }
 
     if (transformation is Red red)
     {
-      var r = red.Value.AsDouble();
-      return new EffectiveColor() { Red = r, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var r = red.Value?.AsDouble() ?? RGBA.R;
+      return new EffectiveColor() { Red = r, Green = RGBA.G, Blue = RGBA.B, Alpha = RGBA.A };
     }
     if (transformation is RedOffset redOffset)
     {
-      var r = baseColor.RGBAComponents.R + redOffset.Value.AsDouble();
-      return new EffectiveColor() { Red = r, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var r = RGBA.R + (redOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor() { Red = r, Green = RGBA.G, Blue = RGBA.B, Alpha = RGBA.A };
     }
     if (transformation is RedModulation redModulation)
     {
-      var r = baseColor.RGBAComponents.R * redModulation.Value.AsDouble();
-      return new EffectiveColor() { Red = r, Green = baseColor.RGBAComponents.G, Blue = baseColor.RGBAComponents.B, Alpha = baseColor.RGBAComponents.A };
+      var RGBA = baseColor.RGBAComponents;
+      var r = RGBA.R * (redModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor() { Red = r, Green = RGBA.G, Blue = RGBA.B, Alpha = RGBA.A };
     }
 
     if (transformation is Saturation saturation)
     {
-      var s = saturation.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), s, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var s = saturation.Value?.AsDouble() ?? HSLA.S;
+      return new EffectiveColor(new Degrees(HSLA.H * 360), s, HSLA.L, HSLA.A);
     }
     if (transformation is SaturationOffset saturationOffset)
     {
-      var s = baseColor.HSLAComponents.S + saturationOffset.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), s, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var s = HSLA.S + (saturationOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor(new Degrees(HSLA.H * 360), s, HSLA.L, HSLA.A);
     }
     if (transformation is SaturationModulation saturationModulation)
     {
-      var s = baseColor.HSLAComponents.S * saturationModulation.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), s, baseColor.HSLAComponents.L, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var s = HSLA.S * (saturationModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor(new Degrees(HSLA.H * 360), s, HSLA.L, HSLA.A);
     }
 
     if (transformation is Luminance luminance)
     {
-      var l = luminance.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), baseColor.HSLAComponents.S, l, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var l = luminance.Value?.AsDouble() ?? HSLA.L;
+      return new EffectiveColor(new Degrees(HSLA.H * 360), HSLA.S, l, HSLA.A);
     }
     if (transformation is LuminanceOffset luminanceOffset)
     {
-      var l = baseColor.HSLAComponents.L + luminanceOffset.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), baseColor.HSLAComponents.S, l, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var l = HSLA.L + (luminanceOffset.Value?.AsDouble() ?? 0.0);
+      return new EffectiveColor(new Degrees(HSLA.H * 360), HSLA.S, l, HSLA.A);
     }
     if (transformation is LuminanceModulation luminanceModulation)
     {
-      var l = baseColor.HSLAComponents.L * luminanceModulation.Value.AsDouble();
-      return new EffectiveColor(new Degrees(baseColor.HSLAComponents.H * 360), baseColor.HSLAComponents.S, l, baseColor.HSLAComponents.A);
+      var HSLA = baseColor.HSLAComponents;
+      var l = HSLA.L * (luminanceModulation.Value?.AsDouble() ?? 1.0);
+      return new EffectiveColor(new Degrees(HSLA.H * 360), HSLA.S, l, HSLA.A);
     }
 
     if (transformation is Complement)
     {
-      var (h, s, l, a) = baseColor.HSLAComponents;
-      h = (h + 0.5) % 1.0; // Shift hue by 180 degrees to get the complement
-      return new EffectiveColor(new Degrees(h * 360), s, l, a);
+      var HSLA = baseColor.HSLAComponents;
+      var h = (HSLA.H + 0.5) % 1.0; // Shift hue by 180 degrees to get the complement
+      return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
     }
 
     if (transformation is Inverse)
     {
-      var (r, g, b, a) = baseColor.RGBAComponents;
-      r = 1.0 - r; // Invert red component
-      g = 1.0 - g; // Invert green component
-      b = 1.0 - b; // Invert blue component
+      var rgba = baseColor.RGBAComponents;
+      var r = 1.0 - rgba.R; // Invert red component
+      var g = 1.0 - rgba.G; // Invert green component
+      var b = 1.0 - rgba.B; // Invert blue component
+      var a = rgba.A;
       return new EffectiveColor { RGBAComponents = (r, g, b, a) };
     }
 
     if (transformation is Gray)
     {
-      var (r, g, b, a) = baseColor.RGBAComponents;
-      var grayValue = r * 0.3 + g * 0.59 + b * 0.11;
-      return new EffectiveColor { RGBAComponents = (grayValue, grayValue, grayValue, a) };
+      var rgba = baseColor.RGBAComponents;
+      var grayValue = rgba.R * 0.3 + rgba.G * 0.59 + rgba.B * 0.11;
+      return new EffectiveColor { RGBAComponents = (grayValue, grayValue, grayValue, rgba.A) };
     }
 
     if (transformation is Gamma)
     {
-      var (r, g, b, a) = baseColor.RGBAComponents;
+      var rgba = baseColor.RGBAComponents;
       var gammaValue = 2.2;
-      r = Math.Pow(r, 1.0 / gammaValue);
-      g = Math.Pow(g, 1.0 / gammaValue);
-      b = Math.Pow(b, 1.0 / gammaValue);
+      var r = Math.Pow(rgba.R, 1.0 / gammaValue);
+      var g = Math.Pow(rgba.G, 1.0 / gammaValue);
+      var b = Math.Pow(rgba.B, 1.0 / gammaValue);
+      var a = rgba.A;
       return new EffectiveColor { RGBAComponents = (r, g, b, a) };
     }
 
 
     if (transformation is InverseGamma)
     {
-      var (r, g, b, a) = baseColor.RGBAComponents;
+      var rgba = baseColor.RGBAComponents;
       var gammaValue = 2.2;
-      r = Math.Pow(r, gammaValue);
-      g = Math.Pow(g, gammaValue);
-      b = Math.Pow(b, gammaValue);
+      var r = Math.Pow(rgba.R, gammaValue);
+      var g = Math.Pow(rgba.G, gammaValue);
+      var b = Math.Pow(rgba.B, gammaValue);
+      var a = rgba.A;
       return new EffectiveColor { RGBAComponents = (r, g, b, a) };
     }
     return baseColor;

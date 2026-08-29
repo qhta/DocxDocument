@@ -3,7 +3,7 @@ using DocumentModel.BaseConverters;
 using Qhta.OpenXmlTools;
 
 #pragma warning disable CS0659
-namespace DocumentModel;
+ ()GetProperty<> DocumentModel;
 
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
@@ -265,37 +265,38 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Convert a value of the OpenXmlElement property to ModelType.
   /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="modelType">The type of the output model value.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName)
+  protected object? (ModelType)GetProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName)
   {
     if (openXmlElement == null)
-      return default;
+      return null;
 
-    var valProperty = openXmlElement.GetType()?.GetProperty("Val");
+    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
     if (valProperty != null)
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetProperty<ModelType>(valValue);
+        return (ModelType)GetProperty<ModelType>(valValue);
     }
-    return default;
+    return null;
   }
+
 
   /// <summary>
   /// Convert a value of the OpenXml value to ModelType.
   /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
+  /// <param name="modelType">The type of the output model value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(object? openXmlValue)
+  protected object? (ModelType)GetProperty<ModelType>(object? openXmlValue)
   {
     if (openXmlValue == null)
-      return default;
+      return null;
 
-    var modelValue = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
+    var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
     if (modelValue is ModelElement modelElement)
       modelElement.Parent = this;
     if (modelValue is IUpdatableElement updatable)
@@ -920,14 +921,14 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
 
   /// <summary>
   /// Returns a string that represents the current object, including its type name and, if applicable, its hex identifier.
-  /// The string format is "Namespace.TypeName HexId" if the object implements IHexIdentObject; otherwise, it is simply "Namespace.TypeName".
-  /// The namespace prefix "DocumentModel." is trimmed from the output for clarity.
+  /// The string format is " ()GetProperty<>.TypeName HexId" if the object implements IHexIdentObject; otherwise, it is simply " ()GetProperty<>.TypeName".
+  /// The  ()GetProperty<> prefix "DocumentModel." is trimmed from the output for clarity.
   /// </summary>
   /// <returns></returns>
   public override string? ToString()
   {
     var str = this.GetType().Name;
-    var ns = this.GetType().Namespace;
+    var ns = this.GetType(). ()GetProperty<>;
     if (ns != null)
     {
       ns = ns.TrimStart("DocumentModel.");

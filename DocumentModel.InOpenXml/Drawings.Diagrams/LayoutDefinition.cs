@@ -14,7 +14,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= GetProperty<string?>(GetBackstageElement()?.UniqueId);
+    get => _UniqueId ??= (string?)GetProperty<string?>(GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
   }
 
@@ -26,7 +26,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => _MinVersion ??= GetProperty<string?>(GetBackstageElement()?.MinVersion);
+    get => _MinVersion ??= (string?)GetProperty<string?>(GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value, nameof(MinVersion));
   }
 
@@ -38,7 +38,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.DefaultStyle))]
   public string? DefaultStyle
   {
-    get => _DefaultStyle ??= GetProperty<string?>(GetBackstageElement()?.DefaultStyle);
+    get => _DefaultStyle ??= (string?)GetProperty<string?>(GetBackstageElement()?.DefaultStyle);
     set => UpdateField(ref _DefaultStyle, value, nameof(DefaultStyle));
   }
 

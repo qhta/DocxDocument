@@ -15,7 +15,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DurableId))]
   public HexInt? DurableId
   {
-    get => _DurableId ??= GetProperty<HexInt?>(GetBackstageElement()?.DurableId);
+    get => _DurableId ??= (HexInt?)GetProperty<HexInt?>(GetBackstageElement()?.DurableId);
     set => UpdateField(ref _DurableId, value, nameof(DurableId));
   }
 
@@ -27,7 +27,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DateUtc))]
   public DateTime? DateUtc
   {
-    get => _DateUtc ??= GetProperty<DateTime?>(GetBackstageElement()?.DateUtc);
+    get => _DateUtc ??= (DateTime?)GetProperty<DateTime?>(GetBackstageElement()?.DateUtc);
     set => UpdateField(ref _DateUtc, value, nameof(DateUtc));
   }
 
@@ -39,7 +39,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.IntelligentPlaceholder))]
   public bool? IntelligentPlaceholder
   {
-    get => _IntelligentPlaceholder ??= GetProperty<bool?>(GetBackstageElement()?.IntelligentPlaceholder);
+    get => _IntelligentPlaceholder ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IntelligentPlaceholder);
     set => UpdateField(ref _IntelligentPlaceholder, value, nameof(IntelligentPlaceholder));
   }
 
@@ -51,7 +51,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

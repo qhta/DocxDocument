@@ -83,7 +83,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   [OpenXmlProperty(nameof(DXD.Extension.Uri))]
   public UriString? Uri
   {
-    get => _Uri ??= GetProperty<UriString?>(GetBackstageElement()?.Uri);
+    get => _Uri ??= (UriString?)GetProperty<UriString?>(GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value, nameof(Uri));
   }
 

@@ -14,7 +14,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
+    get => _Extension ??= (ExtensionHandlingBehavior?)GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -26,7 +26,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
-    get => _IsSignatureLine ??= GetProperty<bool?>(GetBackstageElement()?.IsSignatureLine);
+    get => _IsSignatureLine ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IsSignatureLine);
     set => UpdateField(ref _IsSignatureLine, value, nameof(IsSignatureLine));
   }
 
@@ -38,7 +38,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -50,7 +50,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ProviderId))]
   public string? ProviderId
   {
-    get => _ProviderId ??= GetProperty<string?>(GetBackstageElement()?.ProviderId);
+    get => _ProviderId ??= (string?)GetProperty<string?>(GetBackstageElement()?.ProviderId);
     set => UpdateField(ref _ProviderId, value, nameof(ProviderId));
   }
 
@@ -62,7 +62,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
-    get => _SigningInstructionsSet ??= GetProperty<bool?>(GetBackstageElement()?.SigningInstructionsSet);
+    get => _SigningInstructionsSet ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.SigningInstructionsSet);
     set => UpdateField(ref _SigningInstructionsSet, value, nameof(SigningInstructionsSet));
   }
 
@@ -74,7 +74,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
-    get => _AllowComments ??= GetProperty<bool?>(GetBackstageElement()?.AllowComments);
+    get => _AllowComments ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowComments);
     set => UpdateField(ref _AllowComments, value, nameof(AllowComments));
   }
 
@@ -86,7 +86,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
-    get => _ShowSignDate ??= GetProperty<bool?>(GetBackstageElement()?.ShowSignDate);
+    get => _ShowSignDate ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShowSignDate);
     set => UpdateField(ref _ShowSignDate, value, nameof(ShowSignDate));
   }
 
@@ -98,7 +98,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner))]
   public string? SuggestedSigner
   {
-    get => _SuggestedSigner ??= GetProperty<string?>(GetBackstageElement()?.SuggestedSigner);
+    get => _SuggestedSigner ??= (string?)GetProperty<string?>(GetBackstageElement()?.SuggestedSigner);
     set => UpdateField(ref _SuggestedSigner, value, nameof(SuggestedSigner));
   }
 
@@ -110,7 +110,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner2))]
   public string? SuggestedSigner2
   {
-    get => _SuggestedSigner2 ??= GetProperty<string?>(GetBackstageElement()?.SuggestedSigner2);
+    get => _SuggestedSigner2 ??= (string?)GetProperty<string?>(GetBackstageElement()?.SuggestedSigner2);
     set => UpdateField(ref _SuggestedSigner2, value, nameof(SuggestedSigner2));
   }
 
@@ -122,7 +122,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSignerEmail))]
   public string? SuggestedSignerEmail
   {
-    get => _SuggestedSignerEmail ??= GetProperty<string?>(GetBackstageElement()?.SuggestedSignerEmail);
+    get => _SuggestedSignerEmail ??= (string?)GetProperty<string?>(GetBackstageElement()?.SuggestedSignerEmail);
     set => UpdateField(ref _SuggestedSignerEmail, value, nameof(SuggestedSignerEmail));
   }
 
@@ -134,7 +134,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructions))]
   public string? SigningInstructions
   {
-    get => _SigningInstructions ??= GetProperty<string?>(GetBackstageElement()?.SigningInstructions);
+    get => _SigningInstructions ??= (string?)GetProperty<string?>(GetBackstageElement()?.SigningInstructions);
     set => UpdateField(ref _SigningInstructions, value, nameof(SigningInstructions));
   }
 
@@ -146,7 +146,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AdditionalXml))]
   public string? AdditionalXml
   {
-    get => _AdditionalXml ??= GetProperty<string?>(GetBackstageElement()?.AdditionalXml);
+    get => _AdditionalXml ??= (string?)GetProperty<string?>(GetBackstageElement()?.AdditionalXml);
     set => UpdateField(ref _AdditionalXml, value, nameof(AdditionalXml));
   }
 
@@ -158,7 +158,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SignatureProviderUrl))]
   public string? SignatureProviderUrl
   {
-    get => _SignatureProviderUrl ??= GetProperty<string?>(GetBackstageElement()?.SignatureProviderUrl);
+    get => _SignatureProviderUrl ??= (string?)GetProperty<string?>(GetBackstageElement()?.SignatureProviderUrl);
     set => UpdateField(ref _SignatureProviderUrl, value, nameof(SignatureProviderUrl));
   }
 

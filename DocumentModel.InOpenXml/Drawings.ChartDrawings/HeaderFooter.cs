@@ -28,63 +28,63 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// Specifies the align with margins.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.AlignWithMargins))]
-  public bool? AlignWithMargins { get => _AlignWithMargins ??= GetProperty<bool?>(GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value, nameof(AlignWithMargins)); }
+  public bool? AlignWithMargins { get => _AlignWithMargins ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value, nameof(AlignWithMargins)); }
 
   private bool? _AlignWithMargins;
   /// <summary>
   /// Specifies the different odd even.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentOddEven))]
-  public bool? DifferentOddEven { get => _DifferentOddEven ??= GetProperty<bool?>(GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value, nameof(DifferentOddEven)); }
+  public bool? DifferentOddEven { get => _DifferentOddEven ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value, nameof(DifferentOddEven)); }
 
   private bool? _DifferentOddEven;
   /// <summary>
   /// Specifies the different first.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentFirst))]
-  public bool? DifferentFirst { get => _DifferentFirst ??= GetProperty<bool?>(GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value, nameof(DifferentFirst)); }
+  public bool? DifferentFirst { get => _DifferentFirst ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value, nameof(DifferentFirst)); }
 
   private bool? _DifferentFirst;
   /// <summary>
   /// Specifies the odd header xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddHeaderXsdstring))]
-  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= GetProperty<string?>(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateField(ref _OddHeaderXsdString, value, nameof(OddHeaderXsdString)); }
+  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateField(ref _OddHeaderXsdString, value, nameof(OddHeaderXsdString)); }
 
   private string? _OddHeaderXsdString;
   /// <summary>
   /// Specifies the odd footer xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddFooterXsdstring))]
-  public string? OddFooterXsdString { get => _OddFooterXsdString ??= GetProperty<string?>(GetBackstageElement()?.OddFooterXsdstring); set => UpdateField(ref _OddFooterXsdString, value, nameof(OddFooterXsdString)); }
+  public string? OddFooterXsdString { get => _OddFooterXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.OddFooterXsdstring); set => UpdateField(ref _OddFooterXsdString, value, nameof(OddFooterXsdString)); }
 
   private string? _OddFooterXsdString;
   /// <summary>
   /// Specifies the even header xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenHeaderXsdstring))]
-  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= GetProperty<string?>(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateField(ref _EvenHeaderXsdString, value, nameof(EvenHeaderXsdString)); }
+  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateField(ref _EvenHeaderXsdString, value, nameof(EvenHeaderXsdString)); }
 
   private string? _EvenHeaderXsdString;
   /// <summary>
   /// Specifies the even footer xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenFooterXsdstring))]
-  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= GetProperty<string?>(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateField(ref _EvenFooterXsdString, value, nameof(EvenFooterXsdString)); }
+  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateField(ref _EvenFooterXsdString, value, nameof(EvenFooterXsdString)); }
 
   private string? _EvenFooterXsdString;
   /// <summary>
   /// Specifies the first header xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstHeaderXsdstring))]
-  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= GetProperty<string?>(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateField(ref _FirstHeaderXsdString, value, nameof(FirstHeaderXsdString)); }
+  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateField(ref _FirstHeaderXsdString, value, nameof(FirstHeaderXsdString)); }
 
   private string? _FirstHeaderXsdString;
   /// <summary>
   /// Specifies the first footer xsd string.
   /// </summary>
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstFooterXsdstring))]
-  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= GetProperty<string?>(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateField(ref _FirstFooterXsdString, value, nameof(FirstFooterXsdString)); }
+  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= (string?)GetProperty<string?>(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateField(ref _FirstFooterXsdString, value, nameof(FirstFooterXsdString)); }
 
   private string? _FirstFooterXsdString;
 }

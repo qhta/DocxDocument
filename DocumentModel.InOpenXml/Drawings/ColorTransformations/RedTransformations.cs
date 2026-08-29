@@ -18,7 +18,7 @@ public class Red : PercentageTransformation<DXD.Red>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    r = Value.AsDouble();
+    r = Value?.AsDouble() ?? r;
     r = Math.Clamp(r, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -44,7 +44,7 @@ public class RedOffset : PercentageTransformation<DXD.RedOffset>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    r += Value.AsDouble();
+    r += Value?.AsDouble() ?? 0.0;
     r = Math.Clamp(r, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
@@ -68,7 +68,7 @@ public class RedModulation : PercentageTransformation<DXD.RedModulation>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    r *= Value.AsDouble();
+    r *= Value?.AsDouble() ?? 1.0;
     r = Math.Clamp(r, 0.0, 1.0);
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }

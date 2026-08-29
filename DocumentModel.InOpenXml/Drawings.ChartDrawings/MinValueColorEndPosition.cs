@@ -14,7 +14,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   [OpenXmlProperty(nameof(DXO16DCD.MinValueColorEndPosition.ExtremeValueColorPosition))]
   public bool? ExtremeValueColorPosition
   {
-    get => _ExtremeValueColorPosition ??= GetProperty<bool?>(GetBackstageElement()?.ExtremeValueColorPosition);
+    get => _ExtremeValueColorPosition ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ExtremeValueColorPosition);
     set => UpdateField(ref _ExtremeValueColorPosition, value, nameof(ExtremeValueColorPosition));
   }
 
@@ -26,7 +26,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   [OpenXmlProperty(nameof(DXO16DCD.MinValueColorEndPosition.NumberColorPosition))]
   public Double? NumberColorPosition
   {
-    get => _NumberColorPosition ??= GetProperty<Double?>(GetBackstageElement()?.NumberColorPosition);
+    get => _NumberColorPosition ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.NumberColorPosition);
     set => UpdateField(ref _NumberColorPosition, value, nameof(NumberColorPosition));
   }
 
@@ -38,7 +38,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   [OpenXmlProperty(nameof(DXO16DCD.MinValueColorEndPosition.PercentageColorPosition))]
   public Double? PercentageColorPosition
   {
-    get => _PercentageColorPosition ??= GetProperty<Double?>(GetBackstageElement()?.PercentageColorPosition);
+    get => _PercentageColorPosition ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.PercentageColorPosition);
     set => UpdateField(ref _PercentageColorPosition, value, nameof(PercentageColorPosition));
   }
 

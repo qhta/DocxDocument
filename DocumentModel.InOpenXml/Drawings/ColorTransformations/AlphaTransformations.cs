@@ -18,7 +18,7 @@ public class Alpha : PercentageTransformation<DXD.Alpha>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    a = Value.AsDouble();
+    a = Value?.AsDouble() ?? a;
     a = Math.Clamp(a, 0.0, 1.0);
     return new EffectiveColor(new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a));
   }
@@ -44,7 +44,7 @@ public class AlphaOffset : PercentageTransformation<DXD.AlphaOffset>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    a += Value.AsDouble();
+    a += Value?.AsDouble() ?? 0.0;
     a = Math.Clamp(a, 0.0, 1.0);
     return new EffectiveColor(new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a));
   }
@@ -68,7 +68,7 @@ public class AlphaModulation : PercentageTransformation<DXD.AlphaModulation>
   public override IColor Transform(IColor color)
   {
     var (r, g, b, a) = color.RGBAComponents;
-    a *= Value.AsDouble();
+    a *= Value?.AsDouble() ?? 1.0;
     a = Math.Clamp(a, 0.0, 1.0);
     return new EffectiveColor(new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a));
   }

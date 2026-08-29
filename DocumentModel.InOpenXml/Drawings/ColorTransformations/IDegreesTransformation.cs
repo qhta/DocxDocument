@@ -8,5 +8,5 @@ public interface IDegreesTransformation : IColorTransformation
   /// <summary>
   /// Gets or sets the degrees value associated with the transformation.
   /// </summary>
-  public Degrees Value { get; set; }
+  public Degrees? Value { get; set; }
 }

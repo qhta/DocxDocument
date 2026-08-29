@@ -8,5 +8,5 @@ public interface IPercentageTransformation : IColorTransformation
   /// <summary>
   /// Gets or sets the percentage value associated with the transformation.
   /// </summary>
-  public Percentage Value { get; set; }
+  public Percentage? Value { get; set; }
 }

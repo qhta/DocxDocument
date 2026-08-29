@@ -16,7 +16,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Phantom.PhantomProperties))]
   public PhantomProperties? PhantomProperties
   {
-    get => _PhantomProperties ??= GetProperty<PhantomProperties?>(GetBackstageElement()?.PhantomProperties);
+    get => _PhantomProperties ??= (PhantomProperties?)GetProperty<PhantomProperties?>(GetBackstageElement()?.PhantomProperties);
     set => UpdateField(ref _PhantomProperties, value, nameof(PhantomProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Phantom.Base))]
   public Base? Base
   {
-    get => _Base ??= GetProperty<Base?>(GetBackstageElement()?.Base);
+    get => _Base ??= (Base?)GetProperty<Base?>(GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 

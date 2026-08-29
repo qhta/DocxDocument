@@ -14,7 +14,7 @@ public partial class ForegroundColor : ModelElement<DXD.ForegroundColor>
   [OpenXmlProperty(nameof(DXD.ForegroundColor.PresetColor))]
   public ColorType? Color
   {
-    get => _Color ??= GetProperty<ColorType?>(GetBackstageElement()?.PresetColor);
+    get => _Color ??= (ColorType?)GetProperty<ColorType?>(GetBackstageElement()?.PresetColor);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
   private ColorType? _Color;

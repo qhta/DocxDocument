@@ -14,7 +14,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.PtCount))]
   public UInt32? PtCount
   {
-    get => _PtCount ??= GetProperty<UInt32?>(GetBackstageElement()?.PtCount);
+    get => _PtCount ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.PtCount);
     set => UpdateField(ref _PtCount, value, nameof(PtCount));
   }
 
@@ -26,7 +26,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= GetProperty<string?>(GetBackstageElement()?.FormatCode);
+    get => _FormatCode ??= (string?)GetProperty<string?>(GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value, nameof(FormatCode));
   }
 
@@ -38,7 +38,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 

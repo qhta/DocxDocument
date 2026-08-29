@@ -14,7 +14,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetProperty<UInt32?>(GetBackstageElement()?.Index);
+    get => _Index ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 
@@ -26,7 +26,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Order))]
   public UInt32? Order
   {
-    get => _Order ??= GetProperty<UInt32?>(GetBackstageElement()?.Order);
+    get => _Order ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value, nameof(Order));
   }
 
@@ -38,7 +38,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => _SeriesText ??= GetProperty<SeriesText?>(GetBackstageElement()?.SeriesText);
+    get => _SeriesText ??= (SeriesText?)GetProperty<SeriesText?>(GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
   }
 
@@ -50,7 +50,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= (ChartShapeProperties?)GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -62,7 +62,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= (PictureOptions?)GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 
@@ -74,7 +74,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Marker))]
   public Marker? Marker
   {
-    get => _Marker ??= GetProperty<Marker?>(GetBackstageElement()?.Marker);
+    get => _Marker ??= (Marker?)GetProperty<Marker?>(GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value, nameof(Marker));
   }
 

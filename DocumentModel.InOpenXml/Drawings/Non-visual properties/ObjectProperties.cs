@@ -14,7 +14,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -26,7 +26,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.IsActiveX))]
   public bool? IsActiveX
   {
-    get => _IsActiveX ??= GetProperty<bool?>(GetBackstageElement()?.IsActiveX);
+    get => _IsActiveX ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IsActiveX);
     set => UpdateField(ref _IsActiveX, value, nameof(IsActiveX));
   }
 
@@ -38,7 +38,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.LinkType))]
   public string? LinkType
   {
-    get => _LinkType ??= GetProperty<string?>(GetBackstageElement()?.LinkType);
+    get => _LinkType ??= (string?)GetProperty<string?>(GetBackstageElement()?.LinkType);
     set => UpdateField(ref _LinkType, value, nameof(LinkType));
   }
 

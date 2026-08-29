@@ -15,7 +15,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.GroupChar.GroupCharProperties))]
   public GroupCharProperties? GroupCharProperties
   {
-    get => _GroupCharProperties ??= GetProperty<GroupCharProperties?>(GetBackstageElement()?.GroupCharProperties);
+    get => _GroupCharProperties ??= (GroupCharProperties?)GetProperty<GroupCharProperties?>(GetBackstageElement()?.GroupCharProperties);
     set => UpdateField(ref _GroupCharProperties, value, nameof(GroupCharProperties));
   }
 
@@ -27,7 +27,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.GroupChar.Base))]
   public Base? Base
   {
-    get => _Base ??= GetProperty<Base?>(GetBackstageElement()?.Base);
+    get => _Base ??= (Base?)GetProperty<Base?>(GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 

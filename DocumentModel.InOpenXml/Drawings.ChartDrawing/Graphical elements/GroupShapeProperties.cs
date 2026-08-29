@@ -30,7 +30,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= (BlackWhiteMode?)GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -42,7 +42,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
-    get => _TransformGroup ??= GetProperty<TransformGroup?>(GetBackstageElement()?.TransformGroup);
+    get => _TransformGroup ??= (TransformGroup?)GetProperty<TransformGroup?>(GetBackstageElement()?.TransformGroup);
     set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
   }
 

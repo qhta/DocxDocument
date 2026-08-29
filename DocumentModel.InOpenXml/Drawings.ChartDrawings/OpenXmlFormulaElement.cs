@@ -16,7 +16,7 @@ public partial class OpenXmlFormulaElement: ModelElement<DXO16DCD.OpenXmlFormula
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlFormulaElement.Dir))]
   public FormulaDirection? Dir
   {
-    get => _Dir ??= GetProperty<FormulaDirection?>(GetBackstageElement()?.Dir);
+    get => _Dir ??= (FormulaDirection?)GetProperty<FormulaDirection?>(GetBackstageElement()?.Dir);
     set => UpdateField(ref _Dir, value, nameof(Dir));
   }
 

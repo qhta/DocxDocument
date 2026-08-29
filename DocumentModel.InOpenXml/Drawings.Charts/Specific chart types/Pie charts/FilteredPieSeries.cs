@@ -15,7 +15,7 @@ public partial class FilteredPieSeries: ModelElement<DXO13DC.FilteredPieSeries>
   [OpenXmlType(typeof(DXO13DC.PieChartSeries))]
   public PieChartSeries? PieChartSeries
   {
-    get => _PieChartSeries ??= GetProperty<PieChartSeries?>(GetBackstageElement()?.PieChartSeries);
+    get => _PieChartSeries ??= (PieChartSeries?)GetProperty<PieChartSeries?>(GetBackstageElement()?.PieChartSeries);
     set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
   }
 

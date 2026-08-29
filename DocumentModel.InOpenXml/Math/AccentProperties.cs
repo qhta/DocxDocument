@@ -15,7 +15,7 @@ public partial class AccentProperties : ModelElement<DXM.AccentProperties>
   [OpenXmlProperty(nameof(DXM.AccentProperties.AccentChar))]
   public string? AccentChar
   {
-    get => _AccentChar ??= GetProperty<string?>(GetBackstageElement()?.AccentChar);
+    get => _AccentChar ??= (string?)GetProperty<string?>(GetBackstageElement()?.AccentChar);
     set => UpdateField(ref _AccentChar, value, nameof(AccentChar));
   }
   private string? _AccentChar;
@@ -26,7 +26,7 @@ public partial class AccentProperties : ModelElement<DXM.AccentProperties>
   [OpenXmlProperty(nameof(DXM.AccentProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= (ControlProperties?)GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
   private ControlProperties? _ControlProperties;

@@ -14,7 +14,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   [OpenXmlProperty(nameof(DXO16DCD.TxPrTextBody.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => _BodyProperties ??= GetProperty<BodyProperties?>(GetBackstageElement()?.BodyProperties);
+    get => _BodyProperties ??= (BodyProperties?)GetProperty<BodyProperties?>(GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
   }
 
@@ -26,7 +26,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   [OpenXmlProperty(nameof(DXO16DCD.TxPrTextBody.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => _ListStyle ??= GetProperty<ListStyle?>(GetBackstageElement()?.ListStyle);
+    get => _ListStyle ??= (ListStyle?)GetProperty<ListStyle?>(GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
   }
 

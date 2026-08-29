@@ -75,7 +75,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   [OpenXmlProperty(nameof(DXD.Anchor.X))]
   public Int64? X
   {
-    get => _X ??= GetProperty<Int64?>(GetBackstageElement()?.X);
+    get => _X ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.X);
     set => UpdateField(ref _X, value, nameof(X));
   }
   private Int64? _X;
@@ -111,7 +111,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   [OpenXmlProperty(nameof(DXD.Anchor.Y))]
   public Int64? Y
   {
-    get => _Y ??= GetProperty<Int64?>(GetBackstageElement()?.Y);
+    get => _Y ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Y);
     set => UpdateField(ref _Y, value, nameof(Y));
   }
   private Int64? _Y;
@@ -152,7 +152,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   [OpenXmlProperty(nameof(DXD.Anchor.Z))]
   public Int64? Z
   {
-    get => _Z ??= GetProperty<Int64?>(GetBackstageElement()?.Z);
+    get => _Z ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value, nameof(Z));
   }
   private Int64? _Z;
