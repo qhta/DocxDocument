@@ -83,7 +83,7 @@ public partial interface IAxisTitle : IChartTitle
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxistitle.border?view=office-pia"/>
   public new IBorder Border { get; }
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxistitle.name?view=office-pia"/>
   public new string Name { get; }

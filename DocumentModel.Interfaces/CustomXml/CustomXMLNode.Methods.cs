@@ -10,7 +10,7 @@ public partial interface ICustomXMLNode : IModelObject
   /// <summary>
   /// Invokes `AppendChildNode`.
   /// </summary>
-  /// <param name="Name">The `Name` parameter.</param>
+  /// <param name="Name">The `FontName` parameter.</param>
   /// <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
   /// <param name="NodeType">The `NodeType` parameter.</param>
   /// <param name="NodeValue">The `NodeValue` parameter.</param>
@@ -38,7 +38,7 @@ public partial interface ICustomXMLNode : IModelObject
   /// <summary>
   /// Invokes `InsertNodeBefore`.
   /// </summary>
-  /// <param name="Name">The `Name` parameter.</param>
+  /// <param name="Name">The `FontName` parameter.</param>
   /// <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
   /// <param name="NodeType">The `NodeType` parameter.</param>
   /// <param name="NodeValue">The `NodeValue` parameter.</param>
@@ -65,7 +65,7 @@ public partial interface ICustomXMLNode : IModelObject
   /// Invokes `ReplaceChildNode`.
   /// </summary>
   /// <param name="OldNode">The `OldNode` parameter.</param>
-  /// <param name="Name">The `Name` parameter.</param>
+  /// <param name="Name">The `FontName` parameter.</param>
   /// <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
   /// <param name="NodeType">The `NodeType` parameter.</param>
   /// <param name="NodeValue">The `NodeValue` parameter.</param>

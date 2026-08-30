@@ -17,7 +17,7 @@ public partial interface ITrendlines : IModelObject
   /// <param name="Intercept">The `Intercept` parameter.</param>
   /// <param name="DisplayEquation">The `DisplayEquation` parameter.</param>
   /// <param name="DisplayRSquared">The `DisplayRSquared` parameter.</param>
-  /// <param name="Name">The `Name` parameter.</param>
+  /// <param name="Name">The `FontName` parameter.</param>
   /// <returns>The result of the operation.</returns>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.trendlines.add?view=office-pia"/>
   public ITrendline Add

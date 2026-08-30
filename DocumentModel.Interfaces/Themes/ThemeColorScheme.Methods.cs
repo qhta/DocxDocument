@@ -28,7 +28,7 @@ public partial interface IThemeColorScheme : IModelObject
   /// <summary>
   /// Invokes `GetCustomColor`.
   /// </summary>
-  /// <param name="Name">The `Name` parameter.</param>
+  /// <param name="Name">The `FontName` parameter.</param>
   /// <returns>The result of the operation.</returns>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.themecolorscheme.getcustomcolor?view=office-pia"/>
   public int GetCustomColor(string Name);

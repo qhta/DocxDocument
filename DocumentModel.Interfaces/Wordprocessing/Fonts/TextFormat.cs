@@ -101,7 +101,7 @@ public partial interface ITextFormat
   /// The name of the font.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.name?view=word-pia"/>
-  public string? Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontName { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   /// <summary>
   /// The position of text (in points) relative to the baseline. A positive number raises the text, and a negative number lowers it.
@@ -177,22 +177,34 @@ public partial interface ITextFormat
   public bool? DisableCharacterSpaceGrid { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   /// <summary>
-  /// The name of the font for East Asian scripts.
-  /// </summary>
-  /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.namefareast?view=word-pia"/>
-  public string? NameFarEast { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-
-  /// <summary>
   /// The name of the font for used for Latin text (characters with character codes from 0 (zero) through 127).
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameascii?view=word-pia"/>
-  public string? NameAscii { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontNameAscii { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   /// <summary>
-  /// The name of the font for characters with character codes from 128 through 255.
+  /// The name of the font for used for High ANSI text (characters with character codes from 128 through 255).
+  /// This property was defined in PIA as `NameOther` but was renamed to `FontNameHighAnsi` to avoid confusion with the `Name` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameother?view=word-pia"/>
-  public string? NameOther { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontNameHighAnsi { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+
+  /// <summary>
+  /// The name of the font for characters in Complex scripts.
+  /// </summary>
+  public string? FontNameCS { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+
+  /// <summary>
+  /// The name of the font for East Asian scripts.
+  /// </summary>
+  /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.namefareast?view=word-pia"/>
+  public string? FontNameEA { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+
+  /// <summary>
+  /// The font type hint for the specified TextFormat object.
+  /// The font type hint is used in a font selection process to determine the appropriate font to use for a given character or script.
+  /// </summary>
+  public FontTypeHint? FontTypeHint { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   /// <summary>
   /// The 24-bit color for the specified TextFormat object.

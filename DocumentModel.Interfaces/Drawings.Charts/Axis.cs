@@ -228,7 +228,7 @@ public partial interface IAxis : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxis.border?view=office-pia"/>
   public IBorder Border { get; }
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxis.name?view=office-pia"/>
   public string Name { get; }

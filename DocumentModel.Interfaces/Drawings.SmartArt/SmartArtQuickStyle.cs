@@ -13,7 +13,7 @@ public partial interface ISmartArtQuickStyle : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.smartartquickstyle.id?view=office-pia"/>
   public string Id { get; }
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.smartartquickstyle.name?view=office-pia"/>
   public string Name { get; }

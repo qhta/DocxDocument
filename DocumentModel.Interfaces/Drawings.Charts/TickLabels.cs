@@ -13,7 +13,7 @@ public partial interface ITickLabels : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoticklabels.font?view=office-pia"/>
   public IChartFont Font { get; }
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoticklabels.name?view=office-pia"/>
   public string Name { get; }

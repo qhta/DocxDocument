@@ -8,7 +8,7 @@ namespace DocumentModel.Drawings.Charts;
 public partial interface IChartArea : IModelObject
 {
   /// <summary>
-  /// Gets or sets the `Name` property.
+  /// Gets or sets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsochartarea.name?view=office-pia"/>
   public string Name { get; }

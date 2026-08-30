@@ -339,7 +339,7 @@
         </member>
         <member name="P:DocumentModel.Properties.IMetaProperty.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.metaproperty.name?view=office-pia"/>
         </member>
@@ -617,7 +617,7 @@
         </member>
         <member name="P:DocumentModel.Application.IWebComponent.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.webcomponent.name?view=office-pia"/>
         </member>
@@ -676,7 +676,7 @@
         </member>
         <member name="P:DocumentModel.Application.IWebComponentFormat.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.webcomponentformat.name?view=office-pia"/>
         </member>
@@ -718,7 +718,7 @@
         </member>
         <member name="P:DocumentModel.Application.IWebComponentProperties.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.webcomponentproperties.name?view=office-pia"/>
         </member>
@@ -6696,7 +6696,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.size?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.ITextFormat.Name">
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontName">
             <summary>
             The name of the font.
             </summary>
@@ -6774,23 +6774,35 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.disablecharacterspacegrid?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.ITextFormat.NameFarEast">
-            <summary>
-            The name of the font for East Asian scripts.
-            </summary>
-            <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.namefareast?view=word-pia"/>
-        </member>
-        <member name="P:DocumentModel.Wordprocessing.ITextFormat.NameAscii">
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontNameAscii">
             <summary>
             The name of the font for used for Latin text (characters with character codes from 0 (zero) through 127).
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameascii?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.ITextFormat.NameOther">
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontNameHighAnsi">
             <summary>
-            The name of the font for characters with character codes from 128 through 255.
+            The name of the font for used for High ANSI text (characters with character codes from 128 through 255).
+            This property was defined in PIA as `NameOther` but was renamed to `FontNameHighAnsi` to avoid confusion with the `Name` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameother?view=word-pia"/>
+        </member>
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontNameCS">
+            <summary>
+            The name of the font for characters in Complex scripts.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontNameEA">
+            <summary>
+            The name of the font for East Asian scripts.
+            </summary>
+            <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.namefareast?view=word-pia"/>
+        </member>
+        <member name="P:DocumentModel.Wordprocessing.ITextFormat.FontTypeHint">
+            <summary>
+            The font type hint for the specified TextFormat object.
+            The font type hint is used in a font selection process to determine the appropriate font to use for a given character or script.
+            </summary>
         </member>
         <member name="P:DocumentModel.Wordprocessing.ITextFormat.Color">
             <summary>
@@ -17200,7 +17212,7 @@
             <summary>
             Invokes `AppendChildNode`.
             </summary>
-            <param name="Name">The `Name` parameter.</param>
+            <param name="Name">The `FontName` parameter.</param>
             <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
             <param name="NodeType">The `NodeType` parameter.</param>
             <param name="NodeValue">The `NodeValue` parameter.</param>
@@ -17230,7 +17242,7 @@
             <summary>
             Invokes `InsertNodeBefore`.
             </summary>
-            <param name="Name">The `Name` parameter.</param>
+            <param name="Name">The `FontName` parameter.</param>
             <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
             <param name="NodeType">The `NodeType` parameter.</param>
             <param name="NodeValue">The `NodeValue` parameter.</param>
@@ -17257,7 +17269,7 @@
             Invokes `ReplaceChildNode`.
             </summary>
             <param name="OldNode">The `OldNode` parameter.</param>
-            <param name="Name">The `Name` parameter.</param>
+            <param name="Name">The `FontName` parameter.</param>
             <param name="NamespaceURI">The `NamespaceURI` parameter.</param>
             <param name="NodeType">The `NodeType` parameter.</param>
             <param name="NodeValue">The `NodeValue` parameter.</param>
@@ -17695,7 +17707,7 @@
         </member>
         <member name="P:DocumentModel.CustomXml.ICustomXMLValidationError.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.customxmlvalidationerror.name?view=office-pia"/>
         </member>
@@ -18167,7 +18179,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IAxis.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxis.name?view=office-pia"/>
         </member>
@@ -18293,7 +18305,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IAxisTitle.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoaxistitle.name?view=office-pia"/>
         </member>
@@ -19096,7 +19108,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IChartArea.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsochartarea.name?view=office-pia"/>
         </member>
@@ -19850,7 +19862,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IChartTitle.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsocharttitle.name?view=office-pia"/>
         </member>
@@ -19934,7 +19946,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.ICorners.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsocorners.name?view=office-pia"/>
         </member>
@@ -19957,7 +19969,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IDataLabel.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodatalabel.name?view=office-pia"/>
         </member>
@@ -20215,7 +20227,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IDataLabels.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodatalabels.name?view=office-pia"/>
         </member>
@@ -20587,7 +20599,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IDisplayUnitLabel.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodisplayunitlabel.name?view=office-pia"/>
         </member>
@@ -20671,7 +20683,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IDownBars.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodownbars.name?view=office-pia"/>
         </member>
@@ -20725,7 +20737,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IDropLines.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodroplines.name?view=office-pia"/>
         </member>
@@ -20765,7 +20777,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IErrorBars.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoerrorbars.name?view=office-pia"/>
         </member>
@@ -20879,7 +20891,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IGridLines.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.gridlines.name?view=office-pia"/>
         </member>
@@ -20921,7 +20933,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IHiLoLines.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsohilolines.name?view=office-pia"/>
         </member>
@@ -21037,7 +21049,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.ILegend.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsolegend.name?view=office-pia"/>
         </member>
@@ -21395,7 +21407,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IPlotArea.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoplotarea.name?view=office-pia"/>
         </member>
@@ -21623,7 +21635,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.ISeries.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoseries.name?view=office-pia"/>
         </member>
@@ -21938,7 +21950,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.ISeriesLines.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoserieslines.name?view=office-pia"/>
         </member>
@@ -21986,7 +21998,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.ITickLabels.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoticklabels.name?view=office-pia"/>
         </member>
@@ -22119,7 +22131,7 @@
             <param name="Intercept">The `Intercept` parameter.</param>
             <param name="DisplayEquation">The `DisplayEquation` parameter.</param>
             <param name="DisplayRSquared">The `DisplayRSquared` parameter.</param>
-            <param name="Name">The `Name` parameter.</param>
+            <param name="Name">The `FontName` parameter.</param>
             <returns>The result of the operation.</returns>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.trendlines.add?view=office-pia"/>
         </member>
@@ -22135,7 +22147,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IUpBars.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoupbars.name?view=office-pia"/>
         </member>
@@ -22189,7 +22201,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.Charts.IWalls.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsowalls.name?view=office-pia"/>
         </member>
@@ -22598,7 +22610,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.SmartArt.ISmartArtColor.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.smartartcolor.name?view=office-pia"/>
         </member>
@@ -22634,7 +22646,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.SmartArt.ISmartArtLayout.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.smartartlayout.name?view=office-pia"/>
         </member>
@@ -22796,7 +22808,7 @@
         </member>
         <member name="P:DocumentModel.Drawings.SmartArt.ISmartArtQuickStyle.Name">
             <summary>
-            Gets the `Name` property.
+            Gets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.smartartquickstyle.name?view=office-pia"/>
         </member>
@@ -23032,13 +23044,13 @@
         </member>
         <member name="P:DocumentModel.Drawings.Text.IFont.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.name?view=office-pia"/>
         </member>
         <member name="P:DocumentModel.Drawings.Text.IFont.NameAscii">
             <summary>
-            Gets or sets the `NameAscii` property.
+            Gets or sets the `FontNameAscii` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.nameascii?view=office-pia"/>
         </member>
@@ -23050,13 +23062,13 @@
         </member>
         <member name="P:DocumentModel.Drawings.Text.IFont.NameFarEast">
             <summary>
-            Gets or sets the `NameFarEast` property.
+            Gets or sets the `FontNameEA` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.namefareast?view=office-pia"/>
         </member>
         <member name="P:DocumentModel.Drawings.Text.IFont.NameOther">
             <summary>
-            Gets or sets the `NameOther` property.
+            Gets or sets the `FontNameCS` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.nameother?view=office-pia"/>
         </member>
@@ -23590,7 +23602,7 @@
             <summary>
             Invokes `InsertSymbol`.
             </summary>
-            <param name="FontName">The `Name` parameter.</param>
+            <param name="FontName">The `FontName` parameter.</param>
             <param name="CharNumber">The `CharNumber` parameter.</param>
             <param name="Unicode">The `Unicode` parameter.</param>
             <returns>The result of the operation.</returns>
@@ -27963,7 +27975,7 @@
             <summary>
             Invokes `GetCustomColor`.
             </summary>
-            <param name="Name">The `Name` parameter.</param>
+            <param name="Name">The `FontName` parameter.</param>
             <returns>The result of the operation.</returns>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.themecolorscheme.getcustomcolor?view=office-pia"/>
         </member>
@@ -27996,7 +28008,7 @@
         </member>
         <member name="P:DocumentModel.Themes.IThemeFont.Name">
             <summary>
-            Gets or sets the `Name` property.
+            Gets or sets the `FontName` property.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.themefont.name?view=office-pia"/>
         </member>
@@ -28148,13 +28160,13 @@
             <summary>
             Used to attach built-in property name to the property in document properties collection. 
             </summary>
-            <param name="name">Name of the built-in property.</param>
+            <param name="name">FontName of the built-in property.</param>
         </member>
         <member name="M:DocumentModel.MultiCategoryAttribute.#ctor(System.String)">
             <summary>
             Used to attach built-in property name to the property in document properties collection. 
             </summary>
-            <param name="name">Name of the built-in property.</param>
+            <param name="name">FontName of the built-in property.</param>
         </member>
         <member name="P:DocumentModel.MultiCategoryAttribute.Name">
             <summary>

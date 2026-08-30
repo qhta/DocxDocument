@@ -14,7 +14,7 @@ namespace DocumentModel.CustomXml;
 public partial interface ICustomXMLValidationError : IModelObject
 {
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.customxmlvalidationerror.name?view=office-pia"/>
   public string Name { get; }

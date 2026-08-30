@@ -150,12 +150,12 @@ public partial interface IFont : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.embedded?view=office-pia"/>
   public TriState Embedded { get; }
   /// <summary>
-  /// Gets or sets the `Name` property.
+  /// Gets or sets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.name?view=office-pia"/>
   public string Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
-  /// Gets or sets the `NameAscii` property.
+  /// Gets or sets the `FontNameAscii` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.nameascii?view=office-pia"/>
   public string NameAscii { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
@@ -165,12 +165,12 @@ public partial interface IFont : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.namecomplexscript?view=office-pia"/>
   public string NameComplexScript { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
-  /// Gets or sets the `NameFarEast` property.
+  /// Gets or sets the `FontNameEA` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.namefareast?view=office-pia"/>
   public string NameFarEast { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
-  /// Gets or sets the `NameOther` property.
+  /// Gets or sets the `FontNameCS` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.font2.nameother?view=office-pia"/>
   public string NameOther { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }

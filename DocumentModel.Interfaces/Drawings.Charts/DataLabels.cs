@@ -7,7 +7,7 @@ namespace DocumentModel.Drawings.Charts;
 public partial interface IDataLabels : IEnumerable
 {
   /// <summary>
-  /// Gets or sets the `Name` property.
+  /// Gets or sets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsodatalabels.name?view=office-pia"/>
   public string Name { get; }

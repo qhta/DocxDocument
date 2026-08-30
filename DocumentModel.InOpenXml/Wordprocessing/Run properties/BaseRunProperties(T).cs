@@ -29,6 +29,8 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [OpenXmlElement(typeof(DXW.RunFonts))]
   [MultiCategory("Fonts and attributes")]
+  [XmlIgnore]
+  [JsonIgnore]
   public RunFonts? RunFonts
   {
     get => _RunFonts ??= GetElement<DMW.RunFonts, DXW.RunFonts>(GetBackstageElement()); 

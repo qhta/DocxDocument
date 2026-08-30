@@ -10,7 +10,7 @@ namespace DocumentModel.Wordprocessing;
 public enum FontProperties
 {
   /// <summary>TextFormat name</summary>
-  [OpenXmlEnumValue("Name")]
+  [OpenXmlEnumValue("FontName")]
   Name = 1,
   /// <summary>TextFormat size</summary>
   [OpenXmlEnumValue("Size")]

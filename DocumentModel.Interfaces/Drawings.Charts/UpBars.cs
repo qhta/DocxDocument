@@ -8,7 +8,7 @@ namespace DocumentModel.Drawings.Charts;
 public partial interface IUpBars : IModelObject
 {
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoupbars.name?view=office-pia"/>
   public string Name { get; }

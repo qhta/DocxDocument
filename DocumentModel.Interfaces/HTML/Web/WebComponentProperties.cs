@@ -13,7 +13,7 @@ public partial interface IWebComponentProperties : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.webcomponentproperties.shape?view=office-pia"/>
   public object Shape { get; }
   /// <summary>
-  /// Gets or sets the `Name` property.
+  /// Gets or sets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.webcomponentproperties.name?view=office-pia"/>
   public string Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }

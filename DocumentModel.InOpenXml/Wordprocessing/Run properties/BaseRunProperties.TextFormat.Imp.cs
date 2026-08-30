@@ -8,28 +8,136 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
 {
 
   /// <summary>
-  /// The name of the font.
+  /// The name of the font for all scripts (Latin, East Asian, and Complex scripts).
+  /// If all four font names (FontNameHighAnsi, FontNameAscii, FontNameEA, and FontNameCS) are the same, this property returns that font name; otherwise, it returns null.
+  /// When setting this property, it sets all four font names to the specified value.
   /// </summary>
-  /// <seealso cref="https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.name?view=word-pia"/>
-  string? ITextFormat.Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-
-  /// <summary>
-  /// The name of the font for East Asian scripts.
-  /// </summary>
-  /// <seealso cref="https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.namefareast?view=word-pia"/>
-  string? ITextFormat.NameFarEast { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontName
+  {
+    get
+    {
+      var fontNameHighAnsi = FontNameHighAnsi;
+      var fontNameAscii = FontNameAscii;
+      var fontNameEA = FontNameEA;
+      var fontNameCS = FontNameCS;
+      if (fontNameHighAnsi == fontNameAscii && fontNameHighAnsi == fontNameEA && fontNameHighAnsi == fontNameCS)
+        return fontNameHighAnsi;
+      return null;
+    }
+    set
+    {
+      FontNameHighAnsi = value;
+      FontNameAscii = value;
+      FontNameEA = value;
+      FontNameCS = value;
+    }
+  }
 
   /// <summary>
   /// The name of the font for used for Latin text (characters with character codes from 0 (zero) through 127).
+  /// It uses the AsciiTheme property of the RunFonts class to determine the font name based on the theme, or it uses the Ascii property for a specific font name.
   /// </summary>
-  /// <seealso cref="https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameascii?view=word-pia"/>
-  string? ITextFormat.NameAscii { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontNameAscii
+  {
+    get => this.RunFonts?.AsciiTheme?.ToString() ?? this.RunFonts?.Ascii;
+    set
+    {
+      var runFonts = this.RunFonts ??= new RunFonts();
+      if (Enum.TryParse<ThemeFont>(value, out var AsciiTheme))
+      {
+        runFonts.AsciiTheme = AsciiTheme;
+        runFonts.Ascii = null;
+      }
+      else
+      {
+        runFonts.Ascii = value;
+        runFonts.AsciiTheme = null;
+      }
+    }
+  }
+
 
   /// <summary>
-  /// The name of the font for characters with character codes from 128 through 255.
+  /// The name of the font in High ANSI (Latin) text.
+  /// It uses the HighAnsiTheme property of the RunFonts class to determine the font name based on the theme, or it uses the HighAnsi property for a specific font name.
   /// </summary>
-  /// <seealso cref="https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.nameother?view=word-pia"/>
-  string? ITextFormat.NameOther { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public string? FontNameHighAnsi
+  {
+    get => this.RunFonts?.HighAnsiTheme?.ToString() ?? this.RunFonts?.HighAnsi;
+    set
+    {
+      var runFonts = this.RunFonts ??= new RunFonts();
+      if (Enum.TryParse<ThemeFont>(value, out var highAnsiTheme))
+      {
+        runFonts.HighAnsiTheme = highAnsiTheme;
+        runFonts.HighAnsi = null;
+      }
+      else
+      {
+        runFonts.HighAnsi = value;
+        runFonts.HighAnsiTheme = null;
+      }
+    }
+  }
+  /// <summary>
+  /// The name of the font for East Asian scripts.
+  /// It uses the EastAsiaTheme property of the RunFonts class to determine the font name based on the theme, or it uses the EastAsia property for a specific font name.
+  /// </summary>
+  public string? FontNameEA
+  {
+    get => this.RunFonts?.EastAsiaTheme?.ToString() ?? this.RunFonts?.EastAsia;
+    set
+    {
+      var runFonts = this.RunFonts ??= new RunFonts();
+      if (Enum.TryParse<ThemeFont>(value, out var EastAsiaTheme))
+      {
+        runFonts.EastAsiaTheme = EastAsiaTheme;
+        runFonts.EastAsia = null;
+      }
+      else
+      {
+        runFonts.EastAsia = value;
+        runFonts.EastAsiaTheme = null;
+      }
+    }
+  }
+
+  /// <summary>
+  /// The name of the font for Complex scripts.
+  /// It uses the ComplexScriptTheme property of the RunFonts class to determine the font name based on the theme, or it uses the ComplexScript property for a specific font name.
+  /// </summary>
+  public string? FontNameCS
+  {
+    get => this.RunFonts?.ComplexScriptTheme?.ToString() ?? this.RunFonts?.ComplexScript;
+    set
+    {
+      var runFonts = this.RunFonts ??= new RunFonts();
+      if (Enum.TryParse<ThemeFont>(value, out var ComplexScriptTheme))
+      {
+        runFonts.ComplexScriptTheme = ComplexScriptTheme;
+        runFonts.ComplexScript = null;
+      }
+      else
+      {
+        runFonts.ComplexScript = value;
+        runFonts.ComplexScriptTheme = null;
+      }
+    }
+  }
+
+  /// <summary>
+  /// Gets or sets the font type hint for the text.
+  /// </summary>
+  public FontTypeHint? FontTypeHint
+  {
+    get => this.RunFonts?.Hint;
+    set
+    {
+      var runFonts = this.RunFonts ??= new RunFonts();
+      runFonts.Hint = value;
+    }
+
+  }
 
   /// <summary>
   /// The font size in points.

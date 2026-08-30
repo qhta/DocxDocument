@@ -102,7 +102,7 @@ public partial interface ISeries : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoseries.markerstyle?view=office-pia"/>
   public MarkerStyle MarkerStyle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
-  /// Gets or sets the `Name` property.
+  /// Gets or sets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.imsoseries.name?view=office-pia"/>
   public string Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }

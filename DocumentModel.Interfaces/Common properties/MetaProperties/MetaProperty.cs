@@ -12,7 +12,7 @@ public partial interface IMetaProperty : IModelObject
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.metaproperty.value?view=office-pia"/>
   public object Value { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
-  /// Gets the `Name` property.
+  /// Gets the `FontName` property.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.metaproperty.name?view=office-pia"/>
   public string Name { get; }
