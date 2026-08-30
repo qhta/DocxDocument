@@ -95,6 +95,15 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Body items count is zero");
       return false;
     }
+    //var featuresFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "Features.txt");
+    //using var featuresFile = File.CreateText(featuresFileName);
+    //foreach (var featuresEntry in ModelElement.TypeFeatures)
+    //{
+    //  foreach (var feature in featuresEntry.Value)
+    //  {
+    //    featuresFile.WriteLine($"{featuresEntry.Key},{feature.Key},{feature.Value}");
+    //  }
+    //}
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }

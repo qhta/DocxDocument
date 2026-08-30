@@ -1,3 +1,6 @@
+using DocumentFormat.OpenXml.Features;
+using DocumentFormat.OpenXml.Spreadsheet;
+
 using DocumentModel.BaseConverters;
 
 using Qhta.OpenXmlTools;
@@ -631,12 +634,27 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     OpenXmlModelConverter.UpdateOpenXmlProperty(this, modelProperty, updatableObject, openXmlProperty);
   }
 
+  ///// <summary>
+  ///// Gets a dictionary of type features for the current model element type. The keys are Type objects representing the feature types, and the values are objects representing the feature instances. This dictionary can be used to store and retrieve additional metadata or behavior associated with specific types in the model.
+  ///// </summary>
+  //public static Dictionary<Type, IFeatureCollection> TypeFeatures = new Dictionary<Type, IFeatureCollection>();
+
   /// <summary>
   /// Sets the underlying Open XML element that can be updated by this model element. This method allows the model to be associated with a specific data source, which may be an OpenXmlElement or another type of object. If null is passed, the model will not have an updatable element.
   /// </summary>
   /// <param name="element">The Open XML element or other object to associate with this model element. Can be null to clear the current association.</param>
   /// <param name="context">The context in which to set the updatable element.</param>
-  public void SetBackstageObject(object? element, object? context) => _BackstageObject = element;
+  public void SetBackstageObject(object? element, object? context)
+  {
+    //if (element is DX.OpenXmlElement openXmlElement)
+    //{
+    //  if (!TypeFeatures.ContainsKey(openXmlElement.GetType()))
+    //  {
+    //    TypeFeatures.Add(openXmlElement.GetType(), openXmlElement.Features);
+    //  }
+    //}
+    _BackstageObject = element;
+  }
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.

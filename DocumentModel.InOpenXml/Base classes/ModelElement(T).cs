@@ -43,7 +43,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
   protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
-    _HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>()?.IsEnabled == true;
+    _HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>(true)?.IsEnabled == true;
     SetBackstageObject((OpenXmlType?)openXmlElement, null);
   }
 

@@ -7,9 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Paragraph))]
-[DirectAccess]
-[ContentProperty(nameof(Items))]
-public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IStoryContent, ITableCellContent, ISdtBlockContent,
+public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentObject, IStoryContent, ITableCellContent, ISdtBlockContent,
   ICustomXmlBlockContent, ICommentContent, IBidirectionalContent
 {
 
@@ -161,23 +159,6 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
   }
 
   private ParagraphProperties? _ParagraphProperties;
-
-  /// <summary>
-  /// Collection of items.
-  /// </summary>
-  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageElement());
-
-  private ContentItemsCollection? _Items;
-
-
-  /// <summary>
-  /// Adds a new ModelElement to the paragraph's items collection.
-  /// </summary>
-  /// <param name="element">The ModelElement to add to the paragraph's items collection.</param>
-  public void Add(ModelElement element)
-  {
-    Items.AddModelElement(element);
-  }
 
   /// <summary>
   /// Gets a collection of runs within the paragraph, providing access to all run elements contained in the paragraph's items.
