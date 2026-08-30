@@ -6,7 +6,7 @@ public partial class Paragraph: IXmlSerializableObject
   private static readonly Type[] acceptedTypes =
     [typeof(Run), typeof(BookmarkStart), typeof(BookmarkEnd), typeof(CommentRangeStart), typeof(CommentRangeEnd),
       typeof(SimpleField), typeof(SdtRun), typeof(Hyperlink), 
-      typeof(DMM.OfficeMath),
+      typeof(DMM.OfficeMath), typeof(DMM.Paragraph)
     ];
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class Paragraph: IXmlSerializableObject
 
     if (acceptedTypes.Contains(itemType))
       return true;
-    Debug.WriteLine($"Checking if Paragraph {this.ParagraphId} accepts XML item of type: {itemType.FullName}");
+    Debug.WriteLine($"Paragraph {this.ParagraphId} does not accept XML item of type: {itemType.FullName}");
     return false;
   }
 

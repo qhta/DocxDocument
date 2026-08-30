@@ -7,7 +7,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.BookmarkEnd))]
 [DataContract]
 [XmlRoot("BookmarkEnd", Namespace = "DocumentModel.Wordprocessing")]
-[SpecificClass]
 public class BookmarkEnd: MarkupEndRangeElement<DXW.BookmarkEnd, DXW.BookmarkStart>, ICommonContent
 {
 

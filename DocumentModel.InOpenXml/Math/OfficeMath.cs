@@ -17,13 +17,25 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.OfficeMath))]
 [DataContract]
 [XmlRoot("OfficeMath", Namespace = "DocumentModel.Math")]
-public class OfficeMath : ModelElement<DXM.OfficeMath>, /*IElementCollection<IOfficeMathContent>, */ ICommonMathContent, IMathParagraphContent
+[DirectAccess]
+[ContentProperty(nameof(Items))]
+public class OfficeMath : ModelElement<DXM.OfficeMath>, ICommonMathContent, IMathParagraphContent
 {
 
   /// <summary>
-  ///  Collection of Paragraph items, which can include various mathematical elements.
+  ///  Collection of Content items, which can include various mathematical elements.
   /// </summary>
-  public OpenMathItemsCollection Items => _Items ??= new OpenMathItemsCollection(this, GetBackstageElement());
+  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageElement());
 
-  private OpenMathItemsCollection? _Items;
+  private ContentItemsCollection? _Items;
+
+
+  /// <summary>
+  /// Adds a new ModelElement to the paragraph's items collection.
+  /// </summary>
+  /// <param name="element">The ModelElement to add to the paragraph's items collection.</param>
+  public void Add(ModelElement element)
+  {
+    Items.AddModelElement(element);
+  }
 }

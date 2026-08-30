@@ -5,10 +5,13 @@ namespace DocumentModel.Math;
 ///   The oMath containers of a display math zone are not themselves considered inline math zones.
 /// </summary>
 [OpenXmlType(typeof(DXM.Paragraph))]
-[DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Math")]
+[DataContract]
+[DirectAccess]
+[ContentProperty(nameof(Items))]
 public partial class Paragraph : ModelElement<DXM.Paragraph>, ICommonMathContent
 {
+
   /// <summary>
   ///   Office Math Paragraph Properties.
   /// </summary>
@@ -23,9 +26,17 @@ public partial class Paragraph : ModelElement<DXM.Paragraph>, ICommonMathContent
   /// <summary>
   ///  Collection of Paragraph items, which can include various mathematical elements.
   /// </summary>
-  public ParagraphItemsCollection Items => _Items ??= new ParagraphItemsCollection(this, GetBackstageElement());
+  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageElement());
 
-  private ParagraphItemsCollection? _Items;
+  private ContentItemsCollection? _Items;
 
 
+  /// <summary>
+  /// Adds a new ModelElement to the paragraph's items collection.
+  /// </summary>
+  /// <param name="element">The ModelElement to add to the paragraph's items collection.</param>
+  public void Add(ModelElement element)
+  {
+    Items.AddModelElement(element);
+  }
 }

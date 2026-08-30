@@ -7,7 +7,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.BookmarkStart))]
 [DataContract]
 [XmlRoot("BookmarkStart", Namespace = "DocumentModel.Wordprocessing")]
-[SpecificClass]
 public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, DXW.BookmarkEnd>
 {
   /// <summary>

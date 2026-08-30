@@ -7,32 +7,11 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Paragraph))]
-[SpecificClass]
-[DirectAccess(true)]
+[DirectAccess]
 [ContentProperty(nameof(Items))]
 public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IStoryContent, ITableCellContent, ISdtBlockContent,
   ICustomXmlBlockContent, ICommentContent, IBidirectionalContent
 {
-  /// <summary>
-  /// Initializes a new instance of the Paragraph class.
-  /// </summary>
-  /// <remarks>This constructor creates a new paragraph element using the default settings. Use this constructor
-  /// when you want to create a new paragraph in a document without copying from an existing one.</remarks>
-  public Paragraph(): base() { }
-
-  /// <summary>
-  /// Initializes a new instance of the Paragraph class with the specified parent object.
-  /// </summary>
-  /// <param name = "parent">The parent object that will contain this Paragraph instance. This parameter establishes the hierarchical relationship
-  /// within the object model and cannot be null.</param>
-  /// <param name = "openXmlElement">The OpenXmlCompositeElement that provides the XML data for the Paragraph instance. Cannot be null.</param>
-  public Paragraph(ModelElement parent, DX.OpenXmlCompositeElement? openXmlElement): base(parent, openXmlElement) { }
-
-  /// <summary>
-  /// Initializes a new instance of the Paragraph class using the specified OpenXmlCompositeElement.  
-  /// </summary>
-  /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the Paragraph.</param>
-  public Paragraph(DX.OpenXmlCompositeElement openXmlElement): base(openXmlElement) { }
 
   private DXW.Paragraph? _openXmlParagraph => GetBackstageElement();
 
@@ -186,71 +165,19 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
   /// <summary>
   /// Collection of items.
   /// </summary>
-  [XmlArray("Items")]
-  [XmlArrayItem("m:Accent", typeof(DMM.Accent))]
-  [XmlArrayItem("m:Bar", typeof(DMM.Bar))]
-  [XmlArrayItem("m:BorderBox", typeof(DMM.BorderBox))]
-  [XmlArrayItem("m:Box", typeof(DMM.Box))]
-  [XmlArrayItem("m:Delimiter", typeof(DMM.Delimiter))]
-  [XmlArrayItem("m:EquationArray", typeof(DMM.EquationArray))]
-  [XmlArrayItem("m:Fraction", typeof(DMM.Fraction))]
-  [XmlArrayItem("m:MathFunction", typeof(DMM.Function))]
-  [XmlArrayItem("m:GroupChar", typeof(DMM.GroupChar))]
-  [XmlArrayItem("m:LimitLower", typeof(DMM.LimitLower))]
-  [XmlArrayItem("m:LimitUpper", typeof(DMM.LimitUpper))]
-  [XmlArrayItem("m:Matrix", typeof(DMM.Matrix))]
-  [XmlArrayItem("m:Nary", typeof(DMM.Nary))]
-  [XmlArrayItem("m:OfficeMath", typeof(DMM.OfficeMath))]
-  [XmlArrayItem("m:Paragraph", typeof(DMM.Paragraph))]
-  [XmlArrayItem("m:Phantom", typeof(DMM.Phantom))]
-  [XmlArrayItem("m:Run", typeof(DMM.Run))]
-  [XmlArrayItem("m:Radical", typeof(DMM.Radical))]
-  [XmlArrayItem("m:PreSubSuper", typeof(DMM.PreSubSuper))]
-  [XmlArrayItem("m:Subscript", typeof(DMM.Subscript))]
-  [XmlArrayItem("m:SubSuperscript", typeof(DMM.SubSuperscript))]
-  [XmlArrayItem("m:Superscript", typeof(DMM.Superscript))]
-  [XmlArrayItem("BidirectionalOverride", typeof(DMW.BidirectionalOverride))]
-  [XmlArrayItem("BookmarkStart", typeof(DMW.BookmarkStart))]
-  [XmlArrayItem("ContentPart", typeof(DMW.ContentPart))]
-  [XmlArrayItem("CustomXmlRun", typeof(DMW.CustomXmlRun))]
-  [XmlArrayItem("BidirectionalEmbedding", typeof(DMW.BidirectionalEmbedding))]
-  [XmlArrayItem("Hyperlink", typeof(DMW.Hyperlink))]
-  [XmlArrayItem("CustomXmlInsRangeEnd", typeof(DMW.CustomXmlInsRangeEnd))]
-  [XmlArrayItem("CustomXmlDelRangeEnd", typeof(DMW.CustomXmlDelRangeEnd))]
-  [XmlArrayItem("CustomXmlMoveFromRangeEnd", typeof(DMW.CustomXmlMoveFromRangeEnd))]
-  [XmlArrayItem("CustomXmlMoveToRangeEnd", typeof(DMW.CustomXmlMoveToRangeEnd))]
-  [XmlArrayItem("CustomXmlConflictInsertionRangeEnd", typeof(DMW.CustomXmlConflictInsertionRangeEnd))]
-  [XmlArrayItem("CustomXmlConflictDeletionRangeEnd", typeof(DMW.CustomXmlConflictDeletionRangeEnd))]
-  [XmlArrayItem("BookmarkEnd", typeof(DMW.BookmarkEnd))]
-  [XmlArrayItem("CommentRangeStart", typeof(DMW.CommentRangeStart))]
-  [XmlArrayItem("CommentRangeEnd", typeof(DMW.CommentRangeEnd))]
-  [XmlArrayItem("MoveFromRangeEnd", typeof(DMW.MoveFromRangeEnd))]
-  [XmlArrayItem("MoveToRangeEnd", typeof(DMW.MoveToRangeEnd))]
-  [XmlArrayItem("MoveFromRangeStart", typeof(DMW.MoveFromRangeStart))]
-  [XmlArrayItem("MoveToRangeStart", typeof(DMW.MoveToRangeStart))]
-  [XmlArrayItem("PermEnd", typeof(DMW.PermEnd))]
-  [XmlArrayItem("PermStart", typeof(DMW.PermStart))]
-  [XmlArrayItem("ParagraphProperties", typeof(DMW.ParagraphProperties))]
-  [XmlArrayItem("ProofError", typeof(DMW.ProofError))]
-  [XmlArrayItem("Run", typeof(DMW.Run))]
-  [XmlArrayItem("SubDocumentReference", typeof(DMW.SubDocumentReference))]
-  [XmlArrayItem("InsertedRun", typeof(DMW.InsertedRun))]
-  [XmlArrayItem("DeletedRun", typeof(DMW.DeletedRun))]
-  [XmlArrayItem("MoveFromRun", typeof(DMW.MoveFromRun))]
-  [XmlArrayItem("MoveToRun", typeof(DMW.MoveToRun))]
-  [XmlArrayItem("RunConflictInsertion", typeof(DMW.RunConflictInsertion))]
-  [XmlArrayItem("RunConflictDeletion", typeof(DMW.RunConflictDeletion))]
-  [XmlArrayItem("SdtRun", typeof(DMW.SdtRun))]
-  [XmlArrayItem("SimpleField", typeof(DMW.SimpleField))]
-  [XmlArrayItem("CustomXmlInsRangeStart", typeof(DMW.CustomXmlInsRangeStart))]
-  [XmlArrayItem("CustomXmlDelRangeStart", typeof(DMW.CustomXmlDelRangeStart))]
-  [XmlArrayItem("CustomXmlMoveFromRangeStart", typeof(DMW.CustomXmlMoveFromRangeStart))]
-  [XmlArrayItem("CustomXmlMoveToRangeStart", typeof(DMW.CustomXmlMoveToRangeStart))]
-  [XmlArrayItem("CustomXmlConflictInsertionRangeStart", typeof(DMW.CustomXmlConflictInsertionRangeStart))]
-  [XmlArrayItem("CustomXmlConflictDeletionRangeStart", typeof(DMW.CustomXmlConflictDeletionRangeStart))]
-  public ParagraphItemsCollection Items => _Items ??= new ParagraphItemsCollection(this, GetBackstageElement());
+  public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageElement());
 
-  private ParagraphItemsCollection? _Items;
+  private ContentItemsCollection? _Items;
+
+
+  /// <summary>
+  /// Adds a new ModelElement to the paragraph's items collection.
+  /// </summary>
+  /// <param name="element">The ModelElement to add to the paragraph's items collection.</param>
+  public void Add(ModelElement element)
+  {
+    Items.AddModelElement(element);
+  }
 
   /// <summary>
   /// Gets a collection of runs within the paragraph, providing access to all run elements contained in the paragraph's items.
@@ -261,12 +188,4 @@ public partial class Paragraph: ModelElement<DXW.Paragraph>, IHexIdentObject, IS
 
   private DMW.Runs? _Runs;
 
-  /// <summary>
-  /// Adds a new ModelElement to the paragraph's items collection.
-  /// </summary>
-  /// <param name="element">The ModelElement to add to the paragraph's items collection.</param>
-  public void Add(ModelElement element)
-  {
-    Items.AddModelElement(element);
-  }
 }

@@ -30,11 +30,13 @@ public static class XmlSerializationHelper
   /// </summary>
   /// <param name="data">The object to serialize.</param>
   /// <param name="modelTypes">Array of model types to include in the serializer.</param>
+  /// <param name="omitXmlDeclaration">Whether to omit the XML declaration.</param>
+  /// <param name="indent">Whether to indent the XML output.</param>
   /// <returns>Serialized XML text.</returns>
-  public static string SerializeObjectToXml(object data, Type[]? modelTypes = null)
+  public static string SerializeObjectToXml(object data, Type[]? modelTypes = null, bool omitXmlDeclaration = true, bool indent = true)
   {
     using (var stringWriter = new StringWriter())
-    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true }))
+    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = indent, OmitXmlDeclaration = omitXmlDeclaration }))
     {
       if (data is IXmlSerializable xmlSerializable)
       {

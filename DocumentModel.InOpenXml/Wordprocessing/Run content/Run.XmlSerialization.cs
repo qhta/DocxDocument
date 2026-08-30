@@ -21,7 +21,7 @@ public partial class Run : IXmlSerializableObject
   {
     if (acceptedTypes.Contains(itemType))
       return true;
-    Debug.WriteLine($"Checking if Run accepts XML item of type: {itemType.FullName}");
+    Debug.WriteLine($"Run does not accept XML item of type: {itemType.FullName}");
     return false;
   }
 

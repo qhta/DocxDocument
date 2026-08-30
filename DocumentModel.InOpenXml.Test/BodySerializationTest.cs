@@ -16,7 +16,7 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(bool verbose)
   {
     if (!TestBodyItemsSerialization(true)) return false;
-    //if (!TestBodyItemsDeserialization(false)) return false;
+    if (!TestBodyItemsDeserialization(false)) return false;
 
     return true;
   }
@@ -81,8 +81,6 @@ public class BodySerializationTest : _AbstractTestClass
         }
       }
       itemIndex++;
-      if (itemIndex == 10)
-        break;
     }
     outputFile.WriteLine("</Body>");
     Console.WriteLine($"\nEnumerated: {itemIndex} items");

@@ -46,6 +46,8 @@
     <Compile Remove="Drawings\Text elements and properties\FontCollectionType.ShouldSerialize.cs" />
     <Compile Remove="Math\Argument.cs" />
     <Compile Remove="Math\Argument.ShouldSerialize.cs" />
+    <Compile Remove="Math\OpenMathItemsCollection.cs" />
+    <Compile Remove="Math\ParagraphItemsCollection.cs" />
     <Compile Remove="Vml\RgbColor.cs" />
     <Compile Remove="Vml\RgbColor.XmlSerialization.cs" />
     <Compile Remove="Vml\RgbColorJsonConverter.cs" />
@@ -60,6 +62,7 @@
     <Compile Remove="Wordprocessing\Common\Color.XmlSerialization.cs" />
     <Compile Remove="Wordprocessing\Common\ColorJsonConverter.cs" />
     <Compile Remove="Wordprocessing\Mail merge\FieldMapDataCollection.cs" />
+    <Compile Remove="Wordprocessing\Paragraphs\ParagraphItemsCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\Paragraphs - Copy.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDef.ext.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDefinition.ext.cs" />

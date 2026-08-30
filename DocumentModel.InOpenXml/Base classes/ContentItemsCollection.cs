@@ -3,13 +3,13 @@ namespace DocumentModel;
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
 [DirectAccess]
-public abstract partial class ContentItemsCollection : ModelElementCollection<ModelElement, DX.OpenXmlCompositeElement>
+public partial class ContentItemsCollection : ModelElementCollection<ModelElement, DX.OpenXmlCompositeElement>
 {
 
   /// <summary>
   /// Default constructor needed for XML serialization. Initializes a new instance of the ContentItemsCollection class.
   /// </summary>
-  protected ContentItemsCollection()
+  public ContentItemsCollection()
   {
   }
 
@@ -19,7 +19,7 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
   /// </summary>
   /// <param name="parent">The parent ModelElement that owns this collection. Cannot be null.</param>
   /// <param name="dataSource">The underlying OpenXmlCompositeElement that provides the XML structure for the collection. Can be null.</param>
-  protected ContentItemsCollection(ModelElement parent, DX.OpenXmlCompositeElement? dataSource) :
+  public ContentItemsCollection(ModelElement parent, DX.OpenXmlCompositeElement? dataSource) :
     base(parent, dataSource)
   {
   }
@@ -34,6 +34,8 @@ public abstract partial class ContentItemsCollection : ModelElementCollection<Mo
   {
     try
     {
+      if (item.GetType().Name.EndsWith("Properties"))
+        return false;
       OpenXmlElementMapper.GetModelElementType(item.GetType());
       return true;
     }
