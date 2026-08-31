@@ -301,17 +301,82 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   private bool? _spacingByContext;
 
   /// <summary>
-  /// Indentation settings for the paragraph, including left, right, first line, and hanging indents.
+  /// Left indentation settings for the paragraph.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.ParagraphProperties.Indentation))]
-  public Indentation? Indentation
+  [OpenXmlLoadData(nameof(LoadLeftIndent))]
+  [OpenXmlUpdateData(nameof(UpdateLeftIndent))]
+  public ParagraphIndent? LeftIndent
   {
-    get => _Indentation ??=
-      (Indentation?)GetProperty<Indentation?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Indentation));
-    set => UpdateField(ref _Indentation, value, nameof(Indentation));
+    get => _LeftIndent ??= LoadLeftIndent(GetBackstageElement());
+    set => UpdateField(ref _LeftIndent, value, nameof(LeftIndent));
   }
-  private Indentation? _Indentation;
+  private ParagraphIndent? _LeftIndent;
+  
+  /// <summary>
+  /// Right indentation settings for the paragraph.
+  /// </summary>
+  [DataMember]
+  [OpenXmlLoadData(nameof(LoadRightIndent))]
+  [OpenXmlUpdateData(nameof(UpdateRightIndent))]
+  public ParagraphIndent? RightIndent
+  {
+    get => _RightIndent ??= LoadRightIndent(GetBackstageElement());
+    set => UpdateField(ref _RightIndent, value, nameof(RightIndent));
+  }
+  private ParagraphIndent? _RightIndent;
+  
+  /// <summary>
+  /// Start indentation settings for the paragraph.
+  /// </summary>
+  [DataMember]
+  [OpenXmlLoadData(nameof(LoadStartIndent))]
+  [OpenXmlUpdateData(nameof(UpdateStartIndent))]
+  public ParagraphIndent? StartIndent
+  {
+    get => _StartIndent ??= LoadStartIndent(GetBackstageElement());
+    set => UpdateField(ref _StartIndent, value, nameof(StartIndent));
+  }
+  private ParagraphIndent? _StartIndent;
+
+  /// <summary>
+  /// End indentation settings for the paragraph.
+  /// </summary>
+  [DataMember]
+  [OpenXmlLoadData(nameof(LoadEndIndent))]
+  [OpenXmlUpdateData(nameof(UpdateEndIndent))]
+  public ParagraphIndent? EndIndent
+  {
+    get => _EndIndent ??= LoadEndIndent(GetBackstageElement());
+    set => UpdateField(ref _EndIndent, value, nameof(EndIndent));
+  }
+  private ParagraphIndent? _EndIndent;
+
+  /// <summary>
+  /// Hanging indentation settings for the paragraph.
+  /// </summary>
+  [DataMember]
+  [OpenXmlLoadData(nameof(LoadHangingIndent))]
+  [OpenXmlUpdateData(nameof(UpdateHangingIndent))]
+  public ParagraphIndent? HangingIndent
+  {
+    get => _HangingIndent ??= LoadHangingIndent(GetBackstageElement());
+    set => UpdateField(ref _HangingIndent, value, nameof(HangingIndent));
+  }
+  private ParagraphIndent? _HangingIndent;
+
+  /// <summary>
+  /// FirstLine indentation settings for the paragraph.
+  /// </summary>
+  [DataMember]
+  [OpenXmlLoadData(nameof(LoadFirstLineIndent))]
+  [OpenXmlUpdateData(nameof(UpdateFirstLineIndent))]
+  public ParagraphIndent? FirstLineIndent
+  {
+    get => _FirstLineIndent ??= LoadFirstLineIndent(GetBackstageElement());
+    set => UpdateField(ref _FirstLineIndent, value, nameof(FirstLineIndent));
+  }
+  private ParagraphIndent? _FirstLineIndent;
 
   /// <summary>
   /// Indicates whether mirror indents are enabled for the paragraph (used for facing pages).
@@ -582,6 +647,319 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
         EnumTypeConverter.CreateOpenXmlEnumValue<DXW.LineSpacingRuleValues, LineSpacingRule>(SpacingInterline.Rule
           .Value);
   }
+
+  /// <summary>
+  /// Loads the left indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract left indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The left indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadLeftIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.Left == null && source.LeftChars == null)
+        return null;
+
+      _LeftIndent = new ParagraphIndent
+      {
+        Distance = (source.Left?.Value) != null ? new Twips(source.Left.Value) : null,
+        Chars = source.LeftChars?.Value
+      };
+      return _LeftIndent;
+    }
+    return null;
+  }
+  
+  /// <summary>
+  /// Updates the left indentation properties of the specified OpenXmlElement to match the current left indentation settings.
+  /// </summary>
+  /// <remarks>If the left indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose left indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateLeftIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (LeftIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (LeftIndent.Distance != null)
+      target.Left = LeftIndent.Distance.IntValue.ToString();
+    if (LeftIndent.Chars != null)
+      target.LeftChars = LeftIndent.Chars.Value;
+  }
+
+
+  /// <summary>
+  /// Loads the right indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract right indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The right indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadRightIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.Right == null && source.RightChars == null)
+        return null;
+
+      _RightIndent = new ParagraphIndent
+      {
+        Distance = (source.Right?.Value) != null ? new Twips(source.Right.Value) : null,
+        Chars = source.RightChars?.Value
+      };
+      return _RightIndent;
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Updates the right indentation properties of the specified OpenXmlElement to match the current right indentation settings.
+  /// </summary>
+  /// <remarks>If the right indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose right indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateRightIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (RightIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (RightIndent.Distance != null)
+      target.Right = RightIndent.Distance.IntValue.ToString();
+    if (RightIndent.Chars != null)
+      target.RightChars = RightIndent.Chars.Value;
+  }
+
+
+  /// <summary>
+  /// Loads the start indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract start indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The start indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadStartIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.Start == null && source.StartCharacters == null)
+        return null;
+
+      _StartIndent = new ParagraphIndent
+      {
+        Distance = (source.Start?.Value) != null ? new Twips(source.Start.Value) : null,
+        Chars = source.StartCharacters?.Value
+      };
+      return _StartIndent;
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Updates the start indentation properties of the specified OpenXmlElement to match the current start indentation settings.
+  /// </summary>
+  /// <remarks>If the start indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose start indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateStartIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (StartIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (StartIndent.Distance != null)
+      target.Start = StartIndent.Distance.IntValue.ToString();
+    if (StartIndent.Chars != null)
+      target.StartCharacters = StartIndent.Chars.Value;
+  }
+
+
+  /// <summary>
+  /// Loads the end indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract end indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The end indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadEndIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.End == null && source.EndCharacters == null)
+        return null;
+
+      _EndIndent = new ParagraphIndent
+      {
+        Distance = (source.End?.Value) != null ? new Twips(source.End.Value) : null,
+        Chars = source.EndCharacters?.Value
+      };
+      return _EndIndent;
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Updates the end indentation properties of the specified OpenXmlElement to match the current end indentation settings.
+  /// </summary>
+  /// <remarks>If the end indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose end indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateEndIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (EndIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (EndIndent.Distance != null)
+      target.End = EndIndent.Distance.IntValue.ToString();
+    if (EndIndent.Chars != null)
+      target.EndCharacters = EndIndent.Chars.Value;
+  }
+
+
+  /// <summary>
+  /// Loads the hanging indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract hanging indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The hanging indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadHangingIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.Hanging == null && source.HangingChars == null)
+        return null;
+
+      _HangingIndent = new ParagraphIndent
+      {
+        Distance = (source.Hanging?.Value) != null ? new Twips(source.Hanging.Value) : null,
+        Chars = source.HangingChars?.Value
+      };
+      return _HangingIndent;
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Updates the hanging indentation properties of the specified OpenXmlElement to match the current hanging indentation settings.
+  /// </summary>
+  /// <remarks>If the hanging indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose hanging indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateHangingIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (HangingIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (HangingIndent.Distance != null)
+      target.Hanging = HangingIndent.Distance.IntValue.ToString();
+    if (HangingIndent.Chars != null)
+      target.HangingChars = HangingIndent.Chars.Value;
+  }
+
+
+  /// <summary>
+  /// Loads the firstline indentation settings for the paragraph from the specified OpenXmlElement.
+  /// </summary>
+  /// <param name="openXmlElement">The OpenXmlElement instance from which to extract firstline indentation information. Must represent a paragraph element
+  /// that may contain indentation settings.</param>
+  /// <returns>The firstline indentation settings if available; otherwise, null.</returns>
+  public ParagraphIndent? LoadFirstLineIndent(DX.OpenXmlElement? openXmlElement)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var paragraphIndent = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (paragraphIndent is DXW.Indentation source)
+    {
+      if (source.FirstLine == null && source.FirstLineChars == null)
+        return null;
+
+      _FirstLineIndent = new ParagraphIndent
+      {
+        Distance = (source.FirstLine?.Value) != null ? new Twips(source.FirstLine.Value) : null,
+        Chars = source.FirstLineChars?.Value
+      };
+      return _FirstLineIndent;
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Updates the firstline indentation properties of the specified OpenXmlElement to match the current firstline indentation settings.
+  /// </summary>
+  /// <remarks>If the firstline indentation settings are not defined, this method performs no action. The method creates or
+  /// updates the Indentation property on the provided element as needed.</remarks>
+  /// <param name = "openXmlElement">The OpenXmlElement whose firstline indentation properties will be updated. Must support a property named
+  /// "Indentation" compatible with WordprocessingML.</param>   
+  public void UpdateFirstLineIndent(DX.OpenXmlElement openXmlElement)
+  {
+    if (FirstLineIndent == null)
+      return;
+
+    var indentation = openXmlElement.GetType().GetProperty("Indentation")?.GetValue(openXmlElement);
+    if (indentation is not DXW.Indentation target)
+    {
+      target = new DXW.Indentation();
+      openXmlElement.GetType().GetProperty("Indentation")?.SetValue(openXmlElement, target);
+    }
+    if (FirstLineIndent.Distance != null)
+      target.FirstLine = FirstLineIndent.Distance.IntValue.ToString();
+    if (FirstLineIndent.Chars != null)
+      target.FirstLineChars = FirstLineIndent.Chars.Value;
+  }
+
+
 }
 
 /// <summary>

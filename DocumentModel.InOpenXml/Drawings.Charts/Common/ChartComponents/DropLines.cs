@@ -1,7 +1,7 @@
 namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
-///   Drop Lines.
+///   Drop Chars.
 /// </summary>
 [OpenXmlType(typeof(DXDC.DropLines))]
 [DataContract]

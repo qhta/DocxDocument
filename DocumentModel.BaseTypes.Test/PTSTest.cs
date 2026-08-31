@@ -287,7 +287,7 @@ public static class PTSTest
     Console.WriteLine($"  ParagraphSpacing: {deserializedData.ParagraphSpacing} ({deserializedData.ParagraphSpacing.ToPoints():F1}pt)");
     if (testData.ParagraphSpacing.CompareTo(deserializedData.ParagraphSpacing) != 0)
       return false;
-    Console.WriteLine($"  Indent: {deserializedData.Indent} ({deserializedData.Indent.ToInch()}in)");
+    Console.WriteLine($"  ParagraphIndent: {deserializedData.Indent} ({deserializedData.Indent.ToInch()}in)");
     if (testData.Indent.CompareTo(deserializedData.Indent) != 0)
       return false;
     Console.WriteLine($"  BodyFontSize: {deserializedData.BodyFontSize} ({deserializedData.BodyFontSize.ToPoints():F1}pt)");
@@ -380,7 +380,7 @@ public static class PTSTest
     Console.WriteLine($"  FontSize: {testData.FontSize} ({testData.FontSize.ToPoints():F1}pt)");
     Console.WriteLine($"  LineHeight: {testData.LineHeight} ({testData.LineHeight.ToPoints():F1}pt)");
     Console.WriteLine($"  ParagraphSpacing: {testData.ParagraphSpacing} ({testData.ParagraphSpacing.ToPoints():F1}pt)");
-    Console.WriteLine($"  Indent: {testData.Indent} ({testData.Indent.ToInch()}in)");
+    Console.WriteLine($"  ParagraphIndent: {testData.Indent} ({testData.Indent.ToInch()}in)");
     Console.WriteLine($"  BodyFontSize: {testData.BodyFontSize} ({testData.BodyFontSize.ToPoints():F1}pt)");
     Console.WriteLine($"  HeadingFontSize: {testData.HeadingFontSize} ({testData.HeadingFontSize.ToPoints():F1}pt)");
     Console.WriteLine($"  ZeroValue: {testData.ZeroValue}");
@@ -672,7 +672,7 @@ public class PTSTestData
   [XmlElement("ParagraphSpacing")]
   public PTS ParagraphSpacing { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
-  [XmlElement("Indent")]
+  [XmlElement("ParagraphIndent")]
   public PTS Indent { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   [XmlElement("BodyFontSize")]

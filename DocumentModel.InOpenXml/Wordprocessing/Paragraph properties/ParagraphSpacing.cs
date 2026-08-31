@@ -69,7 +69,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// <summary>
   /// Converts the current spacing settings to a human-readable string representation, indicating whether spacing is automatic, specified in lines, or specified in twentieths of a point.
   /// </summary>
-  /// <returns>"auto", "{Lines} lines", "{Distance}", or null if no settings are defined.</returns>
+  /// <returns>"auto", "{Chars} lines", "{Distance}", or null if no settings are defined.</returns>
   public override string? ToString()
   {
     if (AutoSpacing == true)

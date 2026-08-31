@@ -1,7 +1,7 @@
 namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
-///   Leader Lines.
+///   Leader Chars.
 /// </summary>
 [OpenXmlType(typeof(DXDC.LeaderLines))]
 [DataContract]

@@ -21,7 +21,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   private Twips? _Space;
 
   /// <summary>
-  ///   Legacy Indent
+  ///   Legacy ParagraphIndent
   /// </summary>
   public Twips? Indent { get => _Indent; set => UpdateField(ref _Indent, value, nameof(Indent)); }
   private Twips? _Indent;

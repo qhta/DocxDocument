@@ -57,11 +57,10 @@ namespace DocumentModel.InOpenXml.Test
         VerticalTextAlignment = isUpdated ? VerticalTextAlignment.Center : VerticalTextAlignment.Top,
         TextBoxTightWrap = TextBoxTightWrap.AllLines,
         OutlineLevel = isUpdated ? OutlineLevel.Level2 : OutlineLevel.Level1,
-        Indentation = new Indentation
-        {
-          Start = isUpdated ? "720" : "480",
-          Hanging = isUpdated ? "360" : "240"
-        },
+        StartIndent = new ParagraphIndent{ Distance = isUpdated ? new Twips(720) : new Twips(480), Chars = isUpdated ? 360 : 240 },
+        EndIndent = new ParagraphIndent{ Distance = isUpdated ? new Twips(720) : new Twips(480), Chars = isUpdated ? 360 : 240 },
+        HangingIndent = new ParagraphIndent{ Distance = isUpdated ? new Twips(720) : new Twips(480), Chars = isUpdated ? 360 : 240 },
+        FirstLineIndent = new ParagraphIndent{ Distance = isUpdated ? new Twips(720) : new Twips(480), Chars = isUpdated ? 360 : 240 },
         SpacingBefore = new ParagraphSpacing { Distance = isUpdated ? "200" : "100" },
         SpacingAfter = new ParagraphSpacing { Lines = isUpdated ? 150 : 100, AutoSpacing = isUpdated },
         SpacingInterline = new Interline { Distance = isUpdated ? "360" : "240", Rule = LineSpacingRule.AtLeast },
