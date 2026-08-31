@@ -15,7 +15,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlProperty(nameof(DXDC.Area3DChart.Grouping))]
   public Grouping? Grouping
   {
-    get => _Grouping ??= GetObjectProperty<Grouping>(GetBackstageElement()?.Grouping);
+    get => _Grouping ??= GetValueProperty<Grouping>(GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value, nameof(Grouping));
   }
   private Grouping? _Grouping;

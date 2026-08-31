@@ -15,7 +15,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeTop))]
   public Int32? MarqueeTop
   {
-    get => _MarqueeTop ??= GetObjectProperty<Int32>(GetBackstageElement()?.MarqueeTop);
+    get => _MarqueeTop ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeTop);
     set => UpdateField(ref _MarqueeTop, value, nameof(MarqueeTop));
   }
 
@@ -28,7 +28,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeBottom))]
   public Int32? MarqueeBottom
   {
-    get => _MarqueeBottom ??= GetObjectProperty<Int32>(GetBackstageElement()?.MarqueeBottom);
+    get => _MarqueeBottom ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeBottom);
     set => UpdateField(ref _MarqueeBottom, value, nameof(MarqueeBottom));
   }
 
@@ -41,7 +41,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeLeft))]
   public Int32? MarqueeLeft
   {
-    get => _MarqueeLeft ??= GetObjectProperty<Int32>(GetBackstageElement()?.MarqueeLeft);
+    get => _MarqueeLeft ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeLeft);
     set => UpdateField(ref _MarqueeLeft, value, nameof(MarqueeLeft));
   }
 
@@ -54,7 +54,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeRight))]
   public Int32? MarqueeRight
   {
-    get => _MarqueeRight ??= GetObjectProperty<Int32>(GetBackstageElement()?.MarqueeRight);
+    get => _MarqueeRight ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeRight);
     set => UpdateField(ref _MarqueeRight, value, nameof(MarqueeRight));
   }
 

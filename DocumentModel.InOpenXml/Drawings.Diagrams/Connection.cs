@@ -28,7 +28,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.Type))]
   public ConnectionType? Type
   {
-    get => _Type ??= GetObjectProperty<ConnectionType>(GetBackstageElement()?.Type);
+    get => _Type ??= GetValueProperty<ConnectionType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 

@@ -29,7 +29,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Background))]
   public DMV.Background? Background
   {
-    get => _Background ??= (DMV.Background?)GetProperty<DMV.Background?>(GetBackstageElement()?.Background);
+    get => _Background ??= GetObjectProperty<DMV.Background>(GetBackstageElement()?.Background);
     set => UpdateField(ref _Background, value, nameof(Background));
   }
 

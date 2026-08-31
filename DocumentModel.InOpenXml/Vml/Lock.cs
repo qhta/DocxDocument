@@ -15,7 +15,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 

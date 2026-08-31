@@ -81,7 +81,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.ScrollbarVisibility))]
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
-    get => _ScrollbarVisibility ??= GetObjectProperty<FrameScrollbarVisibility>(GetBackstageElement()?.ScrollbarVisibility);
+    get => _ScrollbarVisibility ??= GetValueProperty<FrameScrollbarVisibility>(GetBackstageElement()?.ScrollbarVisibility);
     set => UpdateField(ref _ScrollbarVisibility, value, nameof(ScrollbarVisibility));
   }
 

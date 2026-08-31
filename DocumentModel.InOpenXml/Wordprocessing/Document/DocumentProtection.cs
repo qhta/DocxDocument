@@ -16,7 +16,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Edit))]
   public DocumentProtectionType? Edit
   {
-    get => _Edit ??= GetObjectProperty<DocumentProtectionType>(GetBackstageElement()?.Edit);
+    get => _Edit ??= GetValueProperty<DocumentProtectionType>(GetBackstageElement()?.Edit);
     set => UpdateField(ref _Edit, value, nameof(Edit));
   }
 
@@ -56,7 +56,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public CryptProvider? CryptographicProviderType
   {
-    get => _CryptographicProviderType ??= GetObjectProperty<CryptProvider>(GetBackstageElement()?.CryptographicProviderType);
+    get => _CryptographicProviderType ??= GetValueProperty<CryptProvider>(GetBackstageElement()?.CryptographicProviderType);
     set => UpdateField(ref _CryptographicProviderType, value, nameof(CryptographicProviderType));
   }
 
@@ -71,7 +71,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public CryptAlgorithmClass? CryptographicAlgorithmClass
   {
     get => _CryptographicAlgorithmClass ??=
-      GetObjectProperty<CryptAlgorithmClass>(GetBackstageElement()?.CryptographicAlgorithmClass);
+      GetValueProperty<CryptAlgorithmClass>(GetBackstageElement()?.CryptographicAlgorithmClass);
     set => UpdateField(ref _CryptographicAlgorithmClass, value, nameof(CryptographicAlgorithmClass));
   }
 
@@ -86,7 +86,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public CryptAlgorithm? CryptographicAlgorithmType
   {
     get => _CryptographicAlgorithmType ??=
-      GetObjectProperty<CryptAlgorithm>(GetBackstageElement()?.CryptographicAlgorithmType);
+      GetValueProperty<CryptAlgorithm>(GetBackstageElement()?.CryptographicAlgorithmType);
     set => UpdateField(ref _CryptographicAlgorithmType, value, nameof(CryptographicAlgorithmType));
   }
 
@@ -100,7 +100,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public Int32? CryptographicAlgorithmSid
   {
-    get => _CryptographicAlgorithmSid ??= GetObjectProperty<Int32>(GetBackstageElement()?.CryptographicAlgorithmSid);
+    get => _CryptographicAlgorithmSid ??= GetValueProperty<int>(GetBackstageElement()?.CryptographicAlgorithmSid);
     set => UpdateField(ref _CryptographicAlgorithmSid, value, nameof(CryptographicAlgorithmSid));
   }
 
@@ -142,7 +142,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public HexInt? AlgorithmIdExtensibility
   {
-    get => _AlgorithmIdExtensibility ??= GetObjectProperty<HexInt>(GetBackstageElement()?.AlgorithmIdExtensibility);
+    get => _AlgorithmIdExtensibility ??= GetValueProperty<HexInt>(GetBackstageElement()?.AlgorithmIdExtensibility);
     set => UpdateField(ref _AlgorithmIdExtensibility, value, nameof(AlgorithmIdExtensibility));
   }
 
@@ -172,7 +172,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public HexInt? CryptographicProviderTypeExtensibility
   {
     get => _CryptographicProviderTypeExtensibility ??=
-      GetObjectProperty<HexInt>(GetBackstageElement()?.CryptographicProviderTypeExtensibility);
+      GetValueProperty<HexInt>(GetBackstageElement()?.CryptographicProviderTypeExtensibility);
     set => UpdateField(ref _CryptographicProviderTypeExtensibility, value,
       nameof(CryptographicProviderTypeExtensibility));
   }
@@ -268,7 +268,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.SpinCount))]
   public Int32? SpinCount
   {
-    get => _SpinCount ??= GetObjectProperty<Int32>(GetBackstageElement()?.SpinCount);
+    get => _SpinCount ??= GetValueProperty<int>(GetBackstageElement()?.SpinCount);
     set => UpdateField(ref _SpinCount, value, nameof(SpinCount));
   }
 

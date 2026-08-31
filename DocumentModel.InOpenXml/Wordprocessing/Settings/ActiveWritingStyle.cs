@@ -45,7 +45,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.DllVersion))]
   public Int32? DllVersion
   {
-    get => _DllVersion ??= GetObjectProperty<Int32>(GetBackstageElement()?.DllVersion);
+    get => _DllVersion ??= GetValueProperty<int>(GetBackstageElement()?.DllVersion);
     set => UpdateField(ref _DllVersion, value, nameof(DllVersion));
   }
   private Int32? _DllVersion;
@@ -58,7 +58,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.VendorID))]
   public UInt16? VendorID
   {
-    get => _VendorID ??= GetObjectProperty<UInt16>(GetBackstageElement()?.VendorID);
+    get => _VendorID ??= GetValueProperty<UInt16>(GetBackstageElement()?.VendorID);
     set => UpdateField(ref _VendorID, value, nameof(VendorID));
   }
   private UInt16? _VendorID;

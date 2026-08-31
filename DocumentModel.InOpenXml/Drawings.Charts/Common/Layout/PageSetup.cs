@@ -28,7 +28,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.FirstPageNumber))]
   public Int32? FirstPageNumber
   {
-    get => _FirstPageNumber ??= GetObjectProperty<Int32>(GetBackstageElement()?.FirstPageNumber);
+    get => _FirstPageNumber ??= GetValueProperty<int>(GetBackstageElement()?.FirstPageNumber);
     set => UpdateField(ref _FirstPageNumber, value, nameof(FirstPageNumber));
   }
 
@@ -41,7 +41,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.Orientation))]
   public PageSetupOrientation? Orientation
   {
-    get => _Orientation ??= GetObjectProperty<PageSetupOrientation>(GetBackstageElement()?.Orientation);
+    get => _Orientation ??= GetValueProperty<PageSetupOrientation>(GetBackstageElement()?.Orientation);
     set => UpdateField(ref _Orientation, value, nameof(Orientation));
   }
 
@@ -93,7 +93,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.HorizontalDpi))]
   public Int32? HorizontalDpi
   {
-    get => _HorizontalDpi ??= GetObjectProperty<Int32>(GetBackstageElement()?.HorizontalDpi);
+    get => _HorizontalDpi ??= GetValueProperty<int>(GetBackstageElement()?.HorizontalDpi);
     set => UpdateField(ref _HorizontalDpi, value, nameof(HorizontalDpi));
   }
 
@@ -106,7 +106,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.VerticalDpi))]
   public Int32? VerticalDpi
   {
-    get => _VerticalDpi ??= GetObjectProperty<Int32>(GetBackstageElement()?.VerticalDpi);
+    get => _VerticalDpi ??= GetValueProperty<int>(GetBackstageElement()?.VerticalDpi);
     set => UpdateField(ref _VerticalDpi, value, nameof(VerticalDpi));
   }
 

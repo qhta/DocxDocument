@@ -15,7 +15,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Left))]
   public Double? Left
   {
-    get => _Left ??= GetObjectProperty<Double>(GetBackstageElement()?.Left);
+    get => _Left ??= GetValueProperty<Double>(GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value, nameof(Left));
   }
 
@@ -28,7 +28,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Right))]
   public Double? Right
   {
-    get => _Right ??= GetObjectProperty<Double>(GetBackstageElement()?.Right);
+    get => _Right ??= GetValueProperty<Double>(GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value, nameof(Right));
   }
 
@@ -41,7 +41,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Top))]
   public Double? Top
   {
-    get => _Top ??= GetObjectProperty<Double>(GetBackstageElement()?.Top);
+    get => _Top ??= GetValueProperty<Double>(GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value, nameof(Top));
   }
 
@@ -54,7 +54,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Bottom))]
   public Double? Bottom
   {
-    get => _Bottom ??= GetObjectProperty<Double>(GetBackstageElement()?.Bottom);
+    get => _Bottom ??= GetValueProperty<Double>(GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value, nameof(Bottom));
   }
 
@@ -67,7 +67,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Header))]
   public Double? Header
   {
-    get => _Header ??= GetObjectProperty<Double>(GetBackstageElement()?.Header);
+    get => _Header ??= GetValueProperty<Double>(GetBackstageElement()?.Header);
     set => UpdateField(ref _Header, value, nameof(Header));
   }
 
@@ -80,7 +80,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Footer))]
   public Double? Footer
   {
-    get => _Footer ??= GetObjectProperty<Double>(GetBackstageElement()?.Footer);
+    get => _Footer ??= GetValueProperty<Double>(GetBackstageElement()?.Footer);
     set => UpdateField(ref _Footer, value, nameof(Footer));
   }
 

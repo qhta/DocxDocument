@@ -39,7 +39,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetObjectProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 

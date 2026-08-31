@@ -15,7 +15,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LeftMargin))]
   public Int32? LeftMargin
   {
-    get => _LeftMargin ??= GetObjectProperty<Int32>(GetBackstageElement()?.LeftMargin);
+    get => _LeftMargin ??= GetValueProperty<int>(GetBackstageElement()?.LeftMargin);
     set => UpdateField(ref _LeftMargin, value, nameof(LeftMargin));
   }
 
@@ -28,7 +28,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.RightMargin))]
   public Int32? RightMargin
   {
-    get => _RightMargin ??= GetObjectProperty<Int32>(GetBackstageElement()?.RightMargin);
+    get => _RightMargin ??= GetValueProperty<int>(GetBackstageElement()?.RightMargin);
     set => UpdateField(ref _RightMargin, value, nameof(RightMargin));
   }
 
@@ -41,7 +41,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Level))]
   public Int32? Level
   {
-    get => _Level ??= GetObjectProperty<Int32>(GetBackstageElement()?.Level);
+    get => _Level ??= GetValueProperty<int>(GetBackstageElement()?.Level);
     set => UpdateField(ref _Level, value, nameof(Level));
   }
 
@@ -54,7 +54,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Indent))]
   public Int32? Indent
   {
-    get => _Indent ??= GetObjectProperty<Int32>(GetBackstageElement()?.Indent);
+    get => _Indent ??= GetValueProperty<int>(GetBackstageElement()?.Indent);
     set => UpdateField(ref _Indent, value, nameof(Indent));
   }
 
@@ -67,7 +67,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Alignment))]
   public TextAlignment? Alignment
   {
-    get => _Alignment ??= GetObjectProperty<TextAlignment>(GetBackstageElement()?.Alignment);
+    get => _Alignment ??= GetValueProperty<TextAlignment>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 
@@ -80,7 +80,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.DefaultTabSize))]
   public Int32? DefaultTabSize
   {
-    get => _DefaultTabSize ??= GetObjectProperty<Int32>(GetBackstageElement()?.DefaultTabSize);
+    get => _DefaultTabSize ??= GetValueProperty<int>(GetBackstageElement()?.DefaultTabSize);
     set => UpdateField(ref _DefaultTabSize, value, nameof(DefaultTabSize));
   }
 
@@ -119,7 +119,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.FontAlignment))]
   public TextFontAlignment? FontAlignment
   {
-    get => _FontAlignment ??= GetObjectProperty<TextFontAlignment>(GetBackstageElement()?.FontAlignment);
+    get => _FontAlignment ??= GetValueProperty<TextFontAlignment>(GetBackstageElement()?.FontAlignment);
     set => UpdateField(ref _FontAlignment, value, nameof(FontAlignment));
   }
 

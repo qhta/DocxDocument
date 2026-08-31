@@ -31,7 +31,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.RunProperties))]
   public Wordprocessing.RunProperties? RunProperties
   {
-    get => _RunProperties ??= (Wordprocessing.RunProperties?)GetProperty<Wordprocessing.RunProperties?>(GetBackstageElement()?.RunProperties);
+    get => _RunProperties ??= GetObjectProperty<Wordprocessing.RunProperties>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 

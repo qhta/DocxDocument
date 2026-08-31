@@ -30,7 +30,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.PtType))]
   public StorageType? PtType
   {
-    get => _PtType ??= GetObjectProperty<StorageType>(GetBackstageElement()?.PtType);
+    get => _PtType ??= GetValueProperty<StorageType>(GetBackstageElement()?.PtType);
     set => UpdateField(ref _PtType, value, nameof(PtType));
   }
 

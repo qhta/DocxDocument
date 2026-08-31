@@ -16,7 +16,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   [OpenXmlProperty(nameof(DXM.BarProperties.Position))]
   public VerticalJustification? Position
   {
-    get => _Position ??= GetObjectProperty<VerticalJustification>(GetBackstageElement()?.Position);
+    get => _Position ??= GetValueProperty<VerticalJustification>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 

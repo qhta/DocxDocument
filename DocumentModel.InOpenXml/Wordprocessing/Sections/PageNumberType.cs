@@ -16,7 +16,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   [OpenXmlProperty(nameof(DXW.PageNumberType.Format))]
   public NumberFormat? Format
   {
-    get => _Format ??= GetObjectProperty<NumberFormat>(GetBackstageElement()?.Format);
+    get => _Format ??= GetValueProperty<NumberFormat>(GetBackstageElement()?.Format);
     set => UpdateField(ref _Format, value, nameof(Format));
   }
 
@@ -29,7 +29,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   [OpenXmlProperty(nameof(DXW.PageNumberType.Start))]
   public Int32? Start
   {
-    get => _Start ??= GetObjectProperty<Int32>(GetBackstageElement()?.Start);
+    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
 
@@ -58,7 +58,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   [OpenXmlProperty(nameof(DXW.PageNumberType.ChapterStyle))]
   public Byte? ChapterStyle
   {
-    get => _ChapterStyle ??= GetObjectProperty<Byte>(GetBackstageElement()?.ChapterStyle);
+    get => _ChapterStyle ??= GetValueProperty<Byte>(GetBackstageElement()?.ChapterStyle);
     set => UpdateField(ref _ChapterStyle, value, nameof(ChapterStyle));
   }
 
@@ -71,7 +71,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   [OpenXmlProperty(nameof(DXW.PageNumberType.ChapterSeparator))]
   public ChapterSeparator? ChapterSeparator
   {
-    get => _ChapterSeparator ??= GetObjectProperty<ChapterSeparator>(GetBackstageElement()?.ChapterSeparator);
+    get => _ChapterSeparator ??= GetValueProperty<ChapterSeparator>(GetBackstageElement()?.ChapterSeparator);
     set => UpdateField(ref _ChapterSeparator, value, nameof(ChapterSeparator));
   }
 

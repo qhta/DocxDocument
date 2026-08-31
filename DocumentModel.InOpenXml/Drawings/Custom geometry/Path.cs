@@ -15,7 +15,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Width))]
   public Int64? Width
   {
-    get => _Width ??= GetObjectProperty<Int64>(GetBackstageElement()?.Width);
+    get => _Width ??= GetValueProperty<Int64>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -28,7 +28,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Height))]
   public Int64? Height
   {
-    get => _Height ??= GetObjectProperty<Int64>(GetBackstageElement()?.Height);
+    get => _Height ??= GetValueProperty<Int64>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 
@@ -41,7 +41,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Fill))]
   public PathFillMode? Fill
   {
-    get => _Fill ??= GetObjectProperty<PathFillMode>(GetBackstageElement()?.Fill);
+    get => _Fill ??= GetValueProperty<PathFillMode>(GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 

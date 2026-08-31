@@ -26,7 +26,7 @@ public partial class ArtisticGlass: ModelElement<DXO10D.ArtisticGlass>
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlass.Scaling))]
   public Int32? Scaling
   {
-    get => _Scaling ??= GetObjectProperty<Int32>(GetBackstageElement()?.Scaling);
+    get => _Scaling ??= GetValueProperty<int>(GetBackstageElement()?.Scaling);
     set => UpdateField(ref _Scaling, value, nameof(Scaling));
   }
 

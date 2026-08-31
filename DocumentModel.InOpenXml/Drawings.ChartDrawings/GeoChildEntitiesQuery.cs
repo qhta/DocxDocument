@@ -44,11 +44,11 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQuery.GeoChildTypes))]
-  public List<string>? GeoChildTypes
+  public StringList? GeoChildTypes
   {
-    get => _GeoChildTypes ??= (List<string>?)GetProperty<List<string>?>(GetBackstageElement()?.GeoChildTypes);
+    get => _GeoChildTypes ??= GetObjectProperty<StringList>(GetBackstageElement()?.GeoChildTypes);
     set => UpdateField(ref _GeoChildTypes, value, nameof(GeoChildTypes));
   }
 
-  private List<string>? _GeoChildTypes;
+  private StringList? _GeoChildTypes;
 }

@@ -98,9 +98,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.RibbonAndBackstageCustomizationsPart))]
   public DXPP.RibbonAndBackstageCustomizationsPart? RibbonAndBackstageCustomizationsPart
   {
-    get => _RibbonAndBackstageCustomizationsPart ??=
-      (DXPP.RibbonAndBackstageCustomizationsPart?)GetProperty<DXPP.RibbonAndBackstageCustomizationsPart?>(GetBackstageElement()
-        ?.RibbonAndBackstageCustomizationsPart);
+    get => _RibbonAndBackstageCustomizationsPart ??= GetObjectProperty<DXPP.RibbonAndBackstageCustomizationsPart>(GetBackstageElement()?.RibbonAndBackstageCustomizationsPart);
     set => UpdateField(ref _RibbonAndBackstageCustomizationsPart, value, nameof(RibbonAndBackstageCustomizationsPart));
   }
   private DXPP.RibbonAndBackstageCustomizationsPart? _RibbonAndBackstageCustomizationsPart;

@@ -91,7 +91,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => _EntityType ??= GetObjectProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
+    get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value, nameof(EntityType));
   }
 

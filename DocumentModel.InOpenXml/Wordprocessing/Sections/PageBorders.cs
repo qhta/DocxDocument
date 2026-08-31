@@ -16,7 +16,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.ZOrder))]
   public PageBorderZOrder? ZOrder
   {
-    get => _ZOrder ??= GetObjectProperty<PageBorderZOrder>(GetBackstageElement()?.ZOrder);
+    get => _ZOrder ??= GetValueProperty<PageBorderZOrder>(GetBackstageElement()?.ZOrder);
     set => UpdateField(ref _ZOrder, value, nameof(ZOrder));
   }
 
@@ -29,7 +29,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.Display))]
   public PageBorderDisplay? Display
   {
-    get => _Display ??= GetObjectProperty<PageBorderDisplay>(GetBackstageElement()?.Display);
+    get => _Display ??= GetValueProperty<PageBorderDisplay>(GetBackstageElement()?.Display);
     set => UpdateField(ref _Display, value, nameof(Display));
   }
 
@@ -42,7 +42,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.OffsetFrom))]
   public PageBorderOffset? OffsetFrom
   {
-    get => _OffsetFrom ??= GetObjectProperty<PageBorderOffset>(GetBackstageElement()?.OffsetFrom);
+    get => _OffsetFrom ??= GetValueProperty<PageBorderOffset>(GetBackstageElement()?.OffsetFrom);
     set => UpdateField(ref _OffsetFrom, value, nameof(OffsetFrom));
   }
 

@@ -15,7 +15,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.Z))]
   public Int64? Z
   {
-    get => _Z ??= GetObjectProperty<Int64>(GetBackstageElement()?.Z);
+    get => _Z ??= GetValueProperty<Int64>(GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value, nameof(Z));
   }
 
@@ -28,7 +28,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => _ExtrusionHeight ??= GetObjectProperty<Int64>(GetBackstageElement()?.ExtrusionHeight);
+    get => _ExtrusionHeight ??= GetValueProperty<Int64>(GetBackstageElement()?.ExtrusionHeight);
     set => UpdateField(ref _ExtrusionHeight, value, nameof(ExtrusionHeight));
   }
 
@@ -41,7 +41,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => _ContourWidth ??= GetObjectProperty<Int64>(GetBackstageElement()?.ContourWidth);
+    get => _ContourWidth ??= GetValueProperty<Int64>(GetBackstageElement()?.ContourWidth);
     set => UpdateField(ref _ContourWidth, value, nameof(ContourWidth));
   }
 
@@ -54,7 +54,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => _PresetMaterial ??= GetObjectProperty<PresetMaterial>(GetBackstageElement()?.PresetMaterial);
+    get => _PresetMaterial ??= GetValueProperty<PresetMaterial>(GetBackstageElement()?.PresetMaterial);
     set => UpdateField(ref _PresetMaterial, value, nameof(PresetMaterial));
   }
 

@@ -148,7 +148,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {
-    get => _TargetScreenSize ??= GetObjectProperty<TargetScreenSize>(GetBackstageElement()?.TargetScreenSize);
+    get => _TargetScreenSize ??= GetValueProperty<TargetScreenSize>(GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value, nameof(TargetScreenSize));
   }
   private TargetScreenSize? _TargetScreenSize;

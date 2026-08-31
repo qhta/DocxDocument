@@ -18,7 +18,7 @@ public partial class SideWall: ModelElement<DXDC.SideWall>
   [OpenXmlProperty(nameof(DXDC.SideWall.Thickness))]
   public Byte? Thickness
   {
-    get => _Thickness ??= GetObjectProperty<Byte>(GetBackstageElement()?.Thickness);
+    get => _Thickness ??= GetValueProperty<Byte>(GetBackstageElement()?.Thickness);
     set => UpdateField(ref _Thickness, value, nameof(Thickness));
   }
 

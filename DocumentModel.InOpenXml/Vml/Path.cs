@@ -158,7 +158,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPointType))]
   public ConnectType? ConnectionPointType
   {
-    get => _ConnectionPointType ??= GetObjectProperty<ConnectType>(GetBackstageElement()?.ConnectionPointType);
+    get => _ConnectionPointType ??= GetValueProperty<ConnectType>(GetBackstageElement()?.ConnectionPointType);
     set => UpdateField(ref _ConnectionPointType, value, nameof(ConnectionPointType));
   }
 

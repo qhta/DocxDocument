@@ -27,7 +27,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   [OpenXmlProperty(nameof(DXDD.Adjust.Val))]
   public Double? Val
   {
-    get => _Val ??= GetObjectProperty<Double>(GetBackstageElement()?.Val);
+    get => _Val ??= GetValueProperty<Double>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
   private Double? _Val;

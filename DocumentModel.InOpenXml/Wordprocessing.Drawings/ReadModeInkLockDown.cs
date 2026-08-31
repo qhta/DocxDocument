@@ -55,7 +55,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.FontSize))]
   public Percentage? FontSize
   {
-    get => _FontSize ??= GetObjectProperty<Percentage>(GetBackstageElement()?.FontSize);
+    get => _FontSize ??= GetValueProperty<Percentage>(GetBackstageElement()?.FontSize);
     set => UpdateField(ref _FontSize, value, nameof(FontSize));
   }
 

@@ -40,7 +40,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.SymbolChar.Char))]
   public HexChar? Char
   {
-    get => _Char ??= GetObjectProperty<HexChar>(GetBackstageElement()?.Char);
+    get => _Char ??= GetValueProperty<HexChar>(GetBackstageElement()?.Char);
     set => UpdateField(ref _Char, value, nameof(Char));
   }
 

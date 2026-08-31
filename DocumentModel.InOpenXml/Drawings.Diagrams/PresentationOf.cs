@@ -15,7 +15,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Axis))]
   public AxisType? Axis
   {
-    get => _Axis ??= GetObjectProperty<AxisType>(GetBackstageElement()?.Axis);
+    get => _Axis ??= GetValueProperty<AxisType>(GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value, nameof(Axis));
   }
 
@@ -28,7 +28,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= GetObjectProperty<ElementType>(GetBackstageElement()?.PointType);
+    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
 
@@ -54,7 +54,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Start))]
   public Int32? Start
   {
-    get => _Start ??= GetObjectProperty<Int32>(GetBackstageElement()?.Start);
+    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
 
@@ -80,7 +80,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Step))]
   public Int32? Step
   {
-    get => _Step ??= GetObjectProperty<Int32>(GetBackstageElement()?.Step);
+    get => _Step ??= GetValueProperty<int>(GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value, nameof(Step));
   }
 

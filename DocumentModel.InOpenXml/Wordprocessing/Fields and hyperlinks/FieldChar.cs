@@ -16,7 +16,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldCharType))]
   public FieldCharType? FieldCharType
   {
-    get => _FieldCharType ??= GetObjectProperty<FieldCharType>(GetBackstageElement()?.FieldCharType);
+    get => _FieldCharType ??= GetValueProperty<FieldCharType>(GetBackstageElement()?.FieldCharType);
     set => UpdateField(ref _FieldCharType, value, nameof(FieldCharType));
   }
   private FieldCharType? _FieldCharType;

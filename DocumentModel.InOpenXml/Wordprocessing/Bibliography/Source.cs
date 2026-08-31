@@ -28,7 +28,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.SourceType))]
   public SourceType? SourceType
   {
-    get => _SourceType ??= GetObjectProperty<SourceType>(GetBackstageElement()?.SourceType);
+    get => _SourceType ??= GetValueProperty<SourceType>(GetBackstageElement()?.SourceType);
     set => UpdateField(ref _SourceType, value, nameof(SourceType));
   }
 

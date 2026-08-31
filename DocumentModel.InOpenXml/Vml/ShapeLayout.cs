@@ -15,7 +15,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 

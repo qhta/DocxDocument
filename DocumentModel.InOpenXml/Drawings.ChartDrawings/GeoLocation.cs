@@ -38,7 +38,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Latitude))]
   public Double? Latitude
   {
-    get => _Latitude ??= GetObjectProperty<Double>(GetBackstageElement()?.Latitude);
+    get => _Latitude ??= GetValueProperty<Double>(GetBackstageElement()?.Latitude);
     set => UpdateField(ref _Latitude, value, nameof(Latitude));
   }
 
@@ -51,7 +51,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Longitude))]
   public Double? Longitude
   {
-    get => _Longitude ??= GetObjectProperty<Double>(GetBackstageElement()?.Longitude);
+    get => _Longitude ??= GetValueProperty<Double>(GetBackstageElement()?.Longitude);
     set => UpdateField(ref _Longitude, value, nameof(Longitude));
   }
 
@@ -77,7 +77,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => _EntityType ??= GetObjectProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
+    get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value, nameof(EntityType));
   }
 

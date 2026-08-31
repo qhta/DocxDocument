@@ -31,7 +31,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.MainDocumentType))]
   public MailMergeDocument? MainDocumentType
   {
-    get => _MainDocumentType ??= GetObjectProperty<MailMergeDocument>(GetBackstageElement()?.MainDocumentType);
+    get => _MainDocumentType ??= GetValueProperty<MailMergeDocument>(GetBackstageElement()?.MainDocumentType);
     set => UpdateField(ref _MainDocumentType, value, nameof(MainDocumentType));
   }
 
@@ -57,7 +57,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataType))]
   public MailMergeData? DataType
   {
-    get => _DataType ??= GetObjectProperty<MailMergeData>(GetBackstageElement()?.DataType);
+    get => _DataType ??= GetValueProperty<MailMergeData>(GetBackstageElement()?.DataType);
     set => UpdateField(ref _DataType, value, nameof(DataType));
   }
 
@@ -135,7 +135,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.Destination))]
   public MailMergeDestination? Destination
   {
-    get => _Destination ??= GetObjectProperty<MailMergeDestination>(GetBackstageElement()?.Destination);
+    get => _Destination ??= GetValueProperty<MailMergeDestination>(GetBackstageElement()?.Destination);
     set => UpdateField(ref _Destination, value, nameof(Destination));
   }
 
@@ -200,7 +200,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.ActiveRecord))]
   public Int32? ActiveRecord
   {
-    get => _ActiveRecord ??= GetObjectProperty<Int32>(GetBackstageElement()?.ActiveRecord);
+    get => _ActiveRecord ??= GetValueProperty<int>(GetBackstageElement()?.ActiveRecord);
     set => UpdateField(ref _ActiveRecord, value, nameof(ActiveRecord));
   }
 
@@ -213,7 +213,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.CheckErrors))]
   public Int32? CheckErrors
   {
-    get => _CheckErrors ??= GetObjectProperty<Int32>(GetBackstageElement()?.CheckErrors);
+    get => _CheckErrors ??= GetValueProperty<int>(GetBackstageElement()?.CheckErrors);
     set => UpdateField(ref _CheckErrors, value, nameof(CheckErrors));
   }
 

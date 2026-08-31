@@ -27,7 +27,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Pos))]
   public SidePos? Pos
   {
-    get => _Pos ??= GetObjectProperty<SidePos>(GetBackstageElement()?.Pos);
+    get => _Pos ??= GetValueProperty<SidePos>(GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value, nameof(Pos));
   }
 
@@ -40,7 +40,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Align))]
   public PosAlign? Align
   {
-    get => _Align ??= GetObjectProperty<PosAlign>(GetBackstageElement()?.Align);
+    get => _Align ??= GetValueProperty<PosAlign>(GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value, nameof(Align));
   }
 

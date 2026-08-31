@@ -35,7 +35,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlProperty(nameof(DXDC.ChartShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetObjectProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 

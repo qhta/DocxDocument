@@ -41,7 +41,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.CompressionState))]
   public DMD.BlipCompression? CompressionState
   {
-    get => _CompressionState ??= (DMD.BlipCompression?)GetProperty<DMD.BlipCompression?>(GetBackstageElement()?.CompressionState);
+    get => _CompressionState ??= GetValueProperty<DMD.BlipCompression>(GetBackstageElement()?.CompressionState);
     set => UpdateField(ref _CompressionState, value, nameof(CompressionState));
   }
 

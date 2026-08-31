@@ -15,7 +15,7 @@ public partial class ForegroundMark: ModelElement<DXO10D.ForegroundMark>
   [OpenXmlProperty(nameof(DXO10D.ForegroundMark.FirstXCoordinate))]
   public Int32? FirstXCoordinate
   {
-    get => _FirstXCoordinate ??= GetObjectProperty<Int32>(GetBackstageElement()?.FirstXCoordinate);
+    get => _FirstXCoordinate ??= GetValueProperty<int>(GetBackstageElement()?.FirstXCoordinate);
     set => UpdateField(ref _FirstXCoordinate, value, nameof(FirstXCoordinate));
   }
 
@@ -28,7 +28,7 @@ public partial class ForegroundMark: ModelElement<DXO10D.ForegroundMark>
   [OpenXmlProperty(nameof(DXO10D.ForegroundMark.FirstYCoordinate))]
   public Int32? FirstYCoordinate
   {
-    get => _FirstYCoordinate ??= GetObjectProperty<Int32>(GetBackstageElement()?.FirstYCoordinate);
+    get => _FirstYCoordinate ??= GetValueProperty<int>(GetBackstageElement()?.FirstYCoordinate);
     set => UpdateField(ref _FirstYCoordinate, value, nameof(FirstYCoordinate));
   }
 
@@ -41,7 +41,7 @@ public partial class ForegroundMark: ModelElement<DXO10D.ForegroundMark>
   [OpenXmlProperty(nameof(DXO10D.ForegroundMark.SecondXCoordinate))]
   public Int32? SecondXCoordinate
   {
-    get => _SecondXCoordinate ??= GetObjectProperty<Int32>(GetBackstageElement()?.SecondXCoordinate);
+    get => _SecondXCoordinate ??= GetValueProperty<int>(GetBackstageElement()?.SecondXCoordinate);
     set => UpdateField(ref _SecondXCoordinate, value, nameof(SecondXCoordinate));
   }
 
@@ -54,7 +54,7 @@ public partial class ForegroundMark: ModelElement<DXO10D.ForegroundMark>
   [OpenXmlProperty(nameof(DXO10D.ForegroundMark.SecondYCoordinate))]
   public Int32? SecondYCoordinate
   {
-    get => _SecondYCoordinate ??= GetObjectProperty<Int32>(GetBackstageElement()?.SecondYCoordinate);
+    get => _SecondYCoordinate ??= GetValueProperty<int>(GetBackstageElement()?.SecondYCoordinate);
     set => UpdateField(ref _SecondYCoordinate, value, nameof(SecondYCoordinate));
   }
 

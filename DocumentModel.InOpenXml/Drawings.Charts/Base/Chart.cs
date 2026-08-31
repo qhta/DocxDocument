@@ -145,7 +145,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.DisplayBlanksAs))]
   public DisplayBlanksAs? DisplayBlanksAs
   {
-    get => _DisplayBlanksAs ??= GetObjectProperty<DisplayBlanksAs>(GetBackstageElement()?.DisplayBlanksAs);
+    get => _DisplayBlanksAs ??= GetValueProperty<DisplayBlanksAs>(GetBackstageElement()?.DisplayBlanksAs);
     set => UpdateField(ref _DisplayBlanksAs, value, nameof(DisplayBlanksAs));
   }
 

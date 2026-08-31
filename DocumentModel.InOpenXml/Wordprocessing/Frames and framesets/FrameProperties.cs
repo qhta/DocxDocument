@@ -16,7 +16,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.DropCap))]
   public DropCapLocation? DropCap
   {
-    get => _dropCap ??= GetObjectProperty<DropCapLocation>(GetBackstageElement()?.DropCap);
+    get => _dropCap ??= GetValueProperty<DropCapLocation>(GetBackstageElement()?.DropCap);
     set => UpdateField(ref _dropCap, value, nameof(DropCap));
   }
 
@@ -29,7 +29,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Lines))]
   public Int32? DropCapLines
   {
-    get => _dropCapLines ??= GetObjectProperty<Int32>(GetBackstageElement()?.Lines);
+    get => _dropCapLines ??= GetValueProperty<int>(GetBackstageElement()?.Lines);
     set => UpdateField(ref _dropCapLines, value, nameof(DropCapLines));
   }
 
@@ -114,7 +114,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Wrap))]
   public TextWrapping? Wrap
   {
-    get => _Wrap ??= GetObjectProperty<TextWrapping>(GetBackstageElement()?.Wrap);
+    get => _Wrap ??= GetValueProperty<TextWrapping>(GetBackstageElement()?.Wrap);
     set => UpdateField(ref _Wrap, value, nameof(Wrap));
   }
 
@@ -127,7 +127,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalPosition))]
   public HorizontalAnchor? HorizontalPosition
   {
-    get => _HorizontalPosition ??= GetObjectProperty<HorizontalAnchor>(GetBackstageElement()?.HorizontalPosition);
+    get => _HorizontalPosition ??= GetValueProperty<HorizontalAnchor>(GetBackstageElement()?.HorizontalPosition);
     set => UpdateField(ref _HorizontalPosition, value, nameof(HorizontalPosition));
   }
 
@@ -140,7 +140,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalPosition))]
   public VerticalAnchor? VerticalPosition
   {
-    get => _VerticalPosition ??= GetObjectProperty<VerticalAnchor>(GetBackstageElement()?.VerticalPosition);
+    get => _VerticalPosition ??= GetValueProperty<VerticalAnchor>(GetBackstageElement()?.VerticalPosition);
     set => UpdateField(ref _VerticalPosition, value, nameof(VerticalPosition));
   }
 
@@ -166,7 +166,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.XAlign))]
   public HorizontalAlignment? XAlign
   {
-    get => _XAlign ??= GetObjectProperty<HorizontalAlignment>(GetBackstageElement()?.XAlign);
+    get => _XAlign ??= GetValueProperty<HorizontalAlignment>(GetBackstageElement()?.XAlign);
     set => UpdateField(ref _XAlign, value, nameof(XAlign));
   }
 
@@ -192,7 +192,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.YAlign))]
   public VerticalAlignment? YAlign
   {
-    get => _YAlign ??= GetObjectProperty<VerticalAlignment>(GetBackstageElement()?.YAlign);
+    get => _YAlign ??= GetValueProperty<VerticalAlignment>(GetBackstageElement()?.YAlign);
     set => UpdateField(ref _YAlign, value, nameof(YAlign));
   }
 

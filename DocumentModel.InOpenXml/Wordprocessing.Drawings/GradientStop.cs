@@ -16,7 +16,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   [OpenXmlProperty(nameof(DXO10W.GradientStop.StopPosition))]
   public Int32? StopPosition
   {
-    get => _StopPosition ??= GetObjectProperty<Int32>(GetBackstageElement()?.StopPosition);
+    get => _StopPosition ??= GetValueProperty<int>(GetBackstageElement()?.StopPosition);
     set => UpdateField(ref _StopPosition, value, nameof(StopPosition));
   }
 

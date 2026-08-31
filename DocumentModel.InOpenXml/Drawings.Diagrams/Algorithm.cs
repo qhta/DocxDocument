@@ -15,7 +15,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlProperty(nameof(DXDD.Algorithm.Type))]
   public AlgorithmType? Type
   {
-    get => _Type ??= GetObjectProperty<AlgorithmType>(GetBackstageElement()?.Type);
+    get => _Type ??= GetValueProperty<AlgorithmType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
   private AlgorithmType? _Type;

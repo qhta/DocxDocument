@@ -15,7 +15,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -28,7 +28,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.Style))]
   public Int64? Style
   {
-    get => _Style ??= GetObjectProperty<Int64>(GetBackstageElement()?.Style);
+    get => _Style ??= GetValueProperty<Int64>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -80,7 +80,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.ScaleX))]
   public Int64? ScaleX
   {
-    get => _ScaleX ??= GetObjectProperty<Int64>(GetBackstageElement()?.ScaleX);
+    get => _ScaleX ??= GetValueProperty<Int64>(GetBackstageElement()?.ScaleX);
     set => UpdateField(ref _ScaleX, value, nameof(ScaleX));
   }
 
@@ -93,7 +93,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.ScaleY))]
   public Int64? ScaleY
   {
-    get => _ScaleY ??= GetObjectProperty<Int64>(GetBackstageElement()?.ScaleY);
+    get => _ScaleY ??= GetValueProperty<Int64>(GetBackstageElement()?.ScaleY);
     set => UpdateField(ref _ScaleY, value, nameof(ScaleY));
   }
 
@@ -106,7 +106,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.FontSize))]
   public Int64? FontSize
   {
-    get => _FontSize ??= GetObjectProperty<Int64>(GetBackstageElement()?.FontSize);
+    get => _FontSize ??= GetValueProperty<Int64>(GetBackstageElement()?.FontSize);
     set => UpdateField(ref _FontSize, value, nameof(FontSize));
   }
 
@@ -132,7 +132,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.BaseTextScale))]
   public Int64? BaseTextScale
   {
-    get => _BaseTextScale ??= GetObjectProperty<Int64>(GetBackstageElement()?.BaseTextScale);
+    get => _BaseTextScale ??= GetValueProperty<Int64>(GetBackstageElement()?.BaseTextScale);
     set => UpdateField(ref _BaseTextScale, value, nameof(BaseTextScale));
   }
 

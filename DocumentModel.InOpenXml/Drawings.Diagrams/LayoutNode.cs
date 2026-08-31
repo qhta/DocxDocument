@@ -28,7 +28,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.ChildOrder))]
-  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetObjectProperty<ChildOrder>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value, nameof(ChildOrder)); }
+  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetValueProperty<ChildOrder>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value, nameof(ChildOrder)); }
   private ChildOrder? _ChildOrder;
 
   /// <summary>

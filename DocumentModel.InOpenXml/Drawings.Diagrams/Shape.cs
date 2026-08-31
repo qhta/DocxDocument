@@ -15,7 +15,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Rotation))]
   public Double? Rotation
   {
-    get => _Rotation ??= GetObjectProperty<Double>(GetBackstageElement()?.Rotation);
+    get => _Rotation ??= GetValueProperty<Double>(GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
 
@@ -54,7 +54,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ZOrderOffset))]
   public Int32? ZOrderOffset
   {
-    get => _ZOrderOffset ??= GetObjectProperty<Int32>(GetBackstageElement()?.ZOrderOffset);
+    get => _ZOrderOffset ??= GetValueProperty<int>(GetBackstageElement()?.ZOrderOffset);
     set => UpdateField(ref _ZOrderOffset, value, nameof(ZOrderOffset));
   }
 

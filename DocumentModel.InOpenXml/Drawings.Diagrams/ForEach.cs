@@ -37,24 +37,24 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Axis))]
-  public List<AxisType>? Axis
+  public AxisType? Axis
   {
-    get => _Axis ??= (List<AxisType>?)GetProperty<List<AxisType>?>(GetBackstageElement()?.Axis);
+    get => _Axis ??= GetValueProperty<AxisType>(GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value, nameof(Axis));
   }
-  private List<AxisType>? _Axis;
+  private AxisType? _Axis;
 
   /// <summary>
   ///   Data Point Type
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.PointType))]
-  public List<ElementType>? PointType
+  public ElementType? PointType
   {
-    get => _PointType ??= (List<ElementType>?)GetProperty<List<ElementType>?>(GetBackstageElement()?.PointType);
+    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
-  private List<ElementType>? _PointType;
+  private ElementType? _PointType;
 
   /// <summary>
   ///   Hide Last Transition
@@ -75,7 +75,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Start))]
   public Int32? Start
   {
-    get => _Start ??= GetObjectProperty<Int32>(GetBackstageElement()?.Start);
+    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
   private Int32? _Start;
@@ -99,7 +99,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Step))]
   public Int32? Step
   {
-    get => _Step ??= GetObjectProperty<Int32>(GetBackstageElement()?.Step);
+    get => _Step ??= GetValueProperty<int>(GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value, nameof(Step));
   }
   private Int32? _Step;

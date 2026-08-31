@@ -12,7 +12,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.Count))]
-  public Int32? Count { get => _Count ??= GetObjectProperty<Int32>(GetBackstageElement()?.Count); set => UpdateField(ref _Count, value, nameof(Count)); }
+  public Int32? Count { get => _Count ??= GetValueProperty<int>(GetBackstageElement()?.Count); set => UpdateField(ref _Count, value, nameof(Count)); }
 
   private Int32? _Count;
   /// <summary>

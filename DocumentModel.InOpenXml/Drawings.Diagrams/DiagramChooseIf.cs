@@ -26,78 +26,78 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Axis))]
-  public List<AxisType>? Axis
+  public AxisType? Axis
   {
-    get => _Axis ??= (List<AxisType>?)GetProperty<List<AxisType>?>(GetBackstageElement()?.Axis);
+    get => _Axis ??= GetValueProperty<AxisType>(GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value, nameof(Axis));
   }
 
-  private List<AxisType>? _Axis;
+  private AxisType? _Axis;
 
   /// <summary>
   ///   Data Point Type
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.PointType))]
-  public List<ElementType>? PointType
+  public ElementType? PointType
   {
-    get => _PointType ??= (List<ElementType>?)GetProperty<List<ElementType>?>(GetBackstageElement()?.PointType);
+    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
 
-  private List<ElementType>? _PointType;
+  private ElementType? _PointType;
 
   /// <summary>
   ///   Hide Last Transition
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.HideLastTrans))]
-  public List<Boolean>? HideLastTrans
+  public bool? HideLastTrans
   {
-    get => _HideLastTrans ??= (List<Boolean>?)GetProperty<List<Boolean>?>(GetBackstageElement()?.HideLastTrans);
+    get => _HideLastTrans ??= GetValueProperty<bool>(GetBackstageElement()?.HideLastTrans);
     set => UpdateField(ref _HideLastTrans, value, nameof(HideLastTrans));
   }
 
-  private List<Boolean>? _HideLastTrans;
+  private bool? _HideLastTrans;
 
   /// <summary>
   ///   Start
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Start))]
-  public List<Int32>? Start
+  public Int32? Start
   {
-    get => _Start ??= (List<Int32>?)GetProperty<List<Int32>?>(GetBackstageElement()?.Start);
+    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
 
-  private List<Int32>? _Start;
+  private Int32? _Start;
 
   /// <summary>
   ///   Count
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Count))]
-  public List<UInt32>? Count
+  public UInt32? Count
   {
-    get => _Count ??= (List<UInt32>?)GetProperty<List<UInt32>?>(GetBackstageElement()?.Count);
+    get => _Count ??= GetValueProperty<UInt32>(GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value, nameof(Count));
   }
 
-  private List<UInt32>? _Count;
+  private UInt32? _Count;
 
   /// <summary>
   ///   Step
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Step))]
-  public List<Int32>? Step
+  public Int32? Step
   {
-    get => _Step ??= (List<Int32>?)GetProperty<List<Int32>?>(GetBackstageElement()?.Step);
+    get => _Step ??= GetValueProperty<int>(GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value, nameof(Step));
   }
 
-  private List<Int32>? _Step;
+  private Int32? _Step;
 
   /// <summary>
   ///   Function
@@ -106,7 +106,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Function))]
   public Function? Function
   {
-    get => _Function ??= GetObjectProperty<Function>(GetBackstageElement()?.Function);
+    get => _Function ??= GetValueProperty<Function>(GetBackstageElement()?.Function);
     set => UpdateField(ref _Function, value, nameof(Function));
   }
 
@@ -132,7 +132,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Operator))]
   public FunctionOperator? Operator
   {
-    get => _Operator ??= GetObjectProperty<FunctionOperator>(GetBackstageElement()?.Operator);
+    get => _Operator ??= GetValueProperty<FunctionOperator>(GetBackstageElement()?.Operator);
     set => UpdateField(ref _Operator, value, nameof(Operator));
   }
 

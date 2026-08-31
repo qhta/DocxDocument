@@ -15,7 +15,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlProperty(nameof(DXDC.AreaChart.Grouping))]
   public Grouping? Grouping
   {
-    get => _Grouping ??= GetObjectProperty<Grouping>(GetBackstageElement()?.Grouping);
+    get => _Grouping ??= GetValueProperty<Grouping>(GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value, nameof(Grouping));
   }
 

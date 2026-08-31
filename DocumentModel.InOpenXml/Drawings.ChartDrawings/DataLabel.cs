@@ -43,7 +43,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Pos))]
   public DataLabelPos? Pos
   {
-    get => _Pos ??= GetObjectProperty<DataLabelPos>(GetBackstageElement()?.Pos);
+    get => _Pos ??= GetValueProperty<DataLabelPos>(GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value, nameof(Pos));
   }
 

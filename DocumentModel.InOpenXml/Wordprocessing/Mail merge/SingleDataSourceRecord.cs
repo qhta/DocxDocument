@@ -29,7 +29,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordHashCode))]
   public Int64? RecordHashCode
   {
-    get => _RecordHashCode ??= GetObjectProperty<Int64>(GetBackstageElement()?.RecordHashCode);
+    get => _RecordHashCode ??= GetValueProperty<Int64>(GetBackstageElement()?.RecordHashCode);
     set => UpdateField(ref _RecordHashCode, value, nameof(RecordHashCode));
   }
 

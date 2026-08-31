@@ -68,7 +68,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.MailMergeSource))]
   public MailMergeSource? MailMergeSource
   {
-    get => _MailMergeSource ??= GetObjectProperty<MailMergeSource>(GetBackstageElement()?.MailMergeSource);
+    get => _MailMergeSource ??= GetValueProperty<MailMergeSource>(GetBackstageElement()?.MailMergeSource);
     set => UpdateField(ref _MailMergeSource, value, nameof(MailMergeSource));
   }
 

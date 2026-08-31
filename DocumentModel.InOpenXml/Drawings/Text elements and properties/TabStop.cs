@@ -28,7 +28,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   [OpenXmlProperty(nameof(DXD.TabStop.Alignment))]
   public TextTabAlignment? Alignment
   {
-    get => _Alignment ??= GetObjectProperty<TextTabAlignment>(GetBackstageElement()?.Alignment);
+    get => _Alignment ??= GetValueProperty<TextTabAlignment>(GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value, nameof(Alignment));
   }
 

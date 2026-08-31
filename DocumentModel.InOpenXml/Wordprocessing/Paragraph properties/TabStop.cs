@@ -17,7 +17,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [Required]
   public TabStopType? Type
   {
-    get => _type ??= GetObjectProperty<TabStopType>(GetBackstageElement()?.Val);
+    get => _type ??= GetValueProperty<TabStopType>(GetBackstageElement()?.Val);
     set => UpdateField(ref _type, value, nameof(Type));
   }
 
@@ -44,7 +44,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [OpenXmlProperty(nameof(DXW.TabStop.Leader))]
   public TabStopLeader? Leader
   {
-    get => _Leader ??= GetObjectProperty<TabStopLeader>(GetBackstageElement()?.Leader);
+    get => _Leader ??= GetValueProperty<TabStopLeader>(GetBackstageElement()?.Leader);
     set => UpdateField(ref _Leader, value, nameof(Leader));
   }
 

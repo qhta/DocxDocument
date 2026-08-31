@@ -15,7 +15,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   [OpenXmlProperty(nameof(DXDC.UpDownBars.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetObjectProperty<UInt16>(GetBackstageElement()?.GapWidth);
+    get => _GapWidth ??= GetValueProperty<UInt16>(GetBackstageElement()?.GapWidth);
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
 

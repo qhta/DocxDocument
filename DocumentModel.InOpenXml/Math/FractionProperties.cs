@@ -15,7 +15,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   [OpenXmlProperty(nameof(DXM.FractionProperties.FractionType))]
   public FractionType? FractionType
   {
-    get => _FractionType ??= GetObjectProperty<FractionType>(GetBackstageElement()?.FractionType);
+    get => _FractionType ??= GetValueProperty<FractionType>(GetBackstageElement()?.FractionType);
     set => UpdateField(ref _FractionType, value, nameof(FractionType));
   }
 

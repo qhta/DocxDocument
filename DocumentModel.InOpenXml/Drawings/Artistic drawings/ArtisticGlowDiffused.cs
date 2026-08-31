@@ -26,7 +26,7 @@ public partial class ArtisticGlowDiffused: ModelElement<DXO10D.ArtisticGlowDiffu
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowDiffused.Intensity))]
   public Int32? Intensity
   {
-    get => _Intensity ??= GetObjectProperty<Int32>(GetBackstageElement()?.Intensity);
+    get => _Intensity ??= GetValueProperty<int>(GetBackstageElement()?.Intensity);
     set => UpdateField(ref _Intensity, value, nameof(Intensity));
   }
 

@@ -28,7 +28,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.Type))]
   public RuleType? Type
   {
-    get => _Type ??= GetObjectProperty<RuleType>(GetBackstageElement()?.Type);
+    get => _Type ??= GetValueProperty<RuleType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -41,7 +41,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.How))]
   public Alignment? How
   {
-    get => _How ??= GetObjectProperty<Alignment>(GetBackstageElement()?.How);
+    get => _How ??= GetValueProperty<Alignment>(GetBackstageElement()?.How);
     set => UpdateField(ref _How, value, nameof(How));
   }
 

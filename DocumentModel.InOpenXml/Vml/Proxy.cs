@@ -54,7 +54,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.ConnectionLocation))]
   public Int32? ConnectionLocation
   {
-    get => _ConnectionLocation ??= GetObjectProperty<Int32>(GetBackstageElement()?.ConnectionLocation);
+    get => _ConnectionLocation ??= GetValueProperty<int>(GetBackstageElement()?.ConnectionLocation);
     set => UpdateField(ref _ConnectionLocation, value, nameof(ConnectionLocation));
   }
 

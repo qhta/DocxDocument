@@ -42,7 +42,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UiPriority))]
   public Int32? UiPriority
   {
-    get => _UiPriority ??= GetObjectProperty<Int32>(GetBackstageElement()?.UiPriority);
+    get => _UiPriority ??= GetValueProperty<int>(GetBackstageElement()?.UiPriority);
     set => UpdateField(ref _UiPriority, value, nameof(UiPriority));
   }
 

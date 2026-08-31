@@ -26,7 +26,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.Unit))]
   public AxisUnit? Unit
   {
-    get => _Unit ??= GetObjectProperty<AxisUnit>(GetBackstageElement()?.Unit);
+    get => _Unit ??= GetValueProperty<AxisUnit>(GetBackstageElement()?.Unit);
     set => UpdateField(ref _Unit, value, nameof(Unit));
   }
 

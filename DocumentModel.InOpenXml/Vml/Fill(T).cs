@@ -26,7 +26,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Type))]
   public FillType? Type
   {
-    get => _Type ??= GetObjectProperty<FillType>(GetBackstageElement()?.Type);
+    get => _Type ??= GetValueProperty<FillType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -52,7 +52,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Color))]
   public DMV.VmlColor? Color
   {
-    get => _Color ??= (DMV.VmlColor?)GetProperty<DMV.VmlColor?>(GetBackstageElement()?.Color);
+    get => _Color ??= GetObjectProperty<DMV.VmlColor>(GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 
@@ -169,7 +169,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Aspect))]
   public ImageAspectType? Aspect
   {
-    get => _Aspect ??= GetObjectProperty<ImageAspectType>(GetBackstageElement()?.Aspect);
+    get => _Aspect ??= GetValueProperty<ImageAspectType>(GetBackstageElement()?.Aspect);
     set => UpdateField(ref _Aspect, value, nameof(Aspect));
   }
 
@@ -195,7 +195,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Angle))]
   public Decimal? Angle
   {
-    get => _Angle ??= GetObjectProperty<Decimal>(GetBackstageElement()?.Angle);
+    get => _Angle ??= GetValueProperty<Decimal>(GetBackstageElement()?.Angle);
     set => UpdateField(ref _Angle, value, nameof(Angle));
   }
 
@@ -260,7 +260,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Method))]
   public FillMethod? Method
   {
-    get => _Method ??= GetObjectProperty<FillMethod>(GetBackstageElement()?.Method);
+    get => _Method ??= GetValueProperty<FillMethod>(GetBackstageElement()?.Method);
     set => UpdateField(ref _Method, value, nameof(Method));
   }
 

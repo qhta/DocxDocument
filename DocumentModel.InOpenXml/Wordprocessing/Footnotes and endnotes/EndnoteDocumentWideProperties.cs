@@ -16,7 +16,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.EndnotePosition))]
   public EndnotePosition? EndnotePosition
   {
-    get => _EndnotePosition ??= GetObjectProperty<EndnotePosition>(GetBackstageElement()?.EndnotePosition);
+    get => _EndnotePosition ??= GetValueProperty<EndnotePosition>(GetBackstageElement()?.EndnotePosition);
     set => UpdateField(ref _EndnotePosition, value, nameof(EndnotePosition));
   }
 
@@ -42,7 +42,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
-    get => _NumberingStart ??= GetObjectProperty<UInt16>(GetBackstageElement()?.NumberingStart);
+    get => _NumberingStart ??= GetValueProperty<UInt16>(GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value, nameof(NumberingStart));
   }
 
@@ -55,7 +55,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
-    get => _NumberingRestart ??= GetObjectProperty<RestartNumber>(GetBackstageElement()?.NumberingRestart);
+    get => _NumberingRestart ??= GetValueProperty<RestartNumber>(GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value, nameof(NumberingRestart));
   }
 

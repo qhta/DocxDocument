@@ -29,7 +29,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.Color))]
   public DocumentModel.AnyColor? Color
   {
-    get => _Color ??= (DocumentModel.AnyColor?)GetProperty<DocumentModel.AnyColor?>(GetBackstageElement()?.Color);
+    get => _Color ??= GetObjectProperty<DocumentModel.AnyColor>(GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 

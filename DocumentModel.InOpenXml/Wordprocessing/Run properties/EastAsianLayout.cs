@@ -16,7 +16,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
-    get => _Id ??= GetObjectProperty<Int32>(GetBackstageElement()?.Id);
+    get => _Id ??= GetValueProperty<int>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -42,7 +42,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
-    get => _CombineBrackets ??= GetObjectProperty<CombineBracket>(GetBackstageElement()?.CombineBrackets);
+    get => _CombineBrackets ??= GetValueProperty<CombineBracket>(GetBackstageElement()?.CombineBrackets);
     set => UpdateField(ref _CombineBrackets, value, nameof(CombineBrackets));
   }
 

@@ -30,7 +30,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.RegionLabelLayout))]
   public RegionLabelLayoutEnum? RegionLabelLayout
   {
-    get => _RegionLabelLayout ??= GetObjectProperty<RegionLabelLayoutEnum>(GetBackstageElement()?.RegionLabelLayout);
+    get => _RegionLabelLayout ??= GetValueProperty<RegionLabelLayoutEnum>(GetBackstageElement()?.RegionLabelLayout);
     set => UpdateField(ref _RegionLabelLayout, value, nameof(RegionLabelLayout));
   }
 

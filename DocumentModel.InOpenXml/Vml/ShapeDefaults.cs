@@ -15,7 +15,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.MaxShapeId))]
   public Int64? MaxShapeId
   {
-    get => _MaxShapeId ??= GetObjectProperty<Int64>(GetBackstageElement()?.MaxShapeId);
+    get => _MaxShapeId ??= GetValueProperty<Int64>(GetBackstageElement()?.MaxShapeId);
     set => UpdateField(ref _MaxShapeId, value, nameof(MaxShapeId));
   }
   private Int64? _MaxShapeId;
@@ -51,7 +51,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.FillColor))]
   public DMV.VmlColor? FillColor
   {
-    get => _FillColor ??= (DMV.VmlColor?)GetProperty<DMV.VmlColor?>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= GetObjectProperty<DMV.VmlColor>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
   private DMV.VmlColor? _FillColor;
@@ -75,7 +75,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.StrokeColor))]
   public DMV.VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= (DMV.VmlColor?)GetProperty<DMV.VmlColor?>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= GetObjectProperty<DMV.VmlColor>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
   private DMV.VmlColor? _StrokeColor;
@@ -111,7 +111,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= GetObjectProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
+    get => _InsetMode ??= GetValueProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value, nameof(InsetMode));
   }
   private InsetMargin? _InsetMode;
@@ -256,7 +256,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
   private ExtensionHandlingBehavior? _Extension;

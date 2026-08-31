@@ -20,7 +20,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   [OpenXmlProperty(nameof(DXW.Drawing.Anchor))]
   public DMWD.Anchor? Anchor
   {
-    get => _Anchor ??= (DMWD.Anchor?)GetProperty<DMWD.Anchor>(GetBackstageElement()?.Anchor);
+    get => _Anchor ??= GetObjectProperty<DMWD.Anchor>(GetBackstageElement()?.Anchor);
     set => UpdateField(ref _Anchor, value, nameof(Anchor));
   }
 
@@ -33,7 +33,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   [OpenXmlProperty(nameof(DXW.Drawing.Inline))]
   public DMWD.Inline? Inline
   {
-    get => _Inline ??= (DMWD.Inline?)GetProperty<DMWD.Inline>(GetBackstageElement()?.Inline);
+    get => _Inline ??= GetObjectProperty<DMWD.Inline>(GetBackstageElement()?.Inline);
     set => UpdateField(ref _Inline, value, nameof(Inline));
   }
   private DMWD.Inline? _Inline;

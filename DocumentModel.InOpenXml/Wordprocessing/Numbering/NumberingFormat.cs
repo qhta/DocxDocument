@@ -16,7 +16,7 @@ public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
   [OpenXmlProperty(nameof(DXW.NumberingFormat.Val))]
   public NumberFormat? Type
   {
-    get => _Type ??= GetObjectProperty<NumberFormat>(GetBackstageElement()?.Val);
+    get => _Type ??= GetValueProperty<NumberFormat>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 

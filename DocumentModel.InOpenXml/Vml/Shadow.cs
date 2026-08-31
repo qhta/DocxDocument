@@ -41,7 +41,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Type))]
   public ShadowType? Type
   {
-    get => _Type ??= GetObjectProperty<ShadowType>(GetBackstageElement()?.Type);
+    get => _Type ??= GetValueProperty<ShadowType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 

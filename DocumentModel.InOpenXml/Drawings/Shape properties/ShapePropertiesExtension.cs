@@ -81,7 +81,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlProperty(nameof(DXD.ShapePropertiesExtension.Uri))]
   public UriString? Uri
   {
-    get => _Uri ??= GetObjectProperty<UriString>(GetBackstageElement()?.Uri);
+    get => _Uri ??= GetValueProperty<UriString>(GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value, nameof(Uri));
   }
 

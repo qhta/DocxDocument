@@ -15,7 +15,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.Rotation))]
   public Int32? Rotation
   {
-    get => _Rotation ??= GetObjectProperty<Int32>(GetBackstageElement()?.Rotation);
+    get => _Rotation ??= GetValueProperty<int>(GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
 

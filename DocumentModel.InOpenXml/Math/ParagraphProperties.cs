@@ -15,7 +15,7 @@ public partial class ParagraphProperties: ModelElement<DXM.ParagraphProperties>
   [OpenXmlProperty(nameof(DXM.ParagraphProperties.Justification))]
   public MathJustification? Justification
   {
-    get => _Justification ??= GetObjectProperty<MathJustification>(GetBackstageElement()?.Justification);
+    get => _Justification ??= GetValueProperty<MathJustification>(GetBackstageElement()?.Justification);
     set => UpdateField(ref _Justification, value, nameof(Justification));
   }
 

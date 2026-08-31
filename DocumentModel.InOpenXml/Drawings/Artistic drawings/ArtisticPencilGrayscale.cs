@@ -26,7 +26,7 @@ public partial class ArtisticPencilGrayscale: ModelElement<DXO10D.ArtisticPencil
   [OpenXmlProperty(nameof(DXO10D.ArtisticPencilGrayscale.BrushSize))]
   public Int32? BrushSize
   {
-    get => _BrushSize ??= GetObjectProperty<Int32>(GetBackstageElement()?.BrushSize);
+    get => _BrushSize ??= GetValueProperty<int>(GetBackstageElement()?.BrushSize);
     set => UpdateField(ref _BrushSize, value, nameof(BrushSize));
   }
 

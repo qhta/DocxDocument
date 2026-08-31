@@ -17,7 +17,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.LayoutId))]
   public SeriesLayout? LayoutId
   {
-    get => _LayoutId ??= GetObjectProperty<SeriesLayout>(GetBackstageElement()?.LayoutId);
+    get => _LayoutId ??= GetValueProperty<SeriesLayout>(GetBackstageElement()?.LayoutId);
     set => UpdateField(ref _LayoutId, value, nameof(LayoutId));
   }
 
