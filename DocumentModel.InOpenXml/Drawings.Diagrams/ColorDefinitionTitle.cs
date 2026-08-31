@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Diagrams;
 public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitle>
 {
   /// <summary>
-  ///   Language
+  ///   Languages
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorDefinitionTitle.Language))]

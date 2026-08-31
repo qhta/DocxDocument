@@ -36,7 +36,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   private bool? _Kumimoji;
 
   /// <summary>
-  ///   Language identifier.
+  ///   Languages identifier.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Language))]

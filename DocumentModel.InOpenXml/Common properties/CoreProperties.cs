@@ -386,7 +386,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   ///   The language of the document content, typically encoded per IETF RFC 3066.
   /// </summary>
   [MultiCategory("Base")]
-  [BuiltInProperty("Language")]
+  [BuiltInProperty("Languages")]
   [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Language))]
   public string? Language

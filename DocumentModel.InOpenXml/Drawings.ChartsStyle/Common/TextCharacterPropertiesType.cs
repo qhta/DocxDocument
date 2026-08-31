@@ -48,7 +48,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   private bool? _Kumimoji;
 
   /// <summary>
-  /// Language code for the text.
+  /// Languages code for the text.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Language))]

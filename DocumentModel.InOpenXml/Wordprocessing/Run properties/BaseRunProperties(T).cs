@@ -296,11 +296,52 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Languages used for spell checking and grammar, supporting regular, complex, and East Asian scripts.
   /// </summary>
-  [DataMember]
   [OpenXmlElement(typeof(DXW.Languages))]
   [MultiCategory("Languages and proofing")]
-  public Languages? Language { get => _Language ??= GetElement<Languages?, DXW.Languages>(GetBackstageElement()); set => UpdateField(ref _Language, value, nameof(Language)); }
+  public Languages? Languages { get => _Language ??= GetElement<Languages?, DXW.Languages>(GetBackstageElement()); set => UpdateField(ref _Language, value, nameof(Language)); }
   private Languages? _Language;
+
+  /// <summary>
+  /// Normal language ID for the run, used for spell checking and grammar. This property is a shortcut to the Val property of the Languages element.
+  /// </summary>
+  [DataMember]
+  public string? Language
+  {
+    get => Languages?.Val;
+    set
+    {
+      if (Languages == null) Languages = new Languages();
+      Languages.Val = value;
+    }
+  }
+
+  /// <summary>
+  /// Language ID for East Asian scripts for the run, used for spell checking and grammar. This property is a shortcut to the EastAsia property of the Languages element.
+  /// </summary>
+  [DataMember]
+  public string? LanguageEA
+  {
+    get => Languages?.EastAsia;
+    set
+    {
+      if (Languages == null) Languages = new Languages();
+      Languages.EastAsia = value;
+    }
+  }
+
+  /// <summary>
+  /// Language ID for bidirectional scripts for the run, used for spell checking and grammar. This property is a shortcut to the Bidi property of the Languages element.
+  /// </summary>
+  [DataMember]
+  public string? LanguageBidi
+  {
+    get => Languages?.Bidi;
+    set
+    {
+      if (Languages == null) Languages = new Languages();
+      Languages.Bidi = value;
+    }
+  }
 
   /// <summary>
   /// Prevents spelling and grammar errors from being reported for this run.

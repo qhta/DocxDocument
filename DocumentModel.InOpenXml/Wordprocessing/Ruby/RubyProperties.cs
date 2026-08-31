@@ -62,7 +62,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   private HPS? _PhoneticGuideBaseTextSize;
 
   /// <summary>
-  /// Language ID for the phonetic guide, specifying the language used for annotation.
+  /// Languages ID for the phonetic guide, specifying the language used for annotation.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]

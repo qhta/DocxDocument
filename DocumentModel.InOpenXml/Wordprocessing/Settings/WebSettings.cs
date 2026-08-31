@@ -58,7 +58,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   private bool? _OptimizeForBrowser;
 
   /// <summary>
-  /// Indicates whether VML (Vector Markup Language) is relied upon for web page rendering.
+  /// Indicates whether VML (Vector Markup Languages) is relied upon for web page rendering.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.RelyOnVML))]

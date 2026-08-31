@@ -56,7 +56,7 @@ namespace DocumentModel.InOpenXml.Test
         CharacterScale = isUpdated ? new BytePercent(115) : new BytePercent(110),
         NoProof = true,
         Kern = isUpdated ? new HPS("10 pt") : new HPS("12 pt"),
-        Language = isUpdated ? "en-US" : new Languages("fr-FR", "ar-SA", "ja-JP"),
+        Languages = isUpdated ? "en-US" : new Languages("fr-FR", "ar-SA", "ja-JP"),
         Border = new DMW.Border
         {
           Type = isUpdated ? null : BorderType.Dashed,

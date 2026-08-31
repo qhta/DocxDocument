@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Diagrams;
 public partial class ColorTransformDescription: ModelElement<DXDD.ColorTransformDescription>
 {
   /// <summary>
-  ///   Language
+  ///   Languages
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformDescription.Language))]

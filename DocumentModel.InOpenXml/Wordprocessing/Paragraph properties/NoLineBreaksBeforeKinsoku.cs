@@ -10,7 +10,7 @@ namespace DocumentModel.Wordprocessing;
 public partial class NoLineBreaksBeforeKinsoku: ModelElement<DXW.NoLineBreaksBeforeKinsoku>
 {
   /// <summary>
-  ///   Language code for which the kinsoku rule applies, specifying the script or locale.
+  ///   Languages code for which the kinsoku rule applies, specifying the script or locale.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.NoLineBreaksBeforeKinsoku.Language))]

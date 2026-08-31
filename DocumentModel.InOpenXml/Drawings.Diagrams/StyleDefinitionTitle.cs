@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Diagrams;
 public partial class StyleDefinitionTitle: ModelElement<DXDD.StyleDefinitionTitle>
 {
   /// <summary>
-  ///   Natural Language
+  ///   Natural Languages
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDefinitionTitle.Language))]

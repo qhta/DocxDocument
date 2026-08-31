@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Diagrams;
 public partial class Title: ModelElement<DXDD.Title>
 {
   /// <summary>
-  ///   Language
+  ///   Languages
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.Title.Language))]

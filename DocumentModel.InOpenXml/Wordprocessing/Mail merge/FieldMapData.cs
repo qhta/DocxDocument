@@ -62,7 +62,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   private UInt16? _ColumnIndex;
 
   /// <summary>
-  /// Language ID for the merge field name, specifying the language context for the mapping.
+  /// Languages ID for the merge field name, specifying the language context for the mapping.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.LanguageId), Order = 5)]
