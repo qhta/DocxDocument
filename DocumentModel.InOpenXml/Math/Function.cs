@@ -12,6 +12,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   /// <summary>
   ///   Function Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MathFunction.FunctionProperties))]
   public FunctionProperties? FunctionProperties
   {
@@ -24,6 +25,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   /// <summary>
   ///   Function name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MathFunction.FunctionName))]
   public FunctionName? FunctionName
   {
@@ -36,6 +38,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   /// <summary>
   ///   Specifies the argument of math function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MathFunction.Base))]
   public Base? Base
   {

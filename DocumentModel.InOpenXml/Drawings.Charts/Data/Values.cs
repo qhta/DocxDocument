@@ -12,6 +12,7 @@ public partial class Values: ModelElement<DXDC.Values>
   /// <summary>
   ///   Reference to a numeric data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Values.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -24,6 +25,7 @@ public partial class Values: ModelElement<DXDC.Values>
   /// <summary>
   ///   Literal numeric values provided directly.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Values.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {

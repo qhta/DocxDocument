@@ -11,6 +11,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Specifies the black and white mode for the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -23,6 +24,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the 2D transformation for grouped objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {

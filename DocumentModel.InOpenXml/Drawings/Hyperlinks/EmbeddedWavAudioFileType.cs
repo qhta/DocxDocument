@@ -11,6 +11,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   /// <summary>
   ///   Relationship ID that references the embedded audio file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.Embed))]
   public string? Embed
   {
@@ -23,6 +24,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   /// <summary>
   ///   Name of the sound.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.Name))]
   public string? Name
   {
@@ -35,6 +37,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   /// <summary>
   ///   Determines whether it is a recognized Built-In Sound.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.BuiltIn))]
   public bool? BuiltIn
   {

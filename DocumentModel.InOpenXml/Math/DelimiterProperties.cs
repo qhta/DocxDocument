@@ -12,6 +12,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   /// <summary>
   ///   Delimiter Beginning Character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.BeginChar))]
   public string? BeginChar
   {
@@ -24,6 +25,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   /// <summary>
   ///   Delimiter Separator Character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.SeparatorChar))]
   public string? SeparatorChar
   {
@@ -36,6 +38,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   /// <summary>
   ///   Delimiter Ending Character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.EndChar))]
   public string? EndChar
   {
@@ -48,6 +51,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   /// <summary>
   ///   Allows separators to grow according to operator size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.GrowOperators))]
   public bool? GrowOperators
   {
@@ -61,6 +65,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   ///   Specifies if delimiter are vertically centered around the delimited expression,
   ///   or they are matched to the baseline of the expression.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.Shape))]
   public ShapeDelimiter? Shape
   {
@@ -73,6 +78,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   /// <summary>
   ///   Specifies formatting of delimiter object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

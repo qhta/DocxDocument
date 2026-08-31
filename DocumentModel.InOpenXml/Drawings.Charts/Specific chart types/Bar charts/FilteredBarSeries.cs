@@ -11,6 +11,7 @@ public partial class FilteredBarSeries: ModelElement<DXO13DC.FilteredBarSeries>
   /// <summary>
   ///   Bar chart series associated with the filtered bar series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.FilteredBarSeries.BarChartSeries))]
   public BarChartSeries? BarChartSeries
   {

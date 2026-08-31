@@ -11,6 +11,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   /// <summary>
   ///   Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GradientStop.Position))]
   public Percentage? Position
   {
@@ -23,6 +24,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   /// <summary>
   ///   RGB Color Model - Percentage Variant.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GradientStop.RgbColorModelPercentage))]
   public ColorType? Color
   {

@@ -15,6 +15,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   /// <summary>
   ///   The set of locks applied to the connector shape, restricting certain types of modifications or interactions (e.g., moving, resizing, or editing the connector).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
@@ -27,6 +28,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   /// <summary>
   ///   The definition of the starting connection point for the connector, specifying how it attaches to the starting shape or anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
@@ -39,6 +41,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   /// <summary>
   ///   The definition of the ending connection point for the connector, specifying how it attaches to the ending shape or anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.EndConnection))]
   public ConnectionType? EndConnection
   {
@@ -51,6 +54,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   /// <summary>
   ///   The list of extension elements for the connector, allowing for future extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {

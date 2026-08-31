@@ -11,6 +11,7 @@ public partial class YValues : ModelElement<DXDC.YValues>
   /// <summary>
   ///   Reference to the numeric values used for Y values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.YValues.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -22,6 +23,7 @@ public partial class YValues : ModelElement<DXDC.YValues>
   /// <summary>
   ///   Literal numeric values for Y values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.YValues.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {

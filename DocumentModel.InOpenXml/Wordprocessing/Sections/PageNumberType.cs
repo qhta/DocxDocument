@@ -12,6 +12,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   /// <summary>
   /// Page number format, specifying the numbering style for pages.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageNumberType.Format))]
   public NumberFormat? Format
   {
@@ -24,6 +25,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   /// <summary>
   /// Starting page number for the section.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageNumberType.Start))]
   public Int32? Start
   {
@@ -52,6 +54,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   /// then the page number in that section.
   /// </example>  
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageNumberType.ChapterStyle))]
   public Byte? ChapterStyle
   {
@@ -64,6 +67,7 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
   /// <summary>
   /// Chapter separator character, specifying the character used to separate chapter numbers from page numbers.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageNumberType.ChapterSeparator))]
   public ChapterSeparator? ChapterSeparator
   {

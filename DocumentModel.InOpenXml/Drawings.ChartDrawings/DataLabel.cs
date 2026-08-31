@@ -26,6 +26,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Idx))]
   public UInt32? Idx
   {
@@ -38,6 +39,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the pos.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Pos))]
   public DataLabelPos? Pos
   {
@@ -50,6 +52,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the number format.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.NumberFormat))]
   public NumberFormat? NumberFormat
   {
@@ -62,6 +65,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -74,6 +78,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
@@ -86,6 +91,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the data label visibilities.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.DataLabelVisibilities))]
   public DataLabelVisibilities? DataLabelVisibilities
   {
@@ -98,6 +104,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the separator xsd string.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.SeparatorXsdstring))]
   public string? SeparatorXsdString
   {
@@ -110,6 +117,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {

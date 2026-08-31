@@ -12,6 +12,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// Alignment of the phonetic guide text relative to the base text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.RubyAlign))]
   public RubyAlign? RubyAlign
   {
@@ -24,6 +25,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// TextFormat size of the phonetic guide text, specified in half-points.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideTextFontSize))]
   public HPS? PhoneticGuideTextFontSize
   {
@@ -36,6 +38,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// Distance between the phonetic guide text and the base text, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideRaise))]
   public Int16? PhoneticGuideRaise
   {
@@ -48,6 +51,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// TextFormat size of the phonetic guide base text, specified in half-points.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideBaseTextSize))]
   public HPS? PhoneticGuideBaseTextSize
   {
@@ -60,6 +64,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// Language ID for the phonetic guide, specifying the language used for annotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
@@ -72,6 +77,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   /// <summary>
   /// Indicates whether the field cache is invalidated for the phonetic guide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RubyProperties.Dirty))]
   public bool? Dirty
   {

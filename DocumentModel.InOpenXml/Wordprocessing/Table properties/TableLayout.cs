@@ -12,6 +12,7 @@ public partial class TableLayout: ModelElement<DXW.TableLayout>
   /// <summary>
   /// Table layout setting, specifying the type of layout algorithm used for the table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLayout.Type))]
   public TableLayoutType? Type
   {

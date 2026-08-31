@@ -27,6 +27,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   /// <summary>
   /// Specifies the title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.Title))]
   public String? Title
   {
@@ -38,6 +39,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   /// <summary>
   /// Specifies the callback that returns title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.GetTitle))]
   public String? GetTitle
   {
@@ -49,6 +51,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   /// <summary>
   /// Specifies the item size mode used by the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.ItemSize))]
   public ItemSize? ItemSize
   {

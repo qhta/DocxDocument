@@ -22,6 +22,7 @@ public partial class UserShapes: ModelElement<DXDC.UserShapes>
   /// <summary>
   /// Relative Anchor Size of the user shape, defining how the shape's size is determined relative to its anchor point.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.RelativeAnchorSize))]
   public RelativeAnchorSize? RelativeAnchorSize
   {
@@ -34,6 +35,7 @@ public partial class UserShapes: ModelElement<DXDC.UserShapes>
   /// <summary>
   /// Absolute Anchor Size of the user shape, specifying the shape's size in absolute terms regardless of its anchor point.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.AbsoluteAnchorSize))]
   public AbsoluteAnchorSize? AbsoluteAnchorSize
   {

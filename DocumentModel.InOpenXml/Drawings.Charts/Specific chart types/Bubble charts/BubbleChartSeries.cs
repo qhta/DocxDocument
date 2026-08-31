@@ -11,6 +11,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   Index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   Order.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   Series Text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   ChartShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   PictureOptions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -71,6 +76,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   ///   InvertIfNegative.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
@@ -83,6 +89,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// DataPoints.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
@@ -95,6 +102,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// DataLabels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -107,6 +115,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// Trendline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
@@ -119,6 +128,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// ErrorBars.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
@@ -131,6 +141,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// XValues.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.XValues))]
   public XValues? XValues
   {
@@ -143,6 +154,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// YValues.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.YValues))]
   public YValues? YValues
   {
@@ -155,6 +167,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// BubbleSize.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BubbleSize))]
   public BubbleSize? BubbleSize
   {
@@ -167,6 +180,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// Bubble3D.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Bubble3D))]
   public bool? Bubble3D
   {
@@ -179,6 +193,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   /// <summary>
   /// Bubble Series Extension List.
   /// </summary> 
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BubbleSerExtensionList))]
   public BubbleSerExtensionList? BubbleSerExtensionList
   {

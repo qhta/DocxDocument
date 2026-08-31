@@ -11,6 +11,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Date1904.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartSpace.Date1904))]
   public bool? Date1904
   {
@@ -23,6 +24,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   EditingLanguage.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartSpace.EditingLanguage))]
   public string? EditingLanguage
   {
@@ -35,6 +37,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   RoundedCorners.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartSpace.RoundedCorners))]
   public bool? RoundedCorners
   {
@@ -47,6 +50,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Style.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Style))]
   public Byte? Style
   {
@@ -59,6 +63,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Color Map Override.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ColorMapOverride))]
   public ColorMapOverride? ColorMapOverride
   {
@@ -71,6 +76,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Pivot Source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PivotSource))]
   public PivotSource? PivotSource
   {
@@ -83,6 +89,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Protection.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Protection))]
   public Protection? Protection
   {
@@ -95,6 +102,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Chart))]
   public Chart? Chart
   {
@@ -107,6 +115,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Shape Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -119,6 +128,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Text Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -131,6 +141,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   External Data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExternalData))]
   public ExternalData? ExternalData
   {
@@ -143,6 +154,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Print Settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PrintSettings))]
   public PrintSettings? PrintSettings
   {
@@ -155,6 +167,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   User Shapes Reference.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.UserShapesReference))]
   public RelationshipIdType? UserShapesReference
   {
@@ -167,6 +180,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   /// <summary>
   ///   Chart Space Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartSpaceExtensionList))]
   public ChartSpaceExtensionList? ChartSpaceExtensionList
   {

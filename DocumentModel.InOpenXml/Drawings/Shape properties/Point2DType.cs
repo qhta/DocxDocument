@@ -11,6 +11,7 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
   /// <summary>
   ///   X-axis coordinate of the point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Point2DType.X))]
   public Int64? X
   {
@@ -23,6 +24,7 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
   /// <summary>
   ///   Y-axis coordinate of the point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Point2DType.Y))]
   public Int64? Y
   {

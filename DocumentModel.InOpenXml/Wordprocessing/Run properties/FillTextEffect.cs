@@ -12,6 +12,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   /// <summary>
   /// Indicates that no fill is applied to the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.FillTextEffect.NoFillEmpty))]
   public bool? NoFillEmpty
   {
@@ -24,6 +25,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   /// <summary>
   /// Solid color fill properties for the text, specifying a single color fill effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.FillTextEffect.SolidColorFillProperties))]
   public SolidColorFillProperties? SolidColorFillProperties
   {
@@ -37,6 +39,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   /// <summary>
   /// Gradient fill properties for the text, specifying a gradient color fill effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.FillTextEffect.GradientFillProperties))]
   public GradientFillProperties? GradientFillProperties
   {

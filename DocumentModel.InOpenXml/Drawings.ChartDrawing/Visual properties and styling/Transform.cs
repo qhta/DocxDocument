@@ -11,6 +11,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// <summary>
   /// Rotation angle in degrees.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.Rotation))]
   public Int32? Rotation
   {
@@ -23,6 +24,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// <summary>
   /// Indicates horizontal flip transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.HorizontalFlip))]
   public bool? HorizontalFlip
   {
@@ -35,6 +37,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// <summary>
   /// Indicates vertical flip transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.VerticalFlip))]
   public bool? VerticalFlip
   {
@@ -47,6 +50,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// <summary>
   /// Offset point specifying the position of the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.Offset))]
   public Point2DType? Offset
   {
@@ -59,6 +63,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// <summary>
   /// Extents specifying the size of the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.Extents))]
   public PositiveSize2DType? Extents
   {

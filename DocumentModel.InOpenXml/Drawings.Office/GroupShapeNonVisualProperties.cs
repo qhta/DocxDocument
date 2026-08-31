@@ -11,6 +11,7 @@ public partial class GroupShapeNonVisualProperties: ModelElement<DXOD.GroupShape
   /// <summary>
   ///   NonVisualDrawingProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeNonVisualProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class GroupShapeNonVisualProperties: ModelElement<DXOD.GroupShape
   /// <summary>
   ///   NonVisualGroupDrawingShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeNonVisualProperties.NonVisualGroupDrawingShapeProperties))]
   public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties
   {

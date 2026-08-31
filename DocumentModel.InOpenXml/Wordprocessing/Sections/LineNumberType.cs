@@ -12,6 +12,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   /// <summary>
   /// Line number increments to display, specifying the interval between displayed line numbers.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.CountBy))]
   public Int16? CountBy
   {
@@ -24,6 +25,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   /// <summary>
   /// Line numbering starting value, specifying the initial line number for the section.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.Start))]
   public Int16? Start
   {
@@ -36,6 +38,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   /// <summary>
   /// Distance between text and line numbering, specifying the spacing for line number placement.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.Distance))]
   public string? Distance
   {
@@ -48,6 +51,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   /// <summary>
   /// Line numbering restart setting, specifying when line numbering should restart (e.g., each page or section).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.Restart))]
   public LineNumberRestart? Restart
   {

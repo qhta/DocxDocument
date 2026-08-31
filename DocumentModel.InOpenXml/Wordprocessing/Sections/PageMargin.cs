@@ -12,6 +12,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Top margin spacing for the page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Top))]
   public Twips? Top
   {
@@ -24,6 +25,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Right margin spacing for the page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Right))]
   public Twips? Right
   {
@@ -36,6 +38,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Bottom margin spacing for the page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Bottom))]
   public Twips? Bottom
   {
@@ -48,6 +51,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Left margin spacing for the page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Left))]
   public Twips? Left
   {
@@ -60,6 +64,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Spacing to the top of the header.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Header))]
   public Twips? Header
   {
@@ -72,6 +77,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Spacing to the bottom of the footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Footer))]
   public Twips? Footer
   {
@@ -84,6 +90,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   /// <summary>
   /// Page gutter spacing, specifying additional space for binding.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageMargin.Gutter))]
   public Twips? Gutter
   {

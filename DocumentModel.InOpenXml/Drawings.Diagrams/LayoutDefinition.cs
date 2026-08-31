@@ -11,6 +11,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   ///   uniqueId
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.UniqueId))]
   public string? UniqueId
   {
@@ -23,6 +24,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   ///   minVer
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.MinVersion))]
   public string? MinVersion
   {
@@ -35,6 +37,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   ///   defStyle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutDefinition.DefaultStyle))]
   public string? DefaultStyle
   {
@@ -47,6 +50,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Titles.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Title))]
   public Titles? Titles
   {
@@ -59,6 +63,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Descriptions.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Description))]
   public Descriptions? Descriptions
   {
@@ -71,6 +76,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Category List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.CategoryList))]
   public CategoryList? CategoryList
   {
@@ -83,6 +89,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Sample Data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.SampleData))]
   public SampleData? SampleData
   {
@@ -95,6 +102,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Style Data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleData))]
   public StyleData? StyleData
   {
@@ -107,6 +115,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Color Data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ColorData))]
   public ColorData? ColorData
   {
@@ -119,6 +128,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Layout Node.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
@@ -131,6 +141,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   /// <summary>
   /// Diagram Definition Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.DiagramDefinitionExtensionList))]
   public DiagramDefinitionExtensionList? DiagramDefinitionExtensionList
   {

@@ -22,6 +22,7 @@ public partial class ArtisticPastelsSmooth: ModelElement<DXO10D.ArtisticPastelsS
   /// <summary>
   /// Size of the brush used in the pastels smooth effect, influencing the smoothness and coverage of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPastelsSmooth.BrushSize))]
   public Int32? BrushSize
   {

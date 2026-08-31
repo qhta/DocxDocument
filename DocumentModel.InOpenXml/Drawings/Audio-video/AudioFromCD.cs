@@ -11,6 +11,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   /// <summary>
   /// Start time of the audio segment from the CD.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioFromCD.StartTime))]
   public AudioCDTimeType? StartTime
   {
@@ -23,6 +24,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   /// <summary>
   /// End time of the audio segment from the CD.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioFromCD.EndTime))]
   public AudioCDTimeType? EndTime
   {

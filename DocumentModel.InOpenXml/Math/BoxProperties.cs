@@ -13,6 +13,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   Operator Emulator.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.OperatorEmulator))]
   public bool? OperatorEmulator
   {
@@ -25,6 +26,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   No Break.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.NoBreak))]
   public bool? NoBreak
   {
@@ -37,6 +39,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   Differential.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.Differential))]
   public bool? Differential
   {
@@ -49,6 +52,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   Break.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.Break))]
   public Break? Break
   {
@@ -61,6 +65,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   Alignment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.Alignment))]
   public bool? Alignment
   {
@@ -73,6 +78,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   /// <summary>
   ///   Specifies formatting of box object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

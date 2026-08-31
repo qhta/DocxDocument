@@ -12,6 +12,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Hexadecimal value representing the style pane format filter settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.Val))]
   [Obsolete("This property is deprecated. Use the individual filter properties instead.")]
   public HexChar? Val
@@ -25,6 +26,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether all styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.AllStyles))]
   public bool? AllStyles
   {
@@ -37,6 +39,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether only custom styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.CustomStyles))]
   public bool? CustomStyles
   {
@@ -49,6 +52,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether latent styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.LatentStyles))]
   public bool? LatentStyles
   {
@@ -61,6 +65,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether only styles currently in use are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.StylesInUse))]
   public bool? StylesInUse
   {
@@ -73,6 +78,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether heading styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.HeadingStyles))]
   public bool? HeadingStyles
   {
@@ -85,6 +91,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether numbering styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.NumberingStyles))]
   public bool? NumberingStyles
   {
@@ -97,6 +104,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether table styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.TableStyles))]
   public bool? TableStyles
   {
@@ -109,6 +117,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether direct formatting on runs is included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnRuns))]
   public bool? DirectFormattingOnRuns
   {
@@ -121,6 +130,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether direct formatting on paragraphs is included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnParagraphs))]
   public bool? DirectFormattingOnParagraphs
   {
@@ -133,6 +143,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether direct formatting on numbering is included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnNumbering))]
   public bool? DirectFormattingOnNumbering
   {
@@ -145,6 +156,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether direct formatting on tables is included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnTables))]
   public bool? DirectFormattingOnTables
   {
@@ -157,6 +169,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether clear formatting is included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.ClearFormatting))]
   public bool? ClearFormatting
   {
@@ -169,6 +182,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether the top three heading styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.Top3HeadingStyles))]
   public bool? Top3HeadingStyles
   {
@@ -181,6 +195,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether only visible styles are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.VisibleStyles))]
   public bool? VisibleStyles
   {
@@ -193,6 +208,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   /// <summary>
   /// Indicates whether alternate style names are included in the filter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.AlternateStyleNames))]
   public bool? AlternateStyleNames
   {

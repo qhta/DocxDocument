@@ -20,6 +20,7 @@ public partial class Backstage : ModelElement<DXO10CUI.Backstage>
   /// <summary>
   /// Specifies the callback invoked when the Backstage view is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Backstage.OnShow))]
   public String? OnShow
   {
@@ -31,6 +32,7 @@ public partial class Backstage : ModelElement<DXO10CUI.Backstage>
   /// <summary>
   /// Specifies the callback invoked when the Backstage view is hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Backstage.OnHide))]
   public String? OnHide
   {

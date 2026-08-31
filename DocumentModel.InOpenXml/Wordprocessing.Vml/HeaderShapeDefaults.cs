@@ -14,6 +14,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   /// <summary>
   /// Default shape properties for VML shapes in the header and footer.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ShapeDefaults))]
   public ShapeDefaults? ShapeDefaults
   {
@@ -25,6 +26,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   /// <summary>
   /// Default shape layout for VML shapes in the header and footer.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ShapeLayout))]
   public ShapeLayout? ShapeLayout
   {

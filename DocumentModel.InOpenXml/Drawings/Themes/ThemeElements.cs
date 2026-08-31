@@ -22,6 +22,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   /// <summary>
   ///   Color scheme for the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeElements.ColorScheme))]
   public ColorScheme? ColorScheme
   {
@@ -34,6 +35,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   /// <summary>
   ///   TextFormat scheme for the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeElements.FontScheme))]
   public FontScheme? FontScheme
   {
@@ -46,6 +48,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   /// <summary>
   ///   Format scheme for the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeElements.FormatScheme))]
   public FormatScheme? FormatScheme
   {
@@ -58,6 +61,7 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
   /// <summary>
   /// List of extensions for the theme elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeElements.ExtensionList))]
   public ExtensionList? ExtensionList
   {

@@ -11,6 +11,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   /// <summary>
   /// Specifies the unique identifier of the Backstage item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.Id))]
   public String? Id
   {
@@ -22,6 +23,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   /// <summary>
   /// Specifies the display label of the Backstage item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.Label))]
   public String? Label
   {
@@ -33,6 +35,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   /// <summary>
   /// Specifies the callback that returns the item label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageItemType.GetLabel))]
   public String? GetLabel
   {

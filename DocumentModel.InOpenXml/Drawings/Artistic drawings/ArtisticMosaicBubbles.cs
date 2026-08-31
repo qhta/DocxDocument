@@ -22,6 +22,7 @@ public partial class ArtisticMosaicBubbles: ModelElement<DXO10D.ArtisticMosaicBu
   /// <summary>
   /// Pressure applied in the mosaic bubbles effect, influencing the intensity and appearance of the bubbles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticMosaicBubbles.Pressure))]
   public Int32? Pressure
   {

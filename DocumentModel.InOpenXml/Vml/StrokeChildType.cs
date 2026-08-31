@@ -11,6 +11,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.On))]
   public bool? On
   {
@@ -35,6 +37,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Weight
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Weight))]
   public string? Weight
   {
@@ -47,6 +50,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Color))]
   public VmlColor? Color
   {
@@ -59,6 +63,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Alternate Pattern Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Color2))]
   public VmlColor? Color2
   {
@@ -71,6 +76,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Opacity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Opacity))]
   public string? Opacity
   {
@@ -83,6 +89,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Line Style
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.LineStyle))]
   public StrokeLineStyle? LineStyle
   {
@@ -95,6 +102,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Miter Joint Limit
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.MiterLimit))]
   public Decimal? MiterLimit
   {
@@ -107,6 +115,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line End Join Style)
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.JoinStyle))]
   public StrokeJoinStyle? JoinStyle
   {
@@ -119,6 +128,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line End Cap
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndCap))]
   public StrokeEndCap? EndCap
   {
@@ -131,6 +141,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Dash Pattern
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.DashStyle))]
   public string? DashStyle
   {
@@ -143,6 +154,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Inset Border From Path
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.InsetPen))]
   public bool? InsetPen
   {
@@ -155,6 +167,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Image Style
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.FillType))]
   public FillType? FillType
   {
@@ -167,6 +180,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Image Location
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Source))]
   public string? Source
   {
@@ -179,6 +193,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Image Aspect Ratio
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageAspect))]
   public ImageAspectType? ImageAspect
   {
@@ -191,6 +206,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Image Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageSize))]
   public string? ImageSize
   {
@@ -203,6 +219,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stoke Image Alignment
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageAlignShape))]
   public bool? ImageAlignShape
   {
@@ -215,6 +232,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line Start Arrowhead
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrow))]
   public StrokeArrowStyle? StartArrow
   {
@@ -227,6 +245,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line Start Arrowhead Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowWidth))]
   public StrokeArrowWidth? StartArrowWidth
   {
@@ -239,6 +258,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line Start Arrowhead Length
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowLength))]
   public StrokeArrowLength? StartArrowLength
   {
@@ -251,6 +271,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line End Arrowhead
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrow))]
   public StrokeArrowStyle? EndArrow
   {
@@ -263,6 +284,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line End Arrowhead Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowWidth))]
   public StrokeArrowWidth? EndArrowWidth
   {
@@ -275,6 +297,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Line End Arrowhead Length
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowLength))]
   public StrokeArrowLength? EndArrowLength
   {
@@ -287,6 +310,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Original Image Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Href))]
   public string? Href
   {
@@ -299,6 +323,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Alternate Image Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.AlternateImageReference))]
   public string? AlternateImageReference
   {
@@ -311,6 +336,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Stroke Title
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Title))]
   public string? Title
   {
@@ -323,6 +349,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   /// <summary>
   ///   Force Dashed Outline
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ForceDash))]
   public bool? ForceDash
   {

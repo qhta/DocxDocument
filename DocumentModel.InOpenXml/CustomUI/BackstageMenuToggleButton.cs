@@ -13,6 +13,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Image))]
   public String? Image
   {
@@ -24,6 +25,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.ImageMso))]
   public String? ImageMso
   {
@@ -35,6 +37,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetImage))]
   public String? GetImage
   {
@@ -46,6 +49,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Description))]
   public String? Description
   {
@@ -57,6 +61,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetDescription))]
   public String? GetDescription
   {
@@ -68,6 +73,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Id))]
   public String? Id
   {
@@ -79,6 +85,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.QualifiedId))]
   public String? QualifiedId
   {
@@ -90,6 +97,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Tag))]
   public String? Tag
   {
@@ -101,6 +109,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.OnAction))]
   public String? OnAction
   {
@@ -112,6 +121,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns the checked state.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetPressed))]
   public String? GetPressed
   {
@@ -123,6 +133,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Enabled))]
   public Boolean? Enabled
   {
@@ -134,6 +145,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetEnabled))]
   public String? GetEnabled
   {
@@ -145,6 +157,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Label))]
   public String? Label
   {
@@ -156,6 +169,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetLabel))]
   public String? GetLabel
   {
@@ -167,6 +181,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Visible))]
   public Boolean? Visible
   {
@@ -178,6 +193,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetVisible))]
   public String? GetVisible
   {
@@ -189,6 +205,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Keytip))]
   public String? Keytip
   {
@@ -200,6 +217,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetKeytip))]
   public String? GetKeytip
   {

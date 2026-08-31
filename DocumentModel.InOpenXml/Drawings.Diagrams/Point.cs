@@ -11,6 +11,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Model Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.ModelId))]
   public string? ModelId
   {
@@ -23,6 +24,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.Type))]
   public Point? Type
   {
@@ -35,6 +37,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Connection Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.ConnectionId))]
   public string? ConnectionId
   {
@@ -47,6 +50,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Property Set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.PropertySet))]
   public PropertySet? PropertySet
   {
@@ -59,6 +63,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Shape Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -71,6 +76,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   Text Body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.TextBody))]
   public TextBody? TextBody
   {
@@ -83,6 +89,7 @@ public partial class Point: ModelElement<DXDD.Point>
   /// <summary>
   ///   PtExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Point.PtExtensionList))]
   public PtExtensionList? PtExtensionList
   {

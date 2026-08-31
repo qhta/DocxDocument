@@ -19,6 +19,7 @@ public partial class TextBody: ModelElement<DXDCD.TextBody>
   /// <summary>
   /// Formatting properties for the text body, such as insets, wrapping, and rotation.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -31,6 +32,7 @@ public partial class TextBody: ModelElement<DXDCD.TextBody>
   /// <summary>
   /// Styles applied to bulleted or numbered lists within the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -43,6 +45,7 @@ public partial class TextBody: ModelElement<DXDCD.TextBody>
   /// <summary>
   /// Paragraph content and formatting within the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {

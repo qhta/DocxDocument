@@ -12,6 +12,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   /// <summary>
   /// Indicates whether columns have equal widths.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Columns.EqualWidth))]
   public bool? EqualWidth
   {
@@ -24,6 +25,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   /// <summary>
   /// Spacing between equal width columns, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Columns.Space))]
   public Twips? Space
   {
@@ -36,6 +38,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   /// <summary>
   /// Number of equal width columns in the section.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Columns.ColumnCount))]
   public int? ColumnCount
   {
@@ -48,6 +51,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   /// <summary>
   /// Indicates whether a line is drawn between columns.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Columns.Separator))]
   public bool? Separator
   {

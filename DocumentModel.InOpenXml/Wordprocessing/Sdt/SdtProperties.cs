@@ -12,6 +12,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Unique numerical identifier for this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtId))]
   public HexInt? SdtId
   {
@@ -23,6 +24,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Run properties applied to text runs within the structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public RunProperties? RunProperties
   {
@@ -34,6 +36,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Friendly name (alias) associated with this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtAlias))]
   public string? SdtAlias
   {
@@ -45,6 +48,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Locking behavior that controls how the content and the SDT itself can be edited.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Lock))]
   public Locking? Lock
   {
@@ -56,6 +60,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Placeholder configuration that defines the text displayed when the SDT is empty.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtPlaceholder))]
   public SdtPlaceholder? SdtPlaceholder
   {
@@ -67,6 +72,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether the SDT is currently displaying placeholder text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShowingPlaceholder))]
   public bool? ShowingPlaceholder
   {
@@ -78,6 +84,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Data binding configuration that maps this SDT to an XML element in a Custom XML Data part.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DataBinding))]
   public SdtDataBinding? DataBinding
   {
@@ -89,6 +96,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT should be automatically removed when its contents are modified.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TemporarySdt))]
   public bool? TemporarySdt
   {
@@ -100,6 +108,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Programmatic tag that identifies this SDT for application code.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Tag))]
   public string? Tag
   {
@@ -111,6 +120,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Color used for visual highlighting or borders of the SDT.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Color))]
   public WordColor? Color
   {
@@ -122,6 +132,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Visual appearance style for this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.Appearance))]
   public SdtAppearance? Appearance
   {
@@ -133,6 +144,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT is linked to a web extension (Office Add-in).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.WebExtensionLinked))]
   public bool? WebExtensionLinked
   {
@@ -144,6 +156,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT was created by a web extension (Office Add-in).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.WebExtensionCreated))]
   public bool? WebExtensionCreated
   {
@@ -155,6 +168,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents an equation content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentEquation))]
   public bool? SdtContentEquation
   {
@@ -166,6 +180,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents a picture content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Picture))]
   public bool? SdtContentPicture
   {
@@ -177,6 +192,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents a rich text content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentRichText))]
   public bool? SdtContentRichText
   {
@@ -188,6 +204,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents a citation content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentCitation))]
   public bool? SdtContentCitation
   {
@@ -199,6 +216,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents a group content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentGroup))]
   public bool? SdtContentGroup
   {
@@ -210,6 +228,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT represents a bibliography content control.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentBibliography))]
   public bool? SdtContentBibliography
   {
@@ -221,6 +240,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether the entity picker for this SDT is in an empty state.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.EntityPickerEmpty))]
   public bool? EntityPickerEmpty
   {
@@ -232,6 +252,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Indicates whether this SDT is an item within a repeating section.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSectionItem))]
   public bool? IsRepeatedSectionItem
   {
@@ -243,6 +264,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Plain text or formatted text content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentText))]
   public SdtContentText? SdtContentText
   {
@@ -254,6 +276,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Checkbox content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.SdtContentCheckBox))]
   public SdtContentCheckBox? SdtContentCheckBox
   {
@@ -265,6 +288,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Combo box content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentComboBox))]
   public SdtContentComboBox? SdtContentComboBox
   {
@@ -276,6 +300,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Date picker content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentDate))]
   public SdtContentDate? SdtContentDate
   {
@@ -287,6 +312,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Document part object content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentDocPartObject))]
   public SdtContentDocPartObject? SdtContentDocPartObject
   {
@@ -299,6 +325,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Document part list content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentDocPartList))]
   public SdtContentDocPartObject? SdtContentDocPartList
   {
@@ -311,6 +338,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Drop-down list content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SdtContentDropDownList))]
   public SdtContentDropDownList? SdtContentDropDownList
   {
@@ -323,6 +351,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   /// <summary>
   /// Repeating section content control configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSection))]
   public SdtRepeatedSection? SdtRepeatedSection
   {

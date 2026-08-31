@@ -11,6 +11,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Starting anchor point for the shape within the drawing canvas.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.FromAnchor))]
   public FromAnchor? FromAnchor
   {
@@ -22,6 +23,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Extent specifying the width and height of the anchored shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Extent))]
   public Extent? Extent
   {
@@ -33,6 +35,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
@@ -44,6 +47,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Group shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? GroupShape
   {
@@ -55,6 +59,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Graphic frame element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
@@ -66,6 +71,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Connection shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
@@ -77,6 +83,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   /// <summary>
   /// Picture element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {

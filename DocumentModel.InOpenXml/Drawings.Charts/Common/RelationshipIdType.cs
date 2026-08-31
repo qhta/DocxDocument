@@ -11,6 +11,7 @@ public partial class RelationshipIdType : ModelElement<DXDC.RelationshipIdType>
   /// <summary>
   ///   Relationship Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RelationshipIdType.Id))]
   public string? Id
   {

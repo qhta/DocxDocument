@@ -11,6 +11,7 @@ public partial class FullReference: ModelElement<DXO13DC.FullReference>
   /// <summary>
   ///   Sequence of references defining the full data range.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.FullReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {

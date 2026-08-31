@@ -21,6 +21,7 @@ public partial class ArtisticChalkSketch: ModelElement<DXO10D.ArtisticChalkSketc
   /// <summary>
   /// Pressure applied in the chalk sketch effect, influencing the intensity of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticChalkSketch.Pressure))]
   public Int32? Pressure
   {

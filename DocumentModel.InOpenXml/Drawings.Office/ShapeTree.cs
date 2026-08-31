@@ -12,6 +12,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   Non-visual properties for the group shape, including IDs, names, and locking information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
@@ -25,6 +26,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   Properties for the group shape, specifying layout, transformation, and formatting for the shape group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {

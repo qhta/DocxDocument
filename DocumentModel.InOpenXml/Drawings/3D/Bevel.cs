@@ -11,6 +11,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   /// <summary>
   /// Width of the bevel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.BevelType.Width))]
   public Int64? Width
   {
@@ -22,6 +23,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   /// <summary>
   /// Height of the bevel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.BevelType.Height))]
   public Int64? Height
   {
@@ -33,6 +35,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   /// <summary>
   /// Preset bevel style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.BevelType.Preset))]
   public BevelPresets? Preset
   {

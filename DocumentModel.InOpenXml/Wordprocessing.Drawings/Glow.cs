@@ -14,6 +14,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   /// <summary>
   /// The radius of the glow effect, specified in EMUs (English Metric Units), determining the size of the glow around the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Glow.GlowRadius))]
   public Int64? GlowRadius
   {
@@ -26,6 +27,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   /// <summary>
   /// The RGB color value for the glow effect, allowing precise color specification using hexadecimal notation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Glow.RgbColorModelHex))]
   public RgbColorHex? RgbColorModelHex
   {
@@ -38,6 +40,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   /// <summary>
   /// The scheme color for the glow effect, enabling the use of document-defined color schemes for consistent styling.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Glow.SchemeColor))]
   public SchemeColor? SchemeColor
   {

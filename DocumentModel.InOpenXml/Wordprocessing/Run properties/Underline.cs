@@ -12,6 +12,7 @@ public partial class Underline: ModelElement<DXW.Underline>
   /// <summary>
   /// Underline style, specifying the type of underline applied to the text (e.g., single, double, dotted).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Underline.Val))]
   public UnderlineType? Type
   {

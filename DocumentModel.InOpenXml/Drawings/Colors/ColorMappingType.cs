@@ -17,7 +17,8 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
  /// <summary>
  ///   List of extension elements for the color mapping, allowing for future extensibility and application-specific color mapping data.
  /// </summary>
- [OpenXmlProperty(nameof(DXD.ColorMappingType.ExtensionList))]
+ [DataMember]
+  [OpenXmlProperty(nameof(DXD.ColorMappingType.ExtensionList))]
  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
  private ExtensionList? _ExtensionList;
 }

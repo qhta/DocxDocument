@@ -11,6 +11,7 @@ public partial class GridColumn: ModelElement<DXW.GridColumn>
   /// <summary>
   ///   Grid Column Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.GridColumn.Width))]
   public Twips? Width
   {

@@ -11,6 +11,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   /// <summary>
   ///   Adjust Handle Index
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Adjust.Index))]
   public UInt32? Index
   {
@@ -22,6 +23,7 @@ public partial class Adjust: ModelElement<DXDD.Adjust>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Adjust.Val))]
   public Double? Val
   {

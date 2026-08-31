@@ -11,6 +11,7 @@ public partial class UpBars: ModelElement<DXDC.UpBars>
   /// <summary>
   /// Chart shape properties for the up bars.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.UpBars.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

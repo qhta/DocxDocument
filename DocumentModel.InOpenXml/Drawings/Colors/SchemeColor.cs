@@ -15,6 +15,7 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   /// <summary>
   /// Gets or sets the scheme color identifier that references a specific color role in the document theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.SchemeColor.Val))]
   public SchemeColors? Index
   {

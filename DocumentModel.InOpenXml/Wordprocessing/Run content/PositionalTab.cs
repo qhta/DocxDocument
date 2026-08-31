@@ -12,6 +12,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   /// <summary>
   /// Alignment for the positional tab stop, specifying how the tab aligns relative to the target position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PositionalTab.Alignment))]
   public AbsolutePositionTabAlignment? Alignment
   {
@@ -24,6 +25,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   /// <summary>
   /// Base for the positional tab stop, specifying the reference point for tab alignment (e.g., margin, indent).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PositionalTab.RelativeTo))]
   public AbsolutePositionTabPositioningBase? RelativeTo
   {
@@ -36,6 +38,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   /// <summary>
   /// Leader character for the tab, specifying the character used to fill the space advanced by the tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PositionalTab.Leader))]
   public AbsolutePositionTabLeaderChar? Leader
   {

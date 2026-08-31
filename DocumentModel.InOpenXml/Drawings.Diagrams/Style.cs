@@ -11,6 +11,7 @@ public partial class Style: ModelElement<DXDD.Style>
   /// <summary>
   ///   LineReference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Style.LineReference))]
   public LineReference? LineReference
   {
@@ -23,6 +24,7 @@ public partial class Style: ModelElement<DXDD.Style>
   /// <summary>
   ///   FillReference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Style.FillReference))]
   public FillReference? FillReference
   {
@@ -35,6 +37,7 @@ public partial class Style: ModelElement<DXDD.Style>
   /// <summary>
   ///   EffectReference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Style.EffectReference))]
   public EffectReference? EffectReference
   {
@@ -47,6 +50,7 @@ public partial class Style: ModelElement<DXDD.Style>
   /// <summary>
   ///   TextFormat Reference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Style.FontReference))]
   public FontReference? FontReference
   {

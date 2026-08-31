@@ -12,6 +12,7 @@ public partial class NumberDataSourceType: ModelElement<DXDC.NumberDataSourceTyp
   /// <summary>
   ///   Reference to a numeric data source, typically used for formula-based values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberDataSourceType.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -24,6 +25,7 @@ public partial class NumberDataSourceType: ModelElement<DXDC.NumberDataSourceTyp
   /// <summary>
   ///   Literal numeric values provided directly for the data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberDataSourceType.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {

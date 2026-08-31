@@ -11,6 +11,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the l.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.L))]
   public Double? L
   {
@@ -23,6 +24,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the r.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.R))]
   public Double? R
   {
@@ -35,6 +37,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the t.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.T))]
   public Double? T
   {
@@ -47,6 +50,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the b.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.B))]
   public Double? B
   {
@@ -59,6 +63,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the header.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.Header))]
   public Double? Header
   {
@@ -71,6 +76,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   /// <summary>
   /// Specifies the footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.Footer))]
   public Double? Footer
   {

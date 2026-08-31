@@ -12,6 +12,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents grouping of the content part with other shapes or objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -24,6 +25,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents selection of the content part in the user interface.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -36,6 +38,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents rotation of the content part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoRotation))]
   public bool? NoRotation
   {
@@ -48,6 +51,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents changing the aspect ratio of the content part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -60,6 +64,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents moving the content part to a different location.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoMove))]
   public bool? NoMove
   {
@@ -72,6 +77,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents resizing the content part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoResize))]
   public bool? NoResize
   {
@@ -84,6 +90,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents editing the points of the content part (e.g., for freeform shapes).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
@@ -96,6 +103,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents showing adjustment handles on the content part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
@@ -108,6 +116,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents changing arrowheads on the content part (for lines or connectors).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
@@ -120,6 +129,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   Prevents changing the shape type of the content part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
@@ -132,6 +142,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   /// <summary>
   ///   List of OfficeArt extension elements for the content part locks, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

@@ -11,6 +11,7 @@ public partial class TextBodyType: ModelElement<DXO16DCD.TextBodyType>
   /// <summary>
   /// Specifies the body properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.TextBodyType.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -23,6 +24,7 @@ public partial class TextBodyType: ModelElement<DXO16DCD.TextBodyType>
   /// <summary>
   /// Specifies the list style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.TextBodyType.ListStyle))]
   public ListStyle? ListStyle
   {

@@ -12,6 +12,7 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   /// <summary>
   /// Properties of the glossary document entry, specifying metadata and configuration for the entry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartProperties))]
   public DocPartProperties? DocPartProperties
   {
@@ -24,6 +25,7 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   /// <summary>
   /// Contents of the glossary document entry, containing the actual content or body of the entry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartBody))]
   public DocPartBody? DocPartBody
   {

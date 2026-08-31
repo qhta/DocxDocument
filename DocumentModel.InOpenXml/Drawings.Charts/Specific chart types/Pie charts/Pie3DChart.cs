@@ -11,6 +11,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Pie3DChart.VaryColors))]
   public bool? VaryColors
   {
@@ -23,6 +24,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   /// <summary>
   ///   Series displayed in the 3D pie chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
@@ -35,6 +37,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -47,6 +50,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Pie3DChartExtensionList))]
   public Pie3DChartExtensionList? Pie3DChartExtensionList
   {

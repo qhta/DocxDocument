@@ -11,6 +11,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.On))]
   public bool? On
   {
@@ -35,6 +37,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Type))]
   public string? Type
   {
@@ -47,6 +50,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout gap
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Gap))]
   public string? Gap
   {
@@ -59,6 +63,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout angle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Angle))]
   public Angle? Angle
   {
@@ -71,6 +76,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout automatic drop toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.DropAuto))]
   public bool? DropAuto
   {
@@ -83,6 +89,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout drop position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Drop))]
   public string? Drop
   {
@@ -95,6 +102,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout drop distance
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Distance))]
   public string? Distance
   {
@@ -107,6 +115,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout length toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.LengthSpecified))]
   public bool? LengthSpecified
   {
@@ -119,6 +128,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout length
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.Length))]
   public string? Length
   {
@@ -131,6 +141,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout accent bar toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.AccentBar))]
   public bool? AccentBar
   {
@@ -143,6 +154,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout text border toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.TextBorder))]
   public bool? TextBorder
   {
@@ -155,6 +167,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout flip x
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.MinusX))]
   public bool? MinusX
   {
@@ -167,6 +180,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   /// <summary>
   ///   Callout flip y
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Callout.MinusY))]
   public bool? MinusY
   {

@@ -11,6 +11,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Outline properties for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.RunProperties.Outline))]
   public LineProperties? Outline
   {
@@ -62,6 +63,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Underline properties for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.RunProperties.Underline))]
   public LineProperties? Underline
   {

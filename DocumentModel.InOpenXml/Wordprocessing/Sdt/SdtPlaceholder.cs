@@ -12,6 +12,7 @@ public partial class SdtPlaceholder: ModelElement<DXW.SdtPlaceholder>
   /// <summary>
   /// Document part reference used as placeholder text for the SDT.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtPlaceholder.DocPartReference))]
   public string? DocPartReference
   {

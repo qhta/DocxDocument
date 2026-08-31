@@ -20,6 +20,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the unique identifier of the tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Id))]
   public String? Id
   {
@@ -31,6 +32,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the qualified identifier of the tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.QualifiedId))]
   public String? QualifiedId
   {
@@ -42,6 +44,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies an application-defined tag for the tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Tag))]
   public String? Tag
   {
@@ -53,6 +56,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the identifier of a built-in Office tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.IdMso))]
   public String? IdMso
   {
@@ -64,6 +68,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies a built-in tab after which this tab is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -75,6 +80,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies a built-in tab before which this tab is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -86,6 +92,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies a qualified tab identifier after which this tab is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -97,6 +104,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies a qualified tab identifier before which this tab is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -108,6 +116,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies whether the tab is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Enabled))]
   public Boolean? Enabled
   {
@@ -119,6 +128,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the callback that returns whether the tab is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetEnabled))]
   public String? GetEnabled
   {
@@ -130,6 +140,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the display label of the tab.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Label))]
   public String? Label
   {
@@ -141,6 +152,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the callback that returns the tab label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetLabel))]
   public String? GetLabel
   {
@@ -152,6 +164,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies whether the tab is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Visible))]
   public Boolean? Visible
   {
@@ -163,6 +176,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the callback that returns whether the tab is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetVisible))]
   public String? GetVisible
   {
@@ -174,6 +188,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Keytip))]
   public String? Keytip
   {
@@ -185,6 +200,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetKeytip))]
   public String? GetKeytip
   {
@@ -196,6 +212,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the title text shown in Backstage.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Title))]
   public String? Title
   {
@@ -207,6 +224,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the callback that returns the tab title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetTitle))]
   public String? GetTitle
   {
@@ -218,6 +236,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the relative width percentage assigned to the first column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.ColumnWidthPercent))]
   public int? ColumnWidthPercent
   {
@@ -229,6 +248,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the minimum width of the first column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMinWidth))]
   public int? FirstColumnMinWidth
   {
@@ -240,6 +260,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the maximum width of the first column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMaxWidth))]
   public int? FirstColumnMaxWidth
   {
@@ -251,6 +272,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the minimum width of the second column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMinWidth))]
   public int? SecondColumnMinWidth
   {
@@ -262,6 +284,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the maximum width of the second column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMaxWidth))]
   public int? SecondColumnMaxWidth
   {
@@ -273,6 +296,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the content groups displayed in the first Backstage column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.BackstageGroups))]
   public BackstageGroups? BackstageGroups
   {
@@ -284,6 +308,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   /// <summary>
   /// Specifies the content groups displayed in the second Backstage column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SimpleGroups))]
   public SimpleGroups? SimpleGroups
   {

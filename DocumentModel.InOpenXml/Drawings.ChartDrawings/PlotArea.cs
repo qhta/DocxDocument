@@ -11,6 +11,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   /// <summary>
   /// Specifies the plot area region.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PlotArea.PlotAreaRegion))]
   public PlotAreaRegion? PlotAreaRegion
   {

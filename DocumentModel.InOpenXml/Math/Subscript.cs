@@ -11,6 +11,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   /// <summary>
   ///   Subscript Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Subscript.SubscriptProperties))]
   public SubscriptProperties? SubscriptProperties
   {
@@ -23,6 +24,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of subscript function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Subscript.Base))]
   public Base? Base
   {
@@ -35,6 +37,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   /// <summary>
   ///   Subscript (Subscript function).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Subscript.SubArgument))]
   public SubArgument? SubArgument
   {

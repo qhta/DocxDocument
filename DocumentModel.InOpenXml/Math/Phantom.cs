@@ -13,6 +13,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   /// <summary>
   ///   Phantom Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Phantom.PhantomProperties))]
   public PhantomProperties? PhantomProperties
   {
@@ -25,6 +26,7 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of phantom function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Phantom.Base))]
   public Base? Base
   {

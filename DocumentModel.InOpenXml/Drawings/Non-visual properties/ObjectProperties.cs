@@ -11,6 +11,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   /// <summary>
   ///   Identifier for the embedded object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   /// <summary>
   ///   Indicates whether the object is an ActiveX control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.IsActiveX))]
   public bool? IsActiveX
   {
@@ -35,6 +37,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   /// <summary>
   ///   Type of link associated with the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.LinkType))]
   public string? LinkType
   {

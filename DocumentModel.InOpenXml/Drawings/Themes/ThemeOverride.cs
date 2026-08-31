@@ -11,6 +11,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   /// <summary>
   ///   Color scheme used for the theme override.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeOverride.ColorScheme))]
   public ColorScheme? ColorScheme
   {
@@ -23,6 +24,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   /// <summary>
   ///   TextFormat scheme used for the theme override.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeOverride.FontScheme))]
   public FontScheme? FontScheme
   {
@@ -35,6 +37,7 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
   /// <summary>
   ///   Format scheme used for the theme override.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ThemeOverride.FormatScheme))]
   public FormatScheme? FormatScheme
   {

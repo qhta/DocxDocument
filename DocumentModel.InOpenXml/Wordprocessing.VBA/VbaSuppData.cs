@@ -12,6 +12,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   /// <summary>
   /// Document events associated with the VBA data, enabling event-driven automation and custom behaviors.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.VbaSuppData.DocEvents))]
   public DocEvents? DocEvents
   {
@@ -24,6 +25,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   /// <summary>
   /// Additional macro data structures, providing extended information and configuration for VBA macros.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.VbaSuppData.Mcds))]
   public Mcds? Mcds
   {

@@ -11,6 +11,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   /// <summary>
   ///   Formula used to reference the multi-level string data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringReference.Formula))]
   public string? Formula
   {
@@ -23,6 +24,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   /// <summary>
   ///   Cache containing the multi-level string values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringReference.MultiLevelStringCache))]
   public MultiLevelStringCache? MultiLevelStringCache
   {
@@ -35,6 +37,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   /// <summary>
   ///   Collection of extension elements for additional reference properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringReference.MultiLvlStrRefExtensionList))]
   public MultiLvlStrRefExtensionList? MultiLvlStrRefExtensionList
   {

@@ -27,6 +27,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the size mode of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Size))]
   public Size? Size
   {
@@ -38,6 +39,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetSize))]
   public String? GetSize
   {
@@ -49,6 +51,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the item size mode used by the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ItemSize))]
   public ItemSize? ItemSize
   {
@@ -60,6 +63,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Description))]
   public String? Description
   {
@@ -71,6 +75,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetDescription))]
   public String? GetDescription
   {
@@ -82,6 +87,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Id))]
   public String? Id
   {
@@ -93,6 +99,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.QualifiedId))]
   public String? QualifiedId
   {
@@ -104,6 +111,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Tag))]
   public String? Tag
   {
@@ -115,6 +123,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.IdMso))]
   public String? IdMso
   {
@@ -126,6 +135,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Image))]
   public String? Image
   {
@@ -137,6 +147,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ImageMso))]
   public String? ImageMso
   {
@@ -148,6 +159,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetImage))]
   public String? GetImage
   {
@@ -159,6 +171,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Screentip))]
   public String? Screentip
   {
@@ -170,6 +183,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetScreentip))]
   public String? GetScreentip
   {
@@ -181,6 +195,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Supertip))]
   public String? Supertip
   {
@@ -192,6 +207,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetSupertip))]
   public String? GetSupertip
   {
@@ -203,6 +219,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Enabled))]
   public Boolean? Enabled
   {
@@ -214,6 +231,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetEnabled))]
   public String? GetEnabled
   {
@@ -225,6 +243,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Label))]
   public String? Label
   {
@@ -236,6 +255,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetLabel))]
   public String? GetLabel
   {
@@ -247,6 +267,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -258,6 +279,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -269,6 +291,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -280,6 +303,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -291,6 +315,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Visible))]
   public Boolean? Visible
   {
@@ -302,6 +327,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetVisible))]
   public String? GetVisible
   {
@@ -313,6 +339,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Keytip))]
   public String? Keytip
   {
@@ -324,6 +351,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetKeytip))]
   public String? GetKeytip
   {
@@ -335,6 +363,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -346,6 +375,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -357,6 +387,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ShowImage))]
   public Boolean? ShowImage
   {
@@ -368,6 +399,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Menu.GetShowImage))]
   public String? GetShowImage
   {

@@ -11,6 +11,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Hide Top Edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideTop))]
   public bool? HideTop
   {
@@ -23,6 +24,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Hide Bottom Edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideBottom))]
   public bool? HideBottom
   {
@@ -35,6 +37,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Hide Left Edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideLeft))]
   public bool? HideLeft
   {
@@ -47,6 +50,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Hide Right Edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.HideRight))]
   public bool? HideRight
   {
@@ -59,6 +63,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Border Box Strikethrough Horizontal.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeHorizontal))]
   public bool? StrikeHorizontal
   {
@@ -71,6 +76,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Border Box Strikethrough Vertical.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeVertical))]
   public bool? StrikeVertical
   {
@@ -83,6 +89,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Border Box Strikethrough Bottom-Left to Top-Right.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeBottomLeftToTopRight))]
   public bool? StrikeBottomLeftToTopRight
   {
@@ -95,6 +102,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Border Box Strikethrough Top-Left to Bottom-Right.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.StrikeTopLeftToBottomRight))]
   public bool? StrikeTopLeftToBottomRight
   {
@@ -107,6 +115,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   /// <summary>
   ///   Specifies formatting of border-box object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

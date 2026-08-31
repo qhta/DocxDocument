@@ -14,6 +14,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Primary name of the font, used to link font information with uses in the rFonts element in document content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.Name))]
   public string? Typeface
   {
@@ -25,6 +26,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Set of alternative names for the font, stored as a comma-delimited list, used to locate the font if the primary name is unavailable.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.AltName))]
   public StringList? Aliases
   {
@@ -36,6 +38,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Panose-1 classification number, used for font substitution logic to locate appropriate substitute fonts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.Panose1Number))]
   public HexBinary? Panose
   {
@@ -59,6 +62,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// TextFormat family classification (e.g., Roman, Swiss, Modern).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.FontFamily))]
   public FontFamily? FontFamily
   {
@@ -70,6 +74,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Pitch of the font (e.g., fixed, variable).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.Pitch))]
   public FontPitch? Pitch
   {
@@ -81,6 +86,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// TextFormat signature information, including Unicode subset and code page bitfields.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.FontSignature))]
   public HexBinary? FontSignature
   {
@@ -92,6 +98,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Indicates whether the font is not a TrueType font.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.NotTrueType))]
   public bool? NotTrueType
   {
@@ -104,6 +111,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Reference to an embedded font part containing the regular (non-bold, non-italic) form of the font,
   /// used for embedding font data within the document package.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.EmbedRegularFont))]
   public EmbedFont? EmbedRegularFont
   {
@@ -116,6 +124,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Reference to an embedded font part containing the bold form of the font,
   /// used for embedding font data within the document package.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldFont))]
   public EmbedFont? EmbedBoldFont
   {
@@ -128,6 +137,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Reference to an embedded font part containing the italic form of the font,
   /// used for embedding font data within the document package.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.EmbedItalicFont))]
   public EmbedFont? EmbedItalicFont
   {
@@ -140,6 +150,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Reference to an embedded font part containing the bold italic form of the font,
   /// used for embedding font data within the document package.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldItalicFont))]
   public EmbedFont? EmbedBoldItalicFont
   {

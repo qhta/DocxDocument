@@ -12,6 +12,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Black and white rendering mode for the shape, controlling how the shape appears in monochrome or grayscale output.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -24,6 +25,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   2D transformation for the shape, specifying scaling, rotation, and translation for layout and positioning.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.ShapeProperties.Transform2D))]
   public Transform2D? Transform2D
   {

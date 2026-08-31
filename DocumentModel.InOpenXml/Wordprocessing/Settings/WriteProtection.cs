@@ -12,6 +12,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Recommend write protection in the user class.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.Recommended))]
   public bool? Recommended
   {
@@ -23,6 +24,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic provider type used for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicProviderType))]
   [Obsolete]
   public CryptProvider? CryptographicProviderType
@@ -35,6 +37,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic algorithm class used for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicAlgorithmClass))]
   [Obsolete]
   public CryptAlgorithmClass? CryptographicAlgorithmClass
@@ -48,6 +51,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic algorithm type used for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicAlgorithmType))]
   [Obsolete]
   public CryptAlgorithm? CryptographicAlgorithmType
@@ -61,6 +65,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic hashing algorithm identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicAlgorithmSid))]
   [Obsolete]
   public Int32? CryptographicAlgorithmSid
@@ -73,6 +78,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Number of iterations to run the hashing algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicSpinCount))]
   [Obsolete]
   public UInt32? CryptographicSpinCount
@@ -85,6 +91,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Name of the cryptographic provider.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicProvider))]
   [Obsolete]
   public string? CryptographicProvider
@@ -97,6 +104,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic algorithm extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.AlgorithmIdExtensibility))]
   [Obsolete]
   public HexInt? AlgorithmIdExtensibility
@@ -109,6 +117,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Source for the algorithm extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.AlgorithmIdExtensibilitySource))]
   [Obsolete]
   public string? AlgorithmIdExtensibilitySource
@@ -122,6 +131,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Cryptographic provider type extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicProviderTypeExtensibility))]
   [Obsolete]
   public HexInt? CryptographicProviderTypeExtensibility
@@ -136,6 +146,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Source for the cryptographic provider type extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.CryptographicProviderTypeExtSource))]
   [Obsolete]
   public string? CryptographicProviderTypeExtSource
@@ -149,6 +160,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Password hash value for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.Hash))]
   [Obsolete]
   public Base64Binary? Hash
@@ -161,6 +173,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Salt value for password verifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.Salt))]
   [Obsolete]
   public Base64Binary? Salt
@@ -173,6 +186,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Name of the specific cryptographic hashing algorithm used with the salt and input password.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.AlgorithmName))]
   [Obsolete]
   public string? AlgorithmName
@@ -185,6 +199,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Hash value for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.HashValue))]
   public Base64Binary? HashValue
   {
@@ -196,6 +211,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Salt value for write protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.SaltValue))]
   public Base64Binary? SaltValue
   {
@@ -207,6 +223,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   /// <summary>
   /// Number of iterations (spin count) for hashing algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WriteProtection.SpinCount))]
   public Int32? SpinCount
   {

@@ -12,6 +12,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   /// <summary>
   ///   Reference to a string data source used for the series text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SeriesText.StringReference))]
   public StringReference? StringReference
   {
@@ -24,6 +25,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   /// <summary>
   ///   Numeric value displayed as text for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SeriesText.NumericValue))]
   public string? NumericValue
   {

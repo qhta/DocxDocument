@@ -13,6 +13,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   /// <summary>
   ///   lvl
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.Lvl))]
   public UInt32? Lvl
   {
@@ -25,6 +26,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   /// <summary>
   ///   ptType
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.PtType))]
   public StorageType? PtType
   {
@@ -37,6 +39,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   /// <summary>
   ///   DiagramAutoBullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.DiagramAutoBullet))]
   public DiagramAutoBullet? DiagramAutoBullet
   {

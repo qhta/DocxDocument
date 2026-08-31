@@ -11,6 +11,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   /// <summary>
   /// Unique identifier for the text box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextBox.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   /// <summary>
   /// CSS-style string specifying shape styling properties for the text box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextBox.Style))]
   public string? Style
   {
@@ -35,6 +37,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   /// <summary>
   /// Inset margin values for the text box content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextBox.Inset))]
   public string? Inset
   {
@@ -47,6 +50,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   /// <summary>
   /// Indicates whether single-click selection is enabled for the text box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextBox.SingleClick))]
   public bool? SingleClick
   {

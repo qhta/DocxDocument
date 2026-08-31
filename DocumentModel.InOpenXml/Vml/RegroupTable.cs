@@ -11,6 +11,7 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   /// <summary>
   ///   Specifies how VML extension elements are handled during processing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.RegroupTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   /// <summary>
   ///   Contains the collection of regrouping history entries for shape groups.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXVO.Entry))]
   public Entries? Entries { get => _Entries; set => UpdateField(ref _Entries, value, nameof(Entries)); }
 

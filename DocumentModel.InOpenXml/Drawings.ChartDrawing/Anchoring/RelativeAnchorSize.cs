@@ -11,6 +11,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Starting anchor point for the shape within the drawing canvas.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.FromAnchor))]
   public FromAnchor? FromAnchor
   {
@@ -23,6 +24,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Ending anchor point for the shape within the drawing canvas.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ToAnchor))]
   public ToAnchor? ToAnchor
   {
@@ -35,6 +37,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
@@ -47,6 +50,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Group shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? GroupShape
   {
@@ -59,6 +63,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Graphic frame element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
@@ -71,6 +76,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Connection shape element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
@@ -83,6 +89,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   /// <summary>
   /// Picture element contained within the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {

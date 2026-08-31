@@ -11,6 +11,7 @@ public partial class ForegroundColor : ModelElement<DXD.ForegroundColor>
   /// <summary>
   ///   Foreground color specified using a preset color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ForegroundColor.PresetColor))]
   public ColorType? Color
   {

@@ -13,6 +13,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Run style identifier, referencing a style defined in the document's styles part.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RunStyle))]
   public string? RunStyle
   {
@@ -25,6 +26,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Highlight color.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Highlight))]
   public HighlightColors? Highlight
   {
@@ -37,6 +39,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Indicates whether text direction is right-to-left.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RightToLeftText))]
   public bool? RightToLeftText
   {
@@ -49,6 +52,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Indicates whether text uses complex script formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ComplexScript))]
   public bool? ComplexScript
   {
@@ -61,6 +65,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Glow effect (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Glow))]
   public DMWD.Glow? Glow
   {
@@ -73,6 +78,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Shadow effect (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Shadow))]
   public DMWD.Shadow? Shadow
   {
@@ -85,6 +91,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Reflection effect (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Reflection))]
   public DMWD.Reflection? Reflection
   {
@@ -97,6 +104,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Text outline effect (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.TextOutlineEffect))]
   public DMWD.TextOutlineEffect? TextOutlineEffect
   {
@@ -109,6 +117,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Text fill effect (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.FillTextEffect))]
   public DMWD.FillTextEffect? FillTextEffect
   {
@@ -121,6 +130,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// 3D scene properties (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Scene3D))]
   public DMWD.Scene3D? Scene3D
   {
@@ -133,6 +143,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// 3D text properties (Office 2010+).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Properties3D))]
   public DMWD.Properties3D? Properties3D
   {
@@ -145,6 +156,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// OpenType ligatures setting (Office 2010+), controls which ligatures are used in OpenType fonts.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Ligatures))]
   public Ligatures? Ligatures
   {
@@ -157,6 +169,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Number form for OpenType fonts (Office 2010+), specifies lining or old-style numerals.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.NumberingFormat))]
   public NumberForm? NumberingFormat
   {
@@ -169,6 +182,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Number spacing for OpenType fonts (Office 2010+), specifies proportional or tabular spacing for numbers.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.NumberSpacing))]
   public NumberSpacing? NumberSpacing
   {
@@ -181,6 +195,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Stylistic sets collection (Office 2010+), OpenType fonts may include alternate glyph sets.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.StylisticSets))]
   public StylisticSets? StylisticSets
   {
@@ -193,6 +208,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Indicates whether to use contextual alternates (Office 2010+), adjusts glyphs based on surrounding characters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.ContextualAlternatives))]
   public Boolean? ContextualAlternatives
   {
@@ -205,6 +221,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   /// <summary>
   /// Run properties change tracking information, records the previous state of run properties when changes are tracked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RunPropertiesChange))]
   public RunPropertiesChange? RunPropertiesChange
   {

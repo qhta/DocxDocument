@@ -13,6 +13,7 @@ public partial class SystemColor : DrawingsColorBase<DXD.SystemColor>, ISchemeBa
   /// <summary>
   /// Gets or sets the system color identifier that references a specific OS-defined color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.SystemColor.Val))]
   public SystemColors? Index { get => _index; set => UpdateField(ref _index, value, nameof(Index)); }
   private SystemColors? _index;
@@ -46,6 +47,7 @@ public partial class SystemColor : DrawingsColorBase<DXD.SystemColor>, ISchemeBa
   /// fallback for non-Windows or incompatible systems.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.SystemColor.LastColor))]
   public HexColor? LastColor { get => _LastColor; set => UpdateField(ref _LastColor, value, nameof(LastColor)); }
   private HexColor? _LastColor;

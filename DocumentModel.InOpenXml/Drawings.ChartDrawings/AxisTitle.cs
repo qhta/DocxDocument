@@ -20,6 +20,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   /// <summary>
   /// Specifies the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.Text))]
   public Text? Text
   {
@@ -32,6 +33,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -44,6 +46,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
@@ -56,6 +59,7 @@ public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisTitle.ExtensionList))]
   public IExtensionList? ExtensionList
   {

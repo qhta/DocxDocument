@@ -12,6 +12,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   /// <summary>
   /// The type of light rig used, defining the arrangement and style of lights applied to the 3D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.LightRig.LightRigType))]
   public DMD.LightRigType? LightRigType
   {
@@ -24,6 +25,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   /// <summary>
   /// The direction of the light rig, specifying the orientation of the lighting relative to the 3D object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.LightRig.LightDirectionType))]
   public DMD.LightRigDirection? LightDirectionType
   {
@@ -36,6 +38,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   /// <summary>
   /// The sphere coordinates for the light rig, allowing precise positioning of the light source in 3D space.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.LightRig.SphereCoordinates))]
   public SphereCoordinates? SphereCoordinates
   {

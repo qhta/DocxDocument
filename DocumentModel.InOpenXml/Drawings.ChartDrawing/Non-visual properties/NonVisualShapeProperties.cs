@@ -11,6 +11,7 @@ public partial class NonVisualShapeProperties: ModelElement<DXDCD.NonVisualShape
   /// <summary>
   /// General non-visual properties for the shape, such as identifier, name, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class NonVisualShapeProperties: ModelElement<DXDCD.NonVisualShape
   /// <summary>
   /// Non-visual drawing properties specific to the shape, including text box indication, locking options, and extension data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeProperties.NonVisualShapeDrawingProperties))]
   public NonVisualShapeDrawingProperties? NonVisualShapeDrawingProperties
   {

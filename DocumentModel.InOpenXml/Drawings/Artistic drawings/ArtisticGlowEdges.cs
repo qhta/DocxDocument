@@ -22,6 +22,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   /// <summary>
   /// Smoothness of the glow edges effect, influencing the softness of the glow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowEdges.Smoothness))]
   public Int32? Smoothness
   {

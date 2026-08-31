@@ -12,6 +12,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   /// <summary>
   /// Page width, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageSize.Width))]
   public Twips? Width
   {
@@ -24,6 +25,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   /// <summary>
   /// Page height, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageSize.Height))]
   public Twips? Height
   {
@@ -36,6 +38,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   /// <summary>
   /// Page orientation, such as portrait or landscape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageSize.Orient))]
   public PageOrientation? Orient
   {

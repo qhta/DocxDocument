@@ -12,6 +12,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   /// <summary>
   /// Field character type, specifying whether this is a start, separator, or end character for the complex field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldCharType))]
   public FieldCharType? FieldCharType
   {
@@ -23,6 +24,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   /// <summary>
   /// Indicates whether the field should not be recalculated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldLock))]
   public bool? FieldLock
   {
@@ -34,6 +36,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   /// <summary>
   /// Indicates whether the field result is invalidated and needs to be updated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FieldChar.Dirty))]
   public bool? Dirty
   {
@@ -45,6 +48,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   /// <summary>
   /// Custom field data associated with the field character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldData))]
   public string? FieldData
   {
@@ -56,6 +60,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   /// <summary>
   /// Form field properties associated with the field character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FieldChar.FormFieldData))]
   public FormFieldData? FormFieldData
   {
@@ -67,6 +72,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   ///// <summary>
   ///// Previous numbering field properties associated with the field character.
   ///// </summary>
+  //[DataMember]
   //[OpenXmlProperty(nameof(DXW.FieldChar.NumberingChange))]
   //public NumberingChange? NumberingChange 
   //{

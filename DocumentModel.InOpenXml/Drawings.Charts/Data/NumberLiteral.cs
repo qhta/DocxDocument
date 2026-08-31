@@ -11,6 +11,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   /// <summary>
   ///   Format code applied to the numeric values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.FormatCode))]
   public string? FormatCode
   {
@@ -23,6 +24,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   /// <summary>
   ///   Number of numeric points in the literal value set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.PointCount))]
   public UInt32? PointCount
   {
@@ -35,6 +37,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   /// <summary>
   ///   Collection of numeric points containing the literal values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumericPoint))]
   public NumericPoints? NumericPoints
   {
@@ -47,6 +50,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   /// <summary>
   ///   Collection of extension elements for additional customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

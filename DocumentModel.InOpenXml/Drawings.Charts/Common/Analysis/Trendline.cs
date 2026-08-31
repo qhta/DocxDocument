@@ -13,6 +13,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Name of the trendline, used for identification or display in the chart legend.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TrendlineName))]
   public string? TrendlineName
   {
@@ -25,6 +26,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Visual and shape properties for the trendline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -37,6 +39,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Type of trendline, such as linear, exponential, or polynomial.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TrendlineType))]
   public TrendlineType? TrendlineType
   {
@@ -49,6 +52,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Order of the polynomial trendline, if applicable.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PolynomialOrder))]
   public Byte? PolynomialOrder
   {
@@ -61,6 +65,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Period for moving average or similar trendline types.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Period))]
   public UInt32? Period
   {
@@ -73,6 +78,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Number of units the trendline is extended forward beyond the data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Forward))]
   public Double? Forward
   {
@@ -85,6 +91,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Number of units the trendline is extended backward before the data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Backward))]
   public Double? Backward
   {
@@ -97,6 +104,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Intercept value for the trendline, if specified.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Intercept))]
   public Double? Intercept
   {
@@ -109,6 +117,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Indicates whether the R-squared value is displayed on the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DisplayRSquaredValue))]
   public bool? DisplayRSquaredValue
   {
@@ -121,6 +130,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Indicates whether the trendline equation is displayed on the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DisplayEquation))]
   public bool? DisplayEquation
   {
@@ -133,6 +143,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Label for the trendline, providing additional information or customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TrendlineLabel))]
   public TrendlineLabel? TrendlineLabel
   {
@@ -145,6 +156,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   /// <summary>
   ///   Collection of extension elements for additional trendline customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

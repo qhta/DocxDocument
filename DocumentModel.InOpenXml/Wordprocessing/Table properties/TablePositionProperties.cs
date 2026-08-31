@@ -12,6 +12,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Distance from the left edge of the table to the surrounding text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.LeftFromText))]
   public Int16? LeftFromText
   {
@@ -24,6 +25,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Distance from the right edge of the table to the surrounding text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.RightFromText))]
   public Int16? RightFromText
   {
@@ -36,6 +38,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Distance from the top edge of the table to the surrounding text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.TopFromText))]
   public Int16? TopFromText
   {
@@ -48,6 +51,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Distance from the bottom edge of the table to the surrounding text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.BottomFromText))]
   public Int16? BottomFromText
   {
@@ -60,6 +64,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Table vertical anchor, specifying the reference point for vertical positioning.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.VerticalAnchor))]
   public VerticalAnchor? VerticalAnchor
   {
@@ -72,6 +77,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Table horizontal anchor, specifying the reference point for horizontal positioning.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.HorizontalAnchor))]
   public HorizontalAnchor? HorizontalAnchor
   {
@@ -84,6 +90,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Relative horizontal alignment from anchor, specifying how the table is aligned horizontally relative to its anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.TablePositionXAlignment))]
   public HorizontalAlignment? TablePositionXAlignment
   {
@@ -97,6 +104,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Absolute horizontal distance from anchor, specifying the offset from the anchor point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.TablePositionX))]
   public Int32? TablePositionX
   {
@@ -109,6 +117,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Relative vertical alignment from anchor, specifying how the table is aligned vertically relative to its anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.TablePositionYAlignment))]
   public VerticalAlignment? TablePositionYAlignment
   {
@@ -121,6 +130,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   /// <summary>
   /// Absolute vertical distance from anchor, specifying the offset from the anchor point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TablePositionProperties.TablePositionY))]
   public Int32? TablePositionY
   {

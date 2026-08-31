@@ -20,6 +20,7 @@ public partial class EquationArray: ModelElement<DXM.EquationArray>, IArgumentCo
   /// <summary>
   ///   Specifies Equation Array properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArray.EquationArrayProperties))]
   public EquationArrayProperties? EquationArrayProperties
   {

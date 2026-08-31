@@ -11,6 +11,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   modelId
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.ModelId))]
   public string? ModelId
   {
@@ -23,6 +24,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   ShapeNonVisualProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeNonVisualProperties))]
   public ShapeNonVisualProperties? ShapeNonVisualProperties
   {
@@ -36,6 +38,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   ShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -48,6 +51,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   ShapeStyle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
@@ -60,6 +64,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   TextBody.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.TextBody))]
   public TextBody? TextBody
   {
@@ -72,6 +77,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   Transform2D.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -84,6 +90,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Shape.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

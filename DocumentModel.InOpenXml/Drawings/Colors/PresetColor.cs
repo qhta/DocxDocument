@@ -28,6 +28,7 @@ public partial class PresetColor : DrawingsColorBase<DXD.PresetColor>, ISchemeBa
   /// These mappings ensure consistent color rendering across different applications and platforms.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetColor.Val))]
   public PresetColors? Index { get => _index; set => UpdateField(ref _index, value, nameof(Index)); }
   private PresetColors? _index;

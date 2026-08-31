@@ -11,6 +11,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   /// <summary>
   ///   Length of the extent.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cx))]
   public Int64? Cx
   {
@@ -23,6 +24,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   /// <summary>
   ///   Width of the extent.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cy))]
   public Int64? Cy
   {

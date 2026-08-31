@@ -11,6 +11,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the position of the legend within the chart area.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Legend.LegendPosition))]
   public LegendPosition? LegendPosition
   {
@@ -23,6 +24,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Collection of legend entries representing individual series or data points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LegendEntry))]
   public LegendEntries? LegendEntries
   {
@@ -35,6 +37,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Layout information for the legend, such as size and alignment.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
@@ -47,6 +50,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Indicates whether the legend overlays the chart area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Overlay))]
   public bool? Overlay
   {
@@ -59,6 +63,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Shape formatting and visual properties for the legend background and border.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -71,6 +76,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   /// <summary>
   /// Text formatting and properties for legend labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {

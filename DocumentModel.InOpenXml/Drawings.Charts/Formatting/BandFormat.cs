@@ -12,6 +12,7 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
   /// <summary>
   ///   Index of the band within the collection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BandFormat.Index))]
   public UInt32? Index
   {
@@ -24,6 +25,7 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
   /// <summary>
   ///   Visual and shape properties for the band.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BandFormat.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

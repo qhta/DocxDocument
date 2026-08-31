@@ -13,6 +13,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.OnAction))]
   public String? OnAction
   {
@@ -24,6 +25,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Enabled))]
   public Boolean? Enabled
   {
@@ -35,6 +37,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetEnabled))]
   public String? GetEnabled
   {
@@ -46,6 +49,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Description))]
   public String? Description
   {
@@ -57,6 +61,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetDescription))]
   public String? GetDescription
   {
@@ -68,6 +73,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Image))]
   public String? Image
   {
@@ -79,6 +85,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.ImageMso))]
   public String? ImageMso
   {
@@ -90,6 +97,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetImage))]
   public String? GetImage
   {
@@ -101,6 +109,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Id))]
   public String? Id
   {
@@ -112,6 +121,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.QualifiedId))]
   public String? QualifiedId
   {
@@ -123,6 +133,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Tag))]
   public String? Tag
   {
@@ -134,6 +145,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.IdMso))]
   public String? IdMso
   {
@@ -145,6 +157,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Screentip))]
   public String? Screentip
   {
@@ -156,6 +169,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetScreentip))]
   public String? GetScreentip
   {
@@ -167,6 +181,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Supertip))]
   public String? Supertip
   {
@@ -178,6 +193,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetSupertip))]
   public String? GetSupertip
   {
@@ -189,6 +205,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Label))]
   public String? Label
   {
@@ -200,6 +217,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetLabel))]
   public String? GetLabel
   {
@@ -211,6 +229,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -222,6 +241,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -233,6 +253,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -244,6 +265,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -255,6 +277,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Visible))]
   public Boolean? Visible
   {
@@ -266,6 +289,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetVisible))]
   public String? GetVisible
   {
@@ -277,6 +301,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.Keytip))]
   public String? Keytip
   {
@@ -288,6 +313,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetKeytip))]
   public String? GetKeytip
   {
@@ -299,6 +325,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -310,6 +337,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -321,6 +349,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.ShowImage))]
   public Boolean? ShowImage
   {
@@ -332,6 +361,7 @@ public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonRegular.GetShowImage))]
   public String? GetShowImage
   {

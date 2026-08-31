@@ -11,6 +11,7 @@ public partial class Formula: ModelElement<DXV.Formula>
   /// <summary>
   ///   Equation
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Formula.Equation))]
   public string? Equation
   {

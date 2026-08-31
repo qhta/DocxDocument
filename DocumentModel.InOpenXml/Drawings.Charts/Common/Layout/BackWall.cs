@@ -14,6 +14,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   /// The default value is 100000, which means 100%.
   /// The minimum value is 0, and the maximum value is 300000, which means 300%.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BackWall.Thickness))]
   public Byte? Thickness
   {
@@ -26,6 +27,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   /// <summary>
   /// The shape properties of the back wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BackWall.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -38,6 +40,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   /// <summary>
   /// The picture options of the back wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BackWall.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -50,6 +53,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   /// <summary>
   /// The extension list of the back wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BackWall.ExtensionList))]
   public IExtensionList? ExtensionList
   {

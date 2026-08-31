@@ -44,6 +44,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use simplified rules for table border conflicts.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseSingleBorderForContiguousCells))]
   public bool? UseSingleBorderForContiguousCells
   {
@@ -55,6 +56,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate WordPerfect 6.x paragraph justification.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.WordPerfectJustification))]
   public bool? WordPerfectJustification
   {
@@ -66,6 +68,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not create custom tab stop for hanging indent.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoTabHangIndent))]
   public bool? NoTabHangIndent
   {
@@ -77,6 +80,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not add leading between lines of text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoLeading))]
   public bool? NoLeading
   {
@@ -88,6 +92,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Add additional space below baseline for underlined East Asian text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SpaceForUnderline))]
   public bool? SpaceForUnderline
   {
@@ -99,6 +104,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not balance text columns within a section.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoColumnBalance))]
   public bool? NoColumnBalance
   {
@@ -110,6 +116,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Balance single byte and double byte characters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BalanceSingleByteDoubleByteWidth))]
   public bool? BalanceSingleByteDoubleByteWidth
   {
@@ -121,6 +128,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not center content on lines with exact line height.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoExtraLineSpacing))]
   public bool? NoExtraLineSpacing
   {
@@ -132,6 +140,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Convert backslash to yen sign when entered.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotLeaveBackslashAlone))]
   public bool? DoNotLeaveBackslashAlone
   {
@@ -143,6 +152,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Underline all trailing spaces.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UnderlineTrailingSpaces))]
   public bool? UnderlineTrailingSpaces
   {
@@ -154,6 +164,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not justify lines ending in soft line break.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotExpandShiftReturn))]
   public bool? DoNotExpandShiftReturn
   {
@@ -165,6 +176,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Only expand/condense text by whole points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SpacingInWholePoints))]
   public bool? SpacingInWholePoints
   {
@@ -176,6 +188,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 6.0 line wrapping for East Asian text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.LineWrapLikeWord6))]
   public bool? LineWrapLikeWord6
   {
@@ -187,6 +200,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Print body text before header/footer contents.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintBodyTextBeforeHeader))]
   public bool? PrintBodyTextBeforeHeader
   {
@@ -198,6 +212,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Print colors as black and white without dithering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintColorBlackWhite))]
   public bool? PrintColorBlackWhite
   {
@@ -209,6 +224,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use WordPerfect space width.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.WordPerfectSpaceWidth))]
   public bool? WordPerfectSpaceWidth
   {
@@ -220,6 +236,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Display page/column breaks present in frames.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShowBreaksInFrames))]
   public bool? ShowBreaksInFrames
   {
@@ -231,6 +248,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Increase priority of font size during font substitution.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SubFontBySize))]
   public bool? SubFontBySize
   {
@@ -242,6 +260,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore exact line height for last line on page.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SuppressBottomSpacing))]
   public bool? SuppressBottomSpacing
   {
@@ -253,6 +272,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore minimum and exact line height for first line on page.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SuppressTopSpacing))]
   public bool? SuppressTopSpacing
   {
@@ -264,6 +284,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore minimum line height for first line on page.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SuppressSpacingAtTopOfPage))]
   public bool? SuppressSpacingAtTopOfPage
   {
@@ -275,6 +296,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate WordPerfect 5.x line spacing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SuppressTopSpacingWordPerfect))]
   public bool? SuppressTopSpacingWordPerfect
   {
@@ -286,6 +308,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not use space before on first line after a page break.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SuppressSpacingBeforeAfterPageBreak))]
   public bool? SuppressSpacingBeforeAfterPageBreak
   {
@@ -297,6 +320,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Swap paragraph borders on odd numbered pages.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SwapBordersFacingPages))]
   public bool? SwapBordersFacingPages
   {
@@ -308,6 +332,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Treat backslash quotation delimiter as two quotation marks.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ConvertMailMergeEscape))]
   public bool? ConvertMailMergeEscape
   {
@@ -319,6 +344,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate WordPerfect 6.x font height calculation.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TruncateFontHeightsLikeWordPerfect))]
   public bool? TruncateFontHeightsLikeWordPerfect
   {
@@ -330,6 +356,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 5.x for the Macintosh small caps formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.MacWordSmallCaps))]
   public bool? MacWordSmallCaps
   {
@@ -341,6 +368,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use printer metrics to display documents.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UsePrinterMetrics))]
   public bool? UsePrinterMetrics
   {
@@ -352,6 +380,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not suppress paragraph borders next to frames.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotSuppressParagraphBorders))]
   public bool? DoNotSuppressParagraphBorders
   {
@@ -363,6 +392,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Line wrap trailing spaces.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.WrapTrailSpaces))]
   public bool? WrapTrailSpaces
   {
@@ -374,6 +404,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 6.x/95/97 footnote placement.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FootnoteLayoutLikeWord8))]
   public bool? FootnoteLayoutLikeWord8
   {
@@ -385,6 +416,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 97 text wrapping around floating objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShapeLayoutLikeWord8))]
   public bool? ShapeLayoutLikeWord8
   {
@@ -396,6 +428,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Align table rows independently.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AlignTablesRowByRow))]
   public bool? AlignTablesRowByRow
   {
@@ -407,6 +440,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore width of last tab stop when aligning paragraph if it is not left aligned.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ForgetLastTabAlignment))]
   public bool? ForgetLastTabAlignment
   {
@@ -418,6 +452,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Add document grid line pitch to lines in table cells.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AdjustLineHeightInTable))]
   public bool? AdjustLineHeightInTable
   {
@@ -429,6 +464,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 95 full-width character spacing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AutoSpaceLikeWord95))]
   public bool? AutoSpaceLikeWord95
   {
@@ -440,6 +476,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not increase line height for raised/lowered text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoSpaceRaiseLower))]
   public bool? NoSpaceRaiseLower
   {
@@ -451,6 +488,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use fixed paragraph spacing for HTML auto setting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotUseHTMLParagraphAutoSpacing))]
   public bool? DoNotUseHTMLParagraphAutoSpacing
   {
@@ -462,6 +500,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore space before table when deciding if table should wrap floating object.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.LayoutRawTableWidth))]
   public bool? LayoutRawTableWidth
   {
@@ -473,6 +512,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Allow table rows to wrap inline objects independently.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.LayoutTableRowsApart))]
   public bool? LayoutTableRowsApart
   {
@@ -484,6 +524,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 97 East Asian line breaking.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseWord97LineBreakRules))]
   public bool? UseWord97LineBreakRules
   {
@@ -495,6 +536,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not allow floating tables to break across pages.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotBreakWrappedTables))]
   public bool? DoNotBreakWrappedTables
   {
@@ -506,6 +548,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not snap to document grid in table cells with objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotSnapToGridInCell))]
   public bool? DoNotSnapToGridInCell
   {
@@ -517,6 +560,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Select field when first or last character is selected.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SelectFieldWithFirstOrLastChar))]
   public bool? SelectFieldWithFirstOrLastChar
   {
@@ -528,6 +572,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use legacy Ethiopic and Amharic line breaking rules.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ApplyBreakingRules))]
   public bool? ApplyBreakingRules
   {
@@ -539,6 +584,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not allow hanging punctuation with character grid.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotWrapTextWithPunctuation))]
   public bool? DoNotWrapTextWithPunctuation
   {
@@ -550,6 +596,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not compress compressible characters when using document grid.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotUseEastAsianBreakRules))]
   public bool? DoNotUseEastAsianBreakRules
   {
@@ -561,6 +608,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Emulate Word 2002 table style rules.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseWord2002TableStyleRules))]
   public bool? UseWord2002TableStyleRules
   {
@@ -572,6 +620,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Allow tables to autofit into page margins.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.GrowAutofit))]
   public bool? GrowAutofit
   {
@@ -583,6 +632,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not bypass East Asian/complex script layout code.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseFarEastLayout))]
   public bool? UseFarEastLayout
   {
@@ -594,6 +644,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not automatically apply list paragraph style to bulleted/numbered text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseNormalStyleForList))]
   public bool? UseNormalStyleForList
   {
@@ -605,6 +656,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore hanging indent when creating tab stop after numbering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotUseIndentAsNumberingTabStop))]
   public bool? DoNotUseIndentAsNumberingTabStop
   {
@@ -616,6 +668,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use alternate set of East Asian line breaking rules.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseAltKinsokuLineBreakRules))]
   public bool? UseAltKinsokuLineBreakRules
   {
@@ -627,6 +680,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Allow contextual spacing of paragraphs in tables.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AllowSpaceOfSameStyleInTable))]
   public bool? AllowSpaceOfSameStyleInTable
   {
@@ -638,6 +692,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not ignore floating objects when calculating paragraph indentation.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotSuppressIndentation))]
   public bool? DoNotSuppressIndentation
   {
@@ -649,6 +704,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not autofit tables to fit next to wrapped objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotAutofitConstrainedTables))]
   public bool? DoNotAutofitConstrainedTables
   {
@@ -660,6 +716,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Allow table columns to exceed preferred widths of constituent cells.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AutofitToFirstFixedWidthCell))]
   public bool? AutofitToFirstFixedWidthCell
   {
@@ -671,6 +728,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Underline following character following numbering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UnderlineTabInNumberingList))]
   public bool? UnderlineTabInNumberingList
   {
@@ -682,6 +740,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Always use fixed width for Hangul characters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayHangulFixedWidth))]
   public bool? DisplayHangulFixedWidth
   {
@@ -693,6 +752,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Always move paragraph mark to page after a page break.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SplitPageBreakAndParagraphMark))]
   public bool? SplitPageBreakAndParagraphMark
   {
@@ -704,6 +764,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not vertically align cells containing floating objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotVerticallyAlignCellWithShape))]
   public bool? DoNotVerticallyAlignCellWithShape
   {
@@ -715,6 +776,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Do not break table rows around floating tables.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotBreakConstrainedForcedTable))]
   public bool? DoNotBreakConstrainedForcedTable
   {
@@ -726,6 +788,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Ignore vertical alignment in textboxes.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotVerticallyAlignInTextBox))]
   public bool? DoNotVerticallyAlignInTextBox
   {
@@ -737,6 +800,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use ANSI kerning pairs from fonts.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseAnsiKerningPairs))]
   public bool? UseAnsiKerningPairs
   {
@@ -748,6 +812,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Use cached paragraph information for column balancing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.CachedColumnBalance))]
   public bool? CachedColumnBalance
   {

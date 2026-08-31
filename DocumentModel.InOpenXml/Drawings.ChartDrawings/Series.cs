@@ -13,6 +13,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the layout id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.LayoutId))]
   public SeriesLayout? LayoutId
   {
@@ -25,6 +26,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.Hidden))]
   public bool? Hidden
   {
@@ -37,6 +39,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the owner idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.OwnerIdx))]
   public UInt32? OwnerIdx
   {
@@ -49,6 +52,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the unique id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.UniqueId))]
   public string? UniqueId
   {
@@ -61,6 +65,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the format idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.FormatIdx))]
   public UInt32? FormatIdx
   {
@@ -73,6 +78,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.Text))]
   public Text? Text
   {
@@ -85,6 +91,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -97,6 +104,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the value colors.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColors))]
   public ValueColors? ValueColors
   {
@@ -109,6 +117,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the value color positions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColorPositions))]
   public ValueColorPositions? ValueColorPositions
   {

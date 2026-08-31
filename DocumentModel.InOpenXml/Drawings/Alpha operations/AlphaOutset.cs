@@ -11,6 +11,7 @@ public partial class AlphaOutset: ModelElement<DXD.AlphaOutset>
   /// <summary>
   /// Radius value that determines the extent of the alpha inset or outset effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaOutset.Radius))]
   public Int64? Radius
   {

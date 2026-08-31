@@ -11,6 +11,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Rotation
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.Rotation))]
   public Double? Rotation
   {
@@ -23,6 +24,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Shape Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.Type))]
   public string? Type
   {
@@ -35,6 +37,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Relationship to Image Part
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.Blip))]
   public string? Blip
   {
@@ -47,6 +50,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Z-Order Offset
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.ZOrderOffset))]
   public Int32? ZOrderOffset
   {
@@ -59,6 +63,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Hide Geometry
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.HideGeometry))]
   public bool? HideGeometry
   {
@@ -71,6 +76,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Prevent Text Editing
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.LockedText))]
   public bool? LockedText
   {
@@ -83,6 +89,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Image Placeholder
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.BlipPlaceholder))]
   public bool? BlipPlaceholder
   {
@@ -95,6 +102,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   Shape Adjust List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.AdjustList))]
   public AdjustList? AdjustList
   {
@@ -107,6 +115,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Shape.ExtensionList))]
   public IExtensionList? ExtensionList
   {

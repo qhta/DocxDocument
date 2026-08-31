@@ -12,6 +12,7 @@ public partial class SdtElement: ModelElement<DXW.SdtElement>
   /// <summary>
   /// Specifies the set of properties applied to this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtElement.SdtProperties))]
   public SdtProperties? SdtProperties
   {
@@ -24,6 +25,7 @@ public partial class SdtElement: ModelElement<DXW.SdtElement>
   /// <summary>
   /// Specifies the properties applied to the physical character that delimits the end of a structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtElement.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {

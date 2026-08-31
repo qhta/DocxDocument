@@ -12,6 +12,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Z-ordering of the page border, specifying the stacking order relative to other elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.ZOrder))]
   public PageBorderZOrder? ZOrder
   {
@@ -24,6 +25,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Pages to display page borders, specifying which pages the borders are shown on.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.Display))]
   public PageBorderDisplay? Display
   {
@@ -36,6 +38,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Page border positioning, specifying the offset from the page edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.OffsetFrom))]
   public PageBorderOffset? OffsetFrom
   {
@@ -48,6 +51,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Top border of the page, specifying the style and appearance of the top edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.TopBorder))]
   public Border? TopBorder
   {
@@ -60,6 +64,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Left border of the page, specifying the style and appearance of the left edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.LeftBorder))]
   public Border? LeftBorder
   {
@@ -72,6 +77,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Bottom border of the page, specifying the style and appearance of the bottom edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.BottomBorder))]
   public Border? BottomBorder
   {
@@ -84,6 +90,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// <summary>
   /// Right border of the page, specifying the style and appearance of the right edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.RightBorder))]
   public Border? RightBorder
   {

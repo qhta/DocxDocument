@@ -12,6 +12,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Name of the form field, used for identification and referencing within the document.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FormFieldName))]
   public string? FormFieldName
   {
@@ -23,6 +24,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Indicates whether the form field is enabled for user interaction.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Enabled))]
   public bool? Enabled
   {
@@ -34,6 +36,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Indicates whether calculations should be performed when exiting the form field.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.CalculateOnExit))]
   public bool? CalculateOnExit
   {
@@ -45,6 +48,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Macro to run when entering the form field.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EntryMacro))]
   public string? EntryMacro
   {
@@ -56,6 +60,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Macro to run when exiting the form field.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ExitMacro))]
   public string? ExitMacro
   {
@@ -67,6 +72,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Help text associated with the form field, providing guidance to users.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.HelpText))]
   public HelpText? HelpText
   {
@@ -78,6 +84,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Status text associated with the form field, displayed in the status bar or tooltip.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.StatusText))]
   public StatusText? StatusText
   {
@@ -89,6 +96,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Checkbox form field properties, if the form field is a checkbox.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.CheckBox))]
   public CheckBox? CheckBox
   {
@@ -100,6 +108,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   /// <summary>
   /// Drop-down list form field properties, if the form field is a drop-down list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DropDownListFormField))]
   public DropDownListFormField? DropDownListFormField
   {
@@ -111,6 +120,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   ///// <summary>
   ///// Text input form field properties, if the form field is a text input.
   ///// </summary>
+  //[DataMember]
   //[OpenXmlElement(typeof(DXW.TextInput))]
   //public TextInput? TextInput 
   //{

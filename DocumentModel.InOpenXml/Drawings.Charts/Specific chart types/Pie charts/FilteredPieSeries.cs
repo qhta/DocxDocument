@@ -11,6 +11,7 @@ public partial class FilteredPieSeries: ModelElement<DXO13DC.FilteredPieSeries>
   /// <summary>
   ///   Pie chart series associated with the filtered pie series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.FilteredPieSeries.PieChartSeries))]
   [OpenXmlType(typeof(DXO13DC.PieChartSeries))]
   public PieChartSeries? PieChartSeries

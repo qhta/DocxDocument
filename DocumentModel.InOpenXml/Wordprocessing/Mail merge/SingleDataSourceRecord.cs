@@ -12,6 +12,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   /// <summary>
   /// Indicates whether the record is included in the mail merge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordIncluded))]
   public bool? RecordIncluded
   {
@@ -24,6 +25,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   /// <summary>
   /// Unique hash code for the record, used to identify and track the record in the data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordHashCode))]
   public Int64? RecordHashCode
   {

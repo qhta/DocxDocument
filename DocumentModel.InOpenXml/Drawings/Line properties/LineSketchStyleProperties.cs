@@ -13,6 +13,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Identifier for the sketch style definition, referencing a specific sketch style preset or configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DSS.LineSketchStyleProperties.Sd))]
   public UInt32? Sd
   {

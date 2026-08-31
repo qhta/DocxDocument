@@ -13,6 +13,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Object Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.Type))]
   public OleType? Type
   {
@@ -25,6 +26,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Object Application
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.ProgId))]
   public string? ProgId
   {
@@ -37,6 +39,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Object Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.ShapeId))]
   public string? ShapeId
   {
@@ -49,6 +52,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Object Representation
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.DrawAspect))]
   public OleDrawAspect? DrawAspect
   {
@@ -61,6 +65,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Object Unique ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.ObjectId))]
   public string? ObjectId
   {
@@ -73,6 +78,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   Relationship
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.Id))]
   public string? Id
   {
@@ -85,6 +91,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   OLE Update Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.UpdateMode))]
   public OleUpdateMode? UpdateMode
   {
@@ -97,6 +104,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   Embedded Object Alternate Image Request.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.LinkType))]
   public string? LinkType
   {
@@ -109,6 +117,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   Embedded Object Cannot Be Refreshed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.LockedField))]
   public string? LockedField
   {
@@ -121,6 +130,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   /// <summary>
   ///   WordprocessingML Field Switches.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.OleObject.FieldCodes))]
   public string? FieldCodes
   {

@@ -11,6 +11,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Constraint Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.Type))]
   public ConstraintType? Type
   {
@@ -23,6 +24,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   For
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.For))]
   public ConstraintRelationship? For
   {
@@ -35,6 +37,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   For Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ForName))]
   public string? ForName
   {
@@ -47,6 +50,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Data Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.PointType))]
   public ElementType? PointType
   {
@@ -59,6 +63,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Reference Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceType))]
   public Constraint? ReferenceType
   {
@@ -71,6 +76,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Reference For
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceFor))]
   public ConstraintRelationship? ReferenceFor
   {
@@ -83,6 +89,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Reference For Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceForName))]
   public string? ReferenceForName
   {
@@ -95,6 +102,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Reference Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferencePointType))]
   public ElementType? ReferencePointType
   {
@@ -107,6 +115,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Operator
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.Operator))]
   public BoolOperator? Operator
   {
@@ -119,6 +128,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.Val))]
   public Double? Val
   {
@@ -131,6 +141,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   Factor
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.Fact))]
   public Double? Fact
   {
@@ -143,6 +154,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Constraint.ExtensionList))]
   public IExtensionList? ExtensionList
   {

@@ -12,6 +12,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   /// <summary>
   ///   Number of string points in the literal value set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringLiteral.PointCount))]
   public UInt32? PointCount
   {
@@ -24,6 +25,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   /// <summary>
   ///   Collection of string points containing the literal values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
@@ -36,6 +38,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   /// <summary>
   ///   Extension element for additional customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {

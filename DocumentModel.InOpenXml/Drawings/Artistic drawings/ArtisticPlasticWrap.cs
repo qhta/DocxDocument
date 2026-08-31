@@ -22,6 +22,7 @@ public partial class ArtisticPlasticWrap: ModelElement<DXO10D.ArtisticPlasticWra
   /// <summary>
   /// Smoothness of the plastic wrap effect, influencing the softness and clarity of the simulated plastic texture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPlasticWrap.Smoothness))]
   public Int32? Smoothness
   {

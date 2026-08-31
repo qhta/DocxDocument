@@ -19,6 +19,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Id))]
   public String? Id
   {
@@ -30,6 +31,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.QualifiedId))]
   public String? QualifiedId
   {
@@ -41,6 +43,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Tag))]
   public String? Tag
   {
@@ -52,6 +55,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.IdMso))]
   public String? IdMso
   {
@@ -63,6 +67,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Label))]
   public String? Label
   {
@@ -74,6 +79,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetLabel))]
   public String? GetLabel
   {
@@ -85,6 +91,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Visible))]
   public Boolean? Visible
   {
@@ -96,6 +103,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetVisible))]
   public String? GetVisible
   {
@@ -107,6 +115,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the helper text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.HelperText))]
   public String? HelperText
   {
@@ -118,6 +127,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the callback that returns helper text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetHelperText))]
   public String? GetHelperText
   {
@@ -129,6 +139,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -140,6 +151,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -151,6 +163,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   /// <summary>
   /// Specifies the allowed task sizes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.AllowedTaskSizes))]
   public TaskSizesType? AllowedTaskSizes
   {

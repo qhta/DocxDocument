@@ -13,6 +13,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   /// Identifier of the relationship, corresponding to the 'r:id' attribute in the Open XML schema.
   /// This property is used to link the relationship to a specific part or resource within the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Id))]
   public string? Id
   {
@@ -27,6 +28,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   /// to retrieve the embedded font for the purposes of viewing this WordprocessingML
   ///  document only, using the algorithm described in §17.8.1.    
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
@@ -43,6 +45,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   /// file from becoming unnecessarily large from the use of a small number of glyphs from a
   /// large embedded font.  
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Subsetted))]
   public bool? Subsetted
   {

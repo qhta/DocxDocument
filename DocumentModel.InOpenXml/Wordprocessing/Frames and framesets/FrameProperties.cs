@@ -12,6 +12,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Drop cap frame location, specifying the position of the drop cap within the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.DropCap))]
   public DropCapLocation? DropCap
   {
@@ -24,6 +25,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Drop cap vertical height, specified in lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.Lines))]
   public Int32? DropCapLines
   {
@@ -36,6 +38,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Width of the frame, specified as a string value (e.g., in points or percent).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.Width))]
   public Twips? Width
   {
@@ -81,6 +84,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Vertical padding for the frame, specifying space above and below the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalSpace))]
   public Twips? VerticalSpace
   {
@@ -93,6 +97,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Horizontal padding for the frame, specifying space to the left and right of the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalSpace))]
   public Twips? HorizontalSpace
   {
@@ -105,6 +110,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Text wrapping option around the frame, specifying how text flows around the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.Wrap))]
   public TextWrapping? Wrap
   {
@@ -117,6 +123,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Horizontal positioning base for the frame, specifying the reference point for horizontal alignment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalPosition))]
   public HorizontalAnchor? HorizontalPosition
   {
@@ -129,6 +136,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Vertical positioning base for the frame, specifying the reference point for vertical alignment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalPosition))]
   public VerticalAnchor? VerticalPosition
   {
@@ -141,6 +149,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Absolute horizontal position of the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.X))]
   public Twips? X
   {
@@ -153,6 +162,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Relative horizontal position of the frame, specifying alignment relative to the horizontal anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.XAlign))]
   public HorizontalAlignment? XAlign
   {
@@ -165,6 +175,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Absolute vertical position of the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.Y))]
   public Twips? Y
   {
@@ -177,6 +188,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Relative vertical position of the frame, specifying alignment relative to the vertical anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.YAlign))]
   public VerticalAlignment? YAlign
   {
@@ -189,6 +201,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Indicates whether the frame anchor is locked to the paragraph, preventing movement.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.AnchorLock))]
   public bool? AnchorLock
   {

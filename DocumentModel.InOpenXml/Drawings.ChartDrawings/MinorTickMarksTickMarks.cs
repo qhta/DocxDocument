@@ -11,6 +11,7 @@ public partial class MinorTickMarksTickMarks: ModelElement<DXO16DCD.MinorTickMar
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.MinorTickMarksTickMarks.ExtensionList))]
   public IExtensionList? ExtensionList
   {

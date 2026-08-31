@@ -11,6 +11,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   /// <summary>
   /// Specifies the rotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.Rotation))]
   public Int32? Rotation
   {
@@ -23,6 +24,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   /// <summary>
   /// Specifies the horizontal flip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.HorizontalFlip))]
   public bool? HorizontalFlip
   {
@@ -35,6 +37,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   /// <summary>
   /// Specifies the vertical flip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.VerticalFlip))]
   public bool? VerticalFlip
   {
@@ -47,6 +50,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   /// <summary>
   /// Specifies the offset.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.Offset))]
   public Point2DType? Offset
   {
@@ -59,6 +63,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   /// <summary>
   /// Specifies the extents.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.Extents))]
   public PositiveSize2DType? Extents
   {

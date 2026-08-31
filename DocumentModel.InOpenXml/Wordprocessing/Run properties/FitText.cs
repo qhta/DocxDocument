@@ -12,6 +12,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   /// <summary>
   /// Identifier for the fit text run, used to distinguish multiple fit text effects within the same document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FitText.Id))]
   public Int32? Id
   {
@@ -24,6 +25,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   /// <summary>
   /// Target width for the fit text effect, specified in twips. The text is compressed or expanded to fit this width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FitText.Val))]
   public Twips? Width
   {

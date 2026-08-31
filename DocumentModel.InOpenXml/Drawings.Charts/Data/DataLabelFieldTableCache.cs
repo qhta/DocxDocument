@@ -13,6 +13,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Number of data points represented in the field table cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableCache.PointCount))]
   public UInt32? PointCount
   {
@@ -25,6 +26,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Collection of string values for each data point in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
@@ -37,6 +39,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Extension elements for additional cache customization or metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {

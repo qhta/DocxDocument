@@ -12,6 +12,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   /// <summary>
   ///   Title of the repeated section, used for identification and display purposes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.SectionTitle))]
   public string? SectionTitle
   {
@@ -24,6 +25,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   /// <summary>
   ///   Indicates whether insertion or deletion of sections is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.DoNotAllowInsertDeleteSection))]
   public bool? DoNotAllowInsertDeleteSection
   {

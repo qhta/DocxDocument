@@ -32,6 +32,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies the unique identifier of the box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.Id))]
   public String? Id
   {
@@ -43,6 +44,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies the qualified identifier of the box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.QualifiedId))]
   public String? QualifiedId
   {
@@ -54,6 +56,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies an application-defined tag for the box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.Tag))]
   public String? Tag
   {
@@ -65,6 +68,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies whether the box is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.Visible))]
   public Boolean? Visible
   {
@@ -76,6 +80,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies the callback that returns whether the box is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.GetVisible))]
   public String? GetVisible
   {
@@ -87,6 +92,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies a built-in control after which this box is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -98,6 +104,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies a built-in control before which this box is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -109,6 +116,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies a qualified control identifier after which this box is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -120,6 +128,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies a qualified control identifier before which this box is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -131,6 +140,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   /// <summary>
   /// Specifies the visual layout style of the box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Box.BoxStyle))]
   public BoxStyle? BoxStyle
   {

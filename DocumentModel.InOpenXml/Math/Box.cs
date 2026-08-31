@@ -14,6 +14,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   /// <summary>
   ///   Specifies properties of box object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Box.BoxProperties))]
   public BoxProperties? BoxProperties
   {
@@ -26,6 +27,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of box function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Box.Base))]
   public Base? Base
   {

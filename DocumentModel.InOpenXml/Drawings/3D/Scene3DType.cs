@@ -11,6 +11,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   /// <summary>
   ///   Camera settings for the 3-D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Scene3DType.Camera))]
   public Camera? Camera
   {
@@ -22,6 +23,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   /// <summary>
   ///   Light rig configuration for the 3-D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Scene3DType.LightRig))]
   public LightRig? LightRig
   {
@@ -33,6 +35,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   /// <summary>
   ///   Backdrop plane for the 3-D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Scene3DType.Backdrop))]
   public Backdrop? Backdrop
   {
@@ -44,6 +47,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Scene3DType.ExtensionList))]
   public ExtensionList? ExtensionList
   {

@@ -15,6 +15,7 @@ public partial class Field: ModelElement<DXD.Field>
   /// <summary>
   ///   Identifier for the field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Field.Id))]
   public string? Id
   {
@@ -27,6 +28,7 @@ public partial class Field: ModelElement<DXD.Field>
   /// <summary>
   ///   Type of the field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Field.Type))]
   public string? Type
   {
@@ -39,6 +41,7 @@ public partial class Field: ModelElement<DXD.Field>
   /// <summary>
   ///   Character properties applied to the field text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Field.RunProperties))]
   public RunProperties? RunProperties
   {
@@ -51,6 +54,7 @@ public partial class Field: ModelElement<DXD.Field>
   /// <summary>
   ///   Paragraph properties applied to the field text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Field.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
@@ -63,6 +67,7 @@ public partial class Field: ModelElement<DXD.Field>
   /// <summary>
   ///   Text content of the field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Field.Text))]
   public string? Text
   {

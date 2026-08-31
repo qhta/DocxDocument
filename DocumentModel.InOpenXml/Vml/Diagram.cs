@@ -11,6 +11,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Style Options
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.Style))]
   public Int64? Style
   {
@@ -35,6 +37,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Automatic Format
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.AutoFormat))]
   public bool? AutoFormat
   {
@@ -47,6 +50,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Reverse Direction
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.Reverse))]
   public bool? Reverse
   {
@@ -59,6 +63,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Automatic Layout
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.AutoLayout))]
   public bool? AutoLayout
   {
@@ -71,6 +76,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Layout X Scale
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.ScaleX))]
   public Int64? ScaleX
   {
@@ -83,6 +89,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Layout Y Scale
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.ScaleY))]
   public Int64? ScaleY
   {
@@ -95,6 +102,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram TextFormat Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.FontSize))]
   public Int64? FontSize
   {
@@ -107,6 +115,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Layout Extents
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.ConstrainBounds))]
   public string? ConstrainBounds
   {
@@ -119,6 +128,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Base TextFormat Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.BaseTextScale))]
   public Int64? BaseTextScale
   {
@@ -131,6 +141,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   /// <summary>
   ///   Diagram Relationship Table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.RelationTable))]
   public RelationTable? RelationTable
   {

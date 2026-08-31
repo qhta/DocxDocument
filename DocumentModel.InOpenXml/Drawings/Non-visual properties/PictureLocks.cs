@@ -11,6 +11,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows grouping of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -23,6 +24,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows selection of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -35,6 +37,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows rotation of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoRotation))]
   public bool? NoRotation
   {
@@ -47,6 +50,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows changing the aspect ratio of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -59,6 +63,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows moving the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoMove))]
   public bool? NoMove
   {
@@ -71,6 +76,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows resizing the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoResize))]
   public bool? NoResize
   {
@@ -83,6 +89,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows editing the points of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
@@ -95,6 +102,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows showing adjustment handles on the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
@@ -107,6 +115,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows changing arrowheads on the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
@@ -119,6 +128,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows changing the picture type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
@@ -131,6 +141,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   ///   Disallows cropping the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoCrop))]
   public bool? NoCrop
   {
@@ -143,6 +154,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {

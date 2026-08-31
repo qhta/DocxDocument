@@ -93,6 +93,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of pages of a document if applicable.
   /// </summary>
   [BuiltInProperty("Number of pages")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Pages))]
   public int? Pages
   {
@@ -105,6 +106,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of words of a document if applicable.
   /// </summary>
   [BuiltInProperty("Number of words")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Words))]
   public int? Words
   {
@@ -117,6 +119,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of characters in a document.
   /// </summary>
   [BuiltInProperty("Number of characters")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Characters))]
   public int? Characters
   {
@@ -129,6 +132,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of lines in a document when last saved by a conforming producer if applicable.
   /// </summary>
   [BuiltInProperty("Number of lines")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Lines))]
   public int? Lines
   {
@@ -141,6 +145,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of paragraphs found in a document if applicable.
   /// </summary>
   [BuiltInProperty("Number of paragraphs")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Paragraphs))]
   public int? Paragraphs
   {
@@ -153,6 +158,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The last count of the number of characters (including spaces) in this document.
   /// </summary>
   [BuiltInProperty("Number of characters (with spaces)")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.CharactersWithSpaces))]
   public int? CharactersWithSpaces
   {
@@ -165,6 +171,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///  The total number of slides in a presentation document.
   /// </summary>
   [BuiltInProperty("Number of slides")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Slides))]
   public int? Slides
   {
@@ -177,6 +184,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///  The number of slides in a presentation containing notes.
   /// </summary>
   [BuiltInProperty("Number of notes")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Notes))]
   public int? Notes
   {
@@ -189,6 +197,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The number of hidden slides in a presentation document.
   /// </summary>
   [BuiltInProperty("Number of hidden Slides")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.HiddenSlides))]
   public int? HiddenSlides
   {
@@ -201,6 +210,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   ///   The total number of sound or video clips that are present in the document.
   /// </summary>
   [BuiltInProperty("Number of multimedia clips")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.MultimediaClips))]
   public int? MultimediaClips
   {
@@ -214,6 +224,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   /// </summary>
   [BuiltInProperty("Total editing time")]
   [Unit("min")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.TotalTime))]
   public int? TotalTime
   {

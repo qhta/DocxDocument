@@ -11,6 +11,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   /// <summary>
   /// Specifies the property name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionProperty.Name))]
   public string? Name
   {
@@ -22,6 +23,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   /// <summary>
   /// Specifies the property value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionProperty.Value))]
   public string? Value
   {

@@ -10,7 +10,8 @@ public partial class Line3DChartExtension : Extension<DXDC.Line3DChartExtension>
  /// <summary>
  ///   Filtered line series extension for the chart extension.
  /// </summary>
- [OpenXmlElement(typeof(DXO13DC.FilteredLineSeriesExtension))]
+ [DataMember]
+  [OpenXmlElement(typeof(DXO13DC.FilteredLineSeriesExtension))]
  public FilteredLineSeriesExtension? FilteredLineSeriesExtension { get => _FilteredLineSeriesExtension; set => UpdateField(ref _FilteredLineSeriesExtension, value, nameof(FilteredLineSeriesExtension)); }
  private FilteredLineSeriesExtension? _FilteredLineSeriesExtension;
 }

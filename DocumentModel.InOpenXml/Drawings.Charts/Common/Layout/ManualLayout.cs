@@ -11,6 +11,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Layout Target.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LayoutTarget))]
   public LayoutTarget? LayoutTarget
   {
@@ -23,6 +24,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Left Mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LeftMode))]
   public LayoutMode? LeftMode
   {
@@ -35,6 +37,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Top Mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.TopMode))]
   public LayoutMode? TopMode
   {
@@ -47,6 +50,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Width Mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.WidthMode))]
   public LayoutMode? WidthMode
   {
@@ -59,6 +63,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Height Mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.HeightMode))]
   public LayoutMode? HeightMode
   {
@@ -71,6 +76,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Left.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Left))]
   public Double? Left
   {
@@ -83,6 +89,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Top.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Top))]
   public Double? Top
   {
@@ -95,6 +102,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Width))]
   public Double? Width
   {
@@ -107,6 +115,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Height.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Height))]
   public Double? Height
   {
@@ -119,6 +128,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ManualLayout.ExtensionList))]
   public IExtensionList? ExtensionList
   {

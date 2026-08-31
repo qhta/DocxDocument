@@ -11,6 +11,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Id))]
   public string? Id
   {
@@ -22,6 +23,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.QualifiedId))]
   public string? QualifiedId
   {
@@ -33,6 +35,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Tag))]
   public string? Tag
   {
@@ -44,6 +47,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the alignment of the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -55,6 +59,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the expansion position in the Backstage layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Expand))]
   public Expand? Expand
   {
@@ -66,6 +71,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Enabled))]
   public bool? Enabled
   {
@@ -77,6 +83,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetEnabled))]
   public string? GetEnabled
   {
@@ -88,6 +95,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Label))]
   public string? Label
   {
@@ -99,6 +107,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetLabel))]
   public string? GetLabel
   {
@@ -110,6 +119,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Visible))]
   public bool? Visible
   {
@@ -121,6 +131,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetVisible))]
   public string? GetVisible
   {
@@ -132,6 +143,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.OnAction))]
   public string? OnAction
   {
@@ -143,6 +155,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Screentip))]
   public string? Screentip
   {
@@ -154,6 +167,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetScreentip))]
   public string? GetScreentip
   {
@@ -165,6 +179,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Supertip))]
   public string? Supertip
   {
@@ -176,6 +191,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetSupertip))]
   public string? GetSupertip
   {
@@ -187,6 +203,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Keytip))]
   public string? Keytip
   {
@@ -198,6 +215,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetKeytip))]
   public string? GetKeytip
   {
@@ -209,6 +227,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns the selected item index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetSelectedItemIndex))]
   public string? GetSelectedItemIndex
   {
@@ -220,6 +239,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies sample text used to size the dropdown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.SizeString))]
   public string? SizeString
   {
@@ -231,6 +251,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns the number of items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemCount))]
   public string? GetItemCount
   {
@@ -242,6 +263,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns an item label by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemLabel))]
   public string? GetItemLabel
   {
@@ -253,6 +275,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   /// <summary>
   /// Specifies the callback that returns an item identifier by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemID))]
   public string? GetItemID
   {

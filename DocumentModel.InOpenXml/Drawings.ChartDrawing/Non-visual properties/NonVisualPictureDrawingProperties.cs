@@ -11,6 +11,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   /// <summary>
   ///   Indicates whether the picture should prefer relative resizing when scaled within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PreferRelativeResize))]
   public bool? PreferRelativeResize
   {
@@ -23,6 +24,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   /// <summary>
   ///   Specifies locking options that restrict editing or manipulation of the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PictureLocks))]
   public PictureLocks? PictureLocks
   {
@@ -35,6 +37,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   /// <summary>
   ///   Extension list for additional or future non-visual picture properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.NonVisualPicturePropertiesExtensionList))]
   public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   {

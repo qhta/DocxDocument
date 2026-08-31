@@ -11,6 +11,7 @@ public partial class OpenXmlValueColorEndPositionElement: ModelElement<DXO16DCD.
   /// <summary>
   /// Specifies the extreme value color position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlValueColorEndPositionElement.ExtremeValueColorPosition))]
   public bool? ExtremeValueColorPosition
   {
@@ -23,6 +24,7 @@ public partial class OpenXmlValueColorEndPositionElement: ModelElement<DXO16DCD.
   /// <summary>
   /// Specifies the number color position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlValueColorEndPositionElement.NumberColorPosition))]
   public Double? NumberColorPosition
   {
@@ -35,6 +37,7 @@ public partial class OpenXmlValueColorEndPositionElement: ModelElement<DXO16DCD.
   /// <summary>
   /// Specifies the percentage color position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlValueColorEndPositionElement.PercentageColorPosition))]
   public Double? PercentageColorPosition
   {

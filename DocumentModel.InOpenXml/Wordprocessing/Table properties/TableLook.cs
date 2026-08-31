@@ -12,6 +12,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Hexadecimal value representing the table look settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.Val))]
   public HexChar? Val
   {
@@ -24,6 +25,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether the first row is styled as a header row.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.FirstRow))]
   public bool? FirstRow
   {
@@ -36,6 +38,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether the last row is styled as a footer row.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.LastRow))]
   public bool? LastRow
   {
@@ -48,6 +51,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether the first column is styled as a header column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.FirstColumn))]
   public bool? FirstColumn
   {
@@ -60,6 +64,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether the last column is styled as a footer column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.LastColumn))]
   public bool? LastColumn
   {
@@ -72,6 +77,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether horizontal banding is disabled for the table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.NoHorizontalBand))]
   public bool? NoHorizontalBand
   {
@@ -84,6 +90,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   /// <summary>
   /// Indicates whether vertical banding is disabled for the table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableLook.NoVerticalBand))]
   public bool? NoVerticalBand
   {

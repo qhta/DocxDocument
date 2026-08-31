@@ -13,6 +13,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the alignment of the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -57,6 +61,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the expansion position in the Backstage layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Expand))]
   public Expand? Expand
   {
@@ -68,6 +73,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Enabled))]
   public Boolean? Enabled
   {
@@ -79,6 +85,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetEnabled))]
   public String? GetEnabled
   {
@@ -90,6 +97,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Label))]
   public String? Label
   {
@@ -101,6 +109,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetLabel))]
   public String? GetLabel
   {
@@ -112,6 +121,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Visible))]
   public Boolean? Visible
   {
@@ -123,6 +133,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetVisible))]
   public String? GetVisible
   {
@@ -134,6 +145,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   /// <summary>
   /// Specifies whether the control label can wrap.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.NoWrap))]
   public Boolean? NoWrap
   {

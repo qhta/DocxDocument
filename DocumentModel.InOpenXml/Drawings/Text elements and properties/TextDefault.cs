@@ -11,6 +11,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   /// <summary>
   ///   Default shape properties for text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   /// <summary>
   ///   Default body properties for text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -35,6 +37,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   /// <summary>
   ///   Default list style for text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextDefault.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -47,6 +50,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   /// <summary>
   ///   Default shape style for text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
@@ -59,6 +63,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   /// <summary>
   /// List of extension properties for the text default, used for extensibility scenarios.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {

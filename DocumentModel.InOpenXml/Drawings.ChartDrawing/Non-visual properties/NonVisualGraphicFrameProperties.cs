@@ -11,6 +11,7 @@ public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisu
   /// <summary>
   /// General non-visual properties for the graphic frame, such as identifier, name, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualGraphicFrameProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisu
   /// <summary>
   /// Non-visual drawing properties specific to the graphic frame, including locking and editing restrictions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualGraphicFrameProperties.NonVisualGraphicFrameDrawingProperties))]
   public NonVisualGraphicFrameDrawingProperties? NonVisualGraphicFrameDrawingProperties
   {

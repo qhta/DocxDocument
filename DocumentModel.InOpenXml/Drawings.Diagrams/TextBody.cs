@@ -11,6 +11,7 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
   /// <summary>
   ///   Body Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.TextBody.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -23,6 +24,7 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
   /// <summary>
   ///   Text List Styles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.TextBody.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -35,6 +37,7 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
   /// <summary>
   /// Paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {

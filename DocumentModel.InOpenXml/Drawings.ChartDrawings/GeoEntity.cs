@@ -32,6 +32,7 @@ public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
   /// <summary>
   /// Specifies the entity name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoEntity.EntityName))]
   public string? EntityName
   {
@@ -44,6 +45,7 @@ public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
   /// <summary>
   /// Specifies the entity type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoEntity.EntityType))]
   public EntityTypeEnum? EntityType
   {

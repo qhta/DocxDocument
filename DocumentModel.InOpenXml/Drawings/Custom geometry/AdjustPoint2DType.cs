@@ -21,6 +21,7 @@ public partial class AdjustPoint2DType: ModelElement<DXD.AdjustPoint2DType>
   /// <summary>
   /// X-coordinate of the adjustment point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.X))]
   public EMU? X
   {
@@ -32,6 +33,7 @@ public partial class AdjustPoint2DType: ModelElement<DXD.AdjustPoint2DType>
   /// <summary>
   /// Y-coordinate of the adjustment point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.Y))]
   public EMU? Y
   {

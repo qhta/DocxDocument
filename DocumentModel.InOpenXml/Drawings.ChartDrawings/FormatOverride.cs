@@ -29,6 +29,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   /// <summary>
   /// Specifies the idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.Idx))]
   public UInt32? Idx
   {
@@ -41,6 +42,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -53,6 +55,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.ExtensionList))]
   public IExtensionList? ExtensionList
   {

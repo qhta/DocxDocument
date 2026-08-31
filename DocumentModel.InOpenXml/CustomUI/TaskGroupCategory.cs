@@ -19,6 +19,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.Id))]
   public String? Id
   {
@@ -30,6 +31,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.QualifiedId))]
   public String? QualifiedId
   {
@@ -41,6 +43,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.Tag))]
   public String? Tag
   {
@@ -52,6 +55,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.IdMso))]
   public String? IdMso
   {
@@ -63,6 +67,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -74,6 +79,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -85,6 +91,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -96,6 +103,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -107,6 +115,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.Visible))]
   public Boolean? Visible
   {
@@ -118,6 +127,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.GetVisible))]
   public String? GetVisible
   {
@@ -129,6 +139,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.Label))]
   public String? Label
   {
@@ -140,6 +151,7 @@ public partial class TaskGroupCategory: ModelElement<DXO10CUI.TaskGroupCategory>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupCategory.GetLabel))]
   public String? GetLabel
   {

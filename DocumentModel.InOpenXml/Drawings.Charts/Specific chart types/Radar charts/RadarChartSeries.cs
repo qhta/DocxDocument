@@ -11,6 +11,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Text or name of the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Shape properties for the chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Picture options for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -71,6 +76,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Marker configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Marker))]
   public Marker? Marker
   {
@@ -83,6 +89,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Data points contained in the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
@@ -95,6 +102,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Data labels configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -107,6 +115,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Category axis data for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
@@ -119,6 +128,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
@@ -131,6 +141,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.RadarSerExtensionList))]
   public RadarSerExtensionList? RadarSerExtensionList
   {

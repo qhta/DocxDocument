@@ -12,6 +12,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   /// <summary>
   ///   n-ary Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Nary.NaryProperties))]
   public NaryProperties? NaryProperties
   {
@@ -24,6 +25,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   /// <summary>
   ///   Lower limit (n-ary) .
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Nary.SubArgument))]
   public SubArgument? SubArgument
   {
@@ -36,6 +38,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   /// <summary>
   ///   Upper limit (n-ary).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Nary.SuperArgument))]
   public SuperArgument? SuperArgument
   {
@@ -48,6 +51,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of N-ary function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Nary.Base))]
   public Base? Base
   {

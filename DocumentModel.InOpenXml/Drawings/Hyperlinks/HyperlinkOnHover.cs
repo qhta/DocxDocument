@@ -12,6 +12,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   /// <summary>
   ///   Embedded sound to play when the hyperlink is activated on hover, providing audio feedback for interactive elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnHover.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
@@ -23,6 +24,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   /// <summary>
   ///   List of extension elements for the hover hyperlink, supporting extensibility and application-specific hyperlink data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnHover.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {

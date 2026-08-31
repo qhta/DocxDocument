@@ -11,6 +11,7 @@ public partial class ParagraphProperties: ModelElement<DXM.ParagraphProperties>
   /// <summary>
   ///   Justification.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.ParagraphProperties.Justification))]
   public MathJustification? Justification
   {

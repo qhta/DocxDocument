@@ -14,6 +14,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   /// <summary>
   ///   Black-and-white rendering mode for the content part, controlling how the part is displayed in monochrome or grayscale output.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -26,6 +27,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   /// <summary>
   ///   Relationship ID referencing the associated content part, linking this shape to an embedded or external resource.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContentPart.RelationshipId))]
   public string? RelationshipId
   {
@@ -38,6 +40,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   /// <summary>
   ///   Non-visual shape properties for the content part, specifying metadata and configuration not directly affecting rendering (e.g., IDs, names, or locks).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContentPart.WordNonVisualContentPartShapeProperties))]
   public WordNonVisualContentPartShapeProperties? WordNonVisualContentPartShapeProperties
   {
@@ -53,6 +56,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   /// <summary>
   ///   2D transformation properties for the content part, specifying scaling, rotation, and translation for layout and positioning.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContentPart.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -65,6 +69,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   /// <summary>
   ///   List of OfficeArt extension elements for the content part, allowing for future extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContentPart.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

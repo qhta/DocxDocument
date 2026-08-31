@@ -11,6 +11,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Rotation angle for the group transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.Rotation))]
   public Int32? Rotation
   {
@@ -23,6 +24,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Indicates whether the group is flipped horizontally.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.HorizontalFlip))]
   public bool? HorizontalFlip
   {
@@ -35,6 +37,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Indicates whether the group is flipped vertically.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.VerticalFlip))]
   public bool? VerticalFlip
   {
@@ -47,6 +50,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Offset point for the group transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.Offset))]
   public Point2DType? Offset
   {
@@ -59,6 +63,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Extents (width and height) for the group transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.Extents))]
   public PositiveSize2DType? Extents
   {
@@ -71,6 +76,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Offset point for child elements within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildOffset))]
   public Point2DType? ChildOffset
   {
@@ -83,6 +89,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// <summary>
   ///   Extents (width and height) for child elements within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildExtents))]
   public PositiveSize2DType? ChildExtents
   {

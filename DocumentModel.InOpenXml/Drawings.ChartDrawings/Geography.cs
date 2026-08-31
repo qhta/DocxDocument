@@ -33,6 +33,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the projection type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ProjectionType))]
   public GeoProjectionType? ProjectionType
   {
@@ -45,6 +46,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the viewed region type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ViewedRegionType))]
   public GeoMappingLevel? ViewedRegionType
   {
@@ -57,6 +59,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the culture language.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureLanguage))]
   public string? CultureLanguage
   {
@@ -69,6 +72,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the culture region.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureRegion))]
   public string? CultureRegion
   {
@@ -81,6 +85,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the attribution.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.Attribution))]
   public string? Attribution
   {
@@ -93,6 +98,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   /// <summary>
   /// Specifies the geo cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Geography.GeoCache))]
   public GeoCache? GeoCache
   {

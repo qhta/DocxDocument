@@ -22,6 +22,7 @@ public partial class ArtisticPhotocopy: ModelElement<DXO10D.ArtisticPhotocopy>
   /// <summary>
   /// Detail level of the photocopy effect, influencing the sharpness and clarity of the simulated photocopy.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPhotocopy.Detail))]
   public Int32? Detail
   {

@@ -12,6 +12,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   /// <summary>
   /// The name of the macro associated with this data structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.Mcd.MacroName))]
   public string? MacroName
   {
@@ -24,6 +25,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   /// <summary>
   /// The display name for the macro or related item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.Mcd.Name))]
   public string? Name
   {
@@ -36,6 +38,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   /// <summary>
   /// The help text displayed in the menu for this macro.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.Mcd.MenuHelp))]
   public string? MenuHelp
   {
@@ -48,6 +51,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   /// <summary>
   /// The encryption value for the macro, stored as a hexadecimal character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.Mcd.BEncrypt))]
   public HexChar? BEncrypt
   {
@@ -60,6 +64,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   /// <summary>
   /// The CMG (Code Management Group) value for the macro, stored as a hexadecimal character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.Mcd.Cmg))]
   public HexChar? Cmg
   {

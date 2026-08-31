@@ -11,6 +11,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   /// <summary>
   /// Consider alpha values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorChange.UseAlpha))]
   public bool? UseAlpha
   {
@@ -23,6 +24,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   /// <summary>
   /// Change color from.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorFrom))]
   public AnyColor? ColorFrom
   {
@@ -35,6 +37,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   /// <summary>
   /// Change color to.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorTo))]
   public AnyColor? ColorTo
   {

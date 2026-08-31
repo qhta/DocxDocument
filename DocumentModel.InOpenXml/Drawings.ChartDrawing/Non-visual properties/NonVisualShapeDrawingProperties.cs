@@ -12,6 +12,7 @@ public partial class
   /// <summary>
   /// Indicates whether the shape functions as a text box within the drawing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.TextBox))]
   public bool? TextBox
   {
@@ -24,6 +25,7 @@ public partial class
   /// <summary>
   /// Specifies locking options that restrict editing or manipulation of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.ShapeLocks))]
   public ShapeLocks? ShapeLocks
   {

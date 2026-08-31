@@ -13,6 +13,7 @@ public partial class OpenXmlTickMarksElement: ModelElement<DXO16DCD.OpenXmlTickM
   /// <summary>
   /// Specifies the type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlTickMarksElement.Type))]
   public TickMarksType? Type
   {
@@ -25,6 +26,7 @@ public partial class OpenXmlTickMarksElement: ModelElement<DXO16DCD.OpenXmlTickM
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlTickMarksElement.ExtensionList))]
   public IExtensionList? ExtensionList
   {

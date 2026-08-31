@@ -19,6 +19,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   /// <summary>
   /// Name of the custom XML attribute.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Name))]
   public string? Name
   {
@@ -31,6 +32,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   /// <summary>
   /// Value of the custom XML attribute.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Val))]
   public string? Val
   {

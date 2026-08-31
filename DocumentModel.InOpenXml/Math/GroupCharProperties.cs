@@ -11,6 +11,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   /// <summary>
   ///   Group Character (Grouping Character).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.AccentChar))]
   public string? AccentChar
   {
@@ -23,6 +24,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   /// <summary>
   ///   Position (Group Character).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.Position))]
   public VerticalJustification? Position
   {
@@ -35,6 +37,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   /// <summary>
   ///   Vertical Justification.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.VerticalJustification))]
   public VerticalJustification? VerticalJustification
   {
@@ -47,6 +50,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   /// <summary>
   ///   Specifies formatting of group-char object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

@@ -23,6 +23,7 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
   /// <summary>
   /// Previous table grid configuration before the change, enabling comparison and tracking of grid revisions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableGridChange.PreviousTableGrid))]
   public PreviousTableGrid? PreviousTableGrid
   {

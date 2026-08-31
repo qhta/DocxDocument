@@ -11,6 +11,7 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
   /// <summary>
   ///   Name of the shape guide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeGuide.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
   /// <summary>
   ///   Formula used by the shape guide for geometry calculations.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeGuide.Formula))]
   public string? Formula
   {

@@ -11,6 +11,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Signature Line Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
@@ -35,6 +37,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Unique ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Id))]
   public string? Id
   {
@@ -47,6 +50,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Signature Provider ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ProviderId))]
   public string? ProviderId
   {
@@ -59,6 +63,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Use Signing Instructions Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
@@ -71,6 +76,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   User-specified Comments Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
@@ -83,6 +89,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Show Signed Date Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
@@ -95,6 +102,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Suggested Signer Line 1
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner))]
   public string? SuggestedSigner
   {
@@ -107,6 +115,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Suggested Signer Line 2
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner2))]
   public string? SuggestedSigner2
   {
@@ -119,6 +128,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Suggested Signer E-mail Address
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSignerEmail))]
   public string? SuggestedSignerEmail
   {
@@ -131,6 +141,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Instructions for Signing
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructions))]
   public string? SigningInstructions
   {
@@ -143,6 +154,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Additional Signature Information
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AdditionalXml))]
   public string? AdditionalXml
   {
@@ -155,6 +167,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   /// <summary>
   ///   Signature Provider Download URL
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SignatureProviderUrl))]
   public string? SignatureProviderUrl
   {

@@ -22,6 +22,7 @@ public partial class CategoryAxisScaling: ModelElement<DXO16DCD.CategoryAxisScal
   /// <summary>
   /// Specifies the gap width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.CategoryAxisScaling.GapWidth))]
   public string? GapWidth
   {

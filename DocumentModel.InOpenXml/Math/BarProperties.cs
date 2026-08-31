@@ -12,6 +12,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   /// <summary>
   ///   Specifies vertical position of the bar.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BarProperties.Position))]
   public VerticalJustification? Position
   {
@@ -24,6 +25,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   /// <summary>
   ///   Specifies formatting of bar function argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BarProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

@@ -11,6 +11,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Text or name of the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Shape properties for the chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Marker configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Marker))]
   public Marker? Marker
   {
@@ -71,6 +76,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Data points contained in the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
@@ -83,6 +89,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Data labels configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -95,6 +102,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Trendline associated with the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
@@ -107,6 +115,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Error bars for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
@@ -119,6 +128,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   X values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.XValues))]
   public XValues? XValues
   {
@@ -131,6 +141,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Y values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.YValues))]
   public YValues? YValues
   {
@@ -143,6 +154,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Indicates whether the line is smoothed.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
@@ -155,6 +167,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ScatterSerExtensionList))]
   public ScatterSerExtensionList? ScatterSerExtensionList
   {

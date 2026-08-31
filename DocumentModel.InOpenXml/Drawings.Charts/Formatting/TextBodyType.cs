@@ -11,6 +11,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   /// <summary>
   /// Formatting properties for the body of the text, such as insets and text wrapping.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.TextBodyType.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -23,6 +24,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   /// <summary>
   /// Styles applied to bulleted or numbered lists within the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.TextBodyType.ListStyle))]
   public ListStyle? ListStyle
   {

@@ -11,6 +11,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   /// <summary>
   ///   Reference to a string data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartText.StringReference))]
   public StringReference? StringReference
   {
@@ -23,6 +24,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   /// <summary>
   ///   Rich text content with formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartText.RichText))]
   public RichText? RichText
   {
@@ -35,6 +37,7 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
   /// <summary>
   ///   Literal string value provided directly.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartText.StringLiteral))]
   public StringLiteral? StringLiteral
   {

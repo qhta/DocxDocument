@@ -72,6 +72,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   ///   </list>
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Anchor.X))]
   public Int64? X
   {
@@ -108,6 +109,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   ///   but in screen-based contexts, +Y typically points downward.
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Anchor.Y))]
   public Int64? Y
   {
@@ -149,6 +151,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   ///   </list>
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Anchor.Z))]
   public Int64? Z
   {

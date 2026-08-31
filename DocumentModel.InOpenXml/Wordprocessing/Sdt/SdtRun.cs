@@ -13,6 +13,7 @@ public partial class SdtRun: ModelElement<DXW.SdtRun>, IParagraphContent, ISdtRu
   /// <summary>
   /// Specifies the set of properties applied to this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtRun.SdtProperties))]
   public SdtProperties? SdtProperties
   {
@@ -25,6 +26,7 @@ public partial class SdtRun: ModelElement<DXW.SdtRun>, IParagraphContent, ISdtRu
   /// <summary>
   /// Specifies the properties applied to the physical character that delimits the end of a structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtRun.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {

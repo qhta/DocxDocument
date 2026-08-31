@@ -11,6 +11,7 @@ public partial class StringDataType: ModelElement<DXDC.StringDataType>
   /// <summary>
   ///   Number of points in the string data set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringDataType.PointCount))]
   public UInt32? PointCount
   {

@@ -11,6 +11,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the line width in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Width))]
   public Int32? Width
   {
@@ -23,6 +24,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the line cap type (e.g., flat, round, square).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CapType))]
   public LineCap? CapType
   {
@@ -35,6 +37,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the compound line type (e.g., single, double, triple).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.CompoundLineType))]
   public CompoundLine? CompoundLineType
   {
@@ -47,6 +50,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the pen alignment for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenLineProperties.Alignment))]
   public PenAlignment? Alignment
   {

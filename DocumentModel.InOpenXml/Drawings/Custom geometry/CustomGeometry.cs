@@ -11,6 +11,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   List of adjustment values for the custom geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.AdjustValueList))]
   public AdjustValueList? AdjustValueList
   {
@@ -23,6 +24,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   List of shape guides used to define geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.ShapeGuideList))]
   public ShapeGuideList? ShapeGuideList
   {
@@ -35,6 +37,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   List of shape adjust handles for interactive adjustments.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.AdjustHandleList))]
   public AdjustHandleList? AdjustHandleList
   {
@@ -47,6 +50,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   List of connection sites for attaching connectors.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.ConnectionSiteList))]
   public ConnectionSiteList? ConnectionSiteList
   {
@@ -59,6 +63,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   Rectangle that defines the text area within the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.Rectangle))]
   public Rectangle? Rectangle
   {
@@ -71,6 +76,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   /// <summary>
   ///   List of paths that describe the outline of the custom geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomGeometry.PathList))]
   public PathList? PathList
   {

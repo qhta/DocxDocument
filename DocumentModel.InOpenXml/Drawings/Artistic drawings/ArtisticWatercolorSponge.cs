@@ -22,6 +22,7 @@ public partial class ArtisticWatercolorSponge: ModelElement<DXO10D.ArtisticWater
   /// <summary>
   /// Size of the brush used in the watercolor sponge effect, influencing the coverage and texture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticWatercolorSponge.BrushSize))]
   public Int32? BrushSize
   {

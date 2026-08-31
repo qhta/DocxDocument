@@ -11,6 +11,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Specifies the Pie of Pie or Bar of Pie chart type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.OfPieChart.OfPieType))]
   public OfPie? OfPieType
   {
@@ -22,6 +23,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.OfPieChart.VaryColors))]
   public bool? VaryColors
   {
@@ -33,6 +35,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Series displayed in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
@@ -44,6 +47,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -55,6 +59,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Width of the gap between the main and secondary pie or bar.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
@@ -66,6 +71,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Type of split used to separate the secondary chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SplitType))]
   public Split? SplitType
   {
@@ -77,6 +83,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Position value used for splitting the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SplitPosition))]
   public Double? SplitPosition
   {
@@ -88,6 +95,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Custom split configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.CustomSplit))]
   public CustomSplit? CustomSplit
   {
@@ -99,6 +107,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Size of the secondary pie or bar.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SecondPieSize))]
   public UInt16? SecondPieSize
   {
@@ -110,6 +119,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Series lines connecting the main and secondary chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SeriesLines))]
   public SeriesLinesList? SeriesLines
   {
@@ -121,6 +131,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

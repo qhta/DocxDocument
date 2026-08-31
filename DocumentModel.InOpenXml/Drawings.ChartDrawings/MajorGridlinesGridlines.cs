@@ -11,6 +11,7 @@ public partial class MajorGridlinesGridlines: ModelElement<DXO16DCD.MajorGridlin
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.MajorGridlinesGridlines.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class MajorGridlinesGridlines: ModelElement<DXO16DCD.MajorGridlin
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.MajorGridlinesGridlines.ExtensionList))]
   public IExtensionList? ExtensionList
   {

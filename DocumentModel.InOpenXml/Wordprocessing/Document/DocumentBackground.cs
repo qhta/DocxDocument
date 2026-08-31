@@ -12,6 +12,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   /// <summary>
   /// Color for the background of the document, specifying the fill color applied to all pages.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Color))]
   public WordColor? Color
   {
@@ -24,6 +25,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   /// <summary>
   /// Background element, specifying additional background properties such as images or patterns.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Background))]
   public DMV.Background? Background
   {

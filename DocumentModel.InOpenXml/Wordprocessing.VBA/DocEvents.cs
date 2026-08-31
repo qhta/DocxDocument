@@ -11,6 +11,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocNewXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocNewXsdString))]
   public string? EventDocNewXsdString
   {
@@ -23,6 +24,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocOpenXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocOpenXsdString))]
   public string? EventDocOpenXsdString
   {
@@ -35,6 +37,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocCloseXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocCloseXsdString))]
   public string? EventDocCloseXsdString
   {
@@ -47,6 +50,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocSyncXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocSyncXsdString))]
   public string? EventDocSyncXsdString
   {
@@ -59,6 +63,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocXmlAfterInsertXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocXmlAfterInsertXsdString))]
   public string? EventDocXmlAfterInsertXsdString
   {
@@ -72,6 +77,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocXmlBeforeDeleteXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocXmlBeforeDeleteXsdString))]
   public string? EventDocXmlBeforeDeleteXsdString
   {
@@ -85,6 +91,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocContentControlAfterInsertXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocContentControlAfterInsertXsdString))]
   public string? EventDocContentControlAfterInsertXsdString
   {
@@ -99,6 +106,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocContentControlBeforeDeleteXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocContentControlBeforeDeleteXsdString))]
   public string? EventDocContentControlBeforeDeleteXsdString
   {
@@ -113,6 +121,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocContentControlOnExistXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocContentControlOnExistXsdString))]
   public string? EventDocContentControlOnExistXsdString
   {
@@ -127,6 +136,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocContentControlOnEnterXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocContentControlOnEnterXsdString))]
   public string? EventDocContentControlOnEnterXsdString
   {
@@ -141,6 +151,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocStoreUpdateXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocStoreUpdateXsdString))]
   public string? EventDocStoreUpdateXsdString
   {
@@ -153,6 +164,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocContentControlUpdateXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocContentControlUpdateXsdString))]
   public string? EventDocContentControlUpdateXsdString
   {
@@ -167,6 +179,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   /// <summary>
   ///   EventDocBuildingBlockAfterInsertXsdString.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.DocEvents.EventDocBuildingBlockAfterInsertXsdString))]
   public string? EventDocBuildingBlockAfterInsertXsdString
   {

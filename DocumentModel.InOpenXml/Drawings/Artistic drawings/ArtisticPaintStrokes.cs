@@ -22,6 +22,7 @@ public partial class ArtisticPaintStrokes: ModelElement<DXO10D.ArtisticPaintStro
   /// <summary>
   /// Intensity of the paint strokes effect, influencing the strength and visibility of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPaintStrokes.Intensity))]
   public Int32? Intensity
   {

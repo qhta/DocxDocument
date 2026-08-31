@@ -12,6 +12,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Style information for the shape, including line, fill, and effect styles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
@@ -57,6 +58,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Visual properties of the shape, such as geometry, fill, and effects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {

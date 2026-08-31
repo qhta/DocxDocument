@@ -11,6 +11,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the smart tag is clean (backwards compatibility).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public bool? SmtClean
   {
@@ -23,6 +24,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Identifier for the smart tag (backwards compatibility).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public UInt32? SmtId
   {
@@ -35,6 +37,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text uses kumimoji (grouped characters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kumimoji))]
   public bool? Kumimoji
   {
@@ -47,6 +50,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Language code for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Language))]
   public string? Language
   {
@@ -59,6 +63,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Alternative language code for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
@@ -71,6 +76,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// TextFormat size for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.FontSize))]
   public Int32? FontSize
   {
@@ -83,6 +89,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text is bold.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bold))]
   public bool? Bold
   {
@@ -95,6 +102,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text is italic.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Italic))]
   public bool? Italic
   {
@@ -107,6 +115,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Underline style for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Underline))]
   public TextUnderline? Underline
   {
@@ -119,6 +128,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Strike-through style for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Strike))]
   public TextStrike? Strike
   {
@@ -131,6 +141,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Kerning value for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kerning))]
   public Int32? Kerning
   {
@@ -143,6 +154,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Capitalization style for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Capital))]
   public TextCaps? Capital
   {
@@ -155,6 +167,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Spacing value between characters.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Spacing))]
   public Int32? Spacing
   {
@@ -167,6 +180,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text height is normalized.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NormalizeHeight))]
   public bool? NormalizeHeight
   {
@@ -179,6 +193,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Baseline offset for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Baseline))]
   public Int32? Baseline
   {
@@ -191,6 +206,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if proofing is disabled for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NoProof))]
   public bool? NoProof
   {
@@ -203,6 +219,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text is marked as dirty (needs reprocessing).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Dirty))]
   public bool? Dirty
   {
@@ -215,6 +232,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text contains a spelling error.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SpellingError))]
   public bool? SpellingError
   {
@@ -227,6 +245,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the smart tag is clean (alternative property).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagClean))]
   public bool? SmartTagClean
   {
@@ -239,6 +258,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Identifier for the smart tag (alternative property).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagId))]
   public UInt32? SmartTagId
   {
@@ -251,6 +271,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Bookmark name associated with the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
@@ -263,6 +284,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Outline properties for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Outline))]
   public LineProperties? Outline
   {
@@ -275,6 +297,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Fill properties for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
@@ -287,6 +310,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// List of effects applied to the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -299,6 +323,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Effect DAG (Directed Acyclic Graph) for advanced text effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
@@ -311,6 +336,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Highlight formatting for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Highlight))]
   public Highlight? Highlight
   {
@@ -323,6 +349,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if underline follows the text formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.UnderlineFollowsText))]
   public bool? UnderlineFollowsText
   {
@@ -335,6 +362,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if underline uses the text fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.UnderlineFillText))]
   public bool? UnderlineFillText
   {
@@ -347,6 +375,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Fill properties for the underline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.UnderlineFill))]
   public Fill? UnderlineFill
   {
@@ -359,6 +388,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Latin font settings for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.LatinFont))]
   public TextFontType? LatinFont
   {
@@ -371,6 +401,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// East Asian font settings for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EastAsianFont))]
   public TextFontType? EastAsianFont
   {
@@ -383,6 +414,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Complex script font settings for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ComplexScriptFont))]
   public TextFontType? ComplexScriptFont
   {
@@ -395,6 +427,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Symbol font settings for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.SymbolFont))]
   public TextFontType? SymbolFont
   {
@@ -407,6 +440,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Hyperlink settings for click events.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
@@ -419,6 +453,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Hyperlink settings for mouse-over events.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
@@ -431,6 +466,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Indicates if the text is rendered right-to-left.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.RightToLeft))]
   public bool? RightToLeft
   {
@@ -443,6 +479,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// <summary>
   /// Extension list for additional character properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

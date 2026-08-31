@@ -14,6 +14,7 @@ public partial class SideWall: ModelElement<DXDC.SideWall>
   /// The default value is 100000, which means 100%.
   /// The minimum value is 0, and the maximum value is 300000, which means 300%.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SideWall.Thickness))]
   public Byte? Thickness
   {
@@ -26,6 +27,7 @@ public partial class SideWall: ModelElement<DXDC.SideWall>
   /// <summary>
   /// The shape properties of the side wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SideWall.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -38,6 +40,7 @@ public partial class SideWall: ModelElement<DXDC.SideWall>
   /// <summary>
   /// The picture options of the side wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SideWall.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -50,6 +53,7 @@ public partial class SideWall: ModelElement<DXDC.SideWall>
   /// <summary>
   /// The extension list of the side wall.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SideWall.ExtensionList))]
   public IExtensionList? ExtensionList
   {

@@ -11,6 +11,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   /// <summary>
   /// Specifies the non visual drawing properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualContentPartProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   /// <summary>
   /// Specifies the non visual ink content part properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualContentPartProperties.NonVisualInkContentPartProperties))]
   public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties
   {

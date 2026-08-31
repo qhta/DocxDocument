@@ -12,6 +12,7 @@ public partial class SdtContentDocPartList: ModelElement<DXW.SdtContentDocPartLi
   /// <summary>
   /// Document part gallery filter, specifying the gallery to filter document parts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDocPartList.DocPartGallery))]
   public string? DocPartGallery
   {
@@ -24,6 +25,7 @@ public partial class SdtContentDocPartList: ModelElement<DXW.SdtContentDocPartLi
   /// <summary>
   /// Document part category filter, specifying the category to filter document parts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDocPartList.DocPartCategory))]
   public string? DocPartCategory
   {
@@ -36,6 +38,7 @@ public partial class SdtContentDocPartList: ModelElement<DXW.SdtContentDocPartLi
   /// <summary>
   /// Indicates whether the document part is built-in and unique.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDocPartList.DocPartUnique))]
   public bool? DocPartUnique
   {

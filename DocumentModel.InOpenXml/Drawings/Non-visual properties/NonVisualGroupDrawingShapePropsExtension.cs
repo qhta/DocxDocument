@@ -24,6 +24,7 @@ public partial class
   /// <summary>
   ///   URI string identifying the extension type or schema for the non-visual group drawing shape properties extension.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualGroupDrawingShapePropsExtension.Uri))]
   public UriString? Uri
   {

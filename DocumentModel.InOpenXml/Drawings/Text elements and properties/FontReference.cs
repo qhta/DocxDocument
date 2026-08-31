@@ -11,6 +11,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   /// <summary>
   ///   Identifier for the font collection index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontReference.Index))]
   public FontCollectionIndex? Index
   {
@@ -23,6 +24,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   /// <summary>
   ///   Color specified using the RGB color model with percentage values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontReference.RgbColorModelPercentage))]
   public ColorType? Color
   {

@@ -11,6 +11,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Direction of the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.BarDirection))]
   public BarDirection? BarDirection
   {
@@ -23,6 +24,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Grouping type for the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
@@ -35,6 +37,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChart.VaryColors))]
   public bool? VaryColors
   {
@@ -47,6 +50,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Collection of bar chart series displayed in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
@@ -59,6 +63,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -71,6 +76,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Width of the gap between bars.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
@@ -83,6 +89,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Overlap value for the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Overlap))]
   public SByte? Overlap
   {
@@ -95,6 +102,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Series lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SeriesLines))]
   public SeriesLinesList? SeriesLines
   {
@@ -107,6 +115,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -119,6 +128,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BarChartExtensionList))]
   public BarChartExtensionList? BarChartExtensionList
   {

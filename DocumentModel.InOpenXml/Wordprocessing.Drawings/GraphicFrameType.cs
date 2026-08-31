@@ -14,6 +14,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   /// <summary>
   /// Non-visual properties for the graphic frame, including identifiers, names, and descriptive information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.GraphicFrameType.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -27,6 +28,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   /// <summary>
   /// Non-visual properties specific to the graphic frame, such as locking and extension settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.GraphicFrameType.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
@@ -40,6 +42,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   /// <summary>
   /// The 2D transformation applied to the graphic frame, including translation, scaling, rotation, and skew.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.GraphicFrameType.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -52,6 +55,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   /// <summary>
   /// The graphic content contained within the frame, such as images, charts, or diagrams.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.GraphicFrameType.Graphic))]
   public Graphic? Graphic
   {
@@ -64,6 +68,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   /// <summary>
   /// List of OfficeArt extensions associated with the graphic frame, allowing for additional metadata or custom features.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.GraphicFrameType.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

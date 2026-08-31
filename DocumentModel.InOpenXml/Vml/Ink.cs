@@ -11,6 +11,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   /// <summary>
   ///   Ink Data
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Ink.InkData))]
   public Base64Binary? InkData
   {
@@ -23,6 +24,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   /// <summary>
   ///   Annotation Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Ink.AnnotationFlag))]
   public bool? AnnotationFlag
   {

@@ -12,6 +12,7 @@ public partial class BackgroundNormalProperties: ModelElement<DXO21DL.Background
   /// <summary>
   /// List of OfficeArt extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DL.BackgroundNormalProperties.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

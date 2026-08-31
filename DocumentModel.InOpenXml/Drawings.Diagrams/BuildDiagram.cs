@@ -11,6 +11,7 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
   /// <summary>
   /// Build type or sequence for the diagram.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.BuildDiagram.Build))]
   public string? Build
   {
@@ -23,6 +24,7 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
   /// <summary>
   /// Indicates whether the animation should be reversed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.BuildDiagram.ReverseAnimation))]
   public bool? ReverseAnimation
   {

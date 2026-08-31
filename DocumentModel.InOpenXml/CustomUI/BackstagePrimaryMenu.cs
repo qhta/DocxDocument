@@ -19,6 +19,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Screentip))]
   public String? Screentip
   {
@@ -30,6 +31,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetScreentip))]
   public String? GetScreentip
   {
@@ -41,6 +43,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Supertip))]
   public String? Supertip
   {
@@ -52,6 +55,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetSupertip))]
   public String? GetSupertip
   {
@@ -63,6 +67,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the unique identifier of the menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Id))]
   public String? Id
   {
@@ -74,6 +79,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the qualified identifier of the menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.QualifiedId))]
   public String? QualifiedId
   {
@@ -85,6 +91,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies an application-defined tag for the menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Tag))]
   public String? Tag
   {
@@ -96,6 +103,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies whether the menu is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Enabled))]
   public Boolean? Enabled
   {
@@ -107,6 +115,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns whether the menu is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetEnabled))]
   public String? GetEnabled
   {
@@ -118,6 +127,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the display label of the menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Label))]
   public String? Label
   {
@@ -129,6 +139,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns the menu label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetLabel))]
   public String? GetLabel
   {
@@ -140,6 +151,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies whether the menu is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Visible))]
   public Boolean? Visible
   {
@@ -151,6 +163,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns whether the menu is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetVisible))]
   public String? GetVisible
   {
@@ -162,6 +175,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Image))]
   public String? Image
   {
@@ -173,6 +187,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.ImageMso))]
   public String? ImageMso
   {
@@ -184,6 +199,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns the menu image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetImage))]
   public String? GetImage
   {
@@ -195,6 +211,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.Keytip))]
   public String? Keytip
   {
@@ -206,6 +223,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstagePrimaryMenu.GetKeytip))]
   public String? GetKeytip
   {

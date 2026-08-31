@@ -38,6 +38,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Hexadecimal RGB color value representing the color. This property corresponds to the 'w:val' attribute in the WordprocessingML schema.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.Val))]
   public HexColor? Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
   private HexColor? _value;
@@ -45,6 +46,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Gets or sets the theme color associated with this color definition. This property corresponds to the 'w:themeColor' attribute in the WordprocessingML schema and allows for the use of theme-based colors in Word documents.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.ThemeColor))]
   public DMD.SchemeColors? ThemeColor { get => _ThemeColor; set => UpdateField(ref _ThemeColor, value, nameof(ThemeColor)); }
   private DMD.SchemeColors? _ThemeColor;
@@ -52,6 +54,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Gets or sets the theme tint associated with this color definition. This property corresponds to the 'w:themeTint' attribute in the WordprocessingML schema and allows for the application of a tint to the theme color, enabling lighter variations of the base theme color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.ThemeTint))]
   [XmlIgnore]
   [JsonIgnore]
@@ -66,6 +69,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <summary>
   /// Gets or sets the theme shade associated with this color definition. This property corresponds to the 'w:themeShade' attribute in the WordprocessingML schema and allows for the application of a shade to the theme color, enabling darker variations of the base theme color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.ThemeShade))]
   [XmlIgnore]
   [JsonIgnore]

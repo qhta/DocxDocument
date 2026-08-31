@@ -11,6 +11,7 @@ public partial class PlotSurface: ModelElement<DXO16DCD.PlotSurface>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PlotSurface.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class PlotSurface: ModelElement<DXO16DCD.PlotSurface>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PlotSurface.ExtensionList))]
   public IExtensionList? ExtensionList
   {

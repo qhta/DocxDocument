@@ -22,6 +22,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies the unique identifier of the menu group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Id))]
   public String? Id
   {
@@ -33,6 +34,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies the qualified identifier of the menu group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.QualifiedId))]
   public String? QualifiedId
   {
@@ -44,6 +46,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies an application-defined tag for the menu group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Tag))]
   public String? Tag
   {
@@ -55,6 +58,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies the display label of the menu group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Label))]
   public String? Label
   {
@@ -66,6 +70,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies the callback that returns the menu group label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.GetLabel))]
   public String? GetLabel
   {
@@ -77,6 +82,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   /// <summary>
   /// Specifies the item size mode used for child controls in the menu group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.ItemSize))]
   public ItemSize? ItemSize
   {

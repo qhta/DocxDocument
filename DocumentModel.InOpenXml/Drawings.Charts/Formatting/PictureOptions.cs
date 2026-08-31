@@ -12,6 +12,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   /// <summary>
   ///   Indicates whether the picture is applied to the front faces of the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToFront))]
   public bool? ApplyToFront
   {
@@ -24,6 +25,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   /// <summary>
   ///   Indicates whether the picture is applied to the side faces of the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToSides))]
   public bool? ApplyToSides
   {
@@ -36,6 +38,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   /// <summary>
   ///   Indicates whether the picture is applied to the end faces of the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToEnd))]
   public bool? ApplyToEnd
   {
@@ -48,6 +51,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   /// <summary>
   ///   Specifies the format in which the picture is rendered on the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureFormat))]
   public PictureFormat? PictureFormat
   {
@@ -60,6 +64,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   /// <summary>
   ///   Defines the unit value for stacking pictures, controlling how images are repeated or stretched along the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureStackUnit))]
   public Double? PictureStackUnit
   {

@@ -96,6 +96,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [MultiCategory("Base")]
   [BuiltInProperty("Template")]
   [DefaultValue("Normal.dotm")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Template))]
   public string? Template
   {
@@ -109,6 +110,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Manager")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Manager))]
   public string? Manager
   {
@@ -122,6 +124,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Company")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Company))]
   public string? Company
   {
@@ -136,6 +139,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Presentation")]
   [BuiltInProperty("Format")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.PresentationFormat))]
   public string? PresentationFormat
   {
@@ -151,6 +155,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Presentation")]
   [BuiltInProperty("Scale crop")]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.ScaleCrop))]
   public bool? ScaleCrop
   {
@@ -165,6 +170,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Structure")]
   [OpenXmlType(typeof(DXEP.HeadingPairs))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.HeadingPairs))]
   public HeadingPairs? HeadingPairs
   {
@@ -179,6 +185,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Structure")]
   [OpenXmlType(typeof(DXEP.TitlesOfParts))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.TitlesOfParts))]
   public TitlesOfParts? TitlesOfParts
   {
@@ -193,6 +200,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Structure")]
   [OpenXmlType(typeof(DXEP.LinksUpToDate))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.LinksUpToDate))]
   public bool? LinksUpToDate
   {
@@ -207,6 +215,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [OpenXmlType(typeof(DXEP.SharedDocument))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.SharedDocument))]
   public bool? SharedDocument
   {
@@ -221,6 +230,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [MultiCategory("Hyperlinks")]
   [BuiltInProperty("Hyperlink base")]
   [OpenXmlType(typeof(DXEP.HyperlinkBase))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinkBase))]
   public string? HyperlinkBase
   {
@@ -234,6 +244,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Hyperlinks")]
   [OpenXmlType(typeof(DXEP.HyperlinkList))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinkList))]
   public HyperlinkList? HyperlinkList
   {
@@ -248,6 +259,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Hyperlinks")]
   [OpenXmlType(typeof(DXEP.HyperlinksChanged))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinksChanged))]
   public bool? HyperlinksChanged
   {
@@ -267,6 +279,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [MultiCategory("Security")]
   [BuiltInProperty("Security")]
   [OpenXmlType(typeof(DXEP.DocumentSecurity))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.DocumentSecurity))]
   public DocumentSecurity? DocumentSecurity
   {
@@ -283,6 +296,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Security")]
   [OpenXmlType(typeof(DXEP.DigitalSignature))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.DigitalSignature))]
   public DigitalSignature? DigitalSignature
   {
@@ -298,6 +312,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [BuiltInProperty("Application name")]
   [DefaultValue("Microsoft Office Word")]
   [OpenXmlType(typeof(DXEP.Application))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.Application))]
   public string? Application
   {
@@ -313,6 +328,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [BuiltInProperty("Application version")]
   [DefaultValue("16.0000")]
   [OpenXmlType(typeof(DXEP.ApplicationVersion))]
+  [DataMember]
   [OpenXmlProperty(nameof(DXEP.Properties.ApplicationVersion))]
   public string? ApplicationVersion
   {

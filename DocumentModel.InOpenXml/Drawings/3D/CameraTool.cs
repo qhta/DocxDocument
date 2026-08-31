@@ -11,6 +11,7 @@ public partial class CameraTool: ModelElement<DXO10D.CameraTool>
   /// <summary>
   /// Cell range.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.CameraTool.CellRange))]
   public string? CellRange
   {
@@ -23,6 +24,7 @@ public partial class CameraTool: ModelElement<DXO10D.CameraTool>
   /// <summary>
   /// Shape ID.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.CameraTool.ShapeId))]
   public string? ShapeId
   {

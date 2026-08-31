@@ -14,6 +14,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   ///   and shall instead only be used to designate the removal of numbering properties 
   ///   at a particular level in the style hierarchy (typically via direct formatting). 
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingInstance.NumberID))]
   [Required]
   public Int32? NumberID
@@ -27,6 +28,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   /// <summary>
   ///   Associates a unique hexadecimal ID to the numbering definition instance.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingInstance.DurableId))]
   public Int32? DurableId
   {
@@ -40,6 +42,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   ///   Specifies the abstract numbering definition information 
   ///   whose properties shall be inherited by the parent numbering definition instance.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingInstance.AbstractNumId))]
   public Int32? AbstractNumId
   {
@@ -52,6 +55,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   /// <summary>
   ///  Collection of NumLevelOverride elements
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.NumberingInstance))]
   [OpenXmlUpdateData(nameof(UpdateLevelOverrides))]
   [OpenXmlLoadData(nameof(LoadLevelOverrides))]

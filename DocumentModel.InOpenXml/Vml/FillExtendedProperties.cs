@@ -11,6 +11,7 @@ public partial class FillExtendedProperties: ModelElement<DXVO.FillExtendedPrope
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.FillExtendedProperties.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class FillExtendedProperties: ModelElement<DXVO.FillExtendedPrope
   /// <summary>
   ///   Fill Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.FillExtendedProperties.Type))]
   public FillKind? Type
   {

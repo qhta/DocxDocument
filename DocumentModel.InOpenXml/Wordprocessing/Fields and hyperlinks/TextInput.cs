@@ -12,6 +12,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   /// <summary>
   /// Type of the text box form field, specifying the kind of input allowed (e.g., regular text, number, date).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TextInput.TextBoxFormFieldType))]
   public TextBoxFormField? TextBoxFormFieldType
   {
@@ -24,6 +25,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   /// <summary>
   /// Default string value for the text box form field, displayed when the form is loaded.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TextInput.DefaultTextBoxFormFieldString))]
   public string? DefaultTextBoxFormFieldString
   {
@@ -37,6 +39,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   /// <summary>
   /// Maximum length of input allowed in the text box form field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TextInput.MaxLength))]
   public Int16? MaxLength
   {
@@ -49,6 +52,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   /// <summary>
   /// Formatting string for the text box form field, specifying input or display formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TextInput.Format))]
   public string? Format
   {

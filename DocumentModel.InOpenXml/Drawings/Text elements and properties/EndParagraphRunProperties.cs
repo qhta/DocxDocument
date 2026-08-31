@@ -13,6 +13,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Outline properties for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Outline))]
   public LineProperties? Outline
   {
@@ -64,6 +65,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Underline properties for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Underline))]
   public LineProperties? Underline
   {

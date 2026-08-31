@@ -11,6 +11,7 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
   /// <summary>
   /// Specifies the is comment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualInkContentPartProperties.IsComment))]
   public bool? IsComment
   {
@@ -23,6 +24,7 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
   /// <summary>
   /// Specifies the content part locks.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualInkContentPartProperties.ContentPartLocks))]
   public ContentPartLocks? ContentPartLocks
   {
@@ -35,6 +37,7 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
   /// <summary>
   /// Specifies the office art extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualInkContentPartProperties.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

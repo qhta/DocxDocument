@@ -19,6 +19,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.IdMso))]
   public String? IdMso
   {
@@ -30,6 +31,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.Visible))]
   public Boolean? Visible
   {
@@ -41,6 +43,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.GetVisible))]
   public String? GetVisible
   {

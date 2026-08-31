@@ -22,6 +22,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   /// <summary>
   /// Specifies the relationship id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.RelationshipId))]
   public string? RelationshipId
   {
@@ -34,6 +35,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   /// <summary>
   /// Specifies the black white mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -46,6 +48,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   /// <summary>
   /// Specifies the non visual content part properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.NonVisualContentPartProperties))]
   public NonVisualContentPartProperties? NonVisualContentPartProperties
   {
@@ -59,6 +62,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   /// <summary>
   /// Specifies the application non visual drawing properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.ApplicationNonVisualDrawingProperties))]
   public ApplicationNonVisualDrawingProperties? ApplicationNonVisualDrawingProperties
   {
@@ -73,6 +77,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   /// <summary>
   /// Specifies the transform2d.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.Transform2D))]
   public Transform2D? Transform2D
   {

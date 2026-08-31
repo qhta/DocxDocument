@@ -12,6 +12,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   /// <summary>
   ///   Relationship reference identifier to the external data part.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ExternalData.Id))]
   public string? Id
   {
@@ -24,6 +25,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   /// <summary>
   ///   Indicates whether the data source updates automatically when the chart is refreshed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {

@@ -12,6 +12,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   /// <summary>
   /// Width of the frameset splitter, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.Width))]
   public Twips? Width
   {
@@ -24,6 +25,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   /// <summary>
   /// Color of the frameset splitter, specified as an abstract color value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.Color))]
   public DocumentModel.AnyColor? Color
   {
@@ -36,6 +38,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   /// <summary>
   /// Indicates whether frameset splitters should not be displayed (no border).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.NoBorder))]
   public bool? NoBorder
   {
@@ -48,6 +51,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   /// <summary>
   /// Indicates whether the frameset splitter uses a flat border style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.FlatBorders))]
   public bool? FlatBorders
   {

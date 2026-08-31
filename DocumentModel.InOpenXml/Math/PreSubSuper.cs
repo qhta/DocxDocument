@@ -11,6 +11,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   /// <summary>
   ///   Pre-Sub-Superscript Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PreSubSuper.PreSubSuperProperties))]
   public PreSubSuperProperties? PreSubSuperProperties
   {
@@ -23,6 +24,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   /// <summary>
   ///   Subscript (Pre-Sub-Superscript).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PreSubSuper.SubArgument))]
   public SubArgument? SubArgument
   {
@@ -35,6 +37,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   /// <summary>
   ///   Superscript(Pre-Sub-Superscript function).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PreSubSuper.SuperArgument))]
   public SuperArgument? SuperArgument
   {
@@ -47,6 +50,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   /// <summary>
   ///   Specifies the argument of pre-sb-super function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PreSubSuper.Base))]
   public Base? Base
   {

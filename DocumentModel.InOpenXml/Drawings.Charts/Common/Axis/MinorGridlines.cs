@@ -11,6 +11,7 @@ public partial class MinorGridlines: ModelElement<DXDC.MinorGridlines>
   /// <summary>
   /// ChartShapeProperties of the minor gridlines.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

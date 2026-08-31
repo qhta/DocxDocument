@@ -11,6 +11,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// <summary>
   /// Name of the custom color, which can be used to identify and reference the color within the document. 
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CustomColor.Name))]
   public string? Name
   {

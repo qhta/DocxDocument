@@ -11,6 +11,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   /// <summary>
   /// Brightness adjustment value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BrightnessContrast.Bright))]
   public Int32? Bright
   {
@@ -23,6 +24,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   /// <summary>
   /// Contrast adjustment value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BrightnessContrast.Contrast))]
   public Int32? Contrast
   {

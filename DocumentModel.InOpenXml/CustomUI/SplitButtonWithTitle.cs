@@ -21,6 +21,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Enabled))]
   public Boolean? Enabled
   {
@@ -33,6 +34,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.GetEnabled))]
   public String? GetEnabled
   {
@@ -45,6 +47,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Id))]
   public String? Id
   {
@@ -57,6 +60,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.QualifiedId))]
   public String? QualifiedId
   {
@@ -69,6 +73,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Tag))]
   public String? Tag
   {
@@ -81,6 +86,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.IdMso))]
   public String? IdMso
   {
@@ -93,6 +99,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -105,6 +112,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -117,6 +125,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -129,6 +138,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -141,6 +151,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Visible))]
   public Boolean? Visible
   {
@@ -153,6 +164,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.GetVisible))]
   public String? GetVisible
   {
@@ -165,6 +177,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Keytip))]
   public String? Keytip
   {
@@ -177,6 +190,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.GetKeytip))]
   public String? GetKeytip
   {
@@ -189,6 +203,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -201,6 +216,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.GetShowLabel))]
   public String? GetShowLabel
   {

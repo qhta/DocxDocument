@@ -11,6 +11,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   /// <summary>
   ///   Specifies formatting properties of bar function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Bar.BarProperties))]
   public BarProperties? BarProperties
   {
@@ -23,6 +24,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of bar function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Bar.Base))]
   public Base? Base
   {

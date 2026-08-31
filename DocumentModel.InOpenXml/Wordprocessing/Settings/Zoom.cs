@@ -14,6 +14,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   /// <summary>
   /// Zoom type, specifying the preset magnification mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Val")]
   public PresetZoom? Preset
   {
@@ -25,6 +26,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   /// <summary>
   /// Zoom percentage, specifying the magnification level as a percentage.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Zoom.Percent))]
   public BytePercent? Percent
   {

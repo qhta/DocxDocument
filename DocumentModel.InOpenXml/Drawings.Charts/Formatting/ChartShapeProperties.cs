@@ -31,6 +31,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Black and white rendering mode for the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -43,6 +44,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   2D transformation settings for positioning, scaling, and rotating the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartShapeProperties.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -55,6 +57,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Custom geometry definition for the chart element's shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -67,6 +70,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Preset geometry type for the chart element's shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -79,6 +83,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Fill formatting for the chart element, such as solid, gradient, or pattern fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
@@ -91,6 +96,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Outline or border formatting for the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public LineProperties? Outline
   {
@@ -103,6 +109,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   List of visual effects applied to the chart element, such as shadows or glows.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -115,6 +122,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Complex effect container for advanced visual effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
@@ -127,6 +135,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   3D scene settings for the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -139,6 +148,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   3D shape settings for the chart element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -151,6 +161,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// <summary>
   ///   Collection of extension elements for additional shape customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

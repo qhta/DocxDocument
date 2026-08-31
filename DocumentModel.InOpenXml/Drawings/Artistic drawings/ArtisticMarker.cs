@@ -22,6 +22,7 @@ public partial class ArtisticMarker: ModelElement<DXO10D.ArtisticMarker>
   /// <summary>
   /// Size of the marker used in the effect, influencing the thickness of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticMarker.Size))]
   public Int32? Size
   {

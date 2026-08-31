@@ -11,6 +11,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   /// <summary>
   ///   Camera settings for the hidden 3D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.Camera))]
   public Camera? Camera
   {
@@ -22,6 +23,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   /// <summary>
   ///   Light rig configuration for the hidden 3D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.LightRig))]
   public LightRig? LightRig
   {
@@ -33,6 +35,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   /// <summary>
   ///   Backdrop plane for the hidden 3D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.Backdrop))]
   public Backdrop? Backdrop
   {
@@ -44,6 +47,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {

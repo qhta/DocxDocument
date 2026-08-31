@@ -14,6 +14,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for the line element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Id))]
   public string? Id
   {
@@ -26,6 +27,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   CSS-style formatting properties for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Style))]
   public string? Style
   {
@@ -38,6 +40,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Target URL for hyperlink associated with the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Href))]
   public string? Href
   {
@@ -50,6 +53,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Target))]
   public string? Target
   {
@@ -62,6 +66,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   CSS class name for styling the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Class))]
   public string? Class
   {
@@ -74,6 +79,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Descriptive title for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Title))]
   public string? Title
   {
@@ -86,6 +92,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Alternate))]
   public string? Alternate
   {
@@ -98,6 +105,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.CoordinateSize))]
   public string? CoordinateSize
   {
@@ -110,6 +118,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Origin point of the coordinate system for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
@@ -122,6 +131,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.WrapCoordinates))]
   public string? WrapCoordinates
   {
@@ -134,6 +144,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Print))]
   public bool? Print
   {
@@ -146,6 +157,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional text associated with the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OptionalString))]
   public string? OptionalString
   {
@@ -158,6 +170,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape uses one-dimensional handles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Oned))]
   public bool? Oned
   {
@@ -170,6 +183,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.RegroupId))]
   public Int64? RegroupId
   {
@@ -182,6 +196,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
@@ -194,6 +209,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape behaves as a clickable button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Button))]
   public bool? Button
   {
@@ -206,6 +222,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.UserHidden))]
   public bool? UserHidden
   {
@@ -218,6 +235,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape is used as a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Bullet))]
   public bool? Bullet
   {
@@ -230,6 +248,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape represents a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Horizontal))]
   public bool? Horizontal
   {
@@ -242,6 +261,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalStandard))]
   public bool? HorizontalStandard
   {
@@ -254,6 +274,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
@@ -266,6 +287,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
@@ -278,6 +300,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
@@ -290,6 +313,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape can be placed inside a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.AllowInCell))]
   public bool? AllowInCell
   {
@@ -302,6 +326,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape can overlap other shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -314,6 +339,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape was created by the user or exists in a master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.UserDrawn))]
   public bool? UserDrawn
   {
@@ -326,6 +352,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the top border of the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
@@ -338,6 +365,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the left border of the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
@@ -350,6 +378,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the bottom border of the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
@@ -362,6 +391,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the right border of the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
@@ -374,6 +404,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayout))]
   public Int64? DiagramLayout
   {
@@ -386,6 +417,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
@@ -398,6 +430,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
@@ -410,6 +443,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies how text margins are calculated within the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -422,6 +456,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line interior is filled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Filled))]
   public bool? Filled
   {
@@ -434,6 +469,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Primary color used to fill the line interior.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.FillColor))]
   public VmlColor? FillColor
   {
@@ -446,6 +482,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line outline is drawn.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Stroked))]
   public bool? Stroked
   {
@@ -458,6 +495,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Color used for the line outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.StrokeColor))]
   public VmlColor? StrokeColor
   {
@@ -470,6 +508,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Width of the line outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.StrokeWeight))]
   public string? StrokeWeight
   {
@@ -482,6 +521,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the border stroke is drawn inside the line path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.InsetPen))]
   public bool? InsetPen
   {
@@ -494,6 +534,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional numeric value associated with the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OptionalNumber))]
   public Int32? OptionalNumber
   {
@@ -506,6 +547,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Type of connector line used when the line acts as a connector.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ConnectorType))]
   public ConnectorType? ConnectorType
   {
@@ -518,6 +560,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in black and white.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -530,6 +573,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in pure black and white (no grayscale).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -542,6 +586,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in normal black and white with grayscale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -554,6 +599,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the outline stroke is forced to be dashed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ForceDash))]
   public bool? ForceDash
   {
@@ -566,6 +612,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the embedded object is displayed as an icon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.OleIcon))]
   public bool? OleIcon
   {
@@ -578,6 +625,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line contains an embedded OLE object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Ole))]
   public bool? Ole
   {
@@ -590,6 +638,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line prefers relative resizing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.PreferRelative))]
   public bool? PreferRelative
   {
@@ -602,6 +651,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the line is clipped to the text wrapping polygon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.ClipToWrap))]
   public bool? ClipToWrap
   {
@@ -614,6 +664,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether rendering of the line is clipped to its boundaries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Clip))]
   public bool? Clip
   {
@@ -626,6 +677,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Base64-encoded binary package data embedded within the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.Gfxdata))]
   public Base64Binary? GfxData
   {
@@ -638,6 +690,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Starting point of the line, in coordinate space.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.From))]
   public string? From
   {
@@ -650,6 +703,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Ending point of the line, in coordinate space.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Line.To))]
   public string? To
   {

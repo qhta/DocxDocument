@@ -12,6 +12,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   /// <summary>
   /// Type of the tab stop, specifying the alignment (e.g., left, center, right, decimal, bar).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TabStop.Val))]
   [Required]
   public TabStopType? Type
@@ -25,6 +26,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   /// <summary>
   /// Position of the tab stop, specified in twentieths of a point from the paragraph's left margin.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TabStop.Position))]
   [Required]
   public Twips? Position
@@ -38,6 +40,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   /// <summary>
   /// Leader character for the tab stop, specifying the character used to fill the space advanced by the tab (e.g., dots, dashes, underline).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TabStop.Leader))]
   public TabStopLeader? Leader
   {

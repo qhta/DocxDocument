@@ -11,6 +11,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Series displayed in the stock chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
@@ -23,6 +24,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -35,6 +37,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
@@ -47,6 +50,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   High-low lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
@@ -59,6 +63,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Up-down bars configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
@@ -71,6 +76,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -83,6 +89,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StockChartExtensionList))]
   public StockChartExtensionList? StockChartExtensionList
   {

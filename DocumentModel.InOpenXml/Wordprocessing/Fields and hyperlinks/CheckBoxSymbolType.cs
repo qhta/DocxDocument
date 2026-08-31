@@ -12,6 +12,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   /// <summary>
   /// TextFormat used to display the checkbox symbol.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Font))]
   public string? Font
   {
@@ -24,6 +25,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   /// <summary>
   /// Symbol value (as a hexadecimal character) used for the checkbox.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Val))]
   public HexChar? Val
   {

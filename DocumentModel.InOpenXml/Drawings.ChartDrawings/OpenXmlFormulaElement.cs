@@ -13,6 +13,7 @@ public partial class OpenXmlFormulaElement: ModelElement<DXO16DCD.OpenXmlFormula
   /// <summary>
   /// Specifies the dir.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlFormulaElement.Dir))]
   public FormulaDirection? Dir
   {

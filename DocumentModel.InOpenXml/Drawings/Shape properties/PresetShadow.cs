@@ -11,6 +11,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   /// <summary>
   ///   Preset shadow type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetShadow.Preset))]
   public PresetShadows? Preset
   {
@@ -23,6 +24,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   /// <summary>
   ///   Distance to offset the shadow from the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetShadow.Distance))]
   public Int64? Distance
   {
@@ -35,6 +37,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   /// <summary>
   ///   Direction angle of the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetShadow.Direction))]
   public Int32? Direction
   {
@@ -47,6 +50,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   /// <summary>
   ///   Shadow color specified using the RGB color model with percentage values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetShadow.RgbColorModelPercentage))]
   public ColorType? Color
   {

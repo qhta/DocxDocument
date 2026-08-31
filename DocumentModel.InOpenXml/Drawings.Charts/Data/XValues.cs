@@ -11,6 +11,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   /// <summary>
   ///   Multi-level string reference for X values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.XValues.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
@@ -23,6 +24,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   /// <summary>
   ///   Reference to the numeric values used for X values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.XValues.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -34,6 +36,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   /// <summary>
   ///   Literal numeric values for X values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.XValues.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
@@ -45,6 +48,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   /// <summary>
   ///   Reference to the string values used for X values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.XValues.StringReference))]
   public StringReference? StringReference
   {
@@ -56,6 +60,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   /// <summary>
   ///   Literal string values for X values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.XValues.StringLiteral))]
   public StringLiteral? StringLiteral
   {

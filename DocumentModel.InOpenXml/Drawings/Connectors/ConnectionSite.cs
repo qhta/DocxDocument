@@ -11,6 +11,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   /// <summary>
   /// Angle of the connection site.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Angle))]
   public string? Angle
   {
@@ -23,6 +24,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   /// <summary>
   /// Position of the connection site as a two-dimensional adjustment point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Position))]
   public AdjustPoint2DType? Position
   {

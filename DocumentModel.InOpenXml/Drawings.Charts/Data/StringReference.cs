@@ -12,6 +12,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   /// <summary>
   ///   Formula used to reference the string data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringReference.Formula))]
   public string? Formula
   {
@@ -24,6 +25,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   /// <summary>
   ///   Cache of string values referenced by the formula.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]
   public StringCache? StringCache
   {
@@ -36,6 +38,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   /// <summary>
   ///   Extension element for additional string reference properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StrRefExtensionList))]
   public StrRefExtension? StrRefExtension
   {

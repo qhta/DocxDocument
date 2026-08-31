@@ -11,6 +11,7 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
   /// <summary>
   ///   val
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOY21SL.ScriptLink.Val))]
   public string? Val
   {
@@ -23,6 +24,7 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOY21SL.ScriptLink.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

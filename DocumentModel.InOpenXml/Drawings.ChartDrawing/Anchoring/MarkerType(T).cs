@@ -8,6 +8,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   /// <summary>
   /// Relative horizontal coordinate for positioning the marker.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.XPosition))]
   public string? XPosition { get => _XPosition; set => UpdateField(ref _XPosition, value, nameof(XPosition)); }
 
@@ -15,6 +16,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   /// <summary>
   /// Relative vertical coordinate for positioning the marker.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.YPosition))]
   public string? YPosition { get => _YPosition; set => UpdateField(ref _YPosition, value, nameof(YPosition)); }
 

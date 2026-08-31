@@ -15,6 +15,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   ///   These characters are often encountered during a given instance of mathematical text 
   ///   when presented in a1-dimensional linear format, such as the linear format defined by Unicode Technical Note #28 (Sargent 2006).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.RunProperties.Literal))]
   public bool? Literal
   {

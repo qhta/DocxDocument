@@ -10,7 +10,8 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// <summary>
  ///   Properties for the text paragraph.
  /// </summary>
- [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
+ [DataMember]
+  [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
  public ParagraphProperties? ParagraphProperties { get => _ParagraphProperties ??= (ParagraphProperties?)GetProperty<ParagraphProperties?>(GetBackstageElement()?.ParagraphProperties); set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties)); }
  private ParagraphProperties? _ParagraphProperties;
 

@@ -11,6 +11,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   /// <summary>
   ///   Index of the numeric point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumericPoint.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   /// <summary>
   ///   Format code for the numeric value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumericPoint.FormatCode))]
   public string? FormatCode
   {
@@ -35,6 +37,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   /// <summary>
   ///   Numeric value of the point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumericPoint.NumericValue))]
   public string? NumericValue
   {

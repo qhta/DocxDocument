@@ -11,6 +11,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   /// <summary>
   ///   Outline.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Whole.Outline))]
   public LineProperties? Outline
   {
@@ -22,6 +23,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   /// <summary>
   /// Effect List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -33,6 +35,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   /// <summary>
   /// Effect Dag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {

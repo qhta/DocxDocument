@@ -11,6 +11,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Sequence of references associated with the category filter exception.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
@@ -23,6 +24,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Shape properties for the exception.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.ShapeProperties))]
   [OpenXmlType(typeof(DXO13DC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
@@ -36,6 +38,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Explosion value indicating how far a slice is pulled from the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Explosion))]
   public UInt32? Explosion
   {
@@ -48,6 +51,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Indicates whether to invert colors if the value is negative.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.InvertIfNegativeBoolean))]
   public bool? InvertIfNegativeBoolean
   {
@@ -60,6 +64,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Indicates whether bubbles are rendered in 3D.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Bubble3D))]
   public bool? Bubble3D
   {
@@ -72,6 +77,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Marker configuration for the exception.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Marker))]
   public Marker? Marker
   {
@@ -84,6 +90,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   /// <summary>
   ///   Data label configuration for the exception.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.DataLabel))]
   public DataLabel? DataLabel
   {

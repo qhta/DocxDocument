@@ -11,6 +11,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   Constraint Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.Type))]
   public Constraint? Type
   {
@@ -23,6 +24,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   For
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.For))]
   public ConstraintRelationship? For
   {
@@ -35,6 +37,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   For Typeface
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.ForName))]
   public string? ForName
   {
@@ -47,6 +50,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   Data Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.PointType))]
   public ElementType? PointType
   {
@@ -59,6 +63,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.Val))]
   public Double? Val
   {
@@ -71,6 +76,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   Factor
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.Fact))]
   public Double? Fact
   {
@@ -83,6 +89,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   Max Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.Max))]
   public Double? Max
   {
@@ -95,6 +102,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Rule.ExtensionList))]
   public IExtensionList? ExtensionList
   {

@@ -12,6 +12,7 @@ public partial class BackgroundRemovedProperties: ModelElement<DXO21DL.Backgroun
   /// <summary>
   /// List of OfficeArt extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DL.BackgroundRemovedProperties.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

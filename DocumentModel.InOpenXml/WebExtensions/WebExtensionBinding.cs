@@ -11,6 +11,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   /// <summary>
   /// Specifies the binding identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Id))]
   public string? Id
   {
@@ -22,6 +23,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   /// <summary>
   /// Specifies the binding type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Type))]
   public string? Type
   {
@@ -33,6 +35,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   /// <summary>
   /// Specifies the application reference for the binding.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.AppReference))]
   public string? AppReference
   {
@@ -44,6 +47,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   /// <summary>
   /// Specifies the OfficeArt extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

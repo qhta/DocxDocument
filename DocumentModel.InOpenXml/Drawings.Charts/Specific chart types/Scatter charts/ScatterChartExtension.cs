@@ -10,7 +10,8 @@ public partial class ScatterChartExtension : Extension<DXDC.ScatterChartExtensio
  /// <summary>
  ///   Filtered scatter series for the chart extension.
  /// </summary>
- [OpenXmlElement(typeof(DXO13DC.FilteredScatterSeries))]
+ [DataMember]
+  [OpenXmlElement(typeof(DXO13DC.FilteredScatterSeries))]
  public FilteredScatterSeries? FilteredScatterSeries { get => _FilteredScatterSeries; set => UpdateField(ref _FilteredScatterSeries, value, nameof(FilteredScatterSeries)); }
  private FilteredScatterSeries? _FilteredScatterSeries;
 }

@@ -11,6 +11,7 @@ public partial class NumericValue: ModelElement<DXO16DCD.NumericValue>
   /// <summary>
   /// Specifies the idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumericValue.Idx))]
   public UInt32? Idx
   {

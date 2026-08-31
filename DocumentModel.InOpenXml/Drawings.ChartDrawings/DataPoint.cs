@@ -27,6 +27,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   /// <summary>
   /// Specifies the idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.Idx))]
   public UInt32? Idx
   {
@@ -39,6 +40,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -51,6 +53,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.ExtensionList))]
   public IExtensionList? ExtensionList
   {

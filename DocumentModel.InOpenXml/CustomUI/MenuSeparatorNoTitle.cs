@@ -13,6 +13,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -57,6 +61,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -68,6 +73,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -79,6 +85,7 @@ public partial class MenuSeparatorNoTitle: ModelElement<DXO10CUI.MenuSeparatorNo
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparatorNoTitle.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {

@@ -27,6 +27,7 @@ public partial class ContextMenu: ModelElement<DXO10CUI.ContextMenu>
   /// <summary>
   /// Specifies the identifier of the built-in Office context menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ContextMenu.IdMso))]
   public String? IdMso
   {

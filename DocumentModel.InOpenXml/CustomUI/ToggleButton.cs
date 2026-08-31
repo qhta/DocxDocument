@@ -13,6 +13,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the size mode of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Size))]
   public Size? Size
   {
@@ -24,6 +25,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetSize))]
   public string? GetSize
   {
@@ -35,6 +37,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns pressed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetPressed))]
   public string? GetPressed
   {
@@ -46,6 +49,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.OnAction))]
   public string? OnAction
   {
@@ -57,6 +61,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Enabled))]
   public bool? Enabled
   {
@@ -68,6 +73,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetEnabled))]
   public string? GetEnabled
   {
@@ -79,6 +85,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Description))]
   public string? Description
   {
@@ -90,6 +97,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetDescription))]
   public string? GetDescription
   {
@@ -101,6 +109,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Image))]
   public string? Image
   {
@@ -112,6 +121,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.ImageMso))]
   public string? ImageMso
   {
@@ -123,6 +133,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetImage))]
   public string? GetImage
   {
@@ -134,6 +145,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Id))]
   public string? Id
   {
@@ -145,6 +157,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.QualifiedId))]
   public string? QualifiedId
   {
@@ -156,6 +169,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Tag))]
   public string? Tag
   {
@@ -167,6 +181,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.IdMso))]
   public string? IdMso
   {
@@ -178,6 +193,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Screentip))]
   public string? Screentip
   {
@@ -189,6 +205,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetScreentip))]
   public string? GetScreentip
   {
@@ -200,6 +217,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Supertip))]
   public string? Supertip
   {
@@ -211,6 +229,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetSupertip))]
   public string? GetSupertip
   {
@@ -222,6 +241,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Label))]
   public string? Label
   {
@@ -233,6 +253,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetLabel))]
   public string? GetLabel
   {
@@ -244,6 +265,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.InsertAfterMso))]
   public string? InsertAfterMso
   {
@@ -255,6 +277,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.InsertBeforeMso))]
   public string? InsertBeforeMso
   {
@@ -266,6 +289,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.InsertAfterQulifiedId))]
   public string? InsertAfterQualifiedId
   {
@@ -277,6 +301,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.InsertBeforeQulifiedId))]
   public string? InsertBeforeQualifiedId
   {
@@ -288,6 +313,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Visible))]
   public bool? Visible
   {
@@ -299,6 +325,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetVisible))]
   public string? GetVisible
   {
@@ -310,6 +337,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Keytip))]
   public string? Keytip
   {
@@ -321,6 +349,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetKeytip))]
   public string? GetKeytip
   {
@@ -332,6 +361,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.ShowLabel))]
   public bool? ShowLabel
   {
@@ -343,6 +373,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetShowLabel))]
   public string? GetShowLabel
   {
@@ -354,6 +385,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.ShowImage))]
   public bool? ShowImage
   {
@@ -365,6 +397,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.GetShowImage))]
   public string? GetShowImage
   {

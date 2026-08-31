@@ -11,6 +11,7 @@ public partial class ClipPath: ModelElement<DXVO.ClipPath>
   /// <summary>
   ///   Path Definition
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ClipPath.Value))]
   public string? Value
   {

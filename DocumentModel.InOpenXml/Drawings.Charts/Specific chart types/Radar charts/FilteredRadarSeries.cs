@@ -11,6 +11,7 @@ public partial class FilteredRadarSeries: ModelElement<DXO13DC.FilteredRadarSeri
   /// <summary>
   ///   Radar chart series associated with the filtered radar series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.RadarChartSeries))]
   [OpenXmlType(typeof(DXO13DC.RadarChartSeries))]
   public RadarChartSeries? RadarChartSeries

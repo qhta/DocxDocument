@@ -42,6 +42,7 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   /// <summary>
   /// Specifies the set of properties applied to this structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtBlock.SdtProperties))]
   public SdtProperties? SdtProperties
   {
@@ -54,6 +55,7 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   /// <summary>
   /// Specifies the properties applied to the physical character that delimits the end of a structured document tag.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtBlock.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {

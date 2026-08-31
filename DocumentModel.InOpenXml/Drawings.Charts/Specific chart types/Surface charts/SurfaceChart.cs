@@ -11,6 +11,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   /// <summary>
   ///   Indicates whether the chart is rendered as a wireframe.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChart.Wireframe))]
   public bool? Wireframe
   {
@@ -23,6 +24,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   /// <summary>
   ///   Series displayed in the surface chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
@@ -35,6 +37,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   /// <summary>
   ///   Band formats configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
@@ -47,6 +50,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -59,6 +63,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SurfaceChartExtensionList))]
   public SurfaceChartExtensionList? SurfaceChartExtensionList
   {

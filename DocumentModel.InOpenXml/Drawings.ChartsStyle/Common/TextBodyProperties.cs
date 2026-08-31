@@ -11,6 +11,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Rotation angle applied to the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Rotation))]
   public Int32? Rotation
   {
@@ -23,6 +24,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates whether paragraph spacing is used between paragraphs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.UseParagraphSpacing))]
   public bool? UseParagraphSpacing
   {
@@ -35,6 +37,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Vertical overflow behavior for text that exceeds the text box height.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.VerticalOverflow))]
   public TextVerticalOverflow? VerticalOverflow
   {
@@ -47,6 +50,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Horizontal overflow behavior for text that exceeds the text box width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.HorizontalOverflow))]
   public TextHorizontalOverflow? HorizontalOverflow
   {
@@ -59,6 +63,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Vertical text orientation setting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Vertical))]
   public TextVertical? Vertical
   {
@@ -71,6 +76,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Wrapping type for text within the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Wrap))]
   public DMW.TextWrapping? Wrap
   {
@@ -83,6 +89,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Left inset distance between the text and the text box edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.LeftInset))]
   public Int32? LeftInset
   {
@@ -95,6 +102,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Top inset distance between the text and the text box edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.TopInset))]
   public Int32? TopInset
   {
@@ -107,6 +115,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Right inset distance between the text and the text box edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.RightInset))]
   public Int32? RightInset
   {
@@ -119,6 +128,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Bottom inset distance between the text and the text box edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.BottomInset))]
   public Int32? BottomInset
   {
@@ -131,6 +141,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Number of columns in the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ColumnCount))]
   public Int32? ColumnCount
   {
@@ -143,6 +154,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Space between columns in the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ColumnSpacing))]
   public Int32? ColumnSpacing
   {
@@ -155,6 +167,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if columns are arranged right-to-left.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.RightToLeftColumns))]
   public bool? RightToLeftColumns
   {
@@ -167,6 +180,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if the text body is derived from WordArt.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.FromWordArt))]
   public bool? FromWordArt
   {
@@ -179,6 +193,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Anchoring type for the text body within the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Anchor))]
   public TextAnchoring? Anchor
   {
@@ -191,6 +206,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if the anchor is centered within the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.AnchorCenter))]
   public bool? AnchorCenter
   {
@@ -203,6 +219,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if anti-aliasing is forced for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ForceAntiAlias))]
   public bool? ForceAntiAlias
   {
@@ -215,6 +232,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if the text is rendered upright.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.UpRight))]
   public bool? UpRight
   {
@@ -227,6 +245,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if compatible line spacing is used.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.CompatibleLineSpacing))]
   public bool? CompatibleLineSpacing
   {
@@ -239,6 +258,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Preset text shape wrapping option.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetTextWarp))]
   public PresetTextWrap? PresetTextWrap
   {
@@ -251,6 +271,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if auto-fit is disabled for the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoAutoFit))]
   public bool? NoAutoFit
   {
@@ -263,6 +284,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Normal auto-fit settings for the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NormalAutoFit))]
   public NormalAutoFit? NormalAutoFit
   {
@@ -275,6 +297,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Indicates if shape auto-fit is enabled for the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ShapeAutoFit))]
   public bool? ShapeAutoFit
   {
@@ -287,6 +310,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// 3D scene type applied to the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -299,6 +323,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// 3D shape type applied to the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -311,6 +336,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Flat text formatting for the text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.FlatText))]
   public FlatText? FlatText
   {
@@ -323,6 +349,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// <summary>
   /// Extension list for additional text body properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

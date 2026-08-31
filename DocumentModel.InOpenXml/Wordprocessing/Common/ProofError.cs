@@ -12,6 +12,7 @@ public partial class ProofError: ModelElement<DXW.ProofError>
   /// <summary>
   /// Proofing error anchor type, specifying the kind of proofing error (e.g., spelling, grammar).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ProofError.Type))]
   public ProofingError? Type
   {

@@ -11,6 +11,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Width of the path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Path.Width))]
   public Int64? Width
   {
@@ -23,6 +24,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Height of the path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Path.Height))]
   public Int64? Height
   {
@@ -35,6 +37,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Fill mode for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Path.Fill))]
   public PathFillMode? Fill
   {
@@ -47,6 +50,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Indicates whether the path is stroked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Path.Stroke))]
   public bool? Stroke
   {
@@ -59,6 +63,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Indicates whether 3D extrusion is allowed for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Path.ExtrusionOk))]
   public bool? ExtrusionOk
   {

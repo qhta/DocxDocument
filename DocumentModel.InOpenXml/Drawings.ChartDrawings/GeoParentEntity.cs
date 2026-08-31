@@ -33,6 +33,7 @@ public partial class GeoParentEntity: ModelElement<DXO16DCD.GeoParentEntity>
   /// <summary>
   /// Specifies the entity id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntity.EntityId))]
   public string? EntityId
   {

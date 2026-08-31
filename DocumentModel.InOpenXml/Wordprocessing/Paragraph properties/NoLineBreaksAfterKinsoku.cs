@@ -12,6 +12,7 @@ public partial class NoLineBreaksAfterKinsoku: ModelElement<DXW.NoLineBreaksAfte
   /// <summary>
   /// Language code for which the kinsoku rule applies, specifying the script or locale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NoLineBreaksAfterKinsoku.Language))]
   public string? Language
   {
@@ -24,6 +25,7 @@ public partial class NoLineBreaksAfterKinsoku: ModelElement<DXW.NoLineBreaksAfte
   /// <summary>
   /// Set of characters that cannot end a line, specified as a string of restricted characters.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NoLineBreaksAfterKinsoku.Val))]
   public string? Val
   {

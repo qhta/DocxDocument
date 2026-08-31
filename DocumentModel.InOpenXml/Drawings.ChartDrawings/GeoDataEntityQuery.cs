@@ -32,6 +32,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   /// <summary>
   /// Specifies the entity type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
@@ -44,6 +45,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   /// <summary>
   /// Specifies the entity id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQuery.EntityId))]
   public string? EntityId
   {

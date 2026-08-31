@@ -22,6 +22,7 @@ public partial class LinePropertiesExtension: ModelElement<DXD.LinePropertiesExt
   /// <summary>
   ///  URI associated with the line properties extension.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LinePropertiesExtension.Uri))]
   public UriString? Uri
   {

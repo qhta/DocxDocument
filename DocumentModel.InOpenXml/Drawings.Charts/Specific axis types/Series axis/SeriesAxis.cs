@@ -11,6 +11,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   /// <summary>
   ///   Number of tick labels to skip on the axis.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TickLabelSkip))]
   public Int32? TickLabelSkip
   {
@@ -23,6 +24,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   /// <summary>
   ///   Number of tick marks to skip on the axis.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TickMarkSkip))]
   public Int32? TickMarkSkip
   {
@@ -35,6 +37,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   /// <summary>
   ///   Extension list for additional series axis properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SerAxExtensionList))]
   public SerAxExtensionList? SerAxExtensionList
   {

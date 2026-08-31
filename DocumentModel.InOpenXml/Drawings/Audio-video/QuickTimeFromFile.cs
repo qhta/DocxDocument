@@ -11,6 +11,7 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
   /// <summary>
   ///   Relationship ID that links to the QuickTime video file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.Link))]
   public string? Link
   {
@@ -23,6 +24,7 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {

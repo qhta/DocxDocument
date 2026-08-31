@@ -12,6 +12,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   /// <summary>
   /// Unique identifier for this comment annotation, used to link comment range markers, associate replies, and reference comments in revision tracking.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Comment.Id))]
   public string? Id
   {
@@ -24,6 +25,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   /// <summary>
   /// Name of the author who created this comment, displayed in the comment balloon and review pane for attribution.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Comment.Author))]
   public string? Author
   {
@@ -36,6 +38,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   /// <summary>
   /// Initials of the comment author, providing a compact representation for display in user Interop and comment blocks.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Comment.Initials))]
   public string? Initials
   {
@@ -48,6 +51,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   /// <summary>
   /// Date and time when this comment was created or last modified, providing temporal context for document review activities.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Comment.Date))]
   public DateTime? Date
   {

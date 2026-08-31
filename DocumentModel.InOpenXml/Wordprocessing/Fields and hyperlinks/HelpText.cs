@@ -12,6 +12,7 @@ public partial class HelpText: ModelElement<DXW.HelpText>
   /// <summary>
   /// Type of help text, specifying the context or display mode (e.g., tooltip, status bar).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.HelpText.Type))]
   public InfoTextType? Type
   {
@@ -24,6 +25,7 @@ public partial class HelpText: ModelElement<DXW.HelpText>
   /// <summary>
   /// Value of the help text, containing the actual guidance or information to be displayed to the user.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.HelpText.Val))]
   public string? Val
   {

@@ -1,5 +1,9 @@
 ﻿namespace DocumentModel;
 
+/// <summary>
+/// Abstract base class for model elements that can contain a collection of items, such as mathematical elements, within a document model.
+/// </summary>
+/// <typeparam name="OpenXmlType"></typeparam>
 [DirectAccess]
 [ContentProperty(nameof(Items))]
 public abstract class ModelElementWithItems<OpenXmlType> : ModelElement<OpenXmlType> where OpenXmlType : DX.OpenXmlCompositeElement

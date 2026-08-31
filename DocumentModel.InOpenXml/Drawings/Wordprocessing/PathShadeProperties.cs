@@ -12,6 +12,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   /// <summary>
   /// The type of path used for the gradient shade, specifying the shape and direction of the gradient fill.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.Path))]
   public PathShade? Path
   {
@@ -24,6 +25,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   /// <summary>
   /// The rectangle area to which the gradient fill is applied, allowing precise definition of the fill boundaries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.FillToRectangle))]
   public FillToRectangle? FillToRectangle
   {

@@ -12,6 +12,7 @@ public partial class AccentProperties : ModelElement<DXM.AccentProperties>
   /// <summary>
   ///   Specifies visible accent character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.AccentProperties.AccentChar))]
   public string? AccentChar
   {
@@ -23,6 +24,7 @@ public partial class AccentProperties : ModelElement<DXM.AccentProperties>
   /// <summary>
   ///   Specifies formatting of accent character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.AccentProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

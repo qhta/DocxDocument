@@ -11,6 +11,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   ///   Unique Style ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.UniqueId))]
   public string? UniqueId
   {
@@ -23,6 +24,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   ///   Minimum Version
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.MinVersion))]
   public string? MinVersion
   {
@@ -35,6 +37,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Style Definition Titles.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleDefinitionTitle))]
   public StyleDefinitionTitles? StyleDefinitionTitles
   {
@@ -48,6 +51,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Style Label Descriptions.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleLabelDescription))]
   public StyleLabelDescriptions? StyleLabelDescriptions
   {
@@ -61,6 +65,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Style Display Categories.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleDisplayCategories))]
   public StyleDisplayCategories? StyleDisplayCategories
   {
@@ -74,6 +79,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Scene3 D.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Scene3D))]
   public Scene3D? Scene3D
   {
@@ -86,6 +92,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Style Label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleLabel))]
   public StyleLabel? StyleLabel
   {
@@ -98,6 +105,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

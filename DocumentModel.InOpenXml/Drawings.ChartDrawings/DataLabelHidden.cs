@@ -23,6 +23,7 @@ public partial class DataLabelHidden: ModelElement<DXO16DCD.DataLabelHidden>
   /// <summary>
   /// Specifies the idx.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelHidden.Idx))]
   public UInt32? Idx
   {

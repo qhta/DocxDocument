@@ -12,6 +12,7 @@ public partial class PaperSource: ModelElement<DXW.PaperSource>, ISectionPropert
   /// <summary>
   /// Printer tray code for the first page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PaperSource.First))]
   public UInt16? First
   {
@@ -24,6 +25,7 @@ public partial class PaperSource: ModelElement<DXW.PaperSource>, ISectionPropert
   /// <summary>
   /// Printer tray code for non-first pages.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PaperSource.Other))]
   public UInt16? Other
   {

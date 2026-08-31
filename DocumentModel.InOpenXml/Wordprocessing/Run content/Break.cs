@@ -12,6 +12,7 @@ public partial class Break: ModelElement<DXW.Break>, IRunContent
   /// <summary>
   /// Type of break to insert, specifying the kind of break (e.g., line, page, column, text wrapping).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Break.Type))]
   public BreakType? Type
   {
@@ -24,6 +25,7 @@ public partial class Break: ModelElement<DXW.Break>, IRunContent
   /// <summary>
   /// Restart location for text wrapping break, specifying where text should resume after the break (e.g., left, right, all).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Break.Clear))]
   public BreakTextRestartLocation? Clear
   {

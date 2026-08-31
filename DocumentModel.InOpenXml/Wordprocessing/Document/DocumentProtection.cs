@@ -12,6 +12,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Document editing restrictions, specifying the allowed editing mode (e.g., read-only, tracked changes, comments).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Edit))]
   public DocumentProtectionType? Edit
   {
@@ -24,6 +25,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Indicates whether only formatting with unlocked styles is allowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Formatting))]
   public bool? Formatting
   {
@@ -36,6 +38,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Indicates whether document protection settings are enforced.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Enforcement))]
   public bool? Enforcement
   {
@@ -48,6 +51,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic provider type used for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicProviderType))]
   [Obsolete]
   public CryptProvider? CryptographicProviderType
@@ -61,6 +65,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic algorithm class used for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicAlgorithmClass))]
   [Obsolete]
   public CryptAlgorithmClass? CryptographicAlgorithmClass
@@ -75,6 +80,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic algorithm type used for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicAlgorithmType))]
   [Obsolete]
   public CryptAlgorithm? CryptographicAlgorithmType
@@ -89,6 +95,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic hashing algorithm identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicAlgorithmSid))]
   [Obsolete]
   public Int32? CryptographicAlgorithmSid
@@ -102,6 +109,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Number of iterations to run the hashing algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicSpinCount))]
   [Obsolete]
   public UInt32? CryptographicSpinCount
@@ -115,6 +123,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Name of the cryptographic provider used for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicProvider))]
   [Obsolete]
   public string? CryptographicProvider
@@ -128,6 +137,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic algorithm extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.AlgorithmIdExtensibility))]
   [Obsolete]
   public HexInt? AlgorithmIdExtensibility
@@ -141,6 +151,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Source of the algorithm extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.AlgorithmIdExtensibilitySource))]
   [Obsolete]
   public string? AlgorithmIdExtensibilitySource
@@ -155,6 +166,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Cryptographic provider type extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicProviderTypeExtensibility))]
   [Obsolete]
   public HexInt? CryptographicProviderTypeExtensibility
@@ -170,6 +182,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Source of the cryptographic provider type extensibility identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.CryptographicProviderTypeExtSource))]
   [Obsolete]
   public string? CryptographicProviderTypeExtSource
@@ -184,6 +197,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Password hash for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Hash))]
   [Obsolete]
   public Base64Binary? Hash
@@ -197,6 +211,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Salt value for the password verifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Salt))]
   [Obsolete]
   public Base64Binary? Salt
@@ -210,6 +225,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Name of the cryptographic algorithm used for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.AlgorithmName))]
   public string? AlgorithmName
   {
@@ -222,6 +238,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Hash value for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.HashValue))]
   public Base64Binary? HashValue
   {
@@ -234,6 +251,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Salt value for document protection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.SaltValue))]
   public Base64Binary? SaltValue
   {
@@ -246,6 +264,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   /// <summary>
   /// Number of spin count iterations for hashing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentProtection.SpinCount))]
   public Int32? SpinCount
   {

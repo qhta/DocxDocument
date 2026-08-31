@@ -207,6 +207,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Title")]
+  [DataMember]
   [OpenXmlProperty(nameof(CoreProperties.Title))]
   public string? Title 
   { 
@@ -220,6 +221,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Subject")]
+  [DataMember]
   [OpenXmlProperty(nameof(CoreProperties.Subject))]
   public string? Subject
   {
@@ -233,6 +235,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Author")]
+  [DataMember]
   [OpenXmlProperty(nameof(CoreProperties.Creator))]
   public string? Creator
   {
@@ -246,6 +249,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Keywords")]
+  [DataMember]
   [OpenXmlProperty(nameof(CoreProperties.Keywords))]
   public string? Keywords
   {
@@ -259,6 +263,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Comments")]
+  [DataMember]
   [OpenXmlProperty(nameof(CoreProperties.Description))]
   public string? Description
   {
@@ -272,6 +277,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Last author")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.LastModifiedBy))]
   public string? LastModifiedBy
   {
@@ -297,6 +303,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Last print date")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.LastPrinted))]
   public DateTime? LastPrinted
   {
@@ -310,6 +317,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Creation date")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Created))]
   public DateTime? Created
   {
@@ -323,6 +331,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Last save time")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Modified))]
   public DateTime? Modified
   {
@@ -336,6 +345,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Category")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Category))]
   public string? Category
   {
@@ -349,6 +359,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Identification")]
   [BuiltInProperty("Identifier")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Identifier))]
   public string? Identifier
   {
@@ -362,6 +373,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Content type")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.ContentType))]
   public string? ContentType
   {
@@ -375,6 +387,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Language")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Language))]
   public string? Language
   {
@@ -388,6 +401,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Versioning")]
   [BuiltInProperty("Document version")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.Version))]
   public string? Version
   {
@@ -401,6 +415,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   [MultiCategory("Base")]
   [BuiltInProperty("Content status")]
+  [DataMember]
   [OpenXmlProperty(nameof(PackageProperties.ContentStatus))]
   public string? ContentStatus
   {

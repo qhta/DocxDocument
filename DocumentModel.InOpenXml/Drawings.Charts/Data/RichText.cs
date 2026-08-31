@@ -12,6 +12,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   /// <summary>
   ///   Body formatting properties for the rich text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RichText.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -23,6 +24,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   /// <summary>
   ///   List style definitions for the rich text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RichText.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -34,6 +36,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   /// <summary>
   ///   Paragraph content within the rich text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {

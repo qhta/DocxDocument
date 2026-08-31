@@ -10,6 +10,7 @@ public partial class ClassificationOutcome : ModelElement<DXO21DDC.Classificatio
   /// <summary>
   /// Classification outcome type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DDC.ClassificationOutcome.ClassificationOutcomeType))]
   public ClassificationOutcomeType? ClassificationOutcomeType { get => _ClassificationOutcomeType ??= (ClassificationOutcomeType?)GetProperty<ClassificationOutcomeType?>(GetBackstageElement()?.ClassificationOutcomeType); set => UpdateField(ref _ClassificationOutcomeType, value, nameof(ClassificationOutcomeType)); }
   private ClassificationOutcomeType? _ClassificationOutcomeType;

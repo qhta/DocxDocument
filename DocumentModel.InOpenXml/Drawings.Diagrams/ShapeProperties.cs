@@ -11,6 +11,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   ///   Black and White Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -23,6 +24,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   ///   2D Transform for Individual Objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ShapeProperties.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -35,6 +37,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Custom Geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -47,6 +50,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Preset Geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -59,6 +63,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
@@ -71,6 +76,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Outline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public LineProperties? Outline
   {
@@ -83,6 +89,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Effect List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -95,6 +102,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Effect Dag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
@@ -107,6 +115,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Scene3 DType.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -119,6 +128,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Shape3 DType.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -131,6 +141,7 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
   /// <summary>
   /// Shape Properties Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {

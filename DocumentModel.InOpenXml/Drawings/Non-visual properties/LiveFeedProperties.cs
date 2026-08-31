@@ -12,6 +12,7 @@ public partial class LiveFeedProperties: ModelElement<DXO21DL.LiveFeedProperties
   /// <summary>
   ///   Background formatting properties for the live feed, specifying fill, color, and visual effects for the video or dynamic content background.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DL.LiveFeedProperties.LiveFeedBackgroundProperties))]
   public LiveFeedBackgroundProperties? LiveFeedBackgroundProperties
   {
@@ -25,6 +26,7 @@ public partial class LiveFeedProperties: ModelElement<DXO21DL.LiveFeedProperties
   /// <summary>
   ///   List of OfficeArt extension elements for the live feed, supporting extensibility and application-specific live feed data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DL.LiveFeedProperties.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

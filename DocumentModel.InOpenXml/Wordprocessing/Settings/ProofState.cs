@@ -12,6 +12,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   /// <summary>
   /// Spell checking state, indicating the status of spelling checks in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ProofState.Spelling))]
   public ProofingState? Spelling
   {
@@ -24,6 +25,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   /// <summary>
   /// Grammatical checking state, indicating the status of grammar checks in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ProofState.Grammar))]
   public ProofingState? Grammar
   {

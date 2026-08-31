@@ -11,6 +11,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   ///   Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseElse.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
@@ -35,6 +37,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
@@ -47,6 +50,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Presentation Of.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
@@ -59,6 +63,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Constraints.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
@@ -71,6 +76,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Rule List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
@@ -83,6 +89,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// For Each.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ForEach
   {
@@ -95,6 +102,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Layout Node.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
@@ -107,6 +115,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Choose.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
@@ -119,6 +128,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

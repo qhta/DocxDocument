@@ -11,6 +11,7 @@ public partial class FilteredScatterSeries: ModelElement<DXO13DC.FilteredScatter
   /// <summary>
   ///   Scatter chart series associated with the filtered scatter series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ScatterChartSeries))]
   [OpenXmlType(typeof(DXO13DC.ScatterChartSeries))]
   public ScatterChartSeries? ScatterChartSeries

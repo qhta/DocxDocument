@@ -27,6 +27,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// Specifies the black and white rendering mode for the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -39,6 +40,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// 2D transformation settings for positioning and scaling grouped objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
@@ -51,6 +53,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// Fill formatting applied to the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
@@ -63,6 +66,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// Collection of effects applied to the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -75,6 +79,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// Directed acyclic graph representing the structure and relationships of effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
@@ -87,6 +92,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// 3D scene type specifying the environment for the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -99,6 +105,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// <summary>
   /// Extension list for additional or future group shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

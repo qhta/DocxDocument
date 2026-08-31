@@ -11,6 +11,7 @@ public partial class Extent: ModelElement<DXDW.Extent>
   /// <summary>
   ///   Width of the extent in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDW.Extent.Cx))]
   public EMU? Cx
   {
@@ -23,6 +24,7 @@ public partial class Extent: ModelElement<DXDW.Extent>
   /// <summary>
   ///   Height of the extent in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDW.Extent.Cy))]
   public EMU? Cy
   {

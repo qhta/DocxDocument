@@ -14,6 +14,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The blur radius of the reflection, specified in EMUs (English Metric Units), determining the softness of the reflected image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.BlurRadius))]
   public Int64? BlurRadius
   {
@@ -26,6 +27,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The starting opacity of the reflection, specified as a percentage, controlling the transparency at the beginning of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartingOpacity))]
   public Int32? StartingOpacity
   {
@@ -38,6 +40,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The start position of the reflection, indicating where the reflection effect begins relative to the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.StartPosition))]
   public Int32? StartPosition
   {
@@ -50,6 +53,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The ending opacity of the reflection, specified as a percentage, controlling the transparency at the end of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndingOpacity))]
   public Int32? EndingOpacity
   {
@@ -62,6 +66,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The end position of the reflection, indicating where the reflection effect ends relative to the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.EndPosition))]
   public Int32? EndPosition
   {
@@ -74,6 +79,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The distance from the text or object to the start of the reflection, specified in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.DistanceFromText))]
   public Int64? DistanceFromText
   {
@@ -86,6 +92,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The direction angle of the reflection, specified in degrees, determining the orientation of the reflection effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.DirectionAngle))]
   public Int32? DirectionAngle
   {
@@ -98,6 +105,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The fade direction of the reflection, specifying the direction in which the reflection fades out.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.FadeDirection))]
   public Int32? FadeDirection
   {
@@ -110,6 +118,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The horizontal scaling factor for the reflection, controlling the width of the reflected image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalScalingFactor))]
   public Int32? HorizontalScalingFactor
   {
@@ -122,6 +131,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The vertical scaling factor for the reflection, controlling the height of the reflected image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalScalingFactor))]
   public Int32? VerticalScalingFactor
   {
@@ -134,6 +144,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The horizontal skew angle for the reflection, specified in degrees, distorting the reflection horizontally.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.HorizontalSkewAngle))]
   public Int32? HorizontalSkewAngle
   {
@@ -146,6 +157,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The vertical skew angle for the reflection, specified in degrees, distorting the reflection vertically.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.VerticalSkewAngle))]
   public Int32? VerticalSkewAngle
   {
@@ -158,6 +170,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   /// <summary>
   /// The alignment of the reflection within the bounding rectangle, specifying how the reflection is positioned relative to the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Reflection.Alignment))]
   public RectangleAlignment? Alignment
   {

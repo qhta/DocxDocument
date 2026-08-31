@@ -11,6 +11,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Page Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.PaperSize))]
   public UInt32? PaperSize
   {
@@ -23,6 +24,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   First Page Number
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.FirstPageNumber))]
   public Int32? FirstPageNumber
   {
@@ -35,6 +37,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Orientation
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.Orientation))]
   public PageSetupOrientation? Orientation
   {
@@ -47,6 +50,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Black and White
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.BlackAndWhite))]
   public bool? BlackAndWhite
   {
@@ -59,6 +63,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Draft
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.Draft))]
   public bool? Draft
   {
@@ -71,6 +76,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Use First Page Number
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.UseFirstPageNumber))]
   public bool? UseFirstPageNumber
   {
@@ -83,6 +89,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Horizontal DPI
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.HorizontalDpi))]
   public Int32? HorizontalDpi
   {
@@ -95,6 +102,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Vertical DPI
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.VerticalDpi))]
   public Int32? VerticalDpi
   {
@@ -107,6 +115,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   /// <summary>
   ///   Copies
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageSetup.Copies))]
   public UInt32? Copies
   {

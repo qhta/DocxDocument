@@ -11,6 +11,7 @@ public partial class Complex: ModelElement<DXVO.Complex>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Complex.Extension))]
   public ExtensionHandlingBehavior? Extension
   {

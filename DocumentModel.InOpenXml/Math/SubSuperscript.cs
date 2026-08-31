@@ -11,6 +11,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// <summary>
   ///   Sub-Superscript Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SubSuperscriptProperties))]
   public SubSuperscriptProperties? SubSuperscriptProperties
   {
@@ -24,6 +25,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// <summary>
   ///   Specifies the argument of sub-superscript function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.Base))]
   public Base? Base
   {
@@ -36,6 +38,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// <summary>
   ///   Subscript (Sub-Superscript).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SubArgument))]
   public SubArgument? SubArgument
   {
@@ -48,6 +51,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   /// <summary>
   ///   Superscript (Sub-Superscript function).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SuperArgument))]
   public SuperArgument? SuperArgument
   {

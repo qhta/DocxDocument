@@ -12,6 +12,7 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
   /// <summary>
   /// Placement of the endnote, specifying where the endnote appears (e.g., end of section, end of document).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteProperties.EndnotePosition))]
   public EndnotePosition? EndnotePosition
   {
@@ -24,6 +25,7 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
   /// <summary>
   /// Numbering format for the endnote, specifying the style of numbering (e.g., Arabic, Roman, letters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -36,6 +38,7 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
   /// <summary>
   /// Starting value for footnote and endnote numbering, specifying the initial number used for the first note.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
@@ -48,6 +51,7 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
   /// <summary>
   /// Location where footnote and endnote numbering restarts (e.g., each section, each page, continuous).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {

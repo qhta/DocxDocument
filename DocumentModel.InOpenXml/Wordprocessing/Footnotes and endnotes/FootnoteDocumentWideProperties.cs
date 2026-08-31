@@ -12,6 +12,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// <summary>
   /// Placement of footnotes in the document, specifying where footnotes appear (e.g., bottom of page, end of document).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.FootnotePosition))]
   public FootnotePosition? FootnotePosition
   {
@@ -24,6 +25,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// <summary>
   /// Numbering format for footnotes, specifying the style of numbering (e.g., Arabic, Roman, letters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -36,6 +38,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// <summary>
   /// Starting value for footnote numbering, specifying the initial number used for the first footnote.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
@@ -48,6 +51,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// <summary>
   /// Location where footnote numbering restarts (e.g., each section, each page, continuous).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
@@ -60,6 +64,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   /// <summary>
   /// Special references for footnotes, such as separators and continuation notices.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.FootnoteSpecialReference))]
   public FootnoteSeparators FootnoteSeparators
   {

@@ -13,6 +13,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Id))]
   public String? Id
   {
@@ -25,6 +26,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.IdQ))]
   public String? IdQ
   {
@@ -37,6 +39,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.IdMso))]
   public String? IdMso
   {
@@ -49,6 +52,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Description))]
   public String? Description
   {
@@ -61,6 +65,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetDescription))]
   public String? GetDescription
   {
@@ -73,6 +78,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the size mode of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Size))]
   public Size? Size
   {
@@ -85,6 +91,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns the control size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetSize))]
   public String? GetSize
   {
@@ -97,6 +104,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Image))]
   public String? Image
   {
@@ -109,6 +117,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.ImageMso))]
   public String? ImageMso
   {
@@ -121,6 +130,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetImage))]
   public String? GetImage
   {
@@ -133,6 +143,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Screentip))]
   public String? Screentip
   {
@@ -145,6 +156,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetScreentip))]
   public String? GetScreentip
   {
@@ -157,6 +169,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Supertip))]
   public String? Supertip
   {
@@ -169,6 +182,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetSupertip))]
   public String? GetSupertip
   {
@@ -181,6 +195,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Enabled))]
   public Boolean? Enabled
   {
@@ -193,6 +208,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetEnabled))]
   public String? GetEnabled
   {
@@ -205,6 +221,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Label))]
   public String? Label
   {
@@ -217,6 +234,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetLabel))]
   public String? GetLabel
   {
@@ -229,6 +247,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -241,6 +260,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -253,6 +273,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -265,6 +286,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -277,6 +299,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Visible))]
   public Boolean? Visible
   {
@@ -289,6 +312,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetVisible))]
   public String? GetVisible
   {
@@ -301,6 +325,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Keytip))]
   public String? Keytip
   {
@@ -313,6 +338,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetKeytip))]
   public String? GetKeytip
   {
@@ -325,6 +351,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -337,6 +364,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -349,6 +377,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.ShowImage))]
   public Boolean? ShowImage
   {
@@ -361,6 +390,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.GetShowImage))]
   public String? GetShowImage
   {

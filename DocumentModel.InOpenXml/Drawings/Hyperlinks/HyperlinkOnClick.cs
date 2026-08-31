@@ -12,6 +12,7 @@ public partial class HyperlinkOnClick: ModelElement<DXD.HyperlinkOnClick>, IExte
   /// <summary>
   ///   Embedded sound to play when the hyperlink is activated by a click, providing audio feedback for interactive elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnClick.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
@@ -24,6 +25,7 @@ public partial class HyperlinkOnClick: ModelElement<DXD.HyperlinkOnClick>, IExte
   /// <summary>
   ///   List of extension elements for the click hyperlink, supporting extensibility and application-specific hyperlink data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnClick.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {

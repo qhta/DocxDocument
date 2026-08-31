@@ -40,6 +40,7 @@ public partial class
   ///   requirement-based selection mechanism is fundamental to Office's forward compatibility, allowing new features
   ///   to be introduced while ensuring documents remain functional in older application versions.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DX.AlternateContentChoice.Requires))]
   public string? Requires
   {

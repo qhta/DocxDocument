@@ -11,6 +11,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   /// <summary>
   ///   Name of the font scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontScheme.Name))]
   [XmlAttribute("name")]
   public string? Name
@@ -24,6 +25,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   /// <summary>
   ///   Major font definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontScheme.MajorFont))]
   public MajorFont? MajorFont
   {
@@ -36,6 +38,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   /// <summary>
   ///   Minor font definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontScheme.MinorFont))]
   public MinorFont? MinorFont
   {
@@ -48,6 +51,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   /// <summary>
   /// List of extension properties for the font scheme, used for extensibility scenarios.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontScheme.ExtensionList))]
   public ExtensionList? ExtensionList
   {

@@ -12,6 +12,7 @@ public partial class
   /// <summary>
   /// General non-visual properties for the connector shape, such as ID, name, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectorShapeDrawingProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -25,6 +26,7 @@ public partial class
   /// <summary>
   /// Non-visual properties specific to connection shapes, including locks and connection endpoints.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectorShapeDrawingProperties.NonVisualConnectionShapeProperties))]
   public NonVisualConnectionShapeProperties? NonVisualConnectionShapeProperties
   {

@@ -11,6 +11,7 @@ public partial class ValueColorMiddlePosition: ModelElement<DXO16DCD.ValueColorM
   /// <summary>
   /// Specifies the number color position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorMiddlePosition.NumberColorPosition))]
   public Double? NumberColorPosition
   {
@@ -23,6 +24,7 @@ public partial class ValueColorMiddlePosition: ModelElement<DXO16DCD.ValueColorM
   /// <summary>
   /// Specifies the percentage color position.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorMiddlePosition.PercentageColorPosition))]
   public Double? PercentageColorPosition
   {

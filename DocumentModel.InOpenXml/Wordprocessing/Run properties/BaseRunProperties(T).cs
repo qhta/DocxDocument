@@ -27,6 +27,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Fonts used to display the text contents of this run, supporting ASCII, High ANSI, Complex Script, and East Asian character ranges.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RunFonts))]
   [MultiCategory("Fonts and attributes")]
   [XmlIgnore]
@@ -41,6 +42,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Bold property for characters in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Bold))]
   [MultiCategory("Fonts and attributes")]
   public Boolean? Bold
@@ -53,6 +55,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Separate bold property for characters in the complex script.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BoldComplexScript))]
   [MultiCategory("Fonts and attributes")]
   public Boolean? BoldCS
@@ -65,6 +68,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Italic property for characters in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Italic))]
   [MultiCategory("Fonts and attributes")]
   public Boolean? Italic
@@ -77,6 +81,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Separate italic property for characters in the complex script.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ItalicComplexScript))]
   [MultiCategory("Fonts and attributes")]
   public Boolean? ItalicCS
@@ -89,6 +94,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// TextFormat size for the run, measured in half points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FontSize))]
   [MultiCategory("Fonts and attributes")]
   public HPS? FontSize { get => _FontSize ??= GetElement<HPS?, DXW.FontSize>(GetBackstageElement()); set => UpdateField(ref _FontSize, value, nameof(FontSize)); }
@@ -97,6 +103,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Separate font size for characters in complex script, measured in half points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FontSizeComplexScript))]
   [MultiCategory("Fonts and attributes")]
   public HPS? FontSizeCS { get => _FontSizeCS ??= GetElement<HPS?, DXW.FontSizeComplexScript>(GetBackstageElement()); set => UpdateField(ref _FontSizeCS, value, nameof(FontSizeCS)); }
@@ -105,6 +112,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Formats lowercase characters as capital letters for display only.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Caps))]
   [MultiCategory("Fonts and attributes")]
   public bool? AllCaps { get => _AllCaps ??= GetElement<bool?, DXW.Caps>(GetBackstageElement()); set => UpdateField(ref _AllCaps, value, nameof(AllCaps)); }
@@ -113,6 +121,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Formats small letter characters as capital letters in a smaller font size for display only.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SmallCaps))]
   [MultiCategory("Fonts and attributes")]
   public bool? SmallCaps { get => _SmallCaps ??= GetElement<bool?, DXW.SmallCaps>(GetBackstageElement()); set => UpdateField(ref _SmallCaps, value, nameof(SmallCaps)); }
@@ -121,6 +130,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Underline style for the run contents.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Underline))]
   [MultiCategory("Fonts and attributes")]
   public Underline? Underline { get => _Underline ??= GetElement<Underline?, DXW.Underline>(GetBackstageElement()); set => UpdateField(ref _Underline, value, nameof(Underline)); }
@@ -129,6 +139,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays a single horizontal line through the center of the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Strike))]
   [MultiCategory("Fonts and attributes")]
   public bool? Strike { get => _Strike ??= GetElement<bool?, DXW.Strike>(GetBackstageElement()); set => UpdateField(ref _Strike, value, nameof(Strike)); }
@@ -137,6 +148,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays two horizontal lines through each character in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoubleStrike))]
   [MultiCategory("Fonts and attributes")]
   public bool? DoubleStrike { get => _DoubleStrike ??= GetElement<bool?, DXW.DoubleStrike>(GetBackstageElement()); set => UpdateField(ref _DoubleStrike, value, nameof(DoubleStrike)); }
@@ -145,6 +157,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Color used to display the run contents, can be explicit or automatic.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Color))]
   [MultiCategory("Fonts and attributes")]
   public DMW.WordColor? Color { get => _Color ??= GetElement<DMW.WordColor?, DXW.Color>(GetBackstageElement()); set => UpdateField(ref _Color, value, nameof(Color)); }
@@ -153,6 +166,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Character pitch added or removed after each character in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Spacing))]
   [MultiCategory("Scaling and spacing")]
   public Twips? Spacing { get => _Spacing ??= GetElement<Twips?, DXW.Spacing>(GetBackstageElement()); set => UpdateField(ref _Spacing, value, nameof(Spacing)); }
@@ -161,6 +175,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Amount by which each character is expanded or compressed when rendered.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.CharacterScale))]
   [MultiCategory("Scaling and spacing")]
   public BytePercent? CharacterScale { get => _CharacterScale ??= GetElement<BytePercent?, DXW.CharacterScale>(GetBackstageElement()); set => UpdateField(ref _CharacterScale, value, nameof(CharacterScale)); }
@@ -169,6 +184,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Minimum font size for automatic kerning in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Kern))]
   [MultiCategory("Positioning and alignment")]
   public HPS? Kern { get => _Kern ??= GetElement<HPS?, DXW.Kern>(GetBackstageElement()); set => UpdateField(ref _Kern, value, nameof(Kern)); }
@@ -177,6 +193,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Determines if the run uses the document grid characters per line settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SnapToGrid))]
   [MultiCategory("Positioning and alignment")]
   public bool? SnapToGrid { get => _SnapToGrid ??= GetElement<bool?, DXW.SnapToGrid>(GetBackstageElement()); set => UpdateField(ref _SnapToGrid, value, nameof(SnapToGrid)); }
@@ -185,6 +202,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Alignment for the run contents, supporting subscript and superscript.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.VerticalTextAlignment))]
   [MultiCategory("Positioning and alignment")]
   public VerticalPosition? VerticalTextAlignment { get => _VerticalTextAlignment ??= GetElement<VerticalPosition?, DXW.VerticalTextAlignment>(GetBackstageElement()); set => UpdateField(ref _VerticalTextAlignment, value, nameof(VerticalTextAlignment)); }
@@ -233,6 +251,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Amount by which text is raised or lowered relative to the baseline, in half-points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Position))]
   [MultiCategory("Positioning and alignment")]
   public Twips? Position { get => _Position ??= GetElement<Twips?, DXW.Position>(GetBackstageElement()); set => UpdateField(ref _Position, value, nameof(Position)); }
@@ -241,6 +260,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays the run contents as an outline by drawing a border around each character glyph.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Outline))]
   [MultiCategory("Effects and Border")]
   public bool? Outline { get => _Outline ??= GetElement<bool?, DXW.Outline>(GetBackstageElement()); set => UpdateField(ref _Outline, value, nameof(Outline)); }
@@ -249,6 +269,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays the run contents as embossed, making text appear raised off the page.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Emboss))]
   [MultiCategory("Effects and Border")]
   public bool? Emboss { get => _Emboss ??= GetElement<bool?, DXW.Emboss>(GetBackstageElement()); set => UpdateField(ref _Emboss, value, nameof(Emboss)); }
@@ -257,6 +278,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays the run contents as imprinted (engraved), making text appear pressed into the page.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Imprint))]
   [MultiCategory("Effects and Border")]
   public bool? Imprint { get => _Imprint ??= GetElement<bool?, DXW.Imprint>(GetBackstageElement()); set => UpdateField(ref _Imprint, value, nameof(Imprint)); }
@@ -265,6 +287,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Displays the run contents with a shadow effect.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Shadow))]
   [MultiCategory("Effects and Border")]
   public bool? HasShadow { get => _HasShadow ??= GetElement<bool?, DXW.Shadow>(GetBackstageElement()); set => UpdateField(ref _HasShadow, value, nameof(HasShadow)); }
@@ -273,6 +296,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Languages used for spell checking and grammar, supporting regular, complex, and East Asian scripts.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Languages))]
   [MultiCategory("Languages and proofing")]
   public Languages? Language { get => _Language ??= GetElement<Languages?, DXW.Languages>(GetBackstageElement()); set => UpdateField(ref _Language, value, nameof(Language)); }
@@ -281,6 +305,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Prevents spelling and grammar errors from being reported for this run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoProof))]
   [MultiCategory("Languages and proofing")]
   public bool? NoProof { get => _NoProof ??= GetElement<bool?, DXW.NoProof>(GetBackstageElement()); set => UpdateField(ref _NoProof, value, nameof(NoProof)); }
@@ -289,6 +314,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Shading applied to the run, including background color, pattern, and pattern color.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Shading))]
   [MultiCategory("Effects and Border")]
   public Shading? Shading { get => _Shading ??= GetElement<Shading?, DXW.Shading>(GetBackstageElement()); set => UpdateField(ref _Shading, value, nameof(Shading)); }
@@ -297,6 +323,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Border information for the run, including grouping and rendering details.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Border))]
   [MultiCategory("Effects and Border")]
   public Border? Border { get => _Border ??= GetElement<Border?, DXW.Border>(GetBackstageElement()); set => UpdateField(ref _Border, value, nameof(Border)); }
@@ -305,6 +332,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Animated text effect for the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TextEffect))]
   [MultiCategory("Effects and Border")]
   public TextEffect? TextEffect { get => _TextEffect ??= GetElement<TextEffect?, DXW.TextEffect>(GetBackstageElement()); set => UpdateField(ref _TextEffect, value, nameof(TextEffect)); }
@@ -313,6 +341,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Resizes run contents to fit a specified width by adjusting character size.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FitText))]
   [MultiCategory("Scaling and spacing")]
   public FitText? FitText { get => _FitText ??= GetElement<FitText?, DXW.FitText>(GetBackstageElement()); set => UpdateField(ref _FitText, value, nameof(FitText)); }
@@ -321,6 +350,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Emphasis mark applied to each non-space character in the run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Emphasis))]
   public EmphasisMark? Emphasis { get => _Emphasis ??= GetElement<EmphasisMark?, DXW.Emphasis>(GetBackstageElement()); set => UpdateField(ref _Emphasis, value, nameof(Emphasis)); }
   private EmphasisMark? _Emphasis;
@@ -328,6 +358,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// East Asian typography settings, including two lines in one and horizontal in vertical text options.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EastAsianLayout))]
   public EastAsianLayout? EastAsianLayout { get => _EastAsianLayout ??= GetElement<EastAsianLayout?, DXW.EastAsianLayout>(GetBackstageElement()); set => UpdateField(ref _EastAsianLayout, value, nameof(EastAsianLayout)); }
   private EastAsianLayout? _EastAsianLayout;
@@ -335,6 +366,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Hides the run contents from display at display time in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Vanish))]
   public bool? Hidden { get => _hidden ??= GetElement<bool?, DXW.Vanish>(GetBackstageElement()); set => UpdateField(ref _hidden, value, nameof(Hidden)); }
   private bool? _hidden;
@@ -342,6 +374,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Ensures the run always behaves as hidden, even when hidden text is displayed (for paragraph marks).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SpecVanish))]
   public bool? HiddenAlways { get => _hiddenAlways ??= GetElement<bool?, DXW.SpecVanish>(GetBackstageElement()); set => UpdateField(ref _hiddenAlways, value, nameof(HiddenAlways)); }
   private bool? _hiddenAlways;
@@ -349,6 +382,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Hides the run contents from display in web page view.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.WebHidden))]
   public bool? HiddenInWeb { get => _hiddenInWeb ??= GetElement<bool?, DXW.WebHidden>(GetBackstageElement()); set => UpdateField(ref _hiddenInWeb, value, nameof(HiddenInWeb)); }
   private bool? _hiddenInWeb;

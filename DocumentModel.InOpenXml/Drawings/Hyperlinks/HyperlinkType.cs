@@ -12,6 +12,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Relationship identifier used to resolve the target URI for the hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Id))]
   public string? Id
   {
@@ -24,6 +25,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Stores the URL if it is invalid and a relationship cannot be created; <c>r:id</c> will point to a NULL relationship.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.InvalidUrl))]
   public string? InvalidUrl
   {
@@ -36,6 +38,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Action to take when the hyperlink is activated; may require <c>r:id</c> to specify an action target (e.g., run a macro or script).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Action))]
   public string? Action
   {
@@ -48,6 +51,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Target frame or window for navigating to the hyperlink URI (e.g., <c>_blank</c>, <c>_self</c>).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.TargetFrame))]
   public string? TargetFrame
   {
@@ -60,6 +64,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Tooltip text to display when hovering over the hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Tooltip))]
   public string? Tooltip
   {
@@ -72,6 +77,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Indicates whether to add this hyperlink's URI to the navigation history.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.History))]
   public bool? History
   {
@@ -84,6 +90,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Indicates whether to highlight the hyperlink when the associated shape is clicked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HighlightClick))]
   public bool? HighlightClick
   {
@@ -96,6 +103,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Indicates whether to stop any previous sound when the hyperlink is clicked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.EndSound))]
   public bool? EndSound
   {
@@ -108,6 +116,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   Embedded sound to play when the hyperlink is activated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
@@ -120,6 +129,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   /// <summary>
   ///   List of extension elements for the hyperlink, supporting extensibility and application-specific hyperlink data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {

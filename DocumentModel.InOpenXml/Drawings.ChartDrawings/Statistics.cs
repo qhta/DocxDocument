@@ -13,6 +13,7 @@ public partial class Statistics: ModelElement<DXO16DCD.Statistics>
   /// <summary>
   /// Specifies the quartile method.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Statistics.QuartileMethod))]
   public QuartileMethod? QuartileMethod
   {

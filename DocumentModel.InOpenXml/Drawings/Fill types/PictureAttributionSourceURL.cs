@@ -11,6 +11,7 @@ public partial class PictureAttributionSourceURL: ModelElement<DXO19D.PictureAtt
   /// <summary>
   ///   Identifier for the picture attribution source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19D.PictureAttributionSourceURL.Id))]
   public string? Id
   {

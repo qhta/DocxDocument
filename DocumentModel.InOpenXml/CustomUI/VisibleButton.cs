@@ -13,6 +13,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.OnAction))]
   public String? OnAction
   {
@@ -24,6 +25,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Enabled))]
   public Boolean? Enabled
   {
@@ -35,6 +37,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetEnabled))]
   public String? GetEnabled
   {
@@ -46,6 +49,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Description))]
   public String? Description
   {
@@ -57,6 +61,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetDescription))]
   public String? GetDescription
   {
@@ -68,6 +73,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Image))]
   public String? Image
   {
@@ -79,6 +85,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.ImageMso))]
   public String? ImageMso
   {
@@ -90,6 +97,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetImage))]
   public String? GetImage
   {
@@ -101,6 +109,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Id))]
   public String? Id
   {
@@ -112,6 +121,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.QualifiedId))]
   public String? QualifiedId
   {
@@ -123,6 +133,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Tag))]
   public String? Tag
   {
@@ -134,6 +145,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.IdMso))]
   public String? IdMso
   {
@@ -145,6 +157,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Screentip))]
   public String? Screentip
   {
@@ -156,6 +169,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetScreentip))]
   public String? GetScreentip
   {
@@ -167,6 +181,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Supertip))]
   public String? Supertip
   {
@@ -178,6 +193,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetSupertip))]
   public String? GetSupertip
   {
@@ -189,6 +205,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Label))]
   public String? Label
   {
@@ -200,6 +217,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetLabel))]
   public String? GetLabel
   {
@@ -211,6 +229,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -222,6 +241,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -233,6 +253,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -244,6 +265,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -255,6 +277,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Keytip))]
   public String? Keytip
   {
@@ -266,6 +289,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetKeytip))]
   public String? GetKeytip
   {
@@ -277,6 +301,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -288,6 +313,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -299,6 +325,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.ShowImage))]
   public Boolean? ShowImage
   {
@@ -310,6 +337,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.GetShowImage))]
   public String? GetShowImage
   {

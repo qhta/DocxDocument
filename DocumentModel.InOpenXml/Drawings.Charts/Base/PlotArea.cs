@@ -40,6 +40,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   Layout configuration for the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
@@ -52,6 +53,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   Collection of charts contained in the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BarChart))]
   public Charts? Charts
   {
@@ -64,6 +66,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   List of axes used in the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DateAxis))]
   public AxisList? Axes
   {
@@ -76,6 +79,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   Data table associated with the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataTable))]
   public DataTable? DataTable
   {
@@ -88,6 +92,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   Shape properties for the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -100,6 +105,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   /// <summary>
   ///   Extension list for additional plot area properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

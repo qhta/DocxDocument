@@ -29,6 +29,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Id))]
   public String? Id
   {
@@ -40,6 +41,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.QualifiedId))]
   public String? QualifiedId
   {
@@ -51,6 +53,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Tag))]
   public String? Tag
   {
@@ -62,6 +65,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies the alignment setting for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Align))]
   public Expand? Align
   {
@@ -73,6 +77,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies the expansion position in the layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Expand))]
   public Expand? Expand
   {
@@ -84,6 +89,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   /// <summary>
   /// Specifies how child controls are arranged.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.LayoutChildren))]
   public LayoutChildren? LayoutChildren
   {

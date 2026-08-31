@@ -14,6 +14,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for the oval element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Id))]
   public string? Id
   {
@@ -26,6 +27,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   CSS-style formatting properties for the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Style))]
   public string? Style
   {
@@ -38,6 +40,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Target URL for hyperlink associated with the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Href))]
   public string? Href
   {
@@ -50,6 +53,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Target))]
   public string? Target
   {
@@ -62,6 +66,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   CSS class name for styling the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Class))]
   public string? Class
   {
@@ -74,6 +79,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Descriptive title for the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Title))]
   public string? Title
   {
@@ -86,6 +92,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Alternate))]
   public string? Alternate
   {
@@ -98,6 +105,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.CoordinateSize))]
   public string? CoordinateSize
   {
@@ -110,6 +118,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Origin point of the coordinate system for the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
@@ -122,6 +131,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.WrapCoordinates))]
   public string? WrapCoordinates
   {
@@ -134,6 +144,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Print))]
   public bool? Print
   {
@@ -146,6 +157,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional text associated with the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.OptionalString))]
   public string? OptionalString
   {
@@ -158,6 +170,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape uses one-dimensional handles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Oned))]
   public bool? Oned
   {
@@ -170,6 +183,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.RegroupId))]
   public Int64? RegroupId
   {
@@ -182,6 +196,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
@@ -194,6 +209,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape behaves as a clickable button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Button))]
   public bool? Button
   {
@@ -206,6 +222,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.UserHidden))]
   public bool? UserHidden
   {
@@ -218,6 +235,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape is used as a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Bullet))]
   public bool? Bullet
   {
@@ -230,6 +248,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape represents a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Horizontal))]
   public bool? Horizontal
   {
@@ -242,6 +261,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.HorizontalStandard))]
   public bool? HorizontalStandard
   {
@@ -254,6 +274,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
@@ -266,6 +287,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
@@ -278,6 +300,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
@@ -290,6 +313,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape can be placed inside a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.AllowInCell))]
   public bool? AllowInCell
   {
@@ -302,6 +326,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape can overlap other shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -314,6 +339,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape was created by the user or exists in a master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.UserDrawn))]
   public bool? UserDrawn
   {
@@ -326,6 +352,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the top border of the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
@@ -338,6 +365,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the left border of the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
@@ -350,6 +378,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the bottom border of the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
@@ -362,6 +391,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the right border of the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
@@ -374,6 +404,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.DiagramLayout))]
   public Int64? DiagramLayout
   {
@@ -386,6 +417,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
@@ -398,6 +430,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
@@ -410,6 +443,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies how text margins are calculated within the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -422,6 +456,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval interior is filled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Filled))]
   public bool? Filled
   {
@@ -434,6 +469,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Primary color used to fill the oval interior.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.FillColor))]
   public string? FillColor
   {
@@ -446,6 +482,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval outline is drawn.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Stroked))]
   public bool? Stroked
   {
@@ -458,6 +495,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Color used for the oval outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.StrokeColor))]
   public string? StrokeColor
   {
@@ -470,6 +508,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Width of the oval outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.StrokeWeight))]
   public string? StrokeWeight
   {
@@ -482,6 +521,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the border stroke is drawn inside the oval path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.InsetPen))]
   public bool? InsetPen
   {
@@ -494,6 +534,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional numeric value associated with the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.OptionalNumber))]
   public Int32? OptionalNumber
   {
@@ -506,6 +547,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Type of connector line used when the oval acts as a connector.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.ConnectorType))]
   public ConnectorType? ConnectorType
   {
@@ -518,6 +560,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in black and white.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -530,6 +573,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in pure black and white (no grayscale).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -542,6 +586,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in normal black and white with grayscale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -554,6 +599,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the outline stroke is forced to be dashed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.ForceDash))]
   public bool? ForceDash
   {
@@ -566,6 +612,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the embedded object is displayed as an icon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.OleIcon))]
   public bool? OleIcon
   {
@@ -578,6 +625,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval contains an embedded OLE object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Ole))]
   public bool? Ole
   {
@@ -590,6 +638,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval prefers relative resizing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.PreferRelative))]
   public bool? PreferRelative
   {
@@ -602,6 +651,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the oval is clipped to the text wrapping polygon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.ClipToWrap))]
   public bool? ClipToWrap
   {
@@ -614,6 +664,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether rendering of the oval is clipped to its boundaries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Clip))]
   public bool? Clip
   {
@@ -626,6 +677,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   /// <summary>
   ///   Base64-encoded binary package data embedded within the oval.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Oval.Gfxdata))]
   public Base64Binary? GfxData
   {

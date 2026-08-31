@@ -12,6 +12,7 @@ public class MacroWllType: ModelElement<DXOW.MacroWllType>
   /// <summary>
   /// The name of the macro associated with this WLL type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.MacroWllType.MacroName))]
   public string? MacroName
   {

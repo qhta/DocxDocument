@@ -11,6 +11,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Unique Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.On))]
   public bool? On
   {
@@ -35,6 +37,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Type))]
   public ShadowType? Type
   {
@@ -47,6 +50,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Transparency
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Obscured))]
   public bool? Obscured
   {
@@ -59,6 +63,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Primary Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Color))]
   public VmlColor? Color
   {
@@ -71,6 +76,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Opacity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Opacity))]
   public string? Opacity
   {
@@ -83,6 +89,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Primary Offset
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Offset))]
   public string? Offset
   {
@@ -95,6 +102,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Secondary Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Color2))]
   public VmlColor? Color2
   {
@@ -107,6 +115,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Secondary Offset
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Offset2))]
   public string? Offset2
   {
@@ -119,6 +128,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Origin
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Origin))]
   public string? Origin
   {
@@ -131,6 +141,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   /// <summary>
   ///   Shadow Perspective Matrix
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shadow.Matrix))]
   public string? Matrix
   {

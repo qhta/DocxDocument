@@ -11,6 +11,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   /// <summary>
   /// Anchor point of the backdrop plane.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Backdrop.Anchor))]
   public Anchor? Anchor
   {
@@ -22,6 +23,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   /// <summary>
   /// Normal vector of the backdrop plane.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Backdrop.Normal))]
   public Vector3DType? Normal
   {
@@ -33,6 +35,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   /// <summary>
   /// Up vector of the backdrop plane.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Backdrop.UpVector))]
   public Vector3DType? UpVector
   {
@@ -44,6 +47,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   /// <summary>
   /// L
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Backdrop.ExtensionList))]
   public ExtensionList? ExtensionList
   {

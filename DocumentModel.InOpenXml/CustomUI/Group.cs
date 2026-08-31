@@ -34,6 +34,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Id))]
   public String? Id
   {
@@ -45,6 +46,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.QualifiedId))]
   public String? QualifiedId
   {
@@ -56,6 +58,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Tag))]
   public String? Tag
   {
@@ -67,6 +70,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.IdMso))]
   public String? IdMso
   {
@@ -78,6 +82,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Label))]
   public String? Label
   {
@@ -89,6 +94,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetLabel))]
   public String? GetLabel
   {
@@ -100,6 +106,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Image))]
   public String? Image
   {
@@ -111,6 +118,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.ImageMso))]
   public String? ImageMso
   {
@@ -122,6 +130,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetImage))]
   public String? GetImage
   {
@@ -133,6 +142,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -144,6 +154,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -155,6 +166,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -166,6 +178,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -177,6 +190,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Screentip))]
   public String? Screentip
   {
@@ -188,6 +202,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetScreentip))]
   public String? GetScreentip
   {
@@ -199,6 +214,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Supertip))]
   public String? Supertip
   {
@@ -210,6 +226,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetSupertip))]
   public String? GetSupertip
   {
@@ -221,6 +238,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Visible))]
   public Boolean? Visible
   {
@@ -232,6 +250,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetVisible))]
   public String? GetVisible
   {
@@ -243,6 +262,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.Keytip))]
   public String? Keytip
   {
@@ -254,6 +274,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetKeytip))]
   public String? GetKeytip
   {
@@ -265,6 +286,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies whether the control layout scales automatically.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.AutoScale))]
   public Boolean? AutoScale
   {
@@ -276,6 +298,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   /// <summary>
   /// Specifies whether content is centered vertically.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Group.CenterVertically))]
   public Boolean? CenterVertically
   {

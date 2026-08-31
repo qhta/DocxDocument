@@ -11,6 +11,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeIdMap.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   /// <summary>
   ///   Shape IDs
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeIdMap.Data))]
   public string? Data
   {

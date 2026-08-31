@@ -11,6 +11,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Style of the scatter chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
   public ScatterStyle? ScatterStyle
   {
@@ -23,6 +24,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChart.VaryColors))]
   public bool? VaryColors
   {
@@ -35,6 +37,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Series displayed in the scatter chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ScatterChartSeries))]
   public ScatterChartSeriesList? ScatterChartSeries
   {
@@ -47,6 +50,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -59,6 +63,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -71,6 +76,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ScatterChartExtensionList))]
   public ScatterChartExtensionList? ScatterChartExtensionList
   {

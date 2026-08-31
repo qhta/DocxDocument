@@ -11,6 +11,7 @@ public partial class AlphaModulationFixed : ModelElement<DXD.AlphaModulationFixe
   /// <summary>
   /// Fixed amount by which the alpha channel is modulated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaModulationFixed.Amount))]
   public Int32? Amount
   {

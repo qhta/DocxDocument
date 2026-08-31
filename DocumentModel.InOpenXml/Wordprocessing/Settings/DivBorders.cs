@@ -12,6 +12,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   /// <summary>
   /// Top border for the HTML div, specifying the style and appearance of the top edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DivBorder.TopBorder))]
   public Border? TopBorder
   {
@@ -24,6 +25,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   /// <summary>
   /// Left border for the HTML div, specifying the style and appearance of the left edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DivBorder.LeftBorder))]
   public Border? LeftBorder
   {
@@ -36,6 +38,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   /// <summary>
   /// Bottom border for the HTML div, specifying the style and appearance of the bottom edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DivBorder.BottomBorder))]
   public Border? BottomBorder
   {
@@ -48,6 +51,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   /// <summary>
   /// Right border for the HTML div, specifying the style and appearance of the right edge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DivBorder.RightBorder))]
   public Border? RightBorder
   {

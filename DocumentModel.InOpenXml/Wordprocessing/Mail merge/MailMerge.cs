@@ -27,6 +27,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Source document type for the mail merge (e.g., form letter, email, envelope).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.MainDocumentType))]
   public MailMergeDocument? MainDocumentType
   {
@@ -39,6 +40,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Indicates whether the query contains a link to an external query file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.LinkToQuery))]
   public bool? LinkToQuery
   {
@@ -51,6 +53,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Data source type for the mail merge (e.g., database, spreadsheet, text file).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.DataType))]
   public MailMergeData? DataType
   {
@@ -63,6 +66,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Connection string used to connect to the data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.ConnectString))]
   public string? ConnectString
   {
@@ -75,6 +79,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Query used to select records from the data source for merging.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.Query))]
   public string? Query
   {
@@ -87,6 +92,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// File path reference to the data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceReference))]
   public DataSourceReference? DataSourceReference
   {
@@ -99,6 +105,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// File path reference to the header definition file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.HeaderSource))]
   public HeaderSource? HeaderSource
   {
@@ -111,6 +118,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Indicates whether blank lines should be removed from merged documents.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.DoNotSuppressBlankLines))]
   public bool? DoNotSuppressBlankLines
   {
@@ -123,6 +131,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Destination for the merged document (e.g., new document, printer, email).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.Destination))]
   public MailMergeDestination? Destination
   {
@@ -135,6 +144,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Name of the column containing email addresses for email merges.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.AddressFieldName))]
   public string? AddressFieldName
   {
@@ -147,6 +157,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Subject line for merged email or fax messages.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.MailSubject))]
   public string? MailSubject
   {
@@ -159,6 +170,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Indicates whether the merged document should be sent as an email attachment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.MailAsAttachment))]
   public bool? MailAsAttachment
   {
@@ -171,6 +183,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Indicates whether merged data should be displayed within the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.ViewMergedData))]
   public bool? ViewMergedData
   {
@@ -183,6 +196,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Record currently displayed in the merged document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.ActiveRecord))]
   public Int32? ActiveRecord
   {
@@ -195,6 +209,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Mail merge error reporting setting, specifying the error handling mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.CheckErrors))]
   public Int32? CheckErrors
   {
@@ -207,6 +222,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   /// <summary>
   /// Office Data Source Object (ODSO) settings for advanced mail merge configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceObject))]
   public DataSourceObject? DataSourceObject
   {

@@ -12,6 +12,7 @@ public partial class BackgroundBlurProperties: ModelElement<DXO21DL.BackgroundBl
   /// <summary>
   /// List of OfficeArt extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21DL.BackgroundBlurProperties.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

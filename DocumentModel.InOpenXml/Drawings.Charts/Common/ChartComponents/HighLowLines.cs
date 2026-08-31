@@ -11,6 +11,7 @@ public partial class HighLowLines: ModelElement<DXDC.HighLowLines>
   /// <summary>
   /// Chart shape properties for the high low lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HighLowLines.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

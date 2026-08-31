@@ -12,6 +12,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Unique identifier (GUID) for the text field associated with this entry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.TextFieldGuid))]
   public string? TextFieldGuid
   {
@@ -24,6 +25,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Formula used to calculate or retrieve the value for this data label field.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.Formula))]
   public string? Formula
   {
@@ -36,6 +38,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   /// <summary>
   ///   Cache containing the values and metadata for this data label field entry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.DataLabelFieldTableCache))]
   public DataLabelFieldTableCache? DataLabelFieldTableCache
   {

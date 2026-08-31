@@ -14,6 +14,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional text associated with the arc segment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.OptionalString))]
   public string? OptionalString
   {
@@ -26,6 +27,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc uses one-dimensional handles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Oned))]
   public bool? Oned
   {
@@ -38,6 +40,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.RegroupId))]
   public Int64? RegroupId
   {
@@ -50,6 +53,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
@@ -62,6 +66,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc behaves as a clickable button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Button))]
   public bool? Button
   {
@@ -74,6 +79,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.UserHidden))]
   public bool? UserHidden
   {
@@ -86,6 +92,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc is used as a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Bullet))]
   public bool? Bullet
   {
@@ -98,6 +105,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc represents a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Horizontal))]
   public bool? Horizontal
   {
@@ -110,6 +118,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalStandard))]
   public bool? HorizontalStandard
   {
@@ -122,6 +131,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
@@ -134,6 +144,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
@@ -146,6 +157,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
@@ -158,6 +170,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc can be placed inside a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.AllowInCell))]
   public bool? AllowInCell
   {
@@ -170,6 +183,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc can overlap other shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -182,6 +196,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc was created by the user or exists in a master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.UserDrawn))]
   public bool? UserDrawn
   {
@@ -194,6 +209,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the top border of the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
@@ -206,6 +222,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the left border of the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
@@ -218,6 +235,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the bottom border of the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
@@ -230,6 +248,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Color value for the right border of the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
@@ -242,6 +261,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.DiagramLayout))]
   public Int64? DiagramLayout
   {
@@ -254,6 +274,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
@@ -266,6 +287,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
@@ -278,6 +300,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies how text margins are calculated within the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -290,6 +313,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc interior is filled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Filled))]
   public bool? Filled
   {
@@ -302,6 +326,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Primary color used to fill the arc interior.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.FillColor))]
   public VmlColor? FillColor
   {
@@ -314,6 +339,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc outline is drawn.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Stroked))]
   public bool? Stroked
   {
@@ -326,6 +352,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Color used for the arc outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.StrokeColor))]
   public VmlColor? StrokeColor
   {
@@ -338,6 +365,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Width of the arc outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.StrokeWeight))]
   public string? StrokeWeight
   {
@@ -350,6 +378,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the border stroke is drawn inside the arc path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.InsetPen))]
   public bool? InsetPen
   {
@@ -362,6 +391,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Additional optional numeric value associated with the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.OptionalNumber))]
   public Int32? OptionalNumber
   {
@@ -374,6 +404,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Type of connector line used when the arc acts as a connector.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.ConnectorType))]
   public ConnectorType? ConnectorType
   {
@@ -386,6 +417,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in black and white.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -398,6 +430,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in pure black and white (no grayscale).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -410,6 +443,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Rendering mode when displaying in normal black and white with grayscale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -422,6 +456,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the outline stroke is forced to be dashed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.ForceDash))]
   public bool? ForceDash
   {
@@ -434,6 +469,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the embedded object is displayed as an icon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.OleIcon))]
   public bool? OleIcon
   {
@@ -446,6 +482,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc contains an embedded OLE object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Ole))]
   public bool? Ole
   {
@@ -458,6 +495,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc prefers relative resizing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.PreferRelative))]
   public bool? PreferRelative
   {
@@ -470,6 +508,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc is clipped to the text wrapping polygon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.ClipToWrap))]
   public bool? ClipToWrap
   {
@@ -482,6 +521,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether rendering of the arc is clipped to its boundaries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Clip))]
   public bool? Clip
   {
@@ -494,6 +534,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Base64-encoded binary package data embedded within the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Gfxdata))]
   public Base64Binary? GfxData
   {
@@ -506,6 +547,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Unique identifier for the arc element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Id))]
   public string? Id
   {
@@ -518,6 +560,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   CSS-style formatting properties for the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Style))]
   public string? Style
   {
@@ -530,6 +573,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Target URL for hyperlink associated with the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Href))]
   public string? Href
   {
@@ -542,6 +586,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Target))]
   public string? Target
   {
@@ -554,6 +599,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Descriptive title for the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Title))]
   public string? Title
   {
@@ -566,6 +612,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Alternate))]
   public string? Alternate
   {
@@ -578,6 +625,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateSize))]
   public string? CoordinateSize
   {
@@ -590,6 +638,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Origin point of the coordinate system for the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
@@ -602,6 +651,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Wrapcoords))]
   public string? WrapCoords
   {
@@ -614,6 +664,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Print))]
   public bool? Print
   {
@@ -626,6 +677,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Starting angle of the arc segment, in degrees.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.StartAngle))]
   public Decimal? StartAngle
   {
@@ -638,6 +690,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Ending angle of the arc segment, in degrees.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.EndAngle))]
   public Decimal? EndAngle
   {

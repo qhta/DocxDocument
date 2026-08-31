@@ -11,6 +11,7 @@ public partial class AlphaBiLevel : ModelElement<DXD.AlphaBiLevel>
   /// <summary>
   /// Threshold value used to determine the bi-level separation of the alpha channel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaBiLevel.Threshold))]
   public Int32? Threshold
   {

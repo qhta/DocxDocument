@@ -11,6 +11,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   /// <summary>
   ///   Point List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.PointList))]
   public PointList? PointList
   {
@@ -23,6 +24,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   /// <summary>
   ///   Connection List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.ConnectionList))]
   public ConnectionList? ConnectionList
   {
@@ -35,6 +37,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   /// <summary>
   ///   Background Formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Background))]
   public Background? Background
   {
@@ -47,6 +50,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   /// <summary>
   ///   Whole E2O Formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Whole))]
   public Whole? Whole
   {
@@ -59,6 +63,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   /// <summary>
   ///   DataModelExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.DataModelExtensionList))]
   public DataModelExtensionList? DataModelExtensionList
   {

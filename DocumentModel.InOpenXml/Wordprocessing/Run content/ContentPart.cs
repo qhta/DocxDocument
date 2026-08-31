@@ -12,6 +12,7 @@ public partial class ContentPart: ModelElement<DXW.ContentPart>, IRunContent, DM
   /// <summary>
   /// Relationship ID to the specified custom XML part, identifying the target part containing the referenced content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ContentPart.Id))]
   public string? Id
   {

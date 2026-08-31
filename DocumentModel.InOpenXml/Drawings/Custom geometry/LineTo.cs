@@ -11,6 +11,7 @@ public partial class LineTo: ModelElement<DXD.LineTo>
   /// <summary>
   ///   End point of the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineTo.Point))]
   public AdjustPoint2DType? Point
   {

@@ -11,6 +11,7 @@ public partial class Run: ModelElement<DXD.Run>
   /// <summary>
   ///   Character properties applied to the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Run.RunProperties))]
   public RunProperties? RunProperties
   {
@@ -23,6 +24,7 @@ public partial class Run: ModelElement<DXD.Run>
   /// <summary>
   ///   Text string content of the run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Run.Text))]
   public string? Text
   {

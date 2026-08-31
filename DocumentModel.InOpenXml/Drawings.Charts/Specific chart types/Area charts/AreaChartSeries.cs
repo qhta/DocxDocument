@@ -28,6 +28,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.Index))]
   public uint? Index
   {
@@ -40,6 +41,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.Order))]
   public uint? Order
   {
@@ -52,6 +54,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Series text or name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -64,6 +67,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Data points for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public Collection<DataPoint>? DataPoints
   {
@@ -76,6 +80,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Data labels for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -88,6 +93,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Chart shape properties for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -100,6 +106,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AreaSerExtensionList))]
   public AreaSerExtensionList? AreaSerExtensionList
   {

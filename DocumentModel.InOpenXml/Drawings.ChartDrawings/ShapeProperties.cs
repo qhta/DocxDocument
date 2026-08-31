@@ -11,6 +11,7 @@ public partial class ShapeProperties: ModelElement<DXO16DCD.ShapeProperties>
   /// <summary>
   /// Specifies the black white mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -23,6 +24,7 @@ public partial class ShapeProperties: ModelElement<DXO16DCD.ShapeProperties>
   /// <summary>
   /// Specifies the transform2d.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ShapeProperties.Transform2D))]
   public Drawings.Transform2D? Transform2D
   {

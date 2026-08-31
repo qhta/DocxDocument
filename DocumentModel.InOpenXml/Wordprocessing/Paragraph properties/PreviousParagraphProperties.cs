@@ -11,6 +11,7 @@ public partial class PreviousParagraphProperties : BaseParagraphProperties<DXW.P
   /// <summary>
   /// Style ID of the paragraph style used to format the contents of this paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.PreviousParagraphProperties.ParagraphStyleId))]
   public string? ParagraphStyleId { get => _ParagraphStyleId; set => UpdateField(ref _ParagraphStyleId, value, nameof(ParagraphStyleId)); }
   private string? _ParagraphStyleId;

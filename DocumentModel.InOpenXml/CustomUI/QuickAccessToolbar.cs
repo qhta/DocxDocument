@@ -20,6 +20,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   /// <summary>
   /// Specifies the shared controls qat items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.QuickAccessToolbar.SharedControlsQatItems))]
   public SharedControlsQatItems? SharedControlsQatItems
   {
@@ -32,6 +33,7 @@ public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolb
   /// <summary>
   /// Specifies the document controls qat items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.QuickAccessToolbar.DocumentControlsQatItems))]
   public DocumentControlsQatItems? DocumentControlsQatItems
   {

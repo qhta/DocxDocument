@@ -12,6 +12,7 @@ public partial class TextColumn: ModelElement<DXW.Column>
   /// <summary>
   /// Column width, specifying the width of the column.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Column.Width))]
   public string? Width
   {
@@ -24,6 +25,7 @@ public partial class TextColumn: ModelElement<DXW.Column>
   /// <summary>
   /// Space before the following column, specifying the spacing between columns.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Column.Space))]
   public string? Space
   {

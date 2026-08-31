@@ -11,6 +11,7 @@ public partial class MajorGridlines: ModelElement<DXDC.MajorGridlines>
   /// <summary>
   /// ChartShapeProperties of the major gridlines.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

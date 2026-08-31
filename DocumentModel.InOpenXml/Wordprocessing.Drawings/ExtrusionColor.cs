@@ -19,6 +19,7 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   /// <summary>
   /// The scheme color used for the extrusion, enabling the use of document-defined color schemes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ExtrusionColor.SchemeColor))]
   public SchemeColor? SchemeColor
   {

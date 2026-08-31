@@ -11,6 +11,7 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
   /// <summary>
   ///   Superscript Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Superscript.SuperscriptProperties))]
   public SuperscriptProperties? SuperscriptProperties
   {
@@ -23,6 +24,7 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
   /// <summary>
   ///   Specifies the argument of superscript function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Superscript.Base))]
   public Base? Base
   {
@@ -35,6 +37,7 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
   /// <summary>
   ///   Superscript (Superscript function).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Superscript.SuperArgument))]
   public SuperArgument? SuperArgument
   {

@@ -11,6 +11,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   /// <summary>
   /// Specifies the max.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Max))]
   public string? Max
   {
@@ -23,6 +24,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   /// <summary>
   /// Specifies the min.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.Min))]
   public string? Min
   {
@@ -35,6 +37,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   /// <summary>
   /// Specifies the major unit.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MajorUnit))]
   public string? MajorUnit
   {
@@ -47,6 +50,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   /// <summary>
   /// Specifies the minor unit.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueAxisScaling.MinorUnit))]
   public string? MinorUnit
   {

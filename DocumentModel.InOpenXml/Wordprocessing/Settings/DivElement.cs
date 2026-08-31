@@ -11,6 +11,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Data ID for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.Id))]
   public Int32? Id { get => _Id ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Id); set => UpdateField(ref _Id, value, nameof(Id)); }
   private Int32? _Id;
@@ -55,6 +56,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Set of borders for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.DivBorder))]
   public DivBorders? DivBorder { get => _DivBorder ??= (DivBorders?)GetProperty<DivBorders?>(GetBackstageElement()?.DivBorder); set => UpdateField(ref _DivBorder, value, nameof(DivBorder)); }
   private DivBorders? _DivBorder;

@@ -12,6 +12,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Dots per inch (DPI) setting for the picture fill, controlling image resolution and scaling.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.BlipFill.Dpi))]
   public UInt32? Dpi
   {
@@ -24,6 +25,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Indicates whether the picture fill rotates with the shape when the shape is rotated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.BlipFill.RotateWithShape))]
   public bool? RotateWithShape
   {
@@ -36,6 +38,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   The image (blip) used for the picture fill, referencing the embedded or linked image data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.BlipFill.Blip))]
   public Blip? Blip
   {
@@ -48,6 +51,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Source rectangle for cropping the image, specifying the portion of the image to use for the fill.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDP.BlipFill.SourceRectangle))]
   public RelativeRectangleType? SourceRectangle
   {

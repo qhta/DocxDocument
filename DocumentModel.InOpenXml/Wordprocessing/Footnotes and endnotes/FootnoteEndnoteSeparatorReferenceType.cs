@@ -15,6 +15,7 @@ public abstract partial class FootnoteEndnoteSeparatorReferenceType<T> : ModelEl
   /// <summary>
   ///   Identifier for the footnote or endnote associated with this separator reference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteEndnoteSeparatorReferenceType.Id))]
   public Int32? Id { get => _Id; set => UpdateField(ref _Id, value, nameof(Id)); }
   private Int32? _Id;

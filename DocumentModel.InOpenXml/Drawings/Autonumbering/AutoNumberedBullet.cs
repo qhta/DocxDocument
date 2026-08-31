@@ -11,6 +11,7 @@ public partial class AutoNumberedBullet: ModelElement<DXD.AutoNumberedBullet>
   /// <summary>
   /// Bullet autonumbering type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AutoNumberedBullet.Type))]
   public TextAutoNumberSchemeType? Type
   {
@@ -23,6 +24,7 @@ public partial class AutoNumberedBullet: ModelElement<DXD.AutoNumberedBullet>
   /// <summary>
   /// Starting value for numbering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AutoNumberedBullet.StartAt))]
   public Int32? StartAt
   {

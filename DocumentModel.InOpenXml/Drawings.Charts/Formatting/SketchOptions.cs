@@ -11,6 +11,7 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
   /// <summary>
   /// Boolean value indicating whether the chart is currently rendered in sketch mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.SketchOptions.InSketchMode))]
   public bool? InSketchMode
   {
@@ -23,6 +24,7 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
   /// <summary>
   /// Boolean value specifying if the sketch mode button should be visible in the user class.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.SketchOptions.ShowSketchButton))]
   public bool? ShowSketchButton
   {

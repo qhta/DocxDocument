@@ -11,6 +11,7 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
   /// <summary>
   ///   Color scheme definition for the extra color scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ExtraColorScheme.ColorScheme))]
   public ColorScheme? ColorScheme
   {
@@ -23,6 +24,7 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
   /// <summary>
   ///   Color map associated with the extra color scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ExtraColorScheme.ColorMap))]
   public ColorMap? ColorMap
   {

@@ -11,6 +11,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows grouping of shapes within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -23,6 +24,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows ungrouping of the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoUngrouping))]
   public bool? NoUngrouping
   {
@@ -35,6 +37,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows selection of the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -47,6 +50,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows rotation of the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoRotation))]
   public bool? NoRotation
   {
@@ -59,6 +63,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows changing the aspect ratio of the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -71,6 +76,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows moving the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoMove))]
   public bool? NoMove
   {
@@ -83,6 +89,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   ///   Disallows resizing the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.NoResize))]
   public bool? NoResize
   {
@@ -95,6 +102,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {

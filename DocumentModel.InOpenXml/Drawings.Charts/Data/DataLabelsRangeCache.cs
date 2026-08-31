@@ -13,6 +13,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   /// <summary>
   ///   Number of data points represented in the data labels range cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRangeChache.PointCount))]
   public UInt32? PointCount
   {
@@ -25,6 +26,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   /// <summary>
   ///   Collection of string values for each data point in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
@@ -37,6 +39,7 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
   /// <summary>
   ///   Extension elements for additional cache customization or metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {

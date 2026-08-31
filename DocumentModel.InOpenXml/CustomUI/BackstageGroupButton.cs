@@ -13,6 +13,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the expansion position in the Backstage layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Expand))]
   public Expand? Expand
   {
@@ -24,6 +25,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the visual style applied to the button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Style))]
   public Style2? Style
   {
@@ -35,6 +37,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Screentip))]
   public String? Screentip
   {
@@ -46,6 +49,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetScreentip))]
   public String? GetScreentip
   {
@@ -57,6 +61,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Supertip))]
   public String? Supertip
   {
@@ -68,6 +73,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetSupertip))]
   public String? GetSupertip
   {
@@ -79,6 +85,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Id))]
   public String? Id
   {
@@ -90,6 +97,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.QualifiedId))]
   public String? QualifiedId
   {
@@ -101,6 +109,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Tag))]
   public String? Tag
   {
@@ -112,6 +121,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.OnAction))]
   public String? OnAction
   {
@@ -123,6 +133,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies whether the action is marked as definitive.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
@@ -134,6 +145,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Enabled))]
   public Boolean? Enabled
   {
@@ -145,6 +157,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetEnabled))]
   public String? GetEnabled
   {
@@ -156,6 +169,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Label))]
   public String? Label
   {
@@ -167,6 +181,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetLabel))]
   public String? GetLabel
   {
@@ -178,6 +193,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Visible))]
   public Boolean? Visible
   {
@@ -189,6 +205,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetVisible))]
   public String? GetVisible
   {
@@ -200,6 +217,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Keytip))]
   public String? Keytip
   {
@@ -211,6 +229,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetKeytip))]
   public String? GetKeytip
   {
@@ -222,6 +241,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Image))]
   public String? Image
   {
@@ -233,6 +253,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.ImageMso))]
   public String? ImageMso
   {
@@ -244,6 +265,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.GetImage))]
   public String? GetImage
   {

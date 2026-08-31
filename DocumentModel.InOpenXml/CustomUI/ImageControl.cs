@@ -13,6 +13,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Enabled))]
   public Boolean? Enabled
   {
@@ -57,6 +61,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetEnabled))]
   public String? GetEnabled
   {
@@ -68,6 +73,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Visible))]
   public Boolean? Visible
   {
@@ -79,6 +85,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetVisible))]
   public String? GetVisible
   {
@@ -90,6 +97,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Image))]
   public String? Image
   {
@@ -101,6 +109,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.ImageMso))]
   public String? ImageMso
   {
@@ -112,6 +121,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetImage))]
   public String? GetImage
   {
@@ -123,6 +133,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the alt text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.AltText))]
   public String? AltText
   {
@@ -134,6 +145,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   /// <summary>
   /// Specifies the callback that returns alt text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetAltText))]
   public String? GetAltText
   {

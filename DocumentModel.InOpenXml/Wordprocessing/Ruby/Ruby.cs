@@ -12,6 +12,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   /// <summary>
   /// Properties for the phonetic guide, specifying formatting and alignment options for the ruby text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Ruby.RubyProperties))]
   public RubyProperties? RubyProperties
   {
@@ -24,6 +25,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   /// <summary>
   /// Phonetic guide text content, displayed above the base text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Ruby.RubyContent))]
   public IRubyContent? RubyContent
   {
@@ -36,6 +38,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   /// <summary>
   /// Base text for the phonetic guide, displayed at the normal baseline location.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Ruby.RubyBase))]
   public RubyBase? RubyBase
   {

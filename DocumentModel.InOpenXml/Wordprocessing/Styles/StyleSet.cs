@@ -12,6 +12,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   /// <summary>
   /// Identifier for the style set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.StyleSet.Id))]
   public UInt32? Id
   {
@@ -24,6 +25,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   /// <summary>
   /// Value indicating the state or setting of the style set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.StyleSet.Val))]
   public Boolean? Val
   {

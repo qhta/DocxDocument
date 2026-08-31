@@ -11,6 +11,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.On))]
   public bool? On
   {
@@ -35,6 +37,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Type))]
   public ExtrusionType? Type
   {
@@ -47,6 +50,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Render Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Render))]
   public ExtrusionRender? Render
   {
@@ -59,6 +63,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Viewpoint Origin
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.ViewpointOrigin))]
   public string? ViewpointOrigin
   {
@@ -71,6 +76,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Viewpoint
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Viewpoint))]
   public string? Viewpoint
   {
@@ -83,6 +89,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Skew Angle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.SkewAngle))]
   public Single? SkewAngle
   {
@@ -95,6 +102,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Skew
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.SkewAmount))]
   public string? SkewAmount
   {
@@ -107,6 +115,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Forward Extrusion
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.ForceDepth))]
   public string? ForceDepth
   {
@@ -119,6 +128,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Backward Extrusion Depth
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.BackDepth))]
   public string? BackDepth
   {
@@ -131,6 +141,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Rotation Axis
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Orientation))]
   public string? Orientation
   {
@@ -143,6 +154,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Rotation Around Axis
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.OrientationAngle))]
   public Single? OrientationAngle
   {
@@ -155,6 +167,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Rotation Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LockRotationCenter))]
   public bool? LockRotationCenter
   {
@@ -167,6 +180,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Center of Rotation Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.AutoRotationCenter))]
   public bool? AutoRotationCenter
   {
@@ -179,6 +193,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Rotation Center
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.RotationCenter))]
   public string? RotationCenter
   {
@@ -191,6 +206,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   X-Y Rotation Angle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.RotationAngle))]
   public string? RotationAngle
   {
@@ -203,6 +219,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Extrusion Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Color))]
   public VmlColor? Color
   {
@@ -215,6 +232,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Shininess
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Shininess))]
   public Single? Shininess
   {
@@ -227,6 +245,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Specularity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Specularity))]
   public VmlColor? Specularity
   {
@@ -239,6 +258,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Diffuse Reflection
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Diffusity))]
   public string? Diffusity
   {
@@ -251,6 +271,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Metallic Surface Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Metal))]
   public bool? Metal
   {
@@ -263,6 +284,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Simulated Bevel
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Edge))]
   public string? Edge
   {
@@ -275,6 +297,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Faceting Quality
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Facet))]
   public string? Facet
   {
@@ -287,6 +310,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Shape Face Lighting Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightFace))]
   public bool? LightFace
   {
@@ -299,6 +323,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Brightness
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.Brightness))]
   public string? Brightness
   {
@@ -311,6 +336,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Primary Light Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightPosition))]
   public string? LightPosition
   {
@@ -323,6 +349,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Primary Light Intensity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightLevel))]
   public string? LightLevel
   {
@@ -335,6 +362,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Primary Light Harshness Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightHarsh))]
   public bool? LightHarsh
   {
@@ -347,6 +375,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Secondary Light Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightPosition2))]
   public string? LightPosition2
   {
@@ -359,6 +388,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Secondary Light Intensity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightLevel2))]
   public string? LightLevel2
   {
@@ -371,6 +401,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   /// <summary>
   ///   Secondary Light Harshness Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightHarsh2))]
   public bool? LightHarsh2
   {

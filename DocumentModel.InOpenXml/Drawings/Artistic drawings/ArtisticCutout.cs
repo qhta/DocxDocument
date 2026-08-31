@@ -22,6 +22,7 @@ public partial class ArtisticCutout: ModelElement<DXO10D.ArtisticCutout>
   /// <summary>
   /// Number of shades used in the cutout effect, influencing the visual depth and contrast.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticCutout.NumberOfShades))]
   public Int32? NumberOfShades
   {

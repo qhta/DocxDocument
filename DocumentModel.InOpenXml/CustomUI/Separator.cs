@@ -13,6 +13,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.Visible))]
   public Boolean? Visible
   {
@@ -57,6 +61,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.GetVisible))]
   public String? GetVisible
   {
@@ -68,6 +73,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -79,6 +85,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -90,6 +97,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -101,6 +109,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Separator.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {

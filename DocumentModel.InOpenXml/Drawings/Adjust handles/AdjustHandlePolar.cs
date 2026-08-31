@@ -11,6 +11,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Radial adjustment guide, which determines how the radial distance is adjusted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.RadialAdjustmentGuide))]
   public string? RadialAdjustmentGuide
   {
@@ -22,6 +23,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Minimum allowed value for radial adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MinRadial))]
   public string? MinRadial
   {
@@ -33,6 +35,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Maximum allowed value for radial adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MaxRadial))]
   public string? MaxRadial
   {
@@ -44,6 +47,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Angle adjustment guide, which determines how the angle is adjusted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.AngleAdjustmentGuide))]
   public string? AngleAdjustmentGuide
   {
@@ -55,6 +59,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Minimum allowed value for angle adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MinAngle))]
   public string? MinAngle
   {
@@ -66,6 +71,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Maximum allowed value for angle adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.MaxAngle))]
   public string? MaxAngle
   {
@@ -77,6 +83,7 @@ public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
   /// <summary>
   /// Position of the adjust handle as a two-dimensional coordinate.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandlePolar.Position))]
   public AdjustPoint2DType? Position
   {

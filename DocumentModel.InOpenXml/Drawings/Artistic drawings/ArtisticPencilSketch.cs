@@ -22,6 +22,7 @@ public partial class ArtisticPencilSketch: ModelElement<DXO10D.ArtisticPencilSke
   /// <summary>
   /// Pressure applied in the pencil sketch effect, influencing the intensity and darkness of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPencilSketch.Pressure))]
   public Int32? Pressure
   {

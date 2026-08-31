@@ -40,6 +40,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Border width, specified in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.BorderType.Size))]
   public Twips? Width
   {
@@ -52,6 +53,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Border spacing measurement, specifying the space between the border and the content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.BorderType.Space))]
   public Twips? Space
   {
@@ -64,6 +66,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Indicates whether the border has a shadow effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
@@ -76,6 +79,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Indicates whether the border has a frame effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.BorderType.Frame))]
   public bool? Frame
   {

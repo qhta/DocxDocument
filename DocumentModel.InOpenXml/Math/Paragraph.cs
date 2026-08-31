@@ -13,6 +13,7 @@ public partial class Paragraph : ModelElementWithItems<DXM.Paragraph>, ICommonMa
   /// <summary>
   ///   Office Math Paragraph Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {

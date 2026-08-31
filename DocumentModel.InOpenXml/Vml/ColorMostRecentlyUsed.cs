@@ -11,6 +11,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMostRecentlyUsed.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   /// <summary>
   ///   Recent colors
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMostRecentlyUsed.Colors))]
   public string? Colors
   {

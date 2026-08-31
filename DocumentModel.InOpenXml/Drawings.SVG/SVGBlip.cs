@@ -11,6 +11,7 @@ public partial class SVGBlip: ModelElement<DXO19DS.SVGBlip>
   /// <summary>
   ///   Embedded Picture Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DS.SVGBlip.Embed))]
   public string? Embed
   {
@@ -23,6 +24,7 @@ public partial class SVGBlip: ModelElement<DXO19DS.SVGBlip>
   /// <summary>
   ///   Linked Picture Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DS.SVGBlip.Link))]
   public string? Link
   {

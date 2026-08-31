@@ -11,6 +11,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   /// <summary>
   ///   Parameter Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Parameter.Type))]
   public ParameterId? Type
   {
@@ -23,6 +24,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Parameter.Val))]
   public string? Val
   {

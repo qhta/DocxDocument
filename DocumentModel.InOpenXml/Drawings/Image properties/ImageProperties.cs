@@ -11,6 +11,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   /// <summary>
   /// Image layer, which defines the base image and its properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageProperties.ImageLayer))]
   public ImageLayer? ImageLayer
   {

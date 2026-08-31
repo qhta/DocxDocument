@@ -13,6 +13,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Unique identifier for the group element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Id))]
   public string? Id { get => _Id; set => UpdateField(ref _Id, value, nameof(Id)); }
   private string? _Id;
@@ -20,6 +21,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   CSS-style formatting properties for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Style))]
   public string? Style { get => _Style; set => UpdateField(ref _Style, value, nameof(Style)); }
   private string? _Style;
@@ -27,6 +29,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Target URL for hyperlink associated with the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Href))]
   public string? Href { get => _Href; set => UpdateField(ref _Href, value, nameof(Href)); }
   private string? _Href;
@@ -34,6 +37,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Target))]
   public string? Target { get => _Target; set => UpdateField(ref _Target, value, nameof(Target)); }
   private string? _Target;
@@ -41,6 +45,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   CSS class name for styling the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Class))]
   public string? Class { get => _Class; set => UpdateField(ref _Class, value, nameof(Class)); }
   private string? _Class;
@@ -48,6 +53,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Descriptive title for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Title))]
   public string? Title { get => _Title; set => UpdateField(ref _Title, value, nameof(Title)); }
   private string? _Title;
@@ -55,6 +61,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Alternate))]
   public string? Alternate { get => _Alternate; set => UpdateField(ref _Alternate, value, nameof(Alternate)); }
   private string? _Alternate;
@@ -62,6 +69,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateSize))]
   public string? CoordinateSize { get => _CoordinateSize; set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize)); }
   private string? _CoordinateSize;
@@ -69,6 +77,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Origin point of the coordinate system for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateOrigin))]
   public string? CoordinateOrigin { get => _CoordinateOrigin; set => UpdateField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin)); }
   private string? _CoordinateOrigin;
@@ -76,6 +85,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.WrapCoordinates))]
   public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates)); }
   private string? _WrapCoordinates;
@@ -83,6 +93,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Print))]
   public bool? Print { get => _Print; set => UpdateField(ref _Print, value, nameof(Print)); }
   private bool? _Print;
@@ -90,6 +101,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Optional string for additional group data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.OptionalString))]
   public string? OptionalString { get => _OptionalString; set => UpdateField(ref _OptionalString, value, nameof(OptionalString)); }
   private string? _OptionalString;
@@ -97,6 +109,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group uses one-dimensional handles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Oned))]
   public bool? Oned { get => _Oned; set => UpdateField(ref _Oned, value, nameof(Oned)); }
   private bool? _Oned;
@@ -104,6 +117,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.RegroupId))]
   public Int64? RegroupId { get => _RegroupId; set => UpdateField(ref _RegroupId, value, nameof(RegroupId)); }
   private Int64? _RegroupId;
@@ -111,6 +125,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DoubleClickNotify))]
   public bool? DoubleClickNotify { get => _DoubleClickNotify; set => UpdateField(ref _DoubleClickNotify, value, nameof(DoubleClickNotify)); }
   private bool? _DoubleClickNotify;
@@ -118,6 +133,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group behaves as a clickable button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Button))]
   public bool? Button { get => _Button; set => UpdateField(ref _Button, value, nameof(Button)); }
   private bool? _Button;
@@ -125,6 +141,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.UserHidden))]
   public bool? UserHidden { get => _UserHidden; set => UpdateField(ref _UserHidden, value, nameof(UserHidden)); }
   private bool? _UserHidden;
@@ -132,6 +149,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group is used as a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Bullet))]
   public bool? Bullet { get => _Bullet; set => UpdateField(ref _Bullet, value, nameof(Bullet)); }
   private bool? _Bullet;
@@ -139,6 +157,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group represents a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Horizontal))]
   public bool? Horizontal { get => _Horizontal; set => UpdateField(ref _Horizontal, value, nameof(Horizontal)); }
   private bool? _Horizontal;
@@ -146,6 +165,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalStandard))]
   public bool? HorizontalStandard { get => _HorizontalStandard; set => UpdateField(ref _HorizontalStandard, value, nameof(HorizontalStandard)); }
   private bool? _HorizontalStandard;
@@ -153,6 +173,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalNoShade))]
   public bool? HorizontalNoShade { get => _HorizontalNoShade; set => UpdateField(ref _HorizontalNoShade, value, nameof(HorizontalNoShade)); }
   private bool? _HorizontalNoShade;
@@ -160,6 +181,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalPercentage))]
   public Single? HorizontalPercentage { get => _HorizontalPercentage; set => UpdateField(ref _HorizontalPercentage, value, nameof(HorizontalPercentage)); }
   private Single? _HorizontalPercentage;
@@ -167,6 +189,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment { get => _HorizontalAlignment; set => UpdateField(ref _HorizontalAlignment, value, nameof(HorizontalAlignment)); }
   private HorizontalRuleAlignment? _HorizontalAlignment;
@@ -174,6 +197,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group can be placed inside a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.AllowInCell))]
   public bool? AllowInCell { get => _AllowInCell; set => UpdateField(ref _AllowInCell, value, nameof(AllowInCell)); }
   private bool? _AllowInCell;
@@ -181,6 +205,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group can overlap other shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.AllowOverlap))]
   public bool? AllowOverlap { get => _AllowOverlap; set => UpdateField(ref _AllowOverlap, value, nameof(AllowOverlap)); }
   private bool? _AllowOverlap;
@@ -188,6 +213,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group was created by the user or exists in a master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.UserDrawn))]
   public bool? UserDrawn { get => _UserDrawn; set => UpdateField(ref _UserDrawn, value, nameof(UserDrawn)); }
   private bool? _UserDrawn;
@@ -195,6 +221,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayout))]
   public Int64? DiagramLayout { get => _DiagramLayout; set => UpdateField(ref _DiagramLayout, value, nameof(DiagramLayout)); }
   private Int64? _DiagramLayout;
@@ -202,6 +229,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramNodeKind))]
   public Int64? DiagramNodeKind { get => _DiagramNodeKind; set => UpdateField(ref _DiagramNodeKind, value, nameof(DiagramNodeKind)); }
   private Int64? _DiagramNodeKind;
@@ -209,6 +237,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed { get => _DiagramLayoutMostRecentUsed; set => UpdateField(ref _DiagramLayoutMostRecentUsed, value, nameof(DiagramLayoutMostRecentUsed)); }
   private Int64? _DiagramLayoutMostRecentUsed;
@@ -216,6 +245,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Specifies how text margins are calculated within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.InsetMode))]
   public InsetMargin? InsetMode { get => _InsetMode; set => UpdateField(ref _InsetMode, value, nameof(InsetMode)); }
   private InsetMargin? _InsetMode;
@@ -223,6 +253,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Base64-encoded binary package data embedded within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Gfxdata))]
   public Base64Binary? GfxData { get => _GfxData; set => UpdateField(ref _GfxData, value, nameof(GfxData)); }
   private Base64Binary? _GfxData;
@@ -230,6 +261,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Specifies the group diagram type for editing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.EditAs))]
   public EditAs? EditAs { get => _EditAs; set => UpdateField(ref _EditAs, value, nameof(EditAs)); }
   private EditAs? _EditAs;
@@ -237,6 +269,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Table property settings for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableProperties))]
   public string? TableProperties { get => _TableProperties; set => UpdateField(ref _TableProperties, value, nameof(TableProperties)); }
   private string? _TableProperties;
@@ -244,6 +277,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Table row height limits for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableLimits))]
   public string? TableLimits { get => _TableLimits; set => UpdateField(ref _TableLimits, value, nameof(TableLimits)); }
   private string? _TableLimits;

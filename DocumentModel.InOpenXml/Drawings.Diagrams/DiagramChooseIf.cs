@@ -11,6 +11,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Axis
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Axis))]
   public List<AxisType>? Axis
   {
@@ -35,6 +37,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Data Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.PointType))]
   public List<ElementType>? PointType
   {
@@ -47,6 +50,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Hide Last Transition
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.HideLastTrans))]
   public List<Boolean>? HideLastTrans
   {
@@ -59,6 +63,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Start
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Start))]
   public List<Int32>? Start
   {
@@ -71,6 +76,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Count
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Count))]
   public List<UInt32>? Count
   {
@@ -83,6 +89,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Step
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Step))]
   public List<Int32>? Step
   {
@@ -95,6 +102,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Function
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Function))]
   public Function? Function
   {
@@ -107,6 +115,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Argument
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Argument))]
   public string? Argument
   {
@@ -119,6 +128,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Operator
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Operator))]
   public FunctionOperator? Operator
   {
@@ -131,6 +141,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Val))]
   public string? Val
   {
@@ -143,6 +154,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
@@ -155,6 +167,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
@@ -167,6 +180,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Presentation Of.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
@@ -179,6 +193,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Constraints.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
@@ -191,6 +206,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Rule List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
@@ -203,6 +219,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// For Each.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ForEach
   {
@@ -215,6 +232,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Layout Node.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
@@ -227,6 +245,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Choose.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
@@ -239,6 +258,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

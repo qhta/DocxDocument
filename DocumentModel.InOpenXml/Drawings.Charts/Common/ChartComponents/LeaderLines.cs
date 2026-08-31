@@ -11,6 +11,7 @@ public partial class LeaderLines: ModelElement<DXDC.LeaderLines>
   /// <summary>
   /// Chart shape properties for the leader lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LeaderLines.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

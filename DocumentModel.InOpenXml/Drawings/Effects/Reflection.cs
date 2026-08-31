@@ -11,6 +11,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Blur radius of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.BlurRadius))]
   public Int64? BlurRadius
   {
@@ -23,6 +24,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Starting opacity of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.StartOpacity))]
   public Int32? StartOpacity
   {
@@ -35,6 +37,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Starting position of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.StartPosition))]
   public Int32? StartPosition
   {
@@ -47,6 +50,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Ending alpha value of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.EndAlpha))]
   public Int32? EndAlpha
   {
@@ -59,6 +63,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Ending position of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.EndPosition))]
   public Int32? EndPosition
   {
@@ -71,6 +76,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Distance to offset the reflection from the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.Distance))]
   public Int64? Distance
   {
@@ -83,6 +89,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Direction angle of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.Direction))]
   public Int32? Direction
   {
@@ -95,6 +102,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Fade direction of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.FadeDirection))]
   public Int32? FadeDirection
   {
@@ -107,6 +115,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Horizontal scaling factor for the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.HorizontalRatio))]
   public Int32? HorizontalRatio
   {
@@ -119,6 +128,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Vertical scaling factor for the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.VerticalRatio))]
   public Int32? VerticalRatio
   {
@@ -131,6 +141,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Horizontal skew of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.HorizontalSkew))]
   public Int32? HorizontalSkew
   {
@@ -143,6 +154,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Vertical skew of the reflection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.VerticalSkew))]
   public Int32? VerticalSkew
   {
@@ -155,6 +167,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Alignment of the reflection relative to the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.Alignment))]
   public RectangleAlignment? Alignment
   {
@@ -167,6 +180,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   /// <summary>
   ///   Indicates whether the reflection rotates with the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Reflection.RotateWithShape))]
   public bool? RotateWithShape
   {

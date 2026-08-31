@@ -18,6 +18,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.RelationTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {

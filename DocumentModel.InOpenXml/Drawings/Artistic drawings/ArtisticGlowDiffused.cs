@@ -22,6 +22,7 @@ public partial class ArtisticGlowDiffused: ModelElement<DXO10D.ArtisticGlowDiffu
   /// <summary>
   /// Intensity of the diffused glow effect, influencing the strength of the glow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowDiffused.Intensity))]
   public Int32? Intensity
   {

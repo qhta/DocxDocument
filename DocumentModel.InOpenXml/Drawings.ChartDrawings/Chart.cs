@@ -22,6 +22,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   /// <summary>
   /// Specifies the chart title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Chart.ChartTitle))]
   public ChartTitle? ChartTitle
   {
@@ -34,6 +35,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   /// <summary>
   /// Specifies the plot area.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Chart.PlotArea))]
   public PlotArea? PlotArea
   {
@@ -46,6 +48,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   /// <summary>
   /// Specifies the legend.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Chart.Legend))]
   public Legend? Legend
   {
@@ -58,6 +61,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Chart.ExtensionList))]
   public IExtensionList? ExtensionList
   {

@@ -20,6 +20,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Macro name or reference for custom functionality associated with the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Picture.Macro))]
   public string? Macro
   {
@@ -32,6 +33,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Indicates whether the picture should be published to a server or external destination.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Picture.Published))]
   public bool? Published
   {
@@ -44,6 +46,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Style settings applied to the picture for appearance customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
@@ -56,6 +59,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Non-visual properties for the picture, including identifiers, names, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.NonVisualPictureProperties))]
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
@@ -69,6 +73,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Fill formatting for the picture.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.BlipFill))]
   public BlipFill? BlipFill
   {
@@ -81,6 +86,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   /// <summary>
   /// Shape properties for the picture, including geometry, transformations, and visual effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {

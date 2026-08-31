@@ -23,6 +23,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   /// <summary>
   /// Specifies the geo location query results.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoLocationQueryResults))]
   public GeoLocationQueryResults? GeoLocationQueryResults
   {
@@ -36,6 +37,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   /// <summary>
   /// Specifies the geo data entity query results.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoDataEntityQueryResults))]
   public GeoDataEntityQueryResults? GeoDataEntityQueryResults
   {
@@ -49,6 +51,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   /// <summary>
   /// Specifies the geo data point to entity query results.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoDataPointToEntityQueryResults))]
   public GeoDataPointToEntityQueryResults? GeoDataPointToEntityQueryResults
   {
@@ -62,6 +65,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   /// <summary>
   /// Specifies the geo child entities query results.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoChildEntitiesQueryResults))]
   public GeoChildEntitiesQueryResults? GeoChildEntitiesQueryResults
   {
@@ -75,6 +79,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   /// <summary>
   /// Specifies the geo parent entities query results.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoParentEntitiesQueryResults))]
   public GeoParentEntitiesQueryResults? GeoParentEntitiesQueryResults
   {

@@ -13,6 +13,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Description))]
   public String? Description
   {
@@ -24,6 +25,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetDescription))]
   public String? GetDescription
   {
@@ -35,6 +37,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Id))]
   public String? Id
   {
@@ -46,6 +49,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -57,6 +61,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Tag))]
   public String? Tag
   {
@@ -68,6 +73,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.OnAction))]
   public String? OnAction
   {
@@ -79,6 +85,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns the checked state.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetPressed))]
   public String? GetPressed
   {
@@ -90,6 +97,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Enabled))]
   public Boolean? Enabled
   {
@@ -101,6 +109,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -112,6 +121,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Label))]
   public String? Label
   {
@@ -123,6 +133,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetLabel))]
   public String? GetLabel
   {
@@ -134,6 +145,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Visible))]
   public Boolean? Visible
   {
@@ -145,6 +157,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetVisible))]
   public String? GetVisible
   {
@@ -156,6 +169,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Keytip))]
   public String? Keytip
   {
@@ -167,6 +181,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetKeytip))]
   public String? GetKeytip
   {

@@ -14,6 +14,7 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
   /// <summary>
   /// The camera settings for the 3D scene, specifying position, orientation, and perspective for rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Scene3D.Camera))]
   public Camera? Camera
   {
@@ -26,6 +27,7 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
   /// <summary>
   /// The lighting rig configuration for the 3D scene, defining the arrangement and properties of lights used for illumination.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Scene3D.LightRig))]
   public LightRig? LightRig
   {

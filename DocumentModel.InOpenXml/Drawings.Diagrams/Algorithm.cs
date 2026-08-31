@@ -11,6 +11,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   /// <summary>
   ///   Algorithm Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Algorithm.Type))]
   public AlgorithmType? Type
   {
@@ -22,6 +23,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   /// <summary>
   ///   Revision Number
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Algorithm.Revision))]
   public UInt32? Revision
   {
@@ -33,6 +35,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   /// <summary>
   /// Parameters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Parameter))]
   public Parameters? Parameters
   {
@@ -44,6 +47,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

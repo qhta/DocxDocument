@@ -12,6 +12,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   /// <summary>
   /// Indicates whether the checkbox is checked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.Checked))]
   public Boolean? Checked
   {
@@ -24,6 +25,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   /// <summary>
   /// Symbol used to represent the checked state of the checkbox.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.CheckedState))]
   public CheckBoxSymbolType? CheckedState
   {
@@ -36,6 +38,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   /// <summary>
   /// Symbol used to represent the unchecked state of the checkbox.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.UncheckedState))]
   public CheckBoxSymbolType? UncheckedState
   {

@@ -11,6 +11,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows grouping of the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -23,6 +24,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows selection of child shapes within the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoDrilldown))]
   public bool? NoDrilldown
   {
@@ -35,6 +37,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows selection of the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -47,6 +50,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows changing the aspect ratio of the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -59,6 +63,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows moving the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoMove))]
   public bool? NoMove
   {
@@ -71,6 +76,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   ///   Disallows resizing the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.NoResize))]
   public bool? NoResize
   {
@@ -83,6 +89,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   /// <summary>
   /// List of extensions for the graphic frame locks.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {

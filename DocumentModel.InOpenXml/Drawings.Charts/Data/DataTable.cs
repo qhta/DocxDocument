@@ -13,6 +13,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Indicates whether horizontal borders are shown in the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowHorizontalBorder))]
   public bool? ShowHorizontalBorder
   {
@@ -25,6 +26,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Indicates whether vertical borders are shown in the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowVerticalBorder))]
   public bool? ShowVerticalBorder
   {
@@ -37,6 +39,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Indicates whether an outline border is shown around the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowOutlineBorder))]
   public bool? ShowOutlineBorder
   {
@@ -49,6 +52,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Indicates whether legend keys are displayed in the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowKeys))]
   public bool? ShowKeys
   {
@@ -61,6 +65,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Visual and shape properties for the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -73,6 +78,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Text formatting and style properties for the data table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -85,6 +91,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   /// <summary>
   ///   Collection of extension elements for additional data table customization.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataTable.ExtensionList))]
   public IExtensionList? ExtensionList
   {

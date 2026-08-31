@@ -9,6 +9,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Unique Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Id))]
   public string? Id
   {
@@ -21,6 +22,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Type))]
   public FillType? Type
   {
@@ -33,6 +35,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.On))]
   public bool? On
   {
@@ -45,6 +48,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Primary Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Color))]
   public DMV.VmlColor? Color
   {
@@ -57,6 +61,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Primary Color Opacity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Opacity))]
   public string? Opacity
   {
@@ -69,6 +74,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Secondary Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Color2))]
   public string? Color2
   {
@@ -81,6 +87,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Image Source
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Source))]
   public string? Source
   {
@@ -93,6 +100,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   IHyperlink Target
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Href))]
   public string? Href
   {
@@ -105,6 +113,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Alternate Image Reference Location
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.AlternateImageReference))]
   public string? AlternateImageReference
   {
@@ -117,6 +126,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Image Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Size))]
   public string? Size
   {
@@ -129,6 +139,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Image Origin
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Origin))]
   public string? Origin
   {
@@ -141,6 +152,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Fill Image Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Position))]
   public string? Position
   {
@@ -153,6 +165,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Image Aspect Ratio
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Aspect))]
   public ImageAspectType? Aspect
   {
@@ -165,6 +178,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Intermediate Colors
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Colors))]
   public string? Colors
   {
@@ -177,6 +191,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Gradient Angle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Angle))]
   public Decimal? Angle
   {
@@ -189,6 +204,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Align Image With Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.AlignShape))]
   public bool? AlignShape
   {
@@ -201,6 +217,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Gradient Center
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Focus))]
   public string? Focus
   {
@@ -213,6 +230,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Radial Gradient Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.FocusSize))]
   public string? FocusSize
   {
@@ -225,6 +243,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Radial Gradient Center
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.FocusPosition))]
   public string? FocusPosition
   {
@@ -237,6 +256,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Gradient Fill Method
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Method))]
   public FillMethod? Method
   {
@@ -249,6 +269,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Detect Mouse Click
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.DetectMouseClick))]
   public bool? DetectMouseClick
   {
@@ -261,6 +282,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Title
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Title))]
   public string? Title
   {
@@ -273,6 +295,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Secondary Color Opacity
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Opacity2))]
   public string? Opacity2
   {
@@ -285,6 +308,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Recolor Fill as Picture
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Recolor))]
   public bool? Recolor
   {
@@ -297,6 +321,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Rotate Fill with Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.Rotate))]
   public bool? Rotate
   {
@@ -309,6 +334,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   Relationship to Part
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.RelationshipId))]
   public string? RelationshipId
   {
@@ -321,6 +347,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   /// <summary>
   ///   FillExtendedProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Fill.FillExtendedProperties))]
   public FillExtendedProperties? FillExtendedProperties
   {

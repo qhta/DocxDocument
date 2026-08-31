@@ -22,6 +22,7 @@ public partial class ArtisticPencilGrayscale: ModelElement<DXO10D.ArtisticPencil
   /// <summary>
   /// Size of the brush used in the pencil grayscale effect, influencing the thickness and coverage of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPencilGrayscale.BrushSize))]
   public Int32? BrushSize
   {

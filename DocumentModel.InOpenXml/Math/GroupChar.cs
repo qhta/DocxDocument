@@ -12,6 +12,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   /// <summary>
   ///   Group-Character Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupChar.GroupCharProperties))]
   public GroupCharProperties? GroupCharProperties
   {
@@ -24,6 +25,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of group char.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.GroupChar.Base))]
   public Base? Base
   {

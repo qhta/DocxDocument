@@ -11,6 +11,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMenu.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   /// <summary>
   ///   Default stroke color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMenu.StrokeColor))]
   public VmlColor? StrokeColor
   {
@@ -35,6 +37,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   /// <summary>
   ///   Default fill color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMenu.FillColor))]
   public VmlColor? FillColor
   {
@@ -47,6 +50,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   /// <summary>
   ///   Default shadow color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMenu.ShadowColor))]
   public VmlColor? ShadowColor
   {
@@ -59,6 +63,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   /// <summary>
   ///   Default extrusion color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ColorMenu.ExtrusionColor))]
   public VmlColor? ExtrusionColor
   {

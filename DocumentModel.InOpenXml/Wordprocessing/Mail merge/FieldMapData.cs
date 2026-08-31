@@ -12,6 +12,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Type of merge field mapping, specifying how the data source column is mapped to the merge field.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.MailMergeFieldType), Order = 1)]
   public MailMergeOdsoField? MailMergeFieldType
   {
@@ -24,6 +25,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Name of the data source column being mapped.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Name), Order = 2)]
   public string? Name
   {
@@ -36,6 +38,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Predefined merge field name to which the data source column is mapped.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.MappedName), Order = 3)]
   public string? MappedName
   {
@@ -48,6 +51,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Index of the data source column being mapped, specified as a zero-based index.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ColumnIndex), Order = 4)]
   public UInt16? ColumnIndex
   {
@@ -60,6 +64,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Language ID for the merge field name, specifying the language context for the mapping.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.LanguageId), Order = 5)]
   public string? LanguageId
   {
@@ -72,6 +77,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   /// <summary>
   /// Indicates whether country/region-based address field ordering is used for the mapping.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DynamicAddress), Order = 6)]
   public bool? DynamicAddress
   {

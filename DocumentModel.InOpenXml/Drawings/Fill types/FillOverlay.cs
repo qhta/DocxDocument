@@ -11,6 +11,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   /// <summary>
   ///   Blend
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FillOverlay.Blend))]
   public BlendMode? Blend
   {

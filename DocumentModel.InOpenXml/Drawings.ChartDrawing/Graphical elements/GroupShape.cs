@@ -24,6 +24,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Non-visual properties for the group shape, such as identifiers, names, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.NonVisualGroupShapeProperties))]
   public NonVisualGroupShapeProperties? NonVisualGroupShapeProperties
   {
@@ -37,6 +38,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Visual properties and formatting for the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
@@ -50,6 +52,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Shape element contained within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
@@ -62,6 +65,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Child group shape element for nested grouping.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
@@ -74,6 +78,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Graphic frame element contained within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
@@ -86,6 +91,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Connection shape element contained within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
@@ -98,6 +104,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   /// <summary>
   /// Picture element contained within the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {

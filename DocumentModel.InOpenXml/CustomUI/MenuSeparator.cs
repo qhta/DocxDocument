@@ -13,6 +13,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -57,6 +61,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -68,6 +73,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -79,6 +85,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -90,6 +97,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies the title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Title))]
   public String? Title
   {
@@ -101,6 +109,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   /// <summary>
   /// Specifies the callback that returns title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.GetTitle))]
   public String? GetTitle
   {

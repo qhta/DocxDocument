@@ -22,6 +22,7 @@ public partial class ArtisticLineDrawing: ModelElement<DXO10D.ArtisticLineDrawin
   /// <summary>
   /// Size of the pencil used in the line drawing effect, influencing the thickness of the lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticLineDrawing.PencilSize))]
   public Int32? PencilSize
   {

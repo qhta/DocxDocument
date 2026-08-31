@@ -11,6 +11,7 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
   /// <summary>
   /// Color temperature value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ColorTemperature.ColorTemperatureValue))]
   public Int32? ColorTemperatureValue
   {

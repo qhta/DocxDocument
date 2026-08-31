@@ -14,6 +14,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   /// <summary>
   ///   Run Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Run.MathRunProperties))]
   public RunProperties? MathRunProperties
   {
@@ -26,6 +27,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   /// <summary>
   ///   Run Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Run.RunProperties))]
   public Wordprocessing.RunProperties? RunProperties
   {

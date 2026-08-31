@@ -11,6 +11,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   /// <summary>
   /// Specifies the header footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.HeaderFooter))]
   public HeaderFooter? HeaderFooter
   {
@@ -23,6 +24,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   /// <summary>
   /// Specifies the page margins.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.PageMargins))]
   public PageMargins? PageMargins
   {
@@ -35,6 +37,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   /// <summary>
   /// Specifies the page setup.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.PageSetup))]
   public PageSetup? PageSetup
   {

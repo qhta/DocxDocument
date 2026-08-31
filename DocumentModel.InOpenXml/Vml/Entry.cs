@@ -11,6 +11,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   /// <summary>
   ///   New Group ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Entry.New))]
   public Int32? New
   {
@@ -23,6 +24,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   /// <summary>
   ///   Old Group ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Entry.Old))]
   public Int32? Old
   {

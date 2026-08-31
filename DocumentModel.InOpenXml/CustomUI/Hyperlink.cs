@@ -13,6 +13,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the alignment setting for the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -57,6 +61,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the expansion position in the layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Expand))]
   public Expand? Expand
   {
@@ -68,6 +73,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Enabled))]
   public Boolean? Enabled
   {
@@ -79,6 +85,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetEnabled))]
   public String? GetEnabled
   {
@@ -90,6 +97,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Visible))]
   public Boolean? Visible
   {
@@ -101,6 +109,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetVisible))]
   public String? GetVisible
   {
@@ -112,6 +121,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Keytip))]
   public String? Keytip
   {
@@ -123,6 +133,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetKeytip))]
   public String? GetKeytip
   {
@@ -134,6 +145,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Label))]
   public String? Label
   {
@@ -145,6 +157,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetLabel))]
   public String? GetLabel
   {
@@ -156,6 +169,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.OnAction))]
   public String? OnAction
   {
@@ -167,6 +181,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Image))]
   public String? Image
   {
@@ -178,6 +193,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.ImageMso))]
   public String? ImageMso
   {
@@ -189,6 +205,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetImage))]
   public String? GetImage
   {
@@ -200,6 +217,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Screentip))]
   public String? Screentip
   {
@@ -211,6 +229,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetScreentip))]
   public String? GetScreentip
   {
@@ -222,6 +241,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Supertip))]
   public String? Supertip
   {
@@ -233,6 +253,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetSupertip))]
   public String? GetSupertip
   {
@@ -244,6 +265,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the target.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Target))]
   public String? Target
   {
@@ -255,6 +277,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   /// <summary>
   /// Specifies the callback that returns target.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetTarget))]
   public String? GetTarget
   {

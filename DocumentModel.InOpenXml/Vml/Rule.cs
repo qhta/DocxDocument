@@ -11,6 +11,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// <summary>
   /// Rule identifier string.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Rule.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// <summary>
   /// Specifies the rule type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Rule.Type))]
   public RuleType? Type
   {
@@ -35,6 +37,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// <summary>
   /// Specifies the alignment rule type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Rule.How))]
   public Alignment? How
   {
@@ -47,6 +50,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// <summary>
   /// Reference to the shape associated with this rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Rule.ShapeReference))]
   public string? ShapeReference
   {
@@ -59,6 +63,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// <summary>
   /// Proxies collection associated with this rule.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXVO.Proxy))]
   public Proxies? Proxies { get => _Proxies; set => UpdateField(ref _Proxies, value, nameof(Proxies)); }
 

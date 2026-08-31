@@ -11,6 +11,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   /// <summary>
   /// Reference to the line formatting applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Style.LineReference))]
   public LineReference? LineReference
   {
@@ -23,6 +24,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   /// <summary>
   /// Reference to the fill formatting applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Style.FillReference))]
   public FillReference? FillReference
   {
@@ -35,6 +37,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   /// <summary>
   /// Reference to the effect formatting applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Style.EffectReference))]
   public EffectReference? EffectReference
   {
@@ -47,6 +50,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   /// <summary>
   /// Reference to the font formatting applied to the shape's text content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Style.FontReference))]
   public FontReference? FontReference
   {

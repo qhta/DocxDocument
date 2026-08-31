@@ -12,6 +12,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Left indentation of the paragraph, specified in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.Left))]
   [Obsolete]
   public string? Left
@@ -25,6 +26,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Start indentation of the paragraph, used for bidirectional text, specified in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.Start))]
   public string? Start
   {
@@ -37,6 +39,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Left indentation in character units.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.LeftChars))]
   [Obsolete]
   public Int32? LeftChars
@@ -50,6 +53,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Start indentation in character units, used for bidirectional text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.StartCharacters))]
   public Int32? StartCharacters
   {
@@ -62,6 +66,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Right indentation of the paragraph, specified in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.Right))]
   [Obsolete]
   public string? Right
@@ -75,6 +80,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// End indentation of the paragraph, used for bidirectional text, specified in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.End))]
   public string? End
   {
@@ -87,6 +93,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Right indentation in character units.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.RightChars))]
   [Obsolete]
   public Int32? RightChars
@@ -100,6 +107,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// End indentation in character units, used for bidirectional text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.EndCharacters))]
   public Int32? EndCharacters
   {
@@ -112,6 +120,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Hanging indentation, specifying the amount of indentation removed from the first line, in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.Hanging))]
   public string? Hanging
   {
@@ -124,6 +133,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Hanging indentation in character units, specifying the amount of indentation removed from the first line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.HangingChars))]
   public Int32? HangingChars
   {
@@ -136,6 +146,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Additional first line indentation, specifying the amount of extra indentation for the first line, in twentieths of a point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.FirstLine))]
   public string? FirstLine
   {
@@ -148,6 +159,7 @@ public partial class Indentation: ModelElement<DXW.Indentation>
   /// <summary>
   /// Additional first line indentation in character units.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Indentation.FirstLineChars))]
   public Int32? FirstLineChars
   {

@@ -13,6 +13,7 @@ public partial class
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public GraphicFrameLocks? GraphicFrameLocks
   {

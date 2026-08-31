@@ -35,6 +35,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   /// <summary>
   /// Specifies the country region.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.CountryRegion))]
   public string? CountryRegion
   {
@@ -47,6 +48,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   /// <summary>
   /// Specifies the admin district1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict1))]
   public string? AdminDistrict1
   {
@@ -59,6 +61,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   /// <summary>
   /// Specifies the admin district2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict2))]
   public string? AdminDistrict2
   {
@@ -71,6 +74,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   /// <summary>
   /// Specifies the postal code.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.PostalCode))]
   public string? PostalCode
   {
@@ -83,6 +87,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   /// <summary>
   /// Specifies the entity type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {

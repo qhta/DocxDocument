@@ -15,16 +15,19 @@ public class EmbeddedObject: ModelElement<DXW.EmbeddedObject>
   /// <summary>
   /// <para>dxaOrig</para>
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("DxaOriginal")]
   public String? DxaOriginal { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// <para>dyaOrig</para>
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("DyaOriginal")]
   public String? DyaOriginal { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// <para>anchorId, this property is only available in Office 2010 and later.</para>
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("AnchorId")]
   public HexBinary? AnchorId { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 

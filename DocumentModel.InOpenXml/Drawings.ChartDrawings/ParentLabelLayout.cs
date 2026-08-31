@@ -13,6 +13,7 @@ public partial class ParentLabelLayout: ModelElement<DXO16DCD.ParentLabelLayout>
   /// <summary>
   /// Specifies the parent label layout val.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ParentLabelLayout.ParentLabelLayoutVal))]
   public ParentLabelLayoutVal? ParentLabelLayoutVal
   {

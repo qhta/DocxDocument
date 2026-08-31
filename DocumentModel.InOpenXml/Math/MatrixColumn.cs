@@ -11,6 +11,7 @@ public partial class MatrixColumn: ModelElement<DXM.MatrixColumn>
   /// <summary>
   ///   Matrix IColumn Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MatrixColumn.MatrixColumnProperties))]
   public MatrixColumnProperties? MatrixColumnProperties
   {

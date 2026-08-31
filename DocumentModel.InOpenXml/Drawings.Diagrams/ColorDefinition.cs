@@ -11,6 +11,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   ///   Unique ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.UniqueId))]
   public string? UniqueId
   {
@@ -23,6 +24,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   ///   Minimum Version
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.MinVersion))]
   public string? MinVersion
   {
@@ -35,6 +37,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   /// Color Definition Titles.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ColorDefinitionTitle))]
   public ColorDefinitionTitles? ColorDefinitionTitles
   {
@@ -48,6 +51,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   /// Color Transform Descriptions.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ColorTransformDescription))]
   public ColorTransformDescriptions? ColorTransformDescriptions
   {
@@ -61,6 +65,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   /// Color Transform Categories.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ColorTransformCategories))]
   public ColorTransformCategories? ColorTransformCategories
   {
@@ -74,6 +79,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   /// Color Transform Style Labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ColorTransformStyleLabel))]
   public ColorTransformStyleLabels? ColorTransformStyleLabels
   {
@@ -87,6 +93,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

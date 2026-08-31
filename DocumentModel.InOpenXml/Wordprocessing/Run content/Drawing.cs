@@ -32,6 +32,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   /// <summary>
   /// Anchor of the drawing, which determines how the drawing is positioned relative to the text. 
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Drawing.Anchor))]
   public DMWD.Anchor? Anchor
   {
@@ -42,6 +43,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   /// <summary>
   /// Inline drawing, which is positioned directly in the text flow and moves with the surrounding text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Drawing.Inline))]
   public DMWD.Inline? Inline
   {

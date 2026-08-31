@@ -25,6 +25,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates kumimoji (grouped characters) usage.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Kumimoji))]
   public bool? Kumimoji
   {
@@ -37,6 +38,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Language identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Language))]
   public string? Language
   {
@@ -49,6 +51,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Alternative language identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
@@ -61,6 +64,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   TextFormat size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.FontSize))]
   public Int32? FontSize
   {
@@ -73,6 +77,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Bold style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Bold))]
   public bool? Bold
   {
@@ -85,6 +90,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Italic style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Italic))]
   public bool? Italic
   {
@@ -97,6 +103,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Underline style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Underline))]
   public TextUnderline? Underline
   {
@@ -109,6 +116,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Strike-through style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Strike))]
   public TextStrike? Strike
   {
@@ -121,6 +129,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Kerning value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Kerning))]
   public Int32? Kerning
   {
@@ -133,6 +142,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Capitalization style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Capital))]
   public TextCaps? Capital
   {
@@ -145,6 +155,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Spacing value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Spacing))]
   public Int32? Spacing
   {
@@ -157,6 +168,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates normalization of height.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.NormalizeHeight))]
   public bool? NormalizeHeight
   {
@@ -169,6 +181,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Baseline offset.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Baseline))]
   public Int32? Baseline
   {
@@ -181,6 +194,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates proofing exclusion.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.NoProof))]
   public bool? NoProof
   {
@@ -193,6 +207,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates dirty state.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Dirty))]
   public bool? Dirty
   {
@@ -205,6 +220,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates spelling error.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.SpellingError))]
   public bool? SpellingError
   {
@@ -217,6 +233,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Indicates smart tag clean state.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.SmartTagClean))]
   public bool? SmartTagClean
   {
@@ -229,6 +246,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Smart tag identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.SmartTagId))]
   public UInt32? SmartTagId
   {
@@ -241,6 +259,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Bookmark name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
@@ -253,6 +272,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// <summary>
   ///   Outline properties for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Outline))]
   public LineProperties? Outline
   {

@@ -12,6 +12,7 @@ public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITabl
   /// <summary>
   /// Relationship ID to the part containing the external content to be imported.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AltChunk.Id))]
   public string? Id
   {
@@ -24,6 +25,7 @@ public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITabl
   /// <summary>
   /// Properties for external content import, specifying additional import options and settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AltChunk.AltChunkProperties))]
   public AltChunkProperties? AltChunkProperties
   {

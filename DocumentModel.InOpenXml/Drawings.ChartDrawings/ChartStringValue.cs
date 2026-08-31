@@ -22,6 +22,7 @@ public partial class ChartStringValue: ModelElement<DXO16DCD.ChartStringValue>
   /// <summary>
   /// Specifies the index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartStringValue.Index))]
   public UInt32? Index
   {

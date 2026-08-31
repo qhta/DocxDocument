@@ -13,6 +13,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Id))]
   public String? Id
   {
@@ -25,6 +26,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.QualifiedId))]
   public String? QualifiedId
   {
@@ -37,6 +39,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Tag))]
   public String? Tag
   {
@@ -49,6 +52,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.IdMso))]
   public String? IdMso
   {
@@ -61,6 +65,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -73,6 +78,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -85,6 +91,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -97,6 +104,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -109,6 +117,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.OnAction))]
   public String? OnAction
   {
@@ -121,6 +130,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the is definitive.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.IsDefinitive))]
   public Boolean? IsDefinitive
   {
@@ -133,6 +143,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Image))]
   public String? Image
   {
@@ -145,6 +156,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.ImageMso))]
   public String? ImageMso
   {
@@ -157,6 +169,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetImage))]
   public String? GetImage
   {
@@ -169,6 +182,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Enabled))]
   public Boolean? Enabled
   {
@@ -181,6 +195,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetEnabled))]
   public String? GetEnabled
   {
@@ -193,6 +208,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Label))]
   public String? Label
   {
@@ -205,6 +221,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetLabel))]
   public String? GetLabel
   {
@@ -217,6 +234,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Visible))]
   public Boolean? Visible
   {
@@ -229,6 +247,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetVisible))]
   public String? GetVisible
   {
@@ -241,6 +260,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Description))]
   public String? Description
   {
@@ -253,6 +273,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetDescription))]
   public String? GetDescription
   {
@@ -265,6 +286,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Keytip))]
   public String? Keytip
   {
@@ -277,6 +299,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetKeytip))]
   public String? GetKeytip
   {

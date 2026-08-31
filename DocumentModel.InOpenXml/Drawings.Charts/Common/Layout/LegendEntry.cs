@@ -11,6 +11,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   /// <summary>
   ///   Index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LegendEntry.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   /// <summary>
   /// Indicates whether the legend entry is deleted.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Delete))]
   public bool? Delete
   {
@@ -35,6 +37,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   /// <summary>
   /// Text properties for the legend entry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -47,6 +50,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   /// <summary>
   /// Extension list for the legend entry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

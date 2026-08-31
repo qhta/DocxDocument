@@ -11,6 +11,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   /// <summary>
   ///   Thickness of the surface.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Thickness))]
   public Byte? Thickness
   {
@@ -23,6 +24,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   /// <summary>
   ///   Shape properties for the surface.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -35,6 +37,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   /// <summary>
   ///   Picture options for the surface.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -47,6 +50,7 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
   /// <summary>
   ///   Extension list for additional surface properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

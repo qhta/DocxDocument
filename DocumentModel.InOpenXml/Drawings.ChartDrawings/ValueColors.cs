@@ -11,6 +11,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   /// <summary>
   /// Specifies the min color solid color fill properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColors.MinColorSolidColorFillProperties))]
   public SolidColorFillProperties? MinColorSolidColorFillProperties
   {
@@ -24,6 +25,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   /// <summary>
   /// Specifies the mid color solid color fill properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColors.MidColorSolidColorFillProperties))]
   public SolidColorFillProperties? MidColorSolidColorFillProperties
   {
@@ -37,6 +39,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   /// <summary>
   /// Specifies the max color solid color fill properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColors.MaxColorSolidColorFillProperties))]
   public SolidColorFillProperties? MaxColorSolidColorFillProperties
   {

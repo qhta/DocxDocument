@@ -18,6 +18,7 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// Specifies the amount of red in the color where 0 is no red and 100% is maximum red.
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.RedPortion))]
   public Percentage? Red
   {
@@ -33,6 +34,7 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// Specifies the amount of green in the color where 0 is no green and 100%0 is maximum green.
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.GreenPortion))]
   public Percentage? Green
   {
@@ -48,6 +50,7 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   /// Specifies the amount of blue in the color where 0 is no blue and 100% is maximum blue.
   /// This is equivalent to RGB values 0-255, but expressed as a percentage for easier calculations.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.RgbColorModelPercentage.BluePortion))]
   public Percentage? Blue
   {

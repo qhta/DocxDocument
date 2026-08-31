@@ -11,6 +11,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   /// <summary>
   ///   Format code applied to the cached numeric values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingCache.FormatCode))]
   public string? FormatCode
   {
@@ -23,6 +24,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   /// <summary>
   ///   Number of numeric points in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingCache.PointCount))]
   public UInt32? PointCount
   {
@@ -35,6 +37,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   /// <summary>
   ///   Collection of numeric points stored in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumericPoint))]
   public NumericPoints? NumericPoints
   {
@@ -47,6 +50,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   /// <summary>
   ///   Collection of extension elements for additional cache customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

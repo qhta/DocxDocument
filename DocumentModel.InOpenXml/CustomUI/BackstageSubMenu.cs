@@ -19,6 +19,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies descriptive text associated with the submenu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Description))]
   public String? Description
   {
@@ -30,6 +31,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetDescription))]
   public String? GetDescription
   {
@@ -41,6 +43,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the unique identifier of the submenu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Id))]
   public String? Id
   {
@@ -52,6 +55,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the qualified identifier of the submenu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.QualifiedId))]
   public String? QualifiedId
   {
@@ -63,6 +67,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies an application-defined tag for the submenu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Tag))]
   public String? Tag
   {
@@ -74,6 +79,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies whether the submenu is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Enabled))]
   public Boolean? Enabled
   {
@@ -85,6 +91,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns whether the submenu is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetEnabled))]
   public String? GetEnabled
   {
@@ -96,6 +103,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the display label of the submenu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Label))]
   public String? Label
   {
@@ -107,6 +115,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns the submenu label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetLabel))]
   public String? GetLabel
   {
@@ -118,6 +127,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies whether the submenu is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Visible))]
   public Boolean? Visible
   {
@@ -129,6 +139,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns whether the submenu is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetVisible))]
   public String? GetVisible
   {
@@ -140,6 +151,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Image))]
   public String? Image
   {
@@ -151,6 +163,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.ImageMso))]
   public String? ImageMso
   {
@@ -162,6 +175,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns the submenu image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetImage))]
   public String? GetImage
   {
@@ -173,6 +187,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Keytip))]
   public String? Keytip
   {
@@ -184,6 +199,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetKeytip))]
   public String? GetKeytip
   {

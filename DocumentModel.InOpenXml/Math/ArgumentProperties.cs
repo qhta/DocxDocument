@@ -44,6 +44,7 @@ public partial class ArgumentProperties: ModelElement<DXM.ArgumentProperties>
   /// <summary>
   ///   Argument Size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.ArgumentProperties.ArgumentSize))]
   public Int32? ArgumentSize
   {

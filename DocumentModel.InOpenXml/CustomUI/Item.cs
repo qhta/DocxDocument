@@ -13,6 +13,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.Label))]
   public String? Label
   {
@@ -35,6 +37,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.Image))]
   public String? Image
   {
@@ -46,6 +49,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.ImageMso))]
   public String? ImageMso
   {
@@ -57,6 +61,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.Screentip))]
   public String? Screentip
   {
@@ -68,6 +73,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Item.Supertip))]
   public String? Supertip
   {

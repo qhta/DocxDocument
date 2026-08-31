@@ -11,6 +11,7 @@ public partial class Effect: ModelElement<DXD.Effect>
   /// <summary>
   ///   Reference identifier that links to a specific effect definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Effect.Reference))]
   public string? Reference
   {

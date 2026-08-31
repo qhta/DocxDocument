@@ -13,6 +13,7 @@ public partial class Delimiter: ModelElement<DXM.Delimiter> //, IElementCollecti
   /// <summary>
   ///   Specifies Delimiter object properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Delimiter.DelimiterProperties))]
   public DelimiterProperties? DelimiterProperties
   {

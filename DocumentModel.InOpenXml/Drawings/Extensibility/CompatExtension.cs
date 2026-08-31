@@ -12,6 +12,7 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   /// <summary>
   ///   Identifier for the shape associated with this compatibility extension, used to link the extension to a specific shape in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.CompatExtension.ShapeId))]
   public string? ShapeId
   {

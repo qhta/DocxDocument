@@ -12,6 +12,7 @@ public partial class InvertSolidFillFormat: ModelElement<DXO10DC.InvertSolidFill
   /// <summary>
   ///   Shape properties applied when the solid fill is inverted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.InvertSolidFillFormat.ShapeProperties))]
   [OpenXmlType(typeof(DXO10DC.ShapeProperties))]
   public ShapeProperties? ShapeProperties

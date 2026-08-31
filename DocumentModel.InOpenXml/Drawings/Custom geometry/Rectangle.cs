@@ -17,6 +17,7 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   /// <summary>
   ///   Left position of the rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Rectangle.Left))]
   public string? Left
   {
@@ -29,6 +30,7 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   /// <summary>
   ///   Top position of the rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Rectangle.Top))]
   public string? Top
   {
@@ -41,6 +43,7 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   /// <summary>
   ///   Right position of the rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Rectangle.Right))]
   public string? Right
   {
@@ -53,6 +56,7 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   /// <summary>
   ///   Bottom position of the rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Rectangle.Bottom))]
   public string? Bottom
   {

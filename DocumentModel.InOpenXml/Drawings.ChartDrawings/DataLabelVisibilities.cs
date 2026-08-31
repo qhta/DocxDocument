@@ -26,6 +26,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   /// <summary>
   /// Specifies the series name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.SeriesName))]
   public bool? SeriesName
   {
@@ -38,6 +39,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   /// <summary>
   /// Specifies the category name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.CategoryName))]
   public bool? CategoryName
   {
@@ -50,6 +52,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   /// <summary>
   /// Specifies the value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.Value))]
   public bool? Value
   {

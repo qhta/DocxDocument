@@ -31,6 +31,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the entity name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityName))]
   public string? EntityName
   {
@@ -43,6 +44,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the entity id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityId))]
   public string? EntityId
   {
@@ -55,6 +57,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the east.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.East))]
   public Double? East
   {
@@ -67,6 +70,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the west.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.West))]
   public Double? West
   {
@@ -79,6 +83,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the north.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.North))]
   public Double? North
   {
@@ -91,6 +96,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the south.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.South))]
   public Double? South
   {
@@ -103,6 +109,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the geo polygons.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.GeoPolygons))]
   public GeoPolygons? GeoPolygons
   {
@@ -115,6 +122,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   /// <summary>
   /// Specifies the copyrights.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.Copyrights))]
   public Copyrights? Copyrights
   {

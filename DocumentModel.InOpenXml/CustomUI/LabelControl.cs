@@ -13,6 +13,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Id))]
   public String? Id
   {
@@ -25,6 +26,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.QualifiedId))]
   public String? QualifiedId
   {
@@ -37,6 +39,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Tag))]
   public String? Tag
   {
@@ -49,6 +52,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.IdMso))]
   public String? IdMso
   {
@@ -61,6 +65,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Screentip))]
   public String? Screentip
   {
@@ -73,6 +78,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetScreentip))]
   public String? GetScreentip
   {
@@ -85,6 +91,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Supertip))]
   public String? Supertip
   {
@@ -97,6 +104,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetSupertip))]
   public String? GetSupertip
   {
@@ -109,6 +117,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Enabled))]
   public Boolean? Enabled
   {
@@ -121,6 +130,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetEnabled))]
   public String? GetEnabled
   {
@@ -133,6 +143,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Label))]
   public String? Label
   {
@@ -145,6 +156,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetLabel))]
   public String? GetLabel
   {
@@ -157,6 +169,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -169,6 +182,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -181,6 +195,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -193,6 +208,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -205,6 +221,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Visible))]
   public Boolean? Visible
   {
@@ -217,6 +234,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetVisible))]
   public String? GetVisible
   {
@@ -229,6 +247,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -241,6 +260,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.GetShowLabel))]
   public String? GetShowLabel
   {

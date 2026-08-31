@@ -22,6 +22,7 @@ public partial class ArtisticPaintBrush: ModelElement<DXO10D.ArtisticPaintBrush>
   /// <summary>
   /// Size of the brush used in the paint brush effect, influencing the thickness and coverage of the strokes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticPaintBrush.BrushSize))]
   public Int32? BrushSize
   {

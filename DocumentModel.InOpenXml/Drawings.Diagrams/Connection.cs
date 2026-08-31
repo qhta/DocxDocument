@@ -11,6 +11,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Model Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.ModelId))]
   public string? ModelId
   {
@@ -23,6 +24,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.Type))]
   public ConnectionType? Type
   {
@@ -35,6 +37,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Source Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.SourceId))]
   public string? SourceId
   {
@@ -47,6 +50,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Destination Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationId))]
   public string? DestinationId
   {
@@ -59,6 +63,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Source Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.SourcePosition))]
   public UInt32? SourcePosition
   {
@@ -71,6 +76,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Destination Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationPosition))]
   public UInt32? DestinationPosition
   {
@@ -83,6 +89,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Parent Transition Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.ParentTransitionId))]
   public string? ParentTransitionId
   {
@@ -95,6 +102,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Sibling Transition Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.SiblingTransitionId))]
   public string? SiblingTransitionId
   {
@@ -107,6 +115,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   Presentation Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.PresentationId))]
   public string? PresentationId
   {
@@ -119,6 +128,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Connection.ExtensionList))]
   public IExtensionList? ExtensionList
   {

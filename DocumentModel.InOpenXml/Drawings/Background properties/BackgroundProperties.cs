@@ -11,6 +11,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   /// <summary>
   /// Gets or sets the black and white mode for background rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Mode))]
   public BlackWhiteMode? Mode
   {
@@ -22,6 +23,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   /// <summary>
   /// Gets or sets the pure black and white mode for background rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Pure))]
   public BlackWhiteMode? Pure
   {
@@ -33,6 +35,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   /// <summary>
   /// Gets or sets the normal black and white mode for background rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Normal))]
   public BlackWhiteMode? Normal
   {
@@ -44,6 +47,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   /// <summary>
   /// Gets or sets the target screen size for which the background is optimized.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {

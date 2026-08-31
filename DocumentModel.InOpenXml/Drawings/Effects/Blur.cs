@@ -11,6 +11,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   /// <summary>
   /// Radius of the blur effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blur.Radius))]
   public Int64? Radius
   {
@@ -23,6 +24,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   /// <summary>
   /// Gets or sets a value indicating whether the bounds should grow to accommodate the blur.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blur.Grow))]
   public bool? Grow
   {

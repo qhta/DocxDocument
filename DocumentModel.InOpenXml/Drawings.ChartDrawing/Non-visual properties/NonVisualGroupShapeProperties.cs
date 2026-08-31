@@ -11,6 +11,7 @@ public partial class NonVisualGroupShapeProperties: ModelElement<DXDCD.NonVisual
   /// <summary>
   /// General non-visual properties for the group shape, such as identifier, name, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualGroupShapeProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class NonVisualGroupShapeProperties: ModelElement<DXDCD.NonVisual
   /// <summary>
   /// Non-visual drawing properties specific to the group shape, including locking options and extension data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualGroupShapeProperties.NonVisualGroupShapeDrawingProperties))]
   public NonVisualGroupShapeDrawingProperties? NonVisualGroupShapeDrawingProperties
   {

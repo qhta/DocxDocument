@@ -20,6 +20,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   /// <summary>
   /// Name of the theme family.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Name))]
   public string? Name
   {
@@ -32,6 +33,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   /// <summary>
   /// Unique identifier for the theme family.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Id))]
   public string? Id
   {
@@ -44,6 +46,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   /// <summary>
   /// Version identifier for the theme family.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Vid))]
   public string? Vid
   {
@@ -56,6 +59,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   /// <summary>
   /// OfficeArt extension metadata for the theme family.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

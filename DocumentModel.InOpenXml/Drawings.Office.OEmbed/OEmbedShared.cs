@@ -11,6 +11,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   /// <summary>
   ///   srcUrl
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.SrcUrl))]
   public string? SrcUrl
   {
@@ -23,6 +24,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   /// <summary>
   ///   type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.Type))]
   public string? Type
   {
@@ -35,6 +37,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

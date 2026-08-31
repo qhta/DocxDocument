@@ -14,6 +14,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// The black and white rendering mode for the group shape, specifying how it appears when displayed or printed in monochrome.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -26,6 +27,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// The 2D transformation applied to the group, including translation, scaling, rotation, and skew for grouped objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {

@@ -12,6 +12,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   /// <summary>
   ///   Properties that define the overall text body formatting, such as rotation, anchor, and wrapping.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.TextProperties.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -24,6 +25,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   /// <summary>
   ///   List style settings for text, including bullet and numbering options.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.TextProperties.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -36,6 +38,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   /// <summary>
   ///   Paragraph formatting and content for the text, including alignment, indentation, and runs.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {

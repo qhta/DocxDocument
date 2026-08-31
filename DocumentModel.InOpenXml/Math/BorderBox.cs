@@ -12,6 +12,7 @@ public partial class BorderBox: ModelElement<DXM.BorderBox>, ICommonMathContent
   /// <summary>
   ///   Specifies properties of border-box object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBox.BorderBoxProperties))]
   public BorderBoxProperties? BorderBoxProperties
   {
@@ -24,6 +25,7 @@ public partial class BorderBox: ModelElement<DXM.BorderBox>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of border-box function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.BorderBox.Base))]
   public Base? Base
   {

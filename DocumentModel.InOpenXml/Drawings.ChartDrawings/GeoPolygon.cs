@@ -30,6 +30,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   /// <summary>
   /// Specifies the polygon id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.PolygonId))]
   public string? PolygonId
   {
@@ -42,6 +43,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   /// <summary>
   /// Specifies the num points.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.NumPoints))]
   public Int64? NumPoints
   {
@@ -54,6 +56,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   /// <summary>
   /// Specifies the pca rings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.PcaRings))]
   public string? PcaRings
   {

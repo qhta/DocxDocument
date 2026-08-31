@@ -11,6 +11,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   /// <summary>
   ///   Name of the format scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FormatScheme.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   /// <summary>
   ///   List of fill styles used in the format scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FormatScheme.FillStyleList))]
   public FillStyleList? FillStyleList
   {
@@ -35,6 +37,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   /// <summary>
   ///   List of line styles used in the format scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FormatScheme.LineStyleList))]
   public LineStyleList? LineStyleList
   {
@@ -47,6 +50,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   /// <summary>
   ///   List of effect styles used in the format scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FormatScheme.EffectStyleList))]
   public EffectStyleList? EffectStyleList
   {
@@ -59,6 +63,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   /// <summary>
   ///   List of background fill styles used in the format scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FormatScheme.BackgroundFillStyleList))]
   public FillStyleList? BackgroundFillStyleList
   {

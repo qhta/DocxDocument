@@ -11,6 +11,7 @@ public partial class MoveTo: ModelElement<DXD.MoveTo>
   /// <summary>
   ///   Destination point for the move operation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.MoveTo.Point))]
   public AdjustPoint2DType? Point
   {

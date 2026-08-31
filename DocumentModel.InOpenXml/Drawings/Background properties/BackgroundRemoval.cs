@@ -11,6 +11,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the top boundary of the marquee used for background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeTop))]
   public Int32? MarqueeTop
   {
@@ -23,6 +24,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the bottom boundary of the marquee used for background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeBottom))]
   public Int32? MarqueeBottom
   {
@@ -35,6 +37,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the left boundary of the marquee used for background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeLeft))]
   public Int32? MarqueeLeft
   {
@@ -47,6 +50,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the right boundary of the marquee used for background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeRight))]
   public Int32? MarqueeRight
   {
@@ -59,6 +63,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the collection of foreground marks, which indicate areas to retain during background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXO10D.ForegroundMark))]
   public ForegroundMarks? ForegroundMarks
   {
@@ -71,6 +76,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   /// <summary>
   /// Gets or sets the collection of background marks, which indicate areas to remove during background removal.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXO10D.BackgroundMark))]
   public BackgroundMarks? BackgroundMarks
   {

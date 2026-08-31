@@ -12,6 +12,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Frameset configuration for the web page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.Frameset))]
   public Frameset? Frameset
   {
@@ -23,6 +24,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Collection of div elements for the web page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.Divs))]
   public DivElements? Divs
   {
@@ -34,6 +36,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Web page encoding, specifying the character encoding used for the web page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.WebPageEncoding))]
   public string? WebPageEncoding
   {
@@ -45,6 +48,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether the web page is optimized for browser display.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.OptimizeForBrowser))]
   public bool? OptimizeForBrowser
   {
@@ -56,6 +60,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether VML (Vector Markup Language) is relied upon for web page rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.RelyOnVML))]
   public bool? RelyOnVML
   {
@@ -67,6 +72,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether PNG images are allowed in the web page.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.AllowPNG))]
   public bool? AllowPNG
   {
@@ -78,6 +84,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether CSS is not relied upon for web page formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotRelyOnCSS))]
   public bool? DoNotRelyOnCSS
   {
@@ -89,6 +96,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether the web page should not be saved as a single file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotSaveAsSingleFile))]
   public bool? DoNotSaveAsSingleFile
   {
@@ -100,6 +108,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether the web page should not be organized in a folder.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotOrganizeInFolder))]
   public bool? DoNotOrganizeInFolder
   {
@@ -111,6 +120,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Indicates whether long file names should not be used for web page resources.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotUseLongFileNames))]
   public bool? DoNotUseLongFileNames
   {
@@ -122,6 +132,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Pixels per inch setting for the web page, specifying display resolution.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.PixelsPerInch))]
   public int? PixelsPerInch
   {
@@ -133,6 +144,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// <summary>
   /// Target screen size for the web page, specifying the intended display dimensions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {

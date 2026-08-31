@@ -11,6 +11,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Direction of the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarDirection))]
   public BarDirection? BarDirection
   {
@@ -23,6 +24,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Grouping type for the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
@@ -35,6 +37,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Bar3DChart.VaryColors))]
   public bool? VaryColors
   {
@@ -47,6 +50,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Collection of bar chart series displayed in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
@@ -59,6 +63,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -71,6 +76,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Width of the gap between bars.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
@@ -83,6 +89,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Depth of the gap between bars in 3D.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.GapDepth))]
   public UInt16? GapDepth
   {
@@ -95,6 +102,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Shape type for the bars in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Shape))]
   public Shape? Shape
   {
@@ -107,6 +115,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -119,6 +128,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Bar3DChartExtensionList))]
   public Bar3DChartExtensionList? Bar3DChartExtensionList
   {

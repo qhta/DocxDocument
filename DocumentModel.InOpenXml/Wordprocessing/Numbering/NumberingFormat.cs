@@ -12,6 +12,7 @@ public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
   /// <summary>
   /// Standard numbering format type, specifying the built-in numbering style (e.g., decimal, roman, bullet).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingFormat.Val))]
   public NumberFormat? Type
   {
@@ -24,6 +25,7 @@ public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
   /// <summary>
   /// Custom number format using XSLT format attribute syntax. This format is used for all numbering in the parent object (e.g., Katakana numbering).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingFormat.Format))]
   public string? Custom
   {

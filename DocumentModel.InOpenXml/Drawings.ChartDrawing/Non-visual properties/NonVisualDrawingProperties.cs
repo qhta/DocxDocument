@@ -11,6 +11,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Unique identifier assigned by the application to the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
@@ -23,6 +24,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Name of the drawing element, compatible with the Office object model.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Name))]
   public string? Name
   {
@@ -35,6 +37,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Textual description of the drawing element for accessibility or documentation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Description))]
   public string? Description
   {
@@ -47,6 +50,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Indicates whether the drawing element is hidden from view.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
@@ -59,6 +63,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Title of the drawing element, used for display or accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Title))]
   public string? Title
   {
@@ -71,6 +76,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Hyperlink information for click or selection actions on the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
@@ -83,6 +89,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Hyperlink information for mouse hover actions on the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.HyperlinkOnHover))]
   public HyperlinkOnHover? HyperlinkOnHover
   {
@@ -95,6 +102,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   /// <summary>
   /// Extension list for future or custom non-visual drawing properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
   public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {

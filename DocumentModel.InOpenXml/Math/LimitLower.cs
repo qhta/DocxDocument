@@ -12,6 +12,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   /// <summary>
   ///   Lower Limit Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitLower.LimitLowerProperties))]
   public LimitLowerProperties? LimitLowerProperties
   {
@@ -24,6 +25,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   /// <summary>
   ///   Specifies the argument of limit-lower function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitLower.Base))]
   public Base? Base
   {
@@ -36,6 +38,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   /// <summary>
   ///   Limit (lower.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitLower.Limit))]
   public Limit? Limit
   {

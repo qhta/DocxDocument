@@ -12,6 +12,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   /// <summary>
   ///   Properties that define the layout, wrapping, and formatting of the text body (e.g., margins, vertical alignment, columns).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.TextBody.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -24,6 +25,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   /// <summary>
   ///   List style definitions for the text body, specifying bullet, numbering, and indentation formatting for paragraphs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.TextBody.ListStyle))]
   public ListStyle? ListStyle
   {

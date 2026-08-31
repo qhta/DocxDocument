@@ -12,6 +12,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   /// <summary>
   /// Indicates whether actual pages are used instead of virtual pages for layout, affecting how ink content is rendered and paginated.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.UseActualPages))]
   public bool? UseActualPages
   {
@@ -24,6 +25,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   /// <summary>
   /// The width of the virtual page, specified in units relevant to the document, used for layout calculations in read mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Width))]
   public PixelsMeasure? Width
   {
@@ -36,6 +38,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   /// <summary>
   /// The height of the virtual page, specified in units relevant to the document, used for layout calculations in read mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Height))]
   public PixelsMeasure? Height
   {
@@ -48,6 +51,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   /// <summary>
   /// The scaling factor for font size, specified as a string, used to adjust text size for consistent appearance in read mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.FontSize))]
   public Percentage? FontSize
   {

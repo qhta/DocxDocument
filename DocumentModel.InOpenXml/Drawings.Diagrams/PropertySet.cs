@@ -11,6 +11,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Element Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationElementId))]
   public string? PresentationElementId
   {
@@ -23,6 +24,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Typeface
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationName))]
   public string? PresentationName
   {
@@ -35,6 +37,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Style Label
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleLabel))]
   public string? PresentationStyleLabel
   {
@@ -47,6 +50,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Style Index
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleIndex))]
   public Int32? PresentationStyleIndex
   {
@@ -59,6 +63,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Style Count
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleCount))]
   public Int32? PresentationStyleCount
   {
@@ -71,6 +76,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Current Diagram Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutTypeId))]
   public string? LayoutTypeId
   {
@@ -83,6 +89,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Current Diagram Category
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutCategoryId))]
   public string? LayoutCategoryId
   {
@@ -95,6 +102,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Current Style Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleTypeId))]
   public string? QuickStyleTypeId
   {
@@ -107,6 +115,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Current Style Category
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleCategoryId))]
   public string? QuickStyleCategoryId
   {
@@ -119,6 +128,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Color Transform Type Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorType))]
   public string? ColorType
   {
@@ -131,6 +141,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Color Transform Category
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorCategoryId))]
   public string? ColorCategoryId
   {
@@ -143,6 +154,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Coherent 3D Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.Coherent3D))]
   public bool? Coherent3D
   {
@@ -155,6 +167,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Placeholder Text
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PlaceholderText))]
   public string? PlaceholderText
   {
@@ -167,6 +180,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Placeholder
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.Placeholder))]
   public bool? Placeholder
   {
@@ -179,6 +193,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Custom Rotation
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.Rotation))]
   public Int32? Rotation
   {
@@ -191,6 +206,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Custom Vertical Flip
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.VerticalFlip))]
   public bool? VerticalFlip
   {
@@ -203,6 +219,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Custom Horizontal Flip
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.HorizontalFlip))]
   public bool? HorizontalFlip
   {
@@ -215,6 +232,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Fixed Width Override
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.FixedWidthOverride))]
   public Int32? FixedWidthOverride
   {
@@ -227,6 +245,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Fixed Height Override
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.FixedHeightOverride))]
   public Int32? FixedHeightOverride
   {
@@ -239,6 +258,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Width Scale
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.WidthScale))]
   public Int32? WidthScale
   {
@@ -251,6 +271,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Height Scale
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Style))]
   public Int32? HightScale
   {
@@ -263,6 +284,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Text Changed
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.TextChanged))]
   public bool? TextChanged
   {
@@ -275,6 +297,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Custom Factor Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.FactorWidth))]
   public Int32? FactorWidth
   {
@@ -287,6 +310,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Custom Factor Height
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.FactorHeight))]
   public Int32? FactorHeight
   {
@@ -299,6 +323,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Neighbor Offset Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.NeighborOffsetWidth))]
   public Int32? NeighborOffsetWidth
   {
@@ -311,6 +336,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Neighbor Offset Height
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.NeighborOffsetHeight))]
   public Int32? NeighborOffsetHeight
   {
@@ -323,6 +349,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Radius Scale
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.RadiusScale))]
   public Int32? RadiusScale
   {
@@ -335,6 +362,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Include Angle Scale
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.IncludeAngleScale))]
   public Int32? IncludeAngleScale
   {
@@ -347,6 +375,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Presentation Layout Variables.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationLayoutVariables))]
   public PresentationLayoutVariables? PresentationLayoutVariables
   {
@@ -360,6 +389,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   /// <summary>
   ///   Shape Style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PropertySet.Style))]
   public Style? Style
   {

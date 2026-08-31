@@ -11,6 +11,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Indicates whether this element is a signature line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
@@ -23,6 +24,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Unique identifier for the signature line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.Id))]
   public string? Id
   {
@@ -35,6 +37,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Provider identifier for the signature line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ProviderId))]
   public string? ProviderId
   {
@@ -47,6 +50,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Indicates whether signing instructions are set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
@@ -59,6 +63,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Indicates whether comments are allowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
@@ -71,6 +76,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Indicates whether to show the signing date.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
@@ -83,6 +89,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Suggested signer name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner))]
   public string? SuggestedSigner
   {
@@ -95,6 +102,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Additional suggested signer name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner2))]
   public string? SuggestedSigner2
   {
@@ -107,6 +115,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Suggested signer email address.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSignerEmail))]
   public string? SuggestedSignerEmail
   {
@@ -119,6 +128,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Instructions for signing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructions))]
   public string? SigningInstructions
   {
@@ -131,6 +141,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   Additional XML data for the signature line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AdditionalXml))]
   public string? AdditionalXml
   {
@@ -143,6 +154,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   /// <summary>
   ///   URL for the signature provider.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SignatureProviderUrl))]
   public string? SignatureProviderUrl
   {

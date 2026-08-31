@@ -11,6 +11,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Shape Depth
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.Z))]
   public Int64? Z
   {
@@ -23,6 +24,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Extrusion Height
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
@@ -35,6 +37,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Contour Width
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourWidth))]
   public Int64? ContourWidth
   {
@@ -47,6 +50,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Preset Material Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
@@ -59,6 +63,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Top Bevel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelTop))]
   public Bevel? BevelTop
   {
@@ -71,6 +76,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Bottom Bevel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelBottom))]
   public Bevel? BevelBottom
   {
@@ -83,6 +89,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Extrusion Color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
@@ -95,6 +102,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   ///   Contour Color.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourColor))]
   public ContourColor? ContourColor
   {
@@ -107,6 +115,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtensionList))]
   public ExtensionList? ExtensionList
   {

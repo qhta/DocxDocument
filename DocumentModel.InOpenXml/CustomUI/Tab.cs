@@ -19,6 +19,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Id))]
   public String? Id
   {
@@ -30,6 +31,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.QualifiedId))]
   public String? QualifiedId
   {
@@ -41,6 +43,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Tag))]
   public String? Tag
   {
@@ -52,6 +55,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.IdMso))]
   public String? IdMso
   {
@@ -63,6 +67,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Label))]
   public String? Label
   {
@@ -74,6 +79,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetLabel))]
   public String? GetLabel
   {
@@ -85,6 +91,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -96,6 +103,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -107,6 +115,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -118,6 +127,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -129,6 +139,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Visible))]
   public Boolean? Visible
   {
@@ -140,6 +151,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetVisible))]
   public String? GetVisible
   {
@@ -151,6 +163,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Keytip))]
   public String? Keytip
   {
@@ -162,6 +175,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetKeytip))]
   public String? GetKeytip
   {

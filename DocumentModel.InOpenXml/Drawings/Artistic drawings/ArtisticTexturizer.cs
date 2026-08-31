@@ -22,6 +22,7 @@ public partial class ArtisticTexturizer: ModelElement<DXO10D.ArtisticTexturizer>
   /// <summary>
   /// Scaling factor for the texturizer effect, influencing the size and intensity of the texture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticTexturizer.Scaling))]
   public Int32? Scaling
   {

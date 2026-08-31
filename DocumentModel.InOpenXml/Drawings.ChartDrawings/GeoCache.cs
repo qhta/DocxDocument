@@ -29,6 +29,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   /// <summary>
   /// Specifies the provider.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoCache.Provider))]
   public string? Provider
   {

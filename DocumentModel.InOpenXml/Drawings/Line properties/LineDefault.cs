@@ -11,6 +11,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   /// <summary>
   ///   Default shape properties for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   /// <summary>
   ///   Default body properties for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -35,6 +37,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   /// <summary>
   ///   Default list style for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineDefault.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -47,6 +50,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   /// <summary>
   ///   Default shape style for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
@@ -59,6 +63,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   /// <summary>
   /// List of extensions for additional line default properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LineDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {

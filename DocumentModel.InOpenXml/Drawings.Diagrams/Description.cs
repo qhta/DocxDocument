@@ -11,6 +11,7 @@ public partial class Description: ModelElement<DXDD.Description>
   /// <summary>
   ///   Language
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Description.Language))]
   public string? Language
   {
@@ -23,6 +24,7 @@ public partial class Description: ModelElement<DXDD.Description>
   /// <summary>
   ///   Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Description.Val))]
   public string? Val
   {

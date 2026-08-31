@@ -18,6 +18,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectorLockingExtension.Uri))]
   public UriString? Uri
   {

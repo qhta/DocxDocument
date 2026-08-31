@@ -12,6 +12,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   /// <summary>
   /// The unique identifier for the text box, used to distinguish it from other text boxes in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.Id))]
   public UInt16? Id
   {
@@ -24,6 +25,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   /// <summary>
   /// The content of the text box, including text and formatting information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.TextBoxContent))]
   public TextBoxContent? TextBoxContent
   {
@@ -36,6 +38,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   /// <summary>
   /// List of OfficeArt extensions associated with the text box, allowing for additional properties and behaviors to be defined.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

@@ -12,6 +12,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   /// <summary>
   /// Width of the bevel effect, specifying the horizontal size in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.BevelType.Width))]
   public Int64? Width
   {
@@ -24,6 +25,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   /// <summary>
   /// Height of the bevel effect, specifying the vertical size in EMUs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.BevelType.Height))]
   public Int64? Height
   {
@@ -36,6 +38,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   /// <summary>
   /// Preset profile type for the bevel, specifying the predefined bevel style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.BevelType.PresetProfileType))]
   public DMD.BevelPresets? PresetProfileType
   {

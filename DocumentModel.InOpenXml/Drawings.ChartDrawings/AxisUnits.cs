@@ -22,6 +22,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   /// <summary>
   /// Specifies the unit.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.Unit))]
   public AxisUnit? Unit
   {
@@ -34,6 +35,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   /// <summary>
   /// Specifies the axis units label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.AxisUnitsLabel))]
   public AxisUnitsLabel? AxisUnitsLabel
   {
@@ -46,6 +48,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.ExtensionList))]
   public IExtensionList? ExtensionList
   {

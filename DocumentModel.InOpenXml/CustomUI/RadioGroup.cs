@@ -19,6 +19,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Id))]
   public String? Id
   {
@@ -30,6 +31,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.QualifiedId))]
   public String? QualifiedId
   {
@@ -41,6 +43,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Tag))]
   public String? Tag
   {
@@ -52,6 +55,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the alignment setting for the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -63,6 +67,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the expansion position in the layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Expand))]
   public Expand? Expand
   {
@@ -74,6 +79,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Enabled))]
   public Boolean? Enabled
   {
@@ -85,6 +91,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetEnabled))]
   public String? GetEnabled
   {
@@ -96,6 +103,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Label))]
   public String? Label
   {
@@ -107,6 +115,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetLabel))]
   public String? GetLabel
   {
@@ -118,6 +127,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Visible))]
   public Boolean? Visible
   {
@@ -129,6 +139,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetVisible))]
   public String? GetVisible
   {
@@ -140,6 +151,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.OnAction))]
   public String? OnAction
   {
@@ -151,6 +163,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Keytip))]
   public String? Keytip
   {
@@ -162,6 +175,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetKeytip))]
   public String? GetKeytip
   {
@@ -173,6 +187,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns selected item index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetSelectedItemIndex))]
   public String? GetSelectedItemIndex
   {
@@ -184,6 +199,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns item count.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemCount))]
   public String? GetItemCount
   {
@@ -195,6 +211,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns item label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemLabel))]
   public String? GetItemLabel
   {
@@ -206,6 +223,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   /// <summary>
   /// Specifies the callback that returns item id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemID))]
   public String? GetItemID
   {

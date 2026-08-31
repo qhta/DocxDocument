@@ -19,6 +19,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the unique identifier of the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Id))]
   public UInt32? Id
   {
@@ -31,6 +32,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Hidden))]
   public bool? Hidden
   {

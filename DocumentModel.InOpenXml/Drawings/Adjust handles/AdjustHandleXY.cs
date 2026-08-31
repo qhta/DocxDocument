@@ -11,6 +11,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Horizontal adjustment guide, which determines how the X coordinate is adjusted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.XAdjustmentGuide))]
   public string? XAdjustmentGuide
   {
@@ -22,6 +23,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Minimum allowed value for horizontal adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MinX))]
   public string? MinX
   {
@@ -33,6 +35,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Maximum allowed value for horizontal adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MaxX))]
   public string? MaxX
   {
@@ -44,6 +47,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Vertical adjustment guide, which determines how the Y coordinate is adjusted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.YAdjustmentGuide))]
   public string? YAdjustmentGuide
   {
@@ -55,6 +59,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Minimum allowed value for vertical adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MinY))]
   public string? MinY
   {
@@ -66,6 +71,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Maximum allowed value for vertical adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MaxY))]
   public string? MaxY
   {
@@ -77,6 +83,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// <summary>
   /// Position of the adjust handle as a two-dimensional point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.Position))]
   public AdjustPoint2DType? Position
   {

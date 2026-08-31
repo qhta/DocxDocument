@@ -14,6 +14,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Set of conditional table style formatting properties applied to this table cell, used for style hierarchy and optimization.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatStyle { get => _ConditionalFormatStyle; set => UpdateField(ref _ConditionalFormatStyle, value, nameof(ConditionalFormatStyle)); }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
@@ -21,6 +22,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Preferred width for this table cell, used in table layout algorithms.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellWidth))]
   public TableMeasure? TableCellWidth { get => _TableCellWidth; set => UpdateField(ref _TableCellWidth, value, nameof(TableCellWidth)); }
   private TableMeasure? _TableCellWidth;
@@ -28,6 +30,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Number of grid columns in the parent table's grid spanned by the current cell, allowing merged cell appearance.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.GridSpan))]
   public Int32? GridSpan { get => _GridSpan; set => UpdateField(ref _GridSpan, value, nameof(GridSpan)); }
   private Int32? _GridSpan;
@@ -35,6 +38,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that this cell is part of a horizontally merged set of cells in a table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.HorizontalMerge))]
   public MergedCell? HorizontalMerge { get => _HorizontalMerge; set => UpdateField(ref _HorizontalMerge, value, nameof(HorizontalMerge)); }
   private MergedCell? _HorizontalMerge;
@@ -42,6 +46,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that this cell is part of a vertically merged set of cells in a table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.VerticalMerge))]
   public MergedCell? VerticalMerge { get => _VerticalMerge; set => UpdateField(ref _VerticalMerge, value, nameof(VerticalMerge)); }
   private MergedCell? _VerticalMerge;
@@ -49,6 +54,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Set of borders for the edges of the current table cell, using the eight border types defined by its child elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellBorders))]
   public TableCellBorders? TableCellBorders { get => _TableCellBorders; set => UpdateField(ref _TableCellBorders, value, nameof(TableCellBorders)); }
   private TableCellBorders? _TableCellBorders;
@@ -56,6 +62,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Direction of the text flow for this table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TextDirection))]
   public TextDirection? TextDirection { get => _TextDirection; set => UpdateField(ref _TextDirection, value, nameof(TextDirection)); }
   private TextDirection? _TextDirection;
@@ -63,6 +70,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that the contents of the current cell have their inter-character spacing adjusted to fit the cell width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellFitText))]
   public bool? TableCellFitText { get => _TableCellFitText; set => UpdateField(ref _TableCellFitText, value, nameof(TableCellFitText)); }
   private bool? _TableCellFitText;
@@ -70,6 +78,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates whether the end of cell glyph influences the height of the table row.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.HideMark))]
   public bool? HideMark { get => _HideMark; set => UpdateField(ref _HideMark, value, nameof(HideMark)); }
   private bool? _HideMark;
@@ -77,6 +86,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that the parent table cell was inserted while revisions were being recorded.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellInsertion? CellInsertion { get => _CellInsertion; set => UpdateField(ref _CellInsertion, value, nameof(CellInsertion)); }
   private CellInsertion? _CellInsertion;
@@ -84,6 +94,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that the parent table cell was deleted while revisions were being recorded.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellDeletion? CellDeletion { get => _CellDeletion; set => UpdateField(ref _CellDeletion, value, nameof(CellDeletion)); }
   private CellDeletion? _CellDeletion;
@@ -91,6 +102,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// <summary>
   /// Indicates that the vertical merge state of the parent table cell was modified while revisions were being tracked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellMerge? CellMerge { get => _CellMerge; set => UpdateField(ref _CellMerge, value, nameof(CellMerge)); }
   private CellMerge? _CellMerge;

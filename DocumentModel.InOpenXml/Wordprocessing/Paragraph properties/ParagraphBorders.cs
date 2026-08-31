@@ -12,6 +12,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Border above identical paragraphs, specifying the top border of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.TopBorder))]
   public Border? TopBorder
   {
@@ -24,6 +25,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Left border of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.LeftBorder))]
   public Border? LeftBorder
   {
@@ -36,6 +38,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Border between identical paragraphs, specifying the bottom border of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BottomBorder))]
   public Border? BottomBorder
   {
@@ -48,6 +51,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Right border of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.RightBorder))]
   public Border? RightBorder
   {
@@ -60,6 +64,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Border between identical paragraphs, used to visually separate consecutive paragraphs with the same formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BetweenBorder))]
   public Border? BetweenBorder
   {
@@ -72,6 +77,7 @@ public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
   /// <summary>
   /// Border between facing pages, specifying a vertical bar border for the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphBorders.BarBorder))]
   public Border? BarBorder
   {

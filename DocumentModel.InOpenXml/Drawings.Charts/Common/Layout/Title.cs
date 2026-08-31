@@ -11,6 +11,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   Chart Text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.ChartText))]
   public ChartText? ChartText
   {
@@ -23,6 +24,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   Layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.Layout))]
   public Layout? Layout
   {
@@ -35,6 +37,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   Overlay.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.Overlay))]
   public bool? Overlay
   {
@@ -47,6 +50,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   ChartShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   TextProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -71,6 +76,7 @@ public partial class Title: ModelElement<DXDC.Title>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Title.ExtensionList))]
   public IExtensionList? ExtensionList
   {

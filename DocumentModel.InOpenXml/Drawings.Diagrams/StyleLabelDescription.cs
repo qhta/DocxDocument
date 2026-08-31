@@ -11,6 +11,7 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   /// <summary>
   ///   Natural Language
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabelDescription.Language))]
   public string? Language
   {
@@ -23,6 +24,7 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   /// <summary>
   ///   Description Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabelDescription.Val))]
   public string? Val
   {

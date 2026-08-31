@@ -11,6 +11,7 @@ public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategor
   /// <summary>
   ///   Category Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDisplayCategory.Type))]
   public string? Type
   {
@@ -23,6 +24,7 @@ public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategor
   /// <summary>
   ///   Priority
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDisplayCategory.Priority))]
   public UInt32? Priority
   {

@@ -13,6 +13,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Description))]
   public String? Description
   {
@@ -24,6 +25,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetDescription))]
   public String? GetDescription
   {
@@ -35,6 +37,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Id))]
   public String? Id
   {
@@ -46,6 +49,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.QualifiedId))]
   public String? QualifiedId
   {
@@ -57,6 +61,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Tag))]
   public String? Tag
   {
@@ -68,6 +73,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.OnAction))]
   public String? OnAction
   {
@@ -79,6 +85,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies whether the action is marked as definitive.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
@@ -90,6 +97,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Enabled))]
   public Boolean? Enabled
   {
@@ -101,6 +109,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetEnabled))]
   public String? GetEnabled
   {
@@ -112,6 +121,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Label))]
   public String? Label
   {
@@ -123,6 +133,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetLabel))]
   public String? GetLabel
   {
@@ -134,6 +145,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Visible))]
   public Boolean? Visible
   {
@@ -145,6 +157,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetVisible))]
   public String? GetVisible
   {
@@ -156,6 +169,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Keytip))]
   public String? Keytip
   {
@@ -167,6 +181,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetKeytip))]
   public String? GetKeytip
   {
@@ -178,6 +193,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.Image))]
   public String? Image
   {
@@ -189,6 +205,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.ImageMso))]
   public String? ImageMso
   {
@@ -200,6 +217,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuButton.GetImage))]
   public String? GetImage
   {

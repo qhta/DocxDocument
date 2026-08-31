@@ -32,6 +32,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   /// <summary>
   /// Specifies the geo location query.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQueryResult.GeoLocationQuery))]
   public GeoLocationQuery? GeoLocationQuery
   {
@@ -44,6 +45,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   /// <summary>
   /// Specifies the geo locations.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQueryResult.GeoLocations))]
   public GeoLocations? GeoLocations
   {

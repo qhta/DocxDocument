@@ -11,6 +11,7 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendable
   /// <summary>
   ///   Relationship ID that links to the video file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.VideoFromFile.Link))]
   public string? Link
   {
@@ -23,6 +24,7 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendable
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.VideoFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {

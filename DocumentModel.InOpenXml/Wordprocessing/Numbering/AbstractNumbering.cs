@@ -31,6 +31,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   This unique number shall be referenced by any numbering definition instance 
   ///   in order to inherit the properties specified by this abstract numbering definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.AbstractNumberId))]
   [Required]
   public Int32? AbstractNumId
@@ -45,6 +46,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   This number shall be identical for two abstract numbering definitions that are based from the same initial numbering definition 
   ///   - if a document is repurposed and the underlying numbering definition is changed, it shall maintain its original nsid.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.Nsid))]
   public HexInt? NsId
   {
@@ -58,6 +60,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   This name can be surfaced in order to provide a user-friendly alias for a given numbering definition, 
   ///   but shall not influence the behavior of the list - two identical definitions with different name elements shall behave identically.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.AbstractNumDefinitionName))]
   public string? Name
   {
@@ -72,6 +75,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   and shall not be used to limit the behavior of the list 
   ///   (i.e. a list with multiple levels marked as singleLevel shall not be prevented from using levels 2 through 9).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.MultiLevelType))]
   public MultiLevel? MultiLevelType
   {
@@ -84,6 +88,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   Specifies a unique hexadecimal code which can be used to determine a location within application user interface 
   ///   in which this abstract numbering definition shall be displayed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.TemplateCode))]
   public HexInt? TemplateCode
   {
@@ -96,6 +101,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///    Specifies that the parent abstract numbering definition is the base numbering definition 
   ///    for the specified numbering style referenced in its val attribute.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.StyleLink))]
   public string? StyleLink
   {
@@ -109,6 +115,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   ///   but rather serves as a reference to a numbering style stored in the document, 
   ///   which shall be applied when this abstract numbering definition is referenced, 
   ///   and itself points at the actual underlying abstract numbering definition to be used.  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AbstractNum.NumberingStyleLink))]
   public string? NumberingStyleLink
   {
@@ -120,6 +127,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   /// <summary>
   ///   Definitions of numbering levels.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.Level))]
   [OpenXmlUpdateData(nameof(UpdateNumberingLevels))]
   [OpenXmlLoadData(nameof(LoadNumberingLevels))]

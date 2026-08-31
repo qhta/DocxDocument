@@ -13,6 +13,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Enabled))]
   public Boolean? Enabled
   {
@@ -24,6 +25,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -35,6 +37,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Image))]
   public String? Image
   {
@@ -46,6 +49,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ImageMso))]
   public String? ImageMso
   {
@@ -57,6 +61,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetImage))]
   public String? GetImage
   {
@@ -68,6 +73,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the maximum number of allowed characters.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.MaxLength))]
   public int? MaxLength
   {
@@ -79,6 +85,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetText))]
   public String? GetText
   {
@@ -90,6 +97,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback invoked when change occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.OnChange))]
   public String? OnChange
   {
@@ -101,6 +109,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies sample text used to size the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.SizeString))]
   public String? SizeString
   {
@@ -112,6 +121,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Id))]
   public String? Id
   {
@@ -123,6 +133,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -134,6 +145,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Tag))]
   public String? Tag
   {
@@ -145,6 +157,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.IdMso))]
   public String? IdMso
   {
@@ -156,6 +169,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Screentip))]
   public String? Screentip
   {
@@ -167,6 +181,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetScreentip))]
   public String? GetScreentip
   {
@@ -178,6 +193,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Supertip))]
   public String? Supertip
   {
@@ -189,6 +205,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetSupertip))]
   public String? GetSupertip
   {
@@ -200,6 +217,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Label))]
   public String? Label
   {
@@ -211,6 +229,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetLabel))]
   public String? GetLabel
   {
@@ -222,6 +241,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -233,6 +253,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -244,6 +265,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -255,6 +277,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -266,6 +289,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Visible))]
   public Boolean? Visible
   {
@@ -277,6 +301,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetVisible))]
   public String? GetVisible
   {
@@ -288,6 +313,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Keytip))]
   public String? Keytip
   {
@@ -299,6 +325,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetKeytip))]
   public String? GetKeytip
   {
@@ -310,6 +337,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -321,6 +349,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -332,6 +361,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowImage))]
   public Boolean? ShowImage
   {
@@ -343,6 +373,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.GetShowImage))]
   public String? GetShowImage
   {

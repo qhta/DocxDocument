@@ -77,6 +77,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   /// Gets or sets the URI associated with the resource.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapePropertiesExtension.Uri))]
   public UriString? Uri
   {

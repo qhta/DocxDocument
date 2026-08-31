@@ -19,6 +19,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   /// <summary>
   ///   Table cell top margin, specifying the padding at the top edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.TopMargin))]
   public TableMeasure? TopMargin
   {
@@ -31,6 +32,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   /// <summary>
   ///   Table cell left margin, specifying the padding at the left edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.LeftMargin))]
   public TableMeasure? LeftMargin
   {
@@ -44,6 +46,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   Start margin, specifying the padding at the starting edge of the cell 
   ///   (contextual to document direction).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.StartMargin))]
   public TableMeasure? StartMargin
   {
@@ -56,6 +59,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   /// <summary>
   ///   Table cell bottom margin, specifying the padding at the bottom edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.BottomMargin))]
   public TableMeasure? BottomMargin
   {
@@ -68,6 +72,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   /// <summary>
   ///   Table cell right margin, specifying the padding at the right edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.RightMargin))]
   public TableMeasure? RightMargin
   {
@@ -81,6 +86,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   ///   End margin, specifying the padding at the ending edge of the cell 
   ///   (contextual to document direction).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellMargin.EndMargin))]
   public TableMeasure? EndMargin
   {

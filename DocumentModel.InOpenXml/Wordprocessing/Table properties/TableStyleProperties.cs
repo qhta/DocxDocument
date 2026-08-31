@@ -12,6 +12,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting type, specifying the override kind for conditional formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.Type))]
   public TableStyleOverride? Type
   {
@@ -24,6 +25,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting paragraph properties, specifying formatting for paragraphs within the table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.StyleParagraphProperties))]
   public StyleParagraphProperties? StyleParagraphProperties
   {

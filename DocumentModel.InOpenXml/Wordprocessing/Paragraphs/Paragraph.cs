@@ -47,6 +47,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Identifier for the paragraph, unique within the document part (except across Alternate Content blocks). Values must be greater than 0 and less than 0x80000000.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphId), DirectAccess = true)]
   public HexInt? ParagraphId
   {
@@ -59,6 +60,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Version identifier for the paragraph. Values must be greater than 0 and less than 0x80000000. Requires <see cref = "ParagraphId"/>. Used for text identity across documents with the same docId.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.TextId))]
   public HexInt? TextId
   {
@@ -71,6 +73,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Revision identifier for paragraph addition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphAddition))]
   public HexInt? RsidParagraphAddition
   {
@@ -83,6 +86,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Revision identifier for paragraph deletion.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphDeletion))]
   public HexInt? RsidParagraphDeletion
   {
@@ -95,6 +99,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Revision identifier for paragraph properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphProperties))]
   public HexInt? RsidParagraphProperties
   {
@@ -107,6 +112,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Default revision identifier for runs within the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidRunAdditionDefault))]
   public HexInt? RsidRunAdditionDefault
   {
@@ -119,6 +125,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Revision identifier for paragraph glyph formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphMarkRevision))]
   public HexInt? RsidParagraphMarkRevision
   {
@@ -139,6 +146,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// The word processor will dynamically run its spell checker over the paragraph when the document is opened.
   /// </remarks>
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.NoSpellError))]
   public bool? NoSpellError
   {
@@ -151,6 +159,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// <summary>
   /// Paragraph properties, specifying formatting and layout options for the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {

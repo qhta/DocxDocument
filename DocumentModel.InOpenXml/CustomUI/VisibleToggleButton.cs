@@ -13,6 +13,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns pressed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetPressed))]
   public String? GetPressed
   {
@@ -24,6 +25,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.OnAction))]
   public String? OnAction
   {
@@ -35,6 +37,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Enabled))]
   public Boolean? Enabled
   {
@@ -46,6 +49,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetEnabled))]
   public String? GetEnabled
   {
@@ -57,6 +61,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Description))]
   public String? Description
   {
@@ -68,6 +73,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetDescription))]
   public String? GetDescription
   {
@@ -79,6 +85,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Image))]
   public String? Image
   {
@@ -90,6 +97,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.ImageMso))]
   public String? ImageMso
   {
@@ -101,6 +109,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetImage))]
   public String? GetImage
   {
@@ -112,6 +121,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Id))]
   public String? Id
   {
@@ -123,6 +133,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.QualifiedId))]
   public String? QualifiedId
   {
@@ -134,6 +145,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Tag))]
   public String? Tag
   {
@@ -145,6 +157,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.IdMso))]
   public String? IdMso
   {
@@ -156,6 +169,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Screentip))]
   public String? Screentip
   {
@@ -167,6 +181,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetScreentip))]
   public String? GetScreentip
   {
@@ -178,6 +193,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Supertip))]
   public String? Supertip
   {
@@ -189,6 +205,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetSupertip))]
   public String? GetSupertip
   {
@@ -200,6 +217,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Label))]
   public String? Label
   {
@@ -211,6 +229,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetLabel))]
   public String? GetLabel
   {
@@ -222,6 +241,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -233,6 +253,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -244,6 +265,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -255,6 +277,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -266,6 +289,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.Keytip))]
   public String? Keytip
   {
@@ -277,6 +301,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetKeytip))]
   public String? GetKeytip
   {
@@ -288,6 +313,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -299,6 +325,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -310,6 +337,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.ShowImage))]
   public Boolean? ShowImage
   {
@@ -321,6 +349,7 @@ public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleBut
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.VisibleToggleButton.GetShowImage))]
   public String? GetShowImage
   {

@@ -12,6 +12,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   /// <summary>
   /// Identifier for the associated comment. Values must be greater than 0 and less than 0x7FFFFFFF.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DurableId))]
   public HexInt? DurableId
   {
@@ -24,6 +25,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   /// <summary>
   /// Date information for the comment, defined in the UTC time zone.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DateUtc))]
   public DateTime? DateUtc
   {
@@ -36,6 +38,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   /// <summary>
   /// Indicates whether the comment is a follow-up (intelligent placeholder). If true, the content of the comment should be ignored. Must not be present on comments that are replies.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.IntelligentPlaceholder))]
   public bool? IntelligentPlaceholder
   {
@@ -48,6 +51,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   /// <summary>
   /// Additional information about a single comment, provided as an extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.ExtensionList))]
   public IExtensionList? ExtensionList
   {

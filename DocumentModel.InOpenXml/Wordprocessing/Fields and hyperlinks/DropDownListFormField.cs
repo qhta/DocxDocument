@@ -11,6 +11,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   /// <summary>
   /// Index of the currently selected item in the drop-down list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DropDownListSelection))]
   public Int32? DropDownListSelection { get => _DropDownListSelection ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.DropDownListSelection); set => UpdateField(ref _DropDownListSelection, value, nameof(DropDownListSelection)); }
   private Int32? _DropDownListSelection;
@@ -18,6 +19,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   /// <summary>
   /// Index of the default item to be selected when the form is loaded.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DefaultDropDownListItemIndex))]
   public Int32? DefaultDropDownListItemIndex { get => _DefaultDropDownListItemIndex ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.DefaultDropDownListItemIndex); set => UpdateField(ref _DefaultDropDownListItemIndex, value, nameof(DefaultDropDownListItemIndex)); }
   private Int32? _DefaultDropDownListItemIndex;

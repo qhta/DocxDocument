@@ -12,6 +12,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// This name is used to reference the color scheme within the document and can be used by applications to apply specific color schemes to drawing elements.
   /// The name should be unique within the context of the document's theme and is typically defined in the theme part of the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Name))]
   [XmlAttribute("name")]
   public string? Name 
@@ -28,6 +29,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Dark1Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Dark1Color
@@ -44,6 +46,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Light1Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Light1Color
@@ -60,6 +63,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Dark2Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Dark2Color
@@ -76,6 +80,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Light2Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Light2Color
@@ -92,6 +97,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent1Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent1Color
@@ -108,6 +114,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent2Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent2Color
@@ -124,6 +131,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent3Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent3Color
@@ -140,6 +148,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent4Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent4Color
@@ -156,6 +165,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent5Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent5Color
@@ -172,6 +182,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Accent6Color))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Accent6Color
@@ -188,6 +199,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.Hyperlink))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? Hyperlink
@@ -204,6 +216,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <remarks>
   /// xmlns:a = http://schemas.openxmlformats.org/drawingml/2006/main
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.FollowedHyperlinkColor))]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   public SchemeColorDef? FollowedHyperlink
@@ -216,6 +229,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// <summary>
   /// ExtensionList, which allows for additional properties or elements to be associated with the color scheme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.ExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList ??= (OfficeArtExtensionList?)GetProperty<OfficeArtExtensionList?>(GetBackstageElement()?.ExtensionList); set => UpdateField(ref _OfficeArtExtensionList, value, nameof(ExtensionList)); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -33,6 +33,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Custom Geometry
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -45,6 +46,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Preset Geometry
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -57,6 +59,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Fill Properties
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
@@ -69,6 +72,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Outline Properties
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public LineProperties? Outline
   {
@@ -81,6 +85,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Effect List
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -93,6 +98,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Effect DAG
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
@@ -105,6 +111,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// 3D Scene Type
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -117,6 +124,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// 3D Shape Type
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -129,6 +137,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   /// Shape Properties Extension List
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {

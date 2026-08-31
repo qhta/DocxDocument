@@ -11,6 +11,7 @@ public partial class GroupShapeType: ModelElement<DXOD.GroupShapeType>
   /// <summary>
   ///   GroupShapeNonVisualProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeType.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
@@ -24,6 +25,7 @@ public partial class GroupShapeType: ModelElement<DXOD.GroupShapeType>
   /// <summary>
   ///   GroupShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShapeType.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {

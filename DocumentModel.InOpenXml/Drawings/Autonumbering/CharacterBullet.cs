@@ -11,6 +11,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   /// <summary>
   /// Bullet character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.CharacterBullet.Char))]
   public string? Char
   {

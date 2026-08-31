@@ -11,6 +11,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   /// <summary>
   ///   Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Choose.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   /// <summary>
   /// Diagram Choose If.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.DiagramChooseIf))]
   public DiagramChooseIf? DiagramChooseIf
   {
@@ -35,6 +37,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   /// <summary>
   /// Diagram Choose Else.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.DiagramChooseElse))]
   public DiagramChooseElse? DiagramChooseElse
   {

@@ -20,6 +20,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// <item>It can be used to label this caption type in a user class.</item>
   /// </list>
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
@@ -32,6 +33,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// <summary>
   /// Specifies how an automatically inserted caption shall be positioned relative to the object that it is captioning.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.Position))]
   public CaptionPosition? Position
   {
@@ -47,6 +49,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// is a paragraph of text within a WordprocessingML document that is formatted with a
   ///  style that has been specified by the heading attribute to demarcate chapters in documents.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.ChapterNumber))]
   public bool? ChapterNumber
   {
@@ -61,6 +64,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// Values from 1 to 9 correspond to the built-in heading styles Heading 1 to Heading 9.
   /// Any other value are application-defined and can be ignored.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.Heading))]
   public int? Heading
   {
@@ -75,6 +79,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// caption when it is automatically added to the document. If set to true, then the label text
   /// in the name attribute is omitted when adding the caption.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.NoLabel))]
   public bool? NoLabel
   {
@@ -87,6 +92,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// <summary>
   /// Caption numbering format, specifying the format used for numbering captions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.NumberFormat))]
   public NumberFormat? NumberFormat
   {
@@ -108,6 +114,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   /// If this attribute is omitted, then its default value shall be a hyphen.
   /// If the chapter number is not part of the caption format, then this parameter shall be ignored.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.Separator))]
   public ChapterSeparator? Separator
   {

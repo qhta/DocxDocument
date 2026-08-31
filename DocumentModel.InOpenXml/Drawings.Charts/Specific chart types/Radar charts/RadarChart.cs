@@ -11,6 +11,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Style of the radar chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChart.RadarStyle))]
   public RadarStyle? RadarStyle
   {
@@ -23,6 +24,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChart.VaryColors))]
   public bool? VaryColors
   {
@@ -35,6 +37,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Series displayed in the radar chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.RadarChartSeries))]
   public RadarChartSeriesList? RadarChartSeries
   {
@@ -47,6 +50,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -59,6 +63,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -71,6 +76,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.RadarChartExtensionList))]
   public RadarChartExtensionList? RadarChartExtensionList
   {

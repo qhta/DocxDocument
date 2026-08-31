@@ -12,6 +12,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Layout configuration for the trendline label, controlling its position and alignment within the chart area.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
@@ -24,6 +25,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Text content and formatting for the trendline label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartText))]
   public ChartText? ChartText
   {
@@ -36,6 +38,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Number format applied to values displayed in the trendline label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -48,6 +51,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Visual and shape properties for the trendline label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -60,6 +64,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Text formatting and style properties for the trendline label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -72,6 +77,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   /// <summary>
   ///   Collection of extension elements for additional customization of the trendline label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

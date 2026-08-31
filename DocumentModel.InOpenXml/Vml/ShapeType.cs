@@ -17,6 +17,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Unique identifier for the shape template.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Id))]
   public string? Id
   {
@@ -29,6 +30,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Shape styling properties, specified as a CSS style string.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Style))]
   public string? Style
   {
@@ -41,6 +43,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Hyperlink target for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Href))]
   public string? Href
   {
@@ -53,6 +56,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Hyperlink display target for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Target))]
   public string? Target
   {
@@ -65,6 +69,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// CSS class reference for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Class))]
   public string? Class
   {
@@ -77,6 +82,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Title of the shape, used for accessibility and tooltips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Title))]
   public string? Title
   {
@@ -89,6 +95,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Alternate text for the shape, used for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Alternate))]
   public string? Alternate
   {
@@ -101,6 +108,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Coordinate space size for the shape, specifying the width and height of the coordinate system.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.CoordinateSize))]
   public string? CoordinateSize
   {
@@ -113,6 +121,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Coordinate space origin for the shape, specifying the starting point of the coordinate system.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
@@ -125,6 +134,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Shape bounding polygon coordinates for text wrapping.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.WrapCoordinates))]
   public string? WrapCoordinates
   {
@@ -137,6 +147,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Print))]
   public bool? Print
   {
@@ -149,6 +160,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Optional string for additional shape data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.OptionalString))]
   public string? OptionalString
   {
@@ -161,6 +173,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape handle is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Oned))]
   public bool? Oned
   {
@@ -173,6 +186,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Regroup ID for the shape, used for grouping shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.RegroupId))]
   public Int64? RegroupId
   {
@@ -185,6 +199,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether double-click notification is enabled for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
@@ -197,6 +212,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether button behavior is enabled for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Button))]
   public bool? Button
   {
@@ -209,6 +225,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether script anchors are hidden for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.UserHidden))]
   public bool? UserHidden
   {
@@ -221,6 +238,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Bullet))]
   public bool? Bullet
   {
@@ -233,6 +251,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Horizontal))]
   public bool? Horizontal
   {
@@ -245,6 +264,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the horizontal rule is displayed in standard mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalStandard))]
   public bool? HorizontalStandard
   {
@@ -257,6 +277,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether 3D shading is applied to the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
@@ -269,6 +290,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Length percentage of the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
@@ -281,6 +303,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Alignment of the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
@@ -293,6 +316,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is allowed in a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.AllowInCell))]
   public bool? AllowInCell
   {
@@ -305,6 +329,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether shape overlap is allowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -317,6 +342,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape exists in the master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.UserDrawn))]
   public bool? UserDrawn
   {
@@ -329,6 +355,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Top border color of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
@@ -341,6 +368,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Left border color of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
@@ -353,6 +381,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Bottom border color of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
@@ -365,6 +394,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Right border color of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
@@ -377,6 +407,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Diagram node layout identifier for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramLayout))]
   public Int64? DiagramLayout
   {
@@ -389,6 +420,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Diagram node kind identifier for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
@@ -401,6 +433,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Diagram node recent layout identifier for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
@@ -413,6 +446,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Text inset mode for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -425,6 +459,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is filled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Filled))]
   public bool? Filled
   {
@@ -437,6 +472,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Fill color for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.FillColor))]
   public VmlColor? FillColor
   {
@@ -449,6 +485,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is stroked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Stroked))]
   public bool? Stroked
   {
@@ -461,6 +498,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Stroke color for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.StrokeColor))]
   public VmlColor? StrokeColor
   {
@@ -473,6 +511,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Stroke weight for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.StrokeWeight))]
   public string? StrokeWeight
   {
@@ -485,6 +524,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the border is inset from the path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.InsetPen))]
   public bool? InsetPen
   {
@@ -497,6 +537,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Optional number for additional shape data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.OptionalNumber))]
   public Int32? OptionalNumber
   {
@@ -509,6 +550,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Connector type for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.ConnectorType))]
   public ConnectorType? ConnectorType
   {
@@ -521,6 +563,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Black-and-white mode for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -533,6 +576,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Pure black-and-white mode for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -545,6 +589,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Normal black-and-white mode for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -557,6 +602,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether a dashed outline is forced for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.ForceDash))]
   public bool? ForceDash
   {
@@ -569,6 +615,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is an embedded object icon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.OleIcon))]
   public bool? OleIcon
   {
@@ -581,6 +628,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape is an embedded object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Ole))]
   public bool? Ole
   {
@@ -593,6 +641,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether relative resize is preferred for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.PreferRelative))]
   public bool? PreferRelative
   {
@@ -605,6 +654,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape should be clipped to the wrapping polygon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.ClipToWrap))]
   public bool? ClipToWrap
   {
@@ -617,6 +667,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether clipping is enabled for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Clip))]
   public bool? Clip
   {
@@ -629,6 +680,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Adjustment parameters for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Adjustment))]
   public string? Adjustment
   {
@@ -641,6 +693,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Edge path for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.EdgePath))]
   public string? EdgePath
   {
@@ -653,6 +706,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Master element toggle for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Shapetype.Master))]
   public string? Master
   {

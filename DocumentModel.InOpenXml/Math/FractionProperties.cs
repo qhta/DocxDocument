@@ -11,6 +11,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   /// <summary>
   ///   Fraction type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.FractionProperties.FractionType))]
   public FractionType? FractionType
   {
@@ -23,6 +24,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   /// <summary>
   ///   ControlProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.FractionProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

@@ -11,6 +11,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Left
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Left))]
   public Double? Left
   {
@@ -23,6 +24,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Right
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Right))]
   public Double? Right
   {
@@ -35,6 +37,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Top
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Top))]
   public Double? Top
   {
@@ -47,6 +50,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Bottom
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Bottom))]
   public Double? Bottom
   {
@@ -59,6 +63,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Header
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Header))]
   public Double? Header
   {
@@ -71,6 +76,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   /// <summary>
   ///   Footer
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PageMargins.Footer))]
   public Double? Footer
   {

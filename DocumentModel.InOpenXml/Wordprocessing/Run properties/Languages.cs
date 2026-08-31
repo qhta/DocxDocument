@@ -33,6 +33,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   /// <summary>
   /// Language code for all regular (normal) scripts, typically used for Western languages.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Languages.Val))]
   public string? Val
   {
@@ -45,6 +46,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   /// <summary>
   /// Language code for complex (bidirectional) scripts, such as Arabic, Hebrew, or Thai.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Languages.Bidi))]
   public string? Bidi
   {
@@ -57,6 +59,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   /// <summary>
   /// Language code for East Asian scripts, such as Chinese, Japanese, or Korean.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Languages.EastAsia))]
   public string? EastAsia
   {

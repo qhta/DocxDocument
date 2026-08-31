@@ -11,6 +11,7 @@ public partial class Background: ModelElement<DXDD.Background>
   /// <summary>
   /// Fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
@@ -23,6 +24,7 @@ public partial class Background: ModelElement<DXDD.Background>
   /// <summary>
   /// Effect List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
@@ -35,6 +37,7 @@ public partial class Background: ModelElement<DXDD.Background>
   /// <summary>
   /// Effect Dag.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {

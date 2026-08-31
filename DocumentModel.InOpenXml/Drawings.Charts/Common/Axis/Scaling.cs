@@ -11,6 +11,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   /// <summary>
   ///   Logarithmic Base.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LogBase))]
   public Double? LogBase
   {
@@ -23,6 +24,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   /// <summary>
   ///   Axis Orientation.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Orientation))]
   public Orientation? Orientation
   {
@@ -35,6 +37,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   /// <summary>
   ///   Maximum.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.MaxAxisValue))]
   public Double? MaxAxisValue
   {
@@ -47,6 +50,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   /// <summary>
   ///   Minimum.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.MinAxisValue))]
   public Double? MinAxisValue
   {
@@ -59,6 +63,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

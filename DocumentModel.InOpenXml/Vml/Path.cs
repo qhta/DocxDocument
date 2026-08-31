@@ -11,6 +11,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Unique Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Path Definition
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.Value))]
   public string? Value
   {
@@ -35,6 +37,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Limo Stretch Point
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.Limo))]
   public string? Limo
   {
@@ -47,6 +50,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Text Box Bounding Box
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.TextboxRectangle))]
   public string? TextboxRectangle
   {
@@ -59,6 +63,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Shape Fill Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowFill))]
   public bool? AllowFill
   {
@@ -71,6 +76,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Stroke Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowStroke))]
   public bool? AllowStroke
   {
@@ -83,6 +89,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Shadow Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowShading))]
   public bool? AllowShading
   {
@@ -95,6 +102,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Arrowhead Display Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.ShowArrowhead))]
   public bool? ShowArrowhead
   {
@@ -107,6 +115,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Gradient Shape Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowGradientShape))]
   public bool? AllowGradientShape
   {
@@ -119,6 +128,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Text Path Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowTextPath))]
   public bool? AllowTextPath
   {
@@ -131,6 +141,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Inset Stroke From Path Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowInsetPen))]
   public bool? AllowInsetPen
   {
@@ -143,6 +154,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Connection Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPointType))]
   public ConnectType? ConnectionPointType
   {
@@ -155,6 +167,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Connection Points
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPoints))]
   public string? ConnectionPoints
   {
@@ -167,6 +180,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Connection Point Connect Angles
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.ConnectAngles))]
   public string? ConnectAngles
   {
@@ -179,6 +193,7 @@ public partial class Path: ModelElement<DXV.Path>
   /// <summary>
   ///   Extrusion Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Path.AllowExtrusion))]
   public bool? AllowExtrusion
   {

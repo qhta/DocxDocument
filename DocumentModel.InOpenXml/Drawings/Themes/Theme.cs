@@ -50,6 +50,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   Name of the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.Name))]
   [XmlAttribute("name")]
   public string? Name { get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
@@ -58,6 +59,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   Identifier for the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.ThemeId))]
   [XmlAttribute("id")]
   public string? ThemeId { get => _ThemeId ??= (string?)GetProperty<string?>(GetBackstageElement()?.ThemeId); set => UpdateField(ref _ThemeId, value, nameof(ThemeId)); }
@@ -66,6 +68,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   Elements that define the theme's appearance.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.ThemeElements))]
   public ThemeElements? ThemeElements
   {
@@ -77,6 +80,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   Default formatting for objects in the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.ObjectDefaults))]
   public ObjectDefaults? ObjectDefaults
   {
@@ -88,6 +92,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   List of extra color schemes associated with the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.ExtraColorSchemeList))]
   public ExtraColorSchemeList? ExtraColorSchemeList
   {
@@ -99,6 +104,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   List of custom colors defined for the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.CustomColorList))]
   public CustomColorList? CustomColorList
   {
@@ -110,6 +116,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   /// <summary>
   ///   List of Office style sheet extensions associated with the theme.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.OfficeStyleSheetExtensionList))]
   public OfficeStyleSheetExtensionList? OfficeStyleSheetExtensionList
   {

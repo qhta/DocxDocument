@@ -27,6 +27,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   If this element is omitted, font substitution (§17.8.2) should be used 
   ///   to determine the most appropriate font for use throughout the document.  
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.MathFont))]
   public string? Typeface
   {
@@ -40,6 +41,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   If this element is omitted, the line break occurs before the binary operator. 
   ///   That is, the binary operator is the first element on the wrapped line.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.BreakBinary))]
   public BreakBinaryOperator? BreakBinary
   {
@@ -53,6 +55,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   when brkBin is set to repeat. 
   ///   If this element is omitted, the subtraction operator is repeated before and after the break.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.BreakBinarySubtraction))]
   public BreakBinarySubtraction? BreakBinarySubtraction
   {
@@ -69,6 +72,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this option is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.SmallFraction))]
   public bool? SmallFraction
   {
@@ -83,6 +87,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Whether the element is absent or present without the val attribute, 
   ///   the default of the val attribute is 1 meaning that this option is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.DisplayDefaults))]
   public bool? DisplayDefaults
   {
@@ -98,6 +103,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Math margins are added to the paragraph settings for margins. 
   ///   If the sum of lMargin and rMargin exceed the width available, lMargin should be ignored. 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.LeftMargin))]
   public Twips? LeftMargin
   {
@@ -114,6 +120,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   If the sum of lMargin and rMargin exceed the width available, lMargin should be ignored. 
   ///   If rMargin exceeds the width available, a default indent of 1440 twips should be used. 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.RightMargin))]
   public Twips? RightMargin
   {
@@ -132,6 +139,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   and the entire block is centered with respect to column margins. 
   ///   If this element is omitted, the mathematical text is centered as a group. 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.DefaultJustification))]
   public MathJustification? DefaultJustification
   {
@@ -144,6 +152,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Specifies the spacing before a math paragraph, in twips. 
   ///   If this element is omitted, no spacing is applied before the paragraph. 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.PreSpacing))]
   public Twips? PreSpacing
   {
@@ -156,6 +165,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Specifies the spacing after a math paragraph, in twips. 
   ///   If this element is omitted, no spacing is applied after the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.PostSpacing))]
   public Twips? PostSpacing
   {
@@ -167,6 +177,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   /// <summary>
   ///   Specifies spacing between equations, expressions, or other instances of mathematical text within a display math paragraph, in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.InterSpacing))]
   public Twips? InterSpacing
   {
@@ -179,6 +190,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Specifies the spacing between adjacent display math paragraphs, in twips. 
   ///   If this element is omitted, no spacing is applied between adjacent math paragraphs..
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.IntraSpacing))]
   public Twips? IntraSpacing
   {
@@ -194,6 +206,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   The default indent is 1". In other words, whether the element is absent or present without the val attribute, 
   ///   the default of the val attribute is 1440 twips (or 1 inch). 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.WrapIndent))]
   public Twips? WrapIndent
   {
@@ -216,6 +229,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this option is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.WrapRight))]
   public bool? WrapRight
   {
@@ -234,6 +248,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   when converted from a linear form to a two-dimensional output (professional form). 
   ///   Limits can be either centered above and below the integral, or positioned just to the right of the operator.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.IntegralLimitLocation))]
   public LimitLocation? IntegralLimitLocation
   {
@@ -246,6 +261,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   ///   Specifies the location of limits in n-ary operators. 
   ///   Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXM.NaryLimitLocation))]
   public LimitLocation? NaryLimitLocation
   {

@@ -14,6 +14,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Unique identifier for the rounded rectangle element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Id))]
   public string? Id
   {
@@ -26,6 +27,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   CSS-style formatting properties for the rounded rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Style))]
   public string? Style
   {
@@ -38,6 +40,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Target URL for hyperlink associated with the rounded rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Href))]
   public string? Href
   {
@@ -50,6 +53,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Target frame or window for hyperlink navigation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Target))]
   public string? Target
   {
@@ -62,6 +66,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   CSS class name for styling the rounded rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Class))]
   public string? Class
   {
@@ -74,6 +79,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Descriptive title for the rounded rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Title))]
   public string? Title
   {
@@ -86,6 +92,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Alternative text description for accessibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Alternate))]
   public string? Alternate
   {
@@ -98,6 +105,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Dimensions of the coordinate space for shape measurements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.CoordinateSize))]
   public string? CoordinateSize
   {
@@ -110,6 +118,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Polygon coordinates defining the text wrapping boundary.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.WrapCoordinates))]
   public string? WrapCoordinates
   {
@@ -122,6 +131,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the rounded rectangle should be printed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Print))]
   public bool? Print
   {
@@ -134,6 +144,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Additional optional text associated with the rounded rectangle.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OptionalString))]
   public string? OptionalString
   {
@@ -146,6 +157,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape uses one-dimensional handles.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Oned))]
   public bool? Oned
   {
@@ -158,6 +170,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Identifier for regrouping previously grouped shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.RegroupId))]
   public Int64? RegroupId
   {
@@ -170,6 +183,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether double-click events should be notified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
@@ -182,6 +196,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape behaves as a clickable button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Button))]
   public bool? Button
   {
@@ -194,6 +209,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether script anchor elements should be hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.UserHidden))]
   public bool? UserHidden
   {
@@ -206,6 +222,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape is used as a graphical bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Bullet))]
   public bool? Bullet
   {
@@ -218,6 +235,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape represents a horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Horizontal))]
   public bool? Horizontal
   {
@@ -230,6 +248,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the horizontal rule uses standard display mode.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalStandard))]
   public bool? HorizontalStandard
   {
@@ -242,6 +261,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether 3D shading is disabled for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
@@ -254,6 +274,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Percentage of available width for the horizontal rule.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
@@ -266,6 +287,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Alignment of the horizontal rule within its container.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
@@ -278,6 +300,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape can be placed inside a table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.AllowInCell))]
   public bool? AllowInCell
   {
@@ -290,6 +313,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape can overlap other shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -302,6 +326,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape was created by the user or exists in a master slide.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.UserDrawn))]
   public bool? UserDrawn
   {
@@ -314,6 +339,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Color value for the top border of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
@@ -326,6 +352,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Color value for the left border of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
@@ -338,6 +365,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Color value for the bottom border of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
@@ -350,6 +378,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Color value for the right border of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
@@ -362,6 +391,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Identifier for the layout style of a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramLayout))]
   public Int64? DiagramLayout
   {
@@ -374,6 +404,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Unique identifier for a node within a diagram structure.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
@@ -386,6 +417,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Identifier for the most recently used layout for a diagram node.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
@@ -398,6 +430,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Specifies how text margins are calculated within the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -410,6 +443,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape interior is filled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Filled))]
   public bool? Filled
   {
@@ -422,6 +456,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Primary color used to fill the shape interior.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.FillColor))]
   public VmlColor? FillColor
   {
@@ -434,6 +469,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape outline is drawn.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Stroked))]
   public bool? Stroked
   {
@@ -446,6 +482,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Color used for the shape outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.StrokeColor))]
   public VmlColor? StrokeColor
   {
@@ -458,6 +495,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Width of the shape outline stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.StrokeWeight))]
   public VmlColor? StrokeWeight
   {
@@ -470,6 +508,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the border stroke is drawn inside the shape path.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.InsetPen))]
   public bool? InsetPen
   {
@@ -482,6 +521,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Additional optional numeric value associated with the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OptionalNumber))]
   public Int32? OptionalNumber
   {
@@ -494,6 +534,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Type of connector line used when the shape acts as a connector.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ConnectorType))]
   public ConnectorType? ConnectorType
   {
@@ -506,6 +547,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Rendering mode when displaying in black and white.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -518,6 +560,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Rendering mode when displaying in pure black and white (no grayscale).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -530,6 +573,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Rendering mode when displaying in normal black and white with grayscale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -542,6 +586,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the outline stroke is forced to be dashed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ForceDash))]
   public bool? ForceDash
   {
@@ -554,6 +599,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the embedded object is displayed as an icon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.OleIcon))]
   public bool? OleIcon
   {
@@ -566,6 +612,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape contains an embedded OLE object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Ole))]
   public bool? Ole
   {
@@ -578,6 +625,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape prefers relative resizing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.PreferRelative))]
   public bool? PreferRelative
   {
@@ -590,6 +638,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether the shape is clipped to the text wrapping polygon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ClipToWrap))]
   public bool? ClipToWrap
   {
@@ -602,6 +651,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Indicates whether rendering of the shape is clipped to its boundaries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Clip))]
   public bool? Clip
   {
@@ -614,6 +664,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Base64-encoded binary package data embedded within the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.Gfxdata))]
   public Base64Binary? GfxData
   {
@@ -626,6 +677,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   /// <summary>
   ///   Radius of the rounded corners as a percentage of the smaller dimension.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.RoundRectangle.ArcSize))]
   public string? ArcSize
   {

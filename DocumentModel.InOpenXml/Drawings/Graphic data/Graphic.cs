@@ -11,6 +11,7 @@ public partial class Graphic: ModelElement<DXD.Graphic>
   /// <summary>
   ///   Data associated with the graphic object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Graphic.GraphicData))]
   public GraphicData? GraphicData
   {

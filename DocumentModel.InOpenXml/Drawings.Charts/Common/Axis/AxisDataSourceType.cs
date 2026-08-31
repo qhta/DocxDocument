@@ -12,6 +12,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   /// <summary>
   ///   Reference to a multi-level string data source, used for hierarchical or grouped axis labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
@@ -25,6 +26,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   /// <summary>
   ///   Reference to a numeric data source, typically pointing to a cell range containing numeric values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -37,6 +39,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   /// <summary>
   ///   Literal numeric values provided directly for the axis data source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
@@ -49,6 +52,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   /// <summary>
   ///   Reference to a string data source, typically pointing to a cell range containing text values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringReference))]
   public StringReference? StringReference
   {
@@ -61,6 +65,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   /// <summary>
   ///   Literal string values provided directly for the axis data source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringLiteral))]
   public StringLiteral? StringLiteral
   {

@@ -11,6 +11,7 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
   /// <summary>
   /// Gets or sets the X coordinate of the first point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundMark.FirstXCoordinate))]
   public Int32? FirstXCoordinate
   {
@@ -23,6 +24,7 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
   /// <summary>
   /// Gets or sets the Y coordinate of the first point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundMark.FirstYCoordinate))]
   public Int32? FirstYCoordinate
   {
@@ -35,6 +37,7 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
   /// <summary>
   /// Gets or sets the X coordinate of the second point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundMark.SecondXCoordinate))]
   public Int32? SecondXCoordinate
   {
@@ -47,6 +50,7 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
   /// <summary>
   /// Gets or sets the Y coordinate of the second point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.BackgroundMark.SecondYCoordinate))]
   public Int32? SecondYCoordinate
   {

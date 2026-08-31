@@ -11,6 +11,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Fill Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.FillColorList))]
   public FillColor? FillColorList
   {
@@ -35,6 +37,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Line Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
   public LineColorList? LineColorList
   {
@@ -47,6 +50,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Effect Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.EffectColorList))]
   public EffectColorList? EffectColorList
   {
@@ -59,6 +63,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Text Line Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]
   public TextLineColorList? TextLineColorList
   {
@@ -71,6 +76,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Text Fill Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextFillColorList))]
   public TextFillColorList? TextFillColorList
   {
@@ -83,6 +89,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   Text Effect Color List.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextEffectColorList))]
   public TextEffectColorList? TextEffectColorList
   {
@@ -95,6 +102,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {

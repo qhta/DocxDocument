@@ -23,6 +23,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the pos.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Pos))]
   public SidePos? Pos
   {
@@ -35,6 +36,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the align.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Align))]
   public PosAlign? Align
   {
@@ -47,6 +49,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the overlay.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Overlay))]
   public bool? Overlay
   {
@@ -59,6 +62,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.Text))]
   public Text? Text
   {
@@ -71,6 +75,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -83,6 +88,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
@@ -95,6 +101,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartTitle.ExtensionList))]
   public IExtensionList? ExtensionList
   {

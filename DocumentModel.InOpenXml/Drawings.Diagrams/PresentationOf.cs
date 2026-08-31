@@ -11,6 +11,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Axis
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Axis))]
   public AxisType? Axis
   {
@@ -23,6 +24,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Data Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.PointType))]
   public ElementType? PointType
   {
@@ -35,6 +37,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Hide Last Transition
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.HideLastTrans))]
   public Boolean? HideLastTrans
   {
@@ -47,6 +50,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Start
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Start))]
   public Int32? Start
   {
@@ -59,6 +63,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Count
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Count))]
   public UInt32? Count
   {
@@ -71,6 +76,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   Step
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Step))]
   public Int32? Step
   {
@@ -83,6 +89,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.PresentationOf.ExtensionList))]
   public IExtensionList? ExtensionList
   {

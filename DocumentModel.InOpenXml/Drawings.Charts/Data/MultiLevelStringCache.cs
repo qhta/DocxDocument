@@ -11,6 +11,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   /// <summary>
   ///   Number of points in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringCache.PointCount))]
   public UInt32? PointCount
   {
@@ -23,6 +24,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   /// <summary>
   ///   Collection of levels defining the hierarchical string data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Level))]
   public Levels? Levels
   {
@@ -35,6 +37,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   /// <summary>
   ///   Collection of extension elements for additional cache customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {

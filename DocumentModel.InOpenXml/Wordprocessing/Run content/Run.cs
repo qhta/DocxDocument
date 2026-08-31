@@ -41,6 +41,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// <summary>
   ///   Revision Identifier for Run Properties
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Run.RsidRunProperties))]
   public HexInt? RsidProps
   {
@@ -53,6 +54,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// <summary>
   ///   Revision Identifier for Run Deletion
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Run.RsidRunDeletion))]
   public HexInt? RsidDel
   {
@@ -65,6 +67,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// <summary>
   ///   Revision Identifier for Run
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Run.RsidRunAddition))]
   public HexInt? RsidAdd
   {
@@ -79,6 +82,7 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   ///   after all style formatting has been applied to the text. These properties are defined as direct formatting, 
   ///   since they are directly applied to the run and supersede any formatting from styles..
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Run.RunProperties))]
   public RunProperties? RunProperties
   {

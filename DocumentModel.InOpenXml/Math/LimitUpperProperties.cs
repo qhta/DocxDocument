@@ -11,6 +11,7 @@ public partial class LimitUpperProperties: ModelElement<DXM.LimitUpperProperties
   /// <summary>
   ///   ControlProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.LimitUpperProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

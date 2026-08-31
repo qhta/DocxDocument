@@ -19,6 +19,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   /// <summary>
   /// Name of the author associated with the revision or document change.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.Person.Author))]
   public string? Author
   {
@@ -31,6 +32,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   /// <summary>
   /// Presence information for the person, providing metadata about user presence and collaboration status.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.Person.PresenceInfo))]
   public PresenceInfo? PresenceInfo
   {

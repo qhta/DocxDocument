@@ -11,6 +11,7 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
   /// <summary>
   ///   Apply 3D shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.TextProperties.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -23,6 +24,7 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
   /// <summary>
   ///   No text in 3D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.TextProperties.FlatText))]
   public FlatText? FlatText
   {

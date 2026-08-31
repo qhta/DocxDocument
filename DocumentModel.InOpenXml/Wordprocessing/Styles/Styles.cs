@@ -54,6 +54,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   /// <summary>
   /// Document default paragraph and run properties, specifying default formatting for paragraphs and text runs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Styles.DocDefaults))]
   public DocDefaults DocDefaults
   {
@@ -71,6 +72,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   /// <summary>
   /// Latent style information, providing metadata and settings for latent styles in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Styles.LatentStyles))]
   public LatentStyles LatentStyles
   {
@@ -82,6 +84,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
   /// <summary>
   /// Collection of defined styles in the document, including paragraph, character, table, and numbering styles.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.Style))]
   public StyleDefinitions StyleDefinitions
   {

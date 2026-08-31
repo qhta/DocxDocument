@@ -21,6 +21,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   /// <summary>
   /// Specifies the start from scratch.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.StartFromScratch))]
   public Boolean? StartFromScratch
   {
@@ -32,6 +33,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   /// <summary>
   /// Specifies the quick access toolbar.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.QuickAccessToolbar))]
   public QuickAccessToolbar? QuickAccessToolbar
   {
@@ -43,6 +45,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   /// <summary>
   /// Specifies the tabs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.Tabs))]
   public Tabs? Tabs
   {
@@ -54,6 +57,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   /// <summary>
   /// Specifies the contextual tabs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.ContextualTabs))]
   public ContextualTabs? ContextualTabs
   {

@@ -11,6 +11,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Name))]
   public string? Name
   {
@@ -22,6 +23,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Reference))]
   public string? Reference
   {
@@ -33,6 +35,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Axis
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Axis))]
   public List<AxisType>? Axis
   {
@@ -44,6 +47,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Data Point Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.PointType))]
   public List<ElementType>? PointType
   {
@@ -55,6 +59,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Hide Last Transition
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.HideLastTrans))]
   public Boolean? HideLastTrans
   {
@@ -66,6 +71,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Start
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Start))]
   public Int32? Start
   {
@@ -77,6 +83,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Count
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Count))]
   public UInt32? Count
   {
@@ -88,6 +95,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   ///   Step
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ForEach.Step))]
   public Int32? Step
   {
@@ -99,6 +107,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Algorithm.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
@@ -110,6 +119,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
@@ -121,6 +131,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Presentation Of.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
@@ -132,6 +143,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Constraints.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
@@ -143,6 +155,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Rule List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
@@ -154,6 +167,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Child For Each.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ChildForEach
   {
@@ -165,6 +179,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Layout Node.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
@@ -176,6 +191,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Choose.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
@@ -187,6 +203,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   /// <summary>
   /// Extension List.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {

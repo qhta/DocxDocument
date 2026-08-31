@@ -11,6 +11,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   /// <summary>
   ///   Formula used to reference the numeric values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberReference.Formula))]
   public string? Formula
   {
@@ -23,6 +24,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   /// <summary>
   ///   Numbering cache containing the referenced numeric values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberReference.NumberingCache))]
   public NumberingCache? NumberingCache
   {
@@ -35,6 +37,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   /// <summary>
   ///   Extension list for additional number reference properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumRefExtensionList))]
   public NumRefExtension? NumRefExtension
   {

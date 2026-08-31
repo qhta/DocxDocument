@@ -13,6 +13,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   /// Name of the document variable, specifying the unique identifier for the variable.
   /// </summary>
   [XmlAttribute]
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentVariable.Name))]
   public string? Name
   {
@@ -26,6 +27,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   /// Value of the document variable, specified as a string.
   /// </summary>
   [XmlAttribute]
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocumentVariable.Val))]
   public string? Value
   {

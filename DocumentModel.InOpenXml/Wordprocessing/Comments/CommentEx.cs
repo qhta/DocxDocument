@@ -12,6 +12,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   /// <summary>
   /// Paragraph identifier (paraId) of the last paragraph in the associated comment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.CommentEx.ParaId))]
   public HexInt? ParaId
   {
@@ -24,6 +25,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   /// <summary>
   /// Paragraph identifier (paraId) of the last paragraph in the parent comment to which the associated comment is a reply.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.CommentEx.ParaIdParent))]
   public HexInt? ParaIdParent
   {
@@ -36,6 +38,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   /// <summary>
   /// Indicates whether the associated comment is marked as done (resolved).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.CommentEx.Done))]
   public bool? Done
   {

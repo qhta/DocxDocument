@@ -11,6 +11,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Text or name of the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Shape properties for the chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Picture options for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -71,6 +76,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Category axis data for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
@@ -83,6 +89,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Values))]
   public Values? Values
   {
@@ -95,6 +102,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Indicates whether bubbles are rendered in 3D.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Bubble3D))]
   public bool? Bubble3D
   {
@@ -107,6 +115,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SurfaceSerExtensionList))]
   public SurfaceSerExtensionList? SurfaceSerExtensionList
   {

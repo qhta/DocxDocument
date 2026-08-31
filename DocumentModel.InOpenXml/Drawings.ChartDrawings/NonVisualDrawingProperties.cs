@@ -11,6 +11,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the unique identifier of the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
@@ -23,6 +24,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Name))]
   public string? Name
   {
@@ -35,6 +37,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies descriptive text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Description))]
   public string? Description
   {
@@ -47,6 +50,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the hidden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
@@ -59,6 +63,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the title.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Title))]
   public string? Title
   {
@@ -71,6 +76,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the hyperlink on click.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
@@ -83,6 +89,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the hyperlink on hover.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.HyperlinkOnHover))]
   public HyperlinkOnHover? HyperlinkOnHover
   {
@@ -95,6 +102,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   /// <summary>
   /// Specifies the non visual drawing properties extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
   public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {

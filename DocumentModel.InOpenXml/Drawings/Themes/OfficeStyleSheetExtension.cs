@@ -23,6 +23,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   /// <summary>
   ///   Additional URI string for the extension, used for custom or application-specific extension identification.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OfficeStyleSheetExtension.Uri))]
   public UriString? Uri
   {

@@ -11,6 +11,7 @@ public partial class CreationId: ModelElement<DXO16D.CreationId>
   /// <summary>
   ///   Unique identifier value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16D.CreationId.Id))]
   public string? Id
   {

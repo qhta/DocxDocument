@@ -11,6 +11,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Gets or sets a value indicating whether the effect is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Visible))]
   public bool? Visible
   {
@@ -23,6 +24,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic blur effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticBlur))]
   public ArtisticBlur? ArtisticBlur
   {
@@ -35,6 +37,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic cement effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticCement))]
   public ArtisticCement? ArtisticCement
   {
@@ -47,6 +50,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic chalk sketch effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticChalkSketch))]
   public ArtisticChalkSketch? ArtisticChalkSketch
   {
@@ -59,6 +63,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic crisscross etching effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticCrisscrossEtching))]
   public ArtisticCrisscrossEtching? ArtisticCrisscrossEtching
   {
@@ -72,6 +77,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic cutout effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticCutout))]
   public ArtisticCutout? ArtisticCutout
   {
@@ -84,6 +90,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic film grain effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticFilmGrain))]
   public ArtisticFilmGrain? ArtisticFilmGrain
   {
@@ -96,6 +103,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic glass effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlass))]
   public ArtisticGlass? ArtisticGlass
   {
@@ -108,6 +116,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic diffused glow effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlowDiffused))]
   public ArtisticGlowDiffused? ArtisticGlowDiffused
   {
@@ -120,6 +129,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic glow edges effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlowEdges))]
   public ArtisticGlowEdges? ArtisticGlowEdges
   {
@@ -132,6 +142,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic light screen effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticLightScreen))]
   public ArtisticLightScreen? ArtisticLightScreen
   {
@@ -144,6 +155,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic line drawing effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticLineDrawing))]
   public ArtisticLineDrawing? ArtisticLineDrawing
   {
@@ -156,6 +168,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic marker effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticMarker))]
   public ArtisticMarker? ArtisticMarker
   {
@@ -168,6 +181,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic mosaic bubbles effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticMosaicBubbles))]
   public ArtisticMosaicBubbles? ArtisticMosaicBubbles
   {
@@ -180,6 +194,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic paint strokes effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPaintStrokes))]
   public ArtisticPaintStrokes? ArtisticPaintStrokes
   {
@@ -192,6 +207,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic paint brush effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPaintBrush))]
   public ArtisticPaintBrush? ArtisticPaintBrush
   {
@@ -204,6 +220,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic pastels smooth effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPastelsSmooth))]
   public ArtisticPastelsSmooth? ArtisticPastelsSmooth
   {
@@ -216,6 +233,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic pencil grayscale effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPencilGrayscale))]
   public ArtisticPencilGrayscale? ArtisticPencilGrayscale
   {
@@ -229,6 +247,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic pencil sketch effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPencilSketch))]
   public ArtisticPencilSketch? ArtisticPencilSketch
   {
@@ -241,6 +260,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic photocopy effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPhotocopy))]
   public ArtisticPhotocopy? ArtisticPhotocopy
   {
@@ -253,6 +273,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic plastic wrap effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPlasticWrap))]
   public ArtisticPlasticWrap? ArtisticPlasticWrap
   {
@@ -265,6 +286,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic texturizer effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticTexturizer))]
   public ArtisticTexturizer? ArtisticTexturizer
   {
@@ -277,6 +299,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Artistic watercolor sponge effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticWatercolorSponge))]
   public ArtisticWatercolorSponge? ArtisticWatercolorSponge
   {
@@ -290,6 +313,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Background removal effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.BackgroundRemoval))]
   public BackgroundRemoval? BackgroundRemoval
   {
@@ -302,6 +326,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Brightness and contrast adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.BrightnessContrast))]
   public BrightnessContrast? BrightnessContrast
   {
@@ -314,6 +339,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Color temperature adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ColorTemperature))]
   public ColorTemperature? ColorTemperature
   {
@@ -326,6 +352,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Saturation adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Saturation))]
   public Percentage? Saturation
   {
@@ -338,6 +365,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   /// <summary>
   /// Sharpen or soften adjustment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.SharpenSoften))]
   public Int32? SharpenSoften
   {

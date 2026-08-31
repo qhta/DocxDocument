@@ -12,6 +12,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Size of the frame, specified as a width or height value depending on the frameset orientation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.FrameSize))]
   public UInt32? FrameSize
   {
@@ -24,6 +25,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Name of the frame, used for identification and targeting within the frameset.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
@@ -36,6 +38,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Source file for the frame, specifying the external content to be displayed within the frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.SourceFileReference))]
   public SourceReference? SourceFileReference
   {
@@ -48,6 +51,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Left and right margin for the frame, specified in pixels.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.MarginWidth))]
   public UInt32? MarginWidth
   {
@@ -60,6 +64,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Top and bottom margin for the frame, specified in pixels.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.MarginHeight))]
   public UInt32? MarginHeight
   {
@@ -72,6 +77,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Scrollbar display option for the frame, specifying visibility and behavior of scrollbars.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.ScrollbarVisibility))]
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
@@ -84,6 +90,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Indicates whether the frame cannot be resized by the user.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.NoResizeAllowed))]
   public bool? NoResizeAllowed
   {
@@ -96,6 +103,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   /// <summary>
   /// Indicates whether the frame maintains a link to an existing external file.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Frame.LinkedToFile))]
   public bool? LinkedToFile
   {

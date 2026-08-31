@@ -11,6 +11,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   /// <summary>
   ///   Default formatting properties for shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ShapeDefault))]
   public ShapeDefault? ShapeDefault
   {
@@ -23,6 +24,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   /// <summary>
   ///   Default formatting properties for lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.LineDefault))]
   public LineDefault? LineDefault
   {
@@ -35,6 +37,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   /// <summary>
   ///   Default formatting properties for text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.TextDefault))]
   public TextDefault? TextDefault
   {
@@ -47,6 +50,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   /// <summary>
   /// List of extensions for future extensions of the element type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ExtensionList))]
   public ExtensionList? ExtensionList
   {

@@ -13,6 +13,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Index of the data point within the series or collection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.Index))]
   public UInt32? Index
   {
@@ -25,6 +26,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Indicates whether the data point should be inverted if its value is negative.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.InvertIfNegative))]
   public bool? InvertIfNegative
   {
@@ -37,6 +39,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Marker configuration for the data point, used in line and scatter charts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.Marker))]
   public Marker? Marker
   {
@@ -49,6 +52,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Indicates whether the data point is rendered as a 3D bubble (for bubble charts).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.Bubble3D))]
   public bool? Bubble3D
   {
@@ -61,6 +65,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Explosion value for the data point, used in pie and doughnut charts to separate the slice.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.Explosion))]
   public UInt32? Explosion
   {
@@ -73,6 +78,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Visual and shape properties for the data point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -85,6 +91,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Picture options for the data point, such as fill or image settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -97,6 +104,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   /// <summary>
   ///   Collection of extension elements for additional data point customization.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataPoint.ExtensionList))]
   public IExtensionList? ExtensionList
   {

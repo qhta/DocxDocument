@@ -32,6 +32,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   /// <summary>
   /// Specifies the geo data entity query.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQueryResult.GeoDataEntityQuery))]
   public GeoDataEntityQuery? GeoDataEntityQuery
   {
@@ -44,6 +45,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   /// <summary>
   /// Specifies the geo data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQueryResult.GeoData))]
   public GeoData? GeoData
   {

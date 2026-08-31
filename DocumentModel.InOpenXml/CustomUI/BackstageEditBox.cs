@@ -13,6 +13,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Id))]
   public String? Id
   {
@@ -24,6 +25,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -35,6 +37,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Tag))]
   public String? Tag
   {
@@ -46,6 +49,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the alignment of the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -57,6 +61,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the expansion position in the Backstage layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Expand))]
   public Expand? Expand
   {
@@ -68,6 +73,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Enabled))]
   public Boolean? Enabled
   {
@@ -79,6 +85,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -90,6 +97,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Label))]
   public String? Label
   {
@@ -101,6 +109,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetLabel))]
   public String? GetLabel
   {
@@ -112,6 +121,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Visible))]
   public Boolean? Visible
   {
@@ -123,6 +133,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetVisible))]
   public String? GetVisible
   {
@@ -134,6 +145,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Keytip))]
   public String? Keytip
   {
@@ -145,6 +157,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetKeytip))]
   public String? GetKeytip
   {
@@ -156,6 +169,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback that returns the current text value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetText))]
   public String? GetText
   {
@@ -167,6 +181,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the callback invoked when the text value changes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.OnChange))]
   public String? OnChange
   {
@@ -178,6 +193,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies the maximum number of characters allowed in the text value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.MaxLength))]
   public int? MaxLength
   {
@@ -189,6 +205,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   /// <summary>
   /// Specifies sample text used to size the edit box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.SizeString))]
   public String? SizeString
   {

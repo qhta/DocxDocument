@@ -12,6 +12,7 @@ public partial class Rules : ModelElementCollection<Rule, DXVO.Rules, DXVO.Rule>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Rules.Extension))]
   public ExtensionHandlingBehavior? Extension
   {

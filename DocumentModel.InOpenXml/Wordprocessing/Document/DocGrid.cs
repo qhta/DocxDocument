@@ -12,6 +12,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   /// <summary>
   /// Document grid type, specifying the kind of grid used for text layout (e.g., none, lines, lines and characters, snap to characters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocGrid.Type))]
   public DocGridType? Type
   {
@@ -24,6 +25,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   /// <summary>
   /// Line pitch for the document grid, specifying the vertical spacing between grid lines in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocGrid.LinePitch))]
   public Twips? LinePitch
   {
@@ -36,6 +38,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   /// <summary>
   /// Character pitch for the document grid, specifying the horizontal spacing between grid characters in twips.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DocGrid.CharacterSpace))]
   public Twips? CharacterSpace
   {

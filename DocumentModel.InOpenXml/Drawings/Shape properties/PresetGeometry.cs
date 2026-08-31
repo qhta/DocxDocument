@@ -11,6 +11,7 @@ public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
   /// <summary>
   ///   Preset shape type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetGeometry.Preset))]
   public BuiltInShapeType? Preset
   {
@@ -23,6 +24,7 @@ public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
   /// <summary>
   ///   List of adjustment values for the preset shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetGeometry.AdjustValueList))]
   public AdjustValueList? AdjustValueList
   {

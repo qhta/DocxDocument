@@ -12,6 +12,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   /// <summary>
   /// The left boundary of the fill rectangle, representing the distance from the left edge of the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Left))]
   public Int32? Left
   {
@@ -24,6 +25,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   /// <summary>
   /// The top boundary of the fill rectangle, representing the distance from the top edge of the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Top))]
   public Int32? Top
   {
@@ -36,6 +38,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   /// <summary>
   /// The right boundary of the fill rectangle, representing the distance from the right edge of the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Right))]
   public Int32? Right
   {
@@ -48,6 +51,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   /// <summary>
   /// The bottom boundary of the fill rectangle, representing the distance from the bottom edge of the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Bottom))]
   public Int32? Bottom
   {

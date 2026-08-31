@@ -11,6 +11,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Title data and formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.Title))]
   public Title? Title
   {
@@ -23,6 +24,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Indicates if the chart automatic title has been deleted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.AutoTitleDeleted))]
   public bool? AutoTitleDeleted
   {
@@ -35,6 +37,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Pivot chart format persistence data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.PivotFormats))]
   public PivotFormats? PivotFormats
   {
@@ -47,6 +50,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   3D view settings for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.View3D))]
   public View3D? View3D
   {
@@ -59,6 +63,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   3D floor formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.Floor))]
   public Floor? Floor
   {
@@ -71,6 +76,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   3D side wall formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.SideWall))]
   public SideWall? SideWall
   {
@@ -83,6 +89,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   3D back wall formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.BackWall))]
   public BackWall? BackWall
   {
@@ -95,6 +102,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Plot data and formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.PlotArea))]
   public PlotArea? PlotArea
   {
@@ -107,6 +115,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Legend data and formatting for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.Legend))]
   public Legend? Legend
   {
@@ -119,6 +128,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Indicates if only visible cells are plotted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.PlotVisibleOnly))]
   public bool? PlotVisibleOnly
   {
@@ -131,6 +141,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Specifies how blank cells are plotted on the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.DisplayBlanksAs))]
   public DisplayBlanksAs? DisplayBlanksAs
   {
@@ -143,6 +154,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   /// <summary>
   ///   Indicates if data labels should be rendered over the maximum scale.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Chart.ShowDataLabelsOverMaximum))]
   public bool? ShowDataLabelsOverMaximum
   {

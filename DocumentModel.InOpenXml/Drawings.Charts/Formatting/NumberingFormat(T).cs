@@ -8,6 +8,7 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
   /// <summary>
   ///   Format code that defines how numbers are displayed, such as currency, percentage, or custom patterns.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingFormat.FormatCode))]
   public string? FormatCode { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
@@ -15,6 +16,7 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
   ///   Indicates whether the number format is linked to the source data.
   ///   If true, the format will automatically update to match the source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberingFormat.SourceLinked))]
   public bool? SourceLinked { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }

@@ -11,6 +11,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   Skew ID
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.Id))]
   public string? Id
   {
@@ -35,6 +37,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   Skew Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.On))]
   public bool? On
   {
@@ -47,6 +50,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   Skew Offset
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.Offset))]
   public string? Offset
   {
@@ -59,6 +63,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   Skew Origin
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.Origin))]
   public string? Origin
   {
@@ -71,6 +76,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   /// <summary>
   ///   Skew Perspective Matrix
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Skew.Matrix))]
   public string? Matrix
   {

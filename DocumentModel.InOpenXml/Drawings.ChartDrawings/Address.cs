@@ -20,6 +20,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the address1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.Address1))]
   public string? Address1
   {
@@ -31,6 +32,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the country region.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.CountryRegion))]
   public string? CountryRegion
   {
@@ -42,6 +44,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the admin district1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.AdminDistrict1))]
   public string? AdminDistrict1
   {
@@ -53,6 +56,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the admin district2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.AdminDistrict2))]
   public string? AdminDistrict2
   {
@@ -64,6 +68,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the postal code.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.PostalCode))]
   public string? PostalCode
   {
@@ -75,6 +80,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the locality.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.Locality))]
   public string? Locality
   {
@@ -86,6 +92,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   /// <summary>
   /// Specifies the iso country code.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Address.IsoCountryCode))]
   public string? IsoCountryCode
   {

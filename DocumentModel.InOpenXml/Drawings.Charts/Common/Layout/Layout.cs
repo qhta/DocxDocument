@@ -11,6 +11,7 @@ public partial class Layout: ModelElement<DXDC.Layout>
   /// <summary>
   ///   Manual Layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Layout.ManualLayout))]
   public ManualLayout? ManualLayout
   {
@@ -23,6 +24,7 @@ public partial class Layout: ModelElement<DXDC.Layout>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Layout.ExtensionList))]
   public IExtensionList? ExtensionList
   {

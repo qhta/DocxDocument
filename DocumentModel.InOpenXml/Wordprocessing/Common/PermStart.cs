@@ -24,6 +24,7 @@ public partial class PermStart : MarkupStartRangeElement<DXW.PermStart, DXW.Perm
  /// <summary>
  /// Single user for which this range permission is enabled. The editor can be specified as DOMAIN\username, user@domain.com, or user, depending on the authentication method.
  /// </summary>
- [OpenXmlProperty(nameof(DXW.PermStart.Ed))]
+ [DataMember]
+  [OpenXmlProperty(nameof(DXW.PermStart.Ed))]
  public string? Ed { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }

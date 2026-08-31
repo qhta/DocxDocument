@@ -11,6 +11,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   /// <summary>
   /// Size of the checkbox form field, specified as a string value (e.g., in points or percent).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FormFieldSize))]
   public HPS? FormFieldSize 
   {
@@ -22,6 +23,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   /// <summary>
   /// Indicates whether the checkbox form field should be automatically sized.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AutomaticallySizeFormField))]
   public bool? AutomaticallySizeFormField 
   {
@@ -33,6 +35,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   /// <summary>
   /// Default state of the checkbox form field when the form is loaded (checked or unchecked).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DefaultCheckBoxFormFieldState))]
   public bool? DefaultCheckBoxFormFieldState 
   {
@@ -44,6 +47,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   /// <summary>
   /// Indicates whether the checkbox is currently checked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Checked))]
   public bool? Checked 
   {

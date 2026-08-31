@@ -11,6 +11,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Relation.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   /// <summary>
   ///   Diagram Relationship Source Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Relation.SourceId))]
   public string? SourceId
   {
@@ -35,6 +37,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   /// <summary>
   ///   Diagram Relationship Destination Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Relation.DestinationId))]
   public string? DestinationId
   {
@@ -47,6 +50,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   /// <summary>
   ///   Diagram Relationship Center Shape
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Relation.CenterShapeId))]
   public string? CenterShapeId
   {

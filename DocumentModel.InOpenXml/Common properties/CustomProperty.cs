@@ -67,12 +67,14 @@ public sealed partial class CustomProperty : DocumentProperty
   ///   Property identifier. Should be unique within the document properties.
   ///   In OpenXml property identifiers start from 2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.PropertyId))]
   public override int? PropertyId { get => base.PropertyId; set => base.PropertyId = value; }
 
   /// <summary>
   /// Format identifier (FormatId) for the custom document property in OpenXml.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.FormatId))]
   public Guid? FormatId
   {
@@ -99,6 +101,7 @@ public sealed partial class CustomProperty : DocumentProperty
   /// <see href="https://learn.microsoft.com/en-us/dotnet/api/documentformat.openxml.customproperties.customdocumentproperty.linktarget"/>
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.LinkTarget))]
   public override string? LinkTarget { get => base.LinkTarget; set => base.LinkTarget = value; }
 

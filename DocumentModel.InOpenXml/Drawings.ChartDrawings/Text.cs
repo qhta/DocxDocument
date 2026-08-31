@@ -11,6 +11,7 @@ public partial class Text: ModelElement<DXO16DCD.Text>
   /// <summary>
   /// Specifies the text data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Text.TextData))]
   public TextData? TextData
   {
@@ -23,6 +24,7 @@ public partial class Text: ModelElement<DXO16DCD.Text>
   /// <summary>
   /// Specifies the rich text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Text.RichTextBody))]
   public RichTextBody? RichTextBody
   {

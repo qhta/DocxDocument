@@ -13,6 +13,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the layout expansion position for the checkbox control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Expand))]
   public Expand? Expand
   {
@@ -24,6 +25,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Description))]
   public String? Description
   {
@@ -35,6 +37,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the control description at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetDescription))]
   public String? GetDescription
   {
@@ -46,6 +49,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the short screen tip text for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Screentip))]
   public String? Screentip
   {
@@ -57,6 +61,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the screen tip text at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetScreentip))]
   public String? GetScreentip
   {
@@ -68,6 +73,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the extended super tip text for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Supertip))]
   public String? Supertip
   {
@@ -79,6 +85,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the super tip text at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetSupertip))]
   public String? GetSupertip
   {
@@ -90,6 +97,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Id))]
   public String? Id
   {
@@ -101,6 +109,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -112,6 +121,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Tag))]
   public String? Tag
   {
@@ -123,6 +133,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.OnAction))]
   public String? OnAction
   {
@@ -134,6 +145,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the pressed state at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetPressed))]
   public String? GetPressed
   {
@@ -145,6 +157,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Enabled))]
   public Boolean? Enabled
   {
@@ -156,6 +169,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -167,6 +181,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Label))]
   public String? Label
   {
@@ -178,6 +193,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the control label at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetLabel))]
   public String? GetLabel
   {
@@ -189,6 +205,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Visible))]
   public Boolean? Visible
   {
@@ -200,6 +217,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetVisible))]
   public String? GetVisible
   {
@@ -211,6 +229,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Keytip))]
   public String? Keytip
   {
@@ -222,6 +241,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip at runtime.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.GetKeytip))]
   public String? GetKeytip
   {

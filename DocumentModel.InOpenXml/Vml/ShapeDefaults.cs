@@ -11,6 +11,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shape ID Optional Storage
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.MaxShapeId))]
   public Int64? MaxShapeId
   {
@@ -22,6 +23,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   style
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
@@ -33,6 +35,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shape Fill Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.BeFilled))]
   public bool? BeFilled
   {
@@ -44,6 +47,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Default Fill Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.FillColor))]
   public DMV.VmlColor? FillColor
   {
@@ -55,6 +59,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shape Stroke Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.IsStroke))]
   public bool? IsStroke
   {
@@ -66,6 +71,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shape Stroke Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.StrokeColor))]
   public DMV.VmlColor? StrokeColor
   {
@@ -77,6 +83,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Allow in Table Cell
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowInCell))]
   public bool? AllowInCell
   {
@@ -88,6 +95,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Allow shape overlap
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowOverlap))]
   public bool? AllowOverlap
   {
@@ -99,6 +107,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Type of Inset Margin
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.InsetMode))]
   public InsetMargin? InsetMode
   {
@@ -111,6 +120,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   ///   Fill.
   /// </summary>
 
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Fill))]
   public Fill? Fill
   {
@@ -122,6 +132,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   ImageData.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ImageData))]
   public ImageData? ImageData
   {
@@ -133,6 +144,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Stroke.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Stroke))]
   public Stroke? Stroke
   {
@@ -144,6 +156,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   TextBox.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.TextBox))]
   public TextBox? TextBox
   {
@@ -155,6 +168,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Shadow))]
   public Shadow? Shadow
   {
@@ -166,6 +180,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Skew.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Skew))]
   public Skew? Skew
   {
@@ -177,6 +192,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Extrusion.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extrusion))]
   public Extrusion? Extrusion
   {
@@ -188,6 +204,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Callout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Callout))]
   public Callout? Callout
   {
@@ -199,6 +216,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Shape Protections.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Lock))]
   public Lock? Lock
   {
@@ -210,6 +228,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   Most Recently Used Colors.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMostRecentlyUsed))]
   public ColorMostRecentlyUsed? ColorMostRecentlyUsed
   {
@@ -221,6 +240,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   UI Default Colors.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMenu))]
   public ColorMenu? ColorMenu
   {
@@ -232,6 +252,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extension))]
   public ExtensionHandlingBehavior? Extension
   {

@@ -20,6 +20,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.OnAction))]
   public String? OnAction
   {
@@ -32,6 +33,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Enabled))]
   public Boolean? Enabled
   {
@@ -44,6 +46,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetEnabled))]
   public String? GetEnabled
   {
@@ -56,6 +59,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Image))]
   public String? Image
   {
@@ -68,6 +72,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ImageMso))]
   public String? ImageMso
   {
@@ -80,6 +85,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetImage))]
   public String? GetImage
   {
@@ -92,6 +98,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether item images are shown in the dropdown list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ShowItemImage))]
   public Boolean? ShowItemImage
   {
@@ -104,6 +111,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the number of items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemCount))]
   public String? GetItemCount
   {
@@ -116,6 +124,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns an item label by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemLabel))]
   public String? GetItemLabel
   {
@@ -128,6 +137,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns an item screen tip by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemScreentip))]
   public String? GetItemScreentip
   {
@@ -140,6 +150,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns an item super tip by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemSupertip))]
   public String? GetItemSupertip
   {
@@ -152,6 +163,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns an item image by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemImage))]
   public String? GetItemImage
   {
@@ -164,6 +176,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns an item identifier by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemID))]
   public String? GetItemID
   {
@@ -176,6 +189,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies sample text used to size the dropdown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.SizeString))]
   public String? SizeString
   {
@@ -188,6 +202,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the selected item identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSelectedItemID))]
   public String? GetSelectedItemID
   {
@@ -200,6 +215,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the selected item index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSelectedItemIndex))]
   public String? GetSelectedItemIndex
   {
@@ -212,6 +228,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether item labels are shown in the dropdown list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ShowItemLabel))]
   public Boolean? ShowItemLabel
   {
@@ -224,6 +241,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Id))]
   public String? Id
   {
@@ -236,6 +254,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.QualifiedId))]
   public String? QualifiedId
   {
@@ -248,6 +267,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Tag))]
   public String? Tag
   {
@@ -260,6 +280,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.IdMso))]
   public String? IdMso
   {
@@ -272,6 +293,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Screentip))]
   public String? Screentip
   {
@@ -284,6 +306,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetScreentip))]
   public String? GetScreentip
   {
@@ -296,6 +319,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Supertip))]
   public String? Supertip
   {
@@ -308,6 +332,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSupertip))]
   public String? GetSupertip
   {
@@ -320,6 +345,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Label))]
   public String? Label
   {
@@ -332,6 +358,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetLabel))]
   public String? GetLabel
   {
@@ -344,6 +371,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -356,6 +384,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -368,6 +397,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -380,6 +410,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -392,6 +423,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Visible))]
   public Boolean? Visible
   {
@@ -404,6 +436,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetVisible))]
   public String? GetVisible
   {
@@ -416,6 +449,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Keytip))]
   public String? Keytip
   {
@@ -428,6 +462,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetKeytip))]
   public String? GetKeytip
   {
@@ -440,6 +475,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -452,6 +488,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -464,6 +501,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ShowImage))]
   public Boolean? ShowImage
   {
@@ -476,6 +514,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetShowImage))]
   public String? GetShowImage
   {

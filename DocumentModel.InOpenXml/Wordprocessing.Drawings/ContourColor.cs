@@ -19,6 +19,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   /// <summary>
   /// The scheme color used for the contour, enabling the use of document-defined color schemes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.ContourColor.SchemeColor))]
   public SchemeColor? SchemeColor
   {

@@ -11,6 +11,7 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
   /// <summary>
   ///   relId
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.DataModelExtensionBlock.RelId))]
   public string? RelId
   {
@@ -23,6 +24,7 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
   /// <summary>
   ///   minVer
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.DataModelExtensionBlock.MinVer))]
   public string? MinVer
   {

@@ -13,6 +13,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   ///   Specifies the name of the application which specified the grammatical settings 
   ///   contained on the attributes for this element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.ApplicationName))]
   public string? ApplicationName
   {
@@ -27,6 +28,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   ///   If specified, applications which support this functionality shall check stylistic rules 
   ///   as well as grammatical ones when checking the grammatical content of this document. 
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.CheckStyle))]
   public bool? CheckStyle
   {
@@ -39,6 +41,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   ///   Specifies the version of the engine that was used to check the grammatical content 
   ///   of the WordprocessingML document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.DllVersion))]
   public Int32? DllVersion
   {
@@ -51,6 +54,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   ///   Specifies a value indicating a unique ID for the writing style engine 
   ///   that was used to check the grammatical content of the WordprocessingML document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.VendorID))]
   public UInt16? VendorID
   {
@@ -62,6 +66,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   /// <summary>
   ///   Specifies the language of the engine used to perform the grammatical content checking.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.Language))]
   public string? Language
   {
@@ -74,6 +79,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   ///   Specifies whether the engine that was used to check the grammatical content 
   ///   of the WordprocessingML document performed natural language-based analysis.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.NaturalLanguageGrammarCheck))]
   public bool? NaturalLanguageGrammarCheck
   {

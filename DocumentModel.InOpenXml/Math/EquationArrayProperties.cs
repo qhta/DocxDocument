@@ -11,6 +11,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   /// <summary>
   ///   Equation Array Base Justification.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.BaseJustification))]
   public VertAlignmentType? BaseJustification
   {
@@ -23,6 +24,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   /// <summary>
   ///   Maximum Distribution.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.MaxDistribution))]
   public bool? MaxDistribution
   {
@@ -35,6 +37,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   /// <summary>
   ///   Object Distribution.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ObjectDistribution))]
   public bool? ObjectDistribution
   {
@@ -47,6 +50,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   /// <summary>
   ///   Row Spacing (Equation Array). The meaning of the value is unspecified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.RowSpacing))]
   public RowSpacing? RowSpacing
   {
@@ -59,6 +63,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   /// <summary>
   ///   Specifies formatting of equation array object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

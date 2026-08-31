@@ -22,6 +22,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   /// <summary>
   /// Specifies the interval closed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Binning.IntervalClosed))]
   public IntervalClosedSide? IntervalClosed
   {
@@ -34,6 +35,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   /// <summary>
   /// Specifies the underflow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Underflow))]
   public string? Underflow
   {
@@ -46,6 +48,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   /// <summary>
   /// Specifies the overflow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Overflow))]
   public string? Overflow
   {
@@ -58,6 +61,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   /// <summary>
   /// Specifies the xsddouble.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Xsddouble))]
   public string? Xsddouble
   {
@@ -70,6 +74,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   /// <summary>
   /// Specifies the bin count xsdunsigned int.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Binning.BinCountXsdunsignedInt))]
   public string? BinCountXsdunsignedInt
   {

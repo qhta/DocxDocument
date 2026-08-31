@@ -22,6 +22,7 @@ public partial class ArtisticCrisscrossEtching: ModelElement<DXO10D.ArtisticCris
   /// <summary>
   /// Pressure applied in the crisscross etching effect, influencing the intensity of the etched lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticCrisscrossEtching.Pressure))]
   public Int32? Pressure
   {

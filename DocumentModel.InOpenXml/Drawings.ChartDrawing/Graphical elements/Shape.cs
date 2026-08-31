@@ -20,6 +20,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Macro name or reference for custom functionality associated with the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Shape.Macro))]
   public string? Macro
   {
@@ -32,6 +33,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Link to external or internal text content for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Shape.TextLink))]
   public string? TextLink
   {
@@ -44,6 +46,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Indicates whether the text within the shape is locked from editing.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Shape.LockText))]
   public bool? LockText
   {
@@ -56,6 +59,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Indicates whether the shape should be published to a server or external destination.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Shape.Published))]
   public bool? Published
   {
@@ -68,6 +72,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Non-visual properties for the shape, including identifiers, names, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.NonVisualShapeProperties))]
   public NonVisualShapeProperties? NonVisualShapeProperties
   {
@@ -81,6 +86,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Visual formatting and properties for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -93,6 +99,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Style settings applied to the shape for appearance customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
@@ -105,6 +112,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   /// <summary>
   /// Text body formatting and content for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.TextBody))]
   public TextBody? TextBody
   {

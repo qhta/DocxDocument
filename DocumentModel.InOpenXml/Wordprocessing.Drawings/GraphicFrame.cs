@@ -25,6 +25,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   /// <summary>
   /// Non-visual properties specific to the graphic frame, such as locking and extension settings for advanced configuration.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrame.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
@@ -38,6 +39,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   /// <summary>
   /// The 2D transformation applied to the graphic frame, including translation, scaling, rotation, and skew, which determines the frame's position and orientation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Transform2D))]
   public Transform2D? Transform2D
   {
@@ -50,6 +52,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   /// <summary>
   /// The graphic content contained within the frame, which may include images, charts, diagrams, or other graphical objects.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Graphic))]
   public Graphic? Graphic
   {

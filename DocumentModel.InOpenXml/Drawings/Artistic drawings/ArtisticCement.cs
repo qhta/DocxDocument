@@ -11,6 +11,7 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
   /// <summary>
   /// Transparency level of the cement effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticCement.Transparancy))]
   public Int32? Transparency
   {
@@ -23,6 +24,7 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
   /// <summary>
   /// Spacing between cracks in the cement effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticCement.CrackSpacing))]
   public Int32? CrackSpacing
   {

@@ -11,6 +11,7 @@ public partial class NormalAutoFit: ModelElement<DXD.NormalAutoFit>
   /// <summary>
   ///   Percentage scale applied to the font size for autofitting text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NormalAutoFit.FontScale))]
   public Int32? FontScale
   {
@@ -23,6 +24,7 @@ public partial class NormalAutoFit: ModelElement<DXD.NormalAutoFit>
   /// <summary>
   ///   Percentage reduction applied to line spacing for autofitting text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NormalAutoFit.LineSpaceReduction))]
   public Int32? LineSpaceReduction
   {

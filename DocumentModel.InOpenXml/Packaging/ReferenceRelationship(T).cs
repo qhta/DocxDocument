@@ -23,6 +23,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   private string? _Id;
 
   /// <summary>Gets the target URI of the relationship.</summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Uri))]
   public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
   private string? _Uri;

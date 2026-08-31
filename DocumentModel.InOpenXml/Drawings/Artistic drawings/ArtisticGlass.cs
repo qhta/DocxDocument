@@ -22,6 +22,7 @@ public partial class ArtisticGlass: ModelElement<DXO10D.ArtisticGlass>
   /// <summary>
   /// Scaling factor for the glass effect, influencing the distortion and texture.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlass.Scaling))]
   public Int32? Scaling
   {

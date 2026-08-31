@@ -11,6 +11,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   /// <summary>
   /// Unique identifier for the connection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionType.Id))]
   public UInt32? Id
   {
@@ -23,6 +24,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   /// <summary>
   /// Index of the connection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionType.Index))]
   public UInt32? Index
   {

@@ -9,6 +9,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   /// <summary>
   ///   TextFormat configuration for Latin script text (e.g., English and other languages based on Latin alphabet).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.LatinFont))]
   public TextFontType? LatinFont 
   {
@@ -20,6 +21,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   /// <summary>
   ///   TextFormat configuration for East Asian script text (e.g., Chinese, Japanese, Korean).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EastAsianFont))]
   public TextFontType? EastAsianFont 
   {
@@ -31,6 +33,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   /// <summary>
   ///   TextFormat configuration for complex script text (e.g., Arabic, Hebrew, South Asian scripts).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ComplexScriptFont))]
   public TextFontType? ComplexScriptFont 
   {
@@ -90,6 +93,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   /// <summary>
   ///   List of extension elements for the scheme font, supporting extensibility and application-specific font data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList 
   {

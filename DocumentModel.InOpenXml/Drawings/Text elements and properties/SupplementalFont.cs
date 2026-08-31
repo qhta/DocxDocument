@@ -11,6 +11,7 @@ public partial class SupplementalFont: ModelElement<DXD.SupplementalFont>
   /// <summary>
   ///   Script identifier for which the font is used.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.SupplementalFont.Script))]
   [XmlAttribute("script")]
   public string? Script
@@ -24,6 +25,7 @@ public partial class SupplementalFont: ModelElement<DXD.SupplementalFont>
   /// <summary>
   ///   Name name for the specified script.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.SupplementalFont.Typeface))]
   [XmlAttribute("typeface")]
   public string? Typeface

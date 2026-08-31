@@ -11,6 +11,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   /// <summary>
   ///   Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Diagram.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   /// <summary>
   ///   Animation Build Step
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Diagram.BuildStep))]
   public DiagramBuildStep? BuildStep
   {

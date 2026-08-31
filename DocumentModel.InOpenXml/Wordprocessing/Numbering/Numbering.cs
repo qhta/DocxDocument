@@ -53,6 +53,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   /// numbering definition which are 'orphaned' (have no associated numbering definition instances). This element is used
   /// by those consumers to indicate their progress (if not complete) in reviewing existing abstract numbering definitions.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NumberingIdMacAtCleanup))]
   public int? LastRevAbstractNumbering
   {
@@ -65,6 +66,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   /// <summary>
   /// Collection of abstract numbering definitions
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.AbstractNum))]
   public AbstractNumberings AbstractNumberings
   {
@@ -77,6 +79,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   /// <summary>
   /// Collection of numbering instances definitions
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.NumberingInstance))]
   public NumberingInstances NumberingInstances
   {

@@ -12,6 +12,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   /// <summary>
   /// Reference to the numbering level applied to the paragraph or list item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingLevelReference))]
   public NumLevel? NumberingLevelReference
   {
@@ -24,6 +25,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   /// <summary>
   /// Reference to the numbering definition instance used for the paragraph or list item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingId))]
   public Int32? NumberingId
   {
@@ -36,6 +38,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   /// <summary>
   /// Previous paragraph numbering properties, enabling tracking and management of numbering revisions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingChange))]
   public NumberingChange? NumberingChange
   {
@@ -48,6 +51,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   /// <summary>
   /// Inserted numbering properties, used to track newly added numbering information as part of revisions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.NumberingProperties.Inserted))]
   public Inserted? Inserted
   {

@@ -26,6 +26,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// <summary>
   /// Indicates whether the border has a shadow effect.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {

@@ -11,6 +11,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   /// <summary>
   ///   Chart Object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Protection.ChartObject))]
   public bool? ChartObject
   {
@@ -23,6 +24,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   /// <summary>
   ///   Data Cannot Be Changed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Protection.Data))]
   public bool? Data
   {
@@ -35,6 +37,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   /// <summary>
   ///   Formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Protection.Formatting))]
   public bool? Formatting
   {
@@ -47,6 +50,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   /// <summary>
   ///   Selection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Protection.Selection))]
   public bool? Selection
   {

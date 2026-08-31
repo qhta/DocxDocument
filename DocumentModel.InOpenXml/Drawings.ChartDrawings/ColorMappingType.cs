@@ -24,6 +24,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the background1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Background1))]
   public ColorSchemeIndex? Background1
   {
@@ -36,6 +37,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the text1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Text1))]
   public ColorSchemeIndex? Text1
   {
@@ -48,6 +50,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the background2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Background2))]
   public ColorSchemeIndex? Background2
   {
@@ -60,6 +63,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the text2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Text2))]
   public ColorSchemeIndex? Text2
   {
@@ -72,6 +76,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent1))]
   public ColorSchemeIndex? Accent1
   {
@@ -84,6 +89,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent2))]
   public ColorSchemeIndex? Accent2
   {
@@ -96,6 +102,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent3.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent3))]
   public ColorSchemeIndex? Accent3
   {
@@ -108,6 +115,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent4.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent4))]
   public ColorSchemeIndex? Accent4
   {
@@ -120,6 +128,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent5.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent5))]
   public ColorSchemeIndex? Accent5
   {
@@ -132,6 +141,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the accent6.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent6))]
   public ColorSchemeIndex? Accent6
   {
@@ -144,6 +154,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Hyperlink))]
   public ColorSchemeIndex? Hyperlink
   {
@@ -156,6 +167,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the followed hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.FollowedHyperlink))]
   public ColorSchemeIndex? FollowedHyperlink
   {
@@ -168,6 +180,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.ExtensionList))]
   public IExtensionList? ExtensionList
   {

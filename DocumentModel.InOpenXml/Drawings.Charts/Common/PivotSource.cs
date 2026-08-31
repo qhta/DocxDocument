@@ -11,6 +11,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   /// <summary>
   ///   Pivot Name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotSource.PivotTableName))]
   public string? PivotTableName
   {
@@ -23,6 +24,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   /// <summary>
   ///   Format ID.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotSource.FormatId))]
   public UInt32? FormatId
   {
@@ -35,6 +37,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotSource.ExtensionList))]
   public IExtensionList? ExtensionList
   {

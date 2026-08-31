@@ -11,6 +11,7 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   /// <summary>
   ///   Index of the string point within the collection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringPoint.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   /// <summary>
   ///   Text value of the string point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringPoint.NumericValue))]
   public string? NumericValue
   {

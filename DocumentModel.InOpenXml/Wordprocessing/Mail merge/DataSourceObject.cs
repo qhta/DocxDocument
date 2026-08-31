@@ -12,6 +12,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// UDL connection string used to connect to the data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.UdlConnectionString))]
   public string? UdlConnectionString
   {
@@ -24,6 +25,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Name of the data source table used for the mail merge.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.DataSourceTableName))]
   public string? DataSourceTableName
   {
@@ -36,6 +38,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// File path reference to the ODSO data source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.SourceReference))]
   public SourceReference? SourceReference
   {
@@ -48,6 +51,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Column delimiter used in the data source, specified as a Unicode value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.ColumnDelimiter))]
   public UInt32? ColumnDelimiter
   {
@@ -60,6 +64,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Type of the ODSO data source (e.g., database, spreadsheet, text file).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.MailMergeSource))]
   public MailMergeSource? MailMergeSource
   {
@@ -72,6 +77,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Indicates whether the first row of the data source contains column names.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.DataSourceObject.FirstRowHeader))]
   public bool? FirstRowHeader
   {
@@ -84,6 +90,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Collection of field map data, specifying how data source fields are mapped to merge fields.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FieldMapData))]
   public FieldMapData? FieldMap
   {
@@ -96,6 +103,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   /// <summary>
   /// Reference to recipient data, specifying an external file or data part containing recipient information.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RecipientDataReference))]
   public RecipientDataReference? RecipientDataReference
   {

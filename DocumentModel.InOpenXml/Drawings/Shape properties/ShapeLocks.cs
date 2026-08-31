@@ -11,6 +11,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows grouping of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -23,6 +24,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows selection of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -35,6 +37,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows rotation of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoRotation))]
   public bool? NoRotation
   {
@@ -47,6 +50,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows changing the aspect ratio of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -59,6 +63,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows moving the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoMove))]
   public bool? NoMove
   {
@@ -71,6 +76,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows resizing the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoResize))]
   public bool? NoResize
   {
@@ -83,6 +89,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows editing the points of the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
@@ -95,6 +102,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows showing adjustment handles on the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
@@ -107,6 +115,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows changing arrowheads on the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
@@ -119,6 +128,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows changing the shape type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
@@ -131,6 +141,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   ///   Disallows editing the shape's text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.NoTextEdit))]
   public bool? NoTextEdit
   {
@@ -143,6 +154,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {

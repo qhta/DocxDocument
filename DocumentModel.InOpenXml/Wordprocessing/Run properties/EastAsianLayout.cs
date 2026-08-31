@@ -12,6 +12,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   /// <summary>
   /// Identifier for the East Asian typography run, used to distinguish multiple layout effects within the same document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
@@ -24,6 +25,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   /// <summary>
   /// Indicates whether two lines in one layout is applied, displaying text as two sub-lines within a single line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
@@ -36,6 +38,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   /// <summary>
   /// Specifies the type of brackets to display around two lines in one layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
@@ -48,6 +51,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   /// <summary>
   /// Indicates whether horizontal text is rotated for vertical layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
@@ -60,6 +64,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   /// <summary>
   /// Indicates whether rotated text is compressed to fit the line height in vertical layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {

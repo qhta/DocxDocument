@@ -11,6 +11,7 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
   /// <summary>
   ///   List of effects applied to the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenEffectsProperties.EffectList))]
   public EffectList? EffectList
   {
@@ -23,6 +24,7 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect composition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenEffectsProperties.EffectDag))]
   public EffectDag? EffectDag
   {

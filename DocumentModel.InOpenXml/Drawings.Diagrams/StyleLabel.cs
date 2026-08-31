@@ -11,6 +11,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   Style Name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Name))]
   public string? Name
   {
@@ -23,6 +24,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   3-D Scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Scene3D))]
   public Scene3D? Scene3D
   {
@@ -35,6 +37,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   3-D Shape Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Shape3D))]
   public Shape3D? Shape3D
   {
@@ -47,6 +50,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   Text Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -59,6 +63,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   Shape Style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Style))]
   public Style? Style
   {
@@ -71,6 +76,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   /// <summary>
   ///   ExtensionList.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {

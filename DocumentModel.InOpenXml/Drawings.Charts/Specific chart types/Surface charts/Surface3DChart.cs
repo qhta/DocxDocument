@@ -11,6 +11,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Indicates whether the chart is rendered as a wireframe.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.Wireframe))]
   public bool? Wireframe
   {
@@ -23,6 +24,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.VaryColors))]
   public bool? VaryColors
   {
@@ -35,6 +37,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Series displayed in the 3D surface chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
@@ -47,6 +50,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Band formats configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
@@ -59,6 +63,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -71,6 +76,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Surface3DChartExtensionList))]
   public Surface3DChartExtensionList? Surface3DChartExtensionList
   {

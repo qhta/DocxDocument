@@ -14,6 +14,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Style type, such as paragraph, character, table, or numbering.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Type))]
   public StyleType? Type { get => _Type; set => UpdateField(ref _Type, value, nameof(Type)); }
   private StyleType? _Type;
@@ -21,6 +22,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Style identifier, used to uniquely identify the style in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
   public string? StyleId { get => _StyleId; set => UpdateField(ref _StyleId, value, nameof(StyleId)); }
   private string? _StyleId;
@@ -28,6 +30,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Style name as displayed in the UI.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
   public string? StyleName { get => _StyleName; set => UpdateField(ref _StyleName, value, nameof(StyleName)); }
   private string? _StyleName;
@@ -35,6 +38,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is the default for its type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Default))]
   public bool? IsDefault { get => _IsDefault; set => UpdateField(ref _IsDefault, value, nameof(IsDefault)); }
   private bool? _IsDefault;
@@ -42,6 +46,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is user-defined.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.CustomStyle))]
   public bool? IsCustom { get => _IsCustom; set => UpdateField(ref _IsCustom, value, nameof(IsCustom)); }
   private bool? _IsCustom;
@@ -49,6 +54,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Parent style identifier, specifying the style on which this style is based.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
   public string? BasedOn { get => _BasedOn; set => UpdateField(ref _BasedOn, value, nameof(BasedOn)); }
   private string? _BasedOn;
@@ -56,6 +62,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Style for the next paragraph, used for automatic style transitions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
   public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateField(ref _NextParagraphStyle, value, nameof(NextParagraphStyle)); }
   private string? _NextParagraphStyle;
@@ -63,6 +70,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Linked style reference, specifying a related style for linking purposes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
   public string? LinkedStyle { get => _LinkedStyle; set => UpdateField(ref _LinkedStyle, value, nameof(LinkedStyle)); }
   private string? _LinkedStyle;
@@ -70,6 +78,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether user formatting is automatically merged into the style definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.AutoRedefine))]
   [DefaultValue(false)]
   public Boolean? IsAutoRedefined { get => _IsAutoRedefined; set => UpdateField(ref _IsAutoRedefined, value, nameof(IsAutoRedefined)); }
@@ -141,6 +150,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Optional user interface sorting order, specifying the priority of the style in the UI.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.UIPriority))]
   public Int32? UIPriority { get => _UIPriority; set => UpdateField(ref _UIPriority, value, nameof(UIPriority)); }
   private Int32? _UIPriority;
@@ -148,6 +158,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is a primary style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PrimaryStyle))]
   [DefaultValue(false)]
   public Boolean IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value, nameof(IsPrimary)); }
@@ -156,6 +167,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style cannot be applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Locked))]
   [DefaultValue(false)]
   public Boolean IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value, nameof(IsLocked)); }
@@ -164,6 +176,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is used for e-mail message text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Personal))]
   public Boolean IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value, nameof(IsPersonal)); }
 
@@ -173,6 +186,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is used for e-mail message composition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalCompose))]
   [DefaultValue(false)]
   public Boolean IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value, nameof(IsPersonalCompose)); }
@@ -181,6 +195,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is used for e-mail message replies.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalReply))]
   [DefaultValue(false)]
   public Boolean IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value, nameof(IsPersonalReply)); }
@@ -189,6 +204,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Revision identifier for the style definition, used for change tracking.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Rsid))]
   public HexInt? Rsid { get => _Rsid; set => UpdateField(ref _Rsid, value, nameof(Rsid)); }
   private HexInt? _Rsid;

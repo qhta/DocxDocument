@@ -11,6 +11,7 @@ public partial class Drawing: ModelElement<DXOD.Drawing>
   /// <summary>
   ///   ShapeTree.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.Drawing.ShapeTree))]
   public ShapeTree? ShapeTree
   {

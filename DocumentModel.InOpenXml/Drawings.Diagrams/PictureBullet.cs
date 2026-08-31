@@ -11,6 +11,7 @@ public partial class PictureBullet: ModelElement<DXD.PictureBullet>
   /// <summary>
   ///   Image used for the picture bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PictureBullet.Blip))]
   public Blip? Blip
   {

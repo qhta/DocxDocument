@@ -11,6 +11,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   /// <summary>
   ///   Format code applied to the numeric data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberDataType.FormatCode))]
   public string? FormatCode
   {
@@ -23,6 +24,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   /// <summary>
   ///   Number of points in the data set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.NumberDataType.PointCount))]
   public UInt32? PointCount
   {

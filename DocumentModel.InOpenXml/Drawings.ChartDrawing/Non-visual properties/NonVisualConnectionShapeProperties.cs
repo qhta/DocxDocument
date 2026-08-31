@@ -12,6 +12,7 @@ public partial class
   /// <summary>
   /// Specifies locking options that restrict editing or manipulation of the connection shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
@@ -24,6 +25,7 @@ public partial class
   /// <summary>
   /// Defines the starting connection point for the connection shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
@@ -36,6 +38,7 @@ public partial class
   /// <summary>
   /// Defines the ending connection point for the connection shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.EndConnection))]
   public ConnectionType? EndConnection
   {

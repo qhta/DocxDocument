@@ -12,6 +12,7 @@ public partial class HyperlinkOnMouseOver: ModelElement<DXD.HyperlinkOnMouseOver
   /// <summary>
   ///   Embedded sound to play when the hyperlink is activated on mouse over, providing audio feedback for interactive elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnMouseOver.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
@@ -24,6 +25,7 @@ public partial class HyperlinkOnMouseOver: ModelElement<DXD.HyperlinkOnMouseOver
   /// <summary>
   ///   List of extension elements for the mouse-over hyperlink, supporting extensibility and application-specific hyperlink data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HyperlinkOnMouseOver.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {

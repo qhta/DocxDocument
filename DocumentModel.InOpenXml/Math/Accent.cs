@@ -12,6 +12,7 @@ public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
   /// <summary>
   ///   Specifies formatting properties of accent function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Accent.AccentProperties))]
   public AccentProperties? AccentProperties
   {
@@ -24,6 +25,7 @@ public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of accent function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Accent.Base))]
   public Base? Base
   {

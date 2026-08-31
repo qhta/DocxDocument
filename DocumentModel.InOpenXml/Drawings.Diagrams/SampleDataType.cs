@@ -11,6 +11,7 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
   /// <summary>
   ///   Use Default
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.SampleDataType.UseDefault))]
   public bool? UseDefault
   {
@@ -23,6 +24,7 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
   /// <summary>
   ///   Data Model.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.SampleDataType.DataModel))]
   public DataModel? DataModel
   {

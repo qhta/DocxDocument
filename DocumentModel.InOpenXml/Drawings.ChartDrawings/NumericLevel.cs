@@ -11,6 +11,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   /// <summary>
   /// Specifies the pt count.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.PtCount))]
   public UInt32? PtCount
   {
@@ -23,6 +24,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   /// <summary>
   /// Specifies the format code.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.FormatCode))]
   public string? FormatCode
   {
@@ -35,6 +37,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   /// <summary>
   /// Specifies the name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.Name))]
   public string? Name
   {

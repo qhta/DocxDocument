@@ -11,6 +11,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   /// <summary>
   ///   DropZoneFilter.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneFilter))]
   public bool? DropZoneFilter
   {
@@ -23,6 +24,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   /// <summary>
   ///   DropZoneCategories.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneCategories))]
   public bool? DropZoneCategories
   {
@@ -35,6 +37,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   /// <summary>
   ///   DropZoneData.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneData))]
   public bool? DropZoneData
   {
@@ -47,6 +50,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   /// <summary>
   ///   DropZoneSeries.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneSeries))]
   public bool? DropZoneSeries
   {
@@ -59,6 +63,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   /// <summary>
   ///   DropZonesVisible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZonesVisible))]
   public bool? DropZonesVisible
   {

@@ -11,6 +11,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   /// <summary>
   ///   Radical Properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Radical.RadicalProperties))]
   public RadicalProperties? RadicalProperties
   {
@@ -23,6 +24,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   /// <summary>
   ///   Degree.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Radical.Degree))]
   public Degree? Degree
   {
@@ -35,6 +37,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   /// <summary>
   ///   Specifies the argument of radical function.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Radical.Base))]
   public Base? Base
   {

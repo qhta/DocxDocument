@@ -11,6 +11,7 @@ public partial class LevelReference: ModelElement<DXO13DC.LevelReference>
   /// <summary>
   ///   Sequence of references defining the level data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.LevelReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {

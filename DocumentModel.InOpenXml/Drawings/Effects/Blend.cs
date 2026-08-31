@@ -10,14 +10,16 @@ public partial class Blend : ModelElement<DXD.Blend>
  /// <summary>
  /// Blend mode used to combine effects.
  /// </summary>
- [OpenXmlProperty(nameof(DXD.Blend.BlendMode))]
+ [DataMember]
+  [OpenXmlProperty(nameof(DXD.Blend.BlendMode))]
  public BlendMode? BlendMode { get => _BlendMode ??= (BlendMode?)GetProperty<BlendMode?>(GetBackstageElement()?.BlendMode); set => UpdateField(ref _BlendMode, value, nameof(BlendMode)); }
  private BlendMode? _BlendMode;
 
  /// <summary>
  /// Effect container that is blended using the specified blend mode.
  /// </summary>
- [OpenXmlProperty(nameof(DXD.Blend.EffectContainer))]
+ [DataMember]
+  [OpenXmlProperty(nameof(DXD.Blend.EffectContainer))]
  public EffectContainer? EffectContainer { get => _EffectContainer ??= (EffectContainer?)GetProperty<EffectContainer?>(GetBackstageElement()?.EffectContainer); set => UpdateField(ref _EffectContainer, value, nameof(EffectContainer)); }
  private EffectContainer? _EffectContainer;
 }

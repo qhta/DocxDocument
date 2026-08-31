@@ -11,6 +11,7 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlGridlinesElement.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlGridlinesElement.ExtensionList))]
   public IExtensionList? ExtensionList
   {

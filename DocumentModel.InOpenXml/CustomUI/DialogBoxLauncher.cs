@@ -19,6 +19,7 @@ public partial class DialogBoxLauncher: ModelElement<DXO10CUI.DialogBoxLauncher>
   /// <summary>
   /// Specifies the button displayed in the dialog box launcher area.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DialogBoxLauncher.ButtonRegular))]
   public ButtonRegular? ButtonRegular
   {

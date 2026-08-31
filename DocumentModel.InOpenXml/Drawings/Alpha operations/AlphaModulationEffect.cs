@@ -11,6 +11,7 @@ public partial class AlphaModulationEffect : ModelElement<DXD.AlphaModulationEff
   /// <summary>
   /// Effect container that defines the parameters for alpha modulation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaModulationEffect.EffectContainer))]
   public EffectContainer? EffectContainer
   {

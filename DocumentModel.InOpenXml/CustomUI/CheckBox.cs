@@ -13,6 +13,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns the checked state.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetPressed))]
   public String? GetPressed
   {
@@ -24,6 +25,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback invoked when the control action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.OnAction))]
   public String? OnAction
   {
@@ -35,6 +37,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Enabled))]
   public Boolean? Enabled
   {
@@ -46,6 +49,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -57,6 +61,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Description))]
   public String? Description
   {
@@ -68,6 +73,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetDescription))]
   public String? GetDescription
   {
@@ -79,6 +85,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Id))]
   public String? Id
   {
@@ -90,6 +97,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -101,6 +109,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Tag))]
   public String? Tag
   {
@@ -112,6 +121,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.IdMso))]
   public String? IdMso
   {
@@ -123,6 +133,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Screentip))]
   public String? Screentip
   {
@@ -134,6 +145,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetScreentip))]
   public String? GetScreentip
   {
@@ -145,6 +157,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Supertip))]
   public String? Supertip
   {
@@ -156,6 +169,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetSupertip))]
   public String? GetSupertip
   {
@@ -167,6 +181,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Label))]
   public String? Label
   {
@@ -178,6 +193,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetLabel))]
   public String? GetLabel
   {
@@ -189,6 +205,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -200,6 +217,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -211,6 +229,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -222,6 +241,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -233,6 +253,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Visible))]
   public Boolean? Visible
   {
@@ -244,6 +265,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetVisible))]
   public String? GetVisible
   {
@@ -255,6 +277,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Keytip))]
   public String? Keytip
   {
@@ -266,6 +289,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.GetKeytip))]
   public String? GetKeytip
   {

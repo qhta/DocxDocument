@@ -11,6 +11,7 @@ public partial class DropLines: ModelElement<DXDC.DropLines>
   /// <summary>
   /// Chart shape properties for the drop lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DropLines.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {

@@ -12,6 +12,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   /// <summary>
   /// Last known date in XML Schema DateTime format, specifying the most recently selected or stored date value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDate.FullDate))]
   public DateTime? FullDate
   {
@@ -24,6 +25,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   /// <summary>
   /// Date display mask, specifying the format string used to display the date in the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDate.DateFormat))]
   public string? DateFormat
   {
@@ -36,6 +38,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   /// <summary>
   /// Date picker language ID, specifying the locale for date formatting and calendar display.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDate.LanguageId))]
   public string? LanguageId
   {
@@ -48,6 +51,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   /// <summary>
   /// Custom XML data date storage format, specifying how the date is stored in the underlying XML data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDate.SdtDateMappingType))]
   public DateFormat? SdtDateMappingType
   {
@@ -60,6 +64,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   /// <summary>
   /// Date picker calendar type, specifying the calendar system used for date selection (e.g., Gregorian, Hijri).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentDate.Calendar))]
   public Calendar? Calendar
   {

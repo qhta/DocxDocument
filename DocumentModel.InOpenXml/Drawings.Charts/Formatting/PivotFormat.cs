@@ -11,6 +11,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   /// <summary>
   /// Index of the pivot format in the collection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   /// <summary>
   /// Shape properties applied to the pivot element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -35,6 +37,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   /// <summary>
   /// Marker properties for the data point.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Marker))]
   public Marker? Marker
   {
@@ -47,6 +50,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   /// <summary>
   /// Data label associated with the pivot format.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotFormat.DataLabel))]
   public DataLabel? DataLabel
   {
@@ -59,6 +63,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   /// <summary>
   /// Extensibility container for future feature extensions.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ExtensionList))]
   public IExtensionList? ExtensionList
   {

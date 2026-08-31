@@ -12,6 +12,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   /// <summary>
   /// Name of the command associated with the keyboard customization.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandName))]
   public string? CommandName
   {
@@ -24,6 +25,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   /// <summary>
   /// Index of the command, represented as a hexadecimal character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandIndex))]
   public HexChar? CommandIndex
   {
@@ -36,6 +38,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   /// <summary>
   /// Argument for the command, represented as a hexadecimal character.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.Argument))]
   public HexChar? Argument
   {

@@ -20,6 +20,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the size mode of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Size))]
   public Size? Size
   {
@@ -31,6 +32,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetSize))]
   public String? GetSize
   {
@@ -42,6 +44,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Description))]
   public String? Description
   {
@@ -53,6 +56,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns description.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetDescription))]
   public String? GetDescription
   {
@@ -64,6 +68,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether content is refreshed when the list is opened.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
@@ -75,6 +80,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the number of columns.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Columns))]
   public int? Columns
   {
@@ -86,6 +92,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the number of rows.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Rows))]
   public int? Rows
   {
@@ -97,6 +104,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the width of each item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ItemWidth))]
   public int? ItemWidth
   {
@@ -108,6 +116,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the height of each item.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ItemHeight))]
   public int? ItemHeight
   {
@@ -119,6 +128,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemWidth))]
   public String? GetItemWidth
   {
@@ -130,6 +140,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item height.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemHeight))]
   public String? GetItemHeight
   {
@@ -141,6 +152,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether item labels are shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowItemLabel))]
   public Boolean? ShowItemLabel
   {
@@ -152,6 +164,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether the control is shown in the ribbon.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowInRibbon))]
   public GalleryShowInRibbon? ShowInRibbon
   {
@@ -163,6 +176,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback invoked when action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.OnAction))]
   public String? OnAction
   {
@@ -174,6 +188,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Enabled))]
   public Boolean? Enabled
   {
@@ -185,6 +200,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetEnabled))]
   public String? GetEnabled
   {
@@ -196,6 +212,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Image))]
   public String? Image
   {
@@ -207,6 +224,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ImageMso))]
   public String? ImageMso
   {
@@ -218,6 +236,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetImage))]
   public String? GetImage
   {
@@ -229,6 +248,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether item images are shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowItemImage))]
   public Boolean? ShowItemImage
   {
@@ -240,6 +260,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item count.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemCount))]
   public String? GetItemCount
   {
@@ -251,6 +272,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemLabel))]
   public String? GetItemLabel
   {
@@ -262,6 +284,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemScreentip))]
   public String? GetItemScreentip
   {
@@ -273,6 +296,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemSupertip))]
   public String? GetItemSupertip
   {
@@ -284,6 +308,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemImage))]
   public String? GetItemImage
   {
@@ -295,6 +320,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns item id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetItemID))]
   public String? GetItemID
   {
@@ -306,6 +332,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies sample text used to size the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.SizeString))]
   public String? SizeString
   {
@@ -317,6 +344,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns selected item id.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetSelectedItemID))]
   public String? GetSelectedItemID
   {
@@ -328,6 +356,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns selected item index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetSelectedItemIndex))]
   public String? GetSelectedItemIndex
   {
@@ -339,6 +368,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Id))]
   public String? Id
   {
@@ -350,6 +380,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.QualifiedId))]
   public String? QualifiedId
   {
@@ -361,6 +392,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Tag))]
   public String? Tag
   {
@@ -372,6 +404,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.IdMso))]
   public String? IdMso
   {
@@ -383,6 +416,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Screentip))]
   public String? Screentip
   {
@@ -394,6 +428,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns screentip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetScreentip))]
   public String? GetScreentip
   {
@@ -405,6 +440,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Supertip))]
   public String? Supertip
   {
@@ -416,6 +452,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns supertip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetSupertip))]
   public String? GetSupertip
   {
@@ -427,6 +464,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Label))]
   public String? Label
   {
@@ -438,6 +476,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetLabel))]
   public String? GetLabel
   {
@@ -449,6 +488,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -460,6 +500,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -471,6 +512,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -482,6 +524,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -493,6 +536,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Visible))]
   public Boolean? Visible
   {
@@ -504,6 +548,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetVisible))]
   public String? GetVisible
   {
@@ -515,6 +560,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Keytip))]
   public String? Keytip
   {
@@ -526,6 +572,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns keytip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetKeytip))]
   public String? GetKeytip
   {
@@ -537,6 +584,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -548,6 +596,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns show label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -559,6 +608,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowImage))]
   public Boolean? ShowImage
   {
@@ -570,6 +620,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   /// <summary>
   /// Specifies the callback that returns show image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.GetShowImage))]
   public String? GetShowImage
   {

@@ -11,6 +11,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Specifies the grouping type for the area chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChart.Grouping))]
   public Grouping? Grouping
   {
@@ -23,6 +24,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.AreaChart.VaryColors))]
   public bool? VaryColors
   {
@@ -35,6 +37,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Area chart series displayed in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
   public AreaChartSeriesList? AreaChartSeries
   {
@@ -47,6 +50,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -59,6 +63,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
@@ -71,6 +76,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -83,6 +89,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AreaChartExtensionList))]
   public AreaChartExtension? AreaChartExtension
   {

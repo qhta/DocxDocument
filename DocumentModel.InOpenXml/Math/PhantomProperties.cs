@@ -16,6 +16,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   Whether the element is absent or present without the val attribute, 
   ///   the default of the val attribute is 1 meaning that this property is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ShowPhantom))]
   public bool? ShowPhantom
   {
@@ -33,6 +34,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this property is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroWidth))]
   public bool? ZeroWidth
   {
@@ -50,6 +52,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this property is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroAscent))]
   public bool? ZeroAscent
   {
@@ -67,6 +70,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this property is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroDescent))]
   public bool? ZeroDescent
   {
@@ -87,6 +91,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   ///   When the element is present and the val attribute is absent, 
   ///   the default of the val attribute is 1 meaning that this property is applied.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.Transparent))]
   public bool? Transparent
   {
@@ -99,6 +104,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   /// <summary>
   ///   Specifies formatting of phantom object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {

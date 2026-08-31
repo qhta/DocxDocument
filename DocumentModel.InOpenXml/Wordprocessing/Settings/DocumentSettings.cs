@@ -50,6 +50,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:activeWritingStyle
   /// </remarks>
   [MultiCategory("Proofing")]
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.ActiveWritingStyle), Order = 22)]
   public ActiveWritingStyles ActiveWritingStyles
   {
@@ -65,6 +66,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:alignBordersAndEdges
   /// </remarks>
   [MultiCategory("Page layout")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AlignBorderAndEdges), Order = 16)]
   public bool? AlignBorderAndEdges
   {
@@ -80,6 +82,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:alwaysMergeEmptyNamespace
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AlwaysMergeEmptyNamespace), Order = 76)]
   public bool? AlwaysMergeEmptyNamespace
   {
@@ -95,6 +98,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:alwaysShowPlaceholderText
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AlwaysShowPlaceholderText), Order = 70)]
   public bool? AlwaysShowPlaceholderText
   {
@@ -110,6 +114,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:attachedSchema
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.AttachedSchema), Order = 84
   )]
   public AttachedSchemas? AttachedSchemas
@@ -126,6 +131,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:attachedTemplate
   /// </remarks>
   [MultiCategory("Template")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AttachedTemplate), Order = 25)]
   public AttachedTemplate? AttachedTemplate
   {
@@ -141,6 +147,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:autoFormatOverride
   /// </remarks>
   [MultiCategory("Protection")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AutoFormatOverride), Order = 36)]
   public bool? AutoFormatOverride
   {
@@ -156,6 +163,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:autoHyphenation
   /// </remarks>
   [MultiCategory("Hyphenation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.AutoHyphenation), Order = 40)]
   public bool? AutoHyphenation
   {
@@ -171,6 +179,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:bookFoldPrinting
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldPrinting), Order = 50)]
   public bool? BookFoldPrinting
   {
@@ -186,6 +195,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:bookFoldPrintingSheets
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldPrintingSheets), Order = 51)]
   public short? BookFoldPrintingSheets
   {
@@ -201,6 +211,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:bookFoldRevPrinting
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BookFoldReversePrinting), Order = 49)]
   public bool? BookFoldReversePrinting
   {
@@ -216,6 +227,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:bordersDoNotSurroundFooter
   /// </remarks>
   [MultiCategory("Page layout")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BordersDoNotSurroundFooter), Order = 18)]
   public bool? BordersDoNotSurroundFooter
   {
@@ -231,6 +243,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:bordersDoNotSurroundHeader
   /// </remarks>
   [MultiCategory("Page layout")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.BordersDoNotSurroundHeader), Order = 17)]
   public bool? BordersDoNotSurroundHeader
   {
@@ -246,6 +259,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:captions
   /// </remarks>
   [MultiCategory("Captions")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Captions), Order = 90)]
   public Captions? Captions
   {
@@ -261,6 +275,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:characterSpacingControl
   /// </remarks>
   [MultiCategory("Wordprocessing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.CharacterSpacingControl), Order = 61)]
   public CharacterSpacing? CharacterSpacingControl
   {
@@ -276,6 +291,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:clickAndTypeStyle
   /// </remarks>
   [MultiCategory("Styling")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ClickAndTypeStyle), Order = 46)]
   public string? ClickAndTypeStyle
   {
@@ -291,6 +307,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:clrSchemeMapping
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ColorSchemeMapping), Order = 86)]
   public ColorSchemeMapping? ColorSchemeMapping
   {
@@ -306,6 +323,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:consecutiveHyphenLimit
   /// </remarks>
   [MultiCategory("Hyphenation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ConsecutiveHyphenLimit), Order = 41)]
   public ushort? ConsecutiveHyphenLimit
   {
@@ -321,6 +339,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:decimalSymbol
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DecimalSymbol), Order = 95)]
   public string? DecimalSymbol
   {
@@ -336,6 +355,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:defaultTableStyle
   /// </remarks>
   [MultiCategory("Styling")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DefaultTableStyle), Order = 47)]
   public string? DefaultTableStyle
   {
@@ -351,6 +371,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:defaultTabStop
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DefaultTabStop), Order = 39)]
   [MaxValue(Int16.MaxValue)]
   public Twips? DefaultTabStop
@@ -368,6 +389,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:displayBackgroundShape
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayBackgroundShape), Order = 7)]
   public bool? DisplayBackgroundShape
   {
@@ -383,6 +405,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:displayHorizontalDrawingGridEvery
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayHorizontalDrawingGrid), Order = 54)]
   public int? DisplayHorizontalDrawingGrid
   {
@@ -398,6 +421,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:displayVerticalDrawingGridEvery
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DisplayVerticalDrawingGrid), Order = 55)]
   public int? DisplayVerticalDrawingGrid
   {
@@ -413,6 +437,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:documentProtection
   /// </remarks>
   [MultiCategory("Protection")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DocumentProtection), Order = 35)]
   public DocumentProtection? DocumentProtection
   {
@@ -428,6 +453,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:documentType
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DocumentType), Order = 29)]
   public DocumentType? DocumentType
   {
@@ -443,6 +469,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotAutoCompressPictures
   /// </remarks>
   [MultiCategory("Images")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotAutoCompressPictures), Order = 88)]
   public bool? DoNotAutoCompressPictures
   {
@@ -458,6 +485,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotDemarcateInvalidXml
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotDemarcateInvalidXml), Order = 71)]
   public bool? DoNotDemarcateInvalidXml
   {
@@ -473,6 +501,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotDisplayPageBoundaries
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotDisplayPageBoundaries), Order = 6)]
   public bool? DoNotDisplayPageBoundaries
   {
@@ -488,6 +517,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotHyphenateCaps
   /// </remarks>
   [MultiCategory("Hyphenation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotHyphenateCaps), Order = 43)]
   public bool? DoNotHyphenateCaps
   {
@@ -503,6 +533,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotIncludeSubdocsInStats
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotIncludeSubdocsInStats), Order = 87)]
   public bool? DoNotIncludeSubdocsInStats
   {
@@ -518,6 +549,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotShadeFormData
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotShadeFormData), Order = 59)]
   public bool? DoNotShadeFormData
   {
@@ -533,6 +565,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotTrackFormatting
   /// </remarks>
   [MultiCategory("Tracking")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotTrackFormatting), Order = 34)]
   public bool? DoNotTrackFormatting
   {
@@ -548,6 +581,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotTrackMoves
   /// </remarks>
   [MultiCategory("Tracking")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotTrackMoves), Order = 33)]
   public bool? DoNotTrackMoves
   {
@@ -563,6 +597,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotUseMarginsForDrawingGridOrigin
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotUseMarginsForDrawingGridOrigin), Order = 56)]
   public bool? DoNotUseMarginsForDrawingGridOrigin
   {
@@ -579,6 +614,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:doNotValidateAgainstSchema
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DoNotValidateAgainstSchema), Order = 67)]
   public bool? DoNotValidateAgainstSchema
   {
@@ -594,6 +630,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:drawingGridHorizontalOrigin
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridHorizontalOrigin), Order = 57)]
   public Twips? DrawingGridHorizontalOrigin
   {
@@ -609,6 +646,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:drawingGridHorizontalSpacing
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridHorizontalSpacing), Order = 52)]
   public Twips? DrawingGridHorizontalSpacing
   {
@@ -624,6 +662,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:drawingGridVerticalOrigin
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridVerticalOrigin), Order = 58)]
   public Twips? DrawingGridVerticalOrigin
   {
@@ -639,6 +678,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:drawingGridVerticalSpacing
   /// </remarks>
   [MultiCategory("Document grid")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.DrawingGridVerticalSpacing), Order = 53)]
   public Twips? DrawingGridVerticalSpacing
   {
@@ -654,6 +694,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:embedSystemFonts
   /// </remarks>
   [MultiCategory("Fonts")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EmbedSystemFonts), Order = 12)]
   public bool? EmbedSystemFonts
   {
@@ -669,6 +710,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:embedTrueTypeFonts
   /// </remarks>
   [MultiCategory("Fonts")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EmbedTrueTypeFonts), Order = 11)]
   public bool? EmbedTrueTypeFonts
   {
@@ -681,6 +723,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the endnote properties for the document.
   /// </summary>
   [MultiCategory("Footnotes and endnotes")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EndnoteDocumentWideProperties), Order = 79)]
   public EndnoteDocumentWideProperties? EndnoteDocumentWideProperties
   {
@@ -697,6 +740,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:evenAndOddHeaders
   /// </remarks>
   [MultiCategory("Pagination")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.EvenAndOddHeaders), Order = 48)]
   public bool? EvenAndOddHeaders
   {
@@ -725,6 +769,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:forceUpgrade
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ForceUpgrade), Order = 89)]
   public bool? ForceUpgrade
   {
@@ -740,6 +785,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:formsDesign
   /// </remarks>
   [MultiCategory("Forms")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.FormsDesign), Order = 24)]
   public bool? FormsDesign
   {
@@ -755,6 +801,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:gutterAtTop
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.GutterAtTop), Order = 19)]
   public bool? GutterAtTop
   {
@@ -770,6 +817,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:hideGrammaticalErrors
   /// </remarks>
   [MultiCategory("Proofing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.HideGrammaticalErrors), Order = 21)]
   public bool? HideGrammaticalErrors
   {
@@ -785,6 +833,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:hideSpellingErrors
   /// </remarks>
   [MultiCategory("Proofing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.HideSpellingErrors), Order = 20)]
   public bool? HideSpellingErrors
   {
@@ -800,6 +849,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:hyphenationZone
   /// </remarks>
   [MultiCategory("Hyphenation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.HyphenationZone), Order = 42)]
   public Twips? HyphenationZone
   {
@@ -815,6 +865,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:ignoreMixedContent
   /// </remarks>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.IgnoreMixedContent), Order = 69)]
   public bool? IgnoreMixedContent
   {
@@ -830,6 +881,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:linkStyles
   /// </remarks>
   [MultiCategory("Styling")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.LinkStyles), Order = 26)]
   public bool? LinkStyles
   {
@@ -845,6 +897,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:listSeparator
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ListSeparator), Order = 96)]
   public string? ListSeparator
   {
@@ -860,6 +913,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:mirrorMargins
   /// </remarks>
   [MultiCategory("Pagination")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.MirrorMargins), Order = 15)]
   public bool? MirrorMargins
   {
@@ -872,6 +926,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the set of characters restricted from ending a line for custom line breaking logic.
   /// </summary>
   [MultiCategory("Multilanguage")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoLineBreaksAfterKinsoku), Order = 64)]
   public NoLineBreaksAfterKinsoku? NoLineBreaksAfterKinsoku
   {
@@ -885,6 +940,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the set of characters restricted from beginning a new line for custom line breaking logic.
   /// </summary>
   [MultiCategory("Multilanguage")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoLineBreaksBeforeKinsoku), Order = 65)]
   public NoLineBreaksBeforeKinsoku? NoLineBreaksBeforeKinsoku
   {
@@ -901,6 +957,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:noPunctuationKerning
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoPunctuationKerning), Order = 60)]
   public bool? NoPunctuationKerning
   {
@@ -916,6 +973,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:printFormsData
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintFormsData), Order = 10)]
   public bool? PrintFormsData
   {
@@ -931,6 +989,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:printFractionalCharacterWidth
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintFractionalCharacterWidth), Order = 9)]
   public bool? PrintFractionalCharacterWidth
   {
@@ -946,6 +1005,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:printPostScriptOverText
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintPostScriptOverText), Order = 8)]
   public bool? PrintPostScriptOverText
   {
@@ -961,6 +1021,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:printTwoOnOne
   /// </remarks>
   [MultiCategory("Printing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.PrintTwoOnOne), Order = 62)]
   public bool? PrintTwoOnOne
   {
@@ -976,6 +1037,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:proofState
   /// </remarks>
   [MultiCategory("Proofing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ProofState), Order = 23)]
   public ProofState? ProofState
   {
@@ -988,6 +1050,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the exact set of page and text sizing parameters for displaying the document, used for ink annotations.
   /// </summary>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ReadModeInkLockDown), Order = 91)]
   public DMWD.ReadModeInkLockDown? ReadModeInkLockDown
   {
@@ -1003,6 +1066,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:removeDateAndTime
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RemoveDateAndTime), Order = 5)]
   public bool? RemoveDateAndTime
   {
@@ -1018,6 +1082,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:removePersonalInformation
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RemovePersonalInformation), Order = 4)]
   public bool? RemovePersonalInformation
   {
@@ -1033,6 +1098,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:revisionView
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.RevisionView), Order = 31)]
   public RevisionView? RevisionView
   {
@@ -1048,6 +1114,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:saveFormsData
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SaveFormsData), Order = 14)]
   public bool? SaveFormsData
   {
@@ -1063,6 +1130,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:saveInvalidXml
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SaveInvalidXml), Order = 68)]
   public bool? SaveInvalidXml
   {
@@ -1078,6 +1146,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:savePreviewPicture
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SavePreviewPicture), Order = 66)]
   public bool? SavePreviewPicture
   {
@@ -1093,6 +1162,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:saveSubsetFonts
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SaveSubsetFonts), Order = 13)]
   public bool? SaveSubsetFonts
   {
@@ -1105,6 +1175,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the location of a custom XSL transform to be used when saving as a single XML file.
   /// </summary>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SaveThroughXslt), Order = 74)]
   public SaveThroughXslt? SaveThroughXslt
   {
@@ -1117,6 +1188,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies that only custom XML markup is saved as an XML file.
   /// </summary>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SaveXmlDataOnly), Order = 72)]
   public bool? SaveXmlDataOnly
   {
@@ -1132,6 +1204,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:showEnvelope
   /// </remarks>
   [MultiCategory("Mailing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShowEnvelope), Order = 44)]
   public bool? ShowEnvelope
   {
@@ -1147,6 +1220,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:showXMLTags
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShowXmlTags), Order = 75)]
   public bool? ShowXmlTags
   {
@@ -1162,6 +1236,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:strictFirstAndLastChars
   /// </remarks>
   [MultiCategory("Multilanguage")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.StrictFirstAndLastChars), Order = 63)]
   public bool? StrictFirstAndLastChars
   {
@@ -1174,6 +1249,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies suggested filters to be applied to the list of document styles in the application UI.
   /// </summary>
   [MultiCategory("StylePane")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.StylePaneFormatFilter), Order = 27)]
   public StylePaneFormatFilter? StylePaneFormatFilter
   {
@@ -1189,6 +1265,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:stylePaneSortMethod
   /// </remarks>
   [MultiCategory("StylePane")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.StylePaneSortMethods), Order = 28)]
   public StylePaneSortMethods? StylePaneSortMethods
   {
@@ -1209,6 +1286,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Performing an automatic document summary is a runtime operation outside the scope of /IEC 29500.
   /// </remarks>
   [MultiCategory("Automation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SummaryLength), Order = 45)]
   public Percentage? SummaryLength
   {
@@ -1221,6 +1299,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the language used to determine theme fonts in the document's Theme part.
   /// </summary>
   [MultiCategory("Theme")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ThemeFontLanguages), Order = 85)]
   public Languages? ThemeFontLanguages
   {
@@ -1236,6 +1315,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:trackRevisions
   /// </remarks>
   [MultiCategory("Tracking")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TrackRevisions), Order = 32)]
   public bool? TrackRevisions
   {
@@ -1251,6 +1331,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:uiCompat97To2003
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UICompatibleWith97To2003), Order = 97)]
   public bool? UICompatibleWith97To2003
   {
@@ -1266,6 +1347,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:updateFields
   /// </remarks>
   [MultiCategory("Automation")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UpdateFieldsOnOpen), Order = 77)]
   public bool? UpdateFieldsOnOpen
   {
@@ -1281,6 +1363,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:useXSLTWhenSaving
   /// </remarks>
   [MultiCategory("Saving")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.UseXsltWhenSaving), Order = 73)]
   public bool? UseXsltWhenSaving
   {
@@ -1296,6 +1379,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:view
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.View), Order = 2)]
   public ViewType? View
   {
@@ -1311,6 +1395,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:writeProtection
   /// </remarks>
   [MultiCategory("Protection")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.WriteProtection), Order = 1)]
   public WriteProtection? WriteProtection
   {
@@ -1326,6 +1411,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:zoom
   /// </remarks>
   [MultiCategory("View")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Zoom), Order = 3)]
   public Zoom? Zoom
   {
@@ -1338,6 +1424,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies all mail merge information for the document.
   /// </summary>
   [MultiCategory("Mailing")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.MailMerge), Order = 30)]
   public MailMerge? MailMerge
   {
@@ -1350,6 +1437,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the default parameters for VML objects inserted in the header and footer.
   /// </summary>
   [MultiCategory("VML")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.HeaderShapeDefaults), Order = 132)]
   public DMWV.HeaderShapeDefaults? HeaderShapeDefaults
   {
@@ -1362,6 +1450,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the document-level properties for all math in the document.
   /// </summary>
   [MultiCategory("Math")]
+  [DataMember]
   [OpenXmlElement(typeof(DXM.MathProperties), Order = 83)]
   public DMM.MathProperties? MathProperties
   {
@@ -1374,6 +1463,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the set of XML namespaces associated with custom XML markup in the document.
   /// </summary>
   [MultiCategory("CustomXml")]
+  [DataMember]
   [OpenXmlElement(typeof(DXCXSR.SchemaLibrary), Order = 93)]
   public DMCX.SchemaLibrary? SchemaLibrary
   {
@@ -1390,6 +1480,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w14:conflictMode
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.ConflictMode), Order = 111)]
   public bool? ConflictMode
   {
@@ -1406,6 +1497,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w14:defaultImageDpi
   /// </remarks>
   [MultiCategory("Images")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.DefaultImageDpi), Order = 112)]
   public int? DefaultImageDpi
   {
@@ -1422,6 +1514,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w14:discardImageEditingData
   /// </remarks>
   [MultiCategory("Images")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.DiscardImageEditingData), Order = 113)]
   public bool? DiscardImageEditingData
   {
@@ -1438,6 +1531,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w14:docId
   /// </remarks>
   [MultiCategory("Identification")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.DocumentId), Order = 114)]
   public HexInt? DocumentId
   {
@@ -1454,6 +1548,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w15:chartTrackingRefBased
   /// </remarks>
   [MultiCategory("Tracking")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.ChartTrackingRefBased), Order = 121)]
   public bool? ChartTrackingRefBased
   {
@@ -1469,6 +1564,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w15:persistentDocumentId
   /// </remarks>
   [MultiCategory("Identification")]
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.PersistentDocumentId), Order = 122)]
   public Guid? PersistentDocumentId
   {
@@ -1481,6 +1577,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Specifies the defaults used when creating new shapes, stored once per document.
   /// </summary>
   [MultiCategory("Drawings")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ShapeDefaults), Order = 131)]
   [Obsolete]
   public DMWD.ShapeDefaults? ShapeDefaults
@@ -1497,6 +1594,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// Represents the following element tag in the schema: w:compat
   /// </remarks>
   [MultiCategory("Conformance")]
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Compatibility), Order = 80)]
   public CompatibilitySettings? Compatibility
   {

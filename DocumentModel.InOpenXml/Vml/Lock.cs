@@ -11,6 +11,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Position Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Position))]
   public bool? Position
   {
@@ -35,6 +37,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Selection Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Selection))]
   public bool? Selection
   {
@@ -47,6 +50,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Grouping Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Grouping))]
   public bool? Grouping
   {
@@ -59,6 +63,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Ungrouping Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Ungrouping))]
   public bool? Ungrouping
   {
@@ -71,6 +76,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Rotation Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Rotation))]
   public bool? Rotation
   {
@@ -83,6 +89,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Cropping Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Cropping))]
   public bool? Cropping
   {
@@ -95,6 +102,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Vertices Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.Verticies))]
   public bool? Verticies
   {
@@ -107,6 +115,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Handles Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.AdjustHandles))]
   public bool? AdjustHandles
   {
@@ -119,6 +128,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Text Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.TextLock))]
   public bool? TextLock
   {
@@ -131,6 +141,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   Aspect Ratio Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.AspectRatio))]
   public bool? AspectRatio
   {
@@ -143,6 +154,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   /// <summary>
   ///   AutoShape Type Lock
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Lock.ShapeType))]
   public bool? ShapeType
   {

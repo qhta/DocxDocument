@@ -19,6 +19,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Id))]
   public String? Id
   {
@@ -30,6 +31,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -41,6 +43,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Tag))]
   public String? Tag
   {
@@ -52,6 +55,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the alignment of the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.AlignLabel))]
   public Expand? AlignLabel
   {
@@ -63,6 +67,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the expansion position of the control in layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Expand))]
   public Expand? Expand
   {
@@ -74,6 +79,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Enabled))]
   public Boolean? Enabled
   {
@@ -85,6 +91,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -96,6 +103,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Label))]
   public String? Label
   {
@@ -107,6 +115,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetLabel))]
   public String? GetLabel
   {
@@ -118,6 +127,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Visible))]
   public Boolean? Visible
   {
@@ -129,6 +139,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetVisible))]
   public String? GetVisible
   {
@@ -140,6 +151,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Keytip))]
   public String? Keytip
   {
@@ -151,6 +163,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetKeytip))]
   public String? GetKeytip
   {
@@ -162,6 +175,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns the current text value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetText))]
   public String? GetText
   {
@@ -173,6 +187,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback invoked when the text value changes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.OnChange))]
   public String? OnChange
   {
@@ -184,6 +199,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies sample text used to size the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.SizeString))]
   public String? SizeString
   {
@@ -195,6 +211,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns the number of available items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetItemCount))]
   public String? GetItemCount
   {
@@ -206,6 +223,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns an item label by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetItemLabel))]
   public String? GetItemLabel
   {
@@ -217,6 +235,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   /// <summary>
   /// Specifies the callback that returns an item identifier by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.GetItemID))]
   public String? GetItemID
   {

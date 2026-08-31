@@ -12,6 +12,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   /// <summary>
   /// Numbering level ID, specifying the zero-based index of the level being overridden.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelOverride.LevelIndex))]
   [Required]
   public NumLevel? LevelIndex
@@ -25,6 +26,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   /// <summary>
   /// Starting value override for the numbering level, specifying a new starting value for the overridden level.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelOverride.StartOverrideNumberingValue))]
   public Int32? StartOverrideNumberingValue
   {
@@ -37,6 +39,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   /// <summary>
   /// Numbering level override definition, providing the set of properties that override the abstract numbering definition for this level.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelOverride.Level))]
   public NumberingLevel? Level
   {

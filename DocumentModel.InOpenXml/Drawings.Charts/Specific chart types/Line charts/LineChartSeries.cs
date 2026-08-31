@@ -11,6 +11,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Text or name of the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Shape properties for the chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Marker configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Marker))]
   public Marker? Marker
   {
@@ -71,6 +76,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Picture options for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -83,6 +89,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Data points contained in the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
@@ -95,6 +102,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Data labels configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -107,6 +115,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Trendline associated with the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
@@ -119,6 +128,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Error bars for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
@@ -131,6 +141,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Category axis data for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
@@ -143,6 +154,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
@@ -155,6 +167,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Indicates whether the line is smoothed.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
@@ -167,6 +180,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LineSerExtensionList))]
   public LineSerExtensionList? LineSerExtensionList
   {

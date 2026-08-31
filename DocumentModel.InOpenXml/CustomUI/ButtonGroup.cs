@@ -26,6 +26,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies the unique identifier of the button group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Id))]
   public String? Id
   {
@@ -37,6 +38,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies the qualified identifier of the button group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.QualifiedId))]
   public String? QualifiedId
   {
@@ -48,6 +50,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies an application-defined tag for the button group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Tag))]
   public String? Tag
   {
@@ -59,6 +62,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies whether the button group is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Visible))]
   public Boolean? Visible
   {
@@ -70,6 +74,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies the callback that returns whether the button group is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.GetVisible))]
   public String? GetVisible
   {
@@ -81,6 +86,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies a built-in control after which this button group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -92,6 +98,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies a built-in control before which this button group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -103,6 +110,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies a qualified control identifier after which this button group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -114,6 +122,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   /// <summary>
   /// Specifies a qualified control identifier before which this button group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {

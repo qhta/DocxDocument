@@ -13,6 +13,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the pos.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Pos))]
   public SidePos? Pos
   {
@@ -25,6 +26,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the align.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Align))]
   public PosAlign? Align
   {
@@ -37,6 +39,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the overlay.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Overlay))]
   public bool? Overlay
   {
@@ -49,6 +52,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Legend.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -61,6 +65,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Legend.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {

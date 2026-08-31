@@ -12,6 +12,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   /// <summary>
   /// Identifier for the presence provider, specifying the source of presence information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.PresenceInfo.ProviderId))]
   public string? ProviderId
   {
@@ -24,6 +25,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   /// <summary>
   /// Identifier for the user whose presence is being tracked.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13W.PresenceInfo.UserId))]
   public string? UserId
   {

@@ -11,6 +11,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   /// <summary>
   /// Specifies the connector lines.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.ConnectorLines))]
   public bool? ConnectorLines
   {
@@ -23,6 +24,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   /// <summary>
   /// Specifies the mean line.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanLine))]
   public bool? MeanLine
   {
@@ -35,6 +37,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   /// <summary>
   /// Specifies the mean marker.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanMarker))]
   public bool? MeanMarker
   {
@@ -47,6 +50,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   /// <summary>
   /// Specifies the nonoutliers.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Nonoutliers))]
   public bool? Nonoutliers
   {
@@ -59,6 +63,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   /// <summary>
   /// Specifies the outliers.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Outliers))]
   public bool? Outliers
   {

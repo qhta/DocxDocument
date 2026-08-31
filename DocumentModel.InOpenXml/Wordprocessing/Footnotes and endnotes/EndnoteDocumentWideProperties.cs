@@ -12,6 +12,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   /// <summary>
   /// Placement of endnotes in the document, specifying where endnotes appear (e.g., end of section, end of document).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.EndnotePosition))]
   public EndnotePosition? EndnotePosition
   {
@@ -24,6 +25,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   /// <summary>
   /// Numbering format for endnotes, specifying the style of numbering (e.g., Arabic, Roman, letters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -36,6 +38,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   /// <summary>
   /// Starting value for endnote numbering, specifying the initial number used for the first endnote.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
@@ -48,6 +51,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   /// <summary>
   /// Location where endnote numbering restarts (e.g., each section, each page, continuous).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
@@ -60,6 +64,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   /// <summary>
   /// Special references for endnotes, such as separators and continuation notices.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.EndnoteSpecialReference))]
   public EndnoteSeparators EndnoteSeparators
   {

@@ -12,6 +12,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   /// <summary>
   ///   Placement of the footnote, specifying where the footnote appears (e.g., bottom of page, end of document).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.FootnotePosition))]
   public FootnotePosition? FootnotePosition
   {
@@ -24,6 +25,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   /// <summary>
   ///   Numbering format for the footnote, specifying the style of numbering (e.g., Arabic, Roman, letters).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -36,6 +38,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   /// <summary>
   ///   Starting value for footnote and endnote numbering, specifying the initial number used for the first note.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
@@ -48,6 +51,7 @@ public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, I
   /// <summary>
   ///   Location where footnote and endnote numbering restarts (e.g., each section, each page, continuous).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.FootnoteProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {

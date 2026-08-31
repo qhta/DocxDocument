@@ -11,6 +11,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   /// <summary>
   ///   Start Point Connection Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Proxy.Start))]
   public bool? Start
   {
@@ -23,6 +24,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   /// <summary>
   ///   End Point Connection Flag
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Proxy.End))]
   public bool? End
   {
@@ -35,6 +37,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   /// <summary>
   ///   Proxy Shape Reference
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Proxy.ShapeReference))]
   public string? ShapeReference
   {
@@ -47,6 +50,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   /// <summary>
   ///   Connection Location
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.Proxy.ConnectionLocation))]
   public Int32? ConnectionLocation
   {

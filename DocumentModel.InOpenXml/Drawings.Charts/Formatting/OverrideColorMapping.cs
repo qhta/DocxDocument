@@ -12,6 +12,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the background.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Background1))]
   public ColorType? Background1
   {
@@ -24,6 +25,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Text1))]
   public ColorType? Text1
   {
@@ -36,6 +38,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the background (secondary).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Background2))]
   public ColorType? Background2
   {
@@ -48,6 +51,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the text (secondary).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Text2))]
   public ColorType? Text2
   {
@@ -60,6 +64,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 1.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent1))]
   public ColorType? Accent1
   {
@@ -72,6 +77,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 2.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent2))]
   public ColorType? Accent2
   {
@@ -84,6 +90,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 3.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent3))]
   public ColorType? Accent3
   {
@@ -96,6 +103,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 4.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent4))]
   public ColorType? Accent4
   {
@@ -108,6 +116,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 5.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent5))]
   public ColorType? Accent5
   {
@@ -120,6 +129,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for the accent 6.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent6))]
   public ColorType? Accent6
   {
@@ -132,6 +142,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for hyperlinks.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Hyperlink))]
   public ColorType? Hyperlink
   {
@@ -144,6 +155,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   /// <summary>
   ///   Specifies the color to use for followed hyperlinks.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.FollowedHyperlink))]
   public ColorType? FollowedHyperlink
   {

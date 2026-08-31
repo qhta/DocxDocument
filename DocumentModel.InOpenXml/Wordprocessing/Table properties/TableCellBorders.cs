@@ -12,6 +12,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell top border, specifying the style and appearance of the top edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.TopBorder))]
   public Border? TopBorder
   {
@@ -24,6 +25,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell left border, specifying the style and appearance of the left edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.LeftBorder))]
   public Border? LeftBorder
   {
@@ -36,6 +38,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Start border, specifying the style and appearance of the starting edge of the cell (contextual to document direction).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.StartBorder))]
   public Border? StartBorder
   {
@@ -48,6 +51,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell bottom border, specifying the style and appearance of the bottom edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.BottomBorder))]
   public Border? BottomBorder
   {
@@ -60,6 +64,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell right border, specifying the style and appearance of the right edge of the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.RightBorder))]
   public Border? RightBorder
   {
@@ -72,6 +77,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// End border, specifying the style and appearance of the ending edge of the cell (contextual to document direction).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.EndBorder))]
   public Border? EndBorder
   {
@@ -84,6 +90,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell inside horizontal edges border, specifying the style and appearance of horizontal lines within the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.InsideHorizontalBorder))]
   public Border? InsideHorizontalBorder
   {
@@ -96,6 +103,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell inside vertical edges border, specifying the style and appearance of vertical lines within the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.InsideVerticalBorder))]
   public Border? InsideVerticalBorder
   {
@@ -108,6 +116,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell top left to bottom right diagonal border, specifying the style and appearance of the diagonal line from top left to bottom right.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.TopLeftToBottomRightCellBorder))]
   public Border? TopLeftToBottomRightCellBorder
   {
@@ -121,6 +130,7 @@ public partial class TableCellBorders: ModelElement<DXW.TableCellBorders>
   /// <summary>
   /// Table cell top right to bottom left diagonal border, specifying the style and appearance of the diagonal line from top right to bottom left.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellBorders.TopRightToBottomLeftCellBorder))]
   public Border? TopRightToBottomLeftCellBorder
   {

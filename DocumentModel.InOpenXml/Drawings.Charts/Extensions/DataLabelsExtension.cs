@@ -11,6 +11,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// <summary>
   ///   Chart Text, specifying the text content for the data labels extension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.Layout))]
   public ChartText? ChartText { get => _ChartText; set => UpdateField(ref _ChartText, value, nameof(ChartText)); }
   private ChartText? _ChartText;
@@ -18,6 +19,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// <summary>
   ///   Data Label Field Table, defining custom fields for the data labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelFieldTable))]
   public DataLabelFieldTable? DataLabelFieldTable { get => _DataLabelFieldTable; set => UpdateField(ref _DataLabelFieldTable, value, nameof(DataLabelFieldTable)); }
   private DataLabelFieldTable? _DataLabelFieldTable;
@@ -25,6 +27,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// <summary>
   ///   Indicates whether the data labels range is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShowDataLabelsRange))]
   public bool? ShowDataLabelsRange { get => _ShowDataLabelsRange; set => UpdateField(ref _ShowDataLabelsRange, value, nameof(ShowDataLabelsRange)); }
   private bool? _ShowDataLabelsRange;
@@ -32,6 +35,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// <summary>
   ///   Shape properties for the data labels extension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
   [OpenXmlType(typeof(DXO13DC.ShapeProperties))]
   public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties)); }
@@ -47,6 +51,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// <summary>
   ///   Indicates whether leader lines are shown.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
   public bool? ShowLeaderLines { get => _ShowLeaderLines; set => UpdateField(ref _ShowLeaderLines, value, nameof(ShowLeaderLines)); }
   private bool? _ShowLeaderLines;

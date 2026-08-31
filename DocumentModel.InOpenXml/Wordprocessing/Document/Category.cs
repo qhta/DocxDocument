@@ -12,6 +12,7 @@ public partial class Category: ModelElement<DXW.Category>
   /// <summary>
   /// Name of the category associated with the entry.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Category.Name))]
   public string? Name
   {
@@ -24,6 +25,7 @@ public partial class Category: ModelElement<DXW.Category>
   /// <summary>
   /// Gallery associated with the entry, specifying the type of document part gallery.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Category.Gallery))]
   public DocPartGalleryType? Gallery
   {

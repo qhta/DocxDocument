@@ -11,6 +11,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   /// <summary>
   ///   Default shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -23,6 +24,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   /// <summary>
   ///   Default body properties for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
@@ -35,6 +37,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   /// <summary>
   ///   Default list style for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ListStyle))]
   public ListStyle? ListStyle
   {
@@ -47,6 +50,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   /// <summary>
   ///   Default shape style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
@@ -59,6 +63,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ShapeDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {

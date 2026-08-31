@@ -11,6 +11,7 @@ public partial class FormulaReference: ModelElement<DXO13DC.FormulaReference>
   /// <summary>
   ///   Sequence of references defined by the formula.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.FormulaReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {

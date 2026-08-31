@@ -15,6 +15,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// Specifies the hue angle in degrees (0-360), in the precision of 1/60000th of a degree.
   /// Hue represents the color's position on the color wheel: 0=red, 60=yellow, 120=green, 180=cyan, 240=blue, 300=magenta.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HslColor.HueValue))]
   public Degrees? Hue
   {
@@ -30,6 +31,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// Specifies the color saturation in the precision of 1/1000 percent, where 0 is grayscale and 100% is fully saturated.
   /// Saturation determines the intensity or vividness of the color.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HslColor.SatValue))]
   public Percentage? Saturation
   {
@@ -45,6 +47,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   /// Specifies the brightness in the precision of 1/1000 percent, where 0 is black, 50% is the color at normal brightness (50%), 
   /// and 100% is white. Luminance determines how light or dark the color appears.
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.HslColor.LumValue))]
   public Percentage? Luminance
   {

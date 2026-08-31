@@ -13,6 +13,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the paper size.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.PaperSize))]
   public UInt32? PaperSize
   {
@@ -25,6 +26,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the first page number.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.FirstPageNumber))]
   public UInt32? FirstPageNumber
   {
@@ -37,6 +39,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the orientation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Orientation))]
   public PageOrientation? Orientation
   {
@@ -49,6 +52,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the black and white.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.BlackAndWhite))]
   public bool? BlackAndWhite
   {
@@ -61,6 +65,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the draft.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Draft))]
   public bool? Draft
   {
@@ -73,6 +78,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the use first page number.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.UseFirstPageNumber))]
   public bool? UseFirstPageNumber
   {
@@ -85,6 +91,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the horizontal dpi.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.HorizontalDpi))]
   public Int32? HorizontalDpi
   {
@@ -97,6 +104,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the vertical dpi.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.VerticalDpi))]
   public Int32? VerticalDpi
   {
@@ -109,6 +117,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   /// <summary>
   /// Specifies the copies.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Copies))]
   public UInt32? Copies
   {

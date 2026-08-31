@@ -11,6 +11,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   /// <summary>
   ///   Preset pattern type used for the fill.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PatternFill.Preset))]
   public PresetPattern? Preset
   {
@@ -23,6 +24,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   /// <summary>
   ///   Foreground color of the pattern.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PatternFill.ForegroundColor))]
   public ForegroundColor? ForegroundColor
   {
@@ -35,6 +37,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   /// <summary>
   ///   Background color of the pattern.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PatternFill.BackgroundColor))]
   public BackgroundColor? BackgroundColor
   {

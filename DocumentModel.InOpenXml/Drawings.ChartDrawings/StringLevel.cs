@@ -11,6 +11,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   /// <summary>
   /// Specifies the pt count.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.PtCount))]
   public UInt32? PtCount
   {
@@ -23,6 +24,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   /// <summary>
   /// Specifies the name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.Name))]
   public string? Name
   {

@@ -22,6 +22,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the chart data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ChartData))]
   public ChartData? ChartData
   {
@@ -34,6 +35,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.Chart))]
   public Chart? Chart
   {
@@ -46,6 +48,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -58,6 +61,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
@@ -70,6 +74,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the color mapping type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ColorMappingType))]
   public ColorMappingType? ColorMappingType
   {
@@ -82,6 +87,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the format overrides.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.FormatOverrides))]
   public FormatOverrides? FormatOverrides
   {
@@ -94,6 +100,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the print settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.PrintSettings))]
   public PrintSettings? PrintSettings
   {
@@ -106,6 +113,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ExtensionList))]
   public IExtensionList? ExtensionList
   {

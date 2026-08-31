@@ -11,6 +11,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Specifies the grouping type for the 3D area chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Area3DChart.Grouping))]
   public Grouping? Grouping
   {
@@ -22,6 +23,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Area3DChart.VaryColors))]
   public bool? VaryColors
   {
@@ -33,6 +35,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Collection of area chart series displayed in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
   public AreaChartSeriesList? AreaChartSeries
   {
@@ -44,6 +47,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -55,6 +59,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
@@ -66,6 +71,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Gap depth value for the 3D area chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.GapDepth))]
   public UInt16? GapDepth
   {
@@ -77,6 +83,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -88,6 +95,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   /// <summary>
   ///   Extension for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Area3DChartExtensionList))]
   public Area3DChartExtension? Area3DChartExtension
   {

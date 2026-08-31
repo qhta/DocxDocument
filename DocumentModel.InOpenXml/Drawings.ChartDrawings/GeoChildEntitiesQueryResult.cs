@@ -30,6 +30,7 @@ public partial class GeoChildEntitiesQueryResult: ModelElement<DXO16DCD.GeoChild
   /// <summary>
   /// Specifies the geo child entities query.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQueryResult.GeoChildEntitiesQuery))]
   public GeoChildEntitiesQuery? GeoChildEntitiesQuery
   {
@@ -42,6 +43,7 @@ public partial class GeoChildEntitiesQueryResult: ModelElement<DXO16DCD.GeoChild
   /// <summary>
   /// Specifies the geo child entities.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQueryResult.GeoChildEntities))]
   public GeoChildEntities? GeoChildEntities
   {

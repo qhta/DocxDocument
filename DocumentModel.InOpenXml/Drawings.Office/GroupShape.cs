@@ -11,6 +11,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   /// <summary>
   ///   Non-visual properties for the group shape, including IDs, names, and locking information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties { get => _GroupShapeNonVisualProperties ??= (GroupShapeNonVisualProperties?)GetProperty<GroupShapeNonVisualProperties?>(GetBackstageElement()?.GroupShapeNonVisualProperties); set => UpdateField(ref _GroupShapeNonVisualProperties, value, nameof(GroupShapeNonVisualProperties)); }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -18,6 +19,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   /// <summary>
   ///   Properties for the group shape, specifying layout, transformation, and formatting for the shape group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties { get => _GroupShapeProperties ??= (GroupShapeProperties?)GetProperty<GroupShapeProperties?>(GetBackstageElement()?.GroupShapeProperties); set => UpdateField(ref _GroupShapeProperties, value, nameof(GroupShapeProperties)); }
   private GroupShapeProperties? _GroupShapeProperties;

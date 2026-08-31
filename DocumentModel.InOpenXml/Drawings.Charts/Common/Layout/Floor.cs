@@ -14,6 +14,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   /// The default value is 100000, which means 100%.
   /// The minimum value is 0, and the maximum value is 300000, which means 300%.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Floor.Thickness))]
   public Byte? Thickness
   {
@@ -26,6 +27,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   /// <summary>
   /// The shape properties of the floor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Floor.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -38,6 +40,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   /// <summary>
   /// The picture options of the floor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Floor.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -50,6 +53,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   /// <summary>
   /// The extension list of the floor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.Floor.ExtensionList))]
   public IExtensionList? ExtensionList
   {

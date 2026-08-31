@@ -11,6 +11,7 @@ public partial class Category : ModelElement<DXDD.Category>
   /// <summary>
   ///   Category Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Category.Type))]
   public string? Type
   {
@@ -22,6 +23,7 @@ public partial class Category : ModelElement<DXDD.Category>
   /// <summary>
   ///   Priority
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.Category.Priority))]
   public UInt32? Priority
   {

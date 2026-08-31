@@ -29,6 +29,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Id))]
   public String? Id
   {
@@ -40,6 +41,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -51,6 +53,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Tag))]
   public String? Tag
   {
@@ -62,6 +65,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies the expansion position in the layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Expand))]
   public Expand? Expand
   {
@@ -73,6 +77,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Label))]
   public String? Label
   {
@@ -84,6 +89,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   /// <summary>
   /// Specifies the callback that returns label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.GetLabel))]
   public String? GetLabel
   {

@@ -12,6 +12,7 @@ public partial class
   /// <summary>
   ///   prefix
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoBulletPrefix))]
   public string? AutoBulletPrefix
   {
@@ -24,6 +25,7 @@ public partial class
   /// <summary>
   ///   leadZeros
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.LeadZeros))]
   public bool? LeadZeros
   {
@@ -36,6 +38,7 @@ public partial class
   /// <summary>
   ///   No Bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.NoBullet))]
   public bool? NoBullet
   {
@@ -48,6 +51,7 @@ public partial class
   /// <summary>
   ///   Auto-Numbered Bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoNumberedBullet))]
   public AutoNumberedBullet? AutoNumberedBullet
   {
@@ -60,6 +64,7 @@ public partial class
   /// <summary>
   ///   Character Bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.CharacterBullet))]
   public CharacterBullet? CharacterBullet
   {
@@ -72,6 +77,7 @@ public partial class
   /// <summary>
   ///   Picture Bullet.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.PictureBullet))]
   public PictureBullet? PictureBullet
   {

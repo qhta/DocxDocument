@@ -12,6 +12,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   /// <summary>
   ///   Unique identifier for the linked text box, distinguishing it from other text boxes in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Id))]
   public UInt16? Id
   {
@@ -24,6 +25,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   /// <summary>
   ///   Sequence number of the linked text box, indicating its order in a chain of linked text boxes for text flow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Sequence))]
   public UInt16? Sequence
   {
@@ -36,6 +38,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   /// <summary>
   ///   List of OfficeArt extension elements for the linked text box, allowing for future extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

@@ -14,6 +14,7 @@ public class Picture: ModelElement<DXW.Picture>
   /// <summary>
   /// Identifier for the anchor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("AnchorId")]
   public HexBinary? AnchorId { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }

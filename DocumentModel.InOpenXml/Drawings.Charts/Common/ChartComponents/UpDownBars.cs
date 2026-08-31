@@ -11,6 +11,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   /// <summary>
   ///   Gap Width.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.UpDownBars.GapWidth))]
   public UInt16? GapWidth
   {
@@ -23,6 +24,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   /// <summary>
   ///   Up Bars.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.UpDownBars.UpBars))]
   public UpBars? UpBars
   {
@@ -35,6 +37,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   /// <summary>
   ///   Down Bars.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.UpDownBars.DownBars))]
   public DownBars? DownBars
   {
@@ -47,6 +50,7 @@ public partial class UpDownBars: ModelElement<DXDC.UpDownBars>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.UpDownBars.ExtensionList))]
   public IExtensionList? ExtensionList
   {

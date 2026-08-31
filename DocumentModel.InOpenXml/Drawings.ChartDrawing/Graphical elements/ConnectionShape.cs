@@ -19,6 +19,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   /// <summary>
   /// Macro name or reference for custom functionality associated with the connection shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.ConnectionShape.Macro))]
   public string? Macro
   {
@@ -31,6 +32,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   /// <summary>
   /// Indicates whether the connection shape should be published to a server or external destination.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.ConnectionShape.Published))]
   public bool? Published
   {
@@ -43,6 +45,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   /// <summary>
   /// Non-visual properties for the connector shape, including drawing and connection settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.NonVisualConnectorShapeDrawingProperties))]
   public NonVisualConnectorShapeDrawingProperties? NonVisualConnectorShapeDrawingProperties
   {
@@ -58,6 +61,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   /// <summary>
   /// Formatting and visual properties for the connection shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -70,6 +74,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   /// <summary>
   /// Style settings applied to the connection shape for appearance customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {

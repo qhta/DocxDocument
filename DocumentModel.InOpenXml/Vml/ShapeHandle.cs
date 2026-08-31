@@ -11,6 +11,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Position))]
   public string? Position
   {
@@ -23,6 +24,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Polar Center
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Polar))]
   public string? Polar
   {
@@ -35,6 +37,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Coordinate Mapping
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Map))]
   public string? Map
   {
@@ -47,6 +50,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Invert Handle's X Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertX))]
   public bool? InvertX
   {
@@ -59,6 +63,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Invert Handle's Y Position
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertY))]
   public bool? InvertY
   {
@@ -71,6 +76,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Inversion Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Switch))]
   public bool? Switch
   {
@@ -83,6 +89,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle X Position Range
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.XRange))]
   public string? XRange
   {
@@ -95,6 +102,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Y Position Range
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.YRange))]
   public string? YRange
   {
@@ -107,6 +115,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   /// <summary>
   ///   Handle Polar Radius Range
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.ShapeHandle.RadiusRange))]
   public string? RadiusRange
   {

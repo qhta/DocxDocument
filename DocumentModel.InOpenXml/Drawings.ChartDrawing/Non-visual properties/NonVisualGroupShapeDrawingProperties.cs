@@ -11,6 +11,7 @@ public partial class NonVisualGroupShapeDrawingProperties: ModelElement<DXD.NonV
   /// <summary>
   /// Specifies locking options that restrict editing or manipulation of the group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualGroupShapeDrawingProperties.GroupShapeLocks))]
   public GroupShapeLocks? GroupShapeLocks
   {
@@ -23,6 +24,7 @@ public partial class NonVisualGroupShapeDrawingProperties: ModelElement<DXD.NonV
   /// <summary>
   /// Extension list for additional or future non-visual group shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualGroupShapeDrawingProperties.NonVisualGroupDrawingShapePropsExtensionList))]
   public NonVisualGroupDrawingShapePropsExtensionList? NonVisualGroupDrawingShapePropsExtensionList
   {

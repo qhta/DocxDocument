@@ -22,6 +22,7 @@ public partial class ArtisticLightScreen: ModelElement<DXO10D.ArtisticLightScree
   /// <summary>
   /// Size of the grid in the light screen effect, influencing the pattern's appearance.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.ArtisticLightScreen.GridSize))]
   public Int32? GridSize
   {

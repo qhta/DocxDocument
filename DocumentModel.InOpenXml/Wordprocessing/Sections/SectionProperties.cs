@@ -12,6 +12,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// <summary>
   /// Collection of header references associated with the current instance.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.HeaderReference))]
   public HeaderReferences? HeaderReferences { get => _HeaderReferences; set => UpdateField(ref _HeaderReferences, value, nameof(HeaderReferences)); }
   private HeaderReferences? _HeaderReferences;
@@ -19,6 +20,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// <summary>
   /// Collection of header references associated with the current instance.
   /// </summary>
+  [DataMember]
   [OpenXmlElementCollection(typeof(DXW.FooterReference))]
   public FooterReferences? FooterReferences { get => _FooterReferences; set => UpdateField(ref _FooterReferences, value, nameof(FooterReferences)); }
   private FooterReferences? _FooterReferences;
@@ -26,6 +28,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// <summary>
   /// Change information for the section properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.SectionPropertiesChange))]
   public SectionPropertiesChange? SectionPropertiesChange { get => _SectionPropertiesChange; set => UpdateField(ref _SectionPropertiesChange, value, nameof(SectionPropertiesChange)); }
   private SectionPropertiesChange? _SectionPropertiesChange;

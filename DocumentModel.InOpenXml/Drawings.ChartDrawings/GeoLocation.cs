@@ -34,6 +34,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   /// <summary>
   /// Specifies the latitude.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Latitude))]
   public Double? Latitude
   {
@@ -46,6 +47,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   /// <summary>
   /// Specifies the longitude.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Longitude))]
   public Double? Longitude
   {
@@ -58,6 +60,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   /// <summary>
   /// Specifies the entity name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityName))]
   public string? EntityName
   {
@@ -70,6 +73,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   /// <summary>
   /// Specifies the entity type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityType))]
   public EntityTypeEnum? EntityType
   {
@@ -82,6 +86,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   /// <summary>
   /// Specifies the address.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Address))]
   public Address? Address
   {

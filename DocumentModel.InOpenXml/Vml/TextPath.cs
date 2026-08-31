@@ -11,6 +11,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Unique Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Shape Styling Properties
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.Style))]
   public string? Style
   {
@@ -35,6 +37,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Text Path Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.On))]
   public bool? On
   {
@@ -47,6 +50,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Shape Fit Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.FitShape))]
   public bool? FitShape
   {
@@ -59,6 +63,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Path Fit Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.FitPath))]
   public bool? FitPath
   {
@@ -71,6 +76,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Text Path Trim Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.Trim))]
   public bool? Trim
   {
@@ -83,6 +89,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Text X-Scaling
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.XScale))]
   public bool? XScale
   {
@@ -95,6 +102,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   /// <summary>
   ///   Text Path Text
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.TextPath.String))]
   public string? String
   {

@@ -19,6 +19,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether item images are shown in the dropdown list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowItemImage))]
   public Boolean? ShowItemImage
   {
@@ -30,6 +31,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns the number of items.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemCount))]
   public String? GetItemCount
   {
@@ -41,6 +43,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns an item label by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemLabel))]
   public String? GetItemLabel
   {
@@ -52,6 +55,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns an item screen tip by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemScreentip))]
   public String? GetItemScreentip
   {
@@ -63,6 +67,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns an item super tip by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemSupertip))]
   public String? GetItemSupertip
   {
@@ -74,6 +79,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns an item image by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemImage))]
   public String? GetItemImage
   {
@@ -85,6 +91,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns an item identifier by index.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemID))]
   public String? GetItemID
   {
@@ -96,6 +103,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies sample text used to size the combo box.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.SizeString))]
   public String? SizeString
   {
@@ -107,6 +115,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether item content is refreshed when the list is opened.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
@@ -118,6 +127,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Enabled))]
   public Boolean? Enabled
   {
@@ -129,6 +139,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetEnabled))]
   public String? GetEnabled
   {
@@ -140,6 +151,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Image))]
   public String? Image
   {
@@ -151,6 +163,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ImageMso))]
   public String? ImageMso
   {
@@ -162,6 +175,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetImage))]
   public String? GetImage
   {
@@ -173,6 +187,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the maximum number of characters allowed in the text value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.MaxLength))]
   public int? MaxLength
   {
@@ -184,6 +199,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns the current text value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetText))]
   public String? GetText
   {
@@ -195,6 +211,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback invoked when the text value changes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.OnChange))]
   public String? OnChange
   {
@@ -206,6 +223,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Id))]
   public String? Id
   {
@@ -217,6 +235,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.QualifiedId))]
   public String? QualifiedId
   {
@@ -228,6 +247,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Tag))]
   public String? Tag
   {
@@ -239,6 +259,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.IdMso))]
   public String? IdMso
   {
@@ -250,6 +271,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Screentip))]
   public String? Screentip
   {
@@ -261,6 +283,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetScreentip))]
   public String? GetScreentip
   {
@@ -272,6 +295,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Supertip))]
   public String? Supertip
   {
@@ -283,6 +307,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetSupertip))]
   public String? GetSupertip
   {
@@ -294,6 +319,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Label))]
   public String? Label
   {
@@ -305,6 +331,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetLabel))]
   public String? GetLabel
   {
@@ -316,6 +343,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -327,6 +355,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -338,6 +367,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -349,6 +379,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -360,6 +391,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Visible))]
   public Boolean? Visible
   {
@@ -371,6 +403,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetVisible))]
   public String? GetVisible
   {
@@ -382,6 +415,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Keytip))]
   public String? Keytip
   {
@@ -393,6 +427,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetKeytip))]
   public String? GetKeytip
   {
@@ -404,6 +439,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -415,6 +451,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -426,6 +463,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowImage))]
   public Boolean? ShowImage
   {
@@ -437,6 +475,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetShowImage))]
   public String? GetShowImage
   {

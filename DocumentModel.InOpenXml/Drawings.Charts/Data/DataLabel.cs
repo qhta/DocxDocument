@@ -13,6 +13,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Index of the data label within the series or collection.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.DataLabel.Index))]
   public UInt32? Index
   {
@@ -25,6 +26,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the data label is deleted and should not be displayed.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Delete))]
   public bool? Delete
   {
@@ -37,6 +39,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Layout configuration for the data label, controlling its position and alignment.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
@@ -49,6 +52,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Text content and formatting for the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartText))]
   public ChartText? ChartText
   {
@@ -61,6 +65,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Number format applied to the value displayed in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
@@ -73,6 +78,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Visual and shape properties for the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -85,6 +91,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Text formatting and style properties for the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
@@ -97,6 +104,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Position of the data label relative to the data point.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabelPosition))]
   public XlDataLabelPosition? DataLabelPosition
   {
@@ -109,6 +117,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the legend key is shown in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowLegendKey))]
   public bool? ShowLegendKey
   {
@@ -121,6 +130,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the value is shown in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowValue))]
   public bool? ShowValue
   {
@@ -133,6 +143,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the category name is shown in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowCategoryName))]
   public bool? ShowCategoryName
   {
@@ -145,6 +156,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the series name is shown in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowSeriesName))]
   public bool? ShowSeriesName
   {
@@ -157,6 +169,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the percentage value is shown in the data label.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowPercent))]
   public bool? ShowPercent
   {
@@ -169,6 +182,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Indicates whether the bubble size is shown in the data label (for bubble charts).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowBubbleSize))]
   public bool? ShowBubbleSize
   {
@@ -181,6 +195,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Separator string used between different parts of the data label content.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Separator))]
   public string? Separator
   {
@@ -193,6 +208,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   /// <summary>
   ///   Collection of extension elements for additional data label customization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DLblExtensionList))]
   public DLblExtensionList? DLblExtensionList
   {

@@ -22,6 +22,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the callback invoked when the custom UI is loaded.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.OnLoad))]
   public String? OnLoad
   {
@@ -33,6 +34,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the callback that resolves custom images.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.LoadImage))]
   public String? LoadImage
   {
@@ -44,6 +46,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the command definitions available in the custom UI.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Commands))]
   public Commands? Commands
   {
@@ -55,6 +58,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the ribbon customization definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Ribbon))]
   public Ribbon? Ribbon
   {
@@ -66,6 +70,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the Backstage customization definition.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.Backstage))]
   public Backstage? Backstage
   {
@@ -77,6 +82,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies context menu customizations.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.ContextMenus))]
   public ContextMenus? ContextMenus
   {
@@ -88,6 +94,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   /// <summary>
   /// Specifies the package part that stores ribbon and Backstage customizations.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.RibbonAndBackstageCustomizationsPart))]
   public DXPP.RibbonAndBackstageCustomizationsPart? RibbonAndBackstageCustomizationsPart
   {

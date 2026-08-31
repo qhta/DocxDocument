@@ -30,6 +30,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   /// <summary>
   /// Specifies the unique identifier of the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ExternalData.Id))]
   public string? Id
   {
@@ -42,6 +43,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   /// <summary>
   /// Specifies the auto update.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {

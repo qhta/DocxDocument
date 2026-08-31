@@ -11,6 +11,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Specifies the grouping type for the line chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChart.Grouping))]
   public Grouping? Grouping
   {
@@ -23,6 +24,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
   public bool? VaryColors
   {
@@ -35,6 +37,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Series displayed in the line chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
@@ -47,6 +50,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -59,6 +63,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Drop lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
@@ -71,6 +76,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   High-low lines configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
@@ -83,6 +89,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Up-down bars configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
@@ -95,6 +102,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Indicates whether markers are shown for data points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowMarker))]
   public bool? ShowMarker
   {
@@ -107,6 +115,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Indicates whether the lines are smoothed.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
@@ -119,6 +128,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Identifiers for the axes used in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
@@ -131,6 +141,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.LineChartExtensionList))]
   public LineChartExtensionList? LineChartExtensionList
   {

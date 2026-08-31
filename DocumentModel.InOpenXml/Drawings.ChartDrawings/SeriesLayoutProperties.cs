@@ -13,6 +13,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the parent label layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.ParentLabelLayout))]
   public ParentLabelLayout? ParentLabelLayout
   {
@@ -25,6 +26,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the region label layout.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.RegionLabelLayout))]
   public RegionLabelLayoutEnum? RegionLabelLayout
   {
@@ -37,6 +39,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the series element visibilities.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.SeriesElementVisibilities))]
   public SeriesElementVisibilities? SeriesElementVisibilities
   {

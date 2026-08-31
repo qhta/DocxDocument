@@ -23,6 +23,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   /// <summary>
   /// TextFormat name from which the symbol character is selected.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SymbolChar.Font))]
   public string? Font
   {
@@ -35,6 +36,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   /// <summary>
   /// Hexadecimal character code specifying the symbol to display from the given font.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SymbolChar.Char))]
   public HexChar? Char
   {

@@ -12,6 +12,7 @@ public partial class SdtContentText: ModelElement<DXW.SdtContentText>
   /// <summary>
   /// Indicates whether soft line breaks (multiline input) are allowed in the text content control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.SdtContentText.MultiLine))]
   public bool? MultiLine
   {

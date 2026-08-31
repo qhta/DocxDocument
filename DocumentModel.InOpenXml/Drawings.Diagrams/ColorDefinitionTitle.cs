@@ -11,6 +11,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   /// <summary>
   ///   Language
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorDefinitionTitle.Language))]
   public string? Language
   {
@@ -23,6 +24,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   /// <summary>
   ///   Description Value
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorDefinitionTitle.Val))]
   public string? Val
   {

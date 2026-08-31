@@ -13,6 +13,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies descriptive text associated with the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Description))]
   public String? Description
   {
@@ -24,6 +25,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns the description text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetDescription))]
   public String? GetDescription
   {
@@ -35,6 +37,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the unique identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Id))]
   public String? Id
   {
@@ -46,6 +49,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.QualifiedId))]
   public String? QualifiedId
   {
@@ -57,6 +61,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Tag))]
   public String? Tag
   {
@@ -68,6 +73,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.IdMso))]
   public String? IdMso
   {
@@ -79,6 +85,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns dynamic menu content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetContent))]
   public String? GetContent
   {
@@ -90,6 +97,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies whether content is refreshed when the menu is opened.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
@@ -101,6 +109,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Image))]
   public String? Image
   {
@@ -112,6 +121,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.ImageMso))]
   public String? ImageMso
   {
@@ -123,6 +133,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetImage))]
   public String? GetImage
   {
@@ -134,6 +145,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Screentip))]
   public String? Screentip
   {
@@ -145,6 +157,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetScreentip))]
   public String? GetScreentip
   {
@@ -156,6 +169,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Supertip))]
   public String? Supertip
   {
@@ -167,6 +181,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetSupertip))]
   public String? GetSupertip
   {
@@ -178,6 +193,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Enabled))]
   public Boolean? Enabled
   {
@@ -189,6 +205,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetEnabled))]
   public String? GetEnabled
   {
@@ -200,6 +217,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Label))]
   public String? Label
   {
@@ -211,6 +229,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetLabel))]
   public String? GetLabel
   {
@@ -222,6 +241,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -233,6 +253,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -244,6 +265,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -255,6 +277,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -266,6 +289,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Visible))]
   public Boolean? Visible
   {
@@ -277,6 +301,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetVisible))]
   public String? GetVisible
   {
@@ -288,6 +313,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.Keytip))]
   public String? Keytip
   {
@@ -299,6 +325,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetKeytip))]
   public String? GetKeytip
   {
@@ -310,6 +337,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -321,6 +349,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -332,6 +361,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.ShowImage))]
   public Boolean? ShowImage
   {
@@ -343,6 +373,7 @@ public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegul
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenuRegular.GetShowImage))]
   public String? GetShowImage
   {

@@ -13,6 +13,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   /// <summary>
   /// Specifies the callback invoked when the command action occurs.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Command.OnAction))]
   public String? OnAction
   {
@@ -24,6 +25,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   /// <summary>
   /// Specifies whether the command is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Command.Enabled))]
   public Boolean? Enabled
   {
@@ -35,6 +37,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   /// <summary>
   /// Specifies the callback that returns whether the command is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Command.GetEnabled))]
   public String? GetEnabled
   {
@@ -46,6 +49,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   /// <summary>
   /// Specifies the identifier of the built-in Office command.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.Command.IdMso))]
   public String? IdMso
   {

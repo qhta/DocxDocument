@@ -33,6 +33,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   /// <summary>
   /// Specifies the geo parent entities query.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntitiesQueryResult.GeoParentEntitiesQuery))]
   public GeoParentEntitiesQuery? GeoParentEntitiesQuery
   {
@@ -46,6 +47,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   /// <summary>
   /// Specifies the geo entity.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntitiesQueryResult.GeoEntity))]
   public GeoEntity? GeoEntity
   {
@@ -58,6 +60,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   /// <summary>
   /// Specifies the geo parent entity.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntitiesQueryResult.GeoParentEntity))]
   public GeoParentEntity? GeoParentEntity
   {

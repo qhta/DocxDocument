@@ -12,6 +12,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// TextFormat content type hint, specifying the intended use or type of the font (e.g., default, East Asian, complex script).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.Hint))]
   public FontTypeHint? Hint
   {
@@ -23,6 +24,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// TextFormat information for ASCII characters (first 128 Unicode code points).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.Ascii))]
   public String? Ascii
   {
@@ -34,6 +36,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// TextFormat information for High ANSI characters (extended Latin and other Western scripts).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsi))]
   public String? HighAnsi
   {
@@ -45,6 +48,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// TextFormat information for East Asian characters (Chinese, Japanese, Korean, etc.).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsia))]
   public String? EastAsia
   {
@@ -56,6 +60,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// TextFormat information for complex script characters (Arabic, Hebrew, Thai, etc.).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScript))]
   public String? ComplexScript
   {
@@ -67,6 +72,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// Theme font for ASCII characters, enabling theme-based font selection for ASCII text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.AsciiTheme))]
   public ThemeFont? AsciiTheme { get => _AsciiTheme ??= (ThemeFont?)GetProperty<ThemeFont?>(GetBackstageElement()?.AsciiTheme); set => UpdateField(ref _AsciiTheme, value, nameof(AsciiTheme)); }
   private ThemeFont? _AsciiTheme;
@@ -74,6 +80,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// Theme font for High ANSI characters, enabling theme-based font selection for extended Latin and Western scripts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsiTheme))]
   public ThemeFont? HighAnsiTheme
   {
@@ -85,6 +92,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// Theme font for East Asian characters, enabling theme-based font selection for CJK scripts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsiaTheme))]
   public ThemeFont? EastAsiaTheme
   {
@@ -96,6 +104,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// <summary>
   /// Theme font for complex script characters, enabling theme-based font selection for bidirectional and complex scripts.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScriptTheme))]
   public ThemeFont? ComplexScriptTheme
   {

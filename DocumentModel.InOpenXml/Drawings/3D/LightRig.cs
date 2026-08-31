@@ -11,6 +11,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   /// <summary>
   ///   Preset type of the light rig.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LightRig.Rig))]
   public LightRigType? Rig
   {
@@ -23,6 +24,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   /// <summary>
   ///   Direction of the light rig.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LightRig.Direction))]
   public LightRigDirection? Direction
   {
@@ -35,6 +37,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   /// <summary>
   ///   Rotation settings for the light rig.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.LightRig.Rotation))]
   public Rotation? Rotation
   {

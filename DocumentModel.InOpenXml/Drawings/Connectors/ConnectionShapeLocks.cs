@@ -11,6 +11,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether grouping of the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoGrouping))]
   public bool? NoGrouping
   {
@@ -23,6 +24,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether selection of the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoSelection))]
   public bool? NoSelection
   {
@@ -35,6 +37,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether rotation of the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoRotation))]
   public bool? NoRotation
   {
@@ -47,6 +50,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether changing the aspect ratio of the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
@@ -59,6 +63,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether moving the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoMove))]
   public bool? NoMove
   {
@@ -71,6 +76,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether resizing the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoResize))]
   public bool? NoResize
   {
@@ -83,6 +89,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether editing the shape's points is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
@@ -95,6 +102,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether showing adjust handles on the shape is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
@@ -107,6 +115,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether changing the arrowheads of the connector is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
@@ -119,6 +128,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Gets or sets a value indicating whether changing the shape type is disallowed.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
@@ -131,6 +141,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   /// <summary>
   /// Extension list for additional connector locking options.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionShapeLocks.ConnectorLockingExtensionList))]
   public ConnectorLockingExtensionList? ConnectorLockingExtensionList
   {

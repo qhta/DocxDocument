@@ -11,6 +11,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Unique Identifier
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Shape Fill Toggle
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.Filled))]
   public bool? Filled
   {
@@ -35,6 +37,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Fill Color
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.Fillcolor))]
   public VmlColor? FillColor
   {
@@ -47,6 +50,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Black-and-White Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
@@ -59,6 +63,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Pure Black-and-White Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
@@ -71,6 +76,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Normal Black-and-White Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
@@ -83,6 +89,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Target Screen Size
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.TargetScreenSize))]
   public ScreenSize? TargetScreenSize
   {
@@ -95,6 +102,7 @@ public partial class Background: ModelElement<DXV.Background>
   /// <summary>
   ///   Fill.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXV.Background.Fill))]
   public Fill? Fill
   {

@@ -11,6 +11,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   /// <summary>
   ///   Name name for the font.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextFontType.Typeface))]
   [XmlAttribute("typeface")]
   public string? Typeface
@@ -24,6 +25,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   /// <summary>
   ///   Panose classification for the font.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextFontType.Panose))]
   public HexBinary? Panose
   {
@@ -36,6 +38,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   /// <summary>
   ///   Pitch family value indicating similar font family.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextFontType.PitchFamily))]
   public HexByte? Pitch
   {
@@ -48,6 +51,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   /// <summary>
   ///   Character set value indicating similar character set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextFontType.CharacterSet))]
   public HexByte? Charset
   {

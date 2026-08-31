@@ -11,6 +11,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Outline properties for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.DefaultRunProperties.Outline))]
   public LineProperties? Outline
   {
@@ -62,6 +63,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Underline properties for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.DefaultRunProperties.Underline))]
   public LineProperties? Underline
   {

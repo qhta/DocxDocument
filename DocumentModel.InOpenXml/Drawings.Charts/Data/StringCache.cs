@@ -12,6 +12,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   /// <summary>
   ///   Number of string points stored in the cache.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.StringCache.PointCount))]
   public UInt32? PointCount
   {
@@ -24,6 +25,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   /// <summary>
   ///   Collection of string points containing the cached values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
@@ -36,6 +38,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   /// <summary>
   ///   Extension elements for additional string data properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {

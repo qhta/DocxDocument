@@ -20,6 +20,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   /// <summary>
   /// Specifies the backstage regular button.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.PrimaryItem.BackstageRegularButton))]
   public BackstageRegularButton? BackstageRegularButton
   {
@@ -32,6 +33,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   /// <summary>
   /// Specifies the backstage primary menu.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.PrimaryItem.BackstagePrimaryMenu))]
   public BackstagePrimaryMenu? BackstagePrimaryMenu
   {

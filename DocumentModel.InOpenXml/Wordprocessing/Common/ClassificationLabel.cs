@@ -11,6 +11,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   id
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Id))]
   public string? Id
   {
@@ -23,6 +24,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   enabled
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Enabled))]
   public bool? Enabled
   {
@@ -35,6 +37,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   setDate
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SetDate))]
   public string? SetDate
   {
@@ -47,6 +50,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   method
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Method))]
   public string? Method
   {
@@ -59,6 +63,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   name
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Name))]
   public string? Name
   {
@@ -71,6 +76,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   siteId
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SiteId))]
   public string? SiteId
   {
@@ -83,6 +89,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   actionId
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ActionId))]
   public string? ActionId
   {
@@ -95,6 +102,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   contentBits
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ContentBits))]
   public UInt32? ContentBits
   {
@@ -107,6 +115,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   /// <summary>
   ///   removed
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Removed))]
   public bool? Removed
   {

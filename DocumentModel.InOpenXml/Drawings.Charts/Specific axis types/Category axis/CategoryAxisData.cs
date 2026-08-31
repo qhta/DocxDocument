@@ -11,6 +11,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   /// <summary>
   ///   Multi-level string reference for category axis data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
@@ -24,6 +25,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   /// <summary>
   ///   Reference to the numeric values used for category axis data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberReference))]
   public NumberReference? NumberReference
   {
@@ -36,6 +38,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   /// <summary>
   ///   Literal numeric values for category axis data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
@@ -48,6 +51,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   /// <summary>
   ///   Reference to the string values used for category axis data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringReference))]
   public StringReference? StringReference
   {
@@ -60,6 +64,7 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
   /// <summary>
   ///   Literal string values for category axis data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.StringLiteral))]
   public StringLiteral? StringLiteral
   {

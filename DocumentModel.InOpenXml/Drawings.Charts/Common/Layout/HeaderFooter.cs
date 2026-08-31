@@ -11,6 +11,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Align With Margins
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.AlignWithMargins))]
   public bool? AlignWithMargins
   {
@@ -23,6 +24,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Different Odd Even
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentOddEven))]
   public bool? DifferentOddEven
   {
@@ -35,6 +37,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Different First
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentFirst))]
   public bool? DifferentFirst
   {
@@ -47,6 +50,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Odd Header.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddHeader))]
   public string? OddHeader
   {
@@ -59,6 +63,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Odd Footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddFooter))]
   public string? OddFooter
   {
@@ -71,6 +76,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Even Header.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenHeader))]
   public string? EvenHeader
   {
@@ -83,6 +89,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   Even Footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenFooter))]
   public string? EvenFooter
   {
@@ -95,6 +102,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   First Header.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstHeader))]
   public string? FirstHeader
   {
@@ -107,6 +115,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   /// <summary>
   ///   First Footer.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstFooter))]
   public string? FirstFooter
   {

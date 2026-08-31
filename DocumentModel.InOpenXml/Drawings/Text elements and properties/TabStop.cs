@@ -11,6 +11,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   /// <summary>
   ///   Position of the tab stop.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TabStop.Position))]
   public EMU? Position
   {
@@ -23,6 +24,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   /// <summary>
   ///   Alignment type for the tab stop.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TabStop.Alignment))]
   public TextTabAlignment? Alignment
   {

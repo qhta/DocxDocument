@@ -11,6 +11,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   /// <summary>
   ///   Indicates whether colors should vary between chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.PieChart.VaryColors))]
   public bool? VaryColors
   {
@@ -23,6 +24,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   /// <summary>
   ///   Series displayed in the pie chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
@@ -35,6 +37,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   /// <summary>
   ///   Data labels configuration for the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -47,6 +50,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   /// <summary>
   ///   Angle of the first slice in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
   public UInt16? FirstSliceAngle
   {
@@ -59,6 +63,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   /// <summary>
   ///   Extension list for additional chart properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.PieChartExtensionList))]
   public PieChartExtensionList? PieChartExtensionList
   {

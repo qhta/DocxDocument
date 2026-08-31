@@ -11,6 +11,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the unique identifier (tag) for the source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Tag))]
   public string? Tag
   {
@@ -23,6 +24,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the type of source (book, journal article, website, etc.).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.SourceType))]
   public SourceType? SourceType
   {
@@ -35,6 +37,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the title of the source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Title))]
   public string? Title
   {
@@ -72,6 +75,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the year of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Year))]
   public string? Year
   {
@@ -84,6 +88,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the month of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Month))]
   public string? Month
   {
@@ -96,6 +101,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the day of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Day))]
   public string? Day
   {
@@ -108,6 +114,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the publisher name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Publisher))]
   public string? Publisher
   {
@@ -120,6 +127,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the city of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.City))]
   public string? City
   {
@@ -132,6 +140,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the state or province of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.StateProvince))]
   public string? StateProvince
   {
@@ -144,6 +153,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the country or region of publication.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.CountryRegion))]
   public string? CountryRegion
   {
@@ -156,6 +166,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the volume number (for journals, series, etc.).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Volume))]
   public string? Volume
   {
@@ -168,6 +179,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the issue number (for journals).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Issue))]
   public string? Issue
   {
@@ -180,6 +192,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the page range.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Pages))]
   public string? Pages
   {
@@ -192,6 +205,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the edition information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Edition))]
   public string? Edition
   {
@@ -246,6 +260,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets additional comments or notes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.Comments))]
   public string? Comments
   {

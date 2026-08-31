@@ -11,6 +11,7 @@ public partial class DashStop: ModelElement<DXD.DashStop>
   /// <summary>
   ///   Length of the dash segment.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.DashStop.DashLength))]
   public Int32? DashLength
   {
@@ -23,6 +24,7 @@ public partial class DashStop: ModelElement<DXD.DashStop>
   /// <summary>
   ///   Length of the space segment following the dash.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.DashStop.SpaceLength))]
   public Int32? SpaceLength
   {

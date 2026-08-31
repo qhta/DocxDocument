@@ -24,6 +24,7 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   /// Tint and shade are mutually exclusive; typically only one should be set.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Tint))]
   [XmlIgnore]
   [JsonIgnore]
@@ -50,6 +51,7 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   /// Shade and tint are mutually exclusive; typically only one should be set.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Shade))]
   [XmlIgnore]
   [JsonIgnore]

@@ -24,6 +24,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   /// <summary>
   /// Specifies the unique identifier of the element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.Data.Id))]
   public UInt32? Id
   {

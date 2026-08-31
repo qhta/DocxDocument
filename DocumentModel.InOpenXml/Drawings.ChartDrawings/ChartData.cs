@@ -22,6 +22,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   /// <summary>
   /// Specifies the external data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ChartData.ExternalData))]
   public ExternalData? ExternalData
   {

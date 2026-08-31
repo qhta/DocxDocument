@@ -13,6 +13,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
   /// <summary>
   /// Table properties, including borders, cell spacing, alignment, and other formatting options.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Table.TableProperties))]
   public TableProperties? TableProperties
   {
@@ -25,6 +26,7 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
   /// <summary>
   /// Table grid definition, specifying the column structure and widths for the table.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Table.TableGrid))]
   public TableGrid? TableGrid
   {

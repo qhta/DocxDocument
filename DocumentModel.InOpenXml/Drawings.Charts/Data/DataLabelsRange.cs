@@ -12,6 +12,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   /// <summary>
   ///   Formula that defines the cell range used for the data labels.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRange.Formula))]
   public string? Formula
   {
@@ -24,6 +25,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   /// <summary>
   ///   Cache containing the values and metadata for the data labels range.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRangeChache))]
   public DataLabelsRangeCache? DataLabelsRangeCache
   {

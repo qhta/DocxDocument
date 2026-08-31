@@ -26,6 +26,7 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
   ///   </list>
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectContainerType.Type))]
   public EffectContainment? Type
   {
@@ -53,6 +54,7 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
   ///   </list>
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectContainerType.Name))]
   public string? Name
   {

@@ -12,6 +12,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   /// <summary>
   ///   Relationship ID that references the external audio file, linking this element to the audio resource in the package.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioFromFile.Link))]
   public string? Link
   {
@@ -24,6 +25,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   /// <summary>
   ///   List of extension elements for the audio file, supporting extensibility and application-specific audio data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {

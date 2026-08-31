@@ -12,6 +12,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   /// <summary>
   /// The shading pattern applied to the drawing element, determining the style of the fill pattern.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Shading.Val))]
   [Required]
   public ShadingPattern? Pattern

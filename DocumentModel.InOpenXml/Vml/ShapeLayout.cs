@@ -11,6 +11,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   /// <summary>
   ///   VML Extension Handling Behavior
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
@@ -23,6 +24,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   /// <summary>
   ///   Shape ID Map.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.ShapeIdMap))]
   public ShapeIdMap? ShapeIdMap
   {
@@ -35,6 +37,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   /// <summary>
   ///   Shape Grouping History.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.RegroupTable))]
   public RegroupTable? RegroupTable
   {
@@ -47,6 +50,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   /// <summary>
   ///   Rule Set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.Rules))]
   public Rules? Rules
   {

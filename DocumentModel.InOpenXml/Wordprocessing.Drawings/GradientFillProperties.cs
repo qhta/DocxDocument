@@ -12,6 +12,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   /// <summary>
   /// The list of gradient stops, defining the colors and positions used in the gradient fill.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.GradientFillProperties.GradientStopList))]
   public GradientStopList? GradientStopList
   {

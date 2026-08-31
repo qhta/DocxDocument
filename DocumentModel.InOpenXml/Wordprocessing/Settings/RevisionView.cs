@@ -10,6 +10,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   /// <summary>
   /// Display visual indicator of the markup area.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RevisionView.Markup))]
   public bool? Markup 
   { 
@@ -21,6 +22,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   /// <summary>
   /// Display comments in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RevisionView.Comments))]
   public bool? Comments 
   { 
@@ -32,6 +34,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   /// <summary>
   /// Display content revisions in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RevisionView.DisplayRevision))]
   public bool? DisplayRevision
   {
@@ -43,6 +46,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   /// <summary>
   /// Display formatting revisions in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RevisionView.Formatting))]
   public bool? Formatting
   {
@@ -54,6 +58,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   /// <summary>
   /// Display ink annotations in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.RevisionView.InkAnnotations))]
   public bool? InkAnnotations 
   {

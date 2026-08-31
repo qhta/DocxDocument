@@ -11,6 +11,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   /// <summary>
   /// Preset camera type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Camera.Preset))]
   public PresetCamera? Preset
   {
@@ -22,6 +23,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   /// <summary>
   /// Field of view.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Camera.FieldOfView))]
   public Int32? FieldOfView
   {
@@ -33,6 +35,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   /// <summary>
   /// Zoom factor.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Camera.Zoom))]
   public Int32? Zoom
   {
@@ -44,6 +47,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   /// <summary>
   /// Camera rotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Camera.Rotation))]
   public Rotation? Rotation
   {

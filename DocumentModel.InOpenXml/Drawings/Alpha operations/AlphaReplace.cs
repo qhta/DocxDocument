@@ -11,6 +11,7 @@ public partial class AlphaReplace : ModelElement<DXD.AlphaReplace>
   /// <summary>
   /// Alpha value to be applied, replacing the existing alpha channel.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AlphaReplace.Alpha))]
   public Int32? Alpha
   {

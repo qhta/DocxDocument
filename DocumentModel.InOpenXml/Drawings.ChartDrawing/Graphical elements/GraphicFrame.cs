@@ -19,6 +19,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   /// <summary>
   /// Macro name or reference for custom functionality associated with the graphic frame.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Macro))]
   public string? Macro
   {
@@ -31,6 +32,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   /// <summary>
   /// Indicates whether the graphic frame should be published to a server or external destination.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Published))]
   public bool? Published
   {
@@ -43,6 +45,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   /// <summary>
   /// Non-visual properties for the graphic frame, including identifiers, names, and metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
@@ -56,6 +59,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   /// <summary>
   /// Transformation settings for positioning, scaling, or rotating the graphic frame within the drawing canvas.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDCD.Transform))]
   public Transform? Transform
   {
@@ -68,6 +72,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   /// <summary>
   /// Graphical object contained within the frame, such as charts, images, or diagrams.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic
   {

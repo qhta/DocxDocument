@@ -11,6 +11,7 @@ public partial class TickLabels: ModelElement<DXO16DCD.TickLabels>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.TickLabels.ExtensionList))]
   public IExtensionList? ExtensionList
   {

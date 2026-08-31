@@ -21,6 +21,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the unique identifier of the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Id))]
   public String? Id
   {
@@ -32,6 +33,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the qualified identifier of the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.QualifiedId))]
   public String? QualifiedId
   {
@@ -43,6 +45,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies an application-defined tag for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Tag))]
   public String? Tag
   {
@@ -54,6 +57,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.IdMso))]
   public String? IdMso
   {
@@ -65,6 +69,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies a built-in control after which this group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -76,6 +81,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies a built-in control before which this group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -87,6 +93,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies a qualified control identifier after which this group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -98,6 +105,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies a qualified control identifier before which this group is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -109,6 +117,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the display label of the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Label))]
   public String? Label
   {
@@ -120,6 +129,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the callback that returns the group label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.GetLabel))]
   public String? GetLabel
   {
@@ -131,6 +141,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies whether the group is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Visible))]
   public Boolean? Visible
   {
@@ -142,6 +153,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the callback that returns whether the group is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.GetVisible))]
   public String? GetVisible
   {
@@ -153,6 +165,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the visual style applied to the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Style))]
   public Style? Style
   {
@@ -164,6 +177,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the callback that returns the group style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.GetStyle))]
   public String? GetStyle
   {
@@ -175,6 +189,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies helper text associated with the group.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.HelperText))]
   public String? HelperText
   {
@@ -186,6 +201,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the callback that returns helper text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.GetHelperText))]
   public String? GetHelperText
   {
@@ -197,6 +213,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies whether the group label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -208,6 +225,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.GetShowLabel))]
   public String? GetShowLabel
   {

@@ -11,6 +11,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the relationship identifier for embedded image data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Embed))]
   public string? Embed
   {
@@ -23,6 +24,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the relationship identifier for linked image data.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Link))]
   public string? Link
   {
@@ -35,6 +37,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the compression setting applied to the image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.CompressionState))]
   public DMD.BlipCompression? CompressionState
   {

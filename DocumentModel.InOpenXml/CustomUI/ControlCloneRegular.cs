@@ -13,6 +13,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the qualified identifier of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.QualifiedId))]
   public String? QualifiedId
   {
@@ -24,6 +25,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies an application-defined tag for the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Tag))]
   public String? Tag
   {
@@ -35,6 +37,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the identifier of a built-in Office control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.IdMso))]
   public String? IdMso
   {
@@ -46,6 +49,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies a custom image resource identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Image))]
   public String? Image
   {
@@ -57,6 +61,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the built-in Office image identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ImageMso))]
   public String? ImageMso
   {
@@ -68,6 +73,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns the control image.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetImage))]
   public String? GetImage
   {
@@ -79,6 +85,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the short screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Screentip))]
   public String? Screentip
   {
@@ -90,6 +97,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns screen tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetScreentip))]
   public String? GetScreentip
   {
@@ -101,6 +109,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the extended super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Supertip))]
   public String? Supertip
   {
@@ -112,6 +121,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns super tip text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetSupertip))]
   public String? GetSupertip
   {
@@ -123,6 +133,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Enabled))]
   public Boolean? Enabled
   {
@@ -134,6 +145,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns whether the control is enabled.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetEnabled))]
   public String? GetEnabled
   {
@@ -145,6 +157,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the display label of the control.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Label))]
   public String? Label
   {
@@ -156,6 +169,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns the control label.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetLabel))]
   public String? GetLabel
   {
@@ -167,6 +181,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies a built-in control after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
@@ -178,6 +193,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies a built-in control before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
@@ -189,6 +205,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies a qualified control identifier after which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
@@ -200,6 +217,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies a qualified control identifier before which this control is inserted.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
@@ -211,6 +229,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Visible))]
   public Boolean? Visible
   {
@@ -222,6 +241,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns whether the control is visible.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetVisible))]
   public String? GetVisible
   {
@@ -233,6 +253,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the keyboard tip shown for quick access.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Keytip))]
   public String? Keytip
   {
@@ -244,6 +265,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns the keyboard tip.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetKeytip))]
   public String? GetKeytip
   {
@@ -255,6 +277,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
@@ -266,6 +289,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns whether the label is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetShowLabel))]
   public String? GetShowLabel
   {
@@ -277,6 +301,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ShowImage))]
   public Boolean? ShowImage
   {
@@ -288,6 +313,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   /// <summary>
   /// Specifies the callback that returns whether the image is shown.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetShowImage))]
   public String? GetShowImage
   {

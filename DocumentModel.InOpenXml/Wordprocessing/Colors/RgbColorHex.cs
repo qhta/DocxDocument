@@ -17,6 +17,7 @@ public partial class RgbColorHex : WordDrawingsColorBase<DXO10W.RgbColorModelHex
   /// This is the primary color value specified as a 24-bit RGB color (8 bits per channel).
   /// Common values include 0xFF0000 (red), 0x00FF00 (green), 0x0000FF (blue), 0x000000 (black), and 0xFFFFFF (white).
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.RgbColorModelHex.Val))]
   public HexColor? Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
   private HexColor? _value;

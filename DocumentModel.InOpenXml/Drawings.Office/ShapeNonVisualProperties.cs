@@ -11,6 +11,7 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
   /// <summary>
   ///   NonVisualDrawingProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.ShapeNonVisualProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -24,6 +25,7 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
   /// <summary>
   ///   NonVisualDrawingShapeProperties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOD.ShapeNonVisualProperties.NonVisualDrawingShapeProperties))]
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {

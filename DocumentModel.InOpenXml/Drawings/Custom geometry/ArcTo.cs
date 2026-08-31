@@ -45,6 +45,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   the arc segment is extracted. Equal width and height radii produce a circular arc.
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ArcTo.WidthRadius))]
   public string? WidthRadius
   {
@@ -75,6 +76,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   the arc segment is extracted. Equal width and height radii produce a circular arc.
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ArcTo.HeightRadius))]
   public string? HeightRadius
   {
@@ -113,6 +115,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   The arc is then drawn from this starting point through the angle specified by SwingAngle.
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ArcTo.StartAngle))]
   public string? StartAngle
   {
@@ -152,6 +155,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   The arc is drawn along the ellipse's perimeter from the starting point to this endpoint.
   ///   </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ArcTo.SwingAngle))]
   public string? SwingAngle
   {

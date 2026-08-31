@@ -11,6 +11,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Shape depth along the Z-axis.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.Z))]
   public Int64? Z
   {
@@ -22,6 +23,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Height of the extrusion applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
@@ -33,6 +35,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Width of the contour around the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ContourWidth))]
   public Int64? ContourWidth
   {
@@ -44,6 +47,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Preset material type applied to the shape's surface.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
@@ -55,6 +59,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Top bevel effect applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.BevelTop))]
   public Bevel? BevelTop
   {
@@ -66,6 +71,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Bottom bevel effect applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.BevelBottom))]
   public Bevel? BevelBottom
   {
@@ -77,6 +83,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Color used for the extrusion.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
@@ -88,6 +95,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   ///   Color used for the contour.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ContourColor))]
   public ContourColor? ContourColor
   {
@@ -99,6 +107,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {

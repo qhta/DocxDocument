@@ -11,6 +11,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   X Rotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.RotateX))]
   public SByte? RotateX
   {
@@ -23,6 +24,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Height Percent.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.HeightPercent))]
   public UInt16? HeightPercent
   {
@@ -35,6 +37,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Y Rotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.RotateY))]
   public UInt16? RotateY
   {
@@ -47,6 +50,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Depth Percent.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.DepthPercent))]
   public UInt16? DepthPercent
   {
@@ -59,6 +63,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Right Angle Axes.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.RightAngleAxes))]
   public bool? RightAngleAxes
   {
@@ -71,6 +76,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Perspective.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.Perspective))]
   public Byte? Perspective
   {
@@ -83,6 +89,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   /// <summary>
   ///   Chart Extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.View3D.ExtensionList))]
   public IExtensionList? ExtensionList
   {

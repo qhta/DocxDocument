@@ -11,6 +11,7 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
   /// <summary>
   /// Track number on the audio CD.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioCDTimeType.Track))]
   public Byte? Track
   {
@@ -23,6 +24,7 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
   /// <summary>
   /// Time position on the audio CD, typically in milliseconds or frames.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.AudioCDTimeType.Time))]
   public UInt32? Time
   {

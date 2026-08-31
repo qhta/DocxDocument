@@ -13,6 +13,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   /// Specifies a unique identifier which can be used to associate objects inserted into the document
   /// which are to be automatically labeled with a caption when inserted into the WordprocessingML document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
@@ -28,6 +29,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   /// document. The caption settings are linked by matching the value of this attribute with
   /// the name attribute of the corresponding caption element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AutoCaption.Caption))]
   public string? Caption
   {

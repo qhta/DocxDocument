@@ -35,6 +35,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// require compatibility with Office 2010 or higher to display correctly.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.SchemeColor.Val))]
   public DMD.SchemeColors? Index { get => _index; set => UpdateField(ref _index, value, nameof(Index)); }
   private DMD.SchemeColors? _index;
@@ -63,6 +64,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// Tint and shade are mutually exclusive; typically only one should be set.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Tint))]
   public override Percentage? Tint { get => _Tint; set => UpdateField(ref _Tint, value, nameof(Tint)); }
   private Percentage? _Tint;
@@ -84,6 +86,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// Shade and tint are mutually exclusive; typically only one should be set.
   /// </para>
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.Shade))]
   public override Percentage? Shade { get => _Shade; set => UpdateField(ref _Shade, value, nameof(Shade)); }
   private Percentage? _Shade;

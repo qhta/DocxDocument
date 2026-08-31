@@ -11,6 +11,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Index of the series within the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Index))]
   public UInt32? Index
   {
@@ -23,6 +24,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Order of the series in the chart.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Order))]
   public UInt32? Order
   {
@@ -35,6 +37,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Text or name of the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
@@ -47,6 +50,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Shape properties for the chart series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
@@ -59,6 +63,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Indicates whether to invert colors if the value is negative.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
@@ -71,6 +76,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Picture options for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
@@ -83,6 +89,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Data points contained in the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
@@ -95,6 +102,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Data labels configuration for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
@@ -107,6 +115,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Trendline associated with the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
@@ -119,6 +128,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Error bars for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
@@ -131,6 +141,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Category axis data for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
@@ -143,6 +154,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Values for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
@@ -155,6 +167,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Shape type for the series.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.Shape))]
   public Shape? Shape
   {
@@ -167,6 +180,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   /// <summary>
   ///   Extension list for additional series properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDC.BarSerExtensionList))]
   public BarSerExtensionList? BarSerExtensionList
   {

@@ -12,6 +12,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   /// <summary>
   /// Name of the compatibility setting, specifying the type of compatibility option.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Name))]
   public string? Name
   {
@@ -31,6 +32,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   /// <summary>
   /// Value of the compatibility setting, specifying the configuration or option value.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Val))]
   public string? Val
   {

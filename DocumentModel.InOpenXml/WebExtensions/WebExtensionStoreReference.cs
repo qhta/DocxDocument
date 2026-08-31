@@ -11,6 +11,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// <summary>
   /// Specifies the store item identifier.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Id))]
   public string? Id
   {
@@ -22,6 +23,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// <summary>
   /// Specifies the store item version.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Version))]
   public string? Version
   {
@@ -33,6 +35,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// <summary>
   /// Specifies the store name.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Store))]
   public string? Store
   {
@@ -44,6 +47,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// <summary>
   /// Specifies the store type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.StoreType))]
   public string? StoreType
   {
@@ -55,6 +59,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// <summary>
   /// Specifies the OfficeArt extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

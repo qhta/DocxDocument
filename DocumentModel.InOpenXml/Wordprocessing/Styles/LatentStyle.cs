@@ -12,6 +12,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Primary style name associated with the latent style exception.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Name))]
   public string? Name
   {
@@ -24,6 +25,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Indicates whether the latent style is locked and cannot be modified.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Locked))]
   public bool? Locked
   {
@@ -36,6 +38,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Override for the default sorting order in the UI, specifying the priority of the style.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UiPriority))]
   public Int32? UiPriority
   {
@@ -48,6 +51,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Indicates whether the style is semi-hidden, overriding default visibility settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.SemiHidden))]
   public bool? SemiHidden
   {
@@ -60,6 +64,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Indicates whether the style should be unhidden when used in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UnhideWhenUsed))]
   public bool? UnhideWhenUsed
   {
@@ -72,6 +77,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   /// <summary>
   /// Indicates whether the style is a primary style in the latent style set.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.PrimaryStyle))]
   public bool? PrimaryStyle
   {

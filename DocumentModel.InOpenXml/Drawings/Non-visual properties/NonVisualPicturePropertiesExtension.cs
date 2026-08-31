@@ -53,6 +53,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   URI string associated with this extension, identifying the extension type or schema for the non-visual picture properties extension.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualPicturePropertiesExtension.Uri))]
   public UriString? Uri
   {

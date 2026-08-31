@@ -11,6 +11,7 @@ public partial class EffectReference: ModelElement<DXD.EffectReference>
   /// <summary>
   /// RGB color model using percentage values.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectReference.RgbColorModelPercentage))]
   public ColorType? Color
   {

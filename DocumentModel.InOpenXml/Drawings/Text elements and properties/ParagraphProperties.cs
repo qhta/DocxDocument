@@ -11,6 +11,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Left margin of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LeftMargin))]
   public Int32? LeftMargin
   {
@@ -23,6 +24,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Right margin of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.RightMargin))]
   public Int32? RightMargin
   {
@@ -35,6 +37,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Outline level of the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Level))]
   public Int32? Level
   {
@@ -47,6 +50,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Indentation value for the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Indent))]
   public Int32? Indent
   {
@@ -59,6 +63,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Alignment of the paragraph text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Alignment))]
   public TextAlignment? Alignment
   {
@@ -71,6 +76,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Default tab size for the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.DefaultTabSize))]
   public Int32? DefaultTabSize
   {
@@ -83,6 +89,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Indicates right-to-left text direction.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.RightToLeft))]
   public bool? RightToLeft
   {
@@ -95,6 +102,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Enables East Asian line break rules.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.EastAsianLineBreak))]
   public bool? EastAsianLineBreak
   {
@@ -107,6 +115,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   TextFormat alignment within the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.FontAlignment))]
   public TextFontAlignment? FontAlignment
   {
@@ -119,6 +128,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Enables Latin line break rules.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LatinLineBreak))]
   public bool? LatinLineBreak
   {
@@ -131,6 +141,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Enables hanging punctuation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Height))]
   public bool? Height
   {
@@ -143,6 +154,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Line spacing for the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LineSpacing))]
   public LineSpacing? LineSpacing
   {
@@ -155,6 +167,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Space before the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceBefore))]
   public SpaceBefore? SpaceBefore
   {
@@ -167,6 +180,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///   Space after the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceAfter))]
   public SpaceAfter? SpaceAfter
   {
@@ -179,6 +193,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the paragraph has an auto-numbered bullet applied to it.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.AutoNumberedBullet))]
   public Boolean? AutoNumberedBullet
   {
@@ -191,6 +206,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the color to be used on bullet characters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletColor))]
   public ColorType? BulletColor
   {
@@ -203,6 +219,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the color of the bullets should be the same as of the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletColorText))]
   public Boolean? BulletColorText
   {
@@ -215,6 +232,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the typeface name of the font of bullet characters.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletFont))]
   public string? BulletFont
   {
@@ -227,6 +245,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the font of the bullets should be the same as of the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletFontText))]
   public Boolean? BulletFontText
   {
@@ -239,6 +258,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies the percentage of the text size of the bullets. This attribute should not be lower than 25% and not be higher than 400%..
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletSizePercentage))]
   public Percentage? BulletSizePercentage
   {
@@ -251,6 +271,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// <summary>
   ///  Specifies text size of the bullets in hundredths of a point. 
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.BulletSizePoints))]
   public CPS? BulletSizePoints
   {

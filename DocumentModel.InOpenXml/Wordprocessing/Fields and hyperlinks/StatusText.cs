@@ -12,6 +12,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   /// <summary>
   /// Type of status text, specifying the context or display mode (e.g., tooltip, status bar).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StatusText.Type))]
   public InfoTextType? Type
   {
@@ -24,6 +25,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   /// <summary>
   /// Value of the status text, containing the actual information or message to be displayed to the user.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.StatusText.Val))]
   public string? Val
   {

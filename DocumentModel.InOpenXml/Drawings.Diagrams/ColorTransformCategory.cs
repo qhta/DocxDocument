@@ -11,6 +11,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   /// <summary>
   ///   Category Type
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Type))]
   public string? Type
   {
@@ -23,6 +24,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   /// <summary>
   ///   Priority
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Priority))]
   public UInt32? Priority
   {
