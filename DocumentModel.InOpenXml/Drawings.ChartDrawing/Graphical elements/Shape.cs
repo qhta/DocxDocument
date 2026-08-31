@@ -24,7 +24,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Macro))]
   public string? Macro
   {
-    get => _Macro ??= (string?)GetProperty<string?>(GetBackstageElement()?.Macro);
+    get => _Macro ??= GetObjectProperty<string>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 
@@ -37,7 +37,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.TextLink))]
   public string? TextLink
   {
-    get => _TextLink ??= (string?)GetProperty<string?>(GetBackstageElement()?.TextLink);
+    get => _TextLink ??= GetObjectProperty<string>(GetBackstageElement()?.TextLink);
     set => UpdateField(ref _TextLink, value, nameof(TextLink));
   }
 
@@ -50,7 +50,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.LockText))]
   public bool? LockText
   {
-    get => _LockText ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.LockText);
+    get => _LockText ??= GetValueProperty<bool>(GetBackstageElement()?.LockText);
     set => UpdateField(ref _LockText, value, nameof(LockText));
   }
 
@@ -63,7 +63,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Published))]
   public bool? Published
   {
-    get => _Published ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Published);
+    get => _Published ??= GetValueProperty<bool>(GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value, nameof(Published));
   }
 
@@ -97,7 +97,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
-  /// Style settings applied to the shape for appearance customization.
+  /// GroupStyle settings applied to the shape for appearance customization.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.Style))]

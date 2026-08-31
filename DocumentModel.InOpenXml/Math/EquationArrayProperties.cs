@@ -28,7 +28,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.MaxDistribution))]
   public bool? MaxDistribution
   {
-    get => _MaxDistribution ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.MaxDistribution);
+    get => _MaxDistribution ??= GetValueProperty<bool>(GetBackstageElement()?.MaxDistribution);
     set => UpdateField(ref _MaxDistribution, value, nameof(MaxDistribution));
   }
 
@@ -41,7 +41,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ObjectDistribution))]
   public bool? ObjectDistribution
   {
-    get => _ObjectDistribution ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ObjectDistribution);
+    get => _ObjectDistribution ??= GetValueProperty<bool>(GetBackstageElement()?.ObjectDistribution);
     set => UpdateField(ref _ObjectDistribution, value, nameof(ObjectDistribution));
   }
 

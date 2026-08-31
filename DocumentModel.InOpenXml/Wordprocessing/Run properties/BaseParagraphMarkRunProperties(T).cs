@@ -10,10 +10,10 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   /// Indicates that the paragraph has been inserted, with revision tracking information.
   /// </summary>
   [DataMember]
-  //[OpenXmlProperty(nameof(DXW.ParagraphMarkRunProperties.Inserted))]
+  [OpenXmlElement(typeof(DXW.Inserted))]
   public Inserted? Inserted
   {
-    get => _Inserted ??= (Inserted?)GetProperty<Inserted?>(GetBackstageElement(), "Inserted");
+    get => _Inserted ??= GetElement<Inserted, DXW.Inserted>(GetBackstageElement());
     set => UpdateField(ref _Inserted, value, nameof(Inserted));
   }
   private Inserted? _Inserted;
@@ -22,10 +22,10 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   /// Indicates that the paragraph has been deleted, with revision tracking information.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.ParagraphMarkRunProperties.Deleted))]
+  [OpenXmlElement(typeof(DXW.Deleted))]
   public Deleted? Deleted
   {
-    get => _Deleted ??= (Deleted?)GetProperty<Deleted?>(GetBackstageElement(), "Deleted");
+    get => _Deleted ??= GetElement<Deleted, DXW.Deleted>(GetBackstageElement());
     set => UpdateField(ref _Deleted, value, nameof(Deleted));
   }
   private Deleted? _Deleted;
@@ -34,10 +34,10 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   /// Indicates that the paragraph is the source of a move operation, with revision tracking information.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.ParagraphMarkRunProperties.MoveFrom))]
+  [OpenXmlElement(typeof(DXW.MoveFrom))]
   public MoveFrom? MoveFrom
   {
-    get => _MoveFrom ??= (MoveFrom?)GetProperty<MoveFrom?>(GetBackstageElement(), "MoveFrom");
+    get => _MoveFrom ??= GetElement<MoveFrom, DXW.MoveFrom>(GetBackstageElement());
     set => UpdateField(ref _MoveFrom, value, nameof(MoveFrom));
   }
   private MoveFrom? _MoveFrom;
@@ -47,10 +47,10 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   /// Indicates that the paragraph is the destination of a move operation, with revision tracking information.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.ParagraphMarkRunProperties.MoveTo))]
+  [OpenXmlElement(typeof(DXW.MoveTo))]
   public MoveTo? MoveTo
   {
-    get => _MoveTo ??= (MoveTo?)GetProperty<MoveTo?>(GetBackstageElement(), "MoveTo");
+    get => _MoveTo ??= GetElement<MoveTo, DXW.MoveTo>(GetBackstageElement());
     set => UpdateField(ref _MoveTo, value, nameof(MoveTo));
   }
   private MoveTo? _MoveTo;
@@ -62,7 +62,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXO10W.ConflictInsertion))]
   public ConflictInsertion? ConflictInsertion
   {
-    get => _ConflictInsertion ??= (ConflictInsertion?)GetElement<ConflictInsertion, DXO10W.ConflictInsertion>(GetBackstageElement());
+    get => _ConflictInsertion ??= GetElement<ConflictInsertion, DXO10W.ConflictInsertion>(GetBackstageElement());
     set => UpdateField(ref _ConflictInsertion, value, nameof(ConflictInsertion));
   }
   private ConflictInsertion? _ConflictInsertion;
@@ -75,7 +75,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   [OpenXmlElement(typeof(DXO10W.ConflictDeletion))]
   public ConflictDeletion? ConflictDeletion
   {
-    get => _ConflictDeletion ??= (ConflictDeletion?)GetElement<ConflictDeletion, DXO10W.ConflictDeletion>(GetBackstageElement());
+    get => _ConflictDeletion ??= GetElement<ConflictDeletion, DXO10W.ConflictDeletion>(GetBackstageElement());
     set => UpdateField(ref _ConflictDeletion, value, nameof(ConflictDeletion));
   }
   private ConflictDeletion? _ConflictDeletion;
@@ -89,7 +89,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
 
   public bool? IsMath
   {
-    get => _IsMath ??= (bool?)GetElement<bool, DXW.OfficeMath>(GetBackstageElement());
+    get => _IsMath ??= GetElement<bool, DXW.OfficeMath>(GetBackstageElement());
     set => UpdateField(ref _IsMath, value, nameof(IsMath));
   }
   private bool? _IsMath;

@@ -28,7 +28,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   [OpenXmlProperty(nameof(DXVO.Ink.AnnotationFlag))]
   public bool? AnnotationFlag
   {
-    get => _AnnotationFlag ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AnnotationFlag);
+    get => _AnnotationFlag ??= GetValueProperty<bool>(GetBackstageElement()?.AnnotationFlag);
     set => UpdateField(ref _AnnotationFlag, value, nameof(AnnotationFlag));
   }
 

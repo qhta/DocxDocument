@@ -1,6 +1,6 @@
 namespace DocumentModel.Vml;
 /// <summary>
-///   Stroke Line Style
+///   Stroke Line GroupStyle
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
 [OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Vml.StrokeLineStyleValues))]

@@ -15,7 +15,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlProperty(nameof(DXDC.NumberingCache.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= (string?)GetProperty<string?>(GetBackstageElement()?.FormatCode);
+    get => _FormatCode ??= GetObjectProperty<string>(GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value, nameof(FormatCode));
   }
 

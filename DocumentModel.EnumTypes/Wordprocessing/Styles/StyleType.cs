@@ -7,19 +7,19 @@ namespace DocumentModel.Wordprocessing;
 public enum StyleType
 {
   /// <summary>
-  ///   Paragraph Style.
+  ///   Paragraph GroupStyle.
   /// </summary>
   Paragraph,
   /// <summary>
-  ///   Character Style.
+  ///   Character GroupStyle.
   /// </summary>
   Character,
   /// <summary>
-  ///   Table Style.
+  ///   Table GroupStyle.
   /// </summary>
   Table,
   /// <summary>
-  ///   Numbering Style.
+  ///   Numbering GroupStyle.
   /// </summary>
   Numbering,
   ///// <summary>

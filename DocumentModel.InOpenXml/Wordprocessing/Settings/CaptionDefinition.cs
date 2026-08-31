@@ -24,7 +24,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
-    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -53,7 +53,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.ChapterNumber))]
   public bool? ChapterNumber
   {
-    get => _ChapterNumber ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ChapterNumber);
+    get => _ChapterNumber ??= GetValueProperty<bool>(GetBackstageElement()?.ChapterNumber);
     set => UpdateField(ref _ChapterNumber, value, nameof(ChapterNumber));
   }
 
@@ -68,7 +68,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Heading))]
   public int? Heading
   {
-    get => _Heading ??= (int?)GetProperty<int?>(GetBackstageElement()?.Heading);
+    get => _Heading ??= GetValueProperty<int>(GetBackstageElement()?.Heading);
     set => UpdateField(ref _Heading, value, nameof(Heading));
   }
 
@@ -83,7 +83,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.NoLabel))]
   public bool? NoLabel
   {
-    get => _NoLabel ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NoLabel);
+    get => _NoLabel ??= GetValueProperty<bool>(GetBackstageElement()?.NoLabel);
     set => UpdateField(ref _NoLabel, value, nameof(NoLabel));
   }
 

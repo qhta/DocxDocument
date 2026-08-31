@@ -7,7 +7,7 @@ public partial class ExtBaseRunProperties<T> : BaseRunProperties<T> where T : DX
 {
   #region These properties are defined in ECMA
   /// <summary>
-  /// Style ID of the character style used to format the contents of this paragraph.
+  /// GroupStyle ID of the character style used to format the contents of this paragraph.
   /// </summary>
   public string? RunStyle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>

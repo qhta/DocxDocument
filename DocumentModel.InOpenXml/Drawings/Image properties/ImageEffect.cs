@@ -15,7 +15,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Visible))]
   public bool? Visible
   {
-    get => _Visible ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Visible);
+    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
 

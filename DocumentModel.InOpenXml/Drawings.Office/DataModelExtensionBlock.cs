@@ -15,7 +15,7 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
   [OpenXmlProperty(nameof(DXOD.DataModelExtensionBlock.RelId))]
   public string? RelId
   {
-    get => _RelId ??= (string?)GetProperty<string?>(GetBackstageElement()?.RelId);
+    get => _RelId ??= GetObjectProperty<string>(GetBackstageElement()?.RelId);
     set => UpdateField(ref _RelId, value, nameof(RelId));
   }
 
@@ -28,7 +28,7 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
   [OpenXmlProperty(nameof(DXOD.DataModelExtensionBlock.MinVer))]
   public string? MinVer
   {
-    get => _MinVer ??= (string?)GetProperty<string?>(GetBackstageElement()?.MinVer);
+    get => _MinVer ??= GetObjectProperty<string>(GetBackstageElement()?.MinVer);
     set => UpdateField(ref _MinVer, value, nameof(MinVer));
   }
 

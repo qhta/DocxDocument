@@ -19,7 +19,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlProperty(nameof(DXM.RunProperties.Literal))]
   public bool? Literal
   {
-    get => _Literal ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Literal);
+    get => _Literal ??= GetValueProperty<bool>(GetBackstageElement()?.Literal);
     set => UpdateField(ref _Literal, value, nameof(Literal));
   }
 

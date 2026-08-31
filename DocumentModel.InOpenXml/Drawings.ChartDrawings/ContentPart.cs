@@ -26,7 +26,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.RelationshipId))]
   public string? RelationshipId
   {
-    get => _RelationshipId ??= (string?)GetProperty<string?>(GetBackstageElement()?.RelationshipId);
+    get => _RelationshipId ??= GetObjectProperty<string>(GetBackstageElement()?.RelationshipId);
     set => UpdateField(ref _RelationshipId, value, nameof(RelationshipId));
   }
 

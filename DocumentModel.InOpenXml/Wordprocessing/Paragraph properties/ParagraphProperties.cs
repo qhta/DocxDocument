@@ -25,7 +25,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   }
 
   /// <summary>
-  /// Style ID of the paragraph style used to format the contents of this paragraph.
+  /// GroupStyle ID of the paragraph style used to format the contents of this paragraph.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphStyleId))]

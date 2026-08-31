@@ -15,7 +15,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Id))]
   public string? Id
   {
-    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -28,7 +28,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Filled))]
   public bool? Filled
   {
-    get => _Filled ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Filled);
+    get => _Filled ??= GetValueProperty<bool>(GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value, nameof(Filled));
   }
 

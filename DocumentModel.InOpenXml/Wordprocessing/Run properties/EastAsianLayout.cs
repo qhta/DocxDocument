@@ -29,7 +29,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
-    get => _Combine ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Combine);
+    get => _Combine ??= GetValueProperty<bool>(GetBackstageElement()?.Combine);
     set => UpdateField(ref _Combine, value, nameof(Combine));
   }
 
@@ -55,7 +55,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
-    get => _Vertical ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Vertical);
+    get => _Vertical ??= GetValueProperty<bool>(GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value, nameof(Vertical));
   }
 
@@ -68,7 +68,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {
-    get => _VerticalCompress ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VerticalCompress);
+    get => _VerticalCompress ??= GetValueProperty<bool>(GetBackstageElement()?.VerticalCompress);
     set => UpdateField(ref _VerticalCompress, value, nameof(VerticalCompress));
   }
 

@@ -28,7 +28,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   [OpenXmlProperty(nameof(DXD.Blur.Grow))]
   public bool? Grow
   {
-    get => _Grow ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Grow);
+    get => _Grow ??= GetValueProperty<bool>(GetBackstageElement()?.Grow);
     set => UpdateField(ref _Grow, value, nameof(Grow));
   }
 

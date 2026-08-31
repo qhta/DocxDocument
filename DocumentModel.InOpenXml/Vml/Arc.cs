@@ -18,7 +18,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= (string?)GetProperty<string?>(GetBackstageElement()?.OptionalString);
+    get => _OptionalString ??= GetObjectProperty<string>(GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value, nameof(OptionalString));
   }
 
@@ -31,7 +31,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Oned))]
   public bool? Oned
   {
-    get => _Oned ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Oned);
+    get => _Oned ??= GetValueProperty<bool>(GetBackstageElement()?.Oned);
     set => UpdateField(ref _Oned, value, nameof(Oned));
   }
 
@@ -57,7 +57,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => _DoubleClickNotify ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DoubleClickNotify);
+    get => _DoubleClickNotify ??= GetValueProperty<bool>(GetBackstageElement()?.DoubleClickNotify);
     set => UpdateField(ref _DoubleClickNotify, value, nameof(DoubleClickNotify));
   }
 
@@ -70,7 +70,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Button))]
   public bool? Button
   {
-    get => _Button ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Button);
+    get => _Button ??= GetValueProperty<bool>(GetBackstageElement()?.Button);
     set => UpdateField(ref _Button, value, nameof(Button));
   }
 
@@ -83,7 +83,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.UserHidden))]
   public bool? UserHidden
   {
-    get => _UserHidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UserHidden);
+    get => _UserHidden ??= GetValueProperty<bool>(GetBackstageElement()?.UserHidden);
     set => UpdateField(ref _UserHidden, value, nameof(UserHidden));
   }
 
@@ -96,7 +96,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Bullet))]
   public bool? Bullet
   {
-    get => _Bullet ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bullet);
+    get => _Bullet ??= GetValueProperty<bool>(GetBackstageElement()?.Bullet);
     set => UpdateField(ref _Bullet, value, nameof(Bullet));
   }
 
@@ -109,7 +109,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Horizontal))]
   public bool? Horizontal
   {
-    get => _Horizontal ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Horizontal);
+    get => _Horizontal ??= GetValueProperty<bool>(GetBackstageElement()?.Horizontal);
     set => UpdateField(ref _Horizontal, value, nameof(Horizontal));
   }
 
@@ -122,7 +122,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => _HorizontalStandard ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HorizontalStandard);
+    get => _HorizontalStandard ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalStandard);
     set => UpdateField(ref _HorizontalStandard, value, nameof(HorizontalStandard));
   }
 
@@ -135,7 +135,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => _HorizontalNoShade ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.HorizontalNoShade);
+    get => _HorizontalNoShade ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalNoShade);
     set => UpdateField(ref _HorizontalNoShade, value, nameof(HorizontalNoShade));
   }
 
@@ -174,7 +174,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.AllowInCell))]
   public bool? AllowInCell
   {
-    get => _AllowInCell ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowInCell);
+    get => _AllowInCell ??= GetValueProperty<bool>(GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value, nameof(AllowInCell));
   }
 
@@ -187,7 +187,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => _AllowOverlap ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowOverlap);
+    get => _AllowOverlap ??= GetValueProperty<bool>(GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value, nameof(AllowOverlap));
   }
 
@@ -200,7 +200,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.UserDrawn))]
   public bool? UserDrawn
   {
-    get => _UserDrawn ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UserDrawn);
+    get => _UserDrawn ??= GetValueProperty<bool>(GetBackstageElement()?.UserDrawn);
     set => UpdateField(ref _UserDrawn, value, nameof(UserDrawn));
   }
 
@@ -317,7 +317,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Filled))]
   public bool? Filled
   {
-    get => _Filled ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Filled);
+    get => _Filled ??= GetValueProperty<bool>(GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value, nameof(Filled));
   }
 
@@ -343,7 +343,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Stroked))]
   public bool? Stroked
   {
-    get => _Stroked ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Stroked);
+    get => _Stroked ??= GetValueProperty<bool>(GetBackstageElement()?.Stroked);
     set => UpdateField(ref _Stroked, value, nameof(Stroked));
   }
 
@@ -369,7 +369,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => _StrokeWeight ??= (string?)GetProperty<string?>(GetBackstageElement()?.StrokeWeight);
+    get => _StrokeWeight ??= GetObjectProperty<string>(GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight));
   }
 
@@ -382,7 +382,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.InsetPen))]
   public bool? InsetPen
   {
-    get => _InsetPen ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InsetPen);
+    get => _InsetPen ??= GetValueProperty<bool>(GetBackstageElement()?.InsetPen);
     set => UpdateField(ref _InsetPen, value, nameof(InsetPen));
   }
 
@@ -460,7 +460,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.ForceDash))]
   public bool? ForceDash
   {
-    get => _ForceDash ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ForceDash);
+    get => _ForceDash ??= GetValueProperty<bool>(GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value, nameof(ForceDash));
   }
 
@@ -473,7 +473,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OleIcon))]
   public bool? OleIcon
   {
-    get => _OleIcon ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.OleIcon);
+    get => _OleIcon ??= GetValueProperty<bool>(GetBackstageElement()?.OleIcon);
     set => UpdateField(ref _OleIcon, value, nameof(OleIcon));
   }
 
@@ -486,7 +486,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Ole))]
   public bool? Ole
   {
-    get => _Ole ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Ole);
+    get => _Ole ??= GetValueProperty<bool>(GetBackstageElement()?.Ole);
     set => UpdateField(ref _Ole, value, nameof(Ole));
   }
 
@@ -499,7 +499,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.PreferRelative))]
   public bool? PreferRelative
   {
-    get => _PreferRelative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.PreferRelative);
+    get => _PreferRelative ??= GetValueProperty<bool>(GetBackstageElement()?.PreferRelative);
     set => UpdateField(ref _PreferRelative, value, nameof(PreferRelative));
   }
 
@@ -512,7 +512,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.ClipToWrap))]
   public bool? ClipToWrap
   {
-    get => _ClipToWrap ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ClipToWrap);
+    get => _ClipToWrap ??= GetValueProperty<bool>(GetBackstageElement()?.ClipToWrap);
     set => UpdateField(ref _ClipToWrap, value, nameof(ClipToWrap));
   }
 
@@ -525,7 +525,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Clip))]
   public bool? Clip
   {
-    get => _Clip ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Clip);
+    get => _Clip ??= GetValueProperty<bool>(GetBackstageElement()?.Clip);
     set => UpdateField(ref _Clip, value, nameof(Clip));
   }
 
@@ -551,7 +551,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Id))]
   public string? Id
   {
-    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -564,7 +564,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Style))]
   public string? Style
   {
-    get => _Style ??= (string?)GetProperty<string?>(GetBackstageElement()?.Style);
+    get => _Style ??= GetObjectProperty<string>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -577,7 +577,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Href))]
   public string? Href
   {
-    get => _Href ??= (string?)GetProperty<string?>(GetBackstageElement()?.Href);
+    get => _Href ??= GetObjectProperty<string>(GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value, nameof(Href));
   }
 
@@ -590,7 +590,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Target))]
   public string? Target
   {
-    get => _Target ??= (string?)GetProperty<string?>(GetBackstageElement()?.Target);
+    get => _Target ??= GetObjectProperty<string>(GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value, nameof(Target));
   }
 
@@ -603,7 +603,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Title))]
   public string? Title
   {
-    get => _Title ??= (string?)GetProperty<string?>(GetBackstageElement()?.Title);
+    get => _Title ??= GetObjectProperty<string>(GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value, nameof(Title));
   }
 
@@ -616,7 +616,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= (string?)GetProperty<string?>(GetBackstageElement()?.Alternate);
+    get => _Alternate ??= GetObjectProperty<string>(GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value, nameof(Alternate));
   }
 
@@ -629,7 +629,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= (string?)GetProperty<string?>(GetBackstageElement()?.CoordinateSize);
+    get => _CoordinateSize ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize));
   }
 
@@ -642,7 +642,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => _CoordinateOrigin ??= (string?)GetProperty<string?>(GetBackstageElement()?.CoordinateOrigin);
+    get => _CoordinateOrigin ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin));
   }
 
@@ -655,7 +655,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Wrapcoords))]
   public string? WrapCoords
   {
-    get => _wrapCoords ??= (string?)GetProperty<string?>(GetBackstageElement()?.Wrapcoords);
+    get => _wrapCoords ??= GetObjectProperty<string>(GetBackstageElement()?.Wrapcoords);
     set => UpdateField(ref _wrapCoords, value, nameof(WrapCoords));
   }
 
@@ -668,7 +668,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Print))]
   public bool? Print
   {
-    get => _Print ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Print);
+    get => _Print ??= GetValueProperty<bool>(GetBackstageElement()?.Print);
     set => UpdateField(ref _Print, value, nameof(Print));
   }
 

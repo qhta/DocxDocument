@@ -49,7 +49,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.WidthRadius))]
   public string? WidthRadius
   {
-    get => _WidthRadius ??= (string?)GetProperty<string?>(GetBackstageElement()?.WidthRadius);
+    get => _WidthRadius ??= GetObjectProperty<string>(GetBackstageElement()?.WidthRadius);
     set => UpdateField(ref _WidthRadius, value, nameof(WidthRadius));
   }
 
@@ -80,7 +80,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.HeightRadius))]
   public string? HeightRadius
   {
-    get => _HeightRadius ??= (string?)GetProperty<string?>(GetBackstageElement()?.HeightRadius);
+    get => _HeightRadius ??= GetObjectProperty<string>(GetBackstageElement()?.HeightRadius);
     set => UpdateField(ref _HeightRadius, value, nameof(HeightRadius));
   }
 
@@ -119,7 +119,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.StartAngle))]
   public string? StartAngle
   {
-    get => _StartAngle ??= (string?)GetProperty<string?>(GetBackstageElement()?.StartAngle);
+    get => _StartAngle ??= GetObjectProperty<string>(GetBackstageElement()?.StartAngle);
     set => UpdateField(ref _StartAngle, value, nameof(StartAngle));
   }
 
@@ -159,7 +159,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.SwingAngle))]
   public string? SwingAngle
   {
-    get => _SwingAngle ??= (string?)GetProperty<string?>(GetBackstageElement()?.SwingAngle);
+    get => _SwingAngle ??= GetObjectProperty<string>(GetBackstageElement()?.SwingAngle);
     set => UpdateField(ref _SwingAngle, value, nameof(SwingAngle));
   }
 

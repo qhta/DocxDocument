@@ -15,7 +15,7 @@ public partial class Title: ModelElement<DXDD.Title>
   [OpenXmlProperty(nameof(DXDD.Title.Language))]
   public string? Language
   {
-    get => _Language ??= (string?)GetProperty<string?>(GetBackstageElement()?.Language);
+    get => _Language ??= GetObjectProperty<string>(GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value, nameof(Language));
   }
 
@@ -28,7 +28,7 @@ public partial class Title: ModelElement<DXDD.Title>
   [OpenXmlProperty(nameof(DXDD.Title.Val))]
   public string? Val
   {
-    get => _Val ??= (string?)GetProperty<string?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<string>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

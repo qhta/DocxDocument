@@ -15,7 +15,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Angle))]
   public string? Angle
   {
-    get => _Angle ??= (string?)GetProperty<string?>(GetBackstageElement()?.Angle);
+    get => _Angle ??= GetObjectProperty<string>(GetBackstageElement()?.Angle);
     set => UpdateField(ref _Angle, value, nameof(Angle));
   }
 

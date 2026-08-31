@@ -70,7 +70,7 @@ public class LatentStylesTest : _AbstractModelTestClass<Styles>
   {
     data.LatentStyles.Add(new LatentStyle()
     {
-      Name = "Updated Style",
+      Name = "Updated GroupStyle",
       PrimaryStyle = true
     });
     return data;

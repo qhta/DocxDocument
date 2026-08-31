@@ -16,7 +16,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.UseActualPages))]
   public bool? UseActualPages
   {
-    get => _UseActualPages ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UseActualPages);
+    get => _UseActualPages ??= GetValueProperty<bool>(GetBackstageElement()?.UseActualPages);
     set => UpdateField(ref _UseActualPages, value, nameof(UseActualPages));
   }
 

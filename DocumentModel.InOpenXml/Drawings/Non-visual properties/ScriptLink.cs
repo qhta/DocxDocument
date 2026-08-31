@@ -15,7 +15,7 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
   [OpenXmlProperty(nameof(DXOY21SL.ScriptLink.Val))]
   public string? Val
   {
-    get => _Val ??= (string?)GetProperty<string?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<string>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

@@ -184,7 +184,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   [OpenXmlProperty(nameof(DXD.Reflection.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => _RotateWithShape ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RotateWithShape);
+    get => _RotateWithShape ??= GetValueProperty<bool>(GetBackstageElement()?.RotateWithShape);
     set => UpdateField(ref _RotateWithShape, value, nameof(RotateWithShape));
   }
 

@@ -42,7 +42,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   [OpenXmlProperty(nameof(DXO13W.CommentEx.Done))]
   public bool? Done
   {
-    get => _Done ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Done);
+    get => _Done ??= GetValueProperty<bool>(GetBackstageElement()?.Done);
     set => UpdateField(ref _Done, value, nameof(Done));
   }
 

@@ -27,7 +27,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlProperty(nameof(DXDC.Area3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
   private bool? _VaryColors;

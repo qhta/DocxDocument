@@ -43,7 +43,7 @@ public partial class Bibliography : ModelElement
   public Sources? CurrentList { get => _CurrentList; set => UpdateField(ref _CurrentList, value, nameof(CurrentList)); }
   private Sources? _CurrentList;
   #endregion
-  #region Bibliography Style and Formatting
+  #region Bibliography GroupStyle and Formatting
   /// <summary>
   ///   Gets or sets the bibliographic style used for formatting citations and bibliography.
   /// </summary>

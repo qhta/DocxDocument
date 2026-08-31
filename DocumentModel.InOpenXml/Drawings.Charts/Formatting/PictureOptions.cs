@@ -16,7 +16,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToFront))]
   public bool? ApplyToFront
   {
-    get => _ApplyToFront ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ApplyToFront);
+    get => _ApplyToFront ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToFront);
     set => UpdateField(ref _ApplyToFront, value, nameof(ApplyToFront));
   }
 
@@ -29,7 +29,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToSides))]
   public bool? ApplyToSides
   {
-    get => _ApplyToSides ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ApplyToSides);
+    get => _ApplyToSides ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToSides);
     set => UpdateField(ref _ApplyToSides, value, nameof(ApplyToSides));
   }
 
@@ -42,7 +42,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToEnd))]
   public bool? ApplyToEnd
   {
-    get => _ApplyToEnd ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ApplyToEnd);
+    get => _ApplyToEnd ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToEnd);
     set => UpdateField(ref _ApplyToEnd, value, nameof(ApplyToEnd));
   }
 

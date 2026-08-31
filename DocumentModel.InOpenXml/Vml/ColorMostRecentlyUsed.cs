@@ -28,7 +28,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   [OpenXmlProperty(nameof(DXVO.ColorMostRecentlyUsed.Colors))]
   public string? Colors
   {
-    get => _Colors ??= (string?)GetProperty<string?>(GetBackstageElement()?.Colors);
+    get => _Colors ??= GetObjectProperty<string>(GetBackstageElement()?.Colors);
     set => UpdateField(ref _Colors, value, nameof(Colors));
   }
 

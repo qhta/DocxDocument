@@ -20,7 +20,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ShowPhantom))]
   public bool? ShowPhantom
   {
-    get => _ShowPhantom ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShowPhantom);
+    get => _ShowPhantom ??= GetValueProperty<bool>(GetBackstageElement()?.ShowPhantom);
     set => UpdateField(ref _ShowPhantom, value, nameof(ShowPhantom));
   }
 
@@ -38,7 +38,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroWidth))]
   public bool? ZeroWidth
   {
-    get => _ZeroWidth ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroWidth);
+    get => _ZeroWidth ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroWidth);
     set => UpdateField(ref _ZeroWidth, value, nameof(ZeroWidth));
   }
 
@@ -56,7 +56,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroAscent))]
   public bool? ZeroAscent
   {
-    get => _ZeroAscent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroAscent);
+    get => _ZeroAscent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroAscent);
     set => UpdateField(ref _ZeroAscent, value, nameof(ZeroAscent));
   }
 
@@ -74,7 +74,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroDescent))]
   public bool? ZeroDescent
   {
-    get => _ZeroDescent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ZeroDescent);
+    get => _ZeroDescent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroDescent);
     set => UpdateField(ref _ZeroDescent, value, nameof(ZeroDescent));
   }
 
@@ -95,7 +95,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.Transparent))]
   public bool? Transparent
   {
-    get => _Transparent ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Transparent);
+    get => _Transparent ??= GetValueProperty<bool>(GetBackstageElement()?.Transparent);
     set => UpdateField(ref _Transparent, value, nameof(Transparent));
   }
 

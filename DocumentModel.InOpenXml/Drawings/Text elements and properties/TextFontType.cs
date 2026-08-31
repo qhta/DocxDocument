@@ -16,7 +16,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [XmlAttribute("typeface")]
   public string? Typeface
   {
-    get => _typeface ??= (string?)GetProperty<string?>(GetBackstageElement()?.Typeface);
+    get => _typeface ??= GetObjectProperty<string>(GetBackstageElement()?.Typeface);
     set => UpdateField(ref _typeface, value, nameof(Typeface));
   }
 

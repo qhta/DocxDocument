@@ -80,7 +80,7 @@ public partial class BubbleChartSeries: ModelElement<DXDC.BubbleChartSeries>
   [OpenXmlProperty(nameof(DXDC.BubbleChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => _InvertIfNegative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InvertIfNegative);
+    get => _InvertIfNegative ??= GetValueProperty<bool>(GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value, nameof(InvertIfNegative));
   }
 

@@ -15,7 +15,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.UseAlpha))]
   public bool? UseAlpha
   {
-    get => _UseAlpha ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UseAlpha);
+    get => _UseAlpha ??= GetValueProperty<bool>(GetBackstageElement()?.UseAlpha);
     set => UpdateField(ref _UseAlpha, value, nameof(UseAlpha));
   }
 

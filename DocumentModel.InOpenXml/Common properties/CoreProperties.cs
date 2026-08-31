@@ -211,7 +211,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(CoreProperties.Title))]
   public string? Title 
   { 
-    get => _Title ??= (string?)GetProperty<string?>(nameof(Title));
+    get => _Title ??= GetObjectProperty<string>(nameof(Title));
     set => UpdateField(ref _Title, value, nameof(Title));
   }
   private string? _Title;
@@ -225,7 +225,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(CoreProperties.Subject))]
   public string? Subject
   {
-    get => _Subject ??= (string?)GetProperty<string?>(nameof(Subject));
+    get => _Subject ??= GetObjectProperty<string>(nameof(Subject));
     set => UpdateField(ref _Subject, value, nameof(Subject));
   }
   private string? _Subject;
@@ -239,7 +239,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(CoreProperties.Creator))]
   public string? Creator
   {
-    get => _Creator ??= (string?)GetProperty<string?>(nameof(Creator));
+    get => _Creator ??= GetObjectProperty<string>(nameof(Creator));
     set => UpdateField(ref _Creator, value, nameof(Creator));
   }
   private string? _Creator;
@@ -253,7 +253,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(CoreProperties.Keywords))]
   public string? Keywords
   {
-    get => _Keywords ??= (string?)GetProperty<string?>(nameof(Keywords));
+    get => _Keywords ??= GetObjectProperty<string>(nameof(Keywords));
     set => UpdateField(ref _Keywords, value, nameof(Keywords));
   }
   private string? _Keywords;
@@ -267,7 +267,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(CoreProperties.Description))]
   public string? Description
   {
-    get => _Description ??= (string?)GetProperty<string?>(nameof(Description));
+    get => _Description ??= GetObjectProperty<string>(nameof(Description));
     set => UpdateField(ref _Description, value, nameof(Description));
   }
   private string? _Description;
@@ -281,7 +281,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.LastModifiedBy))]
   public string? LastModifiedBy
   {
-    get => _LastModifiedBy ??= (string?)GetProperty<string?>(nameof(LastModifiedBy));
+    get => _LastModifiedBy ??= GetObjectProperty<string>(nameof(LastModifiedBy));
     set => UpdateField(ref _LastModifiedBy, value, nameof(LastModifiedBy));
   }
   private string? _LastModifiedBy;
@@ -293,7 +293,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [BuiltInProperty("Revision number")]
   public int? Revision
   {
-    get => _Revision ??= (int?)GetProperty<int?>(nameof(Revision));
+    get => _Revision ??= GetValueProperty<int>(nameof(Revision));
     set => UpdateField(ref _Revision, value, nameof(Revision));
   }
   private int? _Revision;
@@ -307,7 +307,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.LastPrinted))]
   public DateTime? LastPrinted
   {
-    get => _LastPrinted ??= (DateTime?)GetProperty<DateTime?>(nameof(LastPrinted));
+    get => _LastPrinted ??= GetValueProperty<DateTime>(nameof(LastPrinted));
     set => UpdateField(ref _LastPrinted, value, nameof(LastPrinted));
   }
   private DateTime? _LastPrinted;
@@ -321,7 +321,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Created))]
   public DateTime? Created
   {
-    get => _Created ??= (DateTime?)GetProperty<DateTime?>(nameof(Created));
+    get => _Created ??= GetValueProperty<DateTime>(nameof(Created));
     set => UpdateField(ref _Created, value, nameof(Created));
   }
   private DateTime? _Created;
@@ -335,7 +335,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Modified))]
   public DateTime? Modified
   {
-    get => _Modified ??= (DateTime?)GetProperty<DateTime?>(nameof(Modified));
+    get => _Modified ??= GetValueProperty<DateTime>(nameof(Modified));
     set => UpdateField(ref _Modified, value, nameof(Modified));
   }
   private DateTime? _Modified;
@@ -349,7 +349,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Category))]
   public string? Category
   {
-    get => _Category ??= (string?)GetProperty<string?>(nameof(Category));
+    get => _Category ??= GetObjectProperty<string>(nameof(Category));
     set => UpdateField(ref _Category, value, nameof(Category));
   }
   private string? _Category;
@@ -363,7 +363,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Identifier))]
   public string? Identifier
   {
-    get => _Identifier ??= (string?)GetProperty<string?>(nameof(Identifier));
+    get => _Identifier ??= GetObjectProperty<string>(nameof(Identifier));
     set => UpdateField(ref _Identifier, value, nameof(Identifier));
   }
   private string? _Identifier;
@@ -377,7 +377,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.ContentType))]
   public string? ContentType
   {
-    get => _ContentType ??= (string?)GetProperty<string?>(nameof(ContentType));
+    get => _ContentType ??= GetObjectProperty<string>(nameof(ContentType));
     set => UpdateField(ref _ContentType, value, nameof(ContentType));
   }
   private string? _ContentType;
@@ -391,7 +391,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Language))]
   public string? Language
   {
-    get => _Language ??= (string?)GetProperty<string?>(nameof(Language));
+    get => _Language ??= GetObjectProperty<string>(nameof(Language));
     set => UpdateField(ref _Language, value, nameof(Language));
   }
   private string? _Language;
@@ -405,7 +405,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Version))]
   public string? Version
   {
-    get => _Version ??= (string?)GetProperty<string?>(nameof(Version));
+    get => _Version ??= GetObjectProperty<string>(nameof(Version));
     set => UpdateField(ref _Version, value, nameof(Version));
   }
   private string? _Version;
@@ -419,7 +419,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.ContentStatus))]
   public string? ContentStatus
   {
-    get => _ContentStatus ??= (string?)GetProperty<string?>(nameof(ContentStatus));
+    get => _ContentStatus ??= GetObjectProperty<string>(nameof(ContentStatus));
     set => UpdateField(ref _ContentStatus, value, nameof(ContentStatus));
   }
   private string? _ContentStatus;

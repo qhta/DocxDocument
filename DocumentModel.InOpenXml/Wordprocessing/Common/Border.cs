@@ -73,7 +73,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => _Shadow ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Shadow);
+    get => _Shadow ??= GetValueProperty<bool>(GetBackstageElement()?.Shadow);
     set => UpdateField(ref _Shadow, value, nameof(Shadow));
   }
 
@@ -86,14 +86,14 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Frame))]
   public bool? Frame
   {
-    get => _Frame ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Frame);
+    get => _Frame ??= GetValueProperty<bool>(GetBackstageElement()?.Frame);
     set => UpdateField(ref _Frame, value, nameof(Frame));
   }
 
   private bool? _Frame;
 
   /// <summary>
-  /// Loads the border style from the specified border object, setting the Style or ArtStyle properties based on the
+  /// Loads the border style from the specified border object, setting the GroupStyle or ArtStyle properties based on the
   /// border's value.
   /// </summary>
   /// <remarks>If the border's value is valid, the method attempts to convert it to a BorderStyle. If the
@@ -115,7 +115,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Updates the style of the specified border based on the current style or art style settings.
   /// </summary>
-  /// <remarks>If the Style property is set, the border's value is updated using the converted Style. If Style
+  /// <remarks>If the GroupStyle property is set, the border's value is updated using the converted GroupStyle. If GroupStyle
   /// is not set but ArtStyle is, the border's value is updated using the converted ArtStyle. If neither property is
   /// set, the border's value is cleared.</remarks>
   /// <param name = "border">The border to update with the new style value. This parameter cannot be null.</param>

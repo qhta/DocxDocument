@@ -16,7 +16,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [OpenXmlProperty(nameof(DXW.WriteProtection.Recommended))]
   public bool? Recommended
   {
-    get => _Recommended ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Recommended);
+    get => _Recommended ??= GetValueProperty<bool>(GetBackstageElement()?.Recommended);
     set => UpdateField(ref _Recommended, value, nameof(Recommended));
   }
   private bool? _Recommended;
@@ -96,7 +96,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public string? CryptographicProvider
   {
-    get => _CryptographicProvider ??= (string?)GetProperty<string?>(GetBackstageElement()?.CryptographicProvider);
+    get => _CryptographicProvider ??= GetObjectProperty<string>(GetBackstageElement()?.CryptographicProvider);
     set => UpdateField(ref _CryptographicProvider, value, nameof(CryptographicProvider));
   }
   private string? _CryptographicProvider;
@@ -123,7 +123,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   public string? AlgorithmIdExtensibilitySource
   {
     get => _AlgorithmIdExtensibilitySource ??=
-      (string?)GetProperty<string?>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
+      GetObjectProperty<string>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
     set => UpdateField(ref _AlgorithmIdExtensibilitySource, value, nameof(AlgorithmIdExtensibilitySource));
   }
   private string? _AlgorithmIdExtensibilitySource;
@@ -152,7 +152,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   public string? CryptographicProviderTypeExtSource
   {
     get => _CryptographicProviderTypeExtSource ??=
-      (string?)GetProperty<string?>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
+      GetObjectProperty<string>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
     set => UpdateField(ref _CryptographicProviderTypeExtSource, value, nameof(CryptographicProviderTypeExtSource));
   }
   private string? _CryptographicProviderTypeExtSource;
@@ -191,7 +191,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public string? AlgorithmName
   {
-    get => _AlgorithmName ??= (string?)GetProperty<string?>(GetBackstageElement()?.AlgorithmName);
+    get => _AlgorithmName ??= GetObjectProperty<string>(GetBackstageElement()?.AlgorithmName);
     set => UpdateField(ref _AlgorithmName, value, nameof(AlgorithmName));
   }
   private string? _AlgorithmName;

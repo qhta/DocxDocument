@@ -29,7 +29,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Formatting))]
   public bool? Formatting
   {
-    get => _Formatting ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Formatting);
+    get => _Formatting ??= GetValueProperty<bool>(GetBackstageElement()?.Formatting);
     set => UpdateField(ref _Formatting, value, nameof(Formatting));
   }
 
@@ -42,7 +42,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.Enforcement))]
   public bool? Enforcement
   {
-    get => _Enforcement ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Enforcement);
+    get => _Enforcement ??= GetValueProperty<bool>(GetBackstageElement()?.Enforcement);
     set => UpdateField(ref _Enforcement, value, nameof(Enforcement));
   }
 
@@ -128,7 +128,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public string? CryptographicProvider
   {
-    get => _CryptographicProvider ??= (string?)GetProperty<string?>(GetBackstageElement()?.CryptographicProvider);
+    get => _CryptographicProvider ??= GetObjectProperty<string>(GetBackstageElement()?.CryptographicProvider);
     set => UpdateField(ref _CryptographicProvider, value, nameof(CryptographicProvider));
   }
 
@@ -157,7 +157,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? AlgorithmIdExtensibilitySource
   {
     get => _AlgorithmIdExtensibilitySource ??=
-      (string?)GetProperty<string?>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
+      GetObjectProperty<string>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
     set => UpdateField(ref _AlgorithmIdExtensibilitySource, value, nameof(AlgorithmIdExtensibilitySource));
   }
 
@@ -188,7 +188,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? CryptographicProviderTypeExtSource
   {
     get => _CryptographicProviderTypeExtSource ??=
-      (string?)GetProperty<string?>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
+      GetObjectProperty<string>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
     set => UpdateField(ref _CryptographicProviderTypeExtSource, value, nameof(CryptographicProviderTypeExtSource));
   }
 
@@ -229,7 +229,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.AlgorithmName))]
   public string? AlgorithmName
   {
-    get => _AlgorithmName ??= (string?)GetProperty<string?>(GetBackstageElement()?.AlgorithmName);
+    get => _AlgorithmName ??= GetObjectProperty<string>(GetBackstageElement()?.AlgorithmName);
     set => UpdateField(ref _AlgorithmName, value, nameof(AlgorithmName));
   }
 

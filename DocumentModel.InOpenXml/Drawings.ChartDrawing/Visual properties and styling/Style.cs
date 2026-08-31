@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 /// </summary>
 [OpenXmlType(typeof(DXDCD.Style))]
 [DataContract]
-[XmlRoot("Style", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[XmlRoot("GroupStyle", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class Style: ModelElement<DXDCD.Style>
 {
   /// <summary>

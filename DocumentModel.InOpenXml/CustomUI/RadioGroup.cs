@@ -23,7 +23,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Id))]
   public String? Id
   {
-    get => _Id ??= (String?)GetProperty<String?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -35,7 +35,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= (String?)GetProperty<String?>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -47,7 +47,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Tag))]
   public String? Tag
   {
-    get => _Tag ??= (String?)GetProperty<String?>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -59,7 +59,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => _AlignLabel ??= (Expand?)GetProperty<Expand?>(GetBackstageElement()?.AlignLabel);
+    get => _AlignLabel ??= GetValueProperty<Expand>(GetBackstageElement()?.AlignLabel);
     set => UpdateField(ref _AlignLabel, value, nameof(AlignLabel));
   }
   private Expand? _AlignLabel;
@@ -71,7 +71,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Expand))]
   public Expand? Expand
   {
-    get => _Expand ??= (Expand?)GetProperty<Expand?>(GetBackstageElement()?.Expand);
+    get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value, nameof(Expand));
   }
   private Expand? _Expand;
@@ -83,7 +83,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.Enabled);
+    get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value, nameof(Enabled));
   }
   private Boolean? _Enabled;
@@ -95,7 +95,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -107,7 +107,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Label))]
   public String? Label
   {
-    get => _Label ??= (String?)GetProperty<String?>(GetBackstageElement()?.Label);
+    get => _Label ??= GetObjectProperty<string>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -119,7 +119,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetLabel);
+    get => _GetLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;
@@ -131,7 +131,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.Visible);
+    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
   private Boolean? _Visible;
@@ -143,7 +143,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetVisible);
+    get => _GetVisible ??= GetObjectProperty<string>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -155,7 +155,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= (String?)GetProperty<String?>(GetBackstageElement()?.OnAction);
+    get => _OnAction ??= GetObjectProperty<string>(GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value, nameof(OnAction));
   }
   private String? _OnAction;
@@ -167,7 +167,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= (String?)GetProperty<String?>(GetBackstageElement()?.Keytip);
+    get => _Keytip ??= GetObjectProperty<string>(GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value, nameof(Keytip));
   }
   private String? _Keytip;
@@ -179,7 +179,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetKeytip);
+    get => _GetKeytip ??= GetObjectProperty<string>(GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
   }
   private String? _GetKeytip;
@@ -191,7 +191,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetSelectedItemIndex))]
   public String? GetSelectedItemIndex
   {
-    get => _GetSelectedItemIndex ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetSelectedItemIndex);
+    get => _GetSelectedItemIndex ??= GetObjectProperty<string>(GetBackstageElement()?.GetSelectedItemIndex);
     set => UpdateField(ref _GetSelectedItemIndex, value, nameof(GetSelectedItemIndex));
   }
   private String? _GetSelectedItemIndex;
@@ -203,7 +203,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemCount))]
   public String? GetItemCount
   {
-    get => _GetItemCount ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetItemCount);
+    get => _GetItemCount ??= GetObjectProperty<string>(GetBackstageElement()?.GetItemCount);
     set => UpdateField(ref _GetItemCount, value, nameof(GetItemCount));
   }
   private String? _GetItemCount;
@@ -215,7 +215,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemLabel))]
   public String? GetItemLabel
   {
-    get => _GetItemLabel ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetItemLabel);
+    get => _GetItemLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetItemLabel);
     set => UpdateField(ref _GetItemLabel, value, nameof(GetItemLabel));
   }
   private String? _GetItemLabel;
@@ -227,7 +227,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.GetItemID))]
   public String? GetItemID
   {
-    get => _GetItemID ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetItemID);
+    get => _GetItemID ??= GetObjectProperty<string>(GetBackstageElement()?.GetItemID);
     set => UpdateField(ref _GetItemID, value, nameof(GetItemID));
   }
   private String? _GetItemID;

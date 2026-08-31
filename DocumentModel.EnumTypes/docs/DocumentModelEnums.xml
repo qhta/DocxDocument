@@ -13585,7 +13585,7 @@
             Key is assigned to autotext.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.KeyCategory.Style">
+        <member name="F:DocumentModel.Wordprocessing.KeyCategory.GroupStyle">
             <summary>
             Key is assigned to a style.
             </summary>
@@ -16857,7 +16857,7 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.RevisionType.RevisionStyle">
             <summary>
-            Style changed.
+            GroupStyle changed.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.RevisionType.RevisionReplace">
@@ -16882,7 +16882,7 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.RevisionType.RevisionStyleDefinition">
             <summary>
-            Style definition changed.
+            GroupStyle definition changed.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.RevisionType.RevisionMovedFrom">
@@ -17495,7 +17495,7 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.DefaultFilePath.StyleGalleryPath">
             <summary>
-            Style Gallery path.
+            GroupStyle Gallery path.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.DefaultFilePath.BorderArtPath">
@@ -18282,7 +18282,7 @@
         </member>
         <member name="T:DocumentModel.Wordprocessing.ApplyQuickStyleSets">
             <summary>
-            Specifies a Quick Style set to apply to the document.
+            Specifies a Quick GroupStyle set to apply to the document.
             </summary>
             <remarks>
             See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdapplyquickstylesets?view=office-pia` for Office interop details.
@@ -18290,12 +18290,12 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.ApplyQuickStyleSets.SessionStartSet">
             <summary>
-            Resets the Quick Style to the style set in use when the document was opened.
+            Resets the Quick GroupStyle to the style set in use when the document was opened.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.ApplyQuickStyleSets.TemplateSet">
             <summary>
-            Resets the Quick Style to the style set from the template, if any.
+            Resets the Quick GroupStyle to the style set from the template, if any.
             </summary>
         </member>
         <member name="T:DocumentModel.Wordprocessing.ArrangeStyle">
@@ -19127,22 +19127,22 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.StyleType.Paragraph">
             <summary>
-              Paragraph Style.
+              Paragraph GroupStyle.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.StyleType.Character">
             <summary>
-              Character Style.
+              Character GroupStyle.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.StyleType.Table">
             <summary>
-              Table Style.
+              Table GroupStyle.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.StyleType.Numbering">
             <summary>
-              Numbering Style.
+              Numbering GroupStyle.
             </summary>
         </member>
         <member name="T:DocumentModel.Wordprocessing.CellVerticalAlignment">
@@ -24025,7 +24025,7 @@
         </member>
         <member name="F:DocumentModel.Drawings.SchemeColors.Auto">
             <summary>
-              Style Color.
+              GroupStyle Color.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.SchemeColors.Dark1">
@@ -39285,23 +39285,23 @@
             No description is available.
             </summary>
         </member>
-        <member name="T:DocumentModel.CustomUI.Style2">
+        <member name="T:DocumentModel.CustomUI.ButtonStyle">
             <summary>
-            Defines the Style2 enumeration.
+            Defines the ButtonStyle enumeration.
             Used in types such as BackstageGroupButton, ChartSpaceConverter.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style2.Normal">
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Normal">
             <summary>
             Specifies the normal Ioption.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style2.Borderless">
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Borderless">
             <summary>
             Specifies the borderless Ioption.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style2.Large">
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Large">
             <summary>
             Specifies the large Ioption.
             </summary>
@@ -39358,23 +39358,23 @@
             Sizes the control as large.
             </summary>
         </member>
-        <member name="T:DocumentModel.CustomUI.Style">
+        <member name="T:DocumentModel.CustomUI.GroupStyle">
             <summary>
             Defines the IStyle enumeration.
             Used in types such as DocumentCleaner, BackstageGroup, BackstageGroupButton.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style.Normal">
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Normal">
             <summary>
             Specifies the normal Ioption.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style.Warning">
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Warning">
             <summary>
             Specifies the warning Ioption.
             </summary>
         </member>
-        <member name="F:DocumentModel.CustomUI.Style.Error">
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Error">
             <summary>
             Specifies the error Ioption.
             </summary>
@@ -40614,7 +40614,7 @@
         </member>
         <member name="T:DocumentModel.Vml.StrokeLineStyle">
             <summary>
-              Stroke Line Style
+              Stroke Line GroupStyle
             </summary>
         </member>
         <member name="F:DocumentModel.Vml.StrokeLineStyle.Single">

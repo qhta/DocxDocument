@@ -18641,7 +18641,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -19691,7 +19693,9 @@
   <m:OfficeMath>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -34789,7 +34793,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -34812,7 +34818,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -35107,7 +35115,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -39652,7 +39662,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -39695,7 +39707,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -39873,7 +39887,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -39938,7 +39954,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -39961,7 +39979,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -40033,7 +40053,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -42137,7 +42159,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42163,7 +42187,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42189,7 +42215,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42211,7 +42239,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42835,7 +42865,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42861,7 +42893,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42887,7 +42921,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -42909,7 +42945,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -43139,7 +43177,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
     </m:OfficeMath>
@@ -43607,7 +43647,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -44074,7 +44116,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45065,7 +45109,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties beginChar="{" endChar="}">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45112,7 +45158,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties beginChar="{" endChar="}">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45152,7 +45200,9 @@
     </m:Run>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -45191,7 +45241,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45220,13 +45272,17 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </accentProperties>
         <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -45235,7 +45291,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45251,7 +45309,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45262,13 +45322,17 @@
       </m:Run>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </accentProperties>
         <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -45376,7 +45440,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
     <m:Run>
@@ -45393,7 +45459,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45410,13 +45478,17 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </accentProperties>
         <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -45424,7 +45496,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45449,13 +45523,17 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </accentProperties>
         <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -45463,7 +45541,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45482,7 +45562,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45496,7 +45578,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -45518,7 +45602,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -45528,7 +45614,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -45536,7 +45624,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -46504,7 +46594,9 @@
   <m:OfficeMath>
     <m:Fraction>
       <fractionProperties>
-        <controlProperties />
+        <controlProperties>
+          <runProperties italicCS="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </fractionProperties>
       <numerator />
       <denominator />
@@ -49254,7 +49346,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -49388,7 +49482,9 @@
     <m:OfficeMath>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -64252,7 +64348,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -73551,7 +73649,9 @@
       </m:Subscript>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
@@ -73559,7 +73659,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -73570,7 +73672,9 @@
       </m:Run>
       <m:Delimiter>
         <delimiterProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </delimiterProperties>
       </m:Delimiter>
     </m:OfficeMath>
@@ -76037,7 +76141,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties endChar="〉">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -76051,7 +76157,9 @@
     </m:Run>
     <m:Delimiter>
       <delimiterProperties beginChar="〈">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+        </controlProperties>
       </delimiterProperties>
     </m:Delimiter>
   </m:OfficeMath>
@@ -76521,7 +76629,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -76544,7 +76654,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -76678,7 +76790,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -76702,7 +76816,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -76719,7 +76835,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties />
+        <controlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </controlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -77335,7 +77453,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -77728,7 +77848,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -77739,7 +77861,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -78436,7 +78560,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -78471,7 +78597,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />
@@ -78775,7 +78903,9 @@
       </m:Run>
       <m:Fraction>
         <fractionProperties>
-          <controlProperties />
+          <controlProperties>
+            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+          </controlProperties>
         </fractionProperties>
         <numerator />
         <denominator />

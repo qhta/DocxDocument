@@ -68,7 +68,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
-    get => _LanguageId ??= (string?)GetProperty<string?>(GetBackstageElement()?.LanguageId);
+    get => _LanguageId ??= GetObjectProperty<string>(GetBackstageElement()?.LanguageId);
     set => UpdateField(ref _LanguageId, value, nameof(LanguageId));
   }
 
@@ -81,7 +81,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.Dirty))]
   public bool? Dirty
   {
-    get => _Dirty ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Dirty);
+    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
     set => UpdateField(ref _Dirty, value, nameof(Dirty));
   }
 

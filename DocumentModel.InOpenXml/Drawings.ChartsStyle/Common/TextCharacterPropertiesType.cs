@@ -41,7 +41,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kumimoji))]
   public bool? Kumimoji
   {
-    get => _Kumimoji ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Kumimoji);
+    get => _Kumimoji ??= GetValueProperty<bool>(GetBackstageElement()?.Kumimoji);
     set => UpdateField(ref _Kumimoji, value, nameof(Kumimoji));
   }
 
@@ -54,7 +54,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Language))]
   public string? Language
   {
-    get => _Language ??= (string?)GetProperty<string?>(GetBackstageElement()?.Language);
+    get => _Language ??= GetObjectProperty<string>(GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value, nameof(Language));
   }
 
@@ -67,7 +67,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
-    get => _AlternativeLanguage ??= (string?)GetProperty<string?>(GetBackstageElement()?.AlternativeLanguage);
+    get => _AlternativeLanguage ??= GetObjectProperty<string>(GetBackstageElement()?.AlternativeLanguage);
     set => UpdateField(ref _AlternativeLanguage, value, nameof(AlternativeLanguage));
   }
 
@@ -93,7 +93,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bold))]
   public bool? Bold
   {
-    get => _Bold ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bold);
+    get => _Bold ??= GetValueProperty<bool>(GetBackstageElement()?.Bold);
     set => UpdateField(ref _Bold, value, nameof(Bold));
   }
 
@@ -106,7 +106,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Italic))]
   public bool? Italic
   {
-    get => _Italic ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Italic);
+    get => _Italic ??= GetValueProperty<bool>(GetBackstageElement()?.Italic);
     set => UpdateField(ref _Italic, value, nameof(Italic));
   }
 
@@ -184,7 +184,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NormalizeHeight))]
   public bool? NormalizeHeight
   {
-    get => _NormalizeHeight ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NormalizeHeight);
+    get => _NormalizeHeight ??= GetValueProperty<bool>(GetBackstageElement()?.NormalizeHeight);
     set => UpdateField(ref _NormalizeHeight, value, nameof(NormalizeHeight));
   }
 
@@ -210,7 +210,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NoProof))]
   public bool? NoProof
   {
-    get => _NoProof ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NoProof);
+    get => _NoProof ??= GetValueProperty<bool>(GetBackstageElement()?.NoProof);
     set => UpdateField(ref _NoProof, value, nameof(NoProof));
   }
 
@@ -223,7 +223,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Dirty))]
   public bool? Dirty
   {
-    get => _Dirty ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Dirty);
+    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
     set => UpdateField(ref _Dirty, value, nameof(Dirty));
   }
 
@@ -236,7 +236,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SpellingError))]
   public bool? SpellingError
   {
-    get => _SpellingError ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.SpellingError);
+    get => _SpellingError ??= GetValueProperty<bool>(GetBackstageElement()?.SpellingError);
     set => UpdateField(ref _SpellingError, value, nameof(SpellingError));
   }
 
@@ -249,7 +249,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagClean))]
   public bool? SmartTagClean
   {
-    get => _SmartTagClean ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.SmartTagClean);
+    get => _SmartTagClean ??= GetValueProperty<bool>(GetBackstageElement()?.SmartTagClean);
     set => UpdateField(ref _SmartTagClean, value, nameof(SmartTagClean));
   }
 
@@ -275,7 +275,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
-    get => _Bookmark ??= (string?)GetProperty<string?>(GetBackstageElement()?.Bookmark);
+    get => _Bookmark ??= GetObjectProperty<string>(GetBackstageElement()?.Bookmark);
     set => UpdateField(ref _Bookmark, value, nameof(Bookmark));
   }
 

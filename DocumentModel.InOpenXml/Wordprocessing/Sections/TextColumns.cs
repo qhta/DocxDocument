@@ -16,7 +16,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.EqualWidth))]
   public bool? EqualWidth
   {
-    get => _EqualWidth ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.EqualWidth);
+    get => _EqualWidth ??= GetValueProperty<bool>(GetBackstageElement()?.EqualWidth);
     set => UpdateField(ref _EqualWidth, value, nameof(EqualWidth));
   }
 
@@ -42,7 +42,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.ColumnCount))]
   public int? ColumnCount
   {
-    get => _ColumnCount ??= (int?)GetProperty<int?>(GetBackstageElement()?.ColumnCount);
+    get => _ColumnCount ??= GetValueProperty<int>(GetBackstageElement()?.ColumnCount);
     set => UpdateField(ref _ColumnCount, value, nameof(ColumnCount));
   }
 
@@ -55,7 +55,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.Separator))]
   public bool? Separator
   {
-    get => _Separator ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Separator);
+    get => _Separator ??= GetValueProperty<bool>(GetBackstageElement()?.Separator);
     set => UpdateField(ref _Separator, value, nameof(Separator));
   }
 

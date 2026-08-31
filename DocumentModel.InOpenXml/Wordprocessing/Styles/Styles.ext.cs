@@ -9,21 +9,21 @@ public partial class Styles
 ///// Collection of all styles including defined in the document
 ///// and built-in styles.
 ///// </summary>
-//public IEnumerable<Style> AllStyles { get; }
+//public IEnumerable<GroupStyle> AllStyles { get; }
 ///// <summary>
 ///// Collection of all paragraph styles.
 ///// </summary>
-//public IEnumerable<Style> ParagraphStyles { get; }
+//public IEnumerable<GroupStyle> ParagraphStyles { get; }
 ///// <summary>
 ///// Collection of all character styles.
 ///// </summary>
-//public IEnumerable<Style> CharacterStyles { get; }
+//public IEnumerable<GroupStyle> CharacterStyles { get; }
 ///// <summary>
 ///// Collection of all table styles.
 ///// </summary>
-//public IEnumerable<Style> TableStyles { get; }
+//public IEnumerable<GroupStyle> TableStyles { get; }
 ///// <summary>
 ///// Collection of all numbering styles.
 ///// </summary>
-//public IEnumerable<Style> NumberingStyles { get; }
+//public IEnumerable<GroupStyle> NumberingStyles { get; }
 }

@@ -205,7 +205,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.AnchorLock))]
   public bool? AnchorLock
   {
-    get => _AnchorLock ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AnchorLock);
+    get => _AnchorLock ??= GetValueProperty<bool>(GetBackstageElement()?.AnchorLock);
     set => UpdateField(ref _AnchorLock, value, nameof(AnchorLock));
   }
 

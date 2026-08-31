@@ -33,7 +33,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Id))]
   public String? Id
   {
-    get => _Id ??= (String?)GetProperty<String?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -45,7 +45,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= (String?)GetProperty<String?>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -57,7 +57,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Tag))]
   public String? Tag
   {
-    get => _Tag ??= (String?)GetProperty<String?>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -69,7 +69,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Align))]
   public Expand? Align
   {
-    get => _Align ??= (Expand?)GetProperty<Expand?>(GetBackstageElement()?.Align);
+    get => _Align ??= GetValueProperty<Expand>(GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value, nameof(Align));
   }
   private Expand? _Align;
@@ -81,7 +81,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Expand))]
   public Expand? Expand
   {
-    get => _Expand ??= (Expand?)GetProperty<Expand?>(GetBackstageElement()?.Expand);
+    get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value, nameof(Expand));
   }
   private Expand? _Expand;

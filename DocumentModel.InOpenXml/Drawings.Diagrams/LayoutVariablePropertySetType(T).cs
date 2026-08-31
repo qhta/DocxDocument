@@ -46,7 +46,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   private Direction? _Direction;
 
   /// <summary>
-  ///   Organization Chart Branch Style.
+  ///   Organization Chart Branch GroupStyle.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.HierarchyBranch))]
@@ -70,7 +70,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   private AnimationLevelString? _AnimationLevel;
 
   /// <summary>
-  ///   Shape Resize Style.
+  ///   Shape Resize GroupStyle.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.ResizeHandles))]

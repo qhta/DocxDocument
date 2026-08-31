@@ -15,7 +15,7 @@ public partial class MaxValueColorEndPosition: ModelElement<DXO16DCD.MaxValueCol
   [OpenXmlProperty(nameof(DXO16DCD.MaxValueColorEndPosition.ExtremeValueColorPosition))]
   public bool? ExtremeValueColorPosition
   {
-    get => _ExtremeValueColorPosition ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ExtremeValueColorPosition);
+    get => _ExtremeValueColorPosition ??= GetValueProperty<bool>(GetBackstageElement()?.ExtremeValueColorPosition);
     set => UpdateField(ref _ExtremeValueColorPosition, value, nameof(ExtremeValueColorPosition));
   }
 

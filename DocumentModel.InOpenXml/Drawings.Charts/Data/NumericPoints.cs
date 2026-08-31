@@ -28,7 +28,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= (string?)GetProperty<string?>(GetBackstageElement()?.FormatCode);
+    get => _FormatCode ??= GetObjectProperty<string>(GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value, nameof(FormatCode));
   }
 
@@ -41,7 +41,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.NumericValue))]
   public string? NumericValue
   {
-    get => _NumericValue ??= (string?)GetProperty<string?>(GetBackstageElement()?.NumericValue);
+    get => _NumericValue ??= GetObjectProperty<string>(GetBackstageElement()?.NumericValue);
     set => UpdateField(ref _NumericValue, value, nameof(NumericValue));
   }
 

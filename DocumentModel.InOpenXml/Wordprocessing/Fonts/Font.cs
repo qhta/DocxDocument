@@ -18,7 +18,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Name))]
   public string? Typeface
   {
-    get => _typeface ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _typeface ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _typeface, value, nameof(Typeface));
   }
   private string? _typeface;
@@ -102,7 +102,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.NotTrueType))]
   public bool? NotTrueType
   {
-    get => _NotTrueType ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NotTrueType);
+    get => _NotTrueType ??= GetValueProperty<bool>(GetBackstageElement()?.NotTrueType);
     set => UpdateField(ref _NotTrueType, value, nameof(NotTrueType));
   }
   private bool? _NotTrueType;

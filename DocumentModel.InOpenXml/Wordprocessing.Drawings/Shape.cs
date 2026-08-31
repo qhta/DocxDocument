@@ -10,7 +10,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>
-  /// Style information for the shape, including line, fill, and effect styles.
+  /// GroupStyle information for the shape, including line, fill, and effect styles.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Shape.ShapeStyle))]

@@ -54,7 +54,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Stroke))]
   public bool? Stroke
   {
-    get => _Stroke ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Stroke);
+    get => _Stroke ??= GetValueProperty<bool>(GetBackstageElement()?.Stroke);
     set => UpdateField(ref _Stroke, value, nameof(Stroke));
   }
 
@@ -67,7 +67,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.ExtrusionOk))]
   public bool? ExtrusionOk
   {
-    get => _ExtrusionOk ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ExtrusionOk);
+    get => _ExtrusionOk ??= GetValueProperty<bool>(GetBackstageElement()?.ExtrusionOk);
     set => UpdateField(ref _ExtrusionOk, value, nameof(ExtrusionOk));
   }
 

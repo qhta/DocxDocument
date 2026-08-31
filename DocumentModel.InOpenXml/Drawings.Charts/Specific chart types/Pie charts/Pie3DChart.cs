@@ -15,7 +15,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.Pie3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

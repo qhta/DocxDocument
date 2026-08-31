@@ -41,7 +41,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ForName))]
   public string? ForName
   {
-    get => _ForName ??= (string?)GetProperty<string?>(GetBackstageElement()?.ForName);
+    get => _ForName ??= GetObjectProperty<string>(GetBackstageElement()?.ForName);
     set => UpdateField(ref _ForName, value, nameof(ForName));
   }
 
@@ -93,7 +93,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceForName))]
   public string? ReferenceForName
   {
-    get => _ReferenceForName ??= (string?)GetProperty<string?>(GetBackstageElement()?.ReferenceForName);
+    get => _ReferenceForName ??= GetObjectProperty<string>(GetBackstageElement()?.ReferenceForName);
     set => UpdateField(ref _ReferenceForName, value, nameof(ReferenceForName));
   }
 

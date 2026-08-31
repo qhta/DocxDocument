@@ -29,7 +29,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   [OpenXmlProperty(nameof(DXO10W.StyleSet.Val))]
   public Boolean? Val
   {
-    get => _Val ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetValueProperty<bool>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

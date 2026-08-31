@@ -12,7 +12,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
-  public string? Embed { get => _Embed ??= (string?)GetProperty<string?>(GetBackstageElement()?.Embed); set => UpdateField(ref _Embed, value, nameof(Embed)); }
+  public string? Embed { get => _Embed ??= GetObjectProperty<string>(GetBackstageElement()?.Embed); set => UpdateField(ref _Embed, value, nameof(Embed)); }
   private string? _Embed;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
-  public string? Link { get => _Link ??= (string?)GetProperty<string?>(GetBackstageElement()?.Link); set => UpdateField(ref _Link, value, nameof(Link)); }
+  public string? Link { get => _Link ??= GetObjectProperty<string>(GetBackstageElement()?.Link); set => UpdateField(ref _Link, value, nameof(Link)); }
   private string? _Link;
 
   /// <summary>

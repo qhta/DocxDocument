@@ -15,7 +15,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => _SequenceOfReferences ??= (string?)GetProperty<string?>(GetBackstageElement()?.SequenceOfReferences);
+    get => _SequenceOfReferences ??= GetObjectProperty<string>(GetBackstageElement()?.SequenceOfReferences);
     set => UpdateField(ref _SequenceOfReferences, value, nameof(SequenceOfReferences));
   }
 
@@ -55,7 +55,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.InvertIfNegativeBoolean))]
   public bool? InvertIfNegativeBoolean
   {
-    get => _InvertIfNegativeBoolean ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InvertIfNegativeBoolean);
+    get => _InvertIfNegativeBoolean ??= GetValueProperty<bool>(GetBackstageElement()?.InvertIfNegativeBoolean);
     set => UpdateField(ref _InvertIfNegativeBoolean, value, nameof(InvertIfNegativeBoolean));
   }
 
@@ -68,7 +68,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Bubble3D))]
   public bool? Bubble3D
   {
-    get => _Bubble3D ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bubble3D);
+    get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value, nameof(Bubble3D));
   }
 

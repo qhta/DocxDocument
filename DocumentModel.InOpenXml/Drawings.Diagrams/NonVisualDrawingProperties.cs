@@ -20,7 +20,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Name))]
- public string? Name { get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+ public string? Name { get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
  private string? _Name;
 
  /// <summary>
@@ -28,7 +28,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Description))]
- public string? Description { get => _Description ??= (string?)GetProperty<string?>(GetBackstageElement()?.Description); set => UpdateField(ref _Description, value, nameof(Description)); }
+ public string? Description { get => _Description ??= GetObjectProperty<string>(GetBackstageElement()?.Description); set => UpdateField(ref _Description, value, nameof(Description)); }
  private string? _Description;
 
  /// <summary>
@@ -36,7 +36,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Hidden))]
- public bool? Hidden { get => _Hidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Hidden); set => UpdateField(ref _Hidden, value, nameof(Hidden)); }
+ public bool? Hidden { get => _Hidden ??= GetValueProperty<bool>(GetBackstageElement()?.Hidden); set => UpdateField(ref _Hidden, value, nameof(Hidden)); }
  private bool? _Hidden;
 
  /// <summary>
@@ -44,7 +44,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Title))]
- public string? Title { get => _Title ??= (string?)GetProperty<string?>(GetBackstageElement()?.Title); set => UpdateField(ref _Title, value, nameof(Title)); }
+ public string? Title { get => _Title ??= GetObjectProperty<string>(GetBackstageElement()?.Title); set => UpdateField(ref _Title, value, nameof(Title)); }
  private string? _Title;
 
  /// <summary>

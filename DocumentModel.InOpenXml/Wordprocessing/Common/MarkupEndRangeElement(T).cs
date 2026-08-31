@@ -14,7 +14,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   [DataMember]
   public int? Id
   {
-    get => _Id ??= (int?)GetProperty<int?>(GetBackstageElement(), "Id");
+    get => _Id ??= GetValueProperty<int>(GetBackstageElement(), "Id");
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private int? _Id;

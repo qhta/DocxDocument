@@ -41,7 +41,7 @@ public enum RevisionType
   /// </summary>
   RevisionConflict = 7,
   /// <summary>
-  /// Style changed.
+  /// GroupStyle changed.
   /// </summary>
   RevisionStyle = 8,
   /// <summary>
@@ -61,7 +61,7 @@ public enum RevisionType
   /// </summary>
   RevisionSectionProperty = 12,
   /// <summary>
-  /// Style definition changed.
+  /// GroupStyle definition changed.
   /// </summary>
   RevisionStyleDefinition = 13,
   /// <summary>

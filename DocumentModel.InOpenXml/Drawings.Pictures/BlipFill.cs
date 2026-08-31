@@ -29,7 +29,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => _RotateWithShape ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RotateWithShape);
+    get => _RotateWithShape ??= GetValueProperty<bool>(GetBackstageElement()?.RotateWithShape);
     set => UpdateField(ref _RotateWithShape, value, nameof(RotateWithShape));
   }
 

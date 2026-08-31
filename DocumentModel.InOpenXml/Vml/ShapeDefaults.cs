@@ -27,7 +27,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
-    get => _Style ??= (string?)GetProperty<string?>(GetBackstageElement()?.Style);
+    get => _Style ??= GetObjectProperty<string>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
   private string? _Style;
@@ -39,7 +39,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.BeFilled))]
   public bool? BeFilled
   {
-    get => _BeFilled ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.BeFilled);
+    get => _BeFilled ??= GetValueProperty<bool>(GetBackstageElement()?.BeFilled);
     set => UpdateField(ref _BeFilled, value, nameof(BeFilled));
   }
   private bool? _BeFilled;
@@ -63,7 +63,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.IsStroke))]
   public bool? IsStroke
   {
-    get => _IsStroke ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IsStroke);
+    get => _IsStroke ??= GetValueProperty<bool>(GetBackstageElement()?.IsStroke);
     set => UpdateField(ref _IsStroke, value, nameof(IsStroke));
   }
   private bool? _IsStroke;
@@ -87,7 +87,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowInCell))]
   public bool? AllowInCell
   {
-    get => _AllowInCell ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowInCell);
+    get => _AllowInCell ??= GetValueProperty<bool>(GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value, nameof(AllowInCell));
   }
   private bool? _AllowInCell;
@@ -99,7 +99,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => _AllowOverlap ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowOverlap);
+    get => _AllowOverlap ??= GetValueProperty<bool>(GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value, nameof(AllowOverlap));
   }
   private bool? _AllowOverlap;

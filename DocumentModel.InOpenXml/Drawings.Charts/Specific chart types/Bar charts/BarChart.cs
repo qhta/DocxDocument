@@ -41,7 +41,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

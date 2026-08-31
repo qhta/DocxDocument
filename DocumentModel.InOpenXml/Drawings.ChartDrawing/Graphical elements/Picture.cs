@@ -24,7 +24,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Macro))]
   public string? Macro
   {
-    get => _Macro ??= (string?)GetProperty<string?>(GetBackstageElement()?.Macro);
+    get => _Macro ??= GetObjectProperty<string>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 
@@ -37,14 +37,14 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Published))]
   public bool? Published
   {
-    get => _Published ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Published);
+    get => _Published ??= GetValueProperty<bool>(GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value, nameof(Published));
   }
 
   private bool? _Published;
 
   /// <summary>
-  /// Style settings applied to the picture for appearance customization.
+  /// GroupStyle settings applied to the picture for appearance customization.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.Style))]

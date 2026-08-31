@@ -28,7 +28,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

@@ -15,7 +15,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Id))]
   public string? Id
   {
-    get => _Id ??= (string?)GetProperty<string?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -28,7 +28,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Value))]
   public string? Value
   {
-    get => _Value ??= (string?)GetProperty<string?>(GetBackstageElement()?.Value);
+    get => _Value ??= GetObjectProperty<string>(GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value, nameof(Value));
   }
 
@@ -41,7 +41,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Limo))]
   public string? Limo
   {
-    get => _Limo ??= (string?)GetProperty<string?>(GetBackstageElement()?.Limo);
+    get => _Limo ??= GetObjectProperty<string>(GetBackstageElement()?.Limo);
     set => UpdateField(ref _Limo, value, nameof(Limo));
   }
 
@@ -54,7 +54,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.TextboxRectangle))]
   public string? TextboxRectangle
   {
-    get => _TextboxRectangle ??= (string?)GetProperty<string?>(GetBackstageElement()?.TextboxRectangle);
+    get => _TextboxRectangle ??= GetObjectProperty<string>(GetBackstageElement()?.TextboxRectangle);
     set => UpdateField(ref _TextboxRectangle, value, nameof(TextboxRectangle));
   }
 
@@ -67,7 +67,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowFill))]
   public bool? AllowFill
   {
-    get => _AllowFill ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowFill);
+    get => _AllowFill ??= GetValueProperty<bool>(GetBackstageElement()?.AllowFill);
     set => UpdateField(ref _AllowFill, value, nameof(AllowFill));
   }
 
@@ -80,7 +80,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowStroke))]
   public bool? AllowStroke
   {
-    get => _AllowStroke ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowStroke);
+    get => _AllowStroke ??= GetValueProperty<bool>(GetBackstageElement()?.AllowStroke);
     set => UpdateField(ref _AllowStroke, value, nameof(AllowStroke));
   }
 
@@ -93,7 +93,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowShading))]
   public bool? AllowShading
   {
-    get => _AllowShading ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowShading);
+    get => _AllowShading ??= GetValueProperty<bool>(GetBackstageElement()?.AllowShading);
     set => UpdateField(ref _AllowShading, value, nameof(AllowShading));
   }
 
@@ -106,7 +106,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ShowArrowhead))]
   public bool? ShowArrowhead
   {
-    get => _ShowArrowhead ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShowArrowhead);
+    get => _ShowArrowhead ??= GetValueProperty<bool>(GetBackstageElement()?.ShowArrowhead);
     set => UpdateField(ref _ShowArrowhead, value, nameof(ShowArrowhead));
   }
 
@@ -119,7 +119,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowGradientShape))]
   public bool? AllowGradientShape
   {
-    get => _AllowGradientShape ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowGradientShape);
+    get => _AllowGradientShape ??= GetValueProperty<bool>(GetBackstageElement()?.AllowGradientShape);
     set => UpdateField(ref _AllowGradientShape, value, nameof(AllowGradientShape));
   }
 
@@ -132,7 +132,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowTextPath))]
   public bool? AllowTextPath
   {
-    get => _AllowTextPath ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowTextPath);
+    get => _AllowTextPath ??= GetValueProperty<bool>(GetBackstageElement()?.AllowTextPath);
     set => UpdateField(ref _AllowTextPath, value, nameof(AllowTextPath));
   }
 
@@ -145,7 +145,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowInsetPen))]
   public bool? AllowInsetPen
   {
-    get => _AllowInsetPen ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowInsetPen);
+    get => _AllowInsetPen ??= GetValueProperty<bool>(GetBackstageElement()?.AllowInsetPen);
     set => UpdateField(ref _AllowInsetPen, value, nameof(AllowInsetPen));
   }
 
@@ -171,7 +171,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPoints))]
   public string? ConnectionPoints
   {
-    get => _ConnectionPoints ??= (string?)GetProperty<string?>(GetBackstageElement()?.ConnectionPoints);
+    get => _ConnectionPoints ??= GetObjectProperty<string>(GetBackstageElement()?.ConnectionPoints);
     set => UpdateField(ref _ConnectionPoints, value, nameof(ConnectionPoints));
   }
 
@@ -184,7 +184,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectAngles))]
   public string? ConnectAngles
   {
-    get => _ConnectAngles ??= (string?)GetProperty<string?>(GetBackstageElement()?.ConnectAngles);
+    get => _ConnectAngles ??= GetObjectProperty<string>(GetBackstageElement()?.ConnectAngles);
     set => UpdateField(ref _ConnectAngles, value, nameof(ConnectAngles));
   }
 
@@ -197,7 +197,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.AllowExtrusion))]
   public bool? AllowExtrusion
   {
-    get => _AllowExtrusion ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AllowExtrusion);
+    get => _AllowExtrusion ??= GetValueProperty<bool>(GetBackstageElement()?.AllowExtrusion);
     set => UpdateField(ref _AllowExtrusion, value, nameof(AllowExtrusion));
   }
 

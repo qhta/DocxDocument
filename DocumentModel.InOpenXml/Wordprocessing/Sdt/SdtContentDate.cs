@@ -16,7 +16,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.FullDate))]
   public DateTime? FullDate
   {
-    get => _FullDate ??= (DateTime?)GetProperty<DateTime?>(GetBackstageElement()?.FullDate);
+    get => _FullDate ??= GetValueProperty<DateTime>(GetBackstageElement()?.FullDate);
     set => UpdateField(ref _FullDate, value, nameof(FullDate));
   }
 
@@ -29,7 +29,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.DateFormat))]
   public string? DateFormat
   {
-    get => _DateFormat ??= (string?)GetProperty<string?>(GetBackstageElement()?.DateFormat);
+    get => _DateFormat ??= GetObjectProperty<string>(GetBackstageElement()?.DateFormat);
     set => UpdateField(ref _DateFormat, value, nameof(DateFormat));
   }
 
@@ -42,7 +42,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.LanguageId))]
   public string? LanguageId
   {
-    get => _LanguageId ??= (string?)GetProperty<string?>(GetBackstageElement()?.LanguageId);
+    get => _LanguageId ??= GetObjectProperty<string>(GetBackstageElement()?.LanguageId);
     set => UpdateField(ref _LanguageId, value, nameof(LanguageId));
   }
 

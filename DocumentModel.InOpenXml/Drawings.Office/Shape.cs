@@ -15,7 +15,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.ModelId))]
   public string? ModelId
   {
-    get => _ModelId ??= (string?)GetProperty<string?>(GetBackstageElement()?.ModelId);
+    get => _ModelId ??= GetObjectProperty<string>(GetBackstageElement()?.ModelId);
     set => UpdateField(ref _ModelId, value, nameof(ModelId));
   }
 

@@ -33,7 +33,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.Tentative))]
   public bool? Tentative
   {
-    get => _Tentative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Tentative);
+    get => _Tentative ??= GetValueProperty<bool>(GetBackstageElement()?.Tentative);
     set => UpdateField(ref _Tentative, value, nameof(Tentative));
   }
 
@@ -88,7 +88,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.ParagraphStyleIdInLevel))]
   public string? ParagraphStyleIdInLevel
   {
-    get => _ParagraphStyleIdInLevel ??= (string?)GetProperty<string?>(GetBackstageElement()?.ParagraphStyleIdInLevel);
+    get => _ParagraphStyleIdInLevel ??= GetObjectProperty<string>(GetBackstageElement()?.ParagraphStyleIdInLevel);
     set => UpdateField(ref _ParagraphStyleIdInLevel, value, nameof(ParagraphStyleIdInLevel));
   }
 
@@ -101,7 +101,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.IsLegalNumberingStyle))]
   public bool? IsLegalNumberingStyle
   {
-    get => _IsLegalNumberingStyle ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IsLegalNumberingStyle);
+    get => _IsLegalNumberingStyle ??= GetValueProperty<bool>(GetBackstageElement()?.IsLegalNumberingStyle);
     set => UpdateField(ref _IsLegalNumberingStyle, value, nameof(IsLegalNumberingStyle));
   }
 

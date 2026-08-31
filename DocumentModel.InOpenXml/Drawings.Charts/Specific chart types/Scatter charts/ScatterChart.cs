@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Charts;
 public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChart
 {
   /// <summary>
-  ///   Style of the scatter chart.
+  ///   GroupStyle of the scatter chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
@@ -28,7 +28,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

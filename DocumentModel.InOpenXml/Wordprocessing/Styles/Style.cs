@@ -7,12 +7,12 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [OpenXmlType(typeof(DXW.Style))]
 [DataContract]
-[XmlRoot("Style", Namespace = "DocumentModel.Wordprocessing")]
+[XmlRoot("GroupStyle", Namespace = "DocumentModel.Wordprocessing")]
 public partial class Style : ModelElement<DXW.Style>
 {
 
   /// <summary>
-  /// Style type, such as paragraph, character, table, or numbering.
+  /// GroupStyle type, such as paragraph, character, table, or numbering.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Type))]
@@ -20,7 +20,7 @@ public partial class Style : ModelElement<DXW.Style>
   private StyleType? _Type;
 
   /// <summary>
-  /// Style identifier, used to uniquely identify the style in the document.
+  /// GroupStyle identifier, used to uniquely identify the style in the document.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
@@ -28,7 +28,7 @@ public partial class Style : ModelElement<DXW.Style>
   private string? _StyleId;
 
   /// <summary>
-  /// Style name as displayed in the UI.
+  /// GroupStyle name as displayed in the UI.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
@@ -60,7 +60,7 @@ public partial class Style : ModelElement<DXW.Style>
   private string? _BasedOn;
 
   /// <summary>
-  /// Style for the next paragraph, used for automatic style transitions.
+  /// GroupStyle for the next paragraph, used for automatic style transitions.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
@@ -95,10 +95,10 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Loads the style visibility flags from the specified OpenXmlElement and updates the hidden state accordingly.
   /// </summary>
-  /// <remarks>If the provided element is not a DXW.Style, this method does not modify the hidden state. The
+  /// <remarks>If the provided element is not a DXW.GroupStyle, this method does not modify the hidden state. The
   /// method interprets the StyleHidden, SemiHidden, and UnhideWhenUsed properties to determine the style's visibility
   /// flags.</remarks>
-  /// <param name = "element">The OpenXmlElement representing a style from which to read visibility properties. Must be a DXW.Style element to
+  /// <param name = "element">The OpenXmlElement representing a style from which to read visibility properties. Must be a DXW.GroupStyle element to
   /// have an effect.</param>
   public void LoadStyleHide(DX.OpenXmlElement element)
   {
@@ -209,7 +209,7 @@ public partial class Style : ModelElement<DXW.Style>
   public HexInt? Rsid { get => _Rsid; set => UpdateField(ref _Rsid, value, nameof(Rsid)); }
   private HexInt? _Rsid;
   ///// <summary>
-  ///// Style paragraph properties, specifying formatting for paragraphs in the style.
+  ///// GroupStyle paragraph properties, specifying formatting for paragraphs in the style.
   ///// </summary>
   //public StyleParagraphProperties? StyleParagraphProperties
   //{
@@ -227,7 +227,7 @@ public partial class Style : ModelElement<DXW.Style>
   //}
   //private StyleRunProperties? _StyleRunProperties;
   ///// <summary>
-  ///// Style table properties, specifying formatting for tables in the style.
+  ///// GroupStyle table properties, specifying formatting for tables in the style.
   ///// </summary>
   //public StyleTableProperties? StyleTableProperties
   //{
@@ -236,7 +236,7 @@ public partial class Style : ModelElement<DXW.Style>
   //}
   //private StyleTableProperties? _StyleTableProperties;
   ///// <summary>
-  ///// Style table row properties, specifying formatting for table rows in the style.
+  ///// GroupStyle table row properties, specifying formatting for table rows in the style.
   ///// </summary>
   //public TableStyleConditionalRowProperties? TableStyleConditionalFormattingTableRowProperties
   //{
@@ -246,7 +246,7 @@ public partial class Style : ModelElement<DXW.Style>
   //}
   //private TableStyleConditionalRowProperties? _TableStyleConditionalFormattingTableRowProperties;
   ///// <summary>
-  ///// Style table cell properties, specifying formatting for table cells in the style.
+  ///// GroupStyle table cell properties, specifying formatting for table cells in the style.
   ///// </summary>
   //public StyleTableCellProperties? StyleTableCellProperties
   //{

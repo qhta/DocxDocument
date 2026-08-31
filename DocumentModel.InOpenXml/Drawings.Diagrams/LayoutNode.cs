@@ -12,15 +12,15 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.Name))]
-  public string? Name { get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>
-  ///   Style Label
+  ///   GroupStyle Label
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.StyleLabel))]
-  public string? StyleLabel { get => _StyleLabel ??= (string?)GetProperty<string?>(GetBackstageElement()?.StyleLabel); set => UpdateField(ref _StyleLabel, value, nameof(StyleLabel)); }
+  public string? StyleLabel { get => _StyleLabel ??= GetObjectProperty<string>(GetBackstageElement()?.StyleLabel); set => UpdateField(ref _StyleLabel, value, nameof(StyleLabel)); }
   private string? _StyleLabel;
 
   /// <summary>
@@ -36,7 +36,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.MoveWith))]
-  public string? MoveWith { get => _MoveWith ??= (string?)GetProperty<string?>(GetBackstageElement()?.MoveWith); set => UpdateField(ref _MoveWith, value, nameof(MoveWith)); }
+  public string? MoveWith { get => _MoveWith ??= GetObjectProperty<string>(GetBackstageElement()?.MoveWith); set => UpdateField(ref _MoveWith, value, nameof(MoveWith)); }
   private string? _MoveWith;
 
   /// <summary>

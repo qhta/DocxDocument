@@ -33,7 +33,7 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQuery.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= (string?)GetProperty<string?>(GetBackstageElement()?.EntityId);
+    get => _EntityId ??= GetObjectProperty<string>(GetBackstageElement()?.EntityId);
     set => UpdateField(ref _EntityId, value, nameof(EntityId));
   }
 

@@ -54,7 +54,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.BlackAndWhite))]
   public bool? BlackAndWhite
   {
-    get => _BlackAndWhite ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.BlackAndWhite);
+    get => _BlackAndWhite ??= GetValueProperty<bool>(GetBackstageElement()?.BlackAndWhite);
     set => UpdateField(ref _BlackAndWhite, value, nameof(BlackAndWhite));
   }
 
@@ -67,7 +67,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.Draft))]
   public bool? Draft
   {
-    get => _Draft ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Draft);
+    get => _Draft ??= GetValueProperty<bool>(GetBackstageElement()?.Draft);
     set => UpdateField(ref _Draft, value, nameof(Draft));
   }
 
@@ -80,7 +80,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   [OpenXmlProperty(nameof(DXDC.PageSetup.UseFirstPageNumber))]
   public bool? UseFirstPageNumber
   {
-    get => _UseFirstPageNumber ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UseFirstPageNumber);
+    get => _UseFirstPageNumber ??= GetValueProperty<bool>(GetBackstageElement()?.UseFirstPageNumber);
     set => UpdateField(ref _UseFirstPageNumber, value, nameof(UseFirstPageNumber));
   }
 

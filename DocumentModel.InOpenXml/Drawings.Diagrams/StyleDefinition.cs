@@ -1,7 +1,7 @@
 namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
-///   Style Definition.
+///   GroupStyle Definition.
 /// </summary>
 [OpenXmlType(typeof(DXDD.StyleDefinition))]
 [DataContract]
@@ -9,13 +9,13 @@ namespace DocumentModel.Drawings.Diagrams;
 public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
 {
   /// <summary>
-  ///   Unique Style ID
+  ///   Unique GroupStyle ID
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= (string?)GetProperty<string?>(GetBackstageElement()?.UniqueId);
+    get => _UniqueId ??= GetObjectProperty<string>(GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
   }
 
@@ -28,14 +28,14 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => _MinVersion ??= (string?)GetProperty<string?>(GetBackstageElement()?.MinVersion);
+    get => _MinVersion ??= GetObjectProperty<string>(GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value, nameof(MinVersion));
   }
 
   private string? _MinVersion;
 
   /// <summary>
-  /// Style Definition Titles.
+  /// GroupStyle Definition Titles.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleDefinitionTitle))]
@@ -49,7 +49,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   private StyleDefinitionTitles? _StyleDefinitionTitles;
 
   /// <summary>
-  /// Style Label Descriptions.
+  /// GroupStyle Label Descriptions.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleLabelDescription))]
@@ -63,7 +63,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   private StyleLabelDescriptions? _StyleLabelDescriptions;
 
   /// <summary>
-  /// Style Display Categories.
+  /// GroupStyle Display Categories.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleDisplayCategories))]
@@ -90,7 +90,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   private Scene3D? _Scene3D;
 
   /// <summary>
-  /// Style Label.
+  /// GroupStyle Label.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.StyleLabel))]

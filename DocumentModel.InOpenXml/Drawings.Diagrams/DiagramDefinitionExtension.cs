@@ -18,7 +18,7 @@ public partial class DiagramDefinitionExtension : Extension<DXDD.DiagramDefiniti
   private NumberDiagramInfoList? _NumberDiagramInfoList;
 
   /// <summary>
-  /// Text List Style Type.
+  /// Text List GroupStyle Type.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DocumentFormat.OpenXml.Office2019.Drawing.Diagram12.TextListStyleType))]

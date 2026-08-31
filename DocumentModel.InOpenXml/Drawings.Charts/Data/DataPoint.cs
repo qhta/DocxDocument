@@ -30,7 +30,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => _InvertIfNegative ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.InvertIfNegative);
+    get => _InvertIfNegative ??= GetValueProperty<bool>(GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value, nameof(InvertIfNegative));
   }
 
@@ -56,7 +56,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.Bubble3D))]
   public bool? Bubble3D
   {
-    get => _Bubble3D ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bubble3D);
+    get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value, nameof(Bubble3D));
   }
 

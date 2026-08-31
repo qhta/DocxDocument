@@ -67,7 +67,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.RightAngleAxes))]
   public bool? RightAngleAxes
   {
-    get => _RightAngleAxes ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RightAngleAxes);
+    get => _RightAngleAxes ??= GetValueProperty<bool>(GetBackstageElement()?.RightAngleAxes);
     set => UpdateField(ref _RightAngleAxes, value, nameof(RightAngleAxes));
   }
 

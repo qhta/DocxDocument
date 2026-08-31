@@ -15,7 +15,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Embed))]
   public string? Embed
   {
-    get => _Embed ??= (string?)GetProperty<string?>(GetBackstageElement()?.Embed);
+    get => _Embed ??= GetObjectProperty<string>(GetBackstageElement()?.Embed);
     set => UpdateField(ref _Embed, value, nameof(Embed));
   }
 
@@ -28,7 +28,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlProperty(nameof(DXO13WE.Snapshot.Link))]
   public string? Link
   {
-    get => _Link ??= (string?)GetProperty<string?>(GetBackstageElement()?.Link);
+    get => _Link ??= GetObjectProperty<string>(GetBackstageElement()?.Link);
     set => UpdateField(ref _Link, value, nameof(Link));
   }
 

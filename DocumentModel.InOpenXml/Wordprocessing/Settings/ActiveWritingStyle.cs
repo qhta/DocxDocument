@@ -17,7 +17,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.ApplicationName))]
   public string? ApplicationName
   {
-    get => _ApplicationName ??= (string?)GetProperty<string?>(GetBackstageElement()?.ApplicationName);
+    get => _ApplicationName ??= GetObjectProperty<string>(GetBackstageElement()?.ApplicationName);
     set => UpdateField(ref _ApplicationName, value, nameof(ApplicationName));
   }
   private string? _ApplicationName;
@@ -32,7 +32,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.CheckStyle))]
   public bool? CheckStyle
   {
-    get => _CheckStyle ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.CheckStyle);
+    get => _CheckStyle ??= GetValueProperty<bool>(GetBackstageElement()?.CheckStyle);
     set => UpdateField(ref _CheckStyle, value, nameof(CheckStyle));
   }
   private bool? _CheckStyle;
@@ -70,7 +70,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.Language))]
   public string? Language
   {
-    get => _Language ??= (string?)GetProperty<string?>(GetBackstageElement()?.Language);
+    get => _Language ??= GetObjectProperty<string>(GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value, nameof(Language));
   }
   private string? _Language;
@@ -83,7 +83,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.NaturalLanguageGrammarCheck))]
   public bool? NaturalLanguageGrammarCheck
   {
-    get => _NaturalLanguageGrammarCheck ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NaturalLanguageGrammarCheck);
+    get => _NaturalLanguageGrammarCheck ??= GetValueProperty<bool>(GetBackstageElement()?.NaturalLanguageGrammarCheck);
     set => UpdateField(ref _NaturalLanguageGrammarCheck, value, nameof(NaturalLanguageGrammarCheck));
   }
   private bool? _NaturalLanguageGrammarCheck;

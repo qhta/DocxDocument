@@ -36,7 +36,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Hidden))]
   public bool? Hidden
   {
-    get => _Hidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Hidden);
+    get => _Hidden ??= GetValueProperty<bool>(GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value, nameof(Hidden));
   }
 

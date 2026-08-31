@@ -30,7 +30,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.Hidden))]
   public bool? Hidden
   {
-    get => _Hidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Hidden);
+    get => _Hidden ??= GetValueProperty<bool>(GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value, nameof(Hidden));
   }
 
@@ -56,7 +56,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= (string?)GetProperty<string?>(GetBackstageElement()?.UniqueId);
+    get => _UniqueId ??= GetObjectProperty<string>(GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
   }
 

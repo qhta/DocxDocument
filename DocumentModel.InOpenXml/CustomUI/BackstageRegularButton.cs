@@ -17,7 +17,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= (String?)GetProperty<String?>(GetBackstageElement()?.Screentip);
+    get => _Screentip ??= GetObjectProperty<string>(GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value, nameof(Screentip));
   }
   private String? _Screentip;
@@ -29,7 +29,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetScreentip);
+    get => _GetScreentip ??= GetObjectProperty<string>(GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value, nameof(GetScreentip));
   }
   private String? _GetScreentip;
@@ -41,7 +41,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= (String?)GetProperty<String?>(GetBackstageElement()?.Supertip);
+    get => _Supertip ??= GetObjectProperty<string>(GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value, nameof(Supertip));
   }
   private String? _Supertip;
@@ -53,7 +53,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetSupertip);
+    get => _GetSupertip ??= GetObjectProperty<string>(GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value, nameof(GetSupertip));
   }
   private String? _GetSupertip;
@@ -65,7 +65,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Id))]
   public String? Id
   {
-    get => _Id ??= (String?)GetProperty<String?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -77,7 +77,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= (String?)GetProperty<String?>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -89,7 +89,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Tag))]
   public String? Tag
   {
-    get => _Tag ??= (String?)GetProperty<String?>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -101,7 +101,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= (String?)GetProperty<String?>(GetBackstageElement()?.OnAction);
+    get => _OnAction ??= GetObjectProperty<string>(GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value, nameof(OnAction));
   }
   private String? _OnAction;
@@ -113,7 +113,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
-    get => _IsDefinitive ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.IsDefinitive);
+    get => _IsDefinitive ??= GetValueProperty<bool>(GetBackstageElement()?.IsDefinitive);
     set => UpdateField(ref _IsDefinitive, value, nameof(IsDefinitive));
   }
   private Boolean? _IsDefinitive;
@@ -125,7 +125,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.Enabled);
+    get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value, nameof(Enabled));
   }
   private Boolean? _Enabled;
@@ -137,7 +137,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -149,7 +149,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Label))]
   public String? Label
   {
-    get => _Label ??= (String?)GetProperty<String?>(GetBackstageElement()?.Label);
+    get => _Label ??= GetObjectProperty<string>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -161,7 +161,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetLabel);
+    get => _GetLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;
@@ -173,7 +173,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= (Boolean?)GetProperty<Boolean?>(GetBackstageElement()?.Visible);
+    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value, nameof(Visible));
   }
   private Boolean? _Visible;
@@ -185,7 +185,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetVisible);
+    get => _GetVisible ??= GetObjectProperty<string>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -197,7 +197,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= (String?)GetProperty<String?>(GetBackstageElement()?.Keytip);
+    get => _Keytip ??= GetObjectProperty<string>(GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value, nameof(Keytip));
   }
   private String? _Keytip;
@@ -209,7 +209,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetKeytip);
+    get => _GetKeytip ??= GetObjectProperty<string>(GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
   }
   private String? _GetKeytip;
@@ -221,7 +221,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Image))]
   public String? Image
   {
-    get => _Image ??= (String?)GetProperty<String?>(GetBackstageElement()?.Image);
+    get => _Image ??= GetObjectProperty<string>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -233,7 +233,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= (String?)GetProperty<String?>(GetBackstageElement()?.ImageMso);
+    get => _ImageMso ??= GetObjectProperty<string>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -245,7 +245,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= (String?)GetProperty<String?>(GetBackstageElement()?.GetImage);
+    get => _GetImage ??= GetObjectProperty<string>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;

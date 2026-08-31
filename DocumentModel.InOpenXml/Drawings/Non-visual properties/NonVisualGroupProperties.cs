@@ -15,7 +15,7 @@ public partial class NonVisualGroupProperties: ModelElement<DXO13D.NonVisualGrou
   [OpenXmlProperty(nameof(DXO13D.NonVisualGroupProperties.IsLegacyGroup))]
   public bool? IsLegacyGroup
   {
-    get => _IsLegacyGroup ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IsLegacyGroup);
+    get => _IsLegacyGroup ??= GetValueProperty<bool>(GetBackstageElement()?.IsLegacyGroup);
     set => UpdateField(ref _IsLegacyGroup, value, nameof(IsLegacyGroup));
   }
 

@@ -69,7 +69,7 @@ public enum DefaultFilePath
   /// </summary>
   CurrentFolderPath = 14,
   /// <summary>
-  /// Style Gallery path.
+  /// GroupStyle Gallery path.
   /// </summary>
   StyleGalleryPath = 15,
   /// <summary>

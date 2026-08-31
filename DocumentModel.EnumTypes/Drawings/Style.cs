@@ -6,7 +6,7 @@
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
 [OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Office2010.CustomUI.StyleValues))]
-public enum Style
+public enum GroupStyle
 {
   /// <summary>
   /// Specifies the normal Ioption.

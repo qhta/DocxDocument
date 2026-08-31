@@ -15,7 +15,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.AlignWithMargins))]
   public bool? AlignWithMargins
   {
-    get => _AlignWithMargins ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AlignWithMargins);
+    get => _AlignWithMargins ??= GetValueProperty<bool>(GetBackstageElement()?.AlignWithMargins);
     set => UpdateField(ref _AlignWithMargins, value, nameof(AlignWithMargins));
   }
 
@@ -28,7 +28,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentOddEven))]
   public bool? DifferentOddEven
   {
-    get => _DifferentOddEven ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DifferentOddEven);
+    get => _DifferentOddEven ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentOddEven);
     set => UpdateField(ref _DifferentOddEven, value, nameof(DifferentOddEven));
   }
 
@@ -41,7 +41,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentFirst))]
   public bool? DifferentFirst
   {
-    get => _DifferentFirst ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.DifferentFirst);
+    get => _DifferentFirst ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentFirst);
     set => UpdateField(ref _DifferentFirst, value, nameof(DifferentFirst));
   }
 
@@ -54,7 +54,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddHeader))]
   public string? OddHeader
   {
-    get => _OddHeader ??= (string?)GetProperty<string?>(GetBackstageElement()?.OddHeader);
+    get => _OddHeader ??= GetObjectProperty<string>(GetBackstageElement()?.OddHeader);
     set => UpdateField(ref _OddHeader, value, nameof(OddHeader));
   }
 
@@ -67,7 +67,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddFooter))]
   public string? OddFooter
   {
-    get => _OddFooter ??= (string?)GetProperty<string?>(GetBackstageElement()?.OddFooter);
+    get => _OddFooter ??= GetObjectProperty<string>(GetBackstageElement()?.OddFooter);
     set => UpdateField(ref _OddFooter, value, nameof(OddFooter));
   }
 
@@ -80,7 +80,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenHeader))]
   public string? EvenHeader
   {
-    get => _EvenHeader ??= (string?)GetProperty<string?>(GetBackstageElement()?.EvenHeader);
+    get => _EvenHeader ??= GetObjectProperty<string>(GetBackstageElement()?.EvenHeader);
     set => UpdateField(ref _EvenHeader, value, nameof(EvenHeader));
   }
 
@@ -93,7 +93,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenFooter))]
   public string? EvenFooter
   {
-    get => _EvenFooter ??= (string?)GetProperty<string?>(GetBackstageElement()?.EvenFooter);
+    get => _EvenFooter ??= GetObjectProperty<string>(GetBackstageElement()?.EvenFooter);
     set => UpdateField(ref _EvenFooter, value, nameof(EvenFooter));
   }
 
@@ -106,7 +106,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstHeader))]
   public string? FirstHeader
   {
-    get => _FirstHeader ??= (string?)GetProperty<string?>(GetBackstageElement()?.FirstHeader);
+    get => _FirstHeader ??= GetObjectProperty<string>(GetBackstageElement()?.FirstHeader);
     set => UpdateField(ref _FirstHeader, value, nameof(FirstHeader));
   }
 
@@ -119,7 +119,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstFooter))]
   public string? FirstFooter
   {
-    get => _FirstFooter ??= (string?)GetProperty<string?>(GetBackstageElement()?.FirstFooter);
+    get => _FirstFooter ??= GetObjectProperty<string>(GetBackstageElement()?.FirstFooter);
     set => UpdateField(ref _FirstFooter, value, nameof(FirstFooter));
   }
 

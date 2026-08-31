@@ -9,7 +9,7 @@
 public enum SchemeColors
 {
   /// <summary>
-  ///   Style Color.
+  ///   GroupStyle Color.
   /// </summary>
   [OpenXmlEnumValue(typeof(DocumentFormat.OpenXml.Drawing.SchemeColorValues), nameof(DocumentFormat.OpenXml.Drawing.SchemeColorValues.PhColor))]
   [OpenXmlEnumValue(typeof(DocumentFormat.OpenXml.Wordprocessing.ThemeColorValues), nameof(DocumentFormat.OpenXml.Wordprocessing.ThemeColorValues.None))]

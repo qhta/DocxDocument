@@ -15,7 +15,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Type))]
   public string? Type
   {
-    get => _Type ??= (string?)GetProperty<string?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<string>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 

@@ -16,7 +16,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Name))]
   public string? Name
   {
-    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -29,7 +29,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Locked))]
   public bool? Locked
   {
-    get => _Locked ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Locked);
+    get => _Locked ??= GetValueProperty<bool>(GetBackstageElement()?.Locked);
     set => UpdateField(ref _Locked, value, nameof(Locked));
   }
 
@@ -55,7 +55,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.SemiHidden))]
   public bool? SemiHidden
   {
-    get => _SemiHidden ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.SemiHidden);
+    get => _SemiHidden ??= GetValueProperty<bool>(GetBackstageElement()?.SemiHidden);
     set => UpdateField(ref _SemiHidden, value, nameof(SemiHidden));
   }
 
@@ -68,7 +68,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UnhideWhenUsed))]
   public bool? UnhideWhenUsed
   {
-    get => _UnhideWhenUsed ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.UnhideWhenUsed);
+    get => _UnhideWhenUsed ??= GetValueProperty<bool>(GetBackstageElement()?.UnhideWhenUsed);
     set => UpdateField(ref _UnhideWhenUsed, value, nameof(UnhideWhenUsed));
   }
 
@@ -81,7 +81,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.PrimaryStyle))]
   public bool? PrimaryStyle
   {
-    get => _PrimaryStyle ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.PrimaryStyle);
+    get => _PrimaryStyle ??= GetValueProperty<bool>(GetBackstageElement()?.PrimaryStyle);
     set => UpdateField(ref _PrimaryStyle, value, nameof(PrimaryStyle));
   }
 

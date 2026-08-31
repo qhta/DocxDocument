@@ -28,7 +28,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.AutoTitleDeleted))]
   public bool? AutoTitleDeleted
   {
-    get => _AutoTitleDeleted ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AutoTitleDeleted);
+    get => _AutoTitleDeleted ??= GetValueProperty<bool>(GetBackstageElement()?.AutoTitleDeleted);
     set => UpdateField(ref _AutoTitleDeleted, value, nameof(AutoTitleDeleted));
   }
 
@@ -132,7 +132,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PlotVisibleOnly))]
   public bool? PlotVisibleOnly
   {
-    get => _PlotVisibleOnly ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.PlotVisibleOnly);
+    get => _PlotVisibleOnly ??= GetValueProperty<bool>(GetBackstageElement()?.PlotVisibleOnly);
     set => UpdateField(ref _PlotVisibleOnly, value, nameof(PlotVisibleOnly));
   }
 
@@ -158,7 +158,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.ShowDataLabelsOverMaximum))]
   public bool? ShowDataLabelsOverMaximum
   {
-    get => _ShowDataLabelsOverMaximum ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShowDataLabelsOverMaximum);
+    get => _ShowDataLabelsOverMaximum ??= GetValueProperty<bool>(GetBackstageElement()?.ShowDataLabelsOverMaximum);
     set => UpdateField(ref _ShowDataLabelsOverMaximum, value, nameof(ShowDataLabelsOverMaximum));
   }
 

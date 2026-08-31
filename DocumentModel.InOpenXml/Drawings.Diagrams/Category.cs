@@ -15,7 +15,7 @@ public partial class Category : ModelElement<DXDD.Category>
   [OpenXmlProperty(nameof(DXDD.Category.Type))]
   public string? Type
   {
-    get => _Type ??= (string?)GetProperty<string?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<string>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
   private string? _Type;

@@ -29,7 +29,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
-    get => _FrameName ??= (string?)GetProperty<string?>(GetBackstageElement()?.FrameName);
+    get => _FrameName ??= GetObjectProperty<string>(GetBackstageElement()?.FrameName);
     set => UpdateField(ref _FrameName, value, nameof(FrameName));
   }
 
@@ -94,7 +94,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.NoResizeAllowed))]
   public bool? NoResizeAllowed
   {
-    get => _NoResizeAllowed ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.NoResizeAllowed);
+    get => _NoResizeAllowed ??= GetValueProperty<bool>(GetBackstageElement()?.NoResizeAllowed);
     set => UpdateField(ref _NoResizeAllowed, value, nameof(NoResizeAllowed));
   }
 
@@ -107,7 +107,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.LinkedToFile))]
   public bool? LinkedToFile
   {
-    get => _LinkedToFile ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.LinkedToFile);
+    get => _LinkedToFile ??= GetValueProperty<bool>(GetBackstageElement()?.LinkedToFile);
     set => UpdateField(ref _LinkedToFile, value, nameof(LinkedToFile));
   }
 

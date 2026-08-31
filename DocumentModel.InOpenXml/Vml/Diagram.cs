@@ -22,7 +22,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   private ExtensionHandlingBehavior? _Extension;
 
   /// <summary>
-  ///   Diagram Style Options
+  ///   Diagram GroupStyle Options
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.Diagram.Style))]
@@ -41,7 +41,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.AutoFormat))]
   public bool? AutoFormat
   {
-    get => _AutoFormat ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AutoFormat);
+    get => _AutoFormat ??= GetValueProperty<bool>(GetBackstageElement()?.AutoFormat);
     set => UpdateField(ref _AutoFormat, value, nameof(AutoFormat));
   }
 
@@ -54,7 +54,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.Reverse))]
   public bool? Reverse
   {
-    get => _Reverse ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Reverse);
+    get => _Reverse ??= GetValueProperty<bool>(GetBackstageElement()?.Reverse);
     set => UpdateField(ref _Reverse, value, nameof(Reverse));
   }
 
@@ -67,7 +67,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.AutoLayout))]
   public bool? AutoLayout
   {
-    get => _AutoLayout ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AutoLayout);
+    get => _AutoLayout ??= GetValueProperty<bool>(GetBackstageElement()?.AutoLayout);
     set => UpdateField(ref _AutoLayout, value, nameof(AutoLayout));
   }
 
@@ -119,7 +119,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.ConstrainBounds))]
   public string? ConstrainBounds
   {
-    get => _ConstrainBounds ??= (string?)GetProperty<string?>(GetBackstageElement()?.ConstrainBounds);
+    get => _ConstrainBounds ??= GetObjectProperty<string>(GetBackstageElement()?.ConstrainBounds);
     set => UpdateField(ref _ConstrainBounds, value, nameof(ConstrainBounds));
   }
 

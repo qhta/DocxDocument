@@ -2469,7 +2469,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.paragraph.dropcap?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IParagraph.Style">
+        <member name="P:DocumentModel.Wordprocessing.IParagraph.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -6356,7 +6356,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.find.paragraphformat?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IFind.Style">
+        <member name="P:DocumentModel.Wordprocessing.IFind.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -6532,7 +6532,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.replacement.paragraphformat?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IReplacement.Style">
+        <member name="P:DocumentModel.Wordprocessing.IReplacement.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -7898,7 +7898,7 @@
             </remarks>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.headingstyle?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IHeadingStyle.Style">
+        <member name="P:DocumentModel.Wordprocessing.IHeadingStyle.GroupStyle">
             <summary>
             Returns or sets the style associated with the heading style entry.
             </summary>
@@ -7933,7 +7933,7 @@
             <summary>
             Adds a heading style mapping to the collection.
             </summary>
-            <param name="Style">The style to map to a heading level.</param>
+            <param name="GroupStyle">The style to map to a heading level.</param>
             <param name="Level">The heading level associated with the style.</param>
             <returns>The created <see cref="T:DocumentModel.Wordprocessing.IHeadingStyle"/> object.</returns>
             <remarks>
@@ -8906,7 +8906,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.emailauthor?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IEmailAuthor.Style">
+        <member name="P:DocumentModel.Wordprocessing.IEmailAuthor.GroupStyle">
             <summary>
             Gets the style associated with the email author.
             </summary>
@@ -10891,7 +10891,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._paragraphformat.duplicate?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IParagraphFormat.Style">
+        <member name="P:DocumentModel.Wordprocessing.IParagraphFormat.GroupStyle">
             <summary>
             Gets or sets the style for the paragraph format.
             </summary>
@@ -11237,7 +11237,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.paragraphs.borders?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IParagraphs.Style">
+        <member name="P:DocumentModel.Wordprocessing.IParagraphs.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -11841,7 +11841,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.range.revisions?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IRange.Style">
+        <member name="P:DocumentModel.Wordprocessing.IRange.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -12338,7 +12338,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.selection.storytype?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.ISelection.Style">
+        <member name="P:DocumentModel.Wordprocessing.ISelection.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -12924,9 +12924,9 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.revision.index?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.IRevision.Style">
+        <member name="P:DocumentModel.Wordprocessing.IRevision.GroupStyle">
             <summary>
-            Returns a Style object that represents the style associated with the current author for revisions.
+            Returns a GroupStyle object that represents the style associated with the current author for revisions.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.revision.style?view=word-pia"/>
         </member>
@@ -14952,7 +14952,7 @@
         </member>
         <member name="P:DocumentModel.Wordprocessing.IStyle.Type">
             <summary>
-            Returns the style type. Read-only Style.
+            Returns the style type. Read-only GroupStyle.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.style.type?view=word-pia"/>
         </member>
@@ -15024,7 +15024,7 @@
         </member>
         <member name="P:DocumentModel.Wordprocessing.IStyle.ListTemplate">
             <summary>
-            Returns a ListTemplate object that represents the list formatting for the specified Style object.
+            Returns a ListTemplate object that represents the list formatting for the specified GroupStyle object.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.style.listtemplate?view=word-pia"/>
         </member>
@@ -15110,7 +15110,7 @@
         </member>
         <member name="T:DocumentModel.Wordprocessing.IStyles">
             <summary>
-            A collection of Style objects that represent both the built-in and user-defined styles in a document.
+            A collection of GroupStyle objects that represent both the built-in and user-defined styles in a document.
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.styles?view=word-pia"/>
             <remarks>
@@ -16273,7 +16273,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.table.id?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Wordprocessing.ITable.Style">
+        <member name="P:DocumentModel.Wordprocessing.ITable.GroupStyle">
             <summary>
             Returns or sets the style for the specified object.
             </summary>
@@ -19345,7 +19345,7 @@
             <summary>
             Applies a one-color gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <param name="Degree">The `Degree` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.chartfillformat.onecolorgradient?view=office-pia"/>
@@ -19354,7 +19354,7 @@
             <summary>
             Applies a two-color gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.chartfillformat.twocolorgradient?view=office-pia"/>
         </member>
@@ -19399,7 +19399,7 @@
             <summary>
             Applies a preset gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <param name="PresetGradientType">The `PresetGradientType` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.chartfillformat.presetgradient?view=office-pia"/>
@@ -24452,7 +24452,7 @@
             <summary>
             Applies a one-color gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <param name="Degree">The `Degree` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.onecolorgradient?view=office-pia"/>
@@ -24468,7 +24468,7 @@
             <summary>
             Applies a preset gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <param name="PresetGradientType">The `PresetGradientType` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.presetgradient?view=office-pia"/>
@@ -24490,7 +24490,7 @@
             <summary>
             Applies a two-color gradient fill.
             </summary>
-            <param name="Style">The `Style` parameter.</param>
+            <param name="GroupStyle">The `GroupStyle` parameter.</param>
             <param name="Variant">The `Variant` parameter.</param>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.twocolorgradient?view=office-pia"/>
         </member>
@@ -24802,7 +24802,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.lineformat.pattern?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Drawings.ILineFormat.Style">
+        <member name="P:DocumentModel.Drawings.ILineFormat.GroupStyle">
             <summary>
             Returns or sets the style of the line.
             </summary>
@@ -25187,7 +25187,7 @@
             </summary>
             <seealso cref="!:http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.shadowformat.visible?view=word-pia"/>
         </member>
-        <member name="P:DocumentModel.Drawings.IShadowFormat.Style">
+        <member name="P:DocumentModel.Drawings.IShadowFormat.GroupStyle">
             <summary>
             Returns or sets a ShadowType that represents the type of shadow formatting to apply to a shape. Read/write.
             </summary>
@@ -26784,7 +26784,7 @@
             <summary>
             Adds a chart to the collection as a shape using the specified style and layout.
             </summary>
-            <param name="Style">The chart style.</param>
+            <param name="GroupStyle">The chart style.</param>
             <param name="Type">The chart type.</param>
             <param name="Left">The left position of the chart.</param>
             <param name="Top">The top position of the chart.</param>
@@ -27705,7 +27705,7 @@
             <summary>
             Adds a chart to the document as an inline shape using the specified style and layout.
             </summary>
-            <param name="Style">The chart style.</param>
+            <param name="GroupStyle">The chart style.</param>
             <param name="Type">The chart type.</param>
             <param name="Range">The range where the chart is inserted.</param>
             <param name="NewLayout">The new layout for the chart.</param>

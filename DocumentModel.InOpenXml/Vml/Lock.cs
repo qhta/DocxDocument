@@ -28,7 +28,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Position))]
   public bool? Position
   {
-    get => _Position ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Position);
+    get => _Position ??= GetValueProperty<bool>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 
@@ -41,7 +41,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Selection))]
   public bool? Selection
   {
-    get => _Selection ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Selection);
+    get => _Selection ??= GetValueProperty<bool>(GetBackstageElement()?.Selection);
     set => UpdateField(ref _Selection, value, nameof(Selection));
   }
 
@@ -54,7 +54,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Grouping))]
   public bool? Grouping
   {
-    get => _Grouping ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Grouping);
+    get => _Grouping ??= GetValueProperty<bool>(GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value, nameof(Grouping));
   }
 
@@ -67,7 +67,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Ungrouping))]
   public bool? Ungrouping
   {
-    get => _Ungrouping ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Ungrouping);
+    get => _Ungrouping ??= GetValueProperty<bool>(GetBackstageElement()?.Ungrouping);
     set => UpdateField(ref _Ungrouping, value, nameof(Ungrouping));
   }
 
@@ -80,7 +80,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Rotation))]
   public bool? Rotation
   {
-    get => _Rotation ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Rotation);
+    get => _Rotation ??= GetValueProperty<bool>(GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
 
@@ -93,7 +93,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Cropping))]
   public bool? Cropping
   {
-    get => _Cropping ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Cropping);
+    get => _Cropping ??= GetValueProperty<bool>(GetBackstageElement()?.Cropping);
     set => UpdateField(ref _Cropping, value, nameof(Cropping));
   }
 
@@ -106,7 +106,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.Verticies))]
   public bool? Verticies
   {
-    get => _Verticies ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Verticies);
+    get => _Verticies ??= GetValueProperty<bool>(GetBackstageElement()?.Verticies);
     set => UpdateField(ref _Verticies, value, nameof(Verticies));
   }
 
@@ -119,7 +119,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.AdjustHandles))]
   public bool? AdjustHandles
   {
-    get => _AdjustHandles ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AdjustHandles);
+    get => _AdjustHandles ??= GetValueProperty<bool>(GetBackstageElement()?.AdjustHandles);
     set => UpdateField(ref _AdjustHandles, value, nameof(AdjustHandles));
   }
 
@@ -132,7 +132,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.TextLock))]
   public bool? TextLock
   {
-    get => _TextLock ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.TextLock);
+    get => _TextLock ??= GetValueProperty<bool>(GetBackstageElement()?.TextLock);
     set => UpdateField(ref _TextLock, value, nameof(TextLock));
   }
 
@@ -145,7 +145,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.AspectRatio))]
   public bool? AspectRatio
   {
-    get => _AspectRatio ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.AspectRatio);
+    get => _AspectRatio ??= GetValueProperty<bool>(GetBackstageElement()?.AspectRatio);
     set => UpdateField(ref _AspectRatio, value, nameof(AspectRatio));
   }
 
@@ -158,7 +158,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   [OpenXmlProperty(nameof(DXVO.Lock.ShapeType))]
   public bool? ShapeType
   {
-    get => _ShapeType ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.ShapeType);
+    get => _ShapeType ??= GetValueProperty<bool>(GetBackstageElement()?.ShapeType);
     set => UpdateField(ref _ShapeType, value, nameof(ShapeType));
   }
 

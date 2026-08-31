@@ -150,7 +150,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.NoSpellError))]
   public bool? NoSpellError
   {
-    get => _NoSpellError ??= (bool?)GetProperty<bool?>(_openXmlParagraph!.NoSpellError);
+    get => _NoSpellError ??= GetValueProperty<bool>(_openXmlParagraph!.NoSpellError);
     set => UpdateField(ref _NoSpellError, value, nameof(NoSpellError));
   }
 

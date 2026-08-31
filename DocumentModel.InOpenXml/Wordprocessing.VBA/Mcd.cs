@@ -16,7 +16,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.MacroName))]
   public string? MacroName
   {
-    get => _MacroName ??= (string?)GetProperty<string?>(GetBackstageElement()?.MacroName);
+    get => _MacroName ??= GetObjectProperty<string>(GetBackstageElement()?.MacroName);
     set => UpdateField(ref _MacroName, value, nameof(MacroName));
   }
 
@@ -29,7 +29,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.Name))]
   public string? Name
   {
-    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 
@@ -42,7 +42,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.MenuHelp))]
   public string? MenuHelp
   {
-    get => _MenuHelp ??= (string?)GetProperty<string?>(GetBackstageElement()?.MenuHelp);
+    get => _MenuHelp ??= GetObjectProperty<string>(GetBackstageElement()?.MenuHelp);
     set => UpdateField(ref _MenuHelp, value, nameof(MenuHelp));
   }
 

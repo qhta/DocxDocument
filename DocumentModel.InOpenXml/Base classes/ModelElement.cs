@@ -272,7 +272,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected object? GetProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName)
+  protected ModelType? GetValueProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
   {
     if (openXmlElement == null)
       return null;
@@ -282,11 +282,32 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetProperty<ModelType>(valValue);
+        return GetValueProperty<ModelType>(valValue);
     }
     return null;
   }
 
+  /// <summary>
+  /// Convert an object of the OpenXmlElement property to ModelType.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetObjectProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+    if (valProperty != null)
+    {
+      var valValue = valProperty.GetValue(openXmlElement);
+      if (valValue != null)
+        return GetObjectProperty<ModelType>(valValue);
+    }
+    return null;
+  }
 
   /// <summary>
   /// Convert a value of the OpenXml value to ModelType.
@@ -294,7 +315,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected object? GetProperty<ModelType>(object? openXmlValue)
+  protected ModelType? GetObjectProperty<ModelType>(object? openXmlValue) where ModelType: class
   {
     if (openXmlValue == null)
       return null;
@@ -304,9 +325,27 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       modelElement.Parent = this;
     if (modelValue is IUpdatableElement updatable)
       updatable.SetBackstageObject(openXmlValue, null);
-    return modelValue;
+    return (ModelType?)modelValue;
   }
 
+  /// <summary>
+  /// Convert a value of the OpenXml value to ModelType.
+  /// </summary>
+  /// <param name="openXmlValue">The OpenXml value to convert.</param>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetValueProperty<ModelType>(object? openXmlValue) where ModelType: struct
+  {
+    if (openXmlValue == null)
+      return null;
+
+    var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
+    if (modelValue is ModelElement modelElement)
+      modelElement.Parent = this;
+    if (modelValue is IUpdatableElement updatable)
+      updatable.SetBackstageObject(openXmlValue, null);
+    return (ModelType?)modelValue;
+  }
 
   /// <summary>
   /// Updates the specified field with a new value and raises a property change notification if the value has changed.

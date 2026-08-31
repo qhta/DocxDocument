@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.Charts;
 public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
 {
   /// <summary>
-  ///   Style of the radar chart.
+  ///   GroupStyle of the radar chart.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.RadarChart.RadarStyle))]
@@ -28,7 +28,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.RadarChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.VaryColors);
+    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
   }
 

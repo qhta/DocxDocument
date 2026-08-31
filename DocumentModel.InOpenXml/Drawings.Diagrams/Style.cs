@@ -1,11 +1,11 @@
 namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
-///   Shape Style.
+///   Shape GroupStyle.
 /// </summary>
 [OpenXmlType(typeof(DXDD.Style))]
 [DataContract]
-[XmlRoot("Style", Namespace = "DocumentModel.Drawings.Diagrams")]
+[XmlRoot("GroupStyle", Namespace = "DocumentModel.Drawings.Diagrams")]
 public partial class Style: ModelElement<DXDD.Style>
 {
   /// <summary>

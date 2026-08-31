@@ -106,7 +106,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Bubble3D))]
   public bool? Bubble3D
   {
-    get => _Bubble3D ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Bubble3D);
+    get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value, nameof(Bubble3D));
   }
 

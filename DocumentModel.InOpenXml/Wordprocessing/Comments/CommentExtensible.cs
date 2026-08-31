@@ -29,7 +29,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DateUtc))]
   public DateTime? DateUtc
   {
-    get => _DateUtc ??= (DateTime?)GetProperty<DateTime?>(GetBackstageElement()?.DateUtc);
+    get => _DateUtc ??= GetValueProperty<DateTime>(GetBackstageElement()?.DateUtc);
     set => UpdateField(ref _DateUtc, value, nameof(DateUtc));
   }
 
@@ -42,7 +42,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.IntelligentPlaceholder))]
   public bool? IntelligentPlaceholder
   {
-    get => _IntelligentPlaceholder ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.IntelligentPlaceholder);
+    get => _IntelligentPlaceholder ??= GetValueProperty<bool>(GetBackstageElement()?.IntelligentPlaceholder);
     set => UpdateField(ref _IntelligentPlaceholder, value, nameof(IntelligentPlaceholder));
   }
 

@@ -37,7 +37,7 @@ public partial interface IRevision : IModelObject
   public int Index { get; }
 
   /// <summary>
-  /// Returns a Style object that represents the style associated with the current author for revisions.
+  /// Returns a GroupStyle object that represents the style associated with the current author for revisions.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.revision.style?view=word-pia"/>
   public IStyle Style { get; }

@@ -1,12 +1,12 @@
 ﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
-/// Defines the Style2 enumeration.
+/// Defines the ButtonStyle enumeration.
 /// Used in types such as BackstageGroupButton, ChartSpaceConverter.
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
 [OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Office2010.CustomUI.Style2Values))]
-public enum Style2
+public enum ButtonStyle
 {
   /// <summary>
   /// Specifies the normal Ioption.

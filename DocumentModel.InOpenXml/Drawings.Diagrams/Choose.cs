@@ -15,7 +15,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlProperty(nameof(DXDD.Choose.Name))]
   public string? Name
   {
-    get => _Name ??= (string?)GetProperty<string?>(GetBackstageElement()?.Name);
+    get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 

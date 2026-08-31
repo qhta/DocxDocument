@@ -15,7 +15,7 @@ public partial interface IFillFormat : IModelObject
   /// <summary>
   /// Applies a one-color gradient fill.
   /// </summary>
-  /// <param name="Style">The `Style` parameter.</param>
+  /// <param name="Style">The `GroupStyle` parameter.</param>
   /// <param name="Variant">The `Variant` parameter.</param>
   /// <param name="Degree">The `Degree` parameter.</param>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.onecolorgradient?view=office-pia"/>
@@ -29,7 +29,7 @@ public partial interface IFillFormat : IModelObject
   /// <summary>
   /// Applies a preset gradient fill.
   /// </summary>
-  /// <param name="Style">The `Style` parameter.</param>
+  /// <param name="Style">The `GroupStyle` parameter.</param>
   /// <param name="Variant">The `Variant` parameter.</param>
   /// <param name="PresetGradientType">The `PresetGradientType` parameter.</param>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.presetgradient?view=office-pia"/>
@@ -48,7 +48,7 @@ public partial interface IFillFormat : IModelObject
   /// <summary>
   /// Applies a two-color gradient fill.
   /// </summary>
-  /// <param name="Style">The `Style` parameter.</param>
+  /// <param name="Style">The `GroupStyle` parameter.</param>
   /// <param name="Variant">The `Variant` parameter.</param>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.fillformat.twocolorgradient?view=office-pia"/>
   public void TwoColorGradient(GradientStyle Style, int Variant);

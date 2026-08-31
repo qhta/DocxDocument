@@ -25,7 +25,7 @@ public partial interface IStyle : IModelObject
   public string Description { get; }
 
   /// <summary>
-  /// Returns the style type. Read-only Style.
+  /// Returns the style type. Read-only GroupStyle.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.style.type?view=word-pia"/>
   public StyleType Type { get; }
@@ -97,7 +97,7 @@ public partial interface IStyle : IModelObject
   public bool AutomaticallyUpdate { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
   /// <summary>
-  /// Returns a ListTemplate object that represents the list formatting for the specified Style object.
+  /// Returns a ListTemplate object that represents the list formatting for the specified GroupStyle object.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.style.listtemplate?view=word-pia"/>
   public IListTemplate ListTemplate { get; }

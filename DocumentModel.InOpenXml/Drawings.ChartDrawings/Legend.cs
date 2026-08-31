@@ -43,7 +43,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.Overlay);
+    get => _Overlay ??= GetValueProperty<bool>(GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value, nameof(Overlay));
   }
 

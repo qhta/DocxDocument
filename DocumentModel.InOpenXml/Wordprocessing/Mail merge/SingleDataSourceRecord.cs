@@ -16,7 +16,7 @@ public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceR
   [OpenXmlProperty(nameof(DXOW.SingleDataSourceRecord.RecordIncluded))]
   public bool? RecordIncluded
   {
-    get => _RecordIncluded ??= (bool?)GetProperty<bool?>(GetBackstageElement()?.RecordIncluded);
+    get => _RecordIncluded ??= GetValueProperty<bool>(GetBackstageElement()?.RecordIncluded);
     set => UpdateField(ref _RecordIncluded, value, nameof(RecordIncluded));
   }
 
