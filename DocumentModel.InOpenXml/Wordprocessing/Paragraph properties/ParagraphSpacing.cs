@@ -5,23 +5,36 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("ParagraphSpacing", Namespace = "DocumentModel.Wordprocessing")]
+[SimpleType]
 public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter>
 {
   /// <summary>
+  /// Prevents serialization of the ParagraphSpacing element if all properties are null, indicating that no spacing settings are defined.
+  /// </summary>
+  /// <returns>True if all properties are null; otherwise, false.</returns>
+  public override bool IsEmpty()
+  {
+    return Distance == null && Lines == null && AutoSpacing == null;
+  }
+
+  /// <summary>
   /// Spacing specified in twentieths of a point.
   /// </summary>
-  public Twips? Val { get => _Val; set => UpdateField(ref _Val, value, nameof(Val)); }
-  private Twips? _Val;
+  [DataMember]
+  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value, nameof(Distance)); }
+  private Twips? _distance;
 
   /// <summary>
   /// Spacing between lines, specified in line units.
   /// </summary>
+  [DataMember]
   public Int32? Lines { get => _Lines; set => UpdateField(ref _Lines, value, nameof(Lines)); }
   private Int32? _Lines;
 
   /// <summary>
   /// Indicates whether spacing is determined automatically.
   /// </summary>
+  [DataMember]
   public bool? AutoSpacing { get => _AutoSpacing; set => UpdateField(ref _AutoSpacing, value, nameof(AutoSpacing)); }
   private bool? _AutoSpacing;
 
@@ -35,7 +48,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// <returns>A new instance of SpacingBeforeOrAfter with the specified settings.</returns>
   public void FromOpenXml(DX.StringValue? sourceVal, DX.Int32Value? sourceLines, DX.OnOffValue? sourceAutoSpacing)
   {
-    Val = (sourceVal?.Value) != null ? new Twips(sourceVal.Value) : null;
+    Distance = (sourceVal?.Value) != null ? new Twips(sourceVal.Value) : null;
     Lines = sourceLines?.Value;
     AutoSpacing = sourceAutoSpacing?.Value;
   }
@@ -50,6 +63,72 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// OnOffValue. Each element is null if the corresponding property is not set.</returns>
   public (DX.StringValue? sourceVal, DX.Int32Value? sourceLines, DX.OnOffValue? sourceAutoSpacing) ToOpenXml()
   {
-    return (Val != null ? new DX.StringValue(Val.ToString()) : null, Lines != null ? new DX.Int32Value(Lines.Value) : null, AutoSpacing != null ? new DX.OnOffValue(AutoSpacing.Value) : null);
+    return (Distance != null ? new DX.StringValue(Distance.ToString()) : null, Lines != null ? new DX.Int32Value(Lines.Value) : null, AutoSpacing != null ? new DX.OnOffValue(AutoSpacing.Value) : null);
+  }
+
+  /// <summary>
+  /// Converts the current spacing settings to a human-readable string representation, indicating whether spacing is automatic, specified in lines, or specified in twentieths of a point.
+  /// </summary>
+  /// <returns>"auto", "{Lines} lines", "{Distance}", or null if no settings are defined.</returns>
+  public override string? ToString()
+  {
+    if (AutoSpacing == true)
+      return "auto";
+    if (Lines != null)
+      return $"{Lines} lines";
+    if (Distance != null)
+      return $"{Distance.ToString(MeasureUnit.Points)}";
+
+    return null;
+  }
+
+  /// <summary>
+  /// Parses a string representation of paragraph spacing settings and returns a corresponding ParagraphSpacing instance.
+  /// </summary>
+  /// <param name="value">The string representation of the paragraph spacing settings.</param>
+  /// <returns>A ParagraphSpacing instance corresponding to the provided string.</returns>
+  /// <exception cref="FormatException">Thrown if the string cannot be parsed into a valid ParagraphSpacing instance.</exception>
+  public static ParagraphSpacing Parse(string value)
+  {
+    if (TryParse(value, out ParagraphSpacing? result))
+      return result!;
+    throw new FormatException($"Invalid ParagraphSpacing value: '{value}'");
+  }
+
+  /// <summary>
+  /// Attempts to parse a string representation of paragraph spacing settings and returns a corresponding ParagraphSpacing instance if successful.
+  /// </summary>
+  /// <param name="value">The string representation of the paragraph spacing settings.</param>
+  /// <param name="result">When this method returns, contains the ParagraphSpacing instance equivalent to the value, if the conversion succeeded, or null if the conversion failed.</param>
+  /// <returns>true if the value was converted successfully; otherwise, false.</returns>
+  public static bool TryParse(string value, out ParagraphSpacing? result)
+  {
+    result = null;
+    if (string.IsNullOrWhiteSpace(value))
+      return false;
+    var spacing = new ParagraphSpacing();
+    if (value.Equals("auto", StringComparison.OrdinalIgnoreCase))
+    {
+      spacing.AutoSpacing = true;
+      result = spacing;
+      return true;
+    }
+    if (value.EndsWith("lines", StringComparison.OrdinalIgnoreCase))
+    {
+      var linesPart = value.Substring(0, value.Length - 5).Trim();
+      if (int.TryParse(linesPart, out int lines))
+      {
+        spacing.Lines = lines;
+        result = spacing;
+        return true;
+      }
+    }
+    if (Twips.TryParse(value, out Twips? twips))
+    {
+      spacing.Distance = twips;
+      result = spacing;
+      return true;
+    }
+    return false;
   }
 }

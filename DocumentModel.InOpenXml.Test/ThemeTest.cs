@@ -231,17 +231,17 @@ public class ThemeTest : _AbstractTestClass
         //  Typeface = "Office",
         //  FillStyleList =
         //  [
-        //    new SolidFill { Color = new RgbColorModelHex { Val = (HexColor)0xFFFFFF } },
+        //    new SolidFill { Color = new RgbColorModelHex { Distance = (HexColor)0xFFFFFF } },
         //    new GradientFill
         //      { RotateWithShape = true,
         //        GradientStopList =
         //        [
-        //          new GradientStop { Position = 0, Color = new DMD.SchemeColor() { Val = SchemeColors.PhColor } },
-        //          new GradientStop { Position = 0.5, Color = new DMD.SchemeColor() { Val = SchemeColors.PhColor } },
-        //          new GradientStop { Position = 1, Color = new DMD.SchemeColor() { Val = SchemeColors.PhColor } },
+        //          new GradientStop { Position = 0, Color = new DMD.SchemeColor() { Distance = SchemeColors.PhColor } },
+        //          new GradientStop { Position = 0.5, Color = new DMD.SchemeColor() { Distance = SchemeColors.PhColor } },
+        //          new GradientStop { Position = 1, Color = new DMD.SchemeColor() { Distance = SchemeColors.PhColor } },
         //        ],
         //      },
-        //    new PatternFill { Type = FillStyleTypeValues.Pattern, Color = new RgbColorModelHex { Val = (HexColor)0x156082 } },
+        //    new PatternFill { Type = FillStyleTypeValues.Pattern, Color = new RgbColorModelHex { Distance = (HexColor)0x156082 } },
         //  ],
         //},
       },

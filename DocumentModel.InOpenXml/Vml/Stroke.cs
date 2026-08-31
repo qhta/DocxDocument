@@ -74,7 +74,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private string? _Opacity;
 
   /// <summary>
-  ///   Stroke Line Style
+  ///   Stroke Distance Style
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.LineStyle))]
@@ -100,7 +100,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private string? _MiterLimit;
 
   /// <summary>
-  ///   Line End Join Style
+  ///   Distance End Join Style
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.JoinStyle))]
@@ -113,7 +113,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeJoinStyle? _JoinStyle;
 
   /// <summary>
-  ///   Line End Cap
+  ///   Distance End Cap
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.EndCap))]
@@ -217,7 +217,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private VmlColor? _Color2;
 
   /// <summary>
-  ///   Line Start Arrowhead
+  ///   Distance Start Arrowhead
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.StartArrow))]
@@ -230,7 +230,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeArrowStyle? _StartArrow;
 
   /// <summary>
-  ///   Line Start Arrowhead Width
+  ///   Distance Start Arrowhead Width
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.StartArrowWidth))]
@@ -243,7 +243,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeArrowWidth? _StartArrowWidth;
 
   /// <summary>
-  ///   Line Start Arrowhead Length
+  ///   Distance Start Arrowhead Length
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.StartArrowLength))]
@@ -256,7 +256,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeArrowLength? _StartArrowLength;
 
   /// <summary>
-  ///   Line End Arrowhead
+  ///   Distance End Arrowhead
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.EndArrow))]
@@ -269,7 +269,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeArrowStyle? _EndArrow;
 
   /// <summary>
-  ///   Line End Arrowhead Width
+  ///   Distance End Arrowhead Width
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.EndArrowWidth))]
@@ -282,7 +282,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   private StrokeArrowWidth? _EndArrowWidth;
 
   /// <summary>
-  ///   Line End Arrowhead Length
+  ///   Distance End Arrowhead Length
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Stroke.EndArrowLength))]

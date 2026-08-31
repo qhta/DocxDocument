@@ -11,6 +11,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   ///   Indicates that the parent annotation's placement is directly linked with the location of the physical presentation of a custom XML element in the document.
   ///   This property only has an effect when the custom XML element is block-level (i.e., surrounds an entire paragraph), as the logical and physical placement of the annotation and custom XML element can differ in this scenario.
   /// </summary>
+  [DataMember]
   public DisplacedByCustomXml? DisplacedByCustomXml 
   { 
     get => _DisplacedByCustomXml 
@@ -28,6 +29,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// <summary>
   ///   Unique identifier for the markup range, used to associate start and end elements and track changes.
   /// </summary>
+  [DataMember]
   public int? Id
   {
     get => _Id ??= (int?)GetProperty<int?>(GetBackstageElement(),"Id"); 
@@ -38,6 +40,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// <summary>
   ///   Name of the author or user who created or modified the markup range annotation.
   /// </summary>
+  [DataMember]
   public string? Author
   {
     get => _Author ??= (string?)GetProperty<string?>(GetBackstageElement(),"Author"); 
@@ -48,6 +51,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// <summary>
   ///   Date and time when the markup range annotation was created or last modified.
   /// </summary>
+  [DataMember]
   public DateTime? Date
   {
     get => _Date ??= (DateTime?)GetProperty<DateTime?>(GetBackstageElement(),"Date"); 

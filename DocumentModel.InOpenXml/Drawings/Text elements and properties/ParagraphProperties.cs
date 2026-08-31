@@ -152,7 +152,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   private bool? _Height;
 
   /// <summary>
-  ///   Line spacing for the paragraph.
+  ///   Distance spacing for the paragraph.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LineSpacing))]

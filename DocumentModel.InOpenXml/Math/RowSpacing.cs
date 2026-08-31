@@ -5,7 +5,7 @@
 public struct RowSpacing
 {
   /// <summary>
-  /// Specifies the interpretation of Val property.
+  /// Specifies the interpretation of Distance property.
   /// </summary>
   public RowSpacingRule Rule { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>

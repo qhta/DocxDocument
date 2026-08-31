@@ -12,6 +12,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Border style, specifying the type of border (e.g., single, double, dashed).
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadBorderType))]
   [OpenXmlUpdateData(nameof(UpdateBorderType))]
   [Required]
@@ -22,6 +23,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Border art style, specifying the type of decorative border (e.g., Apples, Clocks, ZigZag).
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadBorderType))]
   [OpenXmlUpdateData(nameof(UpdateBorderType))]
   public string? ArtStyle { get => _ArtStyle; set => UpdateField(ref _ArtStyle, value, nameof(ArtStyle)); }
@@ -31,6 +33,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   /// <summary>
   /// Border color, specified as an abstract color value.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadColor))]
   [OpenXmlUpdateData(nameof(UpdateColor))]
   public DMW.WordColor? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }

@@ -14,7 +14,7 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  private int _StyleMatrixIndex;
 
  /// <summary>
- ///   Line color specified using the RGB color model with percentage values.
+ ///   Distance color specified using the RGB color model with percentage values.
  /// </summary>
  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }
  private ColorType? _Color;

@@ -12,7 +12,7 @@ public enum HeightMeasureType
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.HeightRuleValues.Auto))]
   Auto,
   /// <summary>
-  ///   Exact Height.
+  ///   Exactly Height.
   /// </summary>
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.HeightRuleValues.Exact))]
   Exact,

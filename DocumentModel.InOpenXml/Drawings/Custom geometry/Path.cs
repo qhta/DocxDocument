@@ -92,7 +92,7 @@ public partial class Path: ModelElement<DXD.Path>
   private MoveTo? _MoveTo;
 
   /// <summary>
-  ///   Line-to command for the path.
+  ///   Distance-to command for the path.
   /// </summary>
   public LineTo? LineTo { get => _LineTo; set => UpdateField(ref _LineTo, value, nameof(LineTo)); }
 

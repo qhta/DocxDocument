@@ -4,7 +4,7 @@ using DocumentModel.Wordprocessing.Vml;
 namespace DocumentModel.Vml;
 
 /// <summary>
-///   Multiple Path Line.
+///   Multiple Path Distance.
 /// </summary>
 [OpenXmlType(typeof(DXV.PolyLine))]
 [DataContract]

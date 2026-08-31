@@ -37,6 +37,7 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// The name of the font for used for Latin text (characters with character codes from 0 (zero) through 127).
   /// It uses the AsciiTheme property of the RunFonts class to determine the font name based on the theme, or it uses the Ascii property for a specific font name.
   /// </summary>
+  [DataMember]
   public string? FontNameAscii
   {
     get => this.RunFonts?.AsciiTheme?.ToString() ?? this.RunFonts?.Ascii;
@@ -61,6 +62,7 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// The name of the font in High ANSI (Latin) text.
   /// It uses the HighAnsiTheme property of the RunFonts class to determine the font name based on the theme, or it uses the HighAnsi property for a specific font name.
   /// </summary>
+  [DataMember]
   public string? FontNameHighAnsi
   {
     get => this.RunFonts?.HighAnsiTheme?.ToString() ?? this.RunFonts?.HighAnsi;
@@ -83,6 +85,7 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// The name of the font for East Asian scripts.
   /// It uses the EastAsiaTheme property of the RunFonts class to determine the font name based on the theme, or it uses the EastAsia property for a specific font name.
   /// </summary>
+  [DataMember]
   public string? FontNameEA
   {
     get => this.RunFonts?.EastAsiaTheme?.ToString() ?? this.RunFonts?.EastAsia;
@@ -106,6 +109,7 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// The name of the font for Complex scripts.
   /// It uses the ComplexScriptTheme property of the RunFonts class to determine the font name based on the theme, or it uses the ComplexScript property for a specific font name.
   /// </summary>
+  [DataMember]
   public string? FontNameCS
   {
     get => this.RunFonts?.ComplexScriptTheme?.ToString() ?? this.RunFonts?.ComplexScript;
@@ -128,6 +132,7 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// <summary>
   /// Gets or sets the font type hint for the text.
   /// </summary>
+  [DataMember]
   public FontTypeHint? FontTypeHint
   {
     get => this.RunFonts?.Hint;
@@ -136,7 +141,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
       var runFonts = this.RunFonts ??= new RunFonts();
       runFonts.Hint = value;
     }
-
   }
 
   /// <summary>

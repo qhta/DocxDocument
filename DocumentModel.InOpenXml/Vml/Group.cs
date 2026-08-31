@@ -319,7 +319,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   private ImageFile? _ImageFile;
 
   /// <summary>
-  ///   Line element contained in the group.
+  ///   Distance element contained in the group.
   /// </summary>
   public Line? Line { get => _Line; set => UpdateField(ref _Line, value, nameof(Line)); }
   private Line? _Line;

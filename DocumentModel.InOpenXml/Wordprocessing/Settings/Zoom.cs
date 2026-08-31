@@ -15,7 +15,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   /// Zoom type, specifying the preset magnification mode.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty("Val")]
+  [OpenXmlProperty("Distance")]
   public PresetZoom? Preset
   {
     get => InternalValue as PresetZoom?;

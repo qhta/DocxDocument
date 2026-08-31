@@ -571,7 +571,12 @@ public abstract class UniversalMeasure : IComparable<UniversalMeasure>, IEquatab
   /// <param name="units">The unit to use for the string representation.</param>
   /// <returns>A string representation of the current length measure, formatted according to the specified unit.</returns>
   public string ToString(MeasureUnit units)
-    => $"{ConvertTo(units).ToString(CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+  {
+    var val = ConvertTo(units);
+      if (val== 0)
+        return $"0";
+      return $"{val.ToString(CultureInfo.InvariantCulture)} {UnitSuffixed[(int)units]}";
+  }
 
   /// <summary>
   /// Converts the current length measure to its string representation using the specified unit and format provider.

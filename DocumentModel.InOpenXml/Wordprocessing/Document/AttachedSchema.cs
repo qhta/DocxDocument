@@ -43,7 +43,7 @@ public partial class AttachedSchema : ModelElement<DXW.AttachedSchema>
  ///   Updates the URI value of the specified Open XML element if it is an attached schema element.
  ///   If the URI is null or the provided element is not a <c>DXW.AttachedSchema</c>, this method performs no action.
  /// </summary>
- /// <param name = "openXmlElement">The Open XML element to update. If the element is of type <c>DXW.AttachedSchema</c>, its <c>Val</c> property is set to the current URI value.</param>
+ /// <param name = "openXmlElement">The Open XML element to update. If the element is of type <c>DXW.AttachedSchema</c>, its <c>Distance</c> property is set to the current URI value.</param>
  public void UpdateUriInOpenXml(object openXmlElement)
  {
   if (Uri == null)

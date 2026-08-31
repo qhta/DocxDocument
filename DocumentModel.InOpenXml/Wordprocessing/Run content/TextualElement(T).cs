@@ -17,6 +17,7 @@ public abstract partial class TextualElement<T> : ModelElement<T>, ITextualEleme
   /// The text value represented by this element.
   /// </summary>
   [XmlText]
+  [DataMember]
   public string? Text { get => GetText(); set => SetText(value); }
 
   /// <summary>

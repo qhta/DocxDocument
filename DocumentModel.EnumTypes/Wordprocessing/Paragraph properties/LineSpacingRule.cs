@@ -12,7 +12,7 @@ public enum LineSpacingRule
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.LineSpacingRuleValues.Auto))]
   Auto,
   /// <summary>
-  ///   Exact Line Height.
+  ///   Exactly Line Height.
   /// </summary>
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Wordprocessing.LineSpacingRuleValues.Exact))]
   Exact,

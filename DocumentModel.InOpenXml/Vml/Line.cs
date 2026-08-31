@@ -4,11 +4,11 @@ using DocumentModel.Wordprocessing.Vml;
 namespace DocumentModel.Vml;
 
 /// <summary>
-///   Line.
+///   Distance.
 /// </summary>
 [OpenXmlType(typeof(DXV.Line))]
 [DataContract]
-[XmlRoot("Line", Namespace = "DocumentModel.Vml")]
+[XmlRoot("Distance", Namespace = "DocumentModel.Vml")]
 public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
 {
   /// <summary>

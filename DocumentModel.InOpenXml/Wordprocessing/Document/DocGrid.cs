@@ -23,7 +23,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   private DocGridType? _Type;
 
   /// <summary>
-  /// Line pitch for the document grid, specifying the vertical spacing between grid lines in twips.
+  /// Distance pitch for the document grid, specifying the vertical spacing between grid lines in twips.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocGrid.LinePitch))]

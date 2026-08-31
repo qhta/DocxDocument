@@ -35,7 +35,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   private FillColor? _FillColorList;
 
   /// <summary>
-  ///   Line Color List.
+  ///   Distance Color List.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
@@ -61,7 +61,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   private EffectColorList? _EffectColorList;
 
   /// <summary>
-  ///   Text Line Color List.
+  ///   Text Distance Color List.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]

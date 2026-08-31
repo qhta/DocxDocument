@@ -10,7 +10,7 @@ namespace DocumentModel.Wordprocessing;
 public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionPropertiesContent
 {
   /// <summary>
-  /// Line number increments to display, specifying the interval between displayed line numbers.
+  /// Distance number increments to display, specifying the interval between displayed line numbers.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.CountBy))]
@@ -23,7 +23,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   private Int16? _CountBy;
 
   /// <summary>
-  /// Line numbering starting value, specifying the initial line number for the section.
+  /// Distance numbering starting value, specifying the initial line number for the section.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.Start))]
@@ -49,7 +49,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   private string? _Distance;
 
   /// <summary>
-  /// Line numbering restart setting, specifying when line numbering should restart (e.g., each page or section).
+  /// Distance numbering restart setting, specifying when line numbering should restart (e.g., each page or section).
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.LineNumberType.Restart))]

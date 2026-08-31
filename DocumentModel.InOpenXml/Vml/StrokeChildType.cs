@@ -87,7 +87,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private string? _Opacity;
 
   /// <summary>
-  ///   Stroke Line Style
+  ///   Stroke Distance Style
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.LineStyle))]
@@ -113,7 +113,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private Decimal? _MiterLimit;
 
   /// <summary>
-  ///   Line End Join Style)
+  ///   Distance End Join Style)
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.JoinStyle))]
@@ -126,7 +126,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeJoinStyle? _JoinStyle;
 
   /// <summary>
-  ///   Line End Cap
+  ///   Distance End Cap
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndCap))]
@@ -230,7 +230,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private bool? _ImageAlignShape;
 
   /// <summary>
-  ///   Line Start Arrowhead
+  ///   Distance Start Arrowhead
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrow))]
@@ -243,7 +243,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeArrowStyle? _StartArrow;
 
   /// <summary>
-  ///   Line Start Arrowhead Width
+  ///   Distance Start Arrowhead Width
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowWidth))]
@@ -256,7 +256,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeArrowWidth? _StartArrowWidth;
 
   /// <summary>
-  ///   Line Start Arrowhead Length
+  ///   Distance Start Arrowhead Length
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowLength))]
@@ -269,7 +269,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeArrowLength? _StartArrowLength;
 
   /// <summary>
-  ///   Line End Arrowhead
+  ///   Distance End Arrowhead
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrow))]
@@ -282,7 +282,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeArrowStyle? _EndArrow;
 
   /// <summary>
-  ///   Line End Arrowhead Width
+  ///   Distance End Arrowhead Width
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowWidth))]
@@ -295,7 +295,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   private StrokeArrowWidth? _EndArrowWidth;
 
   /// <summary>
-  ///   Line End Arrowhead Length
+  ///   Distance End Arrowhead Length
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowLength))]

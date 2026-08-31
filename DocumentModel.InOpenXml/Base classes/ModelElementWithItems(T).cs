@@ -13,8 +13,10 @@ public abstract class ModelElementWithItems<OpenXmlType> : ModelElement<OpenXmlT
   ///  Collection of Content items, which can include various mathematical elements.
   /// </summary>
   public ContentItemsCollection Items => _Items ??= new ContentItemsCollection(this, GetBackstageElement());
-
-  private ContentItemsCollection? _Items;
+  /// <summary>
+  /// Backing field for the Items property, representing the collection of content items within the model element.
+  /// </summary>
+  protected ContentItemsCollection? _Items;
 
 
   /// <summary>

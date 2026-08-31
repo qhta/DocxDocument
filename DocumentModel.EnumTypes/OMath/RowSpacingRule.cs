@@ -25,7 +25,7 @@ public enum RowSpacingRule
   [InteropEnumValue("WdOMathSpacingDouble")]
   Double = 2,
   /// <summary>
-  /// Exact value of point set by RowSpacing
+  /// Exactly value of point set by RowSpacing
   /// </summary>
   [OpenXmlEnumValue(3)]
   [InteropEnumValue("WdOMathSpacingExactly")]

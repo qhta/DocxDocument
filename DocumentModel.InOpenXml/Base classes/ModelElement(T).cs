@@ -81,6 +81,11 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   }
 
   /// <summary>
+  /// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
+  /// </summary>
+  public OpenXmlType? BackstageElement { get => BackstageObject as OpenXmlType; set => BackstageObject = value; }
+
+  /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.

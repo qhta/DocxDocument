@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.Wordprocessing;
+﻿using System.Runtime.Serialization.DataContracts;
+
+namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a reference to a footnote within a WordprocessingML document.
@@ -10,14 +12,7 @@
 [DataContract]
 [XmlRoot("FootnoteReference", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.FootnoteReference))]
-public class FootnoteReference: ModelElement<DXW.FootnoteReference>
+public class FootnoteReference: FootnoteEndnoteReference<DXW.FootnoteReference>
 {
-  /// <summary>
-  /// <para>Suppress Footnote Reference Mark</para>
-  /// </summary>
-  public bool? CustomMarkFollows { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-  /// <summary>
-  /// <para>Represents the following attribute in the schema: w:id</para>
-  /// </summary>
-  public int? Id { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+
 }

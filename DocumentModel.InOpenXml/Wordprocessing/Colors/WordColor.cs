@@ -255,7 +255,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// Defines an implicit conversion from a nullable HexColor to a nullable DMW.Color instance.
   /// </summary>
   /// <remarks>This operator enables seamless assignment of a nullable HexColor to a nullable DMW.Color without
-  /// explicit casting. The Val property of the resulting Color is set to the provided HexColor value.</remarks>
+  /// explicit casting. The Distance property of the resulting Color is set to the provided HexColor value.</remarks>
   /// <param name = "value">The HexColor value to convert. If null, the result is null.</param>
   public static implicit operator DMW.WordColor?(HexColor? value)
   {
@@ -285,7 +285,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// Defines an implicit conversion from a nullable UInt32 to a nullable DMW.Color instance.
   /// </summary>
   /// <remarks>This operator enables seamless assignment of a nullable UInt32 to a nullable DMW.Color without
-  /// explicit casting. The Val property of the resulting Color is set to the provided UInt32 value.</remarks>
+  /// explicit casting. The Distance property of the resulting Color is set to the provided UInt32 value.</remarks>
   /// <param name = "value">The UInt32 value to convert. If null, the result is null.</param>
   public static implicit operator DMW.WordColor?(UInt32? value)
   {

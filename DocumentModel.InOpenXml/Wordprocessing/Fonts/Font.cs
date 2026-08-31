@@ -163,7 +163,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// Loads the character set from the specified font source and updates the Charset property accordingly.
   /// </summary>
   /// <remarks>If the source provides a StrictCharacterSet, it is used to update the Charset property.
-  /// Otherwise, the Val property is used. If neither is available, the Charset property remains unchanged.</remarks>
+  /// Otherwise, the Distance property is used. If neither is available, the Charset property remains unchanged.</remarks>
   /// <param name = "fontElement">The font source from which to load the character set. Cannot be null; if the FontCharSet property of the source is
   /// null, no action is taken.</param>
   public void LoadCharset(DXW.Font fontElement)

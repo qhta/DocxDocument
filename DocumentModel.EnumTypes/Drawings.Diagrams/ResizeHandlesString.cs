@@ -9,9 +9,9 @@
 public enum ResizeHandlesString
 {
   /// <summary>
-  ///   Exact.
+  ///   Exactly.
   /// </summary>
-  [OpenXmlEnumValue("Exact")]
+  [OpenXmlEnumValue("Exactly")]
   Exact,
   /// <summary>
   ///   Relative.

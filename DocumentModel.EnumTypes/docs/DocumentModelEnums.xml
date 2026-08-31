@@ -6261,7 +6261,7 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.HeightMeasureType.Exact">
             <summary>
-              Exact Height.
+              Exactly Height.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.HeightMeasureType.AtLeast">
@@ -15783,7 +15783,7 @@
         </member>
         <member name="F:DocumentModel.Wordprocessing.LineSpacingRule.Exact">
             <summary>
-              Exact Line Height.
+              Exactly Line Height.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.LineSpacingRule.AtLeast">
@@ -25988,7 +25988,7 @@
         </member>
         <member name="F:DocumentModel.Drawings.Diagrams.ResizeHandlesString.Exact">
             <summary>
-              Exact.
+              Exactly.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.Diagrams.ResizeHandlesString.Relative">
@@ -39738,7 +39738,7 @@
         </member>
         <member name="F:DocumentModel.Math.RowSpacingRule.Exactly">
             <summary>
-            Exact value of point set by RowSpacing
+            Exactly value of point set by RowSpacing
             </summary>
         </member>
         <member name="F:DocumentModel.Math.RowSpacingRule.Multiple">

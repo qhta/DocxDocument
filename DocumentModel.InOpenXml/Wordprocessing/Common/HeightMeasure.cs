@@ -2,7 +2,7 @@
 
 namespace DocumentModel.Wordprocessing;
 /// <summary>
-/// Defines the HeightMeasureType class. Its Value can be Exact (in HeightMeasure) or relative (in fiftieth of percent), or "auto" or "nil".
+/// Defines the HeightMeasureType class. Its Value can be Exactly (in HeightMeasure) or relative (in fiftieth of percent), or "auto" or "nil".
 /// The type of the Value is determined with the Type property.
 /// This class is used in multiple measures according to table horizontal dimension.
 /// </summary>
@@ -32,7 +32,7 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   public Int64? Value { get => (Int64?)value; set => base.value = value; }
 
   /// <summary>
-  /// Represents the type of the HeightMeasure value, which can be Exact (in HeightMeasure), relative (in fiftieth of percent),
+  /// Represents the type of the HeightMeasure value, which can be Exactly (in HeightMeasure), relative (in fiftieth of percent),
   /// or special values like "auto" or "nil".
   /// </summary>
   [XmlIgnore]
@@ -143,17 +143,17 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
     }
     else if (str.StartsWith("atLeast "))
     {
-      base.Init(str.Substring("atLeast ".Length)); // Parse as Exact value
+      base.Init(str.Substring("atLeast ".Length)); // Parse as Exactly value
       _type = HeightMeasureType.AtLeast;
     }
     else if (str.StartsWith("exact "))
     {
-      base.Init(str.Substring("exact ".Length)); // Parse as Exact value
+      base.Init(str.Substring("exact ".Length)); // Parse as Exactly value
       _type = HeightMeasureType.Exact;
     }
     else
     {
-      base.Init(str); // Parse as Exact value
+      base.Init(str); // Parse as Exactly value
       _type = HeightMeasureType.Exact;
     }
   }

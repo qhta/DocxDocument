@@ -62,9 +62,9 @@ namespace DocumentModel.InOpenXml.Test
           Start = isUpdated ? "720" : "480",
           Hanging = isUpdated ? "360" : "240"
         },
-        SpacingBefore = new ParagraphSpacing { Val = isUpdated ? "200" : "100" },
+        SpacingBefore = new ParagraphSpacing { Distance = isUpdated ? "200" : "100" },
         SpacingAfter = new ParagraphSpacing { Lines = isUpdated ? 150 : 100, AutoSpacing = isUpdated },
-        SpacingInterline = new Interline { Line = isUpdated ? "360" : "240", LineRule = LineSpacingRule.AtLeast },
+        SpacingInterline = new Interline { Distance = isUpdated ? "360" : "240", Rule = LineSpacingRule.AtLeast },
         Borders = new ParagraphBorders
         {
           TopBorder = new Border { Type = BorderType.Single, /* Color = "FF0000", Width = 4, Space = "2mm"*/ },

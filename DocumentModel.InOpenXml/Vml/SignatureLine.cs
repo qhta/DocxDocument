@@ -1,7 +1,7 @@
 namespace DocumentModel.Vml;
 
 /// <summary>
-///   Digital Signature Line.
+///   Digital Signature Distance.
 /// </summary>
 [OpenXmlType(typeof(DXVO.SignatureLine))]
 [DataContract]
@@ -22,7 +22,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   private ExtensionHandlingBehavior? _Extension;
 
   /// <summary>
-  ///   Signature Line Flag
+  ///   Signature Distance Flag
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.IsSignatureLine))]
@@ -100,7 +100,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   private bool? _ShowSignDate;
 
   /// <summary>
-  ///   Suggested Signer Line 1
+  ///   Suggested Signer Distance 1
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner))]
@@ -113,7 +113,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   private string? _SuggestedSigner;
 
   /// <summary>
-  ///   Suggested Signer Line 2
+  ///   Suggested Signer Distance 2
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SuggestedSigner2))]

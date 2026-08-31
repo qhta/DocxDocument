@@ -228,7 +228,7 @@ public partial class ModelElement : IXmlSerializableObject
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the attributes will be written.</param>
   /// <param name="attributeProperties">An array of <see cref="PropertyInfo"/> objects representing the properties to be written as attributes.</param>
-  /// <param name="extraElementProperties">An array of <see cref="PropertyInfo"/> objects representing the properties to be written as child elements.</param>
+  /// <param name="extraElementProperties">An array  of <see cref="PropertyInfo"/> objects representing the properties to be written as child elements.</param>
   protected virtual void WriteAttributes(XmlWriter writer, PropertyInfo[] attributeProperties, out PropertyInfo[] extraElementProperties)
   {
     List<PropertyInfo> extraElements = new List<PropertyInfo>();
@@ -459,7 +459,8 @@ public static class XmlSerializationTool
     foreach (var property in allProperties)
     {
       if ((property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
-          property.GetCustomAttribute<XmlIgnoreAttribute>() == null)
+          property.GetCustomAttribute<XmlIgnoreAttribute>() == null 
+          && (property.GetCustomAttribute<DataMemberAttribute>()!=null || property.Name == contentPropertyName))
       {
         serializablePropertiesList.Add(property);
       }
@@ -484,8 +485,6 @@ public static class XmlSerializationTool
     }
     var serializableProperties = aType.GetSerializableProperties();
     var contentPropertyName = aType.GetCustomAttribute<ContentPropertyAttribute>()?.PropertyName;
-    if (contentPropertyName != null)
-      Debug.Assert(true);
     PropertyInfo? contentProperty = null;
     var attributePropertiesList = new List<PropertyInfo>();
     var elementPropertiesList = new List<PropertyInfo>();

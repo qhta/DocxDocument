@@ -1,6 +1,6 @@
 namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
-///   Text Line Color List.
+///   Text Distance Color List.
 /// </summary>
 [OpenXmlType(typeof(DXDD.TextLineColorList))]
 [DataContract]

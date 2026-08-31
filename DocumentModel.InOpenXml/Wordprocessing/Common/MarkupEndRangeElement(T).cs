@@ -11,6 +11,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   /// <summary>
   ///   Unique identifier for the markup range, used to associate start and end elements and track changes.
   /// </summary>
+  [DataMember]
   public int? Id
   {
     get => _Id ??= (int?)GetProperty<int?>(GetBackstageElement(), "Id");

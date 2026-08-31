@@ -22,7 +22,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  private Run? _Run;
 
  /// <summary>
- ///   Line break within the paragraph.
+ ///   Distance break within the paragraph.
  /// </summary>
  public Break? Break { get => _Break; set => UpdateField(ref _Break, value, nameof(Break)); }
  private Break? _Break;

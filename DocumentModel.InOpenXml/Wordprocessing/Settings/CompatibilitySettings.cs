@@ -390,7 +390,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   private bool? _DoNotSuppressParagraphBorders;
 
   /// <summary>
-  /// Line wrap trailing spaces.
+  /// Distance wrap trailing spaces.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.WrapTrailSpaces))]

@@ -15,28 +15,13 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess(true)]
-[ContentProperty(nameof(Items))]
-public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphContent, ISdtRunContent, IRubyContent,
+public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IParagraphContent, ISdtRunContent, IRubyContent,
   IBidirectionalContent, IMathArgumentContent
 {
   /// <summary>
   /// Initializes a new instance of the Run class.
   /// </summary>
   public Run(): base() { }
-
-  /// <summary>
-  /// Initializes a new instance of the Run class with the specified parent object.
-  /// </summary>
-  /// <param name = "parent">The parent object that will contain this Run instance. This parameter establishes the hierarchical relationship
-  /// within the object model and cannot be null.</param>
-  /// <param name = "openXmlElement">The OpenXmlCompositeElement that provides the XML data for the Run instance. Cannot be null.</param>
-  public Run(ModelElement parent, DX.OpenXmlCompositeElement? openXmlElement): base(parent, openXmlElement) { }
-
-  /// <summary>
-  /// Initializes a new instance of the Run class using the specified OpenXmlCompositeElement.  
-  /// </summary>
-  /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the run.</param>
-  public Run(DX.OpenXmlCompositeElement openXmlElement): base(openXmlElement) { }
 
   /// <summary>
   ///   Revision Identifier for Run Properties
@@ -93,47 +78,6 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   private RunProperties? _RunProperties;
 
   /// <summary>
-  /// Collection of Run items, which can include text, breaks, fields, and other inline elements. 
-  /// </summary>
-  [XmlArray("Items")]
-  [XmlArrayItem("Break", typeof(DMW.Break))]
-  [XmlArrayItem("Drawing", typeof(DMW.Drawing))]
-  [XmlArrayItem("NoBreakHyphen", typeof(DMW.NoBreakHyphen))]
-  [XmlArrayItem("SoftHyphen", typeof(DMW.SoftHyphen))]
-  [XmlArrayItem("DayShort", typeof(DMW.DayShort))]
-  [XmlArrayItem("MonthShort", typeof(DMW.MonthShort))]
-  [XmlArrayItem("YearShort", typeof(DMW.YearShort))]
-  [XmlArrayItem("DayLong", typeof(DMW.DayLong))]
-  [XmlArrayItem("MonthLong", typeof(DMW.MonthLong))]
-  [XmlArrayItem("YearLong", typeof(DMW.YearLong))]
-  [XmlArrayItem("AnnotationReferenceMark", typeof(DMW.AnnotationReferenceMark))]
-  [XmlArrayItem("FootnoteReferenceMark", typeof(DMW.FootnoteReferenceMark))]
-  [XmlArrayItem("EndnoteReferenceMark", typeof(DMW.EndnoteReferenceMark))]
-  [XmlArrayItem("SeparatorMark", typeof(DMW.SeparatorMark))]
-  [XmlArrayItem("ContinuationSeparatorMark", typeof(DMW.ContinuationSeparatorMark))]
-  [XmlArrayItem("PageNumber", typeof(DMW.PageNumber))]
-  [XmlArrayItem("CarriageReturn", typeof(DMW.CarriageReturn))]
-  [XmlArrayItem("TabChar", typeof(DMW.TabChar))]
-  [XmlArrayItem("LastRenderedPageBreak", typeof(DMW.LastRenderedPageBreak))]
-  [XmlArrayItem("FieldChar", typeof(DMW.FieldChar))]
-  [XmlArrayItem("FootnoteReference", typeof(DMW.FootnoteReference))]
-  [XmlArrayItem("EndnoteReference", typeof(DMW.EndnoteReference))]
-  [XmlArrayItem("CommentReference", typeof(DMW.CommentReference))]
-  [XmlArrayItem("EmbeddedObject", typeof(DMW.EmbeddedObject))]
-  [XmlArrayItem("Picture", typeof(DMW.Picture))]
-  [XmlArrayItem("PositionalTab", typeof(DMW.PositionalTab))]
-  [XmlArrayItem("RunProperties", typeof(DMW.RunProperties))]
-  [XmlArrayItem("Ruby", typeof(DMW.Ruby))]
-  [XmlArrayItem("SymbolChar", typeof(DMW.SymbolChar))]
-  [XmlArrayItem("Text", typeof(DMW.RunText))]
-  [XmlArrayItem("DeletedText", typeof(DMW.DeletedText))]
-  [XmlArrayItem("FieldCode", typeof(DMW.FieldCode))]
-  [XmlArrayItem("DeletedFieldCode", typeof(DMW.DeletedFieldCode))]
-  public RunItemsCollection Items => _Items ??= new RunItemsCollection(this, GetBackstageElement());
-
-  private RunItemsCollection? _Items;
-
-  /// <summary>
   ///  Checks if the specified OpenXmlElement item is acceptable.
   ///  RunProperties are not accepted as items in the Run's Items collection, as they are handled separately through the RunProperties property.
   /// </summary>
@@ -168,7 +112,6 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
   /// <summary>
   /// The text value represented by this element.
   /// </summary>
-  [XmlIgnore]
   public string? Text { get => GetText(); set => SetText(value); }
 
   /// <summary>
@@ -465,12 +408,4 @@ public partial class Run: ModelElement<DXW.Run>, ITextualElement, IParagraphCont
     return elements;
   }
 
-  /// <summary>
-  /// Adds a new ModelElement to the run's items collection.
-  /// </summary>
-  /// <param name="element">The ModelElement to add to the run`'s items collection.</param>
-  public void Add(ModelElement element)
-  {
-    Items.AddModelElement(element);
-  }
 }
