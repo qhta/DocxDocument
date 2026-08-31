@@ -44,7 +44,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   //[XmlArrayItem("MathFunction", typeof(DMM.Function))]
   //[XmlArrayItem("Matrix", typeof(DMM.Matrix))]
   //[XmlArrayItem("Nary", typeof(DMM.Nary))]
-  //[XmlArrayItem("OfficeMath", typeof(DMM.OfficeMath))]
+  //[XmlArrayItem("IsMath", typeof(DMM.IsMath))]
   //[XmlArrayItem("Paragraph", typeof(DMM.Paragraph))]
   //[XmlArrayItem("Phantom", typeof(DMM.Phantom))]
   //[XmlArrayItem("PreSubSuper", typeof(DMM.PreSubSuper))]
