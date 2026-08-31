@@ -16,7 +16,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   [OpenXmlProperty(nameof(DXD.Shape.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => _ShapeStyle ??= (ShapeStyle?)GetProperty<ShapeStyle?>(GetBackstageElement()?.ShapeStyle);
+    get => _ShapeStyle ??= GetObjectProperty<ShapeStyle>(GetBackstageElement()?.ShapeStyle);
     set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle));
   }
 
@@ -62,7 +62,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   [OpenXmlProperty(nameof(DXD.Shape.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 

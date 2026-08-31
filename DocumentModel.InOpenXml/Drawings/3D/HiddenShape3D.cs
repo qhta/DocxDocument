@@ -15,7 +15,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.Z))]
   public Int64? Z
   {
-    get => _Z ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Z);
+    get => _Z ??= GetObjectProperty<Int64>(GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value, nameof(Z));
   }
   private Int64? _Z;
@@ -27,7 +27,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => _ExtrusionHeight ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ExtrusionHeight);
+    get => _ExtrusionHeight ??= GetObjectProperty<Int64>(GetBackstageElement()?.ExtrusionHeight);
     set => UpdateField(ref _ExtrusionHeight, value, nameof(ExtrusionHeight));
   }
   private Int64? _ExtrusionHeight;
@@ -39,7 +39,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => _ContourWidth ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ContourWidth);
+    get => _ContourWidth ??= GetObjectProperty<Int64>(GetBackstageElement()?.ContourWidth);
     set => UpdateField(ref _ContourWidth, value, nameof(ContourWidth));
   }
   private Int64? _ContourWidth;
@@ -51,7 +51,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => _PresetMaterial ??= (PresetMaterial?)GetProperty<PresetMaterial?>(GetBackstageElement()?.PresetMaterial);
+    get => _PresetMaterial ??= GetObjectProperty<PresetMaterial>(GetBackstageElement()?.PresetMaterial);
     set => UpdateField(ref _PresetMaterial, value, nameof(PresetMaterial));
   }
   private PresetMaterial? _PresetMaterial;
@@ -63,7 +63,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.BevelTop))]
   public Bevel? BevelTop
   {
-    get => _BevelTop ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelTop);
+    get => _BevelTop ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelTop);
     set => UpdateField(ref _BevelTop, value, nameof(BevelTop));
   }
   private Bevel? _BevelTop;
@@ -75,7 +75,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.BevelBottom))]
   public Bevel? BevelBottom
   {
-    get => _BevelBottom ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelBottom);
+    get => _BevelBottom ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelBottom);
     set => UpdateField(ref _BevelBottom, value, nameof(BevelBottom));
   }
   private Bevel? _BevelBottom;
@@ -87,7 +87,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
-    get => _ExtrusionColor ??= (ExtrusionColor?)GetProperty<ExtrusionColor?>(GetBackstageElement()?.ExtrusionColor);
+    get => _ExtrusionColor ??= GetObjectProperty<ExtrusionColor>(GetBackstageElement()?.ExtrusionColor);
     set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
   }
   private ExtrusionColor? _ExtrusionColor;
@@ -99,7 +99,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ContourColor))]
   public ContourColor? ContourColor
   {
-    get => _ContourColor ??= (ContourColor?)GetProperty<ContourColor?>(GetBackstageElement()?.ContourColor);
+    get => _ContourColor ??= GetObjectProperty<ContourColor>(GetBackstageElement()?.ContourColor);
     set => UpdateField(ref _ContourColor, value, nameof(ContourColor));
   }
   private ContourColor? _ContourColor;
@@ -111,7 +111,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private ExtensionList? _ExtensionList;

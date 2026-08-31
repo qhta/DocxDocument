@@ -53,7 +53,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public FrameProperties? FrameProperties
   {
     get => _FrameProperties ??=
-      (FrameProperties?)GetProperty<FrameProperties?>(GetBackstageElement(),
+      GetObjectProperty<FrameProperties>(GetBackstageElement(),
         nameof(DXW.ParagraphProperties.FrameProperties));
     set => UpdateField(ref _FrameProperties, value, nameof(FrameProperties));
   }
@@ -92,7 +92,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphBorders))]
   public ParagraphBorders? Borders
   {
-    get => _borders ??= (ParagraphBorders?)GetProperty<ParagraphBorders?>(GetBackstageElement(),
+    get => _borders ??= GetObjectProperty<ParagraphBorders>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.ParagraphBorders));
     set => UpdateField(ref _borders, value, nameof(Borders));
   }
@@ -105,7 +105,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.Shading))]
   public Shading? Shading
   {
-    get => _Shading ??= (Shading?)GetProperty<Shading?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Shading));
+    get => _Shading ??= GetObjectProperty<Shading>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Shading));
     set => UpdateField(ref _Shading, value, nameof(Shading));
   }
   private Shading? _Shading;
@@ -117,7 +117,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.Tabs))]
   public Tabs? Tabs
   {
-    get => _Tabs ??= (Tabs?)GetProperty<Tabs?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Tabs));
+    get => _Tabs ??= GetObjectProperty<Tabs>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Tabs));
     set => UpdateField(ref _Tabs, value, nameof(Tabs));
   }
   private Tabs? _Tabs;
@@ -412,7 +412,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public Justification? Justification
   {
     get => _Justification ??=
-      (Justification?)GetProperty<Justification?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Justification));
+      GetObjectProperty<Justification>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Justification));
     set => UpdateField(ref _Justification, value, nameof(Justification));
   }
   private Justification? _Justification;
@@ -425,7 +425,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public TextDirection? TextDirection
   {
     get => _TextDirection ??=
-      (TextDirection?)GetProperty<TextDirection?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.TextDirection));
+      GetObjectProperty<TextDirection>(GetBackstageElement(), nameof(DXW.ParagraphProperties.TextDirection));
     set => UpdateField(ref _TextDirection, value, nameof(TextDirection));
   }
   private TextDirection? _TextDirection;
@@ -438,7 +438,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public VerticalTextAlignment? VerticalTextAlignment
   {
     get => _verticalTextAlignment ??=
-      (VerticalTextAlignment?)GetProperty<VerticalTextAlignment?>(GetBackstageElement(),
+      GetObjectProperty<VerticalTextAlignment>(GetBackstageElement(),
         nameof(DXW.ParagraphProperties.TextAlignment));
     set => UpdateField(ref _verticalTextAlignment, value, nameof(VerticalTextAlignment));
   }
@@ -451,7 +451,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.TextBoxTightWrap))]
   public TextBoxTightWrap? TextBoxTightWrap
   {
-    get => _TextBoxTightWrap ??= (TextBoxTightWrap?)GetProperty<TextBoxTightWrap?>(GetBackstageElement(),
+    get => _TextBoxTightWrap ??= GetObjectProperty<TextBoxTightWrap>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.TextBoxTightWrap));
     set => UpdateField(ref _TextBoxTightWrap, value, nameof(TextBoxTightWrap));
   }
@@ -465,7 +465,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public OutlineLevel? OutlineLevel
   {
     get => _OutlineLevel ??=
-      (OutlineLevel?)GetProperty<OutlineLevel?>(GetBackstageElement(), nameof(DXW.ParagraphProperties.OutlineLevel));
+      GetObjectProperty<OutlineLevel>(GetBackstageElement(), nameof(DXW.ParagraphProperties.OutlineLevel));
     set => UpdateField(ref _OutlineLevel, value, nameof(OutlineLevel));
   }
   private OutlineLevel? _OutlineLevel;
@@ -477,7 +477,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.NumberingProperties))]
   public NumberingProperties? NumberingProperties
   {
-    get => _NumberingProperties ??= (NumberingProperties?)GetProperty<NumberingProperties?>(GetBackstageElement(),
+    get => _NumberingProperties ??= GetObjectProperty<NumberingProperties>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.NumberingProperties));
     set => UpdateField(ref _NumberingProperties, value, nameof(NumberingProperties));
   }

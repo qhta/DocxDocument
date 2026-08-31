@@ -26,7 +26,7 @@ public partial class ArtisticCrisscrossEtching: ModelElement<DXO10D.ArtisticCris
   [OpenXmlProperty(nameof(DXO10D.ArtisticCrisscrossEtching.Pressure))]
   public Int32? Pressure
   {
-    get => _Pressure ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Pressure);
+    get => _Pressure ??= GetObjectProperty<Int32>(GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value, nameof(Pressure));
   }
 

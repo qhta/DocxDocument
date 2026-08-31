@@ -69,7 +69,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= (ChartShapeProperties?)GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -82,7 +82,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= (TextProperties?)GetProperty<TextProperties?>(GetBackstageElement()?.TextProperties);
+    get => _TextProperties ??= GetObjectProperty<TextProperties>(GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -95,7 +95,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -41,7 +41,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Type))]
   public ShadowType? Type
   {
-    get => _Type ??= (ShadowType?)GetProperty<ShadowType?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<ShadowType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -67,7 +67,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color))]
   public VmlColor? Color
   {
-    get => _Color ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.Color);
+    get => _Color ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 
@@ -106,7 +106,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color2))]
   public VmlColor? Color2
   {
-    get => _Color2 ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.Color2);
+    get => _Color2 ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Color2);
     set => UpdateField(ref _Color2, value, nameof(Color2));
   }
 

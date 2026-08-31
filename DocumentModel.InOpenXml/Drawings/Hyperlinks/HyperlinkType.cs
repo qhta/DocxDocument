@@ -120,7 +120,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => _HyperlinkSound ??= (EmbeddedWavAudioFileType?)GetProperty<EmbeddedWavAudioFileType?>(GetBackstageElement()?.HyperlinkSound);
+    get => _HyperlinkSound ??= GetObjectProperty<EmbeddedWavAudioFileType>(GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value, nameof(HyperlinkSound));
   }
 
@@ -134,7 +134,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
     get => _HyperlinkExtensionList ??=
-      (HyperlinkExtensionList?)GetProperty<HyperlinkExtensionList?>(GetBackstageElement()?.HyperlinkExtensionList);
+      GetObjectProperty<HyperlinkExtensionList>(GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value, nameof(HyperlinkExtensionList));
   }
 

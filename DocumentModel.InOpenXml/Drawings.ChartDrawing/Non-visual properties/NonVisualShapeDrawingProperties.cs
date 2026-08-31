@@ -29,7 +29,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.ShapeLocks))]
   public ShapeLocks? ShapeLocks
   {
-    get => _ShapeLocks ??= (ShapeLocks?)GetProperty<ShapeLocks?>(GetBackstageElement()?.ShapeLocks);
+    get => _ShapeLocks ??= GetObjectProperty<ShapeLocks>(GetBackstageElement()?.ShapeLocks);
     set => UpdateField(ref _ShapeLocks, value, nameof(ShapeLocks));
   }
 

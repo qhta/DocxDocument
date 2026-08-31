@@ -16,7 +16,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.RubyAlign))]
   public RubyAlign? RubyAlign
   {
-    get => _RubyAlign ??= (RubyAlign?)GetProperty<RubyAlign?>(GetBackstageElement()?.RubyAlign);
+    get => _RubyAlign ??= GetObjectProperty<RubyAlign>(GetBackstageElement()?.RubyAlign);
     set => UpdateField(ref _RubyAlign, value, nameof(RubyAlign));
   }
 
@@ -29,7 +29,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideTextFontSize))]
   public HPS? PhoneticGuideTextFontSize
   {
-    get => _PhoneticGuideTextFontSize ??= (HPS?)GetProperty<HPS?>(GetBackstageElement()?.PhoneticGuideTextFontSize);
+    get => _PhoneticGuideTextFontSize ??= GetObjectProperty<HPS>(GetBackstageElement()?.PhoneticGuideTextFontSize);
     set => UpdateField(ref _PhoneticGuideTextFontSize, value, nameof(PhoneticGuideTextFontSize));
   }
 
@@ -42,7 +42,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideRaise))]
   public Int16? PhoneticGuideRaise
   {
-    get => _PhoneticGuideRaise ??= (Int16?)GetProperty<Int16?>(GetBackstageElement()?.PhoneticGuideRaise);
+    get => _PhoneticGuideRaise ??= GetObjectProperty<Int16>(GetBackstageElement()?.PhoneticGuideRaise);
     set => UpdateField(ref _PhoneticGuideRaise, value, nameof(PhoneticGuideRaise));
   }
 
@@ -55,7 +55,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideBaseTextSize))]
   public HPS? PhoneticGuideBaseTextSize
   {
-    get => _PhoneticGuideBaseTextSize ??= (HPS?)GetProperty<HPS?>(GetBackstageElement()?.PhoneticGuideBaseTextSize);
+    get => _PhoneticGuideBaseTextSize ??= GetObjectProperty<HPS>(GetBackstageElement()?.PhoneticGuideBaseTextSize);
     set => UpdateField(ref _PhoneticGuideBaseTextSize, value, nameof(PhoneticGuideBaseTextSize));
   }
 

@@ -64,7 +64,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList ??=
-      (OfficeArtExtensionList?)GetProperty<OfficeArtExtensionList?>(GetBackstageElement()?.OfficeArtExtensionList);
+      GetObjectProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -16,7 +16,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.Type))]
   public TableStyleOverride? Type
   {
-    get => _Type ??= (TableStyleOverride?)GetProperty<TableStyleOverride?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<TableStyleOverride>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -30,7 +30,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public StyleParagraphProperties? StyleParagraphProperties
   {
     get => _StyleParagraphProperties ??=
-      (StyleParagraphProperties?)GetProperty<StyleParagraphProperties?>(GetBackstageElement()?.StyleParagraphProperties);
+      GetObjectProperty<StyleParagraphProperties>(GetBackstageElement()?.StyleParagraphProperties);
     set => UpdateField(ref _StyleParagraphProperties, value, nameof(StyleParagraphProperties));
   }
 

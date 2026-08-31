@@ -16,7 +16,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   public MultiLevelStringReference? MultiLevelStringReference
   {
     get => _MultiLevelStringReference ??=
-      (MultiLevelStringReference?)GetProperty<MultiLevelStringReference?>(GetBackstageElement()?.MultiLevelStringReference);
+      GetObjectProperty<MultiLevelStringReference>(GetBackstageElement()?.MultiLevelStringReference);
     set => UpdateField(ref _MultiLevelStringReference, value, nameof(MultiLevelStringReference));
   }
   private MultiLevelStringReference? _MultiLevelStringReference;
@@ -28,7 +28,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => _NumberReference ??= (NumberReference?)GetProperty<NumberReference?>(GetBackstageElement()?.NumberReference);
+    get => _NumberReference ??= GetObjectProperty<NumberReference>(GetBackstageElement()?.NumberReference);
     set => UpdateField(ref _NumberReference, value, nameof(NumberReference));
   }
   private NumberReference? _NumberReference;
@@ -40,7 +40,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => _NumberLiteral ??= (NumberLiteral?)GetProperty<NumberLiteral?>(GetBackstageElement()?.NumberLiteral);
+    get => _NumberLiteral ??= GetObjectProperty<NumberLiteral>(GetBackstageElement()?.NumberLiteral);
     set => UpdateField(ref _NumberLiteral, value, nameof(NumberLiteral));
   }
   private NumberLiteral? _NumberLiteral;
@@ -52,7 +52,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.StringReference))]
   public StringReference? StringReference
   {
-    get => _StringReference ??= (StringReference?)GetProperty<StringReference?>(GetBackstageElement()?.StringReference);
+    get => _StringReference ??= GetObjectProperty<StringReference>(GetBackstageElement()?.StringReference);
     set => UpdateField(ref _StringReference, value, nameof(StringReference));
   }
   private StringReference? _StringReference;
@@ -64,7 +64,7 @@ public partial class XValues: ModelElement<DXDC.XValues>
   [OpenXmlProperty(nameof(DXDC.XValues.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => _StringLiteral ??= (StringLiteral?)GetProperty<StringLiteral?>(GetBackstageElement()?.StringLiteral);
+    get => _StringLiteral ??= GetObjectProperty<StringLiteral>(GetBackstageElement()?.StringLiteral);
     set => UpdateField(ref _StringLiteral, value, nameof(StringLiteral));
   }
   private StringLiteral? _StringLiteral;

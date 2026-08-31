@@ -215,7 +215,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroup.AllowedTaskSizes))]
   public TaskSizesType? AllowedTaskSizes
   {
-    get => _AllowedTaskSizes ??= (TaskSizesType?)GetProperty<TaskSizesType?>(GetBackstageElement()?.AllowedTaskSizes);
+    get => _AllowedTaskSizes ??= GetObjectProperty<TaskSizesType>(GetBackstageElement()?.AllowedTaskSizes);
     set => UpdateField(ref _AllowedTaskSizes, value, nameof(AllowedTaskSizes));
   }
   private TaskSizesType? _AllowedTaskSizes;

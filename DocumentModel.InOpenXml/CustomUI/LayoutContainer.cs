@@ -93,7 +93,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.LayoutChildren))]
   public LayoutChildren? LayoutChildren
   {
-    get => _LayoutChildren ??= (LayoutChildren?)GetProperty<LayoutChildren?>(GetBackstageElement()?.LayoutChildren);
+    get => _LayoutChildren ??= GetObjectProperty<LayoutChildren>(GetBackstageElement()?.LayoutChildren);
     set => UpdateField(ref _LayoutChildren, value, nameof(LayoutChildren));
   }
   private LayoutChildren? _LayoutChildren;

@@ -144,7 +144,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowInRibbon))]
   public GalleryShowInRibbon? ShowInRibbon
   {
-    get => _ShowInRibbon ??= (GalleryShowInRibbon?)GetProperty<GalleryShowInRibbon?>(GetBackstageElement()?.ShowInRibbon);
+    get => _ShowInRibbon ??= GetValueProperty<GalleryShowInRibbon>(GetBackstageElement()?.ShowInRibbon);
     set => UpdateField(ref _ShowInRibbon, value, nameof(ShowInRibbon));
   }
   private GalleryShowInRibbon? _ShowInRibbon;

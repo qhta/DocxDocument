@@ -28,7 +28,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PictureLocks))]
   public PictureLocks? PictureLocks
   {
-    get => _PictureLocks ??= (PictureLocks?)GetProperty<PictureLocks?>(GetBackstageElement()?.PictureLocks);
+    get => _PictureLocks ??= GetObjectProperty<PictureLocks>(GetBackstageElement()?.PictureLocks);
     set => UpdateField(ref _PictureLocks, value, nameof(PictureLocks));
   }
 
@@ -42,7 +42,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   {
     get => _NonVisualPicturePropertiesExtensionList ??=
-      (NonVisualPicturePropertiesExtensionList?)GetProperty<NonVisualPicturePropertiesExtensionList?>(GetBackstageElement()
+      GetObjectProperty<NonVisualPicturePropertiesExtensionList>(GetBackstageElement()
         ?.NonVisualPicturePropertiesExtensionList);
     set => UpdateField(ref _NonVisualPicturePropertiesExtensionList, value,
       nameof(NonVisualPicturePropertiesExtensionList));

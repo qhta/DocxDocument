@@ -146,7 +146,7 @@ public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks
   public ConnectorLockingExtensionList? ConnectorLockingExtensionList
   {
     get => _ConnectorLockingExtensionList ??=
-      (ConnectorLockingExtensionList?)GetProperty<ConnectorLockingExtensionList?>(GetBackstageElement()?.ConnectorLockingExtensionList);
+      GetObjectProperty<ConnectorLockingExtensionList>(GetBackstageElement()?.ConnectorLockingExtensionList);
     set => UpdateField(ref _ConnectorLockingExtensionList, value, nameof(ConnectorLockingExtensionList));
   }
 

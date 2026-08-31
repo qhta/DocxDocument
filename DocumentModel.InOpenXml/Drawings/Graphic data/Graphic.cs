@@ -15,7 +15,7 @@ public partial class Graphic: ModelElement<DXD.Graphic>
   [OpenXmlProperty(nameof(DXD.Graphic.GraphicData))]
   public GraphicData? GraphicData
   {
-    get => _GraphicData ??= (GraphicData?)GetProperty<GraphicData?>(GetBackstageElement()?.GraphicData);
+    get => _GraphicData ??= GetObjectProperty<GraphicData>(GetBackstageElement()?.GraphicData);
     set => UpdateField(ref _GraphicData, value, nameof(GraphicData));
   }
 

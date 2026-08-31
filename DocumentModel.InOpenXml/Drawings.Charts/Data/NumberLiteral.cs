@@ -28,7 +28,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.PointCount);
+    get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value, nameof(PointCount));
   }
 

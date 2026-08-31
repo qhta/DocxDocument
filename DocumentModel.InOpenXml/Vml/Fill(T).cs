@@ -26,7 +26,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Type))]
   public FillType? Type
   {
-    get => _Type ??= (FillType?)GetProperty<FillType?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<FillType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -169,7 +169,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Aspect))]
   public ImageAspectType? Aspect
   {
-    get => _Aspect ??= (ImageAspectType?)GetProperty<ImageAspectType?>(GetBackstageElement()?.Aspect);
+    get => _Aspect ??= GetObjectProperty<ImageAspectType>(GetBackstageElement()?.Aspect);
     set => UpdateField(ref _Aspect, value, nameof(Aspect));
   }
 
@@ -195,7 +195,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Angle))]
   public Decimal? Angle
   {
-    get => _Angle ??= (Decimal?)GetProperty<Decimal?>(GetBackstageElement()?.Angle);
+    get => _Angle ??= GetObjectProperty<Decimal>(GetBackstageElement()?.Angle);
     set => UpdateField(ref _Angle, value, nameof(Angle));
   }
 
@@ -260,7 +260,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   [OpenXmlProperty(nameof(DXV.Fill.Method))]
   public FillMethod? Method
   {
-    get => _Method ??= (FillMethod?)GetProperty<FillMethod?>(GetBackstageElement()?.Method);
+    get => _Method ??= GetObjectProperty<FillMethod>(GetBackstageElement()?.Method);
     set => UpdateField(ref _Method, value, nameof(Method));
   }
 
@@ -352,7 +352,7 @@ public partial class Fill: ModelElement<DXV.Fill>
   public FillExtendedProperties? FillExtendedProperties
   {
     get => _FillExtendedProperties ??=
-      (FillExtendedProperties?)GetProperty<FillExtendedProperties?>(GetBackstageElement()?.FillExtendedProperties);
+      GetObjectProperty<FillExtendedProperties>(GetBackstageElement()?.FillExtendedProperties);
     set => UpdateField(ref _FillExtendedProperties, value, nameof(FillExtendedProperties));
   }
 

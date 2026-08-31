@@ -15,7 +15,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.PtCount))]
   public UInt32? PtCount
   {
-    get => _PtCount ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.PtCount);
+    get => _PtCount ??= GetValueProperty<uint>(GetBackstageElement()?.PtCount);
     set => UpdateField(ref _PtCount, value, nameof(PtCount));
   }
 

@@ -18,7 +18,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Glow.GlowRadius))]
   public Int64? GlowRadius
   {
-    get => _GlowRadius ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.GlowRadius);
+    get => _GlowRadius ??= GetObjectProperty<Int64>(GetBackstageElement()?.GlowRadius);
     set => UpdateField(ref _GlowRadius, value, nameof(GlowRadius));
   }
 
@@ -31,7 +31,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Glow.RgbColorModelHex))]
   public RgbColorHex? RgbColorModelHex
   {
-    get => _RgbColorModelHex ??= (RgbColorHex?)GetProperty<RgbColorHex?>(GetBackstageElement()?.RgbColorModelHex);
+    get => _RgbColorModelHex ??= GetObjectProperty<RgbColorHex>(GetBackstageElement()?.RgbColorModelHex);
     set => UpdateField(ref _RgbColorModelHex, value, nameof(RgbColorModelHex));
   }
 
@@ -44,7 +44,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Glow.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => _SchemeColor ??= (SchemeColor?)GetProperty<SchemeColor?>(GetBackstageElement()?.SchemeColor);
+    get => _SchemeColor ??= GetObjectProperty<SchemeColor>(GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor));
   }
 

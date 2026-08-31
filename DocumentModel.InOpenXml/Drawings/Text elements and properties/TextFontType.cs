@@ -29,7 +29,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.Panose))]
   public HexBinary? Panose
   {
-    get => _Panose ??= (HexBinary?)GetProperty<HexBinary?>(GetBackstageElement()?.Panose);
+    get => _Panose ??= GetObjectProperty<HexBinary>(GetBackstageElement()?.Panose);
     set => UpdateField(ref _Panose, value, nameof(Panose));
   }
 
@@ -42,7 +42,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.PitchFamily))]
   public HexByte? Pitch
   {
-    get => _pitch ??= (HexByte?)GetProperty<HexByte?>(GetBackstageElement()?.PitchFamily);
+    get => _pitch ??= GetObjectProperty<HexByte>(GetBackstageElement()?.PitchFamily);
     set => UpdateField(ref _pitch, value, nameof(Pitch));
   }
 
@@ -55,7 +55,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.CharacterSet))]
   public HexByte? Charset
   {
-    get => _charset ??= (HexByte?)GetProperty<HexByte?>(GetBackstageElement()?.CharacterSet);
+    get => _charset ??= GetObjectProperty<HexByte>(GetBackstageElement()?.CharacterSet);
     set => UpdateField(ref _charset, value, nameof(Charset));
   }
 

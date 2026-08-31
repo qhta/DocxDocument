@@ -26,7 +26,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.IntervalClosed))]
   public IntervalClosedSide? IntervalClosed
   {
-    get => _IntervalClosed ??= (IntervalClosedSide?)GetProperty<IntervalClosedSide?>(GetBackstageElement()?.IntervalClosed);
+    get => _IntervalClosed ??= GetObjectProperty<IntervalClosedSide>(GetBackstageElement()?.IntervalClosed);
     set => UpdateField(ref _IntervalClosed, value, nameof(IntervalClosed));
   }
 

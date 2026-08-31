@@ -16,7 +16,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.FootnotePosition))]
   public FootnotePosition? FootnotePosition
   {
-    get => _FootnotePosition ??= (FootnotePosition?)GetProperty<FootnotePosition?>(GetBackstageElement()?.FootnotePosition);
+    get => _FootnotePosition ??= GetObjectProperty<FootnotePosition>(GetBackstageElement()?.FootnotePosition);
     set => UpdateField(ref _FootnotePosition, value, nameof(FootnotePosition));
   }
 
@@ -29,7 +29,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= (NumberingFormat?)GetProperty<NumberingFormat?>(GetBackstageElement()?.NumberingFormat);
+    get => _NumberingFormat ??= GetObjectProperty<NumberingFormat>(GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 
@@ -42,7 +42,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
-    get => _NumberingStart ??= (UInt16?)GetProperty<UInt16?>(GetBackstageElement()?.NumberingStart);
+    get => _NumberingStart ??= GetObjectProperty<UInt16>(GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value, nameof(NumberingStart));
   }
 
@@ -55,7 +55,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
-    get => _NumberingRestart ??= (RestartNumber?)GetProperty<RestartNumber?>(GetBackstageElement()?.NumberingRestart);
+    get => _NumberingRestart ??= GetObjectProperty<RestartNumber>(GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value, nameof(NumberingRestart));
   }
 

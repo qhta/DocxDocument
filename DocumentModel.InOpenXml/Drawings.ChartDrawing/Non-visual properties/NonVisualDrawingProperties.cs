@@ -15,7 +15,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
-    get => _Id ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -80,7 +80,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
-    get => _HyperlinkOnClick ??= (HyperlinkOnClick?)GetProperty<HyperlinkOnClick?>(GetBackstageElement()?.HyperlinkOnClick);
+    get => _HyperlinkOnClick ??= GetObjectProperty<HyperlinkOnClick>(GetBackstageElement()?.HyperlinkOnClick);
     set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick));
   }
 
@@ -93,7 +93,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   [OpenXmlProperty(nameof(DXDCD.NonVisualDrawingProperties.HyperlinkOnHover))]
   public HyperlinkOnHover? HyperlinkOnHover
   {
-    get => _HyperlinkOnHover ??= (HyperlinkOnHover?)GetProperty<HyperlinkOnHover?>(GetBackstageElement()?.HyperlinkOnHover);
+    get => _HyperlinkOnHover ??= GetObjectProperty<HyperlinkOnHover>(GetBackstageElement()?.HyperlinkOnHover);
     set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover));
   }
 
@@ -107,7 +107,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
   public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {
     get => _NonVisualDrawingPropertiesExtensionList ??=
-      (NonVisualDrawingPropertiesExtensionList?)GetProperty<NonVisualDrawingPropertiesExtensionList?>(GetBackstageElement()
+      GetObjectProperty<NonVisualDrawingPropertiesExtensionList>(GetBackstageElement()
         ?.NonVisualDrawingPropertiesExtensionList);
     set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value,
       nameof(NonVisualDrawingPropertiesExtensionList));

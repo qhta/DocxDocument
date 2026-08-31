@@ -39,7 +39,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackWhiteMode?)GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -53,7 +53,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public NonVisualContentPartProperties? NonVisualContentPartProperties
   {
     get => _NonVisualContentPartProperties ??=
-      (NonVisualContentPartProperties?)GetProperty<NonVisualContentPartProperties?>(GetBackstageElement()?.NonVisualContentPartProperties);
+      GetObjectProperty<NonVisualContentPartProperties>(GetBackstageElement()?.NonVisualContentPartProperties);
     set => UpdateField(ref _NonVisualContentPartProperties, value, nameof(NonVisualContentPartProperties));
   }
 
@@ -67,7 +67,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public ApplicationNonVisualDrawingProperties? ApplicationNonVisualDrawingProperties
   {
     get => _ApplicationNonVisualDrawingProperties ??=
-      (ApplicationNonVisualDrawingProperties?)GetProperty<ApplicationNonVisualDrawingProperties?>(GetBackstageElement()?.ApplicationNonVisualDrawingProperties);
+      GetObjectProperty<ApplicationNonVisualDrawingProperties>(GetBackstageElement()?.ApplicationNonVisualDrawingProperties);
     set => UpdateField(ref _ApplicationNonVisualDrawingProperties, value,
       nameof(ApplicationNonVisualDrawingProperties));
   }
@@ -81,7 +81,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => _Transform2D ??= (Transform2D?)GetProperty<Transform2D?>(GetBackstageElement()?.Transform2D);
+    get => _Transform2D ??= GetObjectProperty<Transform2D>(GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
   }
 

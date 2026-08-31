@@ -15,7 +15,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.BaseJustification))]
   public VertAlignmentType? BaseJustification
   {
-    get => _BaseJustification ??= (VertAlignmentType?)GetProperty<VertAlignmentType?>(GetBackstageElement()?.BaseJustification);
+    get => _BaseJustification ??= GetObjectProperty<VertAlignmentType>(GetBackstageElement()?.BaseJustification);
     set => UpdateField(ref _BaseJustification, value, nameof(BaseJustification));
   }
 
@@ -54,7 +54,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.RowSpacing))]
   public RowSpacing? RowSpacing
   {
-    get => _RowSpacing ??= (RowSpacing?)GetProperty<RowSpacing?>(GetBackstageElement()?.RowSpacing);
+    get => _RowSpacing ??= GetObjectProperty<RowSpacing>(GetBackstageElement()?.RowSpacing);
     set => UpdateField(ref _RowSpacing, value, nameof(RowSpacing));
   }
 
@@ -67,7 +67,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= (ControlProperties?)GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= GetObjectProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

@@ -16,7 +16,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Frameset))]
   public Frameset? Frameset
   {
-    get => _Frameset ??= (Frameset?)GetProperty<Frameset?>(GetBackstageElement()?.Frameset);
+    get => _Frameset ??= GetObjectProperty<Frameset>(GetBackstageElement()?.Frameset);
     set => UpdateField(ref _Frameset, value, nameof(Frameset));
   }
   private Frameset? _Frameset;
@@ -28,7 +28,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Divs))]
   public DivElements? Divs
   {
-    get => _Divs ??= (DivElements?)GetProperty<DivElements?>(GetBackstageElement()?.Divs);
+    get => _Divs ??= GetObjectProperty<DivElements>(GetBackstageElement()?.Divs);
     set => UpdateField(ref _Divs, value, nameof(Divs));
   }
   private DivElements? _Divs;
@@ -148,7 +148,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {
-    get => _TargetScreenSize ??= (TargetScreenSize?)GetProperty<TargetScreenSize?>(GetBackstageElement()?.TargetScreenSize);
+    get => _TargetScreenSize ??= GetObjectProperty<TargetScreenSize>(GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value, nameof(TargetScreenSize));
   }
   private TargetScreenSize? _TargetScreenSize;

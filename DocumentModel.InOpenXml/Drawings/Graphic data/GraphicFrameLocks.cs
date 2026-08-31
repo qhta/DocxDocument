@@ -93,7 +93,7 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
   [OpenXmlProperty(nameof(DXD.GraphicFrameLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

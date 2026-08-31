@@ -28,7 +28,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticBlur))]
   public ArtisticBlur? ArtisticBlur
   {
-    get => _ArtisticBlur ??= (ArtisticBlur?)GetProperty<ArtisticBlur?>(GetBackstageElement()?.ArtisticBlur);
+    get => _ArtisticBlur ??= GetObjectProperty<ArtisticBlur>(GetBackstageElement()?.ArtisticBlur);
     set => UpdateField(ref _ArtisticBlur, value, nameof(ArtisticBlur));
   }
 
@@ -41,7 +41,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticCement))]
   public ArtisticCement? ArtisticCement
   {
-    get => _ArtisticCement ??= (ArtisticCement?)GetProperty<ArtisticCement?>(GetBackstageElement()?.ArtisticCement);
+    get => _ArtisticCement ??= GetObjectProperty<ArtisticCement>(GetBackstageElement()?.ArtisticCement);
     set => UpdateField(ref _ArtisticCement, value, nameof(ArtisticCement));
   }
 
@@ -54,7 +54,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticChalkSketch))]
   public ArtisticChalkSketch? ArtisticChalkSketch
   {
-    get => _ArtisticChalkSketch ??= (ArtisticChalkSketch?)GetProperty<ArtisticChalkSketch?>(GetBackstageElement()?.ArtisticChalkSketch);
+    get => _ArtisticChalkSketch ??= GetObjectProperty<ArtisticChalkSketch>(GetBackstageElement()?.ArtisticChalkSketch);
     set => UpdateField(ref _ArtisticChalkSketch, value, nameof(ArtisticChalkSketch));
   }
 
@@ -68,7 +68,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticCrisscrossEtching? ArtisticCrisscrossEtching
   {
     get => _ArtisticCrisscrossEtching ??=
-      (ArtisticCrisscrossEtching?)GetProperty<ArtisticCrisscrossEtching?>(GetBackstageElement()?.ArtisticCrisscrossEtching);
+      GetObjectProperty<ArtisticCrisscrossEtching>(GetBackstageElement()?.ArtisticCrisscrossEtching);
     set => UpdateField(ref _ArtisticCrisscrossEtching, value, nameof(ArtisticCrisscrossEtching));
   }
 
@@ -81,7 +81,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticCutout))]
   public ArtisticCutout? ArtisticCutout
   {
-    get => _ArtisticCutout ??= (ArtisticCutout?)GetProperty<ArtisticCutout?>(GetBackstageElement()?.ArtisticCutout);
+    get => _ArtisticCutout ??= GetObjectProperty<ArtisticCutout>(GetBackstageElement()?.ArtisticCutout);
     set => UpdateField(ref _ArtisticCutout, value, nameof(ArtisticCutout));
   }
 
@@ -94,7 +94,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticFilmGrain))]
   public ArtisticFilmGrain? ArtisticFilmGrain
   {
-    get => _ArtisticFilmGrain ??= (ArtisticFilmGrain?)GetProperty<ArtisticFilmGrain?>(GetBackstageElement()?.ArtisticFilmGrain);
+    get => _ArtisticFilmGrain ??= GetObjectProperty<ArtisticFilmGrain>(GetBackstageElement()?.ArtisticFilmGrain);
     set => UpdateField(ref _ArtisticFilmGrain, value, nameof(ArtisticFilmGrain));
   }
 
@@ -107,7 +107,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlass))]
   public ArtisticGlass? ArtisticGlass
   {
-    get => _ArtisticGlass ??= (ArtisticGlass?)GetProperty<ArtisticGlass?>(GetBackstageElement()?.ArtisticGlass);
+    get => _ArtisticGlass ??= GetObjectProperty<ArtisticGlass>(GetBackstageElement()?.ArtisticGlass);
     set => UpdateField(ref _ArtisticGlass, value, nameof(ArtisticGlass));
   }
 
@@ -120,7 +120,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlowDiffused))]
   public ArtisticGlowDiffused? ArtisticGlowDiffused
   {
-    get => _ArtisticGlowDiffused ??= (ArtisticGlowDiffused?)GetProperty<ArtisticGlowDiffused?>(GetBackstageElement()?.ArtisticGlowDiffused);
+    get => _ArtisticGlowDiffused ??= GetObjectProperty<ArtisticGlowDiffused>(GetBackstageElement()?.ArtisticGlowDiffused);
     set => UpdateField(ref _ArtisticGlowDiffused, value, nameof(ArtisticGlowDiffused));
   }
 
@@ -133,7 +133,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticGlowEdges))]
   public ArtisticGlowEdges? ArtisticGlowEdges
   {
-    get => _ArtisticGlowEdges ??= (ArtisticGlowEdges?)GetProperty<ArtisticGlowEdges?>(GetBackstageElement()?.ArtisticGlowEdges);
+    get => _ArtisticGlowEdges ??= GetObjectProperty<ArtisticGlowEdges>(GetBackstageElement()?.ArtisticGlowEdges);
     set => UpdateField(ref _ArtisticGlowEdges, value, nameof(ArtisticGlowEdges));
   }
 
@@ -146,7 +146,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticLightScreen))]
   public ArtisticLightScreen? ArtisticLightScreen
   {
-    get => _ArtisticLightScreen ??= (ArtisticLightScreen?)GetProperty<ArtisticLightScreen?>(GetBackstageElement()?.ArtisticLightScreen);
+    get => _ArtisticLightScreen ??= GetObjectProperty<ArtisticLightScreen>(GetBackstageElement()?.ArtisticLightScreen);
     set => UpdateField(ref _ArtisticLightScreen, value, nameof(ArtisticLightScreen));
   }
 
@@ -159,7 +159,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticLineDrawing))]
   public ArtisticLineDrawing? ArtisticLineDrawing
   {
-    get => _ArtisticLineDrawing ??= (ArtisticLineDrawing?)GetProperty<ArtisticLineDrawing?>(GetBackstageElement()?.ArtisticLineDrawing);
+    get => _ArtisticLineDrawing ??= GetObjectProperty<ArtisticLineDrawing>(GetBackstageElement()?.ArtisticLineDrawing);
     set => UpdateField(ref _ArtisticLineDrawing, value, nameof(ArtisticLineDrawing));
   }
 
@@ -172,7 +172,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticMarker))]
   public ArtisticMarker? ArtisticMarker
   {
-    get => _ArtisticMarker ??= (ArtisticMarker?)GetProperty<ArtisticMarker?>(GetBackstageElement()?.ArtisticMarker);
+    get => _ArtisticMarker ??= GetObjectProperty<ArtisticMarker>(GetBackstageElement()?.ArtisticMarker);
     set => UpdateField(ref _ArtisticMarker, value, nameof(ArtisticMarker));
   }
 
@@ -185,7 +185,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticMosaicBubbles))]
   public ArtisticMosaicBubbles? ArtisticMosaicBubbles
   {
-    get => _ArtisticMosaicBubbles ??= (ArtisticMosaicBubbles?)GetProperty<ArtisticMosaicBubbles?>(GetBackstageElement()?.ArtisticMosaicBubbles);
+    get => _ArtisticMosaicBubbles ??= GetObjectProperty<ArtisticMosaicBubbles>(GetBackstageElement()?.ArtisticMosaicBubbles);
     set => UpdateField(ref _ArtisticMosaicBubbles, value, nameof(ArtisticMosaicBubbles));
   }
 
@@ -198,7 +198,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPaintStrokes))]
   public ArtisticPaintStrokes? ArtisticPaintStrokes
   {
-    get => _ArtisticPaintStrokes ??= (ArtisticPaintStrokes?)GetProperty<ArtisticPaintStrokes?>(GetBackstageElement()?.ArtisticPaintStrokes);
+    get => _ArtisticPaintStrokes ??= GetObjectProperty<ArtisticPaintStrokes>(GetBackstageElement()?.ArtisticPaintStrokes);
     set => UpdateField(ref _ArtisticPaintStrokes, value, nameof(ArtisticPaintStrokes));
   }
 
@@ -211,7 +211,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPaintBrush))]
   public ArtisticPaintBrush? ArtisticPaintBrush
   {
-    get => _ArtisticPaintBrush ??= (ArtisticPaintBrush?)GetProperty<ArtisticPaintBrush?>(GetBackstageElement()?.ArtisticPaintBrush);
+    get => _ArtisticPaintBrush ??= GetObjectProperty<ArtisticPaintBrush>(GetBackstageElement()?.ArtisticPaintBrush);
     set => UpdateField(ref _ArtisticPaintBrush, value, nameof(ArtisticPaintBrush));
   }
 
@@ -224,7 +224,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPastelsSmooth))]
   public ArtisticPastelsSmooth? ArtisticPastelsSmooth
   {
-    get => _ArtisticPastelsSmooth ??= (ArtisticPastelsSmooth?)GetProperty<ArtisticPastelsSmooth?>(GetBackstageElement()?.ArtisticPastelsSmooth);
+    get => _ArtisticPastelsSmooth ??= GetObjectProperty<ArtisticPastelsSmooth>(GetBackstageElement()?.ArtisticPastelsSmooth);
     set => UpdateField(ref _ArtisticPastelsSmooth, value, nameof(ArtisticPastelsSmooth));
   }
 
@@ -238,7 +238,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPencilGrayscale? ArtisticPencilGrayscale
   {
     get => _ArtisticPencilGrayscale ??=
-      (ArtisticPencilGrayscale?)GetProperty<ArtisticPencilGrayscale?>(GetBackstageElement()?.ArtisticPencilGrayscale);
+      GetObjectProperty<ArtisticPencilGrayscale>(GetBackstageElement()?.ArtisticPencilGrayscale);
     set => UpdateField(ref _ArtisticPencilGrayscale, value, nameof(ArtisticPencilGrayscale));
   }
 
@@ -251,7 +251,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPencilSketch))]
   public ArtisticPencilSketch? ArtisticPencilSketch
   {
-    get => _ArtisticPencilSketch ??= (ArtisticPencilSketch?)GetProperty<ArtisticPencilSketch?>(GetBackstageElement()?.ArtisticPencilSketch);
+    get => _ArtisticPencilSketch ??= GetObjectProperty<ArtisticPencilSketch>(GetBackstageElement()?.ArtisticPencilSketch);
     set => UpdateField(ref _ArtisticPencilSketch, value, nameof(ArtisticPencilSketch));
   }
 
@@ -264,7 +264,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPhotocopy))]
   public ArtisticPhotocopy? ArtisticPhotocopy
   {
-    get => _ArtisticPhotocopy ??= (ArtisticPhotocopy?)GetProperty<ArtisticPhotocopy?>(GetBackstageElement()?.ArtisticPhotocopy);
+    get => _ArtisticPhotocopy ??= GetObjectProperty<ArtisticPhotocopy>(GetBackstageElement()?.ArtisticPhotocopy);
     set => UpdateField(ref _ArtisticPhotocopy, value, nameof(ArtisticPhotocopy));
   }
 
@@ -277,7 +277,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticPlasticWrap))]
   public ArtisticPlasticWrap? ArtisticPlasticWrap
   {
-    get => _ArtisticPlasticWrap ??= (ArtisticPlasticWrap?)GetProperty<ArtisticPlasticWrap?>(GetBackstageElement()?.ArtisticPlasticWrap);
+    get => _ArtisticPlasticWrap ??= GetObjectProperty<ArtisticPlasticWrap>(GetBackstageElement()?.ArtisticPlasticWrap);
     set => UpdateField(ref _ArtisticPlasticWrap, value, nameof(ArtisticPlasticWrap));
   }
 
@@ -290,7 +290,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ArtisticTexturizer))]
   public ArtisticTexturizer? ArtisticTexturizer
   {
-    get => _ArtisticTexturizer ??= (ArtisticTexturizer?)GetProperty<ArtisticTexturizer?>(GetBackstageElement()?.ArtisticTexturizer);
+    get => _ArtisticTexturizer ??= GetObjectProperty<ArtisticTexturizer>(GetBackstageElement()?.ArtisticTexturizer);
     set => UpdateField(ref _ArtisticTexturizer, value, nameof(ArtisticTexturizer));
   }
 
@@ -304,7 +304,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticWatercolorSponge? ArtisticWatercolorSponge
   {
     get => _ArtisticWatercolorSponge ??=
-      (ArtisticWatercolorSponge?)GetProperty<ArtisticWatercolorSponge?>(GetBackstageElement()?.ArtisticWatercolorSponge);
+      GetObjectProperty<ArtisticWatercolorSponge>(GetBackstageElement()?.ArtisticWatercolorSponge);
     set => UpdateField(ref _ArtisticWatercolorSponge, value, nameof(ArtisticWatercolorSponge));
   }
 
@@ -317,7 +317,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.BackgroundRemoval))]
   public BackgroundRemoval? BackgroundRemoval
   {
-    get => _BackgroundRemoval ??= (BackgroundRemoval?)GetProperty<BackgroundRemoval?>(GetBackstageElement()?.BackgroundRemoval);
+    get => _BackgroundRemoval ??= GetObjectProperty<BackgroundRemoval>(GetBackstageElement()?.BackgroundRemoval);
     set => UpdateField(ref _BackgroundRemoval, value, nameof(BackgroundRemoval));
   }
 
@@ -330,7 +330,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.BrightnessContrast))]
   public BrightnessContrast? BrightnessContrast
   {
-    get => _BrightnessContrast ??= (BrightnessContrast?)GetProperty<BrightnessContrast?>(GetBackstageElement()?.BrightnessContrast);
+    get => _BrightnessContrast ??= GetObjectProperty<BrightnessContrast>(GetBackstageElement()?.BrightnessContrast);
     set => UpdateField(ref _BrightnessContrast, value, nameof(BrightnessContrast));
   }
 
@@ -343,7 +343,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.ColorTemperature))]
   public ColorTemperature? ColorTemperature
   {
-    get => _ColorTemperature ??= (ColorTemperature?)GetProperty<ColorTemperature?>(GetBackstageElement()?.ColorTemperature);
+    get => _ColorTemperature ??= GetObjectProperty<ColorTemperature>(GetBackstageElement()?.ColorTemperature);
     set => UpdateField(ref _ColorTemperature, value, nameof(ColorTemperature));
   }
 
@@ -356,7 +356,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Saturation))]
   public Percentage? Saturation
   {
-    get => _Saturation ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.Saturation);
+    get => _Saturation ??= GetObjectProperty<Percentage>(GetBackstageElement()?.Saturation);
     set => UpdateField(ref _Saturation, value, nameof(Saturation));
   }
 
@@ -369,7 +369,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.SharpenSoften))]
   public Int32? SharpenSoften
   {
-    get => _SharpenSoften ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.SharpenSoften);
+    get => _SharpenSoften ??= GetObjectProperty<Int32>(GetBackstageElement()?.SharpenSoften);
     set => UpdateField(ref _SharpenSoften, value, nameof(SharpenSoften));
   }
 

@@ -15,7 +15,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   [OpenXmlProperty(nameof(DXD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackWhiteMode?)GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -28,7 +28,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   [OpenXmlProperty(nameof(DXD.ShapeProperties.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => _Transform2D ??= (Transform2D?)GetProperty<Transform2D?>(GetBackstageElement()?.Transform2D);
+    get => _Transform2D ??= GetObjectProperty<Transform2D>(GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
   }
 

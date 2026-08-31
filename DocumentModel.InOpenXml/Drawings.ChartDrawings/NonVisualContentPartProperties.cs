@@ -16,7 +16,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties ??=
-      (NonVisualDrawingProperties?)GetProperty<NonVisualDrawingProperties?>(GetBackstageElement()?.NonVisualDrawingProperties);
+      GetObjectProperty<NonVisualDrawingProperties>(GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
   }
 
@@ -30,7 +30,7 @@ public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVi
   public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties
   {
     get => _NonVisualInkContentPartProperties ??=
-      (NonVisualInkContentPartProperties?)GetProperty<NonVisualInkContentPartProperties?>(GetBackstageElement()?.NonVisualInkContentPartProperties);
+      GetObjectProperty<NonVisualInkContentPartProperties>(GetBackstageElement()?.NonVisualInkContentPartProperties);
     set => UpdateField(ref _NonVisualInkContentPartProperties, value, nameof(NonVisualInkContentPartProperties));
   }
 

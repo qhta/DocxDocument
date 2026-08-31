@@ -24,7 +24,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.Size))]
   public Size? Size
   {
-    get => _Size ??= (Size?)GetProperty<Size?>(GetBackstageElement()?.Size);
+    get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value, nameof(Size));
   }
   private Size? _Size;
@@ -168,7 +168,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   [OpenXmlProperty(nameof(DXO10CUI.Gallery.ShowInRibbon))]
   public GalleryShowInRibbon? ShowInRibbon
   {
-    get => _ShowInRibbon ??= (GalleryShowInRibbon?)GetProperty<GalleryShowInRibbon?>(GetBackstageElement()?.ShowInRibbon);
+    get => _ShowInRibbon ??= GetValueProperty<GalleryShowInRibbon>(GetBackstageElement()?.ShowInRibbon);
     set => UpdateField(ref _ShowInRibbon, value, nameof(ShowInRibbon));
   }
   private GalleryShowInRibbon? _ShowInRibbon;

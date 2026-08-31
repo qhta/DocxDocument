@@ -16,7 +16,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameSize))]
   public UInt32? FrameSize
   {
-    get => _FrameSize ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.FrameSize);
+    get => _FrameSize ??= GetValueProperty<uint>(GetBackstageElement()?.FrameSize);
     set => UpdateField(ref _FrameSize, value, nameof(FrameSize));
   }
 
@@ -42,7 +42,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.SourceFileReference))]
   public SourceReference? SourceFileReference
   {
-    get => _SourceFileReference ??= (SourceReference?)GetProperty<SourceReference?>(GetBackstageElement()?.SourceFileReference);
+    get => _SourceFileReference ??= GetObjectProperty<SourceReference>(GetBackstageElement()?.SourceFileReference);
     set => UpdateField(ref _SourceFileReference, value, nameof(SourceFileReference));
   }
 
@@ -55,7 +55,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginWidth))]
   public UInt32? MarginWidth
   {
-    get => _MarginWidth ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.MarginWidth);
+    get => _MarginWidth ??= GetValueProperty<uint>(GetBackstageElement()?.MarginWidth);
     set => UpdateField(ref _MarginWidth, value, nameof(MarginWidth));
   }
 
@@ -68,7 +68,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.MarginHeight))]
   public UInt32? MarginHeight
   {
-    get => _MarginHeight ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.MarginHeight);
+    get => _MarginHeight ??= GetValueProperty<uint>(GetBackstageElement()?.MarginHeight);
     set => UpdateField(ref _MarginHeight, value, nameof(MarginHeight));
   }
 
@@ -81,7 +81,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.ScrollbarVisibility))]
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
-    get => _ScrollbarVisibility ??= (FrameScrollbarVisibility?)GetProperty<FrameScrollbarVisibility?>(GetBackstageElement()?.ScrollbarVisibility);
+    get => _ScrollbarVisibility ??= GetObjectProperty<FrameScrollbarVisibility>(GetBackstageElement()?.ScrollbarVisibility);
     set => UpdateField(ref _ScrollbarVisibility, value, nameof(ScrollbarVisibility));
   }
 

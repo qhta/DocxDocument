@@ -15,7 +15,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Index))]
   public UInt32? Index
   {
-    get => _Index ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Index);
+    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 
@@ -28,7 +28,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Order))]
   public UInt32? Order
   {
-    get => _Order ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Order);
+    get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value, nameof(Order));
   }
 
@@ -41,7 +41,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => _SeriesText ??= (SeriesText?)GetProperty<SeriesText?>(GetBackstageElement()?.SeriesText);
+    get => _SeriesText ??= GetObjectProperty<SeriesText>(GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
   }
 
@@ -54,7 +54,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= (ChartShapeProperties?)GetProperty<ChartShapeProperties?>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -67,7 +67,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= (PictureOptions?)GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= GetObjectProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 
@@ -80,7 +80,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Explosion))]
   public UInt32? Explosion
   {
-    get => _Explosion ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Explosion);
+    get => _Explosion ??= GetValueProperty<uint>(GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value, nameof(Explosion));
   }
 

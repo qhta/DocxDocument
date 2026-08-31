@@ -16,7 +16,7 @@ public partial class HelpText: ModelElement<DXW.HelpText>
   [OpenXmlProperty(nameof(DXW.HelpText.Type))]
   public InfoTextType? Type
   {
-    get => _Type ??= (InfoTextType?)GetProperty<InfoTextType?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<InfoTextType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -29,7 +29,7 @@ public partial class HelpText: ModelElement<DXW.HelpText>
   [OpenXmlProperty(nameof(DXW.HelpText.Val))]
   public string? Val
   {
-    get => _Val ??= (string?)GetProperty<string?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<string>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

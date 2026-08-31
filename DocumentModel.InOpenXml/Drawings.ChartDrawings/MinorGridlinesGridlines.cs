@@ -15,7 +15,7 @@ public partial class MinorGridlinesGridlines: ModelElement<DXO16DCD.MinorGridlin
   [OpenXmlProperty(nameof(DXO16DCD.MinorGridlinesGridlines.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class MinorGridlinesGridlines: ModelElement<DXO16DCD.MinorGridlin
   [OpenXmlProperty(nameof(DXO16DCD.MinorGridlinesGridlines.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -15,7 +15,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= (ExtensionHandlingBehavior?)GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -28,7 +28,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
@@ -41,7 +41,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.FillColor))]
   public VmlColor? FillColor
   {
-    get => _FillColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
 
@@ -54,7 +54,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.ShadowColor))]
   public VmlColor? ShadowColor
   {
-    get => _ShadowColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.ShadowColor);
+    get => _ShadowColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.ShadowColor);
     set => UpdateField(ref _ShadowColor, value, nameof(ShadowColor));
   }
 
@@ -67,7 +67,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.ExtrusionColor))]
   public VmlColor? ExtrusionColor
   {
-    get => _ExtrusionColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.ExtrusionColor);
+    get => _ExtrusionColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.ExtrusionColor);
     set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
   }
 

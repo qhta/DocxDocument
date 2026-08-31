@@ -16,7 +16,7 @@ public partial class NoLineBreaksAfterKinsoku: ModelElement<DXW.NoLineBreaksAfte
   [OpenXmlProperty(nameof(DXW.NoLineBreaksAfterKinsoku.Language))]
   public string? Language
   {
-    get => _Language ??= (string?)GetProperty<string?>(GetBackstageElement()?.Language);
+    get => _Language ??= GetObjectProperty<string>(GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value, nameof(Language));
   }
 
@@ -29,7 +29,7 @@ public partial class NoLineBreaksAfterKinsoku: ModelElement<DXW.NoLineBreaksAfte
   [OpenXmlProperty(nameof(DXW.NoLineBreaksAfterKinsoku.Val))]
   public string? Val
   {
-    get => _Val ??= (string?)GetProperty<string?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<string>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

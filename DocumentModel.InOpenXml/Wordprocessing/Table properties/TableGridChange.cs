@@ -27,7 +27,7 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
   [OpenXmlProperty(nameof(DXW.TableGridChange.PreviousTableGrid))]
   public PreviousTableGrid? PreviousTableGrid
   {
-    get => _PreviousTableGrid ??= (PreviousTableGrid?)GetProperty<PreviousTableGrid?>(GetBackstageElement()?.PreviousTableGrid);
+    get => _PreviousTableGrid ??= GetObjectProperty<PreviousTableGrid>(GetBackstageElement()?.PreviousTableGrid);
     set => UpdateField(ref _PreviousTableGrid, value, nameof(PreviousTableGrid));
   }
 

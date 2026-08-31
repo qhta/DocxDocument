@@ -34,7 +34,7 @@ public partial class GeoChildEntitiesQueryResult: ModelElement<DXO16DCD.GeoChild
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQueryResult.GeoChildEntitiesQuery))]
   public GeoChildEntitiesQuery? GeoChildEntitiesQuery
   {
-    get => _GeoChildEntitiesQuery ??= (GeoChildEntitiesQuery?)GetProperty<GeoChildEntitiesQuery?>(GetBackstageElement()?.GeoChildEntitiesQuery);
+    get => _GeoChildEntitiesQuery ??= GetObjectProperty<GeoChildEntitiesQuery>(GetBackstageElement()?.GeoChildEntitiesQuery);
     set => UpdateField(ref _GeoChildEntitiesQuery, value, nameof(GeoChildEntitiesQuery));
   }
 
@@ -47,7 +47,7 @@ public partial class GeoChildEntitiesQueryResult: ModelElement<DXO16DCD.GeoChild
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQueryResult.GeoChildEntities))]
   public GeoChildEntities? GeoChildEntities
   {
-    get => _GeoChildEntities ??= (GeoChildEntities?)GetProperty<GeoChildEntities?>(GetBackstageElement()?.GeoChildEntities);
+    get => _GeoChildEntities ??= GetObjectProperty<GeoChildEntities>(GetBackstageElement()?.GeoChildEntities);
     set => UpdateField(ref _GeoChildEntities, value, nameof(GeoChildEntities));
   }
 

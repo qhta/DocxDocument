@@ -15,7 +15,7 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
   [OpenXmlProperty(nameof(DXD.ExtraColorScheme.ColorScheme))]
   public ColorScheme? ColorScheme
   {
-    get => _ColorScheme ??= (ColorScheme?)GetProperty<ColorScheme?>(GetBackstageElement()?.ColorScheme);
+    get => _ColorScheme ??= GetObjectProperty<ColorScheme>(GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value, nameof(ColorScheme));
   }
 
@@ -28,7 +28,7 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
   [OpenXmlProperty(nameof(DXD.ExtraColorScheme.ColorMap))]
   public ColorMap? ColorMap
   {
-    get => _ColorMap ??= (ColorMap?)GetProperty<ColorMap?>(GetBackstageElement()?.ColorMap);
+    get => _ColorMap ??= GetObjectProperty<ColorMap>(GetBackstageElement()?.ColorMap);
     set => UpdateField(ref _ColorMap, value, nameof(ColorMap));
   }
 

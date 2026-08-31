@@ -15,7 +15,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   [OpenXmlProperty(nameof(DXM.PreSubSuper.PreSubSuperProperties))]
   public PreSubSuperProperties? PreSubSuperProperties
   {
-    get => _PreSubSuperProperties ??= (PreSubSuperProperties?)GetProperty<PreSubSuperProperties?>(GetBackstageElement()?.PreSubSuperProperties);
+    get => _PreSubSuperProperties ??= GetObjectProperty<PreSubSuperProperties>(GetBackstageElement()?.PreSubSuperProperties);
     set => UpdateField(ref _PreSubSuperProperties, value, nameof(PreSubSuperProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   [OpenXmlProperty(nameof(DXM.PreSubSuper.SubArgument))]
   public SubArgument? SubArgument
   {
-    get => _SubArgument ??= (SubArgument?)GetProperty<SubArgument?>(GetBackstageElement()?.SubArgument);
+    get => _SubArgument ??= GetObjectProperty<SubArgument>(GetBackstageElement()?.SubArgument);
     set => UpdateField(ref _SubArgument, value, nameof(SubArgument));
   }
 
@@ -41,7 +41,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   [OpenXmlProperty(nameof(DXM.PreSubSuper.SuperArgument))]
   public SuperArgument? SuperArgument
   {
-    get => _SuperArgument ??= (SuperArgument?)GetProperty<SuperArgument?>(GetBackstageElement()?.SuperArgument);
+    get => _SuperArgument ??= GetObjectProperty<SuperArgument>(GetBackstageElement()?.SuperArgument);
     set => UpdateField(ref _SuperArgument, value, nameof(SuperArgument));
   }
 
@@ -54,7 +54,7 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
   [OpenXmlProperty(nameof(DXM.PreSubSuper.Base))]
   public Base? Base
   {
-    get => _Base ??= (Base?)GetProperty<Base?>(GetBackstageElement()?.Base);
+    get => _Base ??= GetObjectProperty<Base>(GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 

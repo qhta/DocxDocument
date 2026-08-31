@@ -28,7 +28,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlProperty(nameof(DXDC.NumberReference.NumberingCache))]
   public NumberingCache? NumberingCache
   {
-    get => _NumberingCache ??= (NumberingCache?)GetProperty<NumberingCache?>(GetBackstageElement()?.NumberingCache);
+    get => _NumberingCache ??= GetObjectProperty<NumberingCache>(GetBackstageElement()?.NumberingCache);
     set => UpdateField(ref _NumberingCache, value, nameof(NumberingCache));
   }
 

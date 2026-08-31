@@ -144,7 +144,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.BoxStyle))]
   public BoxStyle? BoxStyle
   {
-    get => _BoxStyle ??= (BoxStyle?)GetProperty<BoxStyle?>(GetBackstageElement()?.BoxStyle);
+    get => _BoxStyle ??= GetValueProperty<BoxStyle>(GetBackstageElement()?.BoxStyle);
     set => UpdateField(ref _BoxStyle, value, nameof(BoxStyle));
   }
   private BoxStyle? _BoxStyle;

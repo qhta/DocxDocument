@@ -300,7 +300,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.BackstageGroups))]
   public BackstageGroups? BackstageGroups
   {
-    get => _BackstageGroups ??= (BackstageGroups?)GetProperty<BackstageGroups?>(GetBackstageElement()?.BackstageGroups);
+    get => _BackstageGroups ??= GetObjectProperty<BackstageGroups>(GetBackstageElement()?.BackstageGroups);
     set => UpdateField(ref _BackstageGroups, value, nameof(BackstageGroups));
   }
   private BackstageGroups? _BackstageGroups;
@@ -312,7 +312,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SimpleGroups))]
   public SimpleGroups? SimpleGroups
   {
-    get => _SimpleGroups ??= (SimpleGroups?)GetProperty<SimpleGroups?>(GetBackstageElement()?.SimpleGroups);
+    get => _SimpleGroups ??= GetObjectProperty<SimpleGroups>(GetBackstageElement()?.SimpleGroups);
     set => UpdateField(ref _SimpleGroups, value, nameof(SimpleGroups));
   }
   private SimpleGroups? _SimpleGroups;

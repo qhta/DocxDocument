@@ -15,7 +15,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.LineReference))]
   public LineReference? LineReference
   {
-    get => _LineReference ??= (LineReference?)GetProperty<LineReference?>(GetBackstageElement()?.LineReference);
+    get => _LineReference ??= GetObjectProperty<LineReference>(GetBackstageElement()?.LineReference);
     set => UpdateField(ref _LineReference, value, nameof(LineReference));
   }
 
@@ -28,7 +28,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.FillReference))]
   public FillReference? FillReference
   {
-    get => _FillReference ??= (FillReference?)GetProperty<FillReference?>(GetBackstageElement()?.FillReference);
+    get => _FillReference ??= GetObjectProperty<FillReference>(GetBackstageElement()?.FillReference);
     set => UpdateField(ref _FillReference, value, nameof(FillReference));
   }
 
@@ -41,7 +41,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.EffectReference))]
   public EffectReference? EffectReference
   {
-    get => _EffectReference ??= (EffectReference?)GetProperty<EffectReference?>(GetBackstageElement()?.EffectReference);
+    get => _EffectReference ??= GetObjectProperty<EffectReference>(GetBackstageElement()?.EffectReference);
     set => UpdateField(ref _EffectReference, value, nameof(EffectReference));
   }
 
@@ -54,7 +54,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   [OpenXmlProperty(nameof(DXDCD.Style.FontReference))]
   public FontReference? FontReference
   {
-    get => _FontReference ??= (FontReference?)GetProperty<FontReference?>(GetBackstageElement()?.FontReference);
+    get => _FontReference ??= GetObjectProperty<FontReference>(GetBackstageElement()?.FontReference);
     set => UpdateField(ref _FontReference, value, nameof(FontReference));
   }
 

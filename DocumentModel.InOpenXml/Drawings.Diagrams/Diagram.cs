@@ -28,7 +28,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   [OpenXmlProperty(nameof(DXD.Diagram.BuildStep))]
   public DiagramBuildStep? BuildStep
   {
-    get => _BuildStep ??= (DiagramBuildStep?)GetProperty<DiagramBuildStep?>(GetBackstageElement()?.BuildStep);
+    get => _BuildStep ??= GetObjectProperty<DiagramBuildStep>(GetBackstageElement()?.BuildStep);
     set => UpdateField(ref _BuildStep, value, nameof(BuildStep));
   }
 

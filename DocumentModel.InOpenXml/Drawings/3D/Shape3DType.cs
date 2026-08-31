@@ -15,7 +15,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.Z))]
   public Int64? Z
   {
-    get => _Z ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Z);
+    get => _Z ??= GetObjectProperty<Int64>(GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value, nameof(Z));
   }
 
@@ -28,7 +28,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => _ExtrusionHeight ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ExtrusionHeight);
+    get => _ExtrusionHeight ??= GetObjectProperty<Int64>(GetBackstageElement()?.ExtrusionHeight);
     set => UpdateField(ref _ExtrusionHeight, value, nameof(ExtrusionHeight));
   }
 
@@ -41,7 +41,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => _ContourWidth ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.ContourWidth);
+    get => _ContourWidth ??= GetObjectProperty<Int64>(GetBackstageElement()?.ContourWidth);
     set => UpdateField(ref _ContourWidth, value, nameof(ContourWidth));
   }
 
@@ -54,7 +54,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => _PresetMaterial ??= (PresetMaterial?)GetProperty<PresetMaterial?>(GetBackstageElement()?.PresetMaterial);
+    get => _PresetMaterial ??= GetObjectProperty<PresetMaterial>(GetBackstageElement()?.PresetMaterial);
     set => UpdateField(ref _PresetMaterial, value, nameof(PresetMaterial));
   }
 
@@ -67,7 +67,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelTop))]
   public Bevel? BevelTop
   {
-    get => _BevelTop ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelTop);
+    get => _BevelTop ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelTop);
     set => UpdateField(ref _BevelTop, value, nameof(BevelTop));
   }
 
@@ -80,7 +80,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelBottom))]
   public Bevel? BevelBottom
   {
-    get => _BevelBottom ??= (Bevel?)GetProperty<Bevel?>(GetBackstageElement()?.BevelBottom);
+    get => _BevelBottom ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelBottom);
     set => UpdateField(ref _BevelBottom, value, nameof(BevelBottom));
   }
 
@@ -93,7 +93,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
-    get => _ExtrusionColor ??= (ExtrusionColor?)GetProperty<ExtrusionColor?>(GetBackstageElement()?.ExtrusionColor);
+    get => _ExtrusionColor ??= GetObjectProperty<ExtrusionColor>(GetBackstageElement()?.ExtrusionColor);
     set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
   }
 
@@ -106,7 +106,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourColor))]
   public ContourColor? ContourColor
   {
-    get => _ContourColor ??= (ContourColor?)GetProperty<ContourColor?>(GetBackstageElement()?.ContourColor);
+    get => _ContourColor ??= GetObjectProperty<ContourColor>(GetBackstageElement()?.ContourColor);
     set => UpdateField(ref _ContourColor, value, nameof(ContourColor));
   }
 
@@ -119,7 +119,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

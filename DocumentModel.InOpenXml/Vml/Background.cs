@@ -41,7 +41,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fillcolor))]
   public VmlColor? FillColor
   {
-    get => _fillColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.Fillcolor);
+    get => _fillColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Fillcolor);
     set => UpdateField(ref _fillColor, value, nameof(FillColor));
   }
 
@@ -54,7 +54,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -67,7 +67,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => _PureBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.PureBlackWhiteMode);
+    get => _PureBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value, nameof(PureBlackWhiteMode));
   }
 
@@ -80,7 +80,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => _NormalBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.NormalBlackWhiteMode);
+    get => _NormalBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value, nameof(NormalBlackWhiteMode));
   }
 
@@ -93,7 +93,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.TargetScreenSize))]
   public ScreenSize? TargetScreenSize
   {
-    get => _TargetScreenSize ??= (ScreenSize?)GetProperty<ScreenSize?>(GetBackstageElement()?.TargetScreenSize);
+    get => _TargetScreenSize ??= GetObjectProperty<ScreenSize>(GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value, nameof(TargetScreenSize));
   }
 
@@ -106,7 +106,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fill))]
   public Fill? Fill
   {
-    get => _Fill ??= (Fill?)GetProperty<Fill?>(GetBackstageElement()?.Fill);
+    get => _Fill ??= GetObjectProperty<Fill>(GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 

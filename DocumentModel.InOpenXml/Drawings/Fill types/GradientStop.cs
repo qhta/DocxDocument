@@ -15,7 +15,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   [OpenXmlProperty(nameof(DXD.GradientStop.Position))]
   public Percentage? Position
   {
-    get => _Position ??= (Percentage?)GetProperty<Percentage?>(GetBackstageElement()?.Position);
+    get => _Position ??= GetObjectProperty<Percentage>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 
@@ -28,7 +28,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   [OpenXmlProperty(nameof(DXD.GradientStop.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => _color ??= (ColorType?)GetProperty<ColorType?>(GetBackstageElement()?.RgbColorModelPercentage);
+    get => _color ??= GetObjectProperty<ColorType>(GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _color, value, nameof(Color));
   }
 

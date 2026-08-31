@@ -187,7 +187,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.RegroupId))]
   public Int64? RegroupId
   {
-    get => _RegroupId ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.RegroupId);
+    get => _RegroupId ??= GetObjectProperty<Int64>(GetBackstageElement()?.RegroupId);
     set => UpdateField(ref _RegroupId, value, nameof(RegroupId));
   }
 
@@ -291,7 +291,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => _HorizontalPercentage ??= (Single?)GetProperty<Single?>(GetBackstageElement()?.HorizontalPercentage);
+    get => _HorizontalPercentage ??= GetObjectProperty<Single>(GetBackstageElement()?.HorizontalPercentage);
     set => UpdateField(ref _HorizontalPercentage, value, nameof(HorizontalPercentage));
   }
 
@@ -304,7 +304,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => _HorizontalAlignment ??= (HorizontalRuleAlignment?)GetProperty<HorizontalRuleAlignment?>(GetBackstageElement()?.HorizontalAlignment);
+    get => _HorizontalAlignment ??= GetObjectProperty<HorizontalRuleAlignment>(GetBackstageElement()?.HorizontalAlignment);
     set => UpdateField(ref _HorizontalAlignment, value, nameof(HorizontalAlignment));
   }
 
@@ -408,7 +408,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => _DiagramLayout ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayout);
+    get => _DiagramLayout ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramLayout);
     set => UpdateField(ref _DiagramLayout, value, nameof(DiagramLayout));
   }
 
@@ -421,7 +421,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => _DiagramNodeKind ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramNodeKind);
+    get => _DiagramNodeKind ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramNodeKind);
     set => UpdateField(ref _DiagramNodeKind, value, nameof(DiagramNodeKind));
   }
 
@@ -434,7 +434,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => _DiagramLayoutMostRecentUsed ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    get => _DiagramLayoutMostRecentUsed ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
     set => UpdateField(ref _DiagramLayoutMostRecentUsed, value, nameof(DiagramLayoutMostRecentUsed));
   }
 
@@ -447,7 +447,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= (InsetMargin?)GetProperty<InsetMargin?>(GetBackstageElement()?.InsetMode);
+    get => _InsetMode ??= GetObjectProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value, nameof(InsetMode));
   }
 
@@ -538,7 +538,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => _OptionalNumber ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.OptionalNumber);
+    get => _OptionalNumber ??= GetObjectProperty<Int32>(GetBackstageElement()?.OptionalNumber);
     set => UpdateField(ref _OptionalNumber, value, nameof(OptionalNumber));
   }
 
@@ -551,7 +551,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => _ConnectorType ??= (ConnectorType?)GetProperty<ConnectorType?>(GetBackstageElement()?.ConnectorType);
+    get => _ConnectorType ??= GetObjectProperty<ConnectorType>(GetBackstageElement()?.ConnectorType);
     set => UpdateField(ref _ConnectorType, value, nameof(ConnectorType));
   }
 
@@ -564,7 +564,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -577,7 +577,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => _PureBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.PureBlackWhiteMode);
+    get => _PureBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value, nameof(PureBlackWhiteMode));
   }
 
@@ -590,7 +590,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => _NormalBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.NormalBlackWhiteMode);
+    get => _NormalBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value, nameof(NormalBlackWhiteMode));
   }
 
@@ -681,7 +681,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => _GfxData ??= (Base64Binary?)GetProperty<Base64Binary?>(GetBackstageElement()?.Gfxdata);
+    get => _GfxData ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value, nameof(GfxData));
   }
 

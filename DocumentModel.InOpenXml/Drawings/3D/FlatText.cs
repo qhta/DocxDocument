@@ -12,6 +12,6 @@ public partial class FlatText : ModelElement<DXD.FlatText>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FlatText.Z))]
- public Int64? Z { get => _Z ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Z); set => UpdateField(ref _Z, value, nameof(Z)); }
+ public Int64? Z { get => _Z ??= GetObjectProperty<Int64>(GetBackstageElement()?.Z); set => UpdateField(ref _Z, value, nameof(Z)); }
  private Int64? _Z;
 }

@@ -15,7 +15,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
   public ScatterStyle? ScatterStyle
   {
-    get => _ScatterStyle ??= (ScatterStyle?)GetProperty<ScatterStyle?>(GetBackstageElement()?.ScatterStyle);
+    get => _ScatterStyle ??= GetObjectProperty<ScatterStyle>(GetBackstageElement()?.ScatterStyle);
     set => UpdateField(ref _ScatterStyle, value, nameof(ScatterStyle));
   }
 

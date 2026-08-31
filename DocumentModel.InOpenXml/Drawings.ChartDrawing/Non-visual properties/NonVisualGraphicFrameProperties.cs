@@ -16,7 +16,7 @@ public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisu
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties ??=
-      (NonVisualDrawingProperties?)GetProperty<NonVisualDrawingProperties?>(GetBackstageElement()?.NonVisualDrawingProperties);
+      GetObjectProperty<NonVisualDrawingProperties>(GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
   }
 
@@ -30,7 +30,7 @@ public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisu
   public NonVisualGraphicFrameDrawingProperties? NonVisualGraphicFrameDrawingProperties
   {
     get => _NonVisualGraphicFrameDrawingProperties ??=
-      (NonVisualGraphicFrameDrawingProperties?)GetProperty<NonVisualGraphicFrameDrawingProperties?>(
+      GetObjectProperty<NonVisualGraphicFrameDrawingProperties>(
         GetBackstageElement()?.NonVisualGraphicFrameDrawingProperties);
     set => UpdateField(ref _NonVisualGraphicFrameDrawingProperties, value,
       nameof(NonVisualGraphicFrameDrawingProperties));

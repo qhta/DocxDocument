@@ -15,7 +15,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= (ExtensionHandlingBehavior?)GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -28,7 +28,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.ShapeIdMap))]
   public ShapeIdMap? ShapeIdMap
   {
-    get => _ShapeIdMap ??= (ShapeIdMap?)GetProperty<ShapeIdMap?>(GetBackstageElement()?.ShapeIdMap);
+    get => _ShapeIdMap ??= GetObjectProperty<ShapeIdMap>(GetBackstageElement()?.ShapeIdMap);
     set => UpdateField(ref _ShapeIdMap, value, nameof(ShapeIdMap));
   }
 
@@ -41,7 +41,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.RegroupTable))]
   public RegroupTable? RegroupTable
   {
-    get => _RegroupTable ??= (RegroupTable?)GetProperty<RegroupTable?>(GetBackstageElement()?.RegroupTable);
+    get => _RegroupTable ??= GetObjectProperty<RegroupTable>(GetBackstageElement()?.RegroupTable);
     set => UpdateField(ref _RegroupTable, value, nameof(RegroupTable));
   }
 
@@ -54,7 +54,7 @@ public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
   [OpenXmlProperty(nameof(DXVO.ShapeLayout.Rules))]
   public Rules? Rules
   {
-    get => _Rules ??= (Rules?)GetProperty<Rules?>(GetBackstageElement()?.Rules);
+    get => _Rules ??= GetObjectProperty<Rules>(GetBackstageElement()?.Rules);
     set => UpdateField(ref _Rules, value, nameof(Rules));
   }
 

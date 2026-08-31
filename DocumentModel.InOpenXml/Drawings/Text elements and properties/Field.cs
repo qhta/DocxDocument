@@ -45,7 +45,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= (RunProperties?)GetProperty<RunProperties?>(GetBackstageElement()?.RunProperties);
+    get => _RunProperties ??= GetObjectProperty<RunProperties>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 
@@ -58,7 +58,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties ??= (ParagraphProperties?)GetProperty<ParagraphProperties?>(GetBackstageElement()?.ParagraphProperties);
+    get => _ParagraphProperties ??= GetObjectProperty<ParagraphProperties>(GetBackstageElement()?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
 

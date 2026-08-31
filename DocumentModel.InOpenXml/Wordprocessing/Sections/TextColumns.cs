@@ -29,7 +29,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   [OpenXmlProperty(nameof(DXW.Columns.Space))]
   public Twips? Space
   {
-    get => _Space ??= (Twips?)GetProperty<Twips?>(GetBackstageElement()?.Space);
+    get => _Space ??= GetObjectProperty<Twips>(GetBackstageElement()?.Space);
     set => UpdateField(ref _Space, value, nameof(Space));
   }
 

@@ -13585,7 +13585,7 @@
             Key is assigned to autotext.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.KeyCategory.GroupStyle">
+        <member name="F:DocumentModel.Wordprocessing.KeyCategory.Style">
             <summary>
             Key is assigned to a style.
             </summary>

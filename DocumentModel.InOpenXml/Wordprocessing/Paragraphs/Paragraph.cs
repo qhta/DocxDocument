@@ -51,7 +51,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphId), DirectAccess = true)]
   public HexInt? ParagraphId
   {
-    get => _ParagraphId ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.ParagraphId);
+    get => _ParagraphId ??= GetObjectProperty<HexInt>(_openXmlParagraph!.ParagraphId);
     set => UpdateField(ref _ParagraphId, value, nameof(ParagraphId));
   }
 
@@ -64,7 +64,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.TextId))]
   public HexInt? TextId
   {
-    get => _TextId ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.TextId);
+    get => _TextId ??= GetObjectProperty<HexInt>(_openXmlParagraph!.TextId);
     set => UpdateField(ref _TextId, value, nameof(TextId));
   }
 
@@ -77,7 +77,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphAddition))]
   public HexInt? RsidParagraphAddition
   {
-    get => _RsidParagraphAddition ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.RsidParagraphAddition);
+    get => _RsidParagraphAddition ??= GetObjectProperty<HexInt>(_openXmlParagraph!.RsidParagraphAddition);
     set => UpdateField(ref _RsidParagraphAddition, value, nameof(RsidParagraphAddition));
   }
 
@@ -90,7 +90,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphDeletion))]
   public HexInt? RsidParagraphDeletion
   {
-    get => _RsidParagraphDeletion ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.RsidParagraphDeletion);
+    get => _RsidParagraphDeletion ??= GetObjectProperty<HexInt>(_openXmlParagraph!.RsidParagraphDeletion);
     set => UpdateField(ref _RsidParagraphDeletion, value, nameof(RsidParagraphDeletion));
   }
 
@@ -103,7 +103,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphProperties))]
   public HexInt? RsidParagraphProperties
   {
-    get => _RsidParagraphProperties ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.RsidParagraphProperties);
+    get => _RsidParagraphProperties ??= GetObjectProperty<HexInt>(_openXmlParagraph!.RsidParagraphProperties);
     set => UpdateField(ref _RsidParagraphProperties, value, nameof(RsidParagraphProperties));
   }
 
@@ -116,7 +116,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidRunAdditionDefault))]
   public HexInt? RsidRunAdditionDefault
   {
-    get => _RsidRunAdditionDefault ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.RsidRunAdditionDefault);
+    get => _RsidRunAdditionDefault ??= GetObjectProperty<HexInt>(_openXmlParagraph!.RsidRunAdditionDefault);
     set => UpdateField(ref _RsidRunAdditionDefault, value, nameof(RsidRunAdditionDefault));
   }
 
@@ -129,7 +129,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.RsidParagraphMarkRevision))]
   public HexInt? RsidParagraphMarkRevision
   {
-    get => _RsidParagraphMarkRevision ??= (HexInt?)GetProperty<HexInt?>(_openXmlParagraph!.RsidParagraphMarkRevision);
+    get => _RsidParagraphMarkRevision ??= GetObjectProperty<HexInt>(_openXmlParagraph!.RsidParagraphMarkRevision);
     set => UpdateField(ref _RsidParagraphMarkRevision, value, nameof(RsidParagraphMarkRevision));
   }
 
@@ -163,7 +163,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties ??= (ParagraphProperties?)GetProperty<ParagraphProperties?>(_openXmlParagraph?.ParagraphProperties);
+    get => _ParagraphProperties ??= GetObjectProperty<ParagraphProperties>(_openXmlParagraph?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
 

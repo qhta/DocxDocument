@@ -16,7 +16,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Left))]
   public Int32? Left
   {
-    get => _Left ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Left);
+    get => _Left ??= GetObjectProperty<Int32>(GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value, nameof(Left));
   }
 
@@ -29,7 +29,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Top))]
   public Int32? Top
   {
-    get => _Top ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Top);
+    get => _Top ??= GetObjectProperty<Int32>(GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value, nameof(Top));
   }
 
@@ -42,7 +42,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Right))]
   public Int32? Right
   {
-    get => _Right ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Right);
+    get => _Right ??= GetObjectProperty<Int32>(GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value, nameof(Right));
   }
 
@@ -55,7 +55,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Bottom))]
   public Int32? Bottom
   {
-    get => _Bottom ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Bottom);
+    get => _Bottom ??= GetObjectProperty<Int32>(GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value, nameof(Bottom));
   }
 

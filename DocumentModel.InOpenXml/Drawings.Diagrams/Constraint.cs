@@ -15,7 +15,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Type))]
   public ConstraintType? Type
   {
-    get => _Type ??= (ConstraintType?)GetProperty<ConstraintType?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<ConstraintType>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -28,7 +28,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.For))]
   public ConstraintRelationship? For
   {
-    get => _For ??= (ConstraintRelationship?)GetProperty<ConstraintRelationship?>(GetBackstageElement()?.For);
+    get => _For ??= GetObjectProperty<ConstraintRelationship>(GetBackstageElement()?.For);
     set => UpdateField(ref _For, value, nameof(For));
   }
 
@@ -54,7 +54,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= (ElementType?)GetProperty<ElementType?>(GetBackstageElement()?.PointType);
+    get => _PointType ??= GetObjectProperty<ElementType>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
 
@@ -67,7 +67,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceType))]
   public Constraint? ReferenceType
   {
-    get => _ReferenceType ??= (Constraint?)GetProperty<Constraint?>(GetBackstageElement()?.ReferenceType);
+    get => _ReferenceType ??= GetObjectProperty<Constraint>(GetBackstageElement()?.ReferenceType);
     set => UpdateField(ref _ReferenceType, value, nameof(ReferenceType));
   }
 
@@ -80,7 +80,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceFor))]
   public ConstraintRelationship? ReferenceFor
   {
-    get => _ReferenceFor ??= (ConstraintRelationship?)GetProperty<ConstraintRelationship?>(GetBackstageElement()?.ReferenceFor);
+    get => _ReferenceFor ??= GetObjectProperty<ConstraintRelationship>(GetBackstageElement()?.ReferenceFor);
     set => UpdateField(ref _ReferenceFor, value, nameof(ReferenceFor));
   }
 
@@ -106,7 +106,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferencePointType))]
   public ElementType? ReferencePointType
   {
-    get => _ReferencePointType ??= (ElementType?)GetProperty<ElementType?>(GetBackstageElement()?.ReferencePointType);
+    get => _ReferencePointType ??= GetObjectProperty<ElementType>(GetBackstageElement()?.ReferencePointType);
     set => UpdateField(ref _ReferencePointType, value, nameof(ReferencePointType));
   }
 
@@ -119,7 +119,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Operator))]
   public BoolOperator? Operator
   {
-    get => _Operator ??= (BoolOperator?)GetProperty<BoolOperator?>(GetBackstageElement()?.Operator);
+    get => _Operator ??= GetObjectProperty<BoolOperator>(GetBackstageElement()?.Operator);
     set => UpdateField(ref _Operator, value, nameof(Operator));
   }
 
@@ -132,7 +132,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Val))]
   public Double? Val
   {
-    get => _Val ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<Double>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 
@@ -145,7 +145,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Fact))]
   public Double? Fact
   {
-    get => _Fact ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Fact);
+    get => _Fact ??= GetObjectProperty<Double>(GetBackstageElement()?.Fact);
     set => UpdateField(ref _Fact, value, nameof(Fact));
   }
 
@@ -158,7 +158,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

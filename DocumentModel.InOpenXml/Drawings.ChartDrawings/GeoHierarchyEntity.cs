@@ -51,7 +51,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityType))]
-  public EntityTypeEnum? EntityType { get => _EntityType ??= (EntityTypeEnum?)GetProperty<EntityTypeEnum?>(GetBackstageElement()?.EntityType); set => UpdateField(ref _EntityType, value, nameof(EntityType)); }
+  public EntityTypeEnum? EntityType { get => _EntityType ??= GetObjectProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType); set => UpdateField(ref _EntityType, value, nameof(EntityType)); }
 
   private EntityTypeEnum? _EntityType;
 }

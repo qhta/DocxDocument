@@ -55,7 +55,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureFormat))]
   public PictureFormat? PictureFormat
   {
-    get => _PictureFormat ??= (PictureFormat?)GetProperty<PictureFormat?>(GetBackstageElement()?.PictureFormat);
+    get => _PictureFormat ??= GetObjectProperty<PictureFormat>(GetBackstageElement()?.PictureFormat);
     set => UpdateField(ref _PictureFormat, value, nameof(PictureFormat));
   }
 
@@ -68,7 +68,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureStackUnit))]
   public Double? PictureStackUnit
   {
-    get => _PictureStackUnit ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.PictureStackUnit);
+    get => _PictureStackUnit ??= GetObjectProperty<Double>(GetBackstageElement()?.PictureStackUnit);
     set => UpdateField(ref _PictureStackUnit, value, nameof(PictureStackUnit));
   }
 

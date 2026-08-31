@@ -11,7 +11,7 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.LatinFont))]
- public TextFontType? LatinFont { get => _LatinFont ??= (TextFontType?)GetProperty<TextFontType?>((GetUpdatableElement() as DXD.FontCollectionType)?.LatinFont); set => UpdateField(ref _LatinFont, value, nameof(LatinFont)); }
+ public TextFontType? LatinFont { get => _LatinFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.LatinFont); set => UpdateField(ref _LatinFont, value, nameof(LatinFont)); }
  private TextFontType? _LatinFont;
 
  /// <summary>
@@ -19,7 +19,7 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.EastAsianFont))]
- public TextFontType? EastAsianFont { get => _EastAsianFont ??= (TextFontType?)GetProperty<TextFontType?>((GetUpdatableElement() as DXD.FontCollectionType)?.EastAsianFont); set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont)); }
+ public TextFontType? EastAsianFont { get => _EastAsianFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.EastAsianFont); set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont)); }
  private TextFontType? _EastAsianFont;
 
  /// <summary>
@@ -27,6 +27,6 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.ComplexScriptFont))]
- public TextFontType? ComplexScriptFont { get => _ComplexScriptFont ??= (TextFontType?)GetProperty<TextFontType?>((GetUpdatableElement() as DXD.FontCollectionType)?.ComplexScriptFont); set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont)); }
+ public TextFontType? ComplexScriptFont { get => _ComplexScriptFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.ComplexScriptFont); set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont)); }
  private TextFontType? _ComplexScriptFont;
 }

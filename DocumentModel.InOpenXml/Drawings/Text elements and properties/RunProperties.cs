@@ -15,7 +15,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   [OpenXmlProperty(nameof(DXD.RunProperties.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= (LineProperties?)GetProperty<LineProperties?>(GetBackstageElement()?.Outline);
+    get => _Outline ??= GetObjectProperty<LineProperties>(GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
 
@@ -67,7 +67,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   [OpenXmlProperty(nameof(DXD.RunProperties.Underline))]
   public LineProperties? Underline
   {
-    get => _Underline ??= (LineProperties?)GetProperty<LineProperties?>(GetBackstageElement()?.Underline);
+    get => _Underline ??= GetObjectProperty<LineProperties>(GetBackstageElement()?.Underline);
     set => UpdateField(ref _Underline, value, nameof(Underline));
   }
 

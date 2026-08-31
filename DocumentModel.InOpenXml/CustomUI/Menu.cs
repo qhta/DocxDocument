@@ -31,7 +31,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Size))]
   public Size? Size
   {
-    get => _Size ??= (Size?)GetProperty<Size?>(GetBackstageElement()?.Size);
+    get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value, nameof(Size));
   }
   private Size? _Size;
@@ -55,7 +55,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => _ItemSize ??= (ItemSize?)GetProperty<ItemSize?>(GetBackstageElement()?.ItemSize);
+    get => _ItemSize ??= GetValueProperty<ItemSize>(GetBackstageElement()?.ItemSize);
     set => UpdateField(ref _ItemSize, value, nameof(ItemSize));
   }
   private ItemSize? _ItemSize;

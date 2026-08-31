@@ -16,7 +16,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   [OpenXmlProperty(nameof(DXOD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackWhiteMode?)GetProperty<BlackWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 

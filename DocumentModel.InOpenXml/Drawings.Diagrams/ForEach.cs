@@ -75,7 +75,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Start))]
   public Int32? Start
   {
-    get => _Start ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Start);
+    get => _Start ??= GetObjectProperty<Int32>(GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value, nameof(Start));
   }
   private Int32? _Start;
@@ -87,7 +87,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Count))]
   public UInt32? Count
   {
-    get => _Count ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Count);
+    get => _Count ??= GetValueProperty<uint>(GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value, nameof(Count));
   }
   private UInt32? _Count;
@@ -99,7 +99,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Step))]
   public Int32? Step
   {
-    get => _Step ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Step);
+    get => _Step ??= GetObjectProperty<Int32>(GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value, nameof(Step));
   }
   private Int32? _Step;

@@ -17,7 +17,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Size))]
   public Size? Size
   {
-    get => _Size ??= (Size?)GetProperty<Size?>(GetBackstageElement()?.Size);
+    get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value, nameof(Size));
   }
   private Size? _Size;

@@ -16,7 +16,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.DurableId))]
   public HexInt? DurableId
   {
-    get => _DurableId ??= (HexInt?)GetProperty<HexInt?>(GetBackstageElement()?.DurableId);
+    get => _DurableId ??= GetObjectProperty<HexInt>(GetBackstageElement()?.DurableId);
     set => UpdateField(ref _DurableId, value, nameof(DurableId));
   }
 
@@ -55,7 +55,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

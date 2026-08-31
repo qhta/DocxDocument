@@ -187,7 +187,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.RegroupId))]
   public Int64? RegroupId
   {
-    get => _RegroupId ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.RegroupId);
+    get => _RegroupId ??= GetObjectProperty<Int64>(GetBackstageElement()?.RegroupId);
     set => UpdateField(ref _RegroupId, value, nameof(RegroupId));
   }
 
@@ -291,7 +291,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => _HorizontalPercentage ??= (Single?)GetProperty<Single?>(GetBackstageElement()?.HorizontalPercentage);
+    get => _HorizontalPercentage ??= GetObjectProperty<Single>(GetBackstageElement()?.HorizontalPercentage);
     set => UpdateField(ref _HorizontalPercentage, value, nameof(HorizontalPercentage));
   }
 
@@ -304,7 +304,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => _HorizontalAlignment ??= (HorizontalRuleAlignment?)GetProperty<HorizontalRuleAlignment?>(GetBackstageElement()?.HorizontalAlignment);
+    get => _HorizontalAlignment ??= GetObjectProperty<HorizontalRuleAlignment>(GetBackstageElement()?.HorizontalAlignment);
     set => UpdateField(ref _HorizontalAlignment, value, nameof(HorizontalAlignment));
   }
 
@@ -356,7 +356,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => _BorderTopColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderTopColor);
+    get => _BorderTopColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value, nameof(BorderTopColor));
   }
 
@@ -369,7 +369,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => _BorderLeftColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderLeftColor);
+    get => _BorderLeftColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value, nameof(BorderLeftColor));
   }
 
@@ -382,7 +382,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => _BorderBottomColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderBottomColor);
+    get => _BorderBottomColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value, nameof(BorderBottomColor));
   }
 
@@ -395,7 +395,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => _BorderRightColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.BorderRightColor);
+    get => _BorderRightColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value, nameof(BorderRightColor));
   }
 
@@ -408,7 +408,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => _DiagramLayout ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayout);
+    get => _DiagramLayout ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramLayout);
     set => UpdateField(ref _DiagramLayout, value, nameof(DiagramLayout));
   }
 
@@ -421,7 +421,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => _DiagramNodeKind ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramNodeKind);
+    get => _DiagramNodeKind ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramNodeKind);
     set => UpdateField(ref _DiagramNodeKind, value, nameof(DiagramNodeKind));
   }
 
@@ -434,7 +434,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => _DiagramLayoutMostRecentUsed ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    get => _DiagramLayoutMostRecentUsed ??= GetObjectProperty<Int64>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
     set => UpdateField(ref _DiagramLayoutMostRecentUsed, value, nameof(DiagramLayoutMostRecentUsed));
   }
 
@@ -447,7 +447,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= (InsetMargin?)GetProperty<InsetMargin?>(GetBackstageElement()?.InsetMode);
+    get => _InsetMode ??= GetObjectProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value, nameof(InsetMode));
   }
 
@@ -473,7 +473,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.FillColor))]
   public VmlColor? FillColor
   {
-    get => _FillColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
 
@@ -499,7 +499,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= (VmlColor?)GetProperty<VmlColor?>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
@@ -538,7 +538,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => _OptionalNumber ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.OptionalNumber);
+    get => _OptionalNumber ??= GetObjectProperty<Int32>(GetBackstageElement()?.OptionalNumber);
     set => UpdateField(ref _OptionalNumber, value, nameof(OptionalNumber));
   }
 
@@ -551,7 +551,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => _ConnectorType ??= (ConnectorType?)GetProperty<ConnectorType?>(GetBackstageElement()?.ConnectorType);
+    get => _ConnectorType ??= GetObjectProperty<ConnectorType>(GetBackstageElement()?.ConnectorType);
     set => UpdateField(ref _ConnectorType, value, nameof(ConnectorType));
   }
 
@@ -564,7 +564,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.BlackWhiteMode);
+    get => _BlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
   }
 
@@ -577,7 +577,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => _PureBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.PureBlackWhiteMode);
+    get => _PureBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value, nameof(PureBlackWhiteMode));
   }
 
@@ -590,7 +590,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => _NormalBlackWhiteMode ??= (BlackAndWhiteMode?)GetProperty<BlackAndWhiteMode?>(GetBackstageElement()?.NormalBlackWhiteMode);
+    get => _NormalBlackWhiteMode ??= GetObjectProperty<BlackAndWhiteMode>(GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value, nameof(NormalBlackWhiteMode));
   }
 
@@ -681,7 +681,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => _GfxData ??= (Base64Binary?)GetProperty<Base64Binary?>(GetBackstageElement()?.Gfxdata);
+    get => _GfxData ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value, nameof(GfxData));
   }
 

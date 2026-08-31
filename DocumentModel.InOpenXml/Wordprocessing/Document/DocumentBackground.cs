@@ -16,7 +16,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Color))]
   public WordColor? Color
   {
-    get => _Color ??= (WordColor?)GetProperty<WordColor?>(GetBackstageElement()?.Color);
+    get => _Color ??= GetObjectProperty<WordColor>(GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 

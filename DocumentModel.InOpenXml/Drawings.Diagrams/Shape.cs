@@ -15,7 +15,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Rotation))]
   public Double? Rotation
   {
-    get => _Rotation ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Rotation);
+    get => _Rotation ??= GetObjectProperty<Double>(GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
 
@@ -54,7 +54,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ZOrderOffset))]
   public Int32? ZOrderOffset
   {
-    get => _ZOrderOffset ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.ZOrderOffset);
+    get => _ZOrderOffset ??= GetObjectProperty<Int32>(GetBackstageElement()?.ZOrderOffset);
     set => UpdateField(ref _ZOrderOffset, value, nameof(ZOrderOffset));
   }
 
@@ -106,7 +106,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.AdjustList))]
   public AdjustList? AdjustList
   {
-    get => _AdjustList ??= (AdjustList?)GetProperty<AdjustList?>(GetBackstageElement()?.AdjustList);
+    get => _AdjustList ??= GetObjectProperty<AdjustList>(GetBackstageElement()?.AdjustList);
     set => UpdateField(ref _AdjustList, value, nameof(AdjustList));
   }
 
@@ -119,7 +119,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

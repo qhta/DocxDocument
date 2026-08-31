@@ -15,7 +15,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.OfPieChart.OfPieType))]
   public OfPie? OfPieType
   {
-    get => _OfPieType ??= (OfPie?)GetProperty<OfPie?>(GetBackstageElement()?.OfPieType);
+    get => _OfPieType ??= GetObjectProperty<OfPie>(GetBackstageElement()?.OfPieType);
     set => UpdateField(ref _OfPieType, value, nameof(OfPieType));
   }
   private OfPie? _OfPieType;

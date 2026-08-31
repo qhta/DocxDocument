@@ -23,7 +23,7 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   [OpenXmlProperty(nameof(DXO10W.ExtrusionColor.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => _SchemeColor ??= (SchemeColor?)GetProperty<SchemeColor?>(GetBackstageElement()?.SchemeColor);
+    get => _SchemeColor ??= GetObjectProperty<SchemeColor>(GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor));
   }
 

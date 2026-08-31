@@ -18,7 +18,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.MathRunProperties))]
   public RunProperties? MathRunProperties
   {
-    get => _MathRunProperties ??= (RunProperties?)GetProperty<RunProperties?>(GetBackstageElement()?.MathRunProperties);
+    get => _MathRunProperties ??= GetObjectProperty<RunProperties>(GetBackstageElement()?.MathRunProperties);
     set => UpdateField(ref _MathRunProperties, value, nameof(MathRunProperties));
   }
 

@@ -15,7 +15,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= (ExtensionHandlingBehavior?)GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 

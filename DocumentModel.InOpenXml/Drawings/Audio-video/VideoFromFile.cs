@@ -28,7 +28,7 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.VideoFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -15,7 +15,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   [OpenXmlProperty(nameof(DXD.Blur.Radius))]
   public Int64? Radius
   {
-    get => _Radius ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Radius);
+    get => _Radius ??= GetObjectProperty<Int64>(GetBackstageElement()?.Radius);
     set => UpdateField(ref _Radius, value, nameof(Radius));
   }
 

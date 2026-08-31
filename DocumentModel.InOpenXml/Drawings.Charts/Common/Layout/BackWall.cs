@@ -18,7 +18,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   [OpenXmlProperty(nameof(DXDC.BackWall.Thickness))]
   public Byte? Thickness
   {
-    get => _Thickness ??= (Byte?)GetProperty<Byte?>(GetBackstageElement()?.Thickness);
+    get => _Thickness ??= GetObjectProperty<Byte>(GetBackstageElement()?.Thickness);
     set => UpdateField(ref _Thickness, value, nameof(Thickness));
   }
 
@@ -31,7 +31,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   [OpenXmlProperty(nameof(DXDC.BackWall.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -44,7 +44,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   [OpenXmlProperty(nameof(DXDC.BackWall.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= (PictureOptions?)GetProperty<PictureOptions?>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= GetObjectProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 
@@ -57,7 +57,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   [OpenXmlProperty(nameof(DXDC.BackWall.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

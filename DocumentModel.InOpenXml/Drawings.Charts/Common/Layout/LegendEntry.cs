@@ -15,7 +15,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlProperty(nameof(DXDC.LegendEntry.Index))]
   public UInt32? Index
   {
-    get => _Index ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Index);
+    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value, nameof(Index));
   }
 

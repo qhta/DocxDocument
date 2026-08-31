@@ -69,7 +69,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.Shape))]
   public ShapeDelimiter? Shape
   {
-    get => _Shape ??= (ShapeDelimiter?)GetProperty<ShapeDelimiter?>(GetBackstageElement()?.Shape);
+    get => _Shape ??= GetObjectProperty<ShapeDelimiter>(GetBackstageElement()?.Shape);
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -82,7 +82,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= (ControlProperties?)GetProperty<ControlProperties?>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= GetObjectProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

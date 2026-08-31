@@ -32,7 +32,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
-    get => _FontKey ??= (Guid?)GetProperty<Guid?>(GetBackstageElement()?.FontKey);
+    get => _FontKey ??= GetObjectProperty<Guid>(GetBackstageElement()?.FontKey);
     set => UpdateField(ref _FontKey, value, nameof(FontKey));
   }
 

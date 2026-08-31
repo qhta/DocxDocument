@@ -43,7 +43,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   public DataLabelFieldTableCache? DataLabelFieldTableCache
   {
     get => _DataLabelFieldTableCache ??=
-      (DataLabelFieldTableCache?)GetProperty<DataLabelFieldTableCache?>(GetBackstageElement()?.DataLabelFieldTableCache);
+      GetObjectProperty<DataLabelFieldTableCache>(GetBackstageElement()?.DataLabelFieldTableCache);
     set => UpdateField(ref _DataLabelFieldTableCache, value, nameof(DataLabelFieldTableCache));
   }
 

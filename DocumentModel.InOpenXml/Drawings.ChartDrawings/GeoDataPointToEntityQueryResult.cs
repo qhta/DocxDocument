@@ -35,7 +35,7 @@ public partial class GeoDataPointToEntityQueryResult: ModelElement<DXO16DCD.GeoD
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointToEntityQueryResult.GeoDataPointQuery))]
   public GeoDataPointQuery? GeoDataPointQuery
   {
-    get => _GeoDataPointQuery ??= (GeoDataPointQuery?)GetProperty<GeoDataPointQuery?>(GetBackstageElement()?.GeoDataPointQuery);
+    get => _GeoDataPointQuery ??= GetObjectProperty<GeoDataPointQuery>(GetBackstageElement()?.GeoDataPointQuery);
     set => UpdateField(ref _GeoDataPointQuery, value, nameof(GeoDataPointQuery));
   }
 
@@ -49,7 +49,7 @@ public partial class GeoDataPointToEntityQueryResult: ModelElement<DXO16DCD.GeoD
   public GeoDataPointToEntityQuery? GeoDataPointToEntityQuery
   {
     get => _GeoDataPointToEntityQuery ??=
-      (GeoDataPointToEntityQuery?)GetProperty<GeoDataPointToEntityQuery?>(GetBackstageElement()?.GeoDataPointToEntityQuery);
+      GetObjectProperty<GeoDataPointToEntityQuery>(GetBackstageElement()?.GeoDataPointToEntityQuery);
     set => UpdateField(ref _GeoDataPointToEntityQuery, value, nameof(GeoDataPointToEntityQuery));
   }
 

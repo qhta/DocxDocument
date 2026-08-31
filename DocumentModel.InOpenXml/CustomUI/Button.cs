@@ -17,7 +17,7 @@ public partial class Button: ModelElement<DXO10CUI.Button>
   [OpenXmlProperty(nameof(DXO10CUI.Button.Size))]
   public Size? Size
   {
-    get => _Size ??= (Size?)GetProperty<Size?>(GetBackstageElement()?.Size);
+    get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value, nameof(Size));
   }
   private Size? _Size;

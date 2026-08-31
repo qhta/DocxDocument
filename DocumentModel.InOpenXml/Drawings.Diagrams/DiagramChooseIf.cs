@@ -106,7 +106,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Function))]
   public Function? Function
   {
-    get => _Function ??= (Function?)GetProperty<Function?>(GetBackstageElement()?.Function);
+    get => _Function ??= GetObjectProperty<Function>(GetBackstageElement()?.Function);
     set => UpdateField(ref _Function, value, nameof(Function));
   }
 
@@ -132,7 +132,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Operator))]
   public FunctionOperator? Operator
   {
-    get => _Operator ??= (FunctionOperator?)GetProperty<FunctionOperator?>(GetBackstageElement()?.Operator);
+    get => _Operator ??= GetObjectProperty<FunctionOperator>(GetBackstageElement()?.Operator);
     set => UpdateField(ref _Operator, value, nameof(Operator));
   }
 

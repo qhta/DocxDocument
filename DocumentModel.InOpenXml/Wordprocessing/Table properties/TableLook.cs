@@ -16,7 +16,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.Val))]
   public HexChar? Val
   {
-    get => _Val ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<HexChar>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

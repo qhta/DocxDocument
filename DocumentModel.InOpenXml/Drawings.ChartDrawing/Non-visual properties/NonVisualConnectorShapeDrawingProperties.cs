@@ -17,7 +17,7 @@ public partial class
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties ??=
-      (NonVisualDrawingProperties?)GetProperty<NonVisualDrawingProperties?>(GetBackstageElement()?.NonVisualDrawingProperties);
+      GetObjectProperty<NonVisualDrawingProperties>(GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
   }
 
@@ -31,7 +31,7 @@ public partial class
   public NonVisualConnectionShapeProperties? NonVisualConnectionShapeProperties
   {
     get => _NonVisualConnectionShapeProperties ??=
-      (NonVisualConnectionShapeProperties?)GetProperty<NonVisualConnectionShapeProperties?>(GetBackstageElement()?.NonVisualConnectionShapeProperties);
+      GetObjectProperty<NonVisualConnectionShapeProperties>(GetBackstageElement()?.NonVisualConnectionShapeProperties);
     set => UpdateField(ref _NonVisualConnectionShapeProperties, value, nameof(NonVisualConnectionShapeProperties));
   }
 

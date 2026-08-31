@@ -15,7 +15,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= (ExtensionHandlingBehavior?)GetProperty<ExtensionHandlingBehavior?>(GetBackstageElement()?.Extension);
+    get => _Extension ??= GetObjectProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value, nameof(Extension));
   }
 
@@ -67,7 +67,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Angle))]
   public Angle? Angle
   {
-    get => _Angle ??= (Angle?)GetProperty<Angle?>(GetBackstageElement()?.Angle);
+    get => _Angle ??= GetObjectProperty<Angle>(GetBackstageElement()?.Angle);
     set => UpdateField(ref _Angle, value, nameof(Angle));
   }
 

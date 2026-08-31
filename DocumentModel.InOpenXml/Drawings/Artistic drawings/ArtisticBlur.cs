@@ -15,7 +15,7 @@ public partial class ArtisticBlur: ModelElement<DXO10D.ArtisticBlur>
   [OpenXmlProperty(nameof(DXO10D.ArtisticBlur.Radius))]
   public Int32? Radius
   {
-    get => _Radius ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Radius);
+    get => _Radius ??= GetObjectProperty<Int32>(GetBackstageElement()?.Radius);
     set => UpdateField(ref _Radius, value, nameof(Radius));
   }
 

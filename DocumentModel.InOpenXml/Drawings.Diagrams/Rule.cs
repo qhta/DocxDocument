@@ -15,7 +15,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Type))]
   public Constraint? Type
   {
-    get => _Type ??= (Constraint?)GetProperty<Constraint?>(GetBackstageElement()?.Type);
+    get => _Type ??= GetObjectProperty<Constraint>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -28,7 +28,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.For))]
   public ConstraintRelationship? For
   {
-    get => _For ??= (ConstraintRelationship?)GetProperty<ConstraintRelationship?>(GetBackstageElement()?.For);
+    get => _For ??= GetObjectProperty<ConstraintRelationship>(GetBackstageElement()?.For);
     set => UpdateField(ref _For, value, nameof(For));
   }
 
@@ -54,7 +54,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= (ElementType?)GetProperty<ElementType?>(GetBackstageElement()?.PointType);
+    get => _PointType ??= GetObjectProperty<ElementType>(GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value, nameof(PointType));
   }
 
@@ -67,7 +67,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Val))]
   public Double? Val
   {
-    get => _Val ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<Double>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 
@@ -80,7 +80,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Fact))]
   public Double? Fact
   {
-    get => _Fact ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Fact);
+    get => _Fact ??= GetObjectProperty<Double>(GetBackstageElement()?.Fact);
     set => UpdateField(ref _Fact, value, nameof(Fact));
   }
 
@@ -93,7 +93,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Max))]
   public Double? Max
   {
-    get => _Max ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Max);
+    get => _Max ??= GetObjectProperty<Double>(GetBackstageElement()?.Max);
     set => UpdateField(ref _Max, value, nameof(Max));
   }
 
@@ -106,7 +106,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -28,7 +28,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.FillStyleList))]
   public FillStyleList? FillStyleList
   {
-    get => _FillStyleList ??= (FillStyleList?)GetProperty<FillStyleList?>(GetBackstageElement()?.FillStyleList);
+    get => _FillStyleList ??= GetObjectProperty<FillStyleList>(GetBackstageElement()?.FillStyleList);
     set => UpdateField(ref _FillStyleList, value, nameof(FillStyleList));
   }
 
@@ -41,7 +41,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.LineStyleList))]
   public LineStyleList? LineStyleList
   {
-    get => _LineStyleList ??= (LineStyleList?)GetProperty<LineStyleList?>(GetBackstageElement()?.LineStyleList);
+    get => _LineStyleList ??= GetObjectProperty<LineStyleList>(GetBackstageElement()?.LineStyleList);
     set => UpdateField(ref _LineStyleList, value, nameof(LineStyleList));
   }
 
@@ -54,7 +54,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.EffectStyleList))]
   public EffectStyleList? EffectStyleList
   {
-    get => _EffectStyleList ??= (EffectStyleList?)GetProperty<EffectStyleList?>(GetBackstageElement()?.EffectStyleList);
+    get => _EffectStyleList ??= GetObjectProperty<EffectStyleList>(GetBackstageElement()?.EffectStyleList);
     set => UpdateField(ref _EffectStyleList, value, nameof(EffectStyleList));
   }
 
@@ -67,7 +67,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.BackgroundFillStyleList))]
   public FillStyleList? BackgroundFillStyleList
   {
-    get => _BackgroundFillStyleList ??= (FillStyleList?)GetProperty<FillStyleList?>(GetBackstageElement()?.BackgroundFillStyleList);
+    get => _BackgroundFillStyleList ??= GetObjectProperty<FillStyleList>(GetBackstageElement()?.BackgroundFillStyleList);
     set => UpdateField(ref _BackgroundFillStyleList, value, nameof(BackgroundFillStyleList));
   }
 

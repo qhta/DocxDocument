@@ -37,7 +37,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ProjectionType))]
   public GeoProjectionType? ProjectionType
   {
-    get => _ProjectionType ??= (GeoProjectionType?)GetProperty<GeoProjectionType?>(GetBackstageElement()?.ProjectionType);
+    get => _ProjectionType ??= GetObjectProperty<GeoProjectionType>(GetBackstageElement()?.ProjectionType);
     set => UpdateField(ref _ProjectionType, value, nameof(ProjectionType));
   }
 
@@ -50,7 +50,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ViewedRegionType))]
   public GeoMappingLevel? ViewedRegionType
   {
-    get => _ViewedRegionType ??= (GeoMappingLevel?)GetProperty<GeoMappingLevel?>(GetBackstageElement()?.ViewedRegionType);
+    get => _ViewedRegionType ??= GetObjectProperty<GeoMappingLevel>(GetBackstageElement()?.ViewedRegionType);
     set => UpdateField(ref _ViewedRegionType, value, nameof(ViewedRegionType));
   }
 
@@ -102,7 +102,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.GeoCache))]
   public GeoCache? GeoCache
   {
-    get => _GeoCache ??= (GeoCache?)GetProperty<GeoCache?>(GetBackstageElement()?.GeoCache);
+    get => _GeoCache ??= GetObjectProperty<GeoCache>(GetBackstageElement()?.GeoCache);
     set => UpdateField(ref _GeoCache, value, nameof(GeoCache));
   }
 

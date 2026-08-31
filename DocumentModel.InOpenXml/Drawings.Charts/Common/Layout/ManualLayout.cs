@@ -15,7 +15,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LayoutTarget))]
   public LayoutTarget? LayoutTarget
   {
-    get => _LayoutTarget ??= (LayoutTarget?)GetProperty<LayoutTarget?>(GetBackstageElement()?.LayoutTarget);
+    get => _LayoutTarget ??= GetObjectProperty<LayoutTarget>(GetBackstageElement()?.LayoutTarget);
     set => UpdateField(ref _LayoutTarget, value, nameof(LayoutTarget));
   }
 
@@ -28,7 +28,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LeftMode))]
   public LayoutMode? LeftMode
   {
-    get => _LeftMode ??= (LayoutMode?)GetProperty<LayoutMode?>(GetBackstageElement()?.LeftMode);
+    get => _LeftMode ??= GetObjectProperty<LayoutMode>(GetBackstageElement()?.LeftMode);
     set => UpdateField(ref _LeftMode, value, nameof(LeftMode));
   }
 
@@ -41,7 +41,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.TopMode))]
   public LayoutMode? TopMode
   {
-    get => _TopMode ??= (LayoutMode?)GetProperty<LayoutMode?>(GetBackstageElement()?.TopMode);
+    get => _TopMode ??= GetObjectProperty<LayoutMode>(GetBackstageElement()?.TopMode);
     set => UpdateField(ref _TopMode, value, nameof(TopMode));
   }
 
@@ -54,7 +54,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.WidthMode))]
   public LayoutMode? WidthMode
   {
-    get => _WidthMode ??= (LayoutMode?)GetProperty<LayoutMode?>(GetBackstageElement()?.WidthMode);
+    get => _WidthMode ??= GetObjectProperty<LayoutMode>(GetBackstageElement()?.WidthMode);
     set => UpdateField(ref _WidthMode, value, nameof(WidthMode));
   }
 
@@ -67,7 +67,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.HeightMode))]
   public LayoutMode? HeightMode
   {
-    get => _HeightMode ??= (LayoutMode?)GetProperty<LayoutMode?>(GetBackstageElement()?.HeightMode);
+    get => _HeightMode ??= GetObjectProperty<LayoutMode>(GetBackstageElement()?.HeightMode);
     set => UpdateField(ref _HeightMode, value, nameof(HeightMode));
   }
 
@@ -80,7 +80,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Left))]
   public Double? Left
   {
-    get => _Left ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Left);
+    get => _Left ??= GetObjectProperty<Double>(GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value, nameof(Left));
   }
 
@@ -93,7 +93,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Top))]
   public Double? Top
   {
-    get => _Top ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Top);
+    get => _Top ??= GetObjectProperty<Double>(GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value, nameof(Top));
   }
 
@@ -106,7 +106,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Width))]
   public Double? Width
   {
-    get => _Width ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Width);
+    get => _Width ??= GetObjectProperty<Double>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -119,7 +119,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Height))]
   public Double? Height
   {
-    get => _Height ??= (Double?)GetProperty<Double?>(GetBackstageElement()?.Height);
+    get => _Height ??= GetObjectProperty<Double>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 
@@ -132,7 +132,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (IExtensionList?)GetProperty<IExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

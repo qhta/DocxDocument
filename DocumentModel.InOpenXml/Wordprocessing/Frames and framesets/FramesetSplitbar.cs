@@ -16,7 +16,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.Width))]
   public Twips? Width
   {
-    get => _Width ??= (Twips?)GetProperty<Twips?>(GetBackstageElement()?.Width);
+    get => _Width ??= GetObjectProperty<Twips>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 

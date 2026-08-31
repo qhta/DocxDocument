@@ -16,7 +16,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   [OpenXmlProperty(nameof(DXW.FitText.Id))]
   public Int32? Id
   {
-    get => _Id ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetObjectProperty<Int32>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -29,7 +29,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   [OpenXmlProperty(nameof(DXW.FitText.Val))]
   public Twips? Width
   {
-    get => _width ??= (Twips?)GetProperty<Twips?>(GetBackstageElement()?.Val);
+    get => _width ??= GetObjectProperty<Twips>(GetBackstageElement()?.Val);
     set => UpdateField(ref _width, value, nameof(Width));
   }
 

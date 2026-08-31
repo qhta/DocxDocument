@@ -17,7 +17,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Pos))]
   public SidePos? Pos
   {
-    get => _Pos ??= (SidePos?)GetProperty<SidePos?>(GetBackstageElement()?.Pos);
+    get => _Pos ??= GetObjectProperty<SidePos>(GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value, nameof(Pos));
   }
 
@@ -30,7 +30,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Align))]
   public PosAlign? Align
   {
-    get => _Align ??= (PosAlign?)GetProperty<PosAlign?>(GetBackstageElement()?.Align);
+    get => _Align ??= GetObjectProperty<PosAlign>(GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value, nameof(Align));
   }
 
@@ -56,7 +56,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -69,7 +69,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => _TxPrTextBody ??= (TxPrTextBody?)GetProperty<TxPrTextBody?>(GetBackstageElement()?.TxPrTextBody);
+    get => _TxPrTextBody ??= GetObjectProperty<TxPrTextBody>(GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value, nameof(TxPrTextBody));
   }
 

@@ -106,7 +106,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ContentBits))]
   public UInt32? ContentBits
   {
-    get => _ContentBits ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.ContentBits);
+    get => _ContentBits ??= GetValueProperty<uint>(GetBackstageElement()?.ContentBits);
     set => UpdateField(ref _ContentBits, value, nameof(ContentBits));
   }
 

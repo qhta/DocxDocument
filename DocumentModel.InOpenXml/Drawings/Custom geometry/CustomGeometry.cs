@@ -15,7 +15,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.AdjustValueList))]
   public AdjustValueList? AdjustValueList
   {
-    get => _AdjustValueList ??= (AdjustValueList?)GetProperty<AdjustValueList?>(GetBackstageElement()?.AdjustValueList);
+    get => _AdjustValueList ??= GetObjectProperty<AdjustValueList>(GetBackstageElement()?.AdjustValueList);
     set => UpdateField(ref _AdjustValueList, value, nameof(AdjustValueList));
   }
 
@@ -28,7 +28,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.ShapeGuideList))]
   public ShapeGuideList? ShapeGuideList
   {
-    get => _ShapeGuideList ??= (ShapeGuideList?)GetProperty<ShapeGuideList?>(GetBackstageElement()?.ShapeGuideList);
+    get => _ShapeGuideList ??= GetObjectProperty<ShapeGuideList>(GetBackstageElement()?.ShapeGuideList);
     set => UpdateField(ref _ShapeGuideList, value, nameof(ShapeGuideList));
   }
 
@@ -41,7 +41,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.AdjustHandleList))]
   public AdjustHandleList? AdjustHandleList
   {
-    get => _AdjustHandleList ??= (AdjustHandleList?)GetProperty<AdjustHandleList?>(GetBackstageElement()?.AdjustHandleList);
+    get => _AdjustHandleList ??= GetObjectProperty<AdjustHandleList>(GetBackstageElement()?.AdjustHandleList);
     set => UpdateField(ref _AdjustHandleList, value, nameof(AdjustHandleList));
   }
 
@@ -54,7 +54,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.ConnectionSiteList))]
   public ConnectionSiteList? ConnectionSiteList
   {
-    get => _ConnectionSiteList ??= (ConnectionSiteList?)GetProperty<ConnectionSiteList?>(GetBackstageElement()?.ConnectionSiteList);
+    get => _ConnectionSiteList ??= GetObjectProperty<ConnectionSiteList>(GetBackstageElement()?.ConnectionSiteList);
     set => UpdateField(ref _ConnectionSiteList, value, nameof(ConnectionSiteList));
   }
 
@@ -67,7 +67,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.Rectangle))]
   public Rectangle? Rectangle
   {
-    get => _Rectangle ??= (Rectangle?)GetProperty<Rectangle?>(GetBackstageElement()?.Rectangle);
+    get => _Rectangle ??= GetObjectProperty<Rectangle>(GetBackstageElement()?.Rectangle);
     set => UpdateField(ref _Rectangle, value, nameof(Rectangle));
   }
 
@@ -80,7 +80,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   [OpenXmlProperty(nameof(DXD.CustomGeometry.PathList))]
   public PathList? PathList
   {
-    get => _PathList ??= (PathList?)GetProperty<PathList?>(GetBackstageElement()?.PathList);
+    get => _PathList ??= GetObjectProperty<PathList>(GetBackstageElement()?.PathList);
     set => UpdateField(ref _PathList, value, nameof(PathList));
   }
 

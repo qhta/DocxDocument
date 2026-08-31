@@ -28,7 +28,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Position))]
   public AdjustPoint2DType? Position
   {
-    get => _Position ??= (AdjustPoint2DType?)GetProperty<AdjustPoint2DType?>(GetBackstageElement()?.Position);
+    get => _Position ??= GetObjectProperty<AdjustPoint2DType>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 

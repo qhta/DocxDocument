@@ -23,7 +23,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Id))]
   public UInt32? Id
   {
-    get => _Id ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Id);
+    get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 

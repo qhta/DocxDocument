@@ -25,7 +25,7 @@ public partial class AdjustPoint2DType: ModelElement<DXD.AdjustPoint2DType>
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.X))]
   public EMU? X
   {
-    get => _X ??= (EMU?)GetProperty<EMU?>(GetBackstageElement()?.X);
+    get => _X ??= GetObjectProperty<EMU>(GetBackstageElement()?.X);
     set => UpdateField(ref _X, value, nameof(X));
   }
   private EMU? _X;
@@ -37,7 +37,7 @@ public partial class AdjustPoint2DType: ModelElement<DXD.AdjustPoint2DType>
   [OpenXmlProperty(nameof(DXD.AdjustPoint2DType.Y))]
   public EMU? Y
   {
-    get => _Y ??= (EMU?)GetProperty<EMU?>(GetBackstageElement()?.Y);
+    get => _Y ??= GetObjectProperty<EMU>(GetBackstageElement()?.Y);
     set => UpdateField(ref _Y, value, nameof(Y));
   }
   private EMU? _Y;

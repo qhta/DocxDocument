@@ -52,7 +52,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.FontSize))]
   public Int32? FontSize
   {
-    get => _FontSize ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.FontSize);
+    get => _FontSize ??= GetObjectProperty<Int32>(GetBackstageElement()?.FontSize);
     set => UpdateField(ref _FontSize, value, nameof(FontSize));
   }
   private Int32? _FontSize;
@@ -88,7 +88,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Underline))]
   public TextUnderline? Underline
   {
-    get => _Underline ??= (TextUnderline?)GetProperty<TextUnderline?>(GetBackstageElement()?.Underline);
+    get => _Underline ??= GetObjectProperty<TextUnderline>(GetBackstageElement()?.Underline);
     set => UpdateField(ref _Underline, value, nameof(Underline));
   }
   private TextUnderline? _Underline;
@@ -100,7 +100,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Strike))]
   public TextStrike? Strike
   {
-    get => _Strike ??= (TextStrike?)GetProperty<TextStrike?>(GetBackstageElement()?.Strike);
+    get => _Strike ??= GetObjectProperty<TextStrike>(GetBackstageElement()?.Strike);
     set => UpdateField(ref _Strike, value, nameof(Strike));
   }
   private TextStrike? _Strike;
@@ -112,7 +112,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Kerning))]
   public Int32? Kerning
   {
-    get => _Kerning ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Kerning);
+    get => _Kerning ??= GetObjectProperty<Int32>(GetBackstageElement()?.Kerning);
     set => UpdateField(ref _Kerning, value, nameof(Kerning));
   }
   private Int32? _Kerning;
@@ -124,7 +124,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Capital))]
   public TextCaps? Capital
   {
-    get => _Capital ??= (TextCaps?)GetProperty<TextCaps?>(GetBackstageElement()?.Capital);
+    get => _Capital ??= GetObjectProperty<TextCaps>(GetBackstageElement()?.Capital);
     set => UpdateField(ref _Capital, value, nameof(Capital));
   }
   private TextCaps? _Capital;
@@ -136,7 +136,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Spacing))]
   public Int32? Spacing
   {
-    get => _Spacing ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Spacing);
+    get => _Spacing ??= GetObjectProperty<Int32>(GetBackstageElement()?.Spacing);
     set => UpdateField(ref _Spacing, value, nameof(Spacing));
   }
   private Int32? _Spacing;
@@ -160,7 +160,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Baseline))]
   public Int32? Baseline
   {
-    get => _Baseline ??= (Int32?)GetProperty<Int32?>(GetBackstageElement()?.Baseline);
+    get => _Baseline ??= GetObjectProperty<Int32>(GetBackstageElement()?.Baseline);
     set => UpdateField(ref _Baseline, value, nameof(Baseline));
   }
   private Int32? _Baseline;
@@ -220,7 +220,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.SmartTagId))]
   public UInt32? SmartTagId
   {
-    get => _SmartTagId ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.SmartTagId);
+    get => _SmartTagId ??= GetValueProperty<uint>(GetBackstageElement()?.SmartTagId);
     set => UpdateField(ref _SmartTagId, value, nameof(SmartTagId));
   }
   private UInt32? _SmartTagId;
@@ -244,7 +244,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= (LineProperties?)GetProperty<LineProperties?>(GetBackstageElement()?.Outline);
+    get => _Outline ??= GetObjectProperty<LineProperties>(GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
   private LineProperties? _Outline;

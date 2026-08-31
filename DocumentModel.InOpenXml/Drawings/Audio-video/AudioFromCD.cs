@@ -15,7 +15,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   [OpenXmlProperty(nameof(DXD.AudioFromCD.StartTime))]
   public AudioCDTimeType? StartTime
   {
-    get => _StartTime ??= (AudioCDTimeType?)GetProperty<AudioCDTimeType?>(GetBackstageElement()?.StartTime);
+    get => _StartTime ??= GetObjectProperty<AudioCDTimeType>(GetBackstageElement()?.StartTime);
     set => UpdateField(ref _StartTime, value, nameof(StartTime));
   }
 
@@ -28,7 +28,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   [OpenXmlProperty(nameof(DXD.AudioFromCD.EndTime))]
   public AudioCDTimeType? EndTime
   {
-    get => _EndTime ??= (AudioCDTimeType?)GetProperty<AudioCDTimeType?>(GetBackstageElement()?.EndTime);
+    get => _EndTime ??= GetObjectProperty<AudioCDTimeType>(GetBackstageElement()?.EndTime);
     set => UpdateField(ref _EndTime, value, nameof(EndTime));
   }
 

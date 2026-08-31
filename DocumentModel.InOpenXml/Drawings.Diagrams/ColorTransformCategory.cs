@@ -28,7 +28,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Priority))]
   public UInt32? Priority
   {
-    get => _Priority ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Priority);
+    get => _Priority ??= GetValueProperty<uint>(GetBackstageElement()?.Priority);
     set => UpdateField(ref _Priority, value, nameof(Priority));
   }
 

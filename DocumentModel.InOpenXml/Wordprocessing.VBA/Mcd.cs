@@ -55,7 +55,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.BEncrypt))]
   public HexChar? BEncrypt
   {
-    get => _BEncrypt ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.BEncrypt);
+    get => _BEncrypt ??= GetObjectProperty<HexChar>(GetBackstageElement()?.BEncrypt);
     set => UpdateField(ref _BEncrypt, value, nameof(BEncrypt));
   }
 
@@ -68,7 +68,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   [OpenXmlProperty(nameof(DXOW.Mcd.Cmg))]
   public HexChar? Cmg
   {
-    get => _Cmg ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.Cmg);
+    get => _Cmg ??= GetObjectProperty<HexChar>(GetBackstageElement()?.Cmg);
     set => UpdateField(ref _Cmg, value, nameof(Cmg));
   }
 

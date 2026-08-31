@@ -16,7 +16,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   [OpenXmlProperty(nameof(DXO10W.BevelType.Width))]
   public Int64? Width
   {
-    get => _Width ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Width);
+    get => _Width ??= GetObjectProperty<Int64>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -29,7 +29,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   [OpenXmlProperty(nameof(DXO10W.BevelType.Height))]
   public Int64? Height
   {
-    get => _Height ??= (Int64?)GetProperty<Int64?>(GetBackstageElement()?.Height);
+    get => _Height ??= GetObjectProperty<Int64>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 

@@ -15,7 +15,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.BarDirection))]
   public BarDirection? BarDirection
   {
-    get => _BarDirection ??= (BarDirection?)GetProperty<BarDirection?>(GetBackstageElement()?.BarDirection);
+    get => _BarDirection ??= GetObjectProperty<BarDirection>(GetBackstageElement()?.BarDirection);
     set => UpdateField(ref _BarDirection, value, nameof(BarDirection));
   }
 
@@ -28,7 +28,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
-    get => _BarGrouping ??= (BarGrouping?)GetProperty<BarGrouping?>(GetBackstageElement()?.BarGrouping);
+    get => _BarGrouping ??= GetObjectProperty<BarGrouping>(GetBackstageElement()?.BarGrouping);
     set => UpdateField(ref _BarGrouping, value, nameof(BarGrouping));
   }
 

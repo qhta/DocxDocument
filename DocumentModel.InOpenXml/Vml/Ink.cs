@@ -15,7 +15,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   [OpenXmlProperty(nameof(DXVO.Ink.InkData))]
   public Base64Binary? InkData
   {
-    get => _InkData ??= (Base64Binary?)GetProperty<Base64Binary?>(GetBackstageElement()?.InkData);
+    get => _InkData ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.InkData);
     set => UpdateField(ref _InkData, value, nameof(InkData));
   }
 

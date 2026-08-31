@@ -15,7 +15,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.TextDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= (ShapeProperties?)GetProperty<ShapeProperties?>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.TextDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => _BodyProperties ??= (BodyProperties?)GetProperty<BodyProperties?>(GetBackstageElement()?.BodyProperties);
+    get => _BodyProperties ??= GetObjectProperty<BodyProperties>(GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
   }
 
@@ -41,7 +41,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.TextDefault.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => _ListStyle ??= (ListStyle?)GetProperty<ListStyle?>(GetBackstageElement()?.ListStyle);
+    get => _ListStyle ??= GetObjectProperty<ListStyle>(GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
   }
 
@@ -54,7 +54,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.TextDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => _ShapeStyle ??= (ShapeStyle?)GetProperty<ShapeStyle?>(GetBackstageElement()?.ShapeStyle);
+    get => _ShapeStyle ??= GetObjectProperty<ShapeStyle>(GetBackstageElement()?.ShapeStyle);
     set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle));
   }
 
@@ -67,7 +67,7 @@ public partial class TextDefault: ModelElement<DXD.TextDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.TextDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= (ExtensionList?)GetProperty<ExtensionList?>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

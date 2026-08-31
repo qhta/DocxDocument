@@ -17,7 +17,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [Obsolete("This property is deprecated. Use the individual filter properties instead.")]
   public HexChar? Val
   {
-    get => _Val ??= (HexChar?)GetProperty<HexChar?>(GetBackstageElement()?.Val);
+    get => _Val ??= GetObjectProperty<HexChar>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

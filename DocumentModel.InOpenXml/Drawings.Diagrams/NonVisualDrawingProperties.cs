@@ -12,7 +12,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Id))]
- public UInt32? Id { get => _Id ??= (UInt32?)GetProperty<UInt32?>(GetBackstageElement()?.Id); set => UpdateField(ref _Id, value, nameof(Id)); }
+ public UInt32? Id { get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id); set => UpdateField(ref _Id, value, nameof(Id)); }
  private UInt32? _Id;
 
  /// <summary>
@@ -52,7 +52,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnClick))]
- public HyperlinkOnClick? HyperlinkOnClick { get => _HyperlinkOnClick ??= (HyperlinkOnClick?)GetProperty<HyperlinkOnClick?>(GetBackstageElement()?.HyperlinkOnClick); set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick)); }
+ public HyperlinkOnClick? HyperlinkOnClick { get => _HyperlinkOnClick ??= GetObjectProperty<HyperlinkOnClick>(GetBackstageElement()?.HyperlinkOnClick); set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick)); }
  private HyperlinkOnClick? _HyperlinkOnClick;
 
  /// <summary>
@@ -60,7 +60,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnHover))]
- public HyperlinkOnHover? HyperlinkOnHover { get => _HyperlinkOnHover ??= (HyperlinkOnHover?)GetProperty<HyperlinkOnHover?>(GetBackstageElement()?.HyperlinkOnHover); set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover)); }
+ public HyperlinkOnHover? HyperlinkOnHover { get => _HyperlinkOnHover ??= GetObjectProperty<HyperlinkOnHover>(GetBackstageElement()?.HyperlinkOnHover); set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover)); }
  private HyperlinkOnHover? _HyperlinkOnHover;
 
  /// <summary>
@@ -68,6 +68,6 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
- public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList { get => _NonVisualDrawingPropertiesExtensionList ??= (NonVisualDrawingPropertiesExtensionList?)GetProperty<NonVisualDrawingPropertiesExtensionList?>(GetBackstageElement()?.NonVisualDrawingPropertiesExtensionList); set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value, nameof(NonVisualDrawingPropertiesExtensionList)); }
+ public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList { get => _NonVisualDrawingPropertiesExtensionList ??= GetObjectProperty<NonVisualDrawingPropertiesExtensionList>(GetBackstageElement()?.NonVisualDrawingPropertiesExtensionList); set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value, nameof(NonVisualDrawingPropertiesExtensionList)); }
  private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }

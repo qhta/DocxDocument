@@ -17,7 +17,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.Size))]
   public Size? Size
   {
-    get => _Size ??= (Size?)GetProperty<Size?>(GetBackstageElement()?.Size);
+    get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value, nameof(Size));
   }
   private Size? _Size;
