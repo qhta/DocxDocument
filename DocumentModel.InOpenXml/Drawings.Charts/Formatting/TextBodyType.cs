@@ -15,7 +15,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   [OpenXmlProperty(nameof(DXDC.TextBodyType.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => _BodyProperties ??= GetObjectProperty<BodyProperties>(GetBackstageElement()?.BodyProperties);
+    get => _BodyProperties ??= GetProperty<BodyProperties>(GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   [OpenXmlProperty(nameof(DXDC.TextBodyType.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => _ListStyle ??= GetObjectProperty<ListStyle>(GetBackstageElement()?.ListStyle);
+    get => _ListStyle ??= GetProperty<ListStyle>(GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
   }
 

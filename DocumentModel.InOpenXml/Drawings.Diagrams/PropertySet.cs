@@ -15,7 +15,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationElementId))]
   public string? PresentationElementId
   {
-    get => _PresentationElementId ??= GetObjectProperty<string>(GetBackstageElement()?.PresentationElementId);
+    get => _PresentationElementId ??= GetProperty<string>(GetBackstageElement()?.PresentationElementId);
     set => UpdateField(ref _PresentationElementId, value, nameof(PresentationElementId));
   }
 
@@ -28,7 +28,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationName))]
   public string? PresentationName
   {
-    get => _PresentationName ??= GetObjectProperty<string>(GetBackstageElement()?.PresentationName);
+    get => _PresentationName ??= GetProperty<string>(GetBackstageElement()?.PresentationName);
     set => UpdateField(ref _PresentationName, value, nameof(PresentationName));
   }
 
@@ -41,7 +41,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleLabel))]
   public string? PresentationStyleLabel
   {
-    get => _PresentationStyleLabel ??= GetObjectProperty<string>(GetBackstageElement()?.PresentationStyleLabel);
+    get => _PresentationStyleLabel ??= GetProperty<string>(GetBackstageElement()?.PresentationStyleLabel);
     set => UpdateField(ref _PresentationStyleLabel, value, nameof(PresentationStyleLabel));
   }
 
@@ -80,7 +80,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutTypeId))]
   public string? LayoutTypeId
   {
-    get => _LayoutTypeId ??= GetObjectProperty<string>(GetBackstageElement()?.LayoutTypeId);
+    get => _LayoutTypeId ??= GetProperty<string>(GetBackstageElement()?.LayoutTypeId);
     set => UpdateField(ref _LayoutTypeId, value, nameof(LayoutTypeId));
   }
 
@@ -93,7 +93,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutCategoryId))]
   public string? LayoutCategoryId
   {
-    get => _LayoutCategoryId ??= GetObjectProperty<string>(GetBackstageElement()?.LayoutCategoryId);
+    get => _LayoutCategoryId ??= GetProperty<string>(GetBackstageElement()?.LayoutCategoryId);
     set => UpdateField(ref _LayoutCategoryId, value, nameof(LayoutCategoryId));
   }
 
@@ -106,7 +106,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleTypeId))]
   public string? QuickStyleTypeId
   {
-    get => _QuickStyleTypeId ??= GetObjectProperty<string>(GetBackstageElement()?.QuickStyleTypeId);
+    get => _QuickStyleTypeId ??= GetProperty<string>(GetBackstageElement()?.QuickStyleTypeId);
     set => UpdateField(ref _QuickStyleTypeId, value, nameof(QuickStyleTypeId));
   }
 
@@ -119,7 +119,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleCategoryId))]
   public string? QuickStyleCategoryId
   {
-    get => _QuickStyleCategoryId ??= GetObjectProperty<string>(GetBackstageElement()?.QuickStyleCategoryId);
+    get => _QuickStyleCategoryId ??= GetProperty<string>(GetBackstageElement()?.QuickStyleCategoryId);
     set => UpdateField(ref _QuickStyleCategoryId, value, nameof(QuickStyleCategoryId));
   }
 
@@ -132,7 +132,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorType))]
   public string? ColorType
   {
-    get => _ColorType ??= GetObjectProperty<string>(GetBackstageElement()?.ColorType);
+    get => _ColorType ??= GetProperty<string>(GetBackstageElement()?.ColorType);
     set => UpdateField(ref _ColorType, value, nameof(ColorType));
   }
 
@@ -145,7 +145,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorCategoryId))]
   public string? ColorCategoryId
   {
-    get => _ColorCategoryId ??= GetObjectProperty<string>(GetBackstageElement()?.ColorCategoryId);
+    get => _ColorCategoryId ??= GetProperty<string>(GetBackstageElement()?.ColorCategoryId);
     set => UpdateField(ref _ColorCategoryId, value, nameof(ColorCategoryId));
   }
 
@@ -171,7 +171,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PlaceholderText))]
   public string? PlaceholderText
   {
-    get => _PlaceholderText ??= GetObjectProperty<string>(GetBackstageElement()?.PlaceholderText);
+    get => _PlaceholderText ??= GetProperty<string>(GetBackstageElement()?.PlaceholderText);
     set => UpdateField(ref _PlaceholderText, value, nameof(PlaceholderText));
   }
 
@@ -380,7 +380,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public PresentationLayoutVariables? PresentationLayoutVariables
   {
     get => _PresentationLayoutVariables ??=
-      GetObjectProperty<PresentationLayoutVariables>(GetBackstageElement()?.PresentationLayoutVariables);
+      GetProperty<PresentationLayoutVariables>(GetBackstageElement()?.PresentationLayoutVariables);
     set => UpdateField(ref _PresentationLayoutVariables, value, nameof(PresentationLayoutVariables));
   }
 
@@ -393,7 +393,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.Style))]
   public Style? Style
   {
-    get => _Style ??= GetObjectProperty<Style>(GetBackstageElement()?.Style);
+    get => _Style ??= GetProperty<Style>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 

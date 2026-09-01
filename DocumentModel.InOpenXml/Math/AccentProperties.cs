@@ -7,7 +7,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.AccentProperties))]
 [DataContract]
 [XmlRoot("AccentProperties", Namespace = "DocumentModel.Math")]
-public partial class AccentProperties : ModelElement<DXM.AccentProperties>
+public partial class AccentProperties : MathElementProperties<DXM.AccentProperties>
 {
   /// <summary>
   ///   Specifies visible accent character.
@@ -16,20 +16,9 @@ public partial class AccentProperties : ModelElement<DXM.AccentProperties>
   [OpenXmlProperty(nameof(DXM.AccentProperties.AccentChar))]
   public string? AccentChar
   {
-    get => _AccentChar ??= GetObjectProperty<string>(GetBackstageElement()?.AccentChar);
+    get => _AccentChar ??= GetProperty<string>(GetBackstageElement()?.AccentChar);
     set => UpdateField(ref _AccentChar, value, nameof(AccentChar));
   }
   private string? _AccentChar;
 
-  /// <summary>
-  ///   Specifies formatting of accent character.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty(nameof(DXM.AccentProperties.ControlProperties))]
-  public ControlProperties? ControlProperties
-  {
-    get => _ControlProperties ??= GetObjectProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
-  }
-  private ControlProperties? _ControlProperties;
 }

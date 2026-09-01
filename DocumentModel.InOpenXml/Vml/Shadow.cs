@@ -15,7 +15,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -67,7 +67,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color))]
   public VmlColor? Color
   {
-    get => _Color ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Color);
+    get => _Color ??= GetProperty<VmlColor>(GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 
@@ -80,7 +80,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Opacity))]
   public string? Opacity
   {
-    get => _Opacity ??= GetObjectProperty<string>(GetBackstageElement()?.Opacity);
+    get => _Opacity ??= GetProperty<string>(GetBackstageElement()?.Opacity);
     set => UpdateField(ref _Opacity, value, nameof(Opacity));
   }
 
@@ -93,7 +93,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Offset))]
   public string? Offset
   {
-    get => _Offset ??= GetObjectProperty<string>(GetBackstageElement()?.Offset);
+    get => _Offset ??= GetProperty<string>(GetBackstageElement()?.Offset);
     set => UpdateField(ref _Offset, value, nameof(Offset));
   }
 
@@ -106,7 +106,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color2))]
   public VmlColor? Color2
   {
-    get => _Color2 ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Color2);
+    get => _Color2 ??= GetProperty<VmlColor>(GetBackstageElement()?.Color2);
     set => UpdateField(ref _Color2, value, nameof(Color2));
   }
 
@@ -119,7 +119,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Offset2))]
   public string? Offset2
   {
-    get => _Offset2 ??= GetObjectProperty<string>(GetBackstageElement()?.Offset2);
+    get => _Offset2 ??= GetProperty<string>(GetBackstageElement()?.Offset2);
     set => UpdateField(ref _Offset2, value, nameof(Offset2));
   }
 
@@ -132,7 +132,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Origin))]
   public string? Origin
   {
-    get => _Origin ??= GetObjectProperty<string>(GetBackstageElement()?.Origin);
+    get => _Origin ??= GetProperty<string>(GetBackstageElement()?.Origin);
     set => UpdateField(ref _Origin, value, nameof(Origin));
   }
 
@@ -145,7 +145,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Matrix))]
   public string? Matrix
   {
-    get => _Matrix ??= GetObjectProperty<string>(GetBackstageElement()?.Matrix);
+    get => _Matrix ??= GetProperty<string>(GetBackstageElement()?.Matrix);
     set => UpdateField(ref _Matrix, value, nameof(Matrix));
   }
 

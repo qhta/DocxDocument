@@ -16,7 +16,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   [OpenXmlProperty(nameof(DXDC.ExternalData.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 

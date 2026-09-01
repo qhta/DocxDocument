@@ -15,7 +15,7 @@ public partial class MinorTickMarksTickMarks: ModelElement<DXO16DCD.MinorTickMar
   [OpenXmlProperty(nameof(DXO16DCD.MinorTickMarksTickMarks.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

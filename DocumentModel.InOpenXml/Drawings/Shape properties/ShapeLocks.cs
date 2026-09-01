@@ -158,7 +158,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   [OpenXmlProperty(nameof(DXD.ShapeLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

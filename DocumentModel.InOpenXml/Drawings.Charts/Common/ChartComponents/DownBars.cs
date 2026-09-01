@@ -15,7 +15,7 @@ public partial class DownBars: ModelElement<DXDC.DownBars>
   [OpenXmlProperty(nameof(DXDC.DownBars.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 

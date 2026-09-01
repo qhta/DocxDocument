@@ -18,7 +18,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -31,7 +31,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Style))]
   public string? Style
   {
-    get => _Style ??= GetObjectProperty<string>(GetBackstageElement()?.Style);
+    get => _Style ??= GetProperty<string>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -44,7 +44,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Href))]
   public string? Href
   {
-    get => _Href ??= GetObjectProperty<string>(GetBackstageElement()?.Href);
+    get => _Href ??= GetProperty<string>(GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value, nameof(Href));
   }
 
@@ -57,7 +57,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Target))]
   public string? Target
   {
-    get => _Target ??= GetObjectProperty<string>(GetBackstageElement()?.Target);
+    get => _Target ??= GetProperty<string>(GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value, nameof(Target));
   }
 
@@ -70,7 +70,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Class))]
   public string? Class
   {
-    get => _Class ??= GetObjectProperty<string>(GetBackstageElement()?.Class);
+    get => _Class ??= GetProperty<string>(GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value, nameof(Class));
   }
 
@@ -83,7 +83,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Title))]
   public string? Title
   {
-    get => _Title ??= GetObjectProperty<string>(GetBackstageElement()?.Title);
+    get => _Title ??= GetProperty<string>(GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value, nameof(Title));
   }
 
@@ -96,7 +96,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= GetObjectProperty<string>(GetBackstageElement()?.Alternate);
+    get => _Alternate ??= GetProperty<string>(GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value, nameof(Alternate));
   }
 
@@ -109,7 +109,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateSize);
+    get => _CoordinateSize ??= GetProperty<string>(GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize));
   }
 
@@ -122,7 +122,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => _CoordinateOrigin ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateOrigin);
+    get => _CoordinateOrigin ??= GetProperty<string>(GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin));
   }
 
@@ -135,7 +135,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => _WrapCoordinates ??= GetObjectProperty<string>(GetBackstageElement()?.WrapCoordinates);
+    get => _WrapCoordinates ??= GetProperty<string>(GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates));
   }
 
@@ -161,7 +161,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= GetObjectProperty<string>(GetBackstageElement()?.OptionalString);
+    get => _OptionalString ??= GetProperty<string>(GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value, nameof(OptionalString));
   }
 
@@ -356,7 +356,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.BorderTopColor))]
   public string? BorderTopColor
   {
-    get => _BorderTopColor ??= GetObjectProperty<string>(GetBackstageElement()?.BorderTopColor);
+    get => _BorderTopColor ??= GetProperty<string>(GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value, nameof(BorderTopColor));
   }
 
@@ -369,7 +369,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.BorderLeftColor))]
   public string? BorderLeftColor
   {
-    get => _BorderLeftColor ??= GetObjectProperty<string>(GetBackstageElement()?.BorderLeftColor);
+    get => _BorderLeftColor ??= GetProperty<string>(GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value, nameof(BorderLeftColor));
   }
 
@@ -382,7 +382,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.BorderBottomColor))]
   public string? BorderBottomColor
   {
-    get => _BorderBottomColor ??= GetObjectProperty<string>(GetBackstageElement()?.BorderBottomColor);
+    get => _BorderBottomColor ??= GetProperty<string>(GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value, nameof(BorderBottomColor));
   }
 
@@ -395,7 +395,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.BorderRightColor))]
   public string? BorderRightColor
   {
-    get => _BorderRightColor ??= GetObjectProperty<string>(GetBackstageElement()?.BorderRightColor);
+    get => _BorderRightColor ??= GetProperty<string>(GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value, nameof(BorderRightColor));
   }
 
@@ -473,7 +473,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.FillColor))]
   public string? FillColor
   {
-    get => _FillColor ??= GetObjectProperty<string>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= GetProperty<string>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
 
@@ -499,7 +499,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.StrokeColor))]
   public string? StrokeColor
   {
-    get => _StrokeColor ??= GetObjectProperty<string>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= GetProperty<string>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
@@ -512,7 +512,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => _StrokeWeight ??= GetObjectProperty<string>(GetBackstageElement()?.StrokeWeight);
+    get => _StrokeWeight ??= GetProperty<string>(GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight));
   }
 
@@ -681,7 +681,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Rectangle.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => _GfxData ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.Gfxdata);
+    get => _GfxData ??= GetProperty<Base64Binary>(GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value, nameof(GfxData));
   }
 

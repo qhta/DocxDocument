@@ -23,7 +23,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   [OpenXmlProperty(nameof(DXDCD.ConnectionShape.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetObjectProperty<string>(GetBackstageElement()?.Macro);
+    get => _Macro ??= GetProperty<string>(GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value, nameof(Macro));
   }
 

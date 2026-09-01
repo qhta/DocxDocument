@@ -179,7 +179,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "propertyName">The name of the property that has changed. Cannot be null or empty.</param>
   public virtual void NotifyPropertyChanged(string propertyName)
   {
-    UpdatePropertyData(propertyName);
+    UpdatePropertyData(propertyName, new PropertyChangedEventArgs(propertyName));
     if (IsNotificationEnabled)
       PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
   }
@@ -194,7 +194,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name = "newValue">New value of the property</param>
   public virtual void NotifyPropertyChanged(string propertyName, object? oldValue, object? newValue)
   {
-    UpdatePropertyData(propertyName);
+    UpdatePropertyData(propertyName, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
     if (IsNotificationEnabled)
       PropertyChanged?.Invoke(this, new PropertyValueChangedEventArgs(propertyName, oldValue, newValue));
   }
@@ -294,7 +294,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetObjectProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
+  protected ModelType? GetProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
   {
     if (openXmlElement == null)
       return null;
@@ -304,7 +304,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetObjectProperty<ModelType>(valValue);
+        return GetProperty<ModelType>(valValue);
     }
     return null;
   }
@@ -315,7 +315,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetObjectProperty<ModelType>(object? openXmlValue) where ModelType: class
+  protected ModelType? GetProperty<ModelType>(object? openXmlValue) where ModelType: class
   {
     if (openXmlValue == null)
       return null;
@@ -645,7 +645,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual bool UpdateData(object openXmlObject, object? context)
   {
-    var openXmlType = this.GetType().GetCustomAttribute<OpenXmlTypeAttribute>()?.Type ?? openXmlObject.GetType();
+    var openXmlType = openXmlObject.GetType();
     return OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
   }
 
@@ -655,9 +655,10 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <remarks>If the underlying Open XML element is not available, no update is performed. This method does not
   /// throw an exception if the property or element is missing.</remarks>
   /// <param name = "propertyName">The name of the property to update. This value cannot be null.</param>
-  public virtual void UpdatePropertyData(string propertyName)
+  /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
+  public virtual void UpdatePropertyData(string propertyName, object? context)
   {
-    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(null);
+    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(context);
     if (updatableObject == null)
       return;
 
@@ -863,7 +864,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     foreach (var prop in this.GetType().GetProperties(BindingFlags.Public | BindingFlags.Instance))
     {
       if (prop.GetIndexParameters().Length == 0 && prop.CanWrite &&
-          prop.GetCustomAttribute<NotMappedAttribute>() == null)
+          prop.GetCustomAttributeDiag<NotMappedAttribute>() == null)
       {
         var value = prop.GetValue(this);
         if (value != null)

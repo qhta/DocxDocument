@@ -16,7 +16,7 @@ public class MacroWllType: ModelElement<DXOW.MacroWllType>
   [OpenXmlProperty(nameof(DXOW.MacroWllType.MacroName))]
   public string? MacroName
   {
-    get => _MacroName ??= GetObjectProperty<string>(GetBackstageElement()?.MacroName);
+    get => _MacroName ??= GetProperty<string>(GetBackstageElement()?.MacroName);
     set => UpdateField(ref _MacroName, value, nameof(MacroName));
   }
 

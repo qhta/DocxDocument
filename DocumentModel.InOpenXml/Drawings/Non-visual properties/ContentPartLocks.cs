@@ -147,7 +147,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList ??=
-      GetObjectProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
+      GetProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
 

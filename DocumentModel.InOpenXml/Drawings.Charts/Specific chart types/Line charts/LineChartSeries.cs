@@ -41,7 +41,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => _SeriesText ??= GetObjectProperty<SeriesText>(GetBackstageElement()?.SeriesText);
+    get => _SeriesText ??= GetProperty<SeriesText>(GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
   }
 
@@ -54,7 +54,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -67,7 +67,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Marker))]
   public Marker? Marker
   {
-    get => _Marker ??= GetObjectProperty<Marker>(GetBackstageElement()?.Marker);
+    get => _Marker ??= GetProperty<Marker>(GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value, nameof(Marker));
   }
 
@@ -80,7 +80,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= GetObjectProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= GetProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 

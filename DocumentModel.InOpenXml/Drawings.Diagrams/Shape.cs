@@ -28,7 +28,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Type))]
   public string? Type
   {
-    get => _Type ??= GetObjectProperty<string>(GetBackstageElement()?.Type);
+    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -41,7 +41,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Blip))]
   public string? Blip
   {
-    get => _Blip ??= GetObjectProperty<string>(GetBackstageElement()?.Blip);
+    get => _Blip ??= GetProperty<string>(GetBackstageElement()?.Blip);
     set => UpdateField(ref _Blip, value, nameof(Blip));
   }
 
@@ -106,7 +106,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.AdjustList))]
   public AdjustList? AdjustList
   {
-    get => _AdjustList ??= GetObjectProperty<AdjustList>(GetBackstageElement()?.AdjustList);
+    get => _AdjustList ??= GetProperty<AdjustList>(GetBackstageElement()?.AdjustList);
     set => UpdateField(ref _AdjustList, value, nameof(AdjustList));
   }
 
@@ -119,7 +119,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -53,7 +53,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.Name))]
   [XmlAttribute("name")]
-  public string? Name { get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>
@@ -62,7 +62,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Theme.ThemeId))]
   [XmlAttribute("id")]
-  public string? ThemeId { get => _ThemeId ??= GetObjectProperty<string>(GetBackstageElement()?.ThemeId); set => UpdateField(ref _ThemeId, value, nameof(ThemeId)); }
+  public string? ThemeId { get => _ThemeId ??= GetProperty<string>(GetBackstageElement()?.ThemeId); set => UpdateField(ref _ThemeId, value, nameof(ThemeId)); }
   private string? _ThemeId;
 
   /// <summary>

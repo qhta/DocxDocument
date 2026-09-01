@@ -2,6 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
   </Folder>
+  <Project Path="../../MyLib/Qhta.DiagnosticTools/Qhta.DiagnosticTools.csproj" Id="806f2443-9414-486e-9e38-7ad7fd87ae41" />
   <Project Path="../../MyLib/Qhta.OpenXMLTools/Qhta.OpenXmlTools.csproj" />
   <Project Path="../DocumentModel.Attributes/DocumentModel.Attributes.csproj" />
   <Project Path="../DocumentModel.BaseConverters.Test/DocumentModel.BaseConverters.Test.csproj" Id="5e745e67-8641-4f7b-8fe5-f8b94a192bd3" />

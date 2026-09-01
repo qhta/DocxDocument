@@ -42,7 +42,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingChange))]
   public NumberingChange? NumberingChange
   {
-    get => _NumberingChange ??= GetObjectProperty<NumberingChange>(GetBackstageElement()?.NumberingChange);
+    get => _NumberingChange ??= GetProperty<NumberingChange>(GetBackstageElement()?.NumberingChange);
     set => UpdateField(ref _NumberingChange, value, nameof(NumberingChange));
   }
 
@@ -55,7 +55,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.Inserted))]
   public Inserted? Inserted
   {
-    get => _Inserted ??= GetObjectProperty<Inserted>(GetBackstageElement()?.Inserted);
+    get => _Inserted ??= GetProperty<Inserted>(GetBackstageElement()?.Inserted);
     set => UpdateField(ref _Inserted, value, nameof(Inserted));
   }
 

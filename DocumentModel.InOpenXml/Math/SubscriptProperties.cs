@@ -5,11 +5,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.SubscriptProperties))]
 [DataContract]
 [XmlRoot("SubscriptProperties", Namespace = "DocumentModel.Math")]
-public partial class SubscriptProperties : ModelElement<DXM.SubscriptProperties>
+public partial class SubscriptProperties : MathElementProperties<DXM.SubscriptProperties>
 {
- /// <summary>
- ///   Specifies formatting of Subscript object argument.
- /// </summary>
- public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties)); }
- private ControlProperties? _ControlProperties;
+
 }

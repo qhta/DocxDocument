@@ -15,7 +15,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => _SequenceOfReferences ??= GetObjectProperty<string>(GetBackstageElement()?.SequenceOfReferences);
+    get => _SequenceOfReferences ??= GetProperty<string>(GetBackstageElement()?.SequenceOfReferences);
     set => UpdateField(ref _SequenceOfReferences, value, nameof(SequenceOfReferences));
   }
 
@@ -29,7 +29,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlType(typeof(DXO13DC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -81,7 +81,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Marker))]
   public Marker? Marker
   {
-    get => _Marker ??= GetObjectProperty<Marker>(GetBackstageElement()?.Marker);
+    get => _Marker ??= GetProperty<Marker>(GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value, nameof(Marker));
   }
 
@@ -94,7 +94,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.DataLabel))]
   public DataLabel? DataLabel
   {
-    get => _DataLabel ??= GetObjectProperty<DataLabel>(GetBackstageElement()?.DataLabel);
+    get => _DataLabel ??= GetProperty<DataLabel>(GetBackstageElement()?.DataLabel);
     set => UpdateField(ref _DataLabel, value, nameof(DataLabel));
   }
 

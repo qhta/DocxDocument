@@ -12,6 +12,8 @@ global using System.Text.Json;
 global using System.Xml.Serialization;
 global using System.Text.Json.Serialization;
 global using DocumentModel.OpenXml;
+
+global using Qhta.DiagnosticTools;
 global using Qhta.TypeUtils;
 
 

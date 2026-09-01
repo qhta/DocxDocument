@@ -5481,7 +5481,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -18632,7 +18636,11 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -18667,7 +18675,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameCS="MinorComplexScript" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -18684,7 +18696,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameCS="MinorComplexScript" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -35124,7 +35140,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -35138,7 +35158,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -35146,7 +35170,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -35154,7 +35182,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -35170,7 +35202,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -35193,7 +35229,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44431,7 +44471,11 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -44481,7 +44525,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -44633,7 +44681,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44641,7 +44693,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44649,7 +44705,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44689,7 +44749,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44697,7 +44761,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -44705,7 +44773,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -45272,9 +45344,9 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties>
+          <m:ControlProperties>
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-          </controlProperties>
+          </m:ControlProperties>
         </accentProperties>
         <base />
       </m:Accent>
@@ -45322,9 +45394,9 @@
       </m:Run>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties>
+          <m:ControlProperties>
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-          </controlProperties>
+          </m:ControlProperties>
         </accentProperties>
         <base />
       </m:Accent>
@@ -45478,9 +45550,9 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties>
+          <m:ControlProperties>
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-          </controlProperties>
+          </m:ControlProperties>
         </accentProperties>
         <base />
       </m:Accent>
@@ -45523,9 +45595,9 @@
     <m:OfficeMath>
       <m:Accent>
         <accentProperties accentChar="̅">
-          <controlProperties>
+          <m:ControlProperties>
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-          </controlProperties>
+          </m:ControlProperties>
         </accentProperties>
         <base />
       </m:Accent>
@@ -69877,7 +69949,11 @@
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt" />
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -69896,7 +69972,11 @@
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt" />
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -69909,7 +69989,11 @@
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt" />
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -69939,7 +70023,11 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -69947,7 +70035,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -69955,7 +70047,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -69963,7 +70059,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -69989,7 +70089,11 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -69997,7 +70101,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -70005,7 +70113,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -70013,7 +70125,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -70726,7 +70842,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70735,7 +70855,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70744,7 +70868,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70753,7 +70881,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70773,7 +70905,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70782,7 +70918,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70791,7 +70931,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -70800,7 +70944,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -73643,7 +73791,11 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -76380,7 +76532,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -76388,25 +76544,20 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
       <m:Subscript>
-        <subscriptProperties />
-        <base />
-        <subArgument />
-      </m:Subscript>
-      <m:Run>
-        <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-      </m:Run>
-      <m:Subscript>
-        <subscriptProperties />
-        <base />
-        <subArgument />
-      </m:Subscript>
-      <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -76414,12 +76565,41 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
+        <base />
+        <subArgument />
+      </m:Subscript>
+      <m:Run>
+        <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+      </m:Run>
+      <m:Subscript>
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
+        <base />
+        <subArgument />
+      </m:Subscript>
+      <m:Subscript>
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -76443,7 +76623,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76581,7 +76765,11 @@
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76589,7 +76777,11 @@
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76597,7 +76789,11 @@
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76654,9 +76850,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties>
+        <m:ControlProperties>
           <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-        </controlProperties>
+        </m:ControlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -76731,7 +76927,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76742,7 +76942,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76816,9 +77020,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties>
+        <m:ControlProperties>
           <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-        </controlProperties>
+        </m:ControlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -76835,9 +77039,9 @@
   <m:OfficeMath>
     <m:Accent>
       <accentProperties accentChar="̅">
-        <controlProperties>
+        <m:ControlProperties>
           <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
-        </controlProperties>
+        </m:ControlProperties>
       </accentProperties>
       <base />
     </m:Accent>
@@ -76848,7 +77052,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76859,7 +77067,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76870,7 +77082,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76881,7 +77097,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76910,7 +77130,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -76918,7 +77142,11 @@
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -78551,7 +78779,11 @@
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -78588,7 +78820,11 @@
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -83954,7 +84190,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -83964,7 +84204,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -83974,7 +84218,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -83988,7 +84236,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -84004,7 +84256,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89355,7 +89611,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89363,7 +89623,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89384,7 +89648,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89394,7 +89662,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89441,7 +89713,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89449,7 +89725,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89457,7 +89737,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89478,7 +89762,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89486,7 +89774,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89494,7 +89786,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89512,7 +89808,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89522,7 +89822,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89532,7 +89836,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89579,7 +89887,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89587,7 +89899,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89608,7 +89924,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89616,7 +89936,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89635,7 +89959,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89645,7 +89973,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89655,7 +89987,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89722,7 +90058,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89730,7 +90070,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89752,7 +90096,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89765,7 +90113,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89835,7 +90187,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -89844,7 +90200,11 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
-        <subscriptProperties />
+        <subscriptProperties>
+          <m:ControlProperties>
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          </m:ControlProperties>
+        </subscriptProperties>
         <base />
         <subArgument />
       </m:Subscript>
@@ -89863,7 +90223,11 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>
@@ -89873,7 +90237,11 @@
   </w:Run>
   <m:OfficeMath>
     <m:Subscript>
-      <subscriptProperties />
+      <subscriptProperties>
+        <m:ControlProperties>
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+        </m:ControlProperties>
+      </subscriptProperties>
       <base />
       <subArgument />
     </m:Subscript>

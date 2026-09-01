@@ -20,6 +20,6 @@ public partial class Blend : ModelElement<DXD.Blend>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blend.EffectContainer))]
- public EffectContainer? EffectContainer { get => _EffectContainer ??= GetObjectProperty<EffectContainer>(GetBackstageElement()?.EffectContainer); set => UpdateField(ref _EffectContainer, value, nameof(EffectContainer)); }
+ public EffectContainer? EffectContainer { get => _EffectContainer ??= GetProperty<EffectContainer>(GetBackstageElement()?.EffectContainer); set => UpdateField(ref _EffectContainer, value, nameof(EffectContainer)); }
  private EffectContainer? _EffectContainer;
 }

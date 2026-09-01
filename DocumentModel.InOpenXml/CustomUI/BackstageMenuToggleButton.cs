@@ -17,7 +17,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Image))]
   public String? Image
   {
-    get => _Image ??= GetObjectProperty<string>(GetBackstageElement()?.Image);
+    get => _Image ??= GetProperty<string>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -29,7 +29,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetObjectProperty<string>(GetBackstageElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<string>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -41,7 +41,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetObjectProperty<string>(GetBackstageElement()?.GetImage);
+    get => _GetImage ??= GetProperty<string>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;
@@ -53,7 +53,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Description))]
   public String? Description
   {
-    get => _Description ??= GetObjectProperty<string>(GetBackstageElement()?.Description);
+    get => _Description ??= GetProperty<string>(GetBackstageElement()?.Description);
     set => UpdateField(ref _Description, value, nameof(Description));
   }
   private String? _Description;
@@ -65,7 +65,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetDescription))]
   public String? GetDescription
   {
-    get => _GetDescription ??= GetObjectProperty<string>(GetBackstageElement()?.GetDescription);
+    get => _GetDescription ??= GetProperty<string>(GetBackstageElement()?.GetDescription);
     set => UpdateField(ref _GetDescription, value, nameof(GetDescription));
   }
   private String? _GetDescription;
@@ -77,7 +77,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Id))]
   public String? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -89,7 +89,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -101,7 +101,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -113,7 +113,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= GetObjectProperty<string>(GetBackstageElement()?.OnAction);
+    get => _OnAction ??= GetProperty<string>(GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value, nameof(OnAction));
   }
   private String? _OnAction;
@@ -125,7 +125,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetPressed))]
   public String? GetPressed
   {
-    get => _GetPressed ??= GetObjectProperty<string>(GetBackstageElement()?.GetPressed);
+    get => _GetPressed ??= GetProperty<string>(GetBackstageElement()?.GetPressed);
     set => UpdateField(ref _GetPressed, value, nameof(GetPressed));
   }
   private String? _GetPressed;
@@ -149,7 +149,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -161,7 +161,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Label))]
   public String? Label
   {
-    get => _Label ??= GetObjectProperty<string>(GetBackstageElement()?.Label);
+    get => _Label ??= GetProperty<string>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -173,7 +173,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<string>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;
@@ -197,7 +197,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetObjectProperty<string>(GetBackstageElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<string>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -209,7 +209,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetObjectProperty<string>(GetBackstageElement()?.Keytip);
+    get => _Keytip ??= GetProperty<string>(GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value, nameof(Keytip));
   }
   private String? _Keytip;
@@ -221,7 +221,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuToggleButton.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetObjectProperty<string>(GetBackstageElement()?.GetKeytip);
+    get => _GetKeytip ??= GetProperty<string>(GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
   }
   private String? _GetKeytip;

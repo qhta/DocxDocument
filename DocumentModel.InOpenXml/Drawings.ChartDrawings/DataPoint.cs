@@ -44,7 +44,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetObjectProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -57,7 +57,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

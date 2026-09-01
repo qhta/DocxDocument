@@ -18,7 +18,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Name))]
   public string? Typeface
   {
-    get => _typeface ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
+    get => _typeface ??= GetProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _typeface, value, nameof(Typeface));
   }
   private string? _typeface;
@@ -30,7 +30,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.AltName))]
   public StringList? Aliases
   {
-    get => _Aliases ??= GetObjectProperty<StringList>(GetBackstageElement()?.AltName);
+    get => _Aliases ??= GetProperty<StringList>(GetBackstageElement()?.AltName);
     set => UpdateField(ref _Aliases, value, nameof(Aliases));
   }
   private StringList? _Aliases;
@@ -42,7 +42,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Panose1Number))]
   public HexBinary? Panose
   {
-    get => _panose ??= GetObjectProperty<HexBinary>(GetBackstageElement()?.Panose1Number);
+    get => _panose ??= GetProperty<HexBinary>(GetBackstageElement()?.Panose1Number);
     set => UpdateField(ref _panose, value, nameof(Panose));
   }
   private HexBinary? _panose;
@@ -90,7 +90,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.FontSignature))]
   public HexBinary? FontSignature
   {
-    get => _FontSignature ??= GetObjectProperty<HexBinary>(GetBackstageElement()?.FontSignature);
+    get => _FontSignature ??= GetProperty<HexBinary>(GetBackstageElement()?.FontSignature);
     set => UpdateField(ref _FontSignature, value, nameof(FontSignature));
   }
   private HexBinary? _FontSignature;
@@ -115,7 +115,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.EmbedRegularFont))]
   public EmbedFont? EmbedRegularFont
   {
-    get => _EmbedRegularFont ??= GetObjectProperty<EmbedFont>(GetBackstageElement()?.EmbedRegularFont);
+    get => _EmbedRegularFont ??= GetProperty<EmbedFont>(GetBackstageElement()?.EmbedRegularFont);
     set => UpdateField(ref _EmbedRegularFont, value, nameof(EmbedRegularFont));
   }
   private EmbedFont? _EmbedRegularFont;
@@ -128,7 +128,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldFont))]
   public EmbedFont? EmbedBoldFont
   {
-    get => _EmbedBoldFont ??= GetObjectProperty<EmbedFont>(GetBackstageElement()?.EmbedBoldFont);
+    get => _EmbedBoldFont ??= GetProperty<EmbedFont>(GetBackstageElement()?.EmbedBoldFont);
     set => UpdateField(ref _EmbedBoldFont, value, nameof(EmbedBoldFont));
   }
   private EmbedFont? _EmbedBoldFont;
@@ -141,7 +141,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.EmbedItalicFont))]
   public EmbedFont? EmbedItalicFont
   {
-    get => _EmbedItalicFont ??= GetObjectProperty<EmbedFont>(GetBackstageElement()?.EmbedItalicFont);
+    get => _EmbedItalicFont ??= GetProperty<EmbedFont>(GetBackstageElement()?.EmbedItalicFont);
     set => UpdateField(ref _EmbedItalicFont, value, nameof(EmbedItalicFont));
   }
   private EmbedFont? _EmbedItalicFont;
@@ -154,7 +154,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.EmbedBoldItalicFont))]
   public EmbedFont? EmbedBoldItalicFont
   {
-    get => _EmbedBoldItalicFont ??= GetObjectProperty<EmbedFont>(GetBackstageElement()?.EmbedBoldItalicFont);
+    get => _EmbedBoldItalicFont ??= GetProperty<EmbedFont>(GetBackstageElement()?.EmbedBoldItalicFont);
     set => UpdateField(ref _EmbedBoldItalicFont, value, nameof(EmbedBoldItalicFont));
   }
   private EmbedFont? _EmbedBoldItalicFont;

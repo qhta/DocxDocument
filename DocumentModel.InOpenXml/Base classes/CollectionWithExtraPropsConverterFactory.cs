@@ -62,7 +62,7 @@ public sealed class CollectionWithExtraPropsConverter<TCollection, TItem> : Json
   private static readonly PropertyInfo[] ExtraProps = typeof(TCollection)
     .GetProperties(BindingFlags.Public | BindingFlags.Instance)
     .Where(p => p.CanRead && p.CanWrite && p.GetIndexParameters().Length == 0 && p.Name != "Count"
-                && p.GetCustomAttribute<JsonIgnoreAttribute>(true) == null)
+                && p.GetCustomAttributeDiag<JsonIgnoreAttribute>(true) == null)
     .ToArray();
 
   /// <summary>

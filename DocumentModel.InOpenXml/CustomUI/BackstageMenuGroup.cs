@@ -26,7 +26,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Id))]
   public String? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -38,7 +38,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -50,7 +50,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -62,7 +62,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Label))]
   public String? Label
   {
-    get => _Label ??= GetObjectProperty<string>(GetBackstageElement()?.Label);
+    get => _Label ??= GetProperty<string>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
@@ -74,7 +74,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<string>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;

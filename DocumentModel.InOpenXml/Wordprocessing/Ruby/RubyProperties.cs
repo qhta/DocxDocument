@@ -29,7 +29,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideTextFontSize))]
   public HPS? PhoneticGuideTextFontSize
   {
-    get => _PhoneticGuideTextFontSize ??= GetObjectProperty<HPS>(GetBackstageElement()?.PhoneticGuideTextFontSize);
+    get => _PhoneticGuideTextFontSize ??= GetProperty<HPS>(GetBackstageElement()?.PhoneticGuideTextFontSize);
     set => UpdateField(ref _PhoneticGuideTextFontSize, value, nameof(PhoneticGuideTextFontSize));
   }
 
@@ -55,7 +55,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideBaseTextSize))]
   public HPS? PhoneticGuideBaseTextSize
   {
-    get => _PhoneticGuideBaseTextSize ??= GetObjectProperty<HPS>(GetBackstageElement()?.PhoneticGuideBaseTextSize);
+    get => _PhoneticGuideBaseTextSize ??= GetProperty<HPS>(GetBackstageElement()?.PhoneticGuideBaseTextSize);
     set => UpdateField(ref _PhoneticGuideBaseTextSize, value, nameof(PhoneticGuideBaseTextSize));
   }
 
@@ -68,7 +68,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
-    get => _LanguageId ??= GetObjectProperty<string>(GetBackstageElement()?.LanguageId);
+    get => _LanguageId ??= GetProperty<string>(GetBackstageElement()?.LanguageId);
     set => UpdateField(ref _LanguageId, value, nameof(LanguageId));
   }
 

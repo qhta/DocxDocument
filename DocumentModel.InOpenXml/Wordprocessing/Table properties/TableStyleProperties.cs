@@ -30,7 +30,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public StyleParagraphProperties? StyleParagraphProperties
   {
     get => _StyleParagraphProperties ??=
-      GetObjectProperty<StyleParagraphProperties>(GetBackstageElement()?.StyleParagraphProperties);
+      GetProperty<StyleParagraphProperties>(GetBackstageElement()?.StyleParagraphProperties);
     set => UpdateField(ref _StyleParagraphProperties, value, nameof(StyleParagraphProperties));
   }
 

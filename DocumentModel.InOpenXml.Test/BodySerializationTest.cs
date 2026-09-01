@@ -162,8 +162,10 @@ public class BodySerializationTest : _AbstractTestClass
     {
       //if (verbose)
       //  Console.WriteLine($"Deserializing element: {element.Name}");
-
+      var t1 = DateTime.Now;
       var modelElement = DeserializeModelElement(element)!;
+      var t2 = DateTime.Now;
+      TotalXmlDeserialization += (t2 - t1).TotalMilliseconds;
       if (verbose)
         Console.WriteLine($"Item[{itemIndex}]: {modelElement}");
       else

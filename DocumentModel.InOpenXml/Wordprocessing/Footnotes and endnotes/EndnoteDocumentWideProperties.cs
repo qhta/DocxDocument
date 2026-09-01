@@ -29,7 +29,7 @@ public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocu
   [OpenXmlProperty(nameof(DXW.EndnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= GetObjectProperty<NumberingFormat>(GetBackstageElement()?.NumberingFormat);
+    get => _NumberingFormat ??= GetProperty<NumberingFormat>(GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 

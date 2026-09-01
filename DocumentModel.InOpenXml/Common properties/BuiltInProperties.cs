@@ -119,7 +119,7 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
   private void Attach(object baseObject, PropertyModel knownPropertyModel)
   {
     var propertyInfo = knownPropertyModel.PropertyInfo;
-    var builtInAttribute = propertyInfo.GetCustomAttribute<BuiltInPropertyAttribute>();
+    var builtInAttribute = propertyInfo.GetCustomAttributeDiag<BuiltInPropertyAttribute>();
     if (builtInAttribute != null)
     {
       if (TryGetProperty(propertyInfo.Name, out var existingProperty) && existingProperty != null)

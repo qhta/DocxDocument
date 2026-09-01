@@ -1,5 +1,7 @@
 ﻿namespace DocumentModel;
 
+using Qhta.DiagnosticTools;
+
 /// <summary>
 /// Provides helper methods for test scenarios.
 /// </summary>
@@ -35,7 +37,7 @@ public static class TestHelper
   /// <param name="obj2">Second test data instance</param>
   /// <param name="firstName">Name of the first object (for message generating)</param>
   /// <param name="secondName">Name of the second object (for message generating)</param>
-  /// <param name="message">Message describing the difference, if any</param>
+  /// <param name="message">Data describing the difference, if any</param>
   /// <returns>True if the properties are equal, false otherwise</returns>
   public static bool CompareTestData<T>(T obj1, T obj2, string firstName, string secondName, out string? message)
   {
@@ -78,7 +80,7 @@ public static class TestHelper
   /// <param name="obj2">The second object to compare. Must be of the specified type.</param>
   /// <param name="firstName">Name of the first object (for message generating)</param>
   /// <param name="secondName">Name of the second object (for message generating)</param>
-  /// <param name="message">Message describing the difference, if any</param>
+  /// <param name="message">Data describing the difference, if any</param>
   /// <returns><see langword="true"/> if all public writable properties of the two objects are equal; otherwise, <see
   /// langword="false"/>.</returns>
   public static bool CompareTestData<T>(Type comparedType, T obj1, T obj2, string firstName, string secondName, out string? message)
@@ -281,8 +283,8 @@ public static class TestHelper
       throw new ArgumentNullException(nameof(instance));
     //Debug.WriteLine($"Populating test data for instance of type {instance.GetType().Name}");
     var properties = instance.GetType().GetProperties()
-      .Where(prop => !prop.IsIndexer() && prop.CanWrite && prop.GetCustomAttribute<NotMappedAttribute>() == null
-      && prop.GetCustomAttribute<ObsoleteAttribute>() == null);
+      .Where(prop => !prop.IsIndexer() && prop.CanWrite && prop.GetCustomAttributeDiag<NotMappedAttribute>() == null
+      && prop.GetCustomAttributeDiag<ObsoleteAttribute>() == null);
     foreach (var prop in properties)
     {
       var propType = prop.PropertyType.GetNotNullableType();
@@ -383,7 +385,7 @@ public static class TestHelper
       else if (propType == typeof(Twips))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
-        var maxValueAttr = prop.GetCustomAttribute<MaxValueAttribute>();
+        var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
         if (maxValueAttr != null && val > (Decimal)maxValueAttr.MaxValue)
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
@@ -393,7 +395,7 @@ public static class TestHelper
       else if (propType == typeof(EMU))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
-        var maxValueAttr = prop.GetCustomAttribute<MaxValueAttribute>();
+        var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
         if (maxValueAttr != null && val > (Decimal)maxValueAttr.MaxValue)
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
@@ -403,7 +405,7 @@ public static class TestHelper
       else if (propType == typeof(CPS))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
-        var maxValueAttr = prop.GetCustomAttribute<MaxValueAttribute>();
+        var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
         if (maxValueAttr != null && val > (Decimal)maxValueAttr.MaxValue)
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
@@ -413,7 +415,7 @@ public static class TestHelper
       else if (propType == typeof(HPS))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
-        var maxValueAttr = prop.GetCustomAttribute<MaxValueAttribute>();
+        var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
         if (maxValueAttr != null && val > (Decimal)maxValueAttr.MaxValue)
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);
@@ -423,7 +425,7 @@ public static class TestHelper
       else if (propType == typeof(PTS))
       {
         var val = (Decimal)(Random.Shared.NextDouble() * 50_000);
-        var maxValueAttr = prop.GetCustomAttribute<MaxValueAttribute>();
+        var maxValueAttr = prop.GetCustomAttributeDiag<MaxValueAttribute>();
         if (maxValueAttr != null && val > (Decimal)maxValueAttr.MaxValue)
         {
           val = System.Math.Min(val, (Decimal)maxValueAttr.MaxValue);

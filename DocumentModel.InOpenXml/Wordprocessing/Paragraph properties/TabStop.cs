@@ -31,7 +31,7 @@ public partial class TabStop: ModelElement<DXW.TabStop>
   [Required]
   public Twips? Position
   {
-    get => _Position ??= GetObjectProperty<Twips>(GetBackstageElement()?.Position);
+    get => _Position ??= GetProperty<Twips>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 

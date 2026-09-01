@@ -76,7 +76,7 @@ public static class XmlSerializationHelper
   /// <returns></returns>
   public static (string ElementName, string Namespace) GetElementNameAndNamespace(Type elementType, string fallbackName)
   {
-    var xmlRoot = elementType.GetCustomAttribute<XmlRootAttribute>();
+    var xmlRoot = elementType.GetCustomAttributeDiag<XmlRootAttribute>();
     var elementName = string.IsNullOrEmpty(xmlRoot?.ElementName) ? fallbackName : xmlRoot!.ElementName;
     var elementNamespace = string.IsNullOrEmpty(xmlRoot?.Namespace) ? "" : xmlRoot.Namespace;
     return (elementName, elementNamespace);
@@ -191,9 +191,9 @@ public static class XmlSerializationHelper
   private static Type[] GetModelTypes()
   {
     var dataContractTypes = typeof(DocumentModel.Wordprocessing.Document).Assembly.GetTypes()
-      .Where(t => t.GetCustomAttribute<DataContractAttribute>() != null).ToList();
+      .Where(t => t.GetCustomAttributeDiag<DataContractAttribute>() != null).ToList();
     dataContractTypes.AddRange(typeof(DocumentModel.Base64Binary).Assembly.GetTypes()
-      .Where(t => t.GetCustomAttribute<DataContractAttribute>() != null).ToList());
+      .Where(t => t.GetCustomAttributeDiag<DataContractAttribute>() != null).ToList());
     return dataContractTypes.Distinct().ToArray();
   }
 
@@ -295,7 +295,7 @@ public static class XmlSerializationHelper
         foreach (var property in aType.GetProperties(BindingFlags.Public | BindingFlags.Instance))
         {
           Type propertyType = property.PropertyType;
-          if (property.GetCustomAttribute<XmlIgnoreAttribute>() == null
+          if (property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null
               && (property.CanWrite || propertyType.IsEnumerable()))
           {
             GetKnownTypesRecursive(propertyType, knownTypes, visitedTypes);
@@ -355,7 +355,7 @@ public static class XmlSerializationHelper
   /// <returns>The XML namespace for the specified type, or null if none is found.</returns>
   private static string? GetXmlNamespace(Type type)
   {
-    var xmlRoot = type.GetCustomAttribute<XmlRootAttribute>();
+    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
     if (!string.IsNullOrEmpty(xmlRoot?.Namespace))
       return xmlRoot?.Namespace;
     return type.Namespace;
@@ -368,7 +368,7 @@ public static class XmlSerializationHelper
   /// <returns>The XmlRootAttribute for the specified type, or null if none is found.</returns>
   private static XmlRootAttribute? GetXmlRootAttribute(Type type)
   {
-    var xmlRoot = type.GetCustomAttribute<XmlRootAttribute>();
+    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
     if (xmlRoot != null)
     {
       if (!string.IsNullOrEmpty(xmlRoot.Namespace))
@@ -507,7 +507,7 @@ public static class XmlSerializationHelper
   /// <returns>The element name for the specified type.</returns>
   public static string? GetElementName(this Type type)
   {
-    var rootElementAttribute = type.GetCustomAttribute<XmlRootAttribute>();
+    var rootElementAttribute = type.GetCustomAttributeDiag<XmlRootAttribute>();
     if (rootElementAttribute != null && !string.IsNullOrEmpty(rootElementAttribute.ElementName))
       return rootElementAttribute.Namespace + "." + rootElementAttribute.ElementName;
     var str = type.FullName ?? type.Name;

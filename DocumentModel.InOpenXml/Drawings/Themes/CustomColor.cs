@@ -15,7 +15,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   [OpenXmlProperty(nameof(DXD.CustomColor.Name))]
   public string? Name
   {
-    get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name);
+    get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value, nameof(Name));
   }
 

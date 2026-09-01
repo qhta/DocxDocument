@@ -71,7 +71,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetObjectProperty<RunProperties>(GetBackstageElement()?.RunProperties);
+    get => _RunProperties ??= GetProperty<RunProperties>(GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 

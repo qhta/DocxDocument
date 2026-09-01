@@ -15,7 +15,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -28,7 +28,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Value))]
   public string? Value
   {
-    get => _Value ??= GetObjectProperty<string>(GetBackstageElement()?.Value);
+    get => _Value ??= GetProperty<string>(GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value, nameof(Value));
   }
 
@@ -41,7 +41,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Limo))]
   public string? Limo
   {
-    get => _Limo ??= GetObjectProperty<string>(GetBackstageElement()?.Limo);
+    get => _Limo ??= GetProperty<string>(GetBackstageElement()?.Limo);
     set => UpdateField(ref _Limo, value, nameof(Limo));
   }
 
@@ -54,7 +54,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.TextboxRectangle))]
   public string? TextboxRectangle
   {
-    get => _TextboxRectangle ??= GetObjectProperty<string>(GetBackstageElement()?.TextboxRectangle);
+    get => _TextboxRectangle ??= GetProperty<string>(GetBackstageElement()?.TextboxRectangle);
     set => UpdateField(ref _TextboxRectangle, value, nameof(TextboxRectangle));
   }
 
@@ -171,7 +171,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPoints))]
   public string? ConnectionPoints
   {
-    get => _ConnectionPoints ??= GetObjectProperty<string>(GetBackstageElement()?.ConnectionPoints);
+    get => _ConnectionPoints ??= GetProperty<string>(GetBackstageElement()?.ConnectionPoints);
     set => UpdateField(ref _ConnectionPoints, value, nameof(ConnectionPoints));
   }
 
@@ -184,7 +184,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectAngles))]
   public string? ConnectAngles
   {
-    get => _ConnectAngles ??= GetObjectProperty<string>(GetBackstageElement()?.ConnectAngles);
+    get => _ConnectAngles ??= GetProperty<string>(GetBackstageElement()?.ConnectAngles);
     set => UpdateField(ref _ConnectAngles, value, nameof(ConnectAngles));
   }
 

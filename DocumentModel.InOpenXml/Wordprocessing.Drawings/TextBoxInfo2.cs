@@ -29,7 +29,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.TextBoxContent))]
   public TextBoxContent? TextBoxContent
   {
-    get => _TextBoxContent ??= GetObjectProperty<TextBoxContent>(GetBackstageElement()?.TextBoxContent);
+    get => _TextBoxContent ??= GetProperty<TextBoxContent>(GetBackstageElement()?.TextBoxContent);
     set => UpdateField(ref _TextBoxContent, value, nameof(TextBoxContent));
   }
 
@@ -43,7 +43,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList ??=
-      GetObjectProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
+      GetProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
 

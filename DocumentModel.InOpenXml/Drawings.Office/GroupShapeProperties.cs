@@ -28,7 +28,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
-    get => _TransformGroup ??= GetObjectProperty<TransformGroup>(GetBackstageElement()?.TransformGroup);
+    get => _TransformGroup ??= GetProperty<TransformGroup>(GetBackstageElement()?.TransformGroup);
     set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
   }
 

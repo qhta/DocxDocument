@@ -64,7 +64,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityName))]
   public string? EntityName
   {
-    get => _EntityName ??= GetObjectProperty<string>(GetBackstageElement()?.EntityName);
+    get => _EntityName ??= GetProperty<string>(GetBackstageElement()?.EntityName);
     set => UpdateField(ref _EntityName, value, nameof(EntityName));
   }
 
@@ -90,7 +90,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Address))]
   public Address? Address
   {
-    get => _Address ??= GetObjectProperty<Address>(GetBackstageElement()?.Address);
+    get => _Address ??= GetProperty<Address>(GetBackstageElement()?.Address);
     set => UpdateField(ref _Address, value, nameof(Address));
   }
 

@@ -18,7 +18,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -31,7 +31,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Style))]
   public string? Style
   {
-    get => _Style ??= GetObjectProperty<string>(GetBackstageElement()?.Style);
+    get => _Style ??= GetProperty<string>(GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -44,7 +44,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Href))]
   public string? Href
   {
-    get => _Href ??= GetObjectProperty<string>(GetBackstageElement()?.Href);
+    get => _Href ??= GetProperty<string>(GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value, nameof(Href));
   }
 
@@ -57,7 +57,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Target))]
   public string? Target
   {
-    get => _Target ??= GetObjectProperty<string>(GetBackstageElement()?.Target);
+    get => _Target ??= GetProperty<string>(GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value, nameof(Target));
   }
 
@@ -70,7 +70,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Class))]
   public string? Class
   {
-    get => _Class ??= GetObjectProperty<string>(GetBackstageElement()?.Class);
+    get => _Class ??= GetProperty<string>(GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value, nameof(Class));
   }
 
@@ -83,7 +83,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Title))]
   public string? Title
   {
-    get => _Title ??= GetObjectProperty<string>(GetBackstageElement()?.Title);
+    get => _Title ??= GetProperty<string>(GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value, nameof(Title));
   }
 
@@ -96,7 +96,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= GetObjectProperty<string>(GetBackstageElement()?.Alternate);
+    get => _Alternate ??= GetProperty<string>(GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value, nameof(Alternate));
   }
 
@@ -109,7 +109,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateSize);
+    get => _CoordinateSize ??= GetProperty<string>(GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize));
   }
 
@@ -122,7 +122,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => _CoordinateOrigin ??= GetObjectProperty<string>(GetBackstageElement()?.CoordinateOrigin);
+    get => _CoordinateOrigin ??= GetProperty<string>(GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin));
   }
 
@@ -135,7 +135,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => _WrapCoordinates ??= GetObjectProperty<string>(GetBackstageElement()?.WrapCoordinates);
+    get => _WrapCoordinates ??= GetProperty<string>(GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates));
   }
 
@@ -161,7 +161,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= GetObjectProperty<string>(GetBackstageElement()?.OptionalString);
+    get => _OptionalString ??= GetProperty<string>(GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value, nameof(OptionalString));
   }
 
@@ -356,7 +356,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => _BorderTopColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderTopColor);
+    get => _BorderTopColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value, nameof(BorderTopColor));
   }
 
@@ -369,7 +369,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => _BorderLeftColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderLeftColor);
+    get => _BorderLeftColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value, nameof(BorderLeftColor));
   }
 
@@ -382,7 +382,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => _BorderBottomColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderBottomColor);
+    get => _BorderBottomColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value, nameof(BorderBottomColor));
   }
 
@@ -395,7 +395,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => _BorderRightColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.BorderRightColor);
+    get => _BorderRightColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value, nameof(BorderRightColor));
   }
 
@@ -473,7 +473,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.FillColor))]
   public VmlColor? FillColor
   {
-    get => _FillColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.FillColor);
+    get => _FillColor ??= GetProperty<VmlColor>(GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
 
@@ -499,7 +499,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.StrokeColor);
+    get => _StrokeColor ??= GetProperty<VmlColor>(GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
@@ -512,7 +512,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => _StrokeWeight ??= GetObjectProperty<string>(GetBackstageElement()?.StrokeWeight);
+    get => _StrokeWeight ??= GetProperty<string>(GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight));
   }
 
@@ -681,7 +681,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Type))]
   public string? Type
   {
-    get => _Type ??= GetObjectProperty<string>(GetBackstageElement()?.Type);
+    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -694,7 +694,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.Adjustment))]
   public string? Adjustment
   {
-    get => _Adjustment ??= GetObjectProperty<string>(GetBackstageElement()?.Adjustment);
+    get => _Adjustment ??= GetProperty<string>(GetBackstageElement()?.Adjustment);
     set => UpdateField(ref _Adjustment, value, nameof(Adjustment));
   }
 
@@ -707,7 +707,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.EdgePath))]
   public string? EdgePath
   {
-    get => _EdgePath ??= GetObjectProperty<string>(GetBackstageElement()?.EdgePath);
+    get => _EdgePath ??= GetProperty<string>(GetBackstageElement()?.EdgePath);
     set => UpdateField(ref _EdgePath, value, nameof(EdgePath));
   }
 
@@ -720,7 +720,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.EncodedPackage))]
   public Base64Binary? EncodedPackage
   {
-    get => _EncodedPackage ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.EncodedPackage);
+    get => _EncodedPackage ??= GetProperty<Base64Binary>(GetBackstageElement()?.EncodedPackage);
     set => UpdateField(ref _EncodedPackage, value, nameof(EncodedPackage));
   }
 
@@ -733,7 +733,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Shape.EquationXml))]
   public string? EquationXml
   {
-    get => _EquationXml ??= GetObjectProperty<string>(GetBackstageElement()?.EquationXml);
+    get => _EquationXml ??= GetProperty<string>(GetBackstageElement()?.EquationXml);
     set => UpdateField(ref _EquationXml, value, nameof(EquationXml));
   }
 

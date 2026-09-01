@@ -57,11 +57,21 @@ internal class Program
 
     Console.WriteLine($"Total JSON Serialization Time:  {(int)(_AbstractTestClass.TotalJsonSerialization),6} ms");
     Console.WriteLine($"Total XML Serialization Time:   {(int)(_AbstractTestClass.TotalXmlSerialization),6} ms");
+    Console.WriteLine($"Total XML Deserialization Time: {(int)(_AbstractTestClass.TotalXmlDeserialization),6} ms");
     Console.WriteLine($"Total Load From OpenXml Time:   {(int)(_AbstractTestClass.TotalLoadFromOpenXml),6} ms");
     Console.WriteLine($"Total Store In OpenXml Time:    {(int)(_AbstractTestClass.TotalStoreInOpenXml),6} ms");
     Console.WriteLine($"Total Update In OpenXml Time:   {(int)(_AbstractTestClass.TotalUpdateInOpenXml),6} ms");
     Console.WriteLine($"Total Validate In OpenXml Time: {(int)(_AbstractTestClass.TotalValidateInOpenXml),6} ms");
     Console.WriteLine($"Total Edge Cases Time:          {(int)(_AbstractTestClass.TotalEdgeCases),6} ms");
+
+    foreach (var kvp in Qhta.DiagnosticTools.DiagnosticTools.GetCustomAttributeCounts.OrderByDescending(kvp => kvp.Value.Count))
+    {
+      Console.WriteLine($"GetCustomAttributeDiag<{kvp.Key.Name}> called {kvp.Value.Count} times.");
+      foreach (var callerKvp in kvp.Value.Callers.OrderByDescending(callerKvp => callerKvp.Value))
+      {
+        Console.WriteLine($"  {callerKvp.Key} called it {callerKvp.Value} times.");
+      }
+    }
   }
 
   /// <summary>

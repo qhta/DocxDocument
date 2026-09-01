@@ -12,7 +12,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
- public ParagraphProperties? ParagraphProperties { get => _ParagraphProperties ??= GetObjectProperty<ParagraphProperties>(GetBackstageElement()?.ParagraphProperties); set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties)); }
+ public ParagraphProperties? ParagraphProperties { get => _ParagraphProperties ??= GetProperty<ParagraphProperties>(GetBackstageElement()?.ParagraphProperties); set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties)); }
  private ParagraphProperties? _ParagraphProperties;
 
  /// <summary>

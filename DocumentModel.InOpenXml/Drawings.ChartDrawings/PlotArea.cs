@@ -15,7 +15,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   [OpenXmlProperty(nameof(DXO16DCD.PlotArea.PlotAreaRegion))]
   public PlotAreaRegion? PlotAreaRegion
   {
-    get => _PlotAreaRegion ??= GetObjectProperty<PlotAreaRegion>(GetBackstageElement()?.PlotAreaRegion);
+    get => _PlotAreaRegion ??= GetProperty<PlotAreaRegion>(GetBackstageElement()?.PlotAreaRegion);
     set => UpdateField(ref _PlotAreaRegion, value, nameof(PlotAreaRegion));
   }
 

@@ -184,7 +184,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

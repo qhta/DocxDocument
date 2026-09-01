@@ -15,7 +15,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   [OpenXmlProperty(nameof(DXDC.NumberDataType.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= GetObjectProperty<string>(GetBackstageElement()?.FormatCode);
+    get => _FormatCode ??= GetProperty<string>(GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value, nameof(FormatCode));
   }
 

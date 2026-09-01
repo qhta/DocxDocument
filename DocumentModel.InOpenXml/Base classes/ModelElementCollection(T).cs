@@ -39,9 +39,9 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   protected ModelElementCollection(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
     SetDataSource(openXmlElement);
-    IsLazyLoadEnabled = this.GetType().GetCustomAttribute<LazyLoadAttribute>(true)?.IsEnabled == true &&
+    IsLazyLoadEnabled = this.GetType().GetCustomAttributeDiag<LazyLoadAttribute>(true)?.IsEnabled == true &&
                         this is ILazyLoadable;
-    HasDirectAccess = this.GetType().GetCustomAttribute<DirectAccessAttribute>(true)?.IsEnabled == true;
+    HasDirectAccess = this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>(true)?.IsEnabled == true;
   }
 
   /// <summary>

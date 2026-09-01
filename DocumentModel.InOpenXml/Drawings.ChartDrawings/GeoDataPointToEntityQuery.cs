@@ -51,7 +51,7 @@ public partial class GeoDataPointToEntityQuery: ModelElement<DXO16DCD.GeoDataPoi
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointToEntityQuery.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= GetObjectProperty<string>(GetBackstageElement()?.EntityId);
+    get => _EntityId ??= GetProperty<string>(GetBackstageElement()?.EntityId);
     set => UpdateField(ref _EntityId, value, nameof(EntityId));
   }
 

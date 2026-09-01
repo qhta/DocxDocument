@@ -33,7 +33,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Id))]
   public String? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -45,7 +45,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -57,7 +57,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;

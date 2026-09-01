@@ -39,7 +39,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.CountryRegion))]
   public string? CountryRegion
   {
-    get => _CountryRegion ??= GetObjectProperty<string>(GetBackstageElement()?.CountryRegion);
+    get => _CountryRegion ??= GetProperty<string>(GetBackstageElement()?.CountryRegion);
     set => UpdateField(ref _CountryRegion, value, nameof(CountryRegion));
   }
 
@@ -52,7 +52,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict1))]
   public string? AdminDistrict1
   {
-    get => _AdminDistrict1 ??= GetObjectProperty<string>(GetBackstageElement()?.AdminDistrict1);
+    get => _AdminDistrict1 ??= GetProperty<string>(GetBackstageElement()?.AdminDistrict1);
     set => UpdateField(ref _AdminDistrict1, value, nameof(AdminDistrict1));
   }
 
@@ -65,7 +65,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict2))]
   public string? AdminDistrict2
   {
-    get => _AdminDistrict2 ??= GetObjectProperty<string>(GetBackstageElement()?.AdminDistrict2);
+    get => _AdminDistrict2 ??= GetProperty<string>(GetBackstageElement()?.AdminDistrict2);
     set => UpdateField(ref _AdminDistrict2, value, nameof(AdminDistrict2));
   }
 
@@ -78,7 +78,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.PostalCode))]
   public string? PostalCode
   {
-    get => _PostalCode ??= GetObjectProperty<string>(GetBackstageElement()?.PostalCode);
+    get => _PostalCode ??= GetProperty<string>(GetBackstageElement()?.PostalCode);
     set => UpdateField(ref _PostalCode, value, nameof(PostalCode));
   }
 

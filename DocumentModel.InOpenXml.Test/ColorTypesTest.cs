@@ -364,7 +364,7 @@ public class ColorTypesTest : BaseThemeTest
   {
     var assembly = typeof(DocumentModel.Drawings.ColorType).Assembly;
     var foundTypes = assembly.GetTypes()
-      .Where(t => !t.IsAbstract && t.GetCustomAttribute<DataContractAttribute>() != null && t.GetInterfaces().Any(i => i.Name == "IColor"))
+      .Where(t => !t.IsAbstract && t.GetCustomAttributeDiag<DataContractAttribute>() != null && t.GetInterfaces().Any(i => i.Name == "IColor"))
       .OrderBy(item => item.FullName).ToList();
 
     return foundTypes;

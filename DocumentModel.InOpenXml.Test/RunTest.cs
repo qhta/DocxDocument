@@ -130,7 +130,7 @@ public class RunTest : _AbstractTestClass
         && type != typeof(FooterReferences)
         && type != typeof(HeaderReferences)
         //&& type != typeof(Tabs)
-        && type.GetCustomAttribute<XmlTypeAttribute>()?.AnonymousType != true)
+        && type.GetCustomAttributeDiag<XmlTypeAttribute>()?.AnonymousType != true)
     {
       knownTypes.Add(type);
     }
@@ -162,8 +162,8 @@ public class RunTest : _AbstractTestClass
 
   private bool IsXmlAnonymousType(Type type)
   {
-    var xmlType = type.GetCustomAttribute<XmlTypeAttribute>();
-    var xmlRoot = type.GetCustomAttribute<XmlRootAttribute>();
+    var xmlType = type.GetCustomAttributeDiag<XmlTypeAttribute>();
+    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
 
     return (xmlType?.AnonymousType ?? false)
            || (xmlRoot != null);

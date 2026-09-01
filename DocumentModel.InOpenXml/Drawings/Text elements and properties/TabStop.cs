@@ -15,7 +15,7 @@ public partial class TabStop: ModelElement<DXD.TabStop>
   [OpenXmlProperty(nameof(DXD.TabStop.Position))]
   public EMU? Position
   {
-    get => _Position ??= GetObjectProperty<EMU>(GetBackstageElement()?.Position);
+    get => _Position ??= GetProperty<EMU>(GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value, nameof(Position));
   }
 

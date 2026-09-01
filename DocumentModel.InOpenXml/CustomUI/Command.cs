@@ -17,7 +17,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   [OpenXmlProperty(nameof(DXO10CUI.Command.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= GetObjectProperty<string>(GetBackstageElement()?.OnAction);
+    get => _OnAction ??= GetProperty<string>(GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value, nameof(OnAction));
   }
   private String? _OnAction;
@@ -41,7 +41,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   [OpenXmlProperty(nameof(DXO10CUI.Command.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -53,7 +53,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   [OpenXmlProperty(nameof(DXO10CUI.Command.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetObjectProperty<string>(GetBackstageElement()?.IdMso);
+    get => _IdMso ??= GetProperty<string>(GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value, nameof(IdMso));
   }
   private String? _IdMso;

@@ -42,7 +42,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Width))]
   public Twips? Width
   {
-    get => _Width ??= GetObjectProperty<Twips>(GetBackstageElement()?.Width);
+    get => _Width ??= GetProperty<Twips>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -88,7 +88,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.VerticalSpace))]
   public Twips? VerticalSpace
   {
-    get => _VerticalSpace ??= GetObjectProperty<Twips>(GetBackstageElement()?.VerticalSpace);
+    get => _VerticalSpace ??= GetProperty<Twips>(GetBackstageElement()?.VerticalSpace);
     set => UpdateField(ref _VerticalSpace, value, nameof(VerticalSpace));
   }
 
@@ -101,7 +101,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.HorizontalSpace))]
   public Twips? HorizontalSpace
   {
-    get => _HorizontalSpace ??= GetObjectProperty<Twips>(GetBackstageElement()?.HorizontalSpace);
+    get => _HorizontalSpace ??= GetProperty<Twips>(GetBackstageElement()?.HorizontalSpace);
     set => UpdateField(ref _HorizontalSpace, value, nameof(HorizontalSpace));
   }
 
@@ -153,7 +153,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.X))]
   public Twips? X
   {
-    get => _X ??= GetObjectProperty<Twips>(GetBackstageElement()?.X);
+    get => _X ??= GetProperty<Twips>(GetBackstageElement()?.X);
     set => UpdateField(ref _X, value, nameof(X));
   }
 
@@ -179,7 +179,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   [OpenXmlProperty(nameof(DXW.FrameProperties.Y))]
   public Twips? Y
   {
-    get => _Y ??= GetObjectProperty<Twips>(GetBackstageElement()?.Y);
+    get => _Y ??= GetProperty<Twips>(GetBackstageElement()?.Y);
     set => UpdateField(ref _Y, value, nameof(Y));
   }
 

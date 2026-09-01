@@ -29,7 +29,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   [OpenXmlProperty(nameof(DXOD.ShapeProperties.Transform2D))]
   public Drawings.Transform2D? Transform2D
   {
-    get => _Transform2D ??= GetObjectProperty<Drawings.Transform2D>(GetBackstageElement()?.Transform2D);
+    get => _Transform2D ??= GetProperty<Drawings.Transform2D>(GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
   }
 

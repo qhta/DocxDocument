@@ -30,7 +30,7 @@ public static class OpenXmlTypeMap
   /// <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
   public static Type? GetOpenXmlTypeForModelType(Type modelType)
   {
-    if (modelType.GetCustomAttribute<OpenXmlTypeAttribute>() is { } openXmlTypeAttr)
+    if (modelType.GetCustomAttributeDiag<OpenXmlTypeAttribute>() is { } openXmlTypeAttr)
       return openXmlTypeAttr.Type;
 
     var openXmlItemAttrs = modelType.GetCustomAttributes<OpenXmlItemAttribute>().ToArray();
@@ -61,7 +61,7 @@ public static class OpenXmlTypeMap
   /// <returns>A method info is found; otherwise, null.</returns>
   public static MethodInfo? GetUpdateDataMethod(Type modelType, Type openXmlType)
   {
-    var methodName = modelType.GetCustomAttribute<OpenXmlUpdateDataAttribute>(true)?.MethodName;
+    var methodName = modelType.GetCustomAttributeDiag<OpenXmlUpdateDataAttribute>(true)?.MethodName;
     if (methodName != null)
     {
       var methodInfo = modelType
@@ -86,7 +86,7 @@ public static class OpenXmlTypeMap
   public static MethodInfo? GetLoadDataMethod(Type modelType, Type openXmlType)
   {
 
-    var methodName = modelType.GetCustomAttribute<OpenXmlLoadDataAttribute>(true)?.MethodName;
+    var methodName = modelType.GetCustomAttributeDiag<OpenXmlLoadDataAttribute>(true)?.MethodName;
     if (methodName != null)
     {
       var methodInfo = modelType.GetMethod(methodName,

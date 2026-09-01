@@ -16,7 +16,7 @@ public partial class SdtElement: ModelElement<DXW.SdtElement>
   [OpenXmlProperty(nameof(DXW.SdtElement.SdtProperties))]
   public SdtProperties? SdtProperties
   {
-    get => _SdtProperties ??= GetObjectProperty<SdtProperties>(GetBackstageElement()?.SdtProperties);
+    get => _SdtProperties ??= GetProperty<SdtProperties>(GetBackstageElement()?.SdtProperties);
     set => UpdateField(ref _SdtProperties, value, nameof(SdtProperties));
   }
 
@@ -29,7 +29,7 @@ public partial class SdtElement: ModelElement<DXW.SdtElement>
   [OpenXmlProperty(nameof(DXW.SdtElement.SdtEndCharProperties))]
   public SdtEndCharProperties? SdtEndCharProperties
   {
-    get => _SdtEndCharProperties ??= GetObjectProperty<SdtEndCharProperties>(GetBackstageElement()?.SdtEndCharProperties);
+    get => _SdtEndCharProperties ??= GetProperty<SdtEndCharProperties>(GetBackstageElement()?.SdtEndCharProperties);
     set => UpdateField(ref _SdtEndCharProperties, value, nameof(SdtEndCharProperties));
   }
 

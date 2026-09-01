@@ -15,7 +15,7 @@ public partial class LeaderLines: ModelElement<DXDC.LeaderLines>
   [OpenXmlProperty(nameof(DXDC.LeaderLines.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 

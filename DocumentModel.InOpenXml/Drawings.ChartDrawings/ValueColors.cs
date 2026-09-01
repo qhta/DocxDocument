@@ -16,7 +16,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   public SolidColorFillProperties? MinColorSolidColorFillProperties
   {
     get => _MinColorSolidColorFillProperties ??=
-      GetObjectProperty<SolidColorFillProperties>(GetBackstageElement()?.MinColorSolidColorFillProperties);
+      GetProperty<SolidColorFillProperties>(GetBackstageElement()?.MinColorSolidColorFillProperties);
     set => UpdateField(ref _MinColorSolidColorFillProperties, value, nameof(MinColorSolidColorFillProperties));
   }
 
@@ -30,7 +30,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   public SolidColorFillProperties? MidColorSolidColorFillProperties
   {
     get => _MidColorSolidColorFillProperties ??=
-      GetObjectProperty<SolidColorFillProperties>(GetBackstageElement()?.MidColorSolidColorFillProperties);
+      GetProperty<SolidColorFillProperties>(GetBackstageElement()?.MidColorSolidColorFillProperties);
     set => UpdateField(ref _MidColorSolidColorFillProperties, value, nameof(MidColorSolidColorFillProperties));
   }
 
@@ -44,7 +44,7 @@ public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
   public SolidColorFillProperties? MaxColorSolidColorFillProperties
   {
     get => _MaxColorSolidColorFillProperties ??=
-      GetObjectProperty<SolidColorFillProperties>(GetBackstageElement()?.MaxColorSolidColorFillProperties);
+      GetProperty<SolidColorFillProperties>(GetBackstageElement()?.MaxColorSolidColorFillProperties);
     set => UpdateField(ref _MaxColorSolidColorFillProperties, value, nameof(MaxColorSolidColorFillProperties));
   }
 

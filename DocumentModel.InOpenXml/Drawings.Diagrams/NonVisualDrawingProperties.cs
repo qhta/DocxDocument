@@ -20,7 +20,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Name))]
- public string? Name { get => _Name ??= GetObjectProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
+ public string? Name { get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name); set => UpdateField(ref _Name, value, nameof(Name)); }
  private string? _Name;
 
  /// <summary>
@@ -28,7 +28,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Description))]
- public string? Description { get => _Description ??= GetObjectProperty<string>(GetBackstageElement()?.Description); set => UpdateField(ref _Description, value, nameof(Description)); }
+ public string? Description { get => _Description ??= GetProperty<string>(GetBackstageElement()?.Description); set => UpdateField(ref _Description, value, nameof(Description)); }
  private string? _Description;
 
  /// <summary>
@@ -44,7 +44,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Title))]
- public string? Title { get => _Title ??= GetObjectProperty<string>(GetBackstageElement()?.Title); set => UpdateField(ref _Title, value, nameof(Title)); }
+ public string? Title { get => _Title ??= GetProperty<string>(GetBackstageElement()?.Title); set => UpdateField(ref _Title, value, nameof(Title)); }
  private string? _Title;
 
  /// <summary>
@@ -52,7 +52,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnClick))]
- public HyperlinkOnClick? HyperlinkOnClick { get => _HyperlinkOnClick ??= GetObjectProperty<HyperlinkOnClick>(GetBackstageElement()?.HyperlinkOnClick); set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick)); }
+ public HyperlinkOnClick? HyperlinkOnClick { get => _HyperlinkOnClick ??= GetProperty<HyperlinkOnClick>(GetBackstageElement()?.HyperlinkOnClick); set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick)); }
  private HyperlinkOnClick? _HyperlinkOnClick;
 
  /// <summary>
@@ -60,7 +60,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.HyperlinkOnHover))]
- public HyperlinkOnHover? HyperlinkOnHover { get => _HyperlinkOnHover ??= GetObjectProperty<HyperlinkOnHover>(GetBackstageElement()?.HyperlinkOnHover); set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover)); }
+ public HyperlinkOnHover? HyperlinkOnHover { get => _HyperlinkOnHover ??= GetProperty<HyperlinkOnHover>(GetBackstageElement()?.HyperlinkOnHover); set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover)); }
  private HyperlinkOnHover? _HyperlinkOnHover;
 
  /// <summary>
@@ -68,6 +68,6 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
- public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList { get => _NonVisualDrawingPropertiesExtensionList ??= GetObjectProperty<NonVisualDrawingPropertiesExtensionList>(GetBackstageElement()?.NonVisualDrawingPropertiesExtensionList); set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value, nameof(NonVisualDrawingPropertiesExtensionList)); }
+ public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList { get => _NonVisualDrawingPropertiesExtensionList ??= GetProperty<NonVisualDrawingPropertiesExtensionList>(GetBackstageElement()?.NonVisualDrawingPropertiesExtensionList); set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value, nameof(NonVisualDrawingPropertiesExtensionList)); }
  private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }

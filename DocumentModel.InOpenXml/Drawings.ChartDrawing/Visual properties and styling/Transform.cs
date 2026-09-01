@@ -54,7 +54,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Offset))]
   public Point2DType? Offset
   {
-    get => _Offset ??= GetObjectProperty<Point2DType>(GetBackstageElement()?.Offset);
+    get => _Offset ??= GetProperty<Point2DType>(GetBackstageElement()?.Offset);
     set => UpdateField(ref _Offset, value, nameof(Offset));
   }
 
@@ -67,7 +67,7 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   [OpenXmlProperty(nameof(DXDCD.Transform.Extents))]
   public PositiveSize2DType? Extents
   {
-    get => _Extents ??= GetObjectProperty<PositiveSize2DType>(GetBackstageElement()?.Extents);
+    get => _Extents ??= GetProperty<PositiveSize2DType>(GetBackstageElement()?.Extents);
     set => UpdateField(ref _Extents, value, nameof(Extents));
   }
 

@@ -13,7 +13,7 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.GlossaryDocument.DocumentBackground))]
-  public DocumentBackground? DocumentBackground { get => _DocumentBackground ??= GetObjectProperty<DocumentBackground>(GetBackstageElement()?.DocumentBackground); set => UpdateField(ref _DocumentBackground, value, nameof(DocumentBackground)); }
+  public DocumentBackground? DocumentBackground { get => _DocumentBackground ??= GetProperty<DocumentBackground>(GetBackstageElement()?.DocumentBackground); set => UpdateField(ref _DocumentBackground, value, nameof(DocumentBackground)); }
   private DocumentBackground? _DocumentBackground;
 
   /// <summary>
@@ -21,6 +21,6 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.GlossaryDocument.DocParts))]
-  public DocParts? DocParts { get => _DocParts ??= GetObjectProperty<DocParts>(GetBackstageElement()?.DocParts); set => UpdateField(ref _DocParts, value, nameof(DocParts)); }
+  public DocParts? DocParts { get => _DocParts ??= GetProperty<DocParts>(GetBackstageElement()?.DocParts); set => UpdateField(ref _DocParts, value, nameof(DocParts)); }
   private DocParts? _DocParts;
 }

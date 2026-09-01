@@ -43,7 +43,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.Marker))]
   public Marker? Marker
   {
-    get => _Marker ??= GetObjectProperty<Marker>(GetBackstageElement()?.Marker);
+    get => _Marker ??= GetProperty<Marker>(GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value, nameof(Marker));
   }
 
@@ -82,7 +82,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetObjectProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -95,7 +95,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= GetObjectProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
+    get => _PictureOptions ??= GetProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 
@@ -108,7 +108,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

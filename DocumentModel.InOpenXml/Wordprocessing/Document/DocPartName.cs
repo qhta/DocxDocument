@@ -16,7 +16,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   [OpenXmlProperty(nameof(DXW.DocPartName.Val))]
   public string? Val
   {
-    get => _Val ??= GetObjectProperty<string>(GetBackstageElement()?.Val);
+    get => _Val ??= GetProperty<string>(GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value, nameof(Val));
   }
 

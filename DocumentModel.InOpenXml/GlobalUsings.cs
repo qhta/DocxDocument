@@ -20,6 +20,7 @@ global using DocumentModel.OpenXml;
 global using DocumentModel.Properties;
 
 global using Qhta.Collections;
+global using Qhta.DiagnosticTools;
 global using Qhta.TextUtils;
 global using Qhta.TypeUtils;
 

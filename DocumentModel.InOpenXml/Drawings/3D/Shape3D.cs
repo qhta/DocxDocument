@@ -67,7 +67,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.BevelTop))]
   public Bevel? BevelTop
   {
-    get => _BevelTop ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelTop);
+    get => _BevelTop ??= GetProperty<Bevel>(GetBackstageElement()?.BevelTop);
     set => UpdateField(ref _BevelTop, value, nameof(BevelTop));
   }
 
@@ -80,7 +80,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.BevelBottom))]
   public Bevel? BevelBottom
   {
-    get => _BevelBottom ??= GetObjectProperty<Bevel>(GetBackstageElement()?.BevelBottom);
+    get => _BevelBottom ??= GetProperty<Bevel>(GetBackstageElement()?.BevelBottom);
     set => UpdateField(ref _BevelBottom, value, nameof(BevelBottom));
   }
 
@@ -93,7 +93,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
-    get => _ExtrusionColor ??= GetObjectProperty<ExtrusionColor>(GetBackstageElement()?.ExtrusionColor);
+    get => _ExtrusionColor ??= GetProperty<ExtrusionColor>(GetBackstageElement()?.ExtrusionColor);
     set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
   }
 
@@ -106,7 +106,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ContourColor))]
   public ContourColor? ContourColor
   {
-    get => _ContourColor ??= GetObjectProperty<ContourColor>(GetBackstageElement()?.ContourColor);
+    get => _ContourColor ??= GetProperty<ContourColor>(GetBackstageElement()?.ContourColor);
     set => UpdateField(ref _ContourColor, value, nameof(ContourColor));
   }
 
@@ -119,7 +119,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Shape3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

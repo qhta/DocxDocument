@@ -29,7 +29,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.FillToRectangle))]
   public FillToRectangle? FillToRectangle
   {
-    get => _FillToRectangle ??= GetObjectProperty<FillToRectangle>(GetBackstageElement()?.FillToRectangle);
+    get => _FillToRectangle ??= GetProperty<FillToRectangle>(GetBackstageElement()?.FillToRectangle);
     set => UpdateField(ref _FillToRectangle, value, nameof(FillToRectangle));
   }
 

@@ -9,7 +9,10 @@
 public static class OpenXmlPropertyMap
 {
 
-
+  /// <summary>
+  /// Represents a mapping of model property information to corresponding update methods for OpenXml types.
+  /// </summary>
+  public static readonly Dictionary<PropertyInfo, MethodInfo?> UpdateMethodInfos = new();
 
   /// <summary>
   /// Retrieves the corresponding OpenXML property for a given model element property from the specified OpenXML type.
@@ -24,7 +27,7 @@ public static class OpenXmlPropertyMap
   public static PropertyInfo? GetOpenXmlProperty(PropertyInfo modelProperty, Type openXmlType)
   {
     var (type, openXmlPropertyName) =
-      modelProperty.GetCustomAttribute<OpenXmlPropertyAttribute>() is { } openXmlPropertyAttribute ?
+      modelProperty.GetCustomAttributeDiag<OpenXmlPropertyAttribute>() is { } openXmlPropertyAttribute ?
         (openXmlPropertyAttribute.Type, openXmlPropertyAttribute.PropertyName) : (openXmlType, modelProperty.Name);
     type ??= openXmlType;
     if (type != openXmlType)
@@ -53,16 +56,18 @@ public static class OpenXmlPropertyMap
       return null;
     }
 
-    var methodName = modelProperty.GetCustomAttribute<OpenXmlUpdateDataAttribute>()?.MethodName;
+    if (UpdateMethodInfos.TryGetValue(modelProperty, out var cachedMethodInfo))
+      return cachedMethodInfo;
+    var methodName = modelProperty.GetCustomAttributeDiag<OpenXmlUpdateDataAttribute>()?.MethodName;
+    MethodInfo? methodInfo = null;
     if (methodName != null)
     {
-      var methodInfo = modelProperty.DeclaringType?
+      methodInfo = modelProperty.DeclaringType?
         .GetMethod(methodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (methodInfo != null)
-        return methodInfo;
     }
 
-    return null;
+    UpdateMethodInfos[modelProperty] = methodInfo;
+    return methodInfo;
   }
 
   /// <summary>
@@ -84,7 +89,7 @@ public static class OpenXmlPropertyMap
       return null;
     }
 
-    var methodName = modelProperty.GetCustomAttribute<OpenXmlLoadDataAttribute>()?.MethodName;
+    var methodName = modelProperty.GetCustomAttributeDiag<OpenXmlLoadDataAttribute>()?.MethodName;
     if (methodName != null)
     {
       var methodInfo = modelProperty.DeclaringType?

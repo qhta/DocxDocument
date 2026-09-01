@@ -29,7 +29,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Width))]
   public PixelsMeasure? Width
   {
-    get => _Width ??= GetObjectProperty<PixelsMeasure>(GetBackstageElement()?.Width);
+    get => _Width ??= GetProperty<PixelsMeasure>(GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -42,7 +42,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.Height))]
   public PixelsMeasure? Height
   {
-    get => _Height ??= GetObjectProperty<PixelsMeasure>(GetBackstageElement()?.Height);
+    get => _Height ??= GetProperty<PixelsMeasure>(GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 

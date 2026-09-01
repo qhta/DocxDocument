@@ -104,6 +104,7 @@
     <PackageReference Include="Qhta.Collections" Version="5.4.0" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\..\MyLib\Qhta.DiagnosticTools\Qhta.DiagnosticTools.csproj" />
     <ProjectReference Include="..\..\MyLib\Qhta.OpenXMLTools\Qhta.OpenXmlTools.csproj" />
     <ProjectReference Include="..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
     <ProjectReference Include="..\DocumentModel.BaseTypes\DocumentModel.BaseTypes.csproj" />

@@ -53,7 +53,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public FrameProperties? FrameProperties
   {
     get => _FrameProperties ??=
-      GetObjectProperty<FrameProperties>(GetBackstageElement(),
+      GetProperty<FrameProperties>(GetBackstageElement(),
         nameof(DXW.ParagraphProperties.FrameProperties));
     set => UpdateField(ref _FrameProperties, value, nameof(FrameProperties));
   }
@@ -92,7 +92,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphBorders))]
   public ParagraphBorders? Borders
   {
-    get => _borders ??= GetObjectProperty<ParagraphBorders>(GetBackstageElement(),
+    get => _borders ??= GetProperty<ParagraphBorders>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.ParagraphBorders));
     set => UpdateField(ref _borders, value, nameof(Borders));
   }
@@ -105,7 +105,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.Shading))]
   public Shading? Shading
   {
-    get => _Shading ??= GetObjectProperty<Shading>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Shading));
+    get => _Shading ??= GetProperty<Shading>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Shading));
     set => UpdateField(ref _Shading, value, nameof(Shading));
   }
   private Shading? _Shading;
@@ -117,7 +117,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.Tabs))]
   public Tabs? Tabs
   {
-    get => _Tabs ??= GetObjectProperty<Tabs>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Tabs));
+    get => _Tabs ??= GetProperty<Tabs>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Tabs));
     set => UpdateField(ref _Tabs, value, nameof(Tabs));
   }
   private Tabs? _Tabs;
@@ -477,7 +477,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.NumberingProperties))]
   public NumberingProperties? NumberingProperties
   {
-    get => _NumberingProperties ??= GetObjectProperty<NumberingProperties>(GetBackstageElement(),
+    get => _NumberingProperties ??= GetProperty<NumberingProperties>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.NumberingProperties));
     set => UpdateField(ref _NumberingProperties, value, nameof(NumberingProperties));
   }

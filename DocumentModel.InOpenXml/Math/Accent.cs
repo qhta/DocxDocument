@@ -17,7 +17,7 @@ public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
   public AccentProperties? AccentProperties
   {
     get => _AccentProperties ??=
-      GetObjectProperty<AccentProperties>(GetBackstageElement()?.AccentProperties);
+      GetProperty<AccentProperties>(GetBackstageElement()?.AccentProperties);
     set => UpdateField(ref _AccentProperties, value, nameof(AccentProperties));
   }
   private AccentProperties? _AccentProperties;
@@ -29,7 +29,7 @@ public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Accent.Base))]
   public Base? Base
   {
-    get => _Base ??= GetObjectProperty<Base>(GetBackstageElement()?.Base);
+    get => _Base ??= GetProperty<Base>(GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
   private Base? _Base;

@@ -52,7 +52,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldData))]
   public string? FieldData
   {
-    get => _FieldData ??= GetObjectProperty<string>(GetBackstageElement()?.FieldData);
+    get => _FieldData ??= GetProperty<string>(GetBackstageElement()?.FieldData);
     set => UpdateField(ref _FieldData, value, nameof(FieldData));
   }
   private string? _FieldData;
@@ -64,7 +64,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FormFieldData))]
   public FormFieldData? FormFieldData
   {
-    get => _FormFieldData ??= GetObjectProperty<FormFieldData>(GetBackstageElement()?.FormFieldData);
+    get => _FormFieldData ??= GetProperty<FormFieldData>(GetBackstageElement()?.FormFieldData);
     set => UpdateField(ref _FormFieldData, value, nameof(FormFieldData));
   }
   private FormFieldData? _FormFieldData;
@@ -76,7 +76,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   //[OpenXmlProperty(nameof(DXW.FieldChar.NumberingChange))]
   //public NumberingChange? NumberingChange 
   //{
-  //  get => _NumberingChange ??= GetObjectProperty<NumberingChange>(_openXmlElement?.NumberingChange);
+  //  get => _NumberingChange ??= GetProperty<NumberingChange>(_openXmlElement?.NumberingChange);
   //  set => UpdateField(ref _NumberingChange, value, nameof(NumberingChange));
   //}
   //private NumberingChange? _NumberingChange;

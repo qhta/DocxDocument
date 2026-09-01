@@ -158,7 +158,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LineSpacing))]
   public LineSpacing? LineSpacing
   {
-    get => _LineSpacing ??= GetObjectProperty<LineSpacing>(GetBackstageElement()?.LineSpacing);
+    get => _LineSpacing ??= GetProperty<LineSpacing>(GetBackstageElement()?.LineSpacing);
     set => UpdateField(ref _LineSpacing, value, nameof(LineSpacing));
   }
 
@@ -171,7 +171,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceBefore))]
   public SpaceBefore? SpaceBefore
   {
-    get => _SpaceBefore ??= GetObjectProperty<SpaceBefore>(GetBackstageElement()?.SpaceBefore);
+    get => _SpaceBefore ??= GetProperty<SpaceBefore>(GetBackstageElement()?.SpaceBefore);
     set => UpdateField(ref _SpaceBefore, value, nameof(SpaceBefore));
   }
 
@@ -184,7 +184,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceAfter))]
   public SpaceAfter? SpaceAfter
   {
-    get => _SpaceAfter ??= GetObjectProperty<SpaceAfter>(GetBackstageElement()?.SpaceAfter);
+    get => _SpaceAfter ??= GetProperty<SpaceAfter>(GetBackstageElement()?.SpaceAfter);
     set => UpdateField(ref _SpaceAfter, value, nameof(SpaceAfter));
   }
 

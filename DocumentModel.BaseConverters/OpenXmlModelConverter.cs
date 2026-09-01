@@ -111,7 +111,7 @@ public static partial class OpenXmlModelConverter
     if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
       return result;
 
-    if (modelType.GetCustomAttribute<DirectAccessAttribute>() is { } directAccess && directAccess.IsEnabled
+    if (modelType.GetCustomAttributeDiag<DirectAccessAttribute>() is { } directAccess && directAccess.IsEnabled
         && modelType.GetConstructor([typeof(DX.OpenXmlCompositeElement)]) != null)
     {
       var modelObject = Activator.CreateInstance(modelType, openXmlObject)!;
@@ -190,7 +190,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingItemAttribute(object modelObject, object openXmlObject, Type modelType)
   {
     if (openXmlObject is DX.OpenXmlElement openXmlElement &&
-        modelType.GetCustomAttribute<OpenXmlItemAttribute>() != null)
+        modelType.GetCustomAttributeDiag<OpenXmlItemAttribute>() != null)
     {
       return UpdateElementCollection(modelObject, openXmlElement);
     }
@@ -265,7 +265,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlType">The type of the Open XML element.</param>
   public static bool UpdateData(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.GetCustomAttribute<NotMappedAttribute>() != null)
+    if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() != null)
       return false;
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
@@ -331,7 +331,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementCollectionAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    var openXmlElementCollectionAttribute = modelProperty.GetCustomAttribute<OpenXmlElementCollectionAttribute>();
+    var openXmlElementCollectionAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>();
     if (openXmlElementCollectionAttribute != null)
     {
       UpdateChildElementCollection(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType);
@@ -354,7 +354,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    var openXmlElementAttribute = modelProperty.GetCustomAttribute<OpenXmlElementAttribute>();
+    var openXmlElementAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementAttribute>();
     if (openXmlElementAttribute != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
@@ -575,7 +575,7 @@ public static partial class OpenXmlModelConverter
       throw new InvalidOperationException($"No item type declared in {modelType}.");
 
     var openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelItemType) ??
-                           modelType.GetCustomAttribute<OpenXmlItemAttribute>()?.Type;
+                           modelType.GetCustomAttributeDiag<OpenXmlItemAttribute>()?.Type;
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
@@ -651,7 +651,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingItemAttribute(object modelObject, object openXmlObject, Type modelType)
   {
     if (openXmlObject is DX.OpenXmlCompositeElement openXmlElement &&
-        modelType.GetCustomAttribute<OpenXmlItemAttribute>() != null)
+        modelType.GetCustomAttributeDiag<OpenXmlItemAttribute>() != null)
     {
       return LoadCollectionChildren(modelObject, openXmlElement);
     }
@@ -675,7 +675,7 @@ public static partial class OpenXmlModelConverter
     bool loaded = false;
     foreach (var modelProperty in modelType.GetModelProperties())
     {
-      if (modelProperty.CanWrite && modelProperty.GetCustomAttribute<NotMappedAttribute>() == null)
+      if (modelProperty.CanWrite && modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() == null)
       {
         if (LoadProperty(modelObject, modelProperty, openXmlObject)) loaded = true;
       }
@@ -728,7 +728,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>true if the value was successfully loaded and assigned to the model property; otherwise, false.</returns>
   public static bool TryLoadUsingPropertyMapping(object modelObject, PropertyInfo modelProperty, object openXmlObject)
   {
-    var openXmlPropertyAttribute = modelProperty.GetCustomAttribute<OpenXmlPropertyAttribute>();
+    var openXmlPropertyAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlPropertyAttribute>();
     if (openXmlPropertyAttribute != null && openXmlPropertyAttribute.DirectAccess)
       return false;
     var openXmlType = openXmlObject.GetType();
@@ -779,7 +779,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingElementCollectionAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject)
   {
-    var openXmlElementCollectionAttribute = modelProperty.GetCustomAttribute<OpenXmlElementCollectionAttribute>();
+    var openXmlElementCollectionAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>();
     if (openXmlElementCollectionAttribute != null &&
         openXmlObject is DX.OpenXmlCompositeElement compositeElementCollection)
     {
@@ -805,7 +805,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingElementAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject)
   {
-    var openXmlElementAttribute = modelProperty.GetCustomAttribute<OpenXmlElementAttribute>();
+    var openXmlElementAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementAttribute>();
     if (openXmlElementAttribute != null && openXmlObject is DX.OpenXmlCompositeElement compositeElement)
     {
       LoadChildElement(modelObject, modelProperty, compositeElement, openXmlElementAttribute.OpenXmlType);
@@ -1137,8 +1137,8 @@ public static partial class OpenXmlModelConverter
       {
         Array.Sort(result, (x, y) =>
         {
-          var xOrder = x.GetCustomAttribute<OpenXmlElementAttribute>()?.Order ?? x.GetCustomAttribute<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
-          var yOrder = y.GetCustomAttribute<OpenXmlElementAttribute>()?.Order ?? y.GetCustomAttribute<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
+          var xOrder = x.GetCustomAttributeDiag<OpenXmlElementAttribute>()?.Order ?? x.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
+          var yOrder = y.GetCustomAttributeDiag<OpenXmlElementAttribute>()?.Order ?? y.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
           return xOrder.CompareTo(yOrder);
         });
       }
@@ -1167,7 +1167,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryRegisterLazyLoad(object modelCollection, DX.OpenXmlCompositeElement openXmlObject)
   {
     var modelType = modelCollection.GetType();
-    var lazyLoadAttribute = modelType.GetCustomAttribute<LazyLoadAttribute>();
+    var lazyLoadAttribute = modelType.GetCustomAttributeDiag<LazyLoadAttribute>();
     if (lazyLoadAttribute != null && lazyLoadAttribute.IsEnabled && modelCollection is ILazyLoadable lazyLoadable)
     {
       lazyLoadable.DataSource = openXmlObject;

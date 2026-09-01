@@ -15,7 +15,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Type))]
   public Constraint? Type
   {
-    get => _Type ??= GetObjectProperty<Constraint>(GetBackstageElement()?.Type);
+    get => _Type ??= GetProperty<Constraint>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -41,7 +41,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.ForName))]
   public string? ForName
   {
-    get => _ForName ??= GetObjectProperty<string>(GetBackstageElement()?.ForName);
+    get => _ForName ??= GetProperty<string>(GetBackstageElement()?.ForName);
     set => UpdateField(ref _ForName, value, nameof(ForName));
   }
 
@@ -106,7 +106,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetObjectProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

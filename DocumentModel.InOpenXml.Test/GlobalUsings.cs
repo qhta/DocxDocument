@@ -9,6 +9,7 @@ global using System.Xml.Serialization;
 
 global using DocumentModel.Wordprocessing;
 
+global using Qhta.DiagnosticTools;
 global using Qhta.TextUtils;
 
 global using DM = DocumentModel;

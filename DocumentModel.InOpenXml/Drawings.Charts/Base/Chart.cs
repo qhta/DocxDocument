@@ -15,7 +15,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Title))]
   public Title? Title
   {
-    get => _Title ??= GetObjectProperty<Title>(GetBackstageElement()?.Title);
+    get => _Title ??= GetProperty<Title>(GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value, nameof(Title));
   }
 
@@ -41,7 +41,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PivotFormats))]
   public PivotFormats? PivotFormats
   {
-    get => _PivotFormats ??= GetObjectProperty<PivotFormats>(GetBackstageElement()?.PivotFormats);
+    get => _PivotFormats ??= GetProperty<PivotFormats>(GetBackstageElement()?.PivotFormats);
     set => UpdateField(ref _PivotFormats, value, nameof(PivotFormats));
   }
 
@@ -54,7 +54,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.View3D))]
   public View3D? View3D
   {
-    get => _View3D ??= GetObjectProperty<View3D>(GetBackstageElement()?.View3D);
+    get => _View3D ??= GetProperty<View3D>(GetBackstageElement()?.View3D);
     set => UpdateField(ref _View3D, value, nameof(View3D));
   }
 
@@ -67,7 +67,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Floor))]
   public Floor? Floor
   {
-    get => _Floor ??= GetObjectProperty<Floor>(GetBackstageElement()?.Floor);
+    get => _Floor ??= GetProperty<Floor>(GetBackstageElement()?.Floor);
     set => UpdateField(ref _Floor, value, nameof(Floor));
   }
 
@@ -80,7 +80,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.SideWall))]
   public SideWall? SideWall
   {
-    get => _SideWall ??= GetObjectProperty<SideWall>(GetBackstageElement()?.SideWall);
+    get => _SideWall ??= GetProperty<SideWall>(GetBackstageElement()?.SideWall);
     set => UpdateField(ref _SideWall, value, nameof(SideWall));
   }
 
@@ -93,7 +93,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.BackWall))]
   public BackWall? BackWall
   {
-    get => _BackWall ??= GetObjectProperty<BackWall>(GetBackstageElement()?.BackWall);
+    get => _BackWall ??= GetProperty<BackWall>(GetBackstageElement()?.BackWall);
     set => UpdateField(ref _BackWall, value, nameof(BackWall));
   }
 
@@ -106,7 +106,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PlotArea))]
   public PlotArea? PlotArea
   {
-    get => _PlotArea ??= GetObjectProperty<PlotArea>(GetBackstageElement()?.PlotArea);
+    get => _PlotArea ??= GetProperty<PlotArea>(GetBackstageElement()?.PlotArea);
     set => UpdateField(ref _PlotArea, value, nameof(PlotArea));
   }
 
@@ -119,7 +119,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Legend))]
   public Legend? Legend
   {
-    get => _Legend ??= GetObjectProperty<Legend>(GetBackstageElement()?.Legend);
+    get => _Legend ??= GetProperty<Legend>(GetBackstageElement()?.Legend);
     set => UpdateField(ref _Legend, value, nameof(Legend));
   }
 

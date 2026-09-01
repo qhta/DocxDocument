@@ -15,7 +15,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -41,7 +41,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fillcolor))]
   public VmlColor? FillColor
   {
-    get => _fillColor ??= GetObjectProperty<VmlColor>(GetBackstageElement()?.Fillcolor);
+    get => _fillColor ??= GetProperty<VmlColor>(GetBackstageElement()?.Fillcolor);
     set => UpdateField(ref _fillColor, value, nameof(FillColor));
   }
 
@@ -106,7 +106,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fill))]
   public Fill? Fill
   {
-    get => _Fill ??= GetObjectProperty<Fill>(GetBackstageElement()?.Fill);
+    get => _Fill ??= GetProperty<Fill>(GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 

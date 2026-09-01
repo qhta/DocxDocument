@@ -35,7 +35,7 @@ public partial class PropertyModel : PropertyDescriptor
   public override bool CanResetValue(object component)
   {
     // Check if the property has a default value attribute
-    var defaultValueAttr = PropertyInfo.GetCustomAttribute<DefaultValueAttribute>();
+    var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
     if (defaultValueAttr != null)
       return true;
     // For reference types (except string), can reset to null
@@ -68,7 +68,7 @@ public partial class PropertyModel : PropertyDescriptor
     if (component == null)
       component = Component;
     // Try to get default value from attribute
-    var defaultValueAttr = PropertyInfo.GetCustomAttribute<DefaultValueAttribute>();
+    var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
     if (defaultValueAttr != null)
     {
       PropertyInfo.SetValue(component, defaultValueAttr.Value);
@@ -120,7 +120,7 @@ public partial class PropertyModel : PropertyDescriptor
       return false;
     var currentValue = PropertyInfo.GetValue(component);
     // Check if there's a default value attribute
-    var defaultValueAttr = PropertyInfo.GetCustomAttribute<DefaultValueAttribute>();
+    var defaultValueAttr = PropertyInfo.GetCustomAttributeDiag<DefaultValueAttribute>();
     if (defaultValueAttr != null)
     {
       // Serialize if value differs from default
@@ -172,11 +172,11 @@ public partial class PropertyModel : PropertyDescriptor
   /// <summary>
   /// Gets the category of the property, if specified.
   /// </summary>
-  public override string Category => PropertyInfo.GetCustomAttribute<CategoryAttribute>()?.Category ?? String.Empty;
+  public override string Category => PropertyInfo.GetCustomAttributeDiag<CategoryAttribute>()?.Category ?? String.Empty;
   /// <summary>
   /// Gets the unit of measurement associated with the property, if specified.
   /// </summary>
   /// <remarks>The unit is determined by the <see cref = "UnitAttribute"/> applied to the property. If no unit is
   /// specified, the value is <see langword="null"/>.</remarks>
-  public string? Unit => PropertyInfo.GetCustomAttribute<UnitAttribute>()?.Unit;
+  public string? Unit => PropertyInfo.GetCustomAttributeDiag<UnitAttribute>()?.Unit;
 }

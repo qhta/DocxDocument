@@ -41,7 +41,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Type))]
   public string? Type
   {
-    get => _Type ??= GetObjectProperty<string>(GetBackstageElement()?.Type);
+    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value, nameof(Type));
   }
 
@@ -54,7 +54,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Gap))]
   public string? Gap
   {
-    get => _Gap ??= GetObjectProperty<string>(GetBackstageElement()?.Gap);
+    get => _Gap ??= GetProperty<string>(GetBackstageElement()?.Gap);
     set => UpdateField(ref _Gap, value, nameof(Gap));
   }
 
@@ -93,7 +93,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Drop))]
   public string? Drop
   {
-    get => _Drop ??= GetObjectProperty<string>(GetBackstageElement()?.Drop);
+    get => _Drop ??= GetProperty<string>(GetBackstageElement()?.Drop);
     set => UpdateField(ref _Drop, value, nameof(Drop));
   }
 
@@ -106,7 +106,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Distance))]
   public string? Distance
   {
-    get => _Distance ??= GetObjectProperty<string>(GetBackstageElement()?.Distance);
+    get => _Distance ??= GetProperty<string>(GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value, nameof(Distance));
   }
 
@@ -132,7 +132,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Length))]
   public string? Length
   {
-    get => _Length ??= GetObjectProperty<string>(GetBackstageElement()?.Length);
+    get => _Length ??= GetProperty<string>(GetBackstageElement()?.Length);
     set => UpdateField(ref _Length, value, nameof(Length));
   }
 

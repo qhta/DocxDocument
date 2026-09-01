@@ -163,7 +163,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties ??= GetObjectProperty<ParagraphProperties>(_openXmlParagraph?.ParagraphProperties);
+    get => _ParagraphProperties ??= GetProperty<ParagraphProperties>(_openXmlParagraph?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
 

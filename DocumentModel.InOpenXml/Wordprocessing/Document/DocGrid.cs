@@ -29,7 +29,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.LinePitch))]
   public Twips? LinePitch
   {
-    get => _LinePitch ??= GetObjectProperty<Twips>(GetBackstageElement()?.LinePitch);
+    get => _LinePitch ??= GetProperty<Twips>(GetBackstageElement()?.LinePitch);
     set => UpdateField(ref _LinePitch, value, nameof(LinePitch));
   }
 
@@ -42,7 +42,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.CharacterSpace))]
   public Twips? CharacterSpace
   {
-    get => _CharacterSpace ??= GetObjectProperty<Twips>(GetBackstageElement()?.CharacterSpace);
+    get => _CharacterSpace ??= GetProperty<Twips>(GetBackstageElement()?.CharacterSpace);
     set => UpdateField(ref _CharacterSpace, value, nameof(CharacterSpace));
   }
 

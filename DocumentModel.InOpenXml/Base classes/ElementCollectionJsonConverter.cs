@@ -18,7 +18,7 @@ namespace DocumentModel
     private static readonly PropertyInfo[] ExtraProperties = typeof(TCollection)
      .GetProperties(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly)
      .Where(p => p.CanRead && p.CanWrite && p.GetIndexParameters().Length == 0)
-     .Where(p => p.GetCustomAttribute<JsonIgnoreAttribute>() == null)
+     .Where(p => p.GetCustomAttributeDiag<JsonIgnoreAttribute>() == null)
      .ToArray();
 
     /// <summary>
@@ -113,7 +113,7 @@ namespace DocumentModel
 
     private static string GetJsonPropertyName(PropertyInfo property, JsonSerializerOptions options)
     {
-      var attr = property.GetCustomAttribute<JsonPropertyNameAttribute>();
+      var attr = property.GetCustomAttributeDiag<JsonPropertyNameAttribute>();
       if (attr != null)
         return attr.Name;
 

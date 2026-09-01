@@ -1623,6 +1623,11 @@
             Total time spent on XML serialization tests across all instances of this test class.
             </summary>
         </member>
+        <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalXmlDeserialization">
+            <summary>
+            Total time spent on XML deserialization tests across all instances of this test class.
+            </summary>
+        </member>
         <member name="F:DocumentModel.InOpenXml.Test._AbstractTestClass.TotalLoadFromOpenXml">
             <summary>
             Total time spent on loading data from OpenXml document tests across all instances of this test class.

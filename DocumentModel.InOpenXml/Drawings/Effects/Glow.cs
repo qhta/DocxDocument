@@ -20,7 +20,7 @@ public partial class Glow : ModelElement<DXD.Glow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Glow.RgbColorModelPercentage))]
-  public ColorType? Color { get => _Color ??= GetObjectProperty<ColorType>(GetBackstageElement()?.RgbColorModelPercentage); set => UpdateField(ref _Color, value, nameof(Color)); }
+  public ColorType? Color { get => _Color ??= GetProperty<ColorType>(GetBackstageElement()?.RgbColorModelPercentage); set => UpdateField(ref _Color, value, nameof(Color)); }
   private ColorType? _Color;
 
 }

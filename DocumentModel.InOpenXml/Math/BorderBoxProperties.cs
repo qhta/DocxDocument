@@ -119,7 +119,7 @@ public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
   [OpenXmlProperty(nameof(DXM.BorderBoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetObjectProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= GetProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

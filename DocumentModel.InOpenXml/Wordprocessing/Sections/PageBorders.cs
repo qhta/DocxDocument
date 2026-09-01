@@ -55,7 +55,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.TopBorder))]
   public Border? TopBorder
   {
-    get => _TopBorder ??= GetObjectProperty<Border>(GetBackstageElement()?.TopBorder);
+    get => _TopBorder ??= GetProperty<Border>(GetBackstageElement()?.TopBorder);
     set => UpdateField(ref _TopBorder, value, nameof(TopBorder));
   }
 
@@ -68,7 +68,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.LeftBorder))]
   public Border? LeftBorder
   {
-    get => _LeftBorder ??= GetObjectProperty<Border>(GetBackstageElement()?.LeftBorder);
+    get => _LeftBorder ??= GetProperty<Border>(GetBackstageElement()?.LeftBorder);
     set => UpdateField(ref _LeftBorder, value, nameof(LeftBorder));
   }
 
@@ -81,7 +81,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.BottomBorder))]
   public Border? BottomBorder
   {
-    get => _BottomBorder ??= GetObjectProperty<Border>(GetBackstageElement()?.BottomBorder);
+    get => _BottomBorder ??= GetProperty<Border>(GetBackstageElement()?.BottomBorder);
     set => UpdateField(ref _BottomBorder, value, nameof(BottomBorder));
   }
 
@@ -94,7 +94,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   [OpenXmlProperty(nameof(DXW.PageBorders.RightBorder))]
   public Border? RightBorder
   {
-    get => _RightBorder ??= GetObjectProperty<Border>(GetBackstageElement()?.RightBorder);
+    get => _RightBorder ??= GetProperty<Border>(GetBackstageElement()?.RightBorder);
     set => UpdateField(ref _RightBorder, value, nameof(RightBorder));
   }
 

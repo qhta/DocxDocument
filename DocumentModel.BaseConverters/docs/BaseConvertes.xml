@@ -5354,6 +5354,11 @@
             types. It assists in resolving the correct OpenXML property based on model property metadata. All members are static
             and thread safe.</remarks>
         </member>
+        <member name="F:DocumentModel.OpenXml.OpenXmlPropertyMap.UpdateMethodInfos">
+            <summary>
+            Represents a mapping of model property information to corresponding update methods for OpenXml types.
+            </summary>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlPropertyMap.GetOpenXmlProperty(System.Reflection.PropertyInfo,System.Type)">
             <summary>
             Retrieves the corresponding OpenXML property for a given model element property from the specified OpenXML type.

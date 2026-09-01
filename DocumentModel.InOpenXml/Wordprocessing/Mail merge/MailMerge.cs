@@ -70,7 +70,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.ConnectString))]
   public string? ConnectString
   {
-    get => _ConnectString ??= GetObjectProperty<string>(GetBackstageElement()?.ConnectString);
+    get => _ConnectString ??= GetProperty<string>(GetBackstageElement()?.ConnectString);
     set => UpdateField(ref _ConnectString, value, nameof(ConnectString));
   }
 
@@ -83,7 +83,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.Query))]
   public string? Query
   {
-    get => _Query ??= GetObjectProperty<string>(GetBackstageElement()?.Query);
+    get => _Query ??= GetProperty<string>(GetBackstageElement()?.Query);
     set => UpdateField(ref _Query, value, nameof(Query));
   }
 
@@ -96,7 +96,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceReference))]
   public DataSourceReference? DataSourceReference
   {
-    get => _DataSourceReference ??= GetObjectProperty<DataSourceReference>(GetBackstageElement()?.DataSourceReference);
+    get => _DataSourceReference ??= GetProperty<DataSourceReference>(GetBackstageElement()?.DataSourceReference);
     set => UpdateField(ref _DataSourceReference, value, nameof(DataSourceReference));
   }
 
@@ -109,7 +109,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.HeaderSource))]
   public HeaderSource? HeaderSource
   {
-    get => _HeaderSource ??= GetObjectProperty<HeaderSource>(GetBackstageElement()?.HeaderSource);
+    get => _HeaderSource ??= GetProperty<HeaderSource>(GetBackstageElement()?.HeaderSource);
     set => UpdateField(ref _HeaderSource, value, nameof(HeaderSource));
   }
 
@@ -148,7 +148,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.AddressFieldName))]
   public string? AddressFieldName
   {
-    get => _AddressFieldName ??= GetObjectProperty<string>(GetBackstageElement()?.AddressFieldName);
+    get => _AddressFieldName ??= GetProperty<string>(GetBackstageElement()?.AddressFieldName);
     set => UpdateField(ref _AddressFieldName, value, nameof(AddressFieldName));
   }
 
@@ -161,7 +161,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.MailSubject))]
   public string? MailSubject
   {
-    get => _MailSubject ??= GetObjectProperty<string>(GetBackstageElement()?.MailSubject);
+    get => _MailSubject ??= GetProperty<string>(GetBackstageElement()?.MailSubject);
     set => UpdateField(ref _MailSubject, value, nameof(MailSubject));
   }
 
@@ -226,7 +226,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceObject))]
   public DataSourceObject? DataSourceObject
   {
-    get => _DataSourceObject ??= GetObjectProperty<DataSourceObject>(GetBackstageElement()?.DataSourceObject);
+    get => _DataSourceObject ??= GetProperty<DataSourceObject>(GetBackstageElement()?.DataSourceObject);
     set => UpdateField(ref _DataSourceObject, value, nameof(DataSourceObject));
   }
 

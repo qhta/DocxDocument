@@ -15,7 +15,7 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
   [OpenXmlProperty(nameof(DXDD.TextProperties.Shape3DType))]
   public Shape3DType? Shape3DType
   {
-    get => _Shape3DType ??= GetObjectProperty<Shape3DType>(GetBackstageElement()?.Shape3DType);
+    get => _Shape3DType ??= GetProperty<Shape3DType>(GetBackstageElement()?.Shape3DType);
     set => UpdateField(ref _Shape3DType, value, nameof(Shape3DType));
   }
 
@@ -28,7 +28,7 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
   [OpenXmlProperty(nameof(DXDD.TextProperties.FlatText))]
   public FlatText? FlatText
   {
-    get => _FlatText ??= GetObjectProperty<FlatText>(GetBackstageElement()?.FlatText);
+    get => _FlatText ??= GetProperty<FlatText>(GetBackstageElement()?.FlatText);
     set => UpdateField(ref _FlatText, value, nameof(FlatText));
   }
 

@@ -119,7 +119,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.ConstrainBounds))]
   public string? ConstrainBounds
   {
-    get => _ConstrainBounds ??= GetObjectProperty<string>(GetBackstageElement()?.ConstrainBounds);
+    get => _ConstrainBounds ??= GetProperty<string>(GetBackstageElement()?.ConstrainBounds);
     set => UpdateField(ref _ConstrainBounds, value, nameof(ConstrainBounds));
   }
 
@@ -145,7 +145,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.RelationTable))]
   public RelationTable? RelationTable
   {
-    get => _RelationTable ??= GetObjectProperty<RelationTable>(GetBackstageElement()?.RelationTable);
+    get => _RelationTable ??= GetProperty<RelationTable>(GetBackstageElement()?.RelationTable);
     set => UpdateField(ref _RelationTable, value, nameof(RelationTable));
   }
 

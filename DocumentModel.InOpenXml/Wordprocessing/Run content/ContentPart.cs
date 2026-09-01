@@ -16,7 +16,7 @@ public partial class ContentPart: ModelElement<DXW.ContentPart>, IRunContent, DM
   [OpenXmlProperty(nameof(DXW.ContentPart.Id))]
   public string? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 

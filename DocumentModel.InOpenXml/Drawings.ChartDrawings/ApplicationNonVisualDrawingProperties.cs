@@ -20,7 +20,7 @@ public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10D
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ApplicationNonVisualDrawingProperties.Macro))]
-  public string? Macro { get => _Macro ??= GetObjectProperty<string>(GetBackstageElement()?.Macro); set => UpdateField(ref _Macro, value, nameof(Macro)); }
+  public string? Macro { get => _Macro ??= GetProperty<string>(GetBackstageElement()?.Macro); set => UpdateField(ref _Macro, value, nameof(Macro)); }
 
   private string? _Macro;
   /// <summary>

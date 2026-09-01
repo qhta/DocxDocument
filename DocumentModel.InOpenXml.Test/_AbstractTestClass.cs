@@ -37,6 +37,10 @@ public abstract class _AbstractTestClass
   /// </summary>
   public static double TotalXmlSerialization = 0;
   /// <summary>
+  /// Total time spent on XML deserialization tests across all instances of this test class.
+  /// </summary>
+  public static double TotalXmlDeserialization = 0;
+  /// <summary>
   /// Total time spent on loading data from OpenXml document tests across all instances of this test class.
   /// </summary>
   public static double TotalLoadFromOpenXml = 0;

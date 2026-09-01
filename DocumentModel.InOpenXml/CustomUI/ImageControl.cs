@@ -17,7 +17,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Id))]
   public String? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
@@ -65,7 +65,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
@@ -89,7 +89,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetObjectProperty<string>(GetBackstageElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<string>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
@@ -101,7 +101,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Image))]
   public String? Image
   {
-    get => _Image ??= GetObjectProperty<string>(GetBackstageElement()?.Image);
+    get => _Image ??= GetProperty<string>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
@@ -113,7 +113,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetObjectProperty<string>(GetBackstageElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<string>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
@@ -125,7 +125,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetObjectProperty<string>(GetBackstageElement()?.GetImage);
+    get => _GetImage ??= GetProperty<string>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;
@@ -137,7 +137,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.AltText))]
   public String? AltText
   {
-    get => _AltText ??= GetObjectProperty<string>(GetBackstageElement()?.AltText);
+    get => _AltText ??= GetProperty<string>(GetBackstageElement()?.AltText);
     set => UpdateField(ref _AltText, value, nameof(AltText));
   }
   private String? _AltText;
@@ -149,7 +149,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetAltText))]
   public String? GetAltText
   {
-    get => _GetAltText ??= GetObjectProperty<string>(GetBackstageElement()?.GetAltText);
+    get => _GetAltText ??= GetProperty<string>(GetBackstageElement()?.GetAltText);
     set => UpdateField(ref _GetAltText, value, nameof(GetAltText));
   }
   private String? _GetAltText;

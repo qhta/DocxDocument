@@ -1,6 +1,4 @@
-﻿using Qhta.TextUtils;
-
-namespace DocumentModel.OpenXml;
+﻿namespace DocumentModel.OpenXml;
 
 /// <summary>
 /// Provides conversion methods for Enum value to/from Open XML.
@@ -86,11 +84,11 @@ public static partial class EnumTypeConverter
       foreach (var modelEnumField in modelEnumFields)
       {
         var modelEnumValue = modelEnumField.GetValue(null)!;
-        string mappedName = modelEnumField.GetCustomAttribute<OpenXmlEnumValueAttribute>()?.EnumValueName ??
+        string mappedName = modelEnumField.GetCustomAttributeDiag<OpenXmlEnumValueAttribute>()?.EnumValueName ??
                             modelEnumField.Name;
         enumValuesMap.Add(modelEnumValue, mappedName);
       }
-      if (modelEnumType.GetCustomAttribute<FlagsAttribute>() != null)
+      if (modelEnumType.GetCustomAttributeDiag<FlagsAttribute>() != null)
       {
         var existingValues = new HashSet<long>(modelEnumFields
           .Select(value => Convert.ToInt64(value.GetValue(null))));
@@ -193,7 +191,7 @@ public static partial class EnumTypeConverter
         string? mappedName = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType)?.EnumValueName;
         ;
         if (mappedName == null)
-          mappedName = modelEnumField.GetCustomAttribute<OpenXmlPropertyAttribute>()?.PropertyName;
+          mappedName = modelEnumField.GetCustomAttributeDiag<OpenXmlPropertyAttribute>()?.PropertyName;
         if (mappedName == null || mappedName == string.Empty)
           mappedName = modelEnumField.Name;
         if (!openXmlEnumProperties.TryGetValue(mappedName, out var openXmlProperty))
@@ -461,7 +459,7 @@ public static partial class EnumTypeConverter
     if (value == null) return null;
 
     var modelEnumType = value.GetType()!;
-    if (modelEnumType.GetCustomAttribute<OpenXmlEnumTypeAttribute>()?.TargetTypeName == typeof(Int32).FullName)
+    if (modelEnumType.GetCustomAttributeDiag<OpenXmlEnumTypeAttribute>()?.TargetTypeName == typeof(Int32).FullName)
     {
       var intValue = Convert.ToInt32(value);
       return intValue.ToString();

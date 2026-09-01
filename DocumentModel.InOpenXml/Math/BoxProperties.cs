@@ -56,7 +56,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.Break))]
   public Break? Break
   {
-    get => _Break ??= GetObjectProperty<Break>(GetBackstageElement()?.Break);
+    get => _Break ??= GetProperty<Break>(GetBackstageElement()?.Break);
     set => UpdateField(ref _Break, value, nameof(Break));
   }
 
@@ -82,7 +82,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetObjectProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
+    get => _ControlProperties ??= GetProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

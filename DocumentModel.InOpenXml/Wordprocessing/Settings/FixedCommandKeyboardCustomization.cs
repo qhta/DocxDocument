@@ -16,7 +16,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandName))]
   public string? CommandName
   {
-    get => _CommandName ??= GetObjectProperty<string>(GetBackstageElement()?.CommandName);
+    get => _CommandName ??= GetProperty<string>(GetBackstageElement()?.CommandName);
     set => UpdateField(ref _CommandName, value, nameof(CommandName));
   }
 

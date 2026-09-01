@@ -173,7 +173,23 @@ public partial class ModelElement : IXmlSerializableObject
         }
         else
         {
-          throw new ApplicationException($"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+          var contentProperty = GetContentPropertyInfo();
+          if (contentProperty != null && contentProperty.PropertyType.IsAssignableFrom(elementType))
+          {
+            try
+            {
+              contentProperty.SetValue(this, item);
+            }
+            catch (Exception e)
+            {
+              throw e.GetBaseException();
+            }
+          }
+          else
+          {
+            throw new ApplicationException(
+              $"No suitable Add method found in {thisType.FullName} for {elementType.FullName}");
+          }
         }
       }
       else
@@ -243,7 +259,7 @@ public partial class ModelElement : IXmlSerializableObject
 
           TypeToStringConverter.RegisterType(valueType);
           string? valueString = null;
-          if (property.GetCustomAttribute<MeasureUnitAttribute>() is { } measureUnitAttribute)
+          if (property.GetCustomAttributeDiag<MeasureUnitAttribute>() is { } measureUnitAttribute)
             valueString = ObjectToStringConverter.ConvertToString(value, measureUnitAttribute.MeasureUnit);
           else
             valueString = ObjectToStringConverter.ConvertToString(value);
@@ -281,26 +297,29 @@ public partial class ModelElement : IXmlSerializableObject
         if (value != null)
         {
           string? elementName = null;
-          if (property.GetCustomAttribute<XmlElementAttribute>() is XmlElementAttribute xmlElementAttribute)
+          if (property.GetCustomAttributeDiag<XmlElementAttribute>() is XmlElementAttribute xmlElementAttribute)
           {
             elementName = xmlElementAttribute.ElementName;
           }
-          else if (property.GetCustomAttribute<XmlArrayAttribute>() is XmlArrayAttribute xmlArrayAttribute)
-            elementName = xmlArrayAttribute.ElementName;
-          else
-            elementName = property.Name.ToLowerFirst();
-          if (string.IsNullOrEmpty(elementName))
-          {
-            if (value is IXmlSerializable xmlSerializable)
-              xmlSerializable.WriteXml(writer);
-          }
           else
           {
-            if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
+            if (property.GetCustomAttributeDiag<XmlArrayAttribute>() is XmlArrayAttribute xmlArrayAttribute)
+              elementName = xmlArrayAttribute.ElementName;
+            else
+              elementName = property.Name.ToLowerFirst();
+            if (string.IsNullOrEmpty(elementName))
             {
-              writer.WriteStartElement(elementName);
-              xmlSerializable.WriteXml(writer);
-              writer.WriteEndElement();
+              if (value is IXmlSerializable xmlSerializable)
+                xmlSerializable.WriteXml(writer);
+            }
+            else
+            {
+              if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
+              {
+                writer.WriteStartElement(elementName);
+                xmlSerializable.WriteXml(writer);
+                writer.WriteEndElement();
+              }
             }
           }
         }
@@ -345,7 +364,6 @@ public partial class ModelElement : IXmlSerializableObject
         var itemType = item.GetType();
         if (item is IXmlSerializable xmlSerializable)
         {
-
           var (elementName, elementNamespace) = GetElementNameAndNamespace(itemType, itemType.Name);
           WriteStartElement(writer, elementName, elementNamespace);
           xmlSerializable.WriteXml(writer);
@@ -353,11 +371,22 @@ public partial class ModelElement : IXmlSerializableObject
         }
       }
     }
+    else if (value is not null)
+    {
+      var valueType = value.GetType();
+      var (elementName, elementNamespace) = GetElementNameAndNamespace(valueType, valueType.Name);
+      if (value is IXmlSerializable xmlSerializable)
+      {
+        WriteStartElement(writer, elementName, elementNamespace);
+        xmlSerializable.WriteXml(writer);
+        writer.WriteEndElement();
+      }
+    }
   }
 
   private static (string ElementName, string? Namespace) GetElementNameAndNamespace(Type elementType, string fallbackName)
   {
-    var xmlRoot = elementType.GetCustomAttribute<XmlRootAttribute>();
+    var xmlRoot = elementType.GetCustomAttributeDiag<XmlRootAttribute>();
     var elementName = string.IsNullOrEmpty(xmlRoot?.ElementName) ? fallbackName : xmlRoot!.ElementName;
     var elementNamespace = string.IsNullOrEmpty(xmlRoot?.Namespace) ? null : xmlRoot.Namespace;
     return (elementName, elementNamespace);
@@ -397,6 +426,13 @@ public partial class ModelElement : IXmlSerializableObject
   /// </summary>
   /// <returns>An array of <see cref="PropertyInfo"/> objects representing the serializable properties.</returns>
   protected virtual PropertyInfo[] GetSerializableProperties() => this.GetType().GetSerializableProperties();
+
+  /// <summary>
+  /// Gets the content property info of the current instance that should be serialized to XML.
+  /// </summary>
+  /// <returns>A <see cref="PropertyInfo"/> object representing the content property, or null if none exists.</returns>
+  protected virtual PropertyInfo? GetContentPropertyInfo() => 
+    this.GetType().GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName is string propertyName ? this.GetType().GetProperty(propertyName) : null;
 }
 
 /// <summary>
@@ -453,14 +489,14 @@ public static class XmlSerializationTool
   public static PropertyInfo[] GetSerializableProperties(this Type aType)
   {
     var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
-    var contentPropertyName = aType.GetCustomAttribute<ContentPropertyAttribute>()?.PropertyName;
+    var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
 
     var serializablePropertiesList = new List<PropertyInfo>();
     foreach (var property in allProperties)
     {
       if ((property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
-          property.GetCustomAttribute<XmlIgnoreAttribute>() == null 
-          && (property.GetCustomAttribute<DataMemberAttribute>()!=null || property.Name == contentPropertyName))
+          property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null 
+          && (property.GetCustomAttributeDiag<DataMemberAttribute>()!=null || property.Name == contentPropertyName))
       {
         serializablePropertiesList.Add(property);
       }
@@ -484,7 +520,7 @@ public static class XmlSerializationTool
       return propertiesInfo;
     }
     var serializableProperties = aType.GetSerializableProperties();
-    var contentPropertyName = aType.GetCustomAttribute<ContentPropertyAttribute>()?.PropertyName;
+    var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
     PropertyInfo? contentProperty = null;
     var attributePropertiesList = new List<PropertyInfo>();
     var elementPropertiesList = new List<PropertyInfo>();
@@ -494,10 +530,10 @@ public static class XmlSerializationTool
       if (property.Name == contentPropertyName)
         contentProperty = property;
       else
-        if (property.GetCustomAttribute<XmlAttributeAttribute>() != null)
+        if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() != null)
           attributePropertiesList.Add(property);
         else
-          if (property.GetCustomAttribute<XmlElementAttribute>() != null)
+          if (property.GetCustomAttributeDiag<XmlElementAttribute>() != null)
             attributePropertiesList.Add(property);
           else
           {

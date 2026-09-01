@@ -17,7 +17,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Id))]
   public String? Id
   {
-    get => _Id ??= GetObjectProperty<string>(GetBackstageElement()?.Id);
+    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value, nameof(Id));
   }
 
@@ -30,7 +30,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.QualifiedId);
+    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
   }
 
@@ -43,7 +43,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetObjectProperty<string>(GetBackstageElement()?.Tag);
+    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value, nameof(Tag));
   }
 
@@ -56,7 +56,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetObjectProperty<string>(GetBackstageElement()?.IdMso);
+    get => _IdMso ??= GetProperty<string>(GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value, nameof(IdMso));
   }
 
@@ -69,7 +69,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetObjectProperty<string>(GetBackstageElement()?.InsertAfterMso);
+    get => _InsertAfterMso ??= GetProperty<string>(GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
   }
 
@@ -82,7 +82,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetObjectProperty<string>(GetBackstageElement()?.InsertBeforeMso);
+    get => _InsertBeforeMso ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
   }
 
@@ -95,7 +95,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => _InsertAfterQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
   }
 
@@ -108,7 +108,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetObjectProperty<string>(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => _InsertBeforeQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
   }
 
@@ -121,7 +121,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= GetObjectProperty<string>(GetBackstageElement()?.OnAction);
+    get => _OnAction ??= GetProperty<string>(GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value, nameof(OnAction));
   }
 
@@ -147,7 +147,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Image))]
   public String? Image
   {
-    get => _Image ??= GetObjectProperty<string>(GetBackstageElement()?.Image);
+    get => _Image ??= GetProperty<string>(GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value, nameof(Image));
   }
 
@@ -160,7 +160,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetObjectProperty<string>(GetBackstageElement()?.ImageMso);
+    get => _ImageMso ??= GetProperty<string>(GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
   }
 
@@ -173,7 +173,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetObjectProperty<string>(GetBackstageElement()?.GetImage);
+    get => _GetImage ??= GetProperty<string>(GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value, nameof(GetImage));
   }
 
@@ -199,7 +199,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetObjectProperty<string>(GetBackstageElement()?.GetEnabled);
+    get => _GetEnabled ??= GetProperty<string>(GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
   }
 
@@ -212,7 +212,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Label))]
   public String? Label
   {
-    get => _Label ??= GetObjectProperty<string>(GetBackstageElement()?.Label);
+    get => _Label ??= GetProperty<string>(GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value, nameof(Label));
   }
 
@@ -225,7 +225,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetObjectProperty<string>(GetBackstageElement()?.GetLabel);
+    get => _GetLabel ??= GetProperty<string>(GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
   }
 
@@ -251,7 +251,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetObjectProperty<string>(GetBackstageElement()?.GetVisible);
+    get => _GetVisible ??= GetProperty<string>(GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
   }
 
@@ -264,7 +264,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Description))]
   public String? Description
   {
-    get => _Description ??= GetObjectProperty<string>(GetBackstageElement()?.Description);
+    get => _Description ??= GetProperty<string>(GetBackstageElement()?.Description);
     set => UpdateField(ref _Description, value, nameof(Description));
   }
 
@@ -277,7 +277,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetDescription))]
   public String? GetDescription
   {
-    get => _GetDescription ??= GetObjectProperty<string>(GetBackstageElement()?.GetDescription);
+    get => _GetDescription ??= GetProperty<string>(GetBackstageElement()?.GetDescription);
     set => UpdateField(ref _GetDescription, value, nameof(GetDescription));
   }
 
@@ -290,7 +290,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetObjectProperty<string>(GetBackstageElement()?.Keytip);
+    get => _Keytip ??= GetProperty<string>(GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value, nameof(Keytip));
   }
 
@@ -303,7 +303,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetObjectProperty<string>(GetBackstageElement()?.GetKeytip);
+    get => _GetKeytip ??= GetProperty<string>(GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
   }
 

@@ -96,7 +96,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public string? CryptographicProvider
   {
-    get => _CryptographicProvider ??= GetObjectProperty<string>(GetBackstageElement()?.CryptographicProvider);
+    get => _CryptographicProvider ??= GetProperty<string>(GetBackstageElement()?.CryptographicProvider);
     set => UpdateField(ref _CryptographicProvider, value, nameof(CryptographicProvider));
   }
   private string? _CryptographicProvider;
@@ -123,7 +123,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   public string? AlgorithmIdExtensibilitySource
   {
     get => _AlgorithmIdExtensibilitySource ??=
-      GetObjectProperty<string>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
+      GetProperty<string>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
     set => UpdateField(ref _AlgorithmIdExtensibilitySource, value, nameof(AlgorithmIdExtensibilitySource));
   }
   private string? _AlgorithmIdExtensibilitySource;
@@ -152,7 +152,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   public string? CryptographicProviderTypeExtSource
   {
     get => _CryptographicProviderTypeExtSource ??=
-      GetObjectProperty<string>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
+      GetProperty<string>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
     set => UpdateField(ref _CryptographicProviderTypeExtSource, value, nameof(CryptographicProviderTypeExtSource));
   }
   private string? _CryptographicProviderTypeExtSource;
@@ -165,7 +165,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public Base64Binary? Hash
   {
-    get => _Hash ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.Hash);
+    get => _Hash ??= GetProperty<Base64Binary>(GetBackstageElement()?.Hash);
     set => UpdateField(ref _Hash, value, nameof(Hash));
   }
   private Base64Binary? _Hash;
@@ -178,7 +178,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public Base64Binary? Salt
   {
-    get => _Salt ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.Salt);
+    get => _Salt ??= GetProperty<Base64Binary>(GetBackstageElement()?.Salt);
     set => UpdateField(ref _Salt, value, nameof(Salt));
   }
   private Base64Binary? _Salt;
@@ -191,7 +191,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [Obsolete]
   public string? AlgorithmName
   {
-    get => _AlgorithmName ??= GetObjectProperty<string>(GetBackstageElement()?.AlgorithmName);
+    get => _AlgorithmName ??= GetProperty<string>(GetBackstageElement()?.AlgorithmName);
     set => UpdateField(ref _AlgorithmName, value, nameof(AlgorithmName));
   }
   private string? _AlgorithmName;
@@ -203,7 +203,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [OpenXmlProperty(nameof(DXW.WriteProtection.HashValue))]
   public Base64Binary? HashValue
   {
-    get => _HashValue ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.HashValue);
+    get => _HashValue ??= GetProperty<Base64Binary>(GetBackstageElement()?.HashValue);
     set => UpdateField(ref _HashValue, value, nameof(HashValue));
   }
   private Base64Binary? _HashValue;
@@ -215,7 +215,7 @@ public partial class WriteProtection : ModelElement<DXW.WriteProtection>
   [OpenXmlProperty(nameof(DXW.WriteProtection.SaltValue))]
   public Base64Binary? SaltValue
   {
-    get => _SaltValue ??= GetObjectProperty<Base64Binary>(GetBackstageElement()?.SaltValue);
+    get => _SaltValue ??= GetProperty<Base64Binary>(GetBackstageElement()?.SaltValue);
     set => UpdateField(ref _SaltValue, value, nameof(SaltValue));
   }
   private Base64Binary? _SaltValue;

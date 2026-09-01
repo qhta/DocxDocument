@@ -30,7 +30,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   public SolidColorFillProperties? SolidColorFillProperties
   {
     get => _SolidColorFillProperties ??=
-      GetObjectProperty<SolidColorFillProperties>(GetBackstageElement()?.SolidColorFillProperties);
+      GetProperty<SolidColorFillProperties>(GetBackstageElement()?.SolidColorFillProperties);
     set => UpdateField(ref _SolidColorFillProperties, value, nameof(SolidColorFillProperties));
   }
 
@@ -44,7 +44,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   public GradientFillProperties? GradientFillProperties
   {
     get => _GradientFillProperties ??=
-      GetObjectProperty<GradientFillProperties>(GetBackstageElement()?.GradientFillProperties);
+      GetProperty<GradientFillProperties>(GetBackstageElement()?.GradientFillProperties);
     set => UpdateField(ref _GradientFillProperties, value, nameof(GradientFillProperties));
   }
 

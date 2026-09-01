@@ -47,7 +47,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Size))]
   public Twips? Width
   {
-    get => _Width ??= GetObjectProperty<Twips>(GetBackstageElement()?.Size);
+    get => _Width ??= GetProperty<Twips>(GetBackstageElement()?.Size);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -60,7 +60,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Space))]
   public Twips? Space
   {
-    get => _Space ??= GetObjectProperty<Twips>(GetBackstageElement()?.Space);
+    get => _Space ??= GetProperty<Twips>(GetBackstageElement()?.Space);
     set => UpdateField(ref _Space, value, nameof(Space));
   }
 

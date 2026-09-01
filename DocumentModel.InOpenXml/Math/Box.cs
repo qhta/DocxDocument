@@ -18,7 +18,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Box.BoxProperties))]
   public BoxProperties? BoxProperties
   {
-    get => _BoxProperties ??= GetObjectProperty<BoxProperties>(GetBackstageElement()?.BoxProperties);
+    get => _BoxProperties ??= GetProperty<BoxProperties>(GetBackstageElement()?.BoxProperties);
     set => UpdateField(ref _BoxProperties, value, nameof(BoxProperties));
   }
 
@@ -31,7 +31,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Box.Base))]
   public Base? Base
   {
-    get => _Base ??= GetObjectProperty<Base>(GetBackstageElement()?.Base);
+    get => _Base ??= GetProperty<Base>(GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 

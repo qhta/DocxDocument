@@ -16,7 +16,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Top))]
   public Twips? Top
   {
-    get => _Top ??= GetObjectProperty<Twips>(GetBackstageElement()?.Top);
+    get => _Top ??= GetProperty<Twips>(GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value, nameof(Top));
   }
 
@@ -29,7 +29,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Right))]
   public Twips? Right
   {
-    get => _Right ??= GetObjectProperty<Twips>(GetBackstageElement()?.Right);
+    get => _Right ??= GetProperty<Twips>(GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value, nameof(Right));
   }
 
@@ -42,7 +42,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Bottom))]
   public Twips? Bottom
   {
-    get => _Bottom ??= GetObjectProperty<Twips>(GetBackstageElement()?.Bottom);
+    get => _Bottom ??= GetProperty<Twips>(GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value, nameof(Bottom));
   }
 
@@ -55,7 +55,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Left))]
   public Twips? Left
   {
-    get => _Left ??= GetObjectProperty<Twips>(GetBackstageElement()?.Left);
+    get => _Left ??= GetProperty<Twips>(GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value, nameof(Left));
   }
 
@@ -68,7 +68,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Header))]
   public Twips? Header
   {
-    get => _Header ??= GetObjectProperty<Twips>(GetBackstageElement()?.Header);
+    get => _Header ??= GetProperty<Twips>(GetBackstageElement()?.Header);
     set => UpdateField(ref _Header, value, nameof(Header));
   }
 
@@ -81,7 +81,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Footer))]
   public Twips? Footer
   {
-    get => _Footer ??= GetObjectProperty<Twips>(GetBackstageElement()?.Footer);
+    get => _Footer ??= GetProperty<Twips>(GetBackstageElement()?.Footer);
     set => UpdateField(ref _Footer, value, nameof(Footer));
   }
 
@@ -94,7 +94,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   [OpenXmlProperty(nameof(DXW.PageMargin.Gutter))]
   public Twips? Gutter
   {
-    get => _Gutter ??= GetObjectProperty<Twips>(GetBackstageElement()?.Gutter);
+    get => _Gutter ??= GetProperty<Twips>(GetBackstageElement()?.Gutter);
     set => UpdateField(ref _Gutter, value, nameof(Gutter));
   }
 

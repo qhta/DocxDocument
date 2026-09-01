@@ -15,7 +15,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlProperty(nameof(DXDD.Whole.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= GetObjectProperty<LineProperties>(GetBackstageElement()?.Outline);
+    get => _Outline ??= GetProperty<LineProperties>(GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
   private LineProperties? _Outline;

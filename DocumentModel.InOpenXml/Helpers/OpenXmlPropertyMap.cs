@@ -24,7 +24,7 @@ public static class OpenXmlPropertyMap
   /// <exception cref = "ArgumentException">Thrown if no corresponding OpenXML property is found for the specified model element property.</exception>
   public static PropertyInfo? GetOpenXmlProperty(PropertyInfo modelElementProperty, Type openXmlType)
   {
-    var openXmlPropertyName = modelElementProperty.GetCustomAttribute<OpenXmlPropertyAttribute>() is { } openXmlPropertyAttribute ? openXmlPropertyAttribute.PropertyName : modelElementProperty.Name;
+    var openXmlPropertyName = modelElementProperty.GetCustomAttributeDiag<OpenXmlPropertyAttribute>() is { } openXmlPropertyAttribute ? openXmlPropertyAttribute.PropertyName : modelElementProperty.Name;
     var result = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     return result;
   }
