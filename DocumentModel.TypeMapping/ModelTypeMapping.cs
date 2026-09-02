@@ -20,7 +20,7 @@ public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXm
 /// <summary>
 /// Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
 /// </summary>
-public static class OpenXmlTypeMap
+public static class ModelTypeMapping
 {
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
@@ -50,6 +50,33 @@ public static class OpenXmlTypeMap
           : InternalGetModelPropertiesInfo(aType);
     }
     return modelTypeInfo.ModelPropertiesInfo;
+  }
+
+  /// <summary>
+  /// Gets cached <see cref="ModelPropertyInfo"/> for a known property name.
+  /// </summary>
+  /// <param name="aType">Model type that owns the property.</param>
+  /// <param name="propertyName">Property name to search for.</param>
+  /// <returns>Cached property metadata when found; otherwise, null.</returns>
+  public static ModelPropertyInfo? GetModelPropertyInfo(this Type aType, string propertyName)
+  {
+    if (string.IsNullOrEmpty(propertyName))
+      return null;
+
+    if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
+    {
+      modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
+      _modelTypeInfoCache[aType] = modelTypeInfo;
+    }
+
+    if (modelTypeInfo.ModelPropertiesInfo == null)
+      modelTypeInfo.ModelPropertiesInfo = TryGetGeneratedModelPropertiesInfo(aType, out var generatedInfo)
+        ? generatedInfo
+        : InternalGetModelPropertiesInfo(aType);
+
+    return modelTypeInfo.ModelPropertiesInfo.PropertiesByName.TryGetValue(propertyName, out var modelPropertyInfo)
+      ? modelPropertyInfo
+      : null;
   }
 
   /// <summary>
@@ -102,20 +129,20 @@ public static class OpenXmlTypeMap
         propertiesByName.Add(propertyInfo.Name, propertyInfo);
     }
 
-    static ModelPropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<ModelPropertyInfo> precomputed)
-    {
-      var list = new List<ModelPropertyInfo>();
-      foreach (var precomputedProperty in precomputed)
-      {
-        if (source.TryGetValue(precomputedProperty.PropertyInfo.Name, out var propertyInfo))
-          list.Add(precomputedProperty);
-      }
-      return list.ToArray();
-    }
+    //static ModelPropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<ModelPropertyInfo> precomputed)
+    //{
+    //  var list = new List<ModelPropertyInfo>();
+    //  foreach (var precomputedProperty in precomputed)
+    //  {
+    //    if (source.TryGetValue(precomputedProperty.PropertyInfo.Name, out var propertyInfo))
+    //      list.Add(precomputedProperty);
+    //  }
+    //  return list.ToArray();
+    //}
 
     modelPropertiesInfo = new ModelPropertiesInfo
     {
-      Properties = ResolveProperties(propertiesByName, precomputed.ModelProperties)
+      Properties = precomputed.ModelProperties
     };
 
     return true;
@@ -145,42 +172,57 @@ public static class OpenXmlTypeMap
     foreach (var modelPropertyInfo in modelProperties)
     {
       var property = modelPropertyInfo.PropertyInfo;
+
+      modelPropertyInfo.IsNotMapped = property.GetCustomAttributes(true)
+        .Any(attribute => attribute.GetType().Name == "NotMappedAttribute");
       modelPropertyInfo.IsSerializable = IsSerializableProperty(property);
 
+      modelPropertyInfo.IsXmlIgnore = property.GetCustomAttribute<XmlIgnoreAttribute>() != null;
+      if (modelPropertyInfo.IsXmlIgnore)
+        continue;
       if (property.Name == contentPropertyName)
       {
         modelPropertyInfo.IsContentProperty = true;
         modelPropertyInfo.IsSerializable = true;
       }
-      if (modelPropertyInfo.IsSerializable)
+      else
       {
-        if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
+        if (modelPropertyInfo.IsSerializable)
         {
-          modelPropertyInfo.IsXmlAttribute = true;
-          var xmlName = xmlAttributeAttribute.AttributeName;
-          if (!string.IsNullOrEmpty(xmlName))
-            modelPropertyInfo.XmlName = xmlName;
-        }
-        else if (property.GetCustomAttributeDiag<XmlElementAttribute>() is { } xmlElementAttribute)
-        {
-          modelPropertyInfo.IsXmlElement = true;
-          var xmlName = xmlElementAttribute.ElementName;
-          if (!string.IsNullOrEmpty(xmlName))
-            modelPropertyInfo.XmlName = xmlName;
-        }
-        else if (property.GetCustomAttributeDiag<XmlArrayAttribute>() is { } xmlArrayAttribute)
-        {
-          modelPropertyInfo.IsXmlArray = true;
-          var xmlName = xmlArrayAttribute.ElementName;
-          if (!string.IsNullOrEmpty(xmlName))
-            modelPropertyInfo.XmlName = xmlName;
-        }
-        else
-        {
-          var propType = property.PropertyType.GetNotNullableType();
-          if (propType.IsValueType || propType == typeof(string) ||
-              propType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static) != null)
+          var openXmlElementAttribute = property.GetCustomAttribute<OpenXmlElementAttribute>();
+          if (openXmlElementAttribute != null)
+            modelPropertyInfo.OpenXmlElementType = openXmlElementAttribute.OpenXmlType;
+
+          if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
+          {
             modelPropertyInfo.IsXmlAttribute = true;
+            var xmlName = xmlAttributeAttribute.AttributeName;
+            if (!string.IsNullOrEmpty(xmlName))
+              modelPropertyInfo.XmlName = xmlName;
+          }
+          else if (property.GetCustomAttributeDiag<XmlElementAttribute>() is { } xmlElementAttribute)
+          {
+            modelPropertyInfo.IsXmlElement = true;
+            var xmlName = xmlElementAttribute.ElementName;
+            if (!string.IsNullOrEmpty(xmlName))
+              modelPropertyInfo.XmlName = xmlName;
+          }
+          else if (property.GetCustomAttributeDiag<XmlArrayAttribute>() is { } xmlArrayAttribute)
+          {
+            modelPropertyInfo.IsXmlArray = true;
+            var xmlName = xmlArrayAttribute.ElementName;
+            if (!string.IsNullOrEmpty(xmlName))
+              modelPropertyInfo.XmlName = xmlName;
+          }
+          else
+          {
+            var propType = property.PropertyType.GetNotNullableType();
+            if (propType.IsValueType || propType == typeof(string) ||
+                propType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static) != null)
+              modelPropertyInfo.IsXmlAttribute = true;
+            else
+              modelPropertyInfo.IsXmlElement = true;
+          }
         }
       }
     }
@@ -232,20 +274,25 @@ public static class OpenXmlTypeMap
   /// This method is used to update the OpenXml element with the model property value.
   /// </summary>
   /// <param name="modelType">The type of the model element for which to find the appropriate method.</param>
-  /// <param name="openXmlType">The OpenXml type to update data.</param>
-  /// <remarks>
-  /// Attempts to find a method name specified in the OpenXmlUpdateDataAttribute applied to the model type.
-  /// </remarks>
   /// <returns>A method info is found; otherwise, null.</returns>
-  public static MethodInfo? GetUpdateDataMethod(Type modelType, Type openXmlType)
+  public static MethodInfo? GetUpdateDataMethod(Type modelType)
   {
-    var methodName = modelType.GetCustomAttributeDiag<OpenXmlUpdateDataAttribute>(true)?.MethodName;
-    if (methodName != null)
+    if (!_modelTypeInfoCache.TryGetValue(modelType, out var modelTypeInfo))
     {
-      var methodInfo = modelType
-        .GetMethod(methodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (methodInfo != null)
-        return methodInfo;
+      modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
+      _modelTypeInfoCache[modelType] = modelTypeInfo;
+    }
+
+    if (modelTypeInfo.UpdateMethod != null)
+      return modelTypeInfo.UpdateMethod;
+
+    if (ModelTypeRegistry.TryGet(modelType, out var precomputed) && !string.IsNullOrEmpty(precomputed.UpdateMethodName))
+    {
+      if (precomputed.UpdateMethodName != null)
+        modelTypeInfo.UpdateMethod = modelType.GetMethod(precomputed.UpdateMethodName,
+          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+      if (modelTypeInfo.UpdateMethod != null)
+        return modelTypeInfo.UpdateMethod;
     }
 
     return null;

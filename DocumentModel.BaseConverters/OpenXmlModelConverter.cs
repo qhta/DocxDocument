@@ -231,7 +231,7 @@ public static partial class OpenXmlModelConverter
   /// <returns>true if the <paramref name="openXmlObject"/> was successfully updated using the corresponding update method; otherwise, false.</returns>
   public static bool TryUpdateUsingTypeUpdateDataMethod(object modelObject, object openXmlObject, Type openXmlType, Type modelType)
   {
-    var updateMethod = OpenXmlTypeMap.GetUpdateDataMethod(modelType, openXmlType);
+    var updateMethod = ModelTypeMapping.GetUpdateDataMethod(modelType);
     if (updateMethod != null)
     {
       Debug.Assert(updateMethod.GetParameters().Length == 1,
@@ -267,7 +267,8 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlType">The type of the Open XML element.</param>
   public static bool UpdateData(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() != null)
+    var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
+    if (modelPropertyInfo?.IsNotMapped == true)
       return false;
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
@@ -349,18 +350,18 @@ public static partial class OpenXmlModelConverter
   /// <remarks>This method checks for the presence of an OpenXmlElementAttribute on the specified property. If
   /// the attribute is found, the property is updated using the corresponding OpenXml element type.</remarks>
   /// <param name="modelObject">The object whose property is to be updated with data from the OpenXml element.</param>
-  /// <param name="modelProperty">The property of the model object to update. Must be decorated with OpenXmlElementAttribute to be processed.</param>
+  /// <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementType not null to be processed.</param>
   /// <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
   /// <param name="openXmlType">The type of the OpenXml element being processed.</param>
   /// <returns>true if the property was updated using the OpenXml element; otherwise, false.</returns>
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    var openXmlElementAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementAttribute>();
-    if (openXmlElementAttribute != null)
+    var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
+    if (modelPropertyInfo?.OpenXmlElementType != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
-        openXmlElementAttribute.OpenXmlType);
+        modelPropertyInfo.OpenXmlElementType);
       return true;
     }
     return false;
@@ -381,7 +382,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingTypeUpdateDataMethod
     (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    var updateTypeMethod = OpenXmlTypeMap.GetUpdateDataMethod(modelProperty.PropertyType, openXmlType);
+    var updateTypeMethod = ModelTypeMapping.GetUpdateDataMethod(modelProperty.PropertyType);
     if (updateTypeMethod != null)
     {
       var targetParameters = updateTypeMethod.GetParameters();
@@ -442,7 +443,7 @@ public static partial class OpenXmlModelConverter
       var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
 
       // If no specific openXmlChildType is provided, use the model property's type to determine the Open XML type.
-      openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelPropertyType);
+      openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelPropertyType);
       if (openXmlChildType == null)
         throw new InvalidOperationException($"No Open XML type mapping found " +
                                             $"for model property {modelProperty.Name} of type {modelPropertyType}");
@@ -527,7 +528,7 @@ public static partial class OpenXmlModelConverter
     if (modelItemType == null)
       throw new InvalidOperationException($"No item type declared in {modelPropertyType}.");
 
-    var openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelItemType);
+    var openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType);
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
@@ -569,7 +570,7 @@ public static partial class OpenXmlModelConverter
     if (modelItemType == null)
       throw new InvalidOperationException($"No item type declared in {modelType}.");
 
-    var openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelItemType) ??
+    var openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType) ??
                            modelType.GetCustomAttributeDiag<OpenXmlItemAttribute>()?.Type;
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
@@ -623,7 +624,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingTypeLoadDataMethod
     (object modelObject, object openXmlObject, Type openXmlType)
   {
-    var loadTypeMethod = OpenXmlTypeMap.GetLoadDataMethod(modelObject.GetType(), openXmlType);
+    var loadTypeMethod = ModelTypeMapping.GetLoadDataMethod(modelObject.GetType(), openXmlType);
     if (loadTypeMethod != null)
     {
       Debug.Assert(loadTypeMethod.GetParameters().Length == 1,
@@ -668,11 +669,11 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadModelProperties(object modelObject, object openXmlObject, Type modelType, Type openXmlType)
   {
     bool loaded = false;
-    foreach (var modelProperty in modelType.GetModelProperties())
+    foreach (var modelPropertyInfo in modelType.GetModelPropertiesInfo().Properties)
     {
-      if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() == null)
+      if (!modelPropertyInfo.IsNotMapped)
       {
-        if (LoadProperty(modelObject, modelProperty, openXmlObject)) loaded = true;
+        if (LoadProperty(modelObject, modelPropertyInfo.PropertyInfo, openXmlObject)) loaded = true;
       }
     }
     return loaded;
@@ -800,10 +801,10 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingElementAttribute
     (object modelObject, PropertyInfo modelProperty, object openXmlObject)
   {
-    var openXmlElementAttribute = modelProperty.GetCustomAttributeDiag<OpenXmlElementAttribute>();
-    if (openXmlElementAttribute != null && openXmlObject is DX.OpenXmlCompositeElement compositeElement)
+    var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
+    if (modelPropertyInfo?.OpenXmlElementType != null && openXmlObject is DX.OpenXmlCompositeElement compositeElement)
     {
-      LoadChildElement(modelObject, modelProperty, compositeElement, openXmlElementAttribute.OpenXmlType);
+      LoadChildElement(modelObject, modelProperty, compositeElement, modelPropertyInfo.OpenXmlElementType);
       return true;
     }
     return false;
@@ -822,7 +823,7 @@ public static partial class OpenXmlModelConverter
     (object modelObject, PropertyInfo modelProperty, object openXmlObject)
   {
     Type openXmlType = openXmlObject.GetType();
-    var loadTypeMethod = OpenXmlTypeMap.GetLoadDataMethod(modelProperty.PropertyType, openXmlType);
+    var loadTypeMethod = ModelTypeMapping.GetLoadDataMethod(modelProperty.PropertyType, openXmlType);
     if (loadTypeMethod != null)
     {
       Debug.Assert(loadTypeMethod.GetParameters().Length == 1,
@@ -888,7 +889,7 @@ public static partial class OpenXmlModelConverter
     if (openXmlChildType == null)
     {
       // If no specific openXmlChildType is provided, use the model property's type to determine the Open XML type.
-      openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelPropertyType);
+      openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelPropertyType);
       if (openXmlChildType == null)
         throw new InvalidOperationException($"No Open XML type mapping found " +
                                             $"for model property {modelProperty.Name} of type {modelPropertyType}");
@@ -999,7 +1000,7 @@ public static partial class OpenXmlModelConverter
     if (modelItemType == null)
       throw new InvalidOperationException($"No item type declared in {collectionType}.");
 
-    var openXmlChildType = OpenXmlTypeMap.GetOpenXmlTypeForModelType(modelItemType) ?? fallbackOpenXmlChildType;
+    var openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType) ?? fallbackOpenXmlChildType;
     if (openXmlChildType == null)
       throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
 
@@ -1131,8 +1132,8 @@ public static partial class OpenXmlModelConverter
       {
         Array.Sort(result, (x, y) =>
         {
-          var xOrder = x.GetCustomAttributeDiag<OpenXmlElementAttribute>()?.Order ?? x.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
-          var yOrder = y.GetCustomAttributeDiag<OpenXmlElementAttribute>()?.Order ?? y.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
+          var xOrder = x.GetCustomAttribute<OpenXmlElementAttribute>()?.Order ?? x.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
+          var yOrder = y.GetCustomAttribute<OpenXmlElementAttribute>()?.Order ?? y.GetCustomAttributeDiag<OpenXmlElementCollectionAttribute>()?.Order ?? -1;
           return xOrder.CompareTo(yOrder);
         });
       }

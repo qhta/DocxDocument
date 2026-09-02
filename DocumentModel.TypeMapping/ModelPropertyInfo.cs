@@ -42,6 +42,11 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public bool IsXmlElement { get; set; }
 
   /// <summary>
+  /// Specifies if the property has XmlIgnore custom attribute.
+  /// </summary>
+  public bool IsXmlIgnore { get; set; }
+
+  /// <summary>
   /// Specifies if the property has XmlArray custom attribute.
   /// </summary>
   public bool IsXmlArray { get; set; }
@@ -57,9 +62,24 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public bool IsContentProperty { get; set; }
 
   /// <summary>
-  /// Gets the measure unit associated with the model property, if any.
+  /// Gets or sets the measure unit associated with the model property, if any.
   /// </summary>
-  public MeasureUnit? MeasureUnit { get; } = propertyInfo.GetCustomAttributeDiag<MeasureUnitAttribute>()?.MeasureUnit;
+  public MeasureUnit? MeasureUnit { get; set; }
+
+  /// <summary>
+  /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model property.
+  /// </summary>
+  public MethodInfo? UpdateMethod { get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether the property is not mapped to any XML representation.
+  /// </summary>
+  public bool IsNotMapped { get; set; }
+
+  /// <summary>
+  /// Gets or sets the <see cref="Type"/> of the OpenXmlElement associated with the model property, if any.
+  /// </summary>
+  public Type? OpenXmlElementType { get; set; }
 
   /// <summary>
   /// Gets the value of the model property from the given model instance.
@@ -89,9 +109,5 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// </summary>  
   public OpenXmlPropertyInfo? OpenXmlPropertyInfo { get; set; }
 
-  /// <summary>
-  /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model property.
-  /// </summary>
-  public MethodInfo? UpdateMethod { get; set; }
 
 }

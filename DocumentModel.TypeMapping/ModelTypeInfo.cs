@@ -10,14 +10,14 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   /// </summary>
   public TypeInfo TypeInfo { get; } = typeInfo;
 
-
   /// <summary>
   /// Information about the serializable properties of the model type, used for XML serialization.
   /// </summary>
   public ModelPropertiesInfo? ModelPropertiesInfo { get; set; }
 
   /// <summary>
-  /// Gets the dictionary of model properties, keyed by property name.
+  /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model type.
   /// </summary>
-  public Dictionary<string, ModelPropertyInfo>? DataModelProperties { get; set; }
+  public MethodInfo? UpdateMethod { get; set; }
+
 }

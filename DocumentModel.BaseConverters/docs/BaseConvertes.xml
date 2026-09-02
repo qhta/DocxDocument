@@ -4800,7 +4800,7 @@
             <remarks>This method checks for the presence of an OpenXmlElementAttribute on the specified property. If
             the attribute is found, the property is updated using the corresponding OpenXml element type.</remarks>
             <param name="modelObject">The object whose property is to be updated with data from the OpenXml element.</param>
-            <param name="modelProperty">The property of the model object to update. Must be decorated with OpenXmlElementAttribute to be processed.</param>
+            <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementType not null to be processed.</param>
             <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
             <param name="openXmlType">The type of the OpenXml element being processed.</param>
             <returns>true if the property was updated using the OpenXml element; otherwise, false.</returns>

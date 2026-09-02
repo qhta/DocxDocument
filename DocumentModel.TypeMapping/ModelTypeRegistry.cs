@@ -11,15 +11,22 @@ public class PrecomputedModelTypeInfo
   /// Initializes a new instance of the <see cref="PrecomputedModelTypeInfo"/> class.
   /// </summary>
   public PrecomputedModelTypeInfo(
-    ModelPropertyInfo[] modelProperties)
+    ModelPropertyInfo[] modelProperties,
+    string? updateMethodName)
   {
     ModelProperties = modelProperties;
+    UpdateMethodName = updateMethodName;
   }
 
   /// <summary>
   /// Gets property names considered serializable.
   /// </summary>
   public ModelPropertyInfo[] ModelProperties { get; }
+
+  /// <summary>
+  /// Gets the model-level update method name from <see cref="OpenXmlUpdateDataAttribute"/>, if any.
+  /// </summary>
+  public string? UpdateMethodName { get; }
 }
 
 /// <summary>
@@ -34,11 +41,13 @@ public static class ModelTypeRegistry
   /// </summary>
   /// <param name="type">The model type.</param>
   /// <param name="modelProperties">Property names considered serializable.</param>
+  /// <param name="updateMethodName">Model-level update method name.</param>
   public static void Register(
     Type type,
-    ModelPropertyInfo[] modelProperties)
+    ModelPropertyInfo[] modelProperties,
+    string? updateMethodName)
   {
-    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties);
+    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, updateMethodName);
   }
 
   /// <summary>

@@ -11,7 +11,23 @@ public record ModelPropertiesInfo: IEnumerable<ModelPropertyInfo>
   /// <summary>
   /// Gets the properties that should be serialized.
   /// </summary>
-  public ModelPropertyInfo[] Properties { get; set; } = [];
+  public ModelPropertyInfo[] Properties
+  {
+    get => PropertiesByName.Values.ToArray(); 
+    set 
+    {
+      foreach (var property in value)
+      {
+        PropertiesByName[property.PropertyInfo.Name] = property;
+      }
+    }
+  }
+
+  /// <summary>
+  /// Gets a dictionary of properties by name for quick lookup.
+  /// </summary>
+  public Dictionary<string, ModelPropertyInfo> PropertiesByName { get; set; } 
+    = new Dictionary<string, ModelPropertyInfo>(StringComparer.Ordinal);
 
   /// <summary>
   /// Gets the properties that should be serialized, filtered to only include those marked as serializable.

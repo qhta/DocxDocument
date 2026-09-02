@@ -10,7 +10,7 @@ public interface ITextualElement
   /// <summary>
   /// The text value represented by this element.
   /// </summary>
-  [XmlText]
+  [XmlIgnore]
   public string? Text { get => GetText(); set => SetText(value); }
 
   /// <summary>
