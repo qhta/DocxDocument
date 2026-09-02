@@ -44,10 +44,10 @@ public static class OpenXmlTypeMap
   //  {
   //    return modelTypeInfo;
   //  }
-    
+
   //  modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
   //  _modelTypeInfoCache[aType] = modelTypeInfo;
-  //  modelTypeInfo.SerializablePropertiesInfo = InternalGetSerializablePropertiesInfo(aType);
+  //  modelTypeInfo.ModelPropertiesInfo = InternalGetSerializablePropertiesInfo(aType);
   //  return modelTypeInfo;
   //}
 
@@ -57,8 +57,8 @@ public static class OpenXmlTypeMap
   /// Content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
   /// </summary>
   /// <param name="aType">The type whose properties are to be split.</param>
-  /// <returns>A <see cref="SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  public static SerializablePropertiesInfo GetSerializablePropertiesInfo(this Type aType)
+  /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+  public static ModelPropertiesInfo GetDataMemberProperties(this Type aType)
   {
     if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
     {
@@ -67,9 +67,74 @@ public static class OpenXmlTypeMap
     }
     if (modelTypeInfo.SerializablePropertiesInfo == null)
     {
-      modelTypeInfo.SerializablePropertiesInfo = InternalGetSerializablePropertiesInfo(aType);
+      modelTypeInfo.SerializablePropertiesInfo =
+        TryGetGeneratedSerializablePropertiesInfo(aType, out var generatedInfo)
+          ? generatedInfo
+          : InternalGetSerializablePropertiesInfo(aType);
     }
     return modelTypeInfo.SerializablePropertiesInfo;
+  }
+
+  /// <summary>
+  /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
+  /// Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
+  /// Content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
+  /// </summary>
+  /// <param name="aType">The type whose properties are to be split.</param>
+  /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+  public static ModelPropertiesInfo GetSerializablePropertiesInfo(this Type aType)
+  {
+    if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
+    {
+      modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
+      _modelTypeInfoCache[aType] = modelTypeInfo;
+    }
+    if (modelTypeInfo.SerializablePropertiesInfo == null)
+    {
+      modelTypeInfo.SerializablePropertiesInfo =
+        TryGetGeneratedSerializablePropertiesInfo(aType, out var generatedInfo)
+          ? generatedInfo
+          : InternalGetSerializablePropertiesInfo(aType);
+    }
+    return modelTypeInfo.SerializablePropertiesInfo;
+  }
+
+  private static bool TryGetGeneratedSerializablePropertiesInfo(Type aType, out ModelPropertiesInfo modelPropertiesInfo)
+  {
+    modelPropertiesInfo = null!;
+    if (!OpenXmlSerializableRegistry.TryGet(aType, out var precomputed))
+      return false;
+
+    var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
+    var propertiesByName = new Dictionary<string, PropertyInfo>(StringComparer.OrdinalIgnoreCase);
+    foreach (var propertyInfo in allProperties)
+    {
+      if (!propertiesByName.ContainsKey(propertyInfo.Name))
+        propertiesByName.Add(propertyInfo.Name, propertyInfo);
+    }
+
+    static PropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<string> names)
+    {
+      var list = new List<PropertyInfo>();
+      foreach (var name in names)
+      {
+        if (source.TryGetValue(name, out var propertyInfo))
+          list.Add(propertyInfo);
+      }
+      return list.ToArray();
+    }
+
+    modelPropertiesInfo = new ModelPropertiesInfo
+    {
+      SerializableProperties = ResolveProperties(propertiesByName, precomputed.SerializablePropertyNames),
+      AttributeProperties = ResolveProperties(propertiesByName, precomputed.AttributePropertyNames),
+      ElementProperties = ResolveProperties(propertiesByName, precomputed.ElementPropertyNames),
+      ContentProperty = precomputed.ContentPropertyName != null && propertiesByName.TryGetValue(precomputed.ContentPropertyName, out var contentProperty)
+        ? contentProperty
+        : null
+    };
+
+    return true;
   }
 
   /// <summary>
@@ -78,8 +143,8 @@ public static class OpenXmlTypeMap
   /// Content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present.
   /// </summary>
   /// <param name="aType">The type whose properties are to be split.</param>
-  /// <returns>A <see cref="SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  private static SerializablePropertiesInfo InternalGetSerializablePropertiesInfo(Type aType)
+  /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+  private static ModelPropertiesInfo InternalGetSerializablePropertiesInfo(Type aType)
   {
     var serializableProperties = InternalGetSerializableProperties(aType);
     var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
@@ -107,7 +172,7 @@ public static class OpenXmlTypeMap
               elementPropertiesList.Add(property);
           }
     }
-    return new SerializablePropertiesInfo
+    return new ModelPropertiesInfo
     {
       SerializableProperties = serializableProperties.ToArray(),
       AttributeProperties = attributePropertiesList.ToArray(),

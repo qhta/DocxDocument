@@ -56,7 +56,7 @@ public class KnownProperties : Dictionary<string, PropertyModel>
     {
       _properties = ofType.GetProperties().Where(prop => prop.CanWrite
       //&& prop.Name != "Count" && prop.Name != "IsReadOnly" && prop.Name != "KnownProperties"
-      && prop.GetCustomAttributeDiag<DataMemberAttribute>() != null).ToDictionary(item => item.Name, item => new PropertyModel(item));
+      && prop.GetCustomAttributeDiag<NotMappedAttribute>() == null).ToDictionary(item => item.Name, item => new PropertyModel(item));
       _knownTypeProperties.Add(ofType, _properties);
     }
 

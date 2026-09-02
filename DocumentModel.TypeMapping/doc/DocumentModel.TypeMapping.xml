@@ -4,6 +4,33 @@
         <name>DocumentModel.TypeMapping</name>
     </assembly>
     <members>
+        <member name="T:DocumentModel.ModelPropertyInfo">
+            <summary>
+            Property information for a model type, including the associated update method for OpenXml types.
+            </summary>
+            <param name="propertyInfo"></param>
+        </member>
+        <member name="M:DocumentModel.ModelPropertyInfo.#ctor(System.Reflection.PropertyInfo)">
+            <summary>
+            Property information for a model type, including the associated update method for OpenXml types.
+            </summary>
+            <param name="propertyInfo"></param>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.PropertyInfo">
+            <summary>
+            Gets the <see cref="P:DocumentModel.ModelPropertyInfo.PropertyInfo"/> of the model property.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyInfo">
+            <summary>
+            Gets or sets the <see cref="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyInfo"/> associated with the model property.
+            </summary>  
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.UpdateMethod">
+            <summary>
+            Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the update method associated with the model property.
+            </summary>
+        </member>
         <member name="T:DocumentModel.ModelTypeInfo">
             <summary>
             Information about a model type, including its serializable properties for XML serialization.
@@ -17,6 +44,33 @@
         <member name="P:DocumentModel.ModelTypeInfo.TypeInfo">
             <summary>
             Gets the <see cref="P:DocumentModel.ModelTypeInfo.TypeInfo"/> of the model type.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.ModelPropertiesInfo">
+            <summary>
+            Information about the serializable properties of the model type, used for XML serialization.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.DataModelProperties">
+            <summary>
+            Gets the dictionary of model properties, keyed by property name.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.OpenXmlPropertyInfo">
+            <summary>
+            Property information for a OpenXml type, including the associated update method for OpenXml types.
+            </summary>
+            <param name="propertyInfo"></param>
+        </member>
+        <member name="M:DocumentModel.OpenXmlPropertyInfo.#ctor(System.Reflection.PropertyInfo)">
+            <summary>
+            Property information for a OpenXml type, including the associated update method for OpenXml types.
+            </summary>
+            <param name="propertyInfo"></param>
+        </member>
+        <member name="P:DocumentModel.OpenXmlPropertyInfo.PropertyInfo">
+            <summary>
+            Gets the <see cref="P:DocumentModel.OpenXmlPropertyInfo.PropertyInfo"/> of the model property.
             </summary>
         </member>
         <member name="T:DocumentModel.OpenXmlPropertyMap">
@@ -68,6 +122,63 @@
             </remarks>
             <returns>A method info is found; otherwise, null.</returns>
         </member>
+        <member name="T:DocumentModel.PrecomputedSerializableProperties">
+            <summary>
+            Contains precomputed serializable property names for a model type.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.PrecomputedSerializableProperties.#ctor(System.String[],System.String[],System.String[],System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedSerializableProperties"/> class.
+            </summary>
+            <param name="serializablePropertyNames">Property names considered serializable.</param>
+            <param name="attributePropertyNames">Property names serialized as XML attributes.</param>
+            <param name="elementPropertyNames">Property names serialized as XML elements.</param>
+            <param name="contentPropertyName">Optional property name serialized as XML content.</param>
+        </member>
+        <member name="P:DocumentModel.PrecomputedSerializableProperties.SerializablePropertyNames">
+            <summary>
+            Gets property names considered serializable.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedSerializableProperties.AttributePropertyNames">
+            <summary>
+            Gets property names serialized as XML attributes.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedSerializableProperties.ElementPropertyNames">
+            <summary>
+            Gets property names serialized as XML elements.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedSerializableProperties.ContentPropertyName">
+            <summary>
+            Gets optional property name serialized as XML content.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.OpenXmlSerializableRegistry">
+            <summary>
+            Registry for precomputed serializable metadata generated at build time.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXmlSerializableRegistry.Register(System.Type,System.String[],System.String[],System.String[],System.String)">
+            <summary>
+            Registers precomputed serializable metadata for a model type.
+            </summary>
+            <param name="type">The model type.</param>
+            <param name="serializablePropertyNames">Property names considered serializable.</param>
+            <param name="attributePropertyNames">Property names serialized as XML attributes.</param>
+            <param name="elementPropertyNames">Property names serialized as XML elements.</param>
+            <param name="contentPropertyName">Optional property name serialized as XML content.</param>
+        </member>
+        <member name="M:DocumentModel.OpenXmlSerializableRegistry.TryGet(System.Type,DocumentModel.PrecomputedSerializableProperties@)">
+            <summary>
+            Attempts to get precomputed serializable metadata for a model type.
+            </summary>
+            <param name="type">The model type to look up.</param>
+            <param name="info">The precomputed metadata, when found.</param>
+            <returns><see langword="true"/> when metadata is found; otherwise <see langword="false"/>.</returns>
+        </member>
         <member name="T:DocumentModel.ConvertFromOpenXmlDelegate">
             <summary>
             Defines a delegate to convert an object from OpenXml to a model type.
@@ -89,6 +200,15 @@
             Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
             </summary>
         </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.GetDataMemberProperties(System.Type)">
+            <summary>
+            Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="T:System.Xml.Serialization.XmlAttributeAttribute"/> and those that are not.
+            Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
+            Content property is identified by the <see cref="T:DocumentModel.Attributes.ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
+            </summary>
+            <param name="aType">The type whose properties are to be split.</param>
+            <returns>A <see cref="T:DocumentModel.ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXmlTypeMap.GetSerializablePropertiesInfo(System.Type)">
             <summary>
             Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="T:System.Xml.Serialization.XmlAttributeAttribute"/> and those that are not.
@@ -96,7 +216,7 @@
             Content property is identified by the <see cref="T:DocumentModel.Attributes.ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
             </summary>
             <param name="aType">The type whose properties are to be split.</param>
-            <returns>A <see cref="T:DocumentModel.SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+            <returns>A <see cref="T:DocumentModel.ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
         </member>
         <member name="M:DocumentModel.OpenXmlTypeMap.InternalGetSerializablePropertiesInfo(System.Type)">
             <summary>
@@ -105,7 +225,7 @@
             Content property is identified by the <see cref="T:DocumentModel.Attributes.ContentPropertyAttribute"/> and is included in the result if present.
             </summary>
             <param name="aType">The type whose properties are to be split.</param>
-            <returns>A <see cref="T:DocumentModel.SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+            <returns>A <see cref="T:DocumentModel.ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
         </member>
         <member name="M:DocumentModel.OpenXmlTypeMap.InternalGetSerializableProperties(System.Type)">
             <summary>
@@ -146,32 +266,32 @@
             </remarks>
             <returns>A method info is found; otherwise, null.</returns>
         </member>
-        <member name="T:DocumentModel.SerializablePropertiesInfo">
+        <member name="T:DocumentModel.ModelPropertiesInfo">
             <summary>
             Represents a split of properties into attribute properties, element properties, and an optional content property for XML serialization.
             </summary>
         </member>
-        <member name="P:DocumentModel.SerializablePropertiesInfo.SerializableProperties">
+        <member name="P:DocumentModel.ModelPropertiesInfo.SerializableProperties">
             <summary>
             Gets the properties that should be serialized.
             </summary>
         </member>
-        <member name="P:DocumentModel.SerializablePropertiesInfo.AttributeProperties">
+        <member name="P:DocumentModel.ModelPropertiesInfo.AttributeProperties">
             <summary>
             Gets the properties that should be serialized as XML attributes.
             </summary>
         </member>
-        <member name="P:DocumentModel.SerializablePropertiesInfo.ElementProperties">
+        <member name="P:DocumentModel.ModelPropertiesInfo.ElementProperties">
             <summary>
             Gets the properties that should be serialized as XML elements.
             </summary>
         </member>
-        <member name="P:DocumentModel.SerializablePropertiesInfo.ContentProperty">
+        <member name="P:DocumentModel.ModelPropertiesInfo.ContentProperty">
             <summary>
             Gets the property that should be serialized as the content of the XML element, if any.
             </summary>
         </member>
-        <member name="M:DocumentModel.SerializablePropertiesInfo.GetEnumerator">
+        <member name="M:DocumentModel.ModelPropertiesInfo.GetEnumerator">
             <summary>
             Enumerates all properties in the order of attribute properties, element properties, and then the content property (if present).
             </summary>

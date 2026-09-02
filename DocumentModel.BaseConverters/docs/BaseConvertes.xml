@@ -5337,7 +5337,7 @@
             Gets the writable model properties of the specified OpenXML type.
             </summary>
             <returns>Array of writable model properties</returns>
-            <remarks>Properties without DataMemberAttribute will be ignored</remarks>
+            <remarks>Properties with <see cref="T:System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute"/> will be ignored</remarks>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.&lt;G&gt;$6B6159A298CA62A8C577E514BE40E3DD.GetOpenXmlProperties">
             <summary>

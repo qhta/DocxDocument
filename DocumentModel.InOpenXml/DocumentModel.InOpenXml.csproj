@@ -112,6 +112,11 @@
     <ProjectReference Include="..\DocumentModel.Interfaces\DocumentModel.Interfaces.csproj" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj"
+                      OutputItemType="Analyzer"
+                      ReferenceOutputAssembly="false" />
+  </ItemGroup>
+  <ItemGroup>
     <None Update="Resources\Symbol.enc">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>

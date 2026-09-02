@@ -54,8 +54,8 @@ public partial class ModelElement : IXmlSerializableObject
   /// Reads the attributes of the current XML element and sets the corresponding properties of the current instance.
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> from which the XML representation of the attributes will be read.</param>
-  /// <param name="serializableProperties">A <see cref="SerializablePropertiesInfo"/> object representing the properties to be read from the XML.</param>
-  protected virtual void ReadAttributes(XmlReader reader, SerializablePropertiesInfo serializableProperties)
+  /// <param name="modelProperties">A <see cref="ModelPropertiesInfo"/> object representing the properties to be read from the XML.</param>
+  protected virtual void ReadAttributes(XmlReader reader, ModelPropertiesInfo modelProperties)
   {
     if (reader.NodeType == XmlNodeType.Element && reader.MoveToFirstAttribute())
     {
@@ -64,7 +64,7 @@ public partial class ModelElement : IXmlSerializableObject
         var propName = reader.LocalName;
         var propValue = reader.Value;
         var property =
-          serializableProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
+          modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
         if (property != null && property.CanWrite)
         {
           var valueType = property.PropertyType.GetNotNullableType();
@@ -86,13 +86,13 @@ public partial class ModelElement : IXmlSerializableObject
   /// Reads the child elements of the current XML element and sets the corresponding properties of the current instance.
   /// </summary>
   /// <param name="reader">The <see cref="XmlReader"/> from which the XML representation of the properties will be read.</param>
-  /// <param name="serializableProperties">A <see cref="SerializablePropertiesInfo"/> object representing the properties to be read from the XML.</param>
-  protected virtual void ReadProperties(XmlReader reader, SerializablePropertiesInfo serializableProperties)
+  /// <param name="modelProperties">A <see cref="ModelPropertiesInfo"/> object representing the properties to be read from the XML.</param>
+  protected virtual void ReadProperties(XmlReader reader, ModelPropertiesInfo modelProperties)
   {
     while (reader.NodeType == XmlNodeType.Element)
     {
       var propName = reader.LocalName;
-      var property = serializableProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
+      var property = modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
       if (property == null)
         break;
 

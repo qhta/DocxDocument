@@ -6,7 +6,7 @@ using System.Reflection;
 /// <summary>
 /// Represents a split of properties into attribute properties, element properties, and an optional content property for XML serialization.
 /// </summary>
-public record SerializablePropertiesInfo: IEnumerable<PropertyInfo>
+public record ModelPropertiesInfo: IEnumerable<PropertyInfo>
 {
   /// <summary>
   /// Gets the properties that should be serialized.

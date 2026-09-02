@@ -267,7 +267,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlType">The type of the Open XML element.</param>
   public static bool UpdateData(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.GetCustomAttributeDiag<DataMemberAttribute>() == null)
+    if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() != null)
       return false;
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
@@ -670,7 +670,7 @@ public static partial class OpenXmlModelConverter
     bool loaded = false;
     foreach (var modelProperty in modelType.GetModelProperties())
     {
-      if (modelProperty.GetCustomAttributeDiag<DataMemberAttribute>() != null)
+      if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() == null)
       {
         if (LoadProperty(modelObject, modelProperty, openXmlObject)) loaded = true;
       }
@@ -1122,11 +1122,11 @@ public static partial class OpenXmlModelConverter
     /// Gets the writable model properties of the specified OpenXML type.
     /// </summary>
     /// <returns>Array of writable model properties</returns>
-    /// <remarks>Properties without DataMemberAttribute will be ignored</remarks>
+    /// <remarks>Properties with <see cref="NotMappedAttribute"/> will be ignored</remarks>
     public PropertyInfo[] GetModelProperties(bool sorted = false)
     {
       var result = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance).Where(prop =>
-        prop.GetCustomAttributes(typeof(DataMemberAttribute), true).Any()).ToArray();
+        prop.GetCustomAttributes(typeof(NotMappedAttribute), true).Length == 0).ToArray();
       if (sorted)
       {
         Array.Sort(result, (x, y) =>
