@@ -1,11 +1,4 @@
-﻿using System.Runtime.Serialization;
-using System.Xml.Serialization;
-
-using DocumentModel.Attributes;
-
-using Qhta.TypeUtils;
-
-namespace DocumentModel;
+﻿namespace DocumentModel;
 
 /// <summary>
 /// Defines a delegate to convert an object from OpenXml to a model type.
@@ -32,24 +25,6 @@ public static class OpenXmlTypeMap
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
 
-  ///// <summary>
-  ///// Gets the <see cref="ModelTypeInfo"/> for the specified type. If the information is already cached, it retrieves it from the cache; otherwise, it creates a new instance and caches it for future use.
-  ///// </summary>
-  ///// <param name="aType">The type for which to get the <see cref="ModelTypeInfo"/>.</param>
-  ///// <returns>The <see cref="ModelTypeInfo"/> for the specified type.</returns>
-  //// ReSharper disable once ConvertToExtensionBlock
-  //public static ModelTypeInfo GetModelTypeInfo(this Type aType)
-  //{
-  //  if (_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
-  //  {
-  //    return modelTypeInfo;
-  //  }
-
-  //  modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
-  //  _modelTypeInfoCache[aType] = modelTypeInfo;
-  //  modelTypeInfo.ModelPropertiesInfo = InternalGetSerializablePropertiesInfo(aType);
-  //  return modelTypeInfo;
-  //}
 
   /// <summary>
   /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
@@ -58,6 +33,8 @@ public static class OpenXmlTypeMap
   /// </summary>
   /// <param name="aType">The type whose properties are to be split.</param>
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+  // ReSharper disable ConvertToExtensionBlock
+  // ReSharper disable InvokeAsExtensionMember
   public static ModelPropertiesInfo GetDataMemberProperties(this Type aType)
   {
     if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
@@ -65,14 +42,25 @@ public static class OpenXmlTypeMap
       modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
       _modelTypeInfoCache[aType] = modelTypeInfo;
     }
-    if (modelTypeInfo.SerializablePropertiesInfo == null)
+    if (modelTypeInfo.ModelPropertiesInfo == null)
     {
-      modelTypeInfo.SerializablePropertiesInfo =
-        TryGetGeneratedSerializablePropertiesInfo(aType, out var generatedInfo)
+      modelTypeInfo.ModelPropertiesInfo =
+        TryGetGeneratedModelPropertiesInfo(aType, out var generatedInfo)
           ? generatedInfo
-          : InternalGetSerializablePropertiesInfo(aType);
+          : InternalGetModelPropertiesInfo(aType);
     }
-    return modelTypeInfo.SerializablePropertiesInfo;
+    return modelTypeInfo.ModelPropertiesInfo;
+  }
+
+  /// <summary>
+  /// Gets the content property of the given type, if present. The content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
+  /// </summary>
+  /// <param name="aType">The type whose content property is to be retrieved.</param>
+  /// <returns>The content property of the given type, or null if no content property is present.</returns>
+  public static ModelPropertyInfo? GetContentPropertyInfo(this Type aType)
+  {
+    var modelPropertiesInfo = GetDataMemberProperties(aType);
+    return modelPropertiesInfo.ContentProperty;
   }
 
   /// <summary>
@@ -82,128 +70,134 @@ public static class OpenXmlTypeMap
   /// </summary>
   /// <param name="aType">The type whose properties are to be split.</param>
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  public static ModelPropertiesInfo GetSerializablePropertiesInfo(this Type aType)
+  public static ModelPropertiesInfo GetModelPropertiesInfo(this Type aType)
   {
     if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
     {
       modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
       _modelTypeInfoCache[aType] = modelTypeInfo;
     }
-    if (modelTypeInfo.SerializablePropertiesInfo == null)
+    if (modelTypeInfo.ModelPropertiesInfo == null)
     {
-      modelTypeInfo.SerializablePropertiesInfo =
-        TryGetGeneratedSerializablePropertiesInfo(aType, out var generatedInfo)
+      modelTypeInfo.ModelPropertiesInfo =
+        TryGetGeneratedModelPropertiesInfo(aType, out var generatedInfo)
           ? generatedInfo
-          : InternalGetSerializablePropertiesInfo(aType);
+          : InternalGetModelPropertiesInfo(aType);
     }
-    return modelTypeInfo.SerializablePropertiesInfo;
+    return modelTypeInfo.ModelPropertiesInfo;
   }
 
-  private static bool TryGetGeneratedSerializablePropertiesInfo(Type aType, out ModelPropertiesInfo modelPropertiesInfo)
+  private static bool TryGetGeneratedModelPropertiesInfo(Type aType, out ModelPropertiesInfo modelPropertiesInfo)
   {
     modelPropertiesInfo = null!;
-    if (!OpenXmlSerializableRegistry.TryGet(aType, out var precomputed))
+    if (!ModelTypeRegistry.TryGet(aType, out var precomputed))
       return false;
 
     var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
     var propertiesByName = new Dictionary<string, PropertyInfo>(StringComparer.OrdinalIgnoreCase);
     foreach (var propertyInfo in allProperties)
     {
+      // ReSharper disable once CanSimplifyDictionaryLookupWithTryAdd
       if (!propertiesByName.ContainsKey(propertyInfo.Name))
         propertiesByName.Add(propertyInfo.Name, propertyInfo);
     }
 
-    static PropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<string> names)
+    static ModelPropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<ModelPropertyInfo> precomputed)
     {
-      var list = new List<PropertyInfo>();
-      foreach (var name in names)
+      var list = new List<ModelPropertyInfo>();
+      foreach (var precomputedProperty in precomputed)
       {
-        if (source.TryGetValue(name, out var propertyInfo))
-          list.Add(propertyInfo);
+        if (source.TryGetValue(precomputedProperty.PropertyInfo.Name, out var propertyInfo))
+          list.Add(precomputedProperty);
       }
       return list.ToArray();
     }
 
     modelPropertiesInfo = new ModelPropertiesInfo
     {
-      SerializableProperties = ResolveProperties(propertiesByName, precomputed.SerializablePropertyNames),
-      AttributeProperties = ResolveProperties(propertiesByName, precomputed.AttributePropertyNames),
-      ElementProperties = ResolveProperties(propertiesByName, precomputed.ElementPropertyNames),
-      ContentProperty = precomputed.ContentPropertyName != null && propertiesByName.TryGetValue(precomputed.ContentPropertyName, out var contentProperty)
-        ? contentProperty
-        : null
+      Properties = ResolveProperties(propertiesByName, precomputed.ModelProperties)
     };
 
     return true;
   }
 
   /// <summary>
-  /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
+  /// Gets the model properties of the given type by reflecting on the type and recognize properties attributes.
+  /// First, it retrieves all public instance properties of the specified type and creates a <see cref="ModelPropertyInfo"/> object for each property.
+  /// Next, it checks if the type has a <see cref="ContentPropertyAttribute"/> and identifies the content property if present.
+  /// It recognizes serializable properties by checking if they can be read, can be written to (or are enumerable),
+  /// and are not indexers.
+  /// It also checks for the presence of the <see cref="XmlIgnoreAttribute"/>
+  /// and <see cref="DataMemberAttribute"/> to determine if a property is serializable.
+  /// Those properties that are marked with the <see cref="XmlAttributeAttribute"/> are considered attribute properties.
   /// Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
   /// Content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present.
   /// </summary>
-  /// <param name="aType">The type whose properties are to be split.</param>
-  /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  private static ModelPropertiesInfo InternalGetSerializablePropertiesInfo(Type aType)
+  /// <param name="aType">The type whose model properties are to be retrieved.</param>
+  /// <returns>A <see cref="ModelPropertiesInfo"/> object containing model property infos.</returns>
+  private static ModelPropertiesInfo InternalGetModelPropertiesInfo(Type aType)
   {
-    var serializableProperties = InternalGetSerializableProperties(aType);
+    var modelProperties =
+   aType.GetProperties(BindingFlags.Public | BindingFlags.Instance)
+     .Select(item => new ModelPropertyInfo(item)).ToArray();
     var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
-    PropertyInfo? contentProperty = null;
-    var attributePropertiesList = new List<PropertyInfo>();
-    var elementPropertiesList = new List<PropertyInfo>();
 
-    foreach (var property in serializableProperties)
+    foreach (var modelPropertyInfo in modelProperties)
     {
+      var property = modelPropertyInfo.PropertyInfo;
+      modelPropertyInfo.IsSerializable = IsSerializableProperty(property);
+
       if (property.Name == contentPropertyName)
-        contentProperty = property;
-      else
-        if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() != null)
-          attributePropertiesList.Add(property);
+      {
+        modelPropertyInfo.IsContentProperty = true;
+        modelPropertyInfo.IsSerializable = true;
+      }
+      if (modelPropertyInfo.IsSerializable)
+      {
+        if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
+        {
+          modelPropertyInfo.IsXmlAttribute = true;
+          var xmlName = xmlAttributeAttribute.AttributeName;
+          if (!string.IsNullOrEmpty(xmlName))
+            modelPropertyInfo.XmlName = xmlName;
+        }
+        else if (property.GetCustomAttributeDiag<XmlElementAttribute>() is { } xmlElementAttribute)
+        {
+          modelPropertyInfo.IsXmlElement = true;
+          var xmlName = xmlElementAttribute.ElementName;
+          if (!string.IsNullOrEmpty(xmlName))
+            modelPropertyInfo.XmlName = xmlName;
+        }
+        else if (property.GetCustomAttributeDiag<XmlArrayAttribute>() is { } xmlArrayAttribute)
+        {
+          modelPropertyInfo.IsXmlArray = true;
+          var xmlName = xmlArrayAttribute.ElementName;
+          if (!string.IsNullOrEmpty(xmlName))
+            modelPropertyInfo.XmlName = xmlName;
+        }
         else
-          if (property.GetCustomAttributeDiag<XmlElementAttribute>() != null)
-            attributePropertiesList.Add(property);
-          else
-          {
-            var propType = property.PropertyType.GetNotNullableType();
-            if (propType.IsValueType || propType == typeof(string) ||
-                propType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static) != null)
-              attributePropertiesList.Add(property);
-            else
-              elementPropertiesList.Add(property);
-          }
+        {
+          var propType = property.PropertyType.GetNotNullableType();
+          if (propType.IsValueType || propType == typeof(string) ||
+              propType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static) != null)
+            modelPropertyInfo.IsXmlAttribute = true;
+        }
+      }
     }
     return new ModelPropertiesInfo
     {
-      SerializableProperties = serializableProperties.ToArray(),
-      AttributeProperties = attributePropertiesList.ToArray(),
-      ElementProperties = elementPropertiesList.ToArray(),
-      ContentProperty = contentProperty
+      Properties = modelProperties
     };
   }
 
-  /// <summary>
-  /// Static method that retrieves the properties of a given type that should be serialized to XML. It filters out properties that are not readable, not writable, or marked with the <see cref="XmlIgnoreAttribute"/>.
-  /// </summary>
-  /// <param name="aType">The type whose serializable properties are to be retrieved.</param>
-  /// <returns>An array of <see cref="PropertyInfo"/> objects representing the serializable properties of the specified type.</returns>
-  private static PropertyInfo[] InternalGetSerializableProperties(Type aType)
+
+  private static bool IsSerializableProperty(PropertyInfo property)
   {
+    return
+      (property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
+      property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null &&
+      (property.GetCustomAttributeDiag<DataMemberAttribute>() != null);
 
-    var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
-    var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
-
-    var serializablePropertiesList = new List<PropertyInfo>();
-    foreach (var property in allProperties)
-    {
-      if ((property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
-          property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null
-          && (property.GetCustomAttributeDiag<DataMemberAttribute>() != null || property.Name == contentPropertyName))
-      {
-        serializablePropertiesList.Add(property);
-      }
-    }
-    var result = serializablePropertiesList.ToArray();
-    return result;
   }
 
   /// <summary>

@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Runtime.Serialization;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Enumeration of length units supported by ToString or Parse methods of length-related base types.

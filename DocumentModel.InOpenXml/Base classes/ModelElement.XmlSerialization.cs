@@ -28,7 +28,7 @@ public partial class ModelElement : IXmlSerializableObject
   {
     reader.MoveToContent();
 
-    var serializableProperties = this.GetType().GetSerializablePropertiesInfo();
+    var serializableProperties = this.GetType().GetModelPropertiesInfo();
 
     // Read attributes
     ReadAttributes(reader, serializableProperties);
@@ -67,7 +67,7 @@ public partial class ModelElement : IXmlSerializableObject
           modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
         if (property != null && property.CanWrite)
         {
-          var valueType = property.PropertyType.GetNotNullableType();
+          var valueType = property.PropertyType;
           var value = ObjectToStringConverter.ConvertFromString(propValue, valueType);
           if (this is IDirectAccessElement directAccessElement)
           {
@@ -173,7 +173,7 @@ public partial class ModelElement : IXmlSerializableObject
         }
         else
         {
-          var contentProperty = GetContentPropertyInfo();
+          var contentProperty = this.GetType().GetContentPropertyInfo();
           if (contentProperty != null && contentProperty.PropertyType.IsAssignableFrom(elementType))
           {
             try
@@ -230,11 +230,11 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
   public virtual void WriteXml(XmlWriter writer)
   {
-    var serializableProperties = this.GetType().GetSerializablePropertiesInfo();
-    WriteAttributes(writer, serializableProperties.AttributeProperties, out var extraElementProperties);
-    WriteProperties(writer, serializableProperties.ElementProperties.Concat(extraElementProperties).ToArray());
-    if (serializableProperties.ContentProperty != null)
-      WriteContentProperty(writer, serializableProperties.ContentProperty);
+    var modelProperties = this.GetType().GetModelPropertiesInfo();
+    WriteAttributes(writer, modelProperties.AttributeProperties, out var extraElementProperties);
+    WriteProperties(writer, modelProperties.ElementProperties.Concat(extraElementProperties).ToArray());
+    if (modelProperties.ContentProperty != null)
+      WriteContentProperty(writer, modelProperties.ContentProperty);
     else
       WriteItems(writer);
   }
@@ -245,9 +245,10 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the attributes will be written.</param>
   /// <param name="attributeProperties">An array of <see cref="PropertyInfo"/> objects representing the properties to be written as attributes.</param>
   /// <param name="extraElementProperties">An array  of <see cref="PropertyInfo"/> objects representing the properties to be written as child elements.</param>
-  protected virtual void WriteAttributes(XmlWriter writer, PropertyInfo[] attributeProperties, out PropertyInfo[] extraElementProperties)
+  protected virtual void WriteAttributes(XmlWriter writer, IEnumerable<ModelPropertyInfo> attributeProperties,
+    out ModelPropertyInfo[] extraElementProperties)
   {
-    List<PropertyInfo> extraElements = new List<PropertyInfo>();
+    List<ModelPropertyInfo> extraElements = new List<ModelPropertyInfo>();
     try
     {
       foreach (var property in attributeProperties)
@@ -259,8 +260,8 @@ public partial class ModelElement : IXmlSerializableObject
 
           TypeToStringConverter.RegisterType(valueType);
           string? valueString = null;
-          if (property.GetCustomAttributeDiag<MeasureUnitAttribute>() is { } measureUnitAttribute)
-            valueString = ObjectToStringConverter.ConvertToString(value, measureUnitAttribute.MeasureUnit);
+          if (property.MeasureUnit is { } measureUnit)
+            valueString = ObjectToStringConverter.ConvertToString(value, measureUnit);
           else
             valueString = ObjectToStringConverter.ConvertToString(value);
 
@@ -284,48 +285,42 @@ public partial class ModelElement : IXmlSerializableObject
   /// Writes the properties of the current instance to the specified <see cref="XmlWriter"/> as child elements.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the properties will be written.</param>
-  /// <param name="elementProperties">An array of <see cref="PropertyInfo"/> objects representing the properties to be written as child elements.</param>
-  protected virtual void WriteProperties(XmlWriter writer, PropertyInfo[] elementProperties)
+  /// <param name="elementProperties">An array of <see cref="ModelPropertyInfo"/> objects representing the properties to be written as child elements.</param>
+  protected virtual void WriteProperties(XmlWriter writer, ModelPropertyInfo[] elementProperties)
   {
     if (elementProperties.Any())
     {
       foreach (var property in elementProperties)
       {
-        if (property.Name== "DigitalSignature")
-          Debug.Assert(true);
         var value = property.GetValue(this);
         if (value != null)
         {
           string? elementName = null;
-          if (property.GetCustomAttributeDiag<XmlElementAttribute>() is XmlElementAttribute xmlElementAttribute)
+          if (property.IsXmlElement)
           {
-            elementName = xmlElementAttribute.ElementName;
+            elementName = property.XmlName ?? property.Name.ToLowerFirst();
+          }
+          else if (property.IsXmlArray)
+            elementName = property.XmlName ?? property.Name.ToLowerFirst();
+          if (string.IsNullOrEmpty(elementName))
+          {
+            if (value is IXmlSerializable xmlSerializable)
+              xmlSerializable.WriteXml(writer);
           }
           else
           {
-            if (property.GetCustomAttributeDiag<XmlArrayAttribute>() is XmlArrayAttribute xmlArrayAttribute)
-              elementName = xmlArrayAttribute.ElementName;
-            else
-              elementName = property.Name.ToLowerFirst();
-            if (string.IsNullOrEmpty(elementName))
+            if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
             {
-              if (value is IXmlSerializable xmlSerializable)
-                xmlSerializable.WriteXml(writer);
-            }
-            else
-            {
-              if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
-              {
-                writer.WriteStartElement(elementName);
-                xmlSerializable.WriteXml(writer);
-                writer.WriteEndElement();
-              }
+              writer.WriteStartElement(elementName);
+              xmlSerializable.WriteXml(writer);
+              writer.WriteEndElement();
             }
           }
         }
       }
     }
   }
+
 
   /// <summary>
   /// Writes the child elements of the current instance to the specified <see cref="XmlWriter"/>.
@@ -353,8 +348,8 @@ public partial class ModelElement : IXmlSerializableObject
   /// Writes content of the current instance represented by the <paramref name="contentProperty"/> to the specified <see cref="XmlWriter"/>.
   /// </summary>
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the content will be written.</param>
-  /// <param name="contentProperty">The <see cref="PropertyInfo"/> representing the content property to be written.</param>
-  protected virtual void WriteContentProperty(XmlWriter writer, PropertyInfo contentProperty)
+  /// <param name="contentProperty">The <see cref="ModelPropertyInfo"/> representing the content property to be written.</param>
+  protected virtual void WriteContentProperty(XmlWriter writer, ModelPropertyInfo contentProperty)
   {
     var value = contentProperty.GetValue(this);
     if (value is IEnumerable enumerable)
@@ -420,26 +415,5 @@ public partial class ModelElement : IXmlSerializableObject
       _ => null,
     };
   }
-
-  /// <summary>
-  /// Gets the properties of the current instance that should be serialized to XML.
-  /// </summary>
-  /// <returns>An array of <see cref="PropertyInfo"/> objects representing the serializable properties.</returns>
-  protected virtual PropertyInfo[] GetSerializableProperties() => this.GetType().GetSerializablePropertiesInfo().SerializableProperties;
-
-  /// <summary>
-  /// Gets the content property info of the current instance that should be serialized to XML.
-  /// </summary>
-  /// <returns>A <see cref="PropertyInfo"/> object representing the content property, or null if none exists.</returns>
-  protected virtual PropertyInfo? GetContentPropertyInfo() => 
-    this.GetType().GetSerializablePropertiesInfo().ContentProperty;
-}
-
-
-/// <summary>
-/// Provides utility methods for XML serialization
-/// </summary>
-public static class XmlSerializationTool
-{
 
 }

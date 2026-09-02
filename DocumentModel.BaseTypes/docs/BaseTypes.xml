@@ -6137,23 +6137,6 @@
             <param name="options">The <see cref="T:System.Text.Json.JsonSerializerOptions"/> to use.</param>
             <returns>A <see cref="T:System.Text.Json.Serialization.JsonConverter"/> instance for the specified type.</returns>
         </member>
-        <member name="T:DocumentModel.MeasureUnitAttribute">
-            <summary>
-            An attribute that specifies the measure unit associated with a property or field.
-            This attribute can be used to annotate properties or types that represent measurements, allowing for consistent handling of units across the application.
-            </summary>
-        </member>
-        <member name="M:DocumentModel.MeasureUnitAttribute.#ctor(DocumentModel.MeasureUnit)">
-            <summary>
-            An attribute that specifies the measure unit associated with a property or field.
-            This attribute can be used to annotate properties or types that represent measurements, allowing for consistent handling of units across the application.
-            </summary>
-        </member>
-        <member name="P:DocumentModel.MeasureUnitAttribute.MeasureUnit">
-            <summary>
-            Declares the measure unit associated with the property or type.
-            </summary>
-        </member>
         <member name="T:DocumentModel.ObjectToStringConverter">
             <summary>
             Converter class for converting objects to their string representation. This class maintains a mapping of types to custom conversion functions, allowing for flexible and extensible string conversion logic. When an object is passed to the ConvertToString method, it checks if there is a registered converter for the object's type and uses it to convert the object to a string. If no converter is found, it falls back to the default ToString() method of the object. This design allows for easy customization of how specific types are represented as strings without modifying the core logic of the conversion process.
@@ -10426,41 +10409,6 @@
             Determines whether the current object should be serialized.
             </summary>
             <returns><see langword="true"/> if the object should be serialized; otherwise, <see langword="false"/>.</returns>
-        </member>
-        <member name="T:DocumentModel.MeasureUnit">
-            <summary>
-            Enumeration of length units supported by ToString or Parse methods of length-related base types.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.None">
-            <summary>
-            Represents no specific unit of length.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.Twips">
-            <summary>
-            Represents the twips unit of length, where 1 twip is equal to 1/20 of a point.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.Points">
-            <summary>
-            Represents the point unit of length.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.Millimeters">
-            <summary>
-            Represents the millimeter unit of length.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.Centimeters">
-            <summary>
-            Represents the centimeter unit of length.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.MeasureUnit.Inches">
-            <summary>
-            Represents the inch unit of length.
-            </summary>
         </member>
         <member name="T:DocumentModel.SimpleTypeAttribute">
             <summary>

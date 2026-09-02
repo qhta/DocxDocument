@@ -17,7 +17,7 @@ public partial class TextBox : IXmlSerializableObject
   {
     reader.MoveToContent();
 
-    var serializableProperties = this.GetType().GetSerializablePropertiesInfo();
+    var serializableProperties = this.GetType().GetModelPropertiesInfo();
 
     // Read attributes
     ReadAttributes(reader, serializableProperties);

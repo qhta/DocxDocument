@@ -6,40 +6,41 @@ using System.Reflection;
 /// <summary>
 /// Represents a split of properties into attribute properties, element properties, and an optional content property for XML serialization.
 /// </summary>
-public record ModelPropertiesInfo: IEnumerable<PropertyInfo>
+public record ModelPropertiesInfo: IEnumerable<ModelPropertyInfo>
 {
   /// <summary>
   /// Gets the properties that should be serialized.
   /// </summary>
-  public PropertyInfo[] SerializableProperties { get; set; } = [];
+  public ModelPropertyInfo[] Properties { get; set; } = [];
+
+  /// <summary>
+  /// Gets the properties that should be serialized, filtered to only include those marked as serializable.
+  /// </summary>
+  public IEnumerable<ModelPropertyInfo> SerializableProperties => Properties.Where(p => p.IsSerializable);
 
   /// <summary>
   /// Gets the properties that should be serialized as XML attributes.
   /// </summary>
-  public PropertyInfo[] AttributeProperties { get; set; } = [];
+  public IEnumerable<ModelPropertyInfo> AttributeProperties => Properties.Where(p => p.IsXmlAttribute);
 
   /// <summary>
   /// Gets the properties that should be serialized as XML elements.
   /// </summary>
-  public PropertyInfo[] ElementProperties { get; set; } = [];
+  public IEnumerable<ModelPropertyInfo> ElementProperties => Properties.Where(p => p.IsXmlElement);
 
   /// <summary>
   /// Gets the property that should be serialized as the content of the XML element, if any.
   /// </summary>
-  public PropertyInfo? ContentProperty { get; set; }
+  public ModelPropertyInfo? ContentProperty => Properties.FirstOrDefault(p => p.IsContentProperty);
 
   /// <summary>
-  /// Enumerates all properties in the order of attribute properties, element properties, and then the content property (if present).
+  /// Enumerates all model properties.
   /// </summary>
   /// <returns>An enumerator that can be used to iterate through the properties.</returns>
-  public IEnumerator<PropertyInfo> GetEnumerator()
+  public IEnumerator<ModelPropertyInfo> GetEnumerator()
   {
-    foreach (var property in AttributeProperties)
+    foreach (var property in Properties)
       yield return property;
-    foreach (var property in ElementProperties)
-      yield return property;
-    if (ContentProperty != null)
-      yield return ContentProperty;
   }
 
   IEnumerator IEnumerable.GetEnumerator()

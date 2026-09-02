@@ -14,7 +14,7 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   /// <summary>
   /// Information about the serializable properties of the model type, used for XML serialization.
   /// </summary>
-  public ModelPropertiesInfo? SerializablePropertiesInfo { get; set; }
+  public ModelPropertiesInfo? ModelPropertiesInfo { get; set; }
 
   /// <summary>
   /// Gets the dictionary of model properties, keyed by property name.
