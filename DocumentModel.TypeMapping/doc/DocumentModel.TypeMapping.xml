@@ -1,0 +1,181 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DocumentModel.TypeMapping</name>
+    </assembly>
+    <members>
+        <member name="T:DocumentModel.ModelTypeInfo">
+            <summary>
+            Information about a model type, including its serializable properties for XML serialization.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ModelTypeInfo.#ctor(System.Reflection.TypeInfo)">
+            <summary>
+            Information about a model type, including its serializable properties for XML serialization.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.TypeInfo">
+            <summary>
+            Gets the <see cref="P:DocumentModel.ModelTypeInfo.TypeInfo"/> of the model type.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.OpenXmlPropertyMap">
+            <summary>
+            Provides methods for mapping model element properties to their corresponding OpenXML properties.
+            </summary>
+            <remarks>This class is intended for use when working with custom model elements that are mapped to OpenXML
+            types. It assists in resolving the correct OpenXML property based on model property metadata. All members are static
+            and thread safe.</remarks>
+        </member>
+        <member name="F:DocumentModel.OpenXmlPropertyMap.UpdateMethodInfos">
+            <summary>
+            Represents a mapping of model property information to corresponding update methods for OpenXml types.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXmlPropertyMap.GetOpenXmlProperty(System.Reflection.PropertyInfo,System.Type)">
+            <summary>
+            Retrieves the corresponding OpenXML property for a given model element property from the specified OpenXML type.
+            </summary>
+            <remarks>If the model element property is decorated with an OpenXmlPropertyAttribute, its Method
+            value is used to locate the OpenXML property; otherwise, the property name itself is used. The search is
+            case-sensitive and limited to public instance properties.</remarks>
+            <param name="modelProperty">The property of the model element for which to find the corresponding OpenXML property. Must not be null.</param>
+            <param name="openXmlType">The OpenXML type to search for the property mapping. Must not be null.</param>
+            <returns>A PropertyInfo object representing the OpenXML property that corresponds to the specified model element property.</returns>
+            <exception cref="T:System.ArgumentException">Thrown if no corresponding OpenXML property is found for the specified model element property.</exception>
+        </member>
+        <member name="M:DocumentModel.OpenXmlPropertyMap.GetUpdateDataMethod(System.Reflection.PropertyInfo,System.Type)">
+            <summary>
+            Retrieves the update data method information for the model property.
+            This method is used to update the OpenXml element with the model property value.
+            </summary>
+            <param name="modelProperty">The property of the model element for which to find the appropriate method.</param>
+            <param name="openXmlType">The OpenXml type to update data.</param>
+            <remarks>
+            Attempts to find a method name specified in the OpenXmlUpdateDataAttribute applied to the model property.
+            </remarks>
+            <returns>A method info is found; otherwise, null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlPropertyMap.GetLoadDataMethod(System.Reflection.PropertyInfo,System.Type)">
+            <summary>
+            Retrieves the load data method information for the model property.
+            This method is used to load data from the OpenXml element to the model property value.
+            </summary>
+            <param name="modelProperty">The property of the model element for which to find the appropriate method.</param>
+            <param name="openXmlType">The OpenXml type to update data.</param>
+            <remarks>
+            Attempts to find a method name specified in the OpenXmlLoadDataAttribute applied to the model property.
+            </remarks>
+            <returns>A method info is found; otherwise, null.</returns>
+        </member>
+        <member name="T:DocumentModel.ConvertFromOpenXmlDelegate">
+            <summary>
+            Defines a delegate to convert an object from OpenXml to a model type.
+            </summary>
+            <param name="openXmlValue">OpenXml object to convert from. It can be a simple OpenXml value or OpenXmlElement.</param>
+            <param name="modelType">Model object type to convert to.</param>
+            <returns>Converted model object of the specified type.</returns>
+        </member>
+        <member name="T:DocumentModel.ConvertToOpenXmlDelegate">
+            <summary>
+            Defines a delegate to convert an object from a model to OpenXml.
+            </summary>
+            <param name="modelValue">Model object to convert from.</param>
+            <param name="openXmlType">OpenXml object to convert to. It can be a simple OpenXml value or OpenXmlElement.</param>
+            <returns>Converted OpenXml object of the specified type.</returns>
+        </member>
+        <member name="T:DocumentModel.OpenXmlTypeMap">
+            <summary>
+            Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.GetSerializablePropertiesInfo(System.Type)">
+            <summary>
+            Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="T:System.Xml.Serialization.XmlAttributeAttribute"/> and those that are not.
+            Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
+            Content property is identified by the <see cref="T:DocumentModel.Attributes.ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
+            </summary>
+            <param name="aType">The type whose properties are to be split.</param>
+            <returns>A <see cref="T:DocumentModel.SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.InternalGetSerializablePropertiesInfo(System.Type)">
+            <summary>
+            Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="T:System.Xml.Serialization.XmlAttributeAttribute"/> and those that are not.
+            Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
+            Content property is identified by the <see cref="T:DocumentModel.Attributes.ContentPropertyAttribute"/> and is included in the result if present.
+            </summary>
+            <param name="aType">The type whose properties are to be split.</param>
+            <returns>A <see cref="T:DocumentModel.SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.InternalGetSerializableProperties(System.Type)">
+            <summary>
+            Static method that retrieves the properties of a given type that should be serialized to XML. It filters out properties that are not readable, not writable, or marked with the <see cref="T:System.Xml.Serialization.XmlIgnoreAttribute"/>.
+            </summary>
+            <param name="aType">The type whose serializable properties are to be retrieved.</param>
+            <returns>An array of <see cref="T:System.Reflection.PropertyInfo"/> objects representing the serializable properties of the specified type.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.GetOpenXmlTypeForModelType(System.Type)">
+            <summary>
+            Retrieves the corresponding OpenXML type for the specified model element type.
+            </summary>
+            <param name="modelType">The type of the model element for which to obtain the mapped OpenXML type. Cannot be null.</param>
+            <remarks>Corresponding OpenXML types are determined by the OpenXmlTypeAttribute applied to model element types.</remarks>
+            <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.GetUpdateDataMethod(System.Type,System.Type)">
+            <summary>
+            Retrieves the update data method information for the model type.
+            This method is used to update the OpenXml element with the model property value.
+            </summary>
+            <param name="modelType">The type of the model element for which to find the appropriate method.</param>
+            <param name="openXmlType">The OpenXml type to update data.</param>
+            <remarks>
+            Attempts to find a method name specified in the OpenXmlUpdateDataAttribute applied to the model type.
+            </remarks>
+            <returns>A method info is found; otherwise, null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXmlTypeMap.GetLoadDataMethod(System.Type,System.Type)">
+            <summary>
+            Retrieves the load data method information for the model type.
+            This method is used to load data from the OpenXml element with to the model type value.
+            </summary>
+            <param name="modelType">The type of the model element for which to find the appropriate method.</param>
+            <param name="openXmlType">The OpenXml type to update data.</param>
+            <remarks>
+            Attempts to find a method name specified in the OpenXmlLoadDataAttribute applied to the model type.
+            </remarks>
+            <returns>A method info is found; otherwise, null.</returns>
+        </member>
+        <member name="T:DocumentModel.SerializablePropertiesInfo">
+            <summary>
+            Represents a split of properties into attribute properties, element properties, and an optional content property for XML serialization.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.SerializablePropertiesInfo.SerializableProperties">
+            <summary>
+            Gets the properties that should be serialized.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.SerializablePropertiesInfo.AttributeProperties">
+            <summary>
+            Gets the properties that should be serialized as XML attributes.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.SerializablePropertiesInfo.ElementProperties">
+            <summary>
+            Gets the properties that should be serialized as XML elements.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.SerializablePropertiesInfo.ContentProperty">
+            <summary>
+            Gets the property that should be serialized as the content of the XML element, if any.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.SerializablePropertiesInfo.GetEnumerator">
+            <summary>
+            Enumerates all properties in the order of attribute properties, element properties, and then the content property (if present).
+            </summary>
+            <returns>An enumerator that can be used to iterate through the properties.</returns>
+        </member>
+    </members>
+</doc>

@@ -425,53 +425,16 @@ public partial class ModelElement : IXmlSerializableObject
   /// Gets the properties of the current instance that should be serialized to XML.
   /// </summary>
   /// <returns>An array of <see cref="PropertyInfo"/> objects representing the serializable properties.</returns>
-  protected virtual PropertyInfo[] GetSerializableProperties() => this.GetType().GetSerializableProperties();
+  protected virtual PropertyInfo[] GetSerializableProperties() => this.GetType().GetSerializablePropertiesInfo().SerializableProperties;
 
   /// <summary>
   /// Gets the content property info of the current instance that should be serialized to XML.
   /// </summary>
   /// <returns>A <see cref="PropertyInfo"/> object representing the content property, or null if none exists.</returns>
   protected virtual PropertyInfo? GetContentPropertyInfo() => 
-    this.GetType().GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName is string propertyName ? this.GetType().GetProperty(propertyName) : null;
+    this.GetType().GetSerializablePropertiesInfo().ContentProperty;
 }
 
-/// <summary>
-/// Represents a split of properties into attribute properties, element properties, and an optional content property for XML serialization.
-/// </summary>
-public record SerializablePropertiesInfo : IEnumerable<PropertyInfo>
-{
-  /// <summary>
-  /// Gets the properties that should be serialized as XML attributes.
-  /// </summary>
-  public required PropertyInfo[] AttributeProperties { get; init; }
-  /// <summary>
-  /// Gets the properties that should be serialized as XML elements.
-  /// </summary>
-  public required PropertyInfo[] ElementProperties { get; init; }
-  /// <summary>
-  /// Gets the property that should be serialized as the content of the XML element, if any.
-  /// </summary>
-  public PropertyInfo? ContentProperty { get; init; }
-
-  /// <summary>
-  /// Enumerates all properties in the order of attribute properties, element properties, and then the content property (if present).
-  /// </summary>
-  /// <returns>An enumerator that can be used to iterate through the properties.</returns>
-  public IEnumerator<PropertyInfo> GetEnumerator()
-  {
-    foreach (var property in AttributeProperties)
-      yield return property;
-    foreach (var property in ElementProperties)
-      yield return property;
-    if (ContentProperty != null)
-      yield return ContentProperty;
-  }
-
-  IEnumerator IEnumerable.GetEnumerator()
-  {
-    return GetEnumerator();
-  }
-}
 
 /// <summary>
 /// Provides utility methods for XML serialization
@@ -479,79 +442,4 @@ public record SerializablePropertiesInfo : IEnumerable<PropertyInfo>
 public static class XmlSerializationTool
 {
 
-  private static readonly Dictionary<Type, SerializablePropertiesInfo> _serializablePropertiesCache = new Dictionary<Type, SerializablePropertiesInfo>();
-
-  /// <summary>
-  /// Static method that retrieves the properties of a given type that should be serialized to XML. It filters out properties that are not readable, not writable, or marked with the <see cref="XmlIgnoreAttribute"/>.
-  /// </summary>
-  /// <param name="aType">The type whose serializable properties are to be retrieved.</param>
-  /// <returns>An array of <see cref="PropertyInfo"/> objects representing the serializable properties of the specified type.</returns>
-  public static PropertyInfo[] GetSerializableProperties(this Type aType)
-  {
-    var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
-    var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
-
-    var serializablePropertiesList = new List<PropertyInfo>();
-    foreach (var property in allProperties)
-    {
-      if ((property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
-          property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null 
-          && (property.GetCustomAttributeDiag<DataMemberAttribute>()!=null || property.Name == contentPropertyName))
-      {
-        serializablePropertiesList.Add(property);
-      }
-    }
-    var result = serializablePropertiesList.ToArray();
-    return result;
-  }
-
-  /// <summary>
-  /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
-  /// Properties that are value types, strings, or have a static "Parse" method are also considered attribute properties.
-  /// Content property is identified by the <see cref="ContentPropertyAttribute"/> and is included in the result if present. The result is cached for future calls.
-  /// </summary>
-  /// <param name="aType">The type whose properties are to be split.</param>
-  /// <returns>A <see cref="SerializablePropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  public static SerializablePropertiesInfo GetSerializablePropertiesInfo
-  (this Type aType)
-  {
-    if (_serializablePropertiesCache.TryGetValue(aType, out var propertiesInfo))
-    {
-      return propertiesInfo;
-    }
-    var serializableProperties = aType.GetSerializableProperties();
-    var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
-    PropertyInfo? contentProperty = null;
-    var attributePropertiesList = new List<PropertyInfo>();
-    var elementPropertiesList = new List<PropertyInfo>();
-
-    foreach (var property in serializableProperties)
-    {
-      if (property.Name == contentPropertyName)
-        contentProperty = property;
-      else
-        if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() != null)
-          attributePropertiesList.Add(property);
-        else
-          if (property.GetCustomAttributeDiag<XmlElementAttribute>() != null)
-            attributePropertiesList.Add(property);
-          else
-          {
-            var propType = property.PropertyType.GetNotNullableType();
-            if (propType.IsValueType || propType == typeof(string) ||
-                propType.GetMethod("Parse", BindingFlags.Public | BindingFlags.Static) != null)
-              attributePropertiesList.Add(property);
-            else
-              elementPropertiesList.Add(property);
-          }
-    }
-    var result = new SerializablePropertiesInfo
-    {
-      AttributeProperties = attributePropertiesList.ToArray(),
-      ElementProperties = elementPropertiesList.ToArray(),
-      ContentProperty = contentProperty
-    };
-    _serializablePropertiesCache[aType] = result;
-    return result;
-  }
 }

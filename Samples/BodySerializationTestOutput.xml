@@ -10,9 +10,7 @@
   <w:BookmarkStart name="_Toc29749285" id="5" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="59AFF392" textId="078BAFFC" rsidParagraphAddition="000B1092" rsidParagraphProperties="000B1092" rsidRunAdditionDefault="000B1092" rsidParagraphMarkRevision="000B1092">
@@ -2201,9 +2199,7 @@
   <w:BookmarkStart name="_Hlk30490574" id="25" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="62C8D95A" textId="1C06072C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -2957,9 +2953,7 @@
   <w:BookmarkStart name="_Hlk30490668" id="29" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="51255033" textId="2A2DEC67" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -3543,9 +3537,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="45B15D0A" textId="1C193233" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -5486,8 +5478,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -6571,9 +6561,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5EFD6087" textId="3396FCBE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -18539,9 +18527,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="02752B94" textId="0FCADC71" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -18641,8 +18627,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -18653,8 +18637,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -18680,8 +18662,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameCS="MinorComplexScript" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -18701,8 +18681,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameCS="MinorComplexScript" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -19386,9 +19364,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1597BCFE" textId="57E036AD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -19548,9 +19524,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4FECA23F" textId="70945392" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -19713,8 +19687,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -20443,9 +20415,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="61D3A304" textId="26726170" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -21184,9 +21154,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5C9A8B93" textId="3CD4193D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00840C12">
@@ -21268,9 +21236,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0322F279" textId="61ADCD29" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -22996,9 +22962,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6B8ED59B" textId="05FE34B4" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -23794,9 +23758,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7F5A2940" textId="0E99340D" rsidParagraphAddition="00F92E98" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -27461,9 +27423,7 @@
   <w:Run>
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6F891CAA" textId="1DB1EB5C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -27628,9 +27588,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="39162557" textId="1D2FEA32" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -29122,9 +29080,7 @@
   </w:Run>
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
   <w:Run rsidProps="00001019">
     <w:Text text=". Aby wyłączyć, naciśnij czerwony przycisk oznaczony napisem OFF.” Wróciłem do pulpitu i przyjrzałem się pilotowi. Rzeczywiście, " />
@@ -29143,9 +29099,7 @@
   </w:Run>
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
   <w:Run rsidProps="00001019">
     <w:Text text=", którego jedno przyciśnięcie włączało rzutnik, gdy był on w stanie wyłączonym, a dwa przyciśnięcia w stanie, gdy rzutnik był włączony – wyłączały go (drugie przyciśnięcie było potrzebne dla potwierdzenia wyłączenia). Ja z przyzwyczajenia nacisnąłem " />
@@ -29168,9 +29122,7 @@
   </w:Run>
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
   <w:Run rsidProps="00001019">
     <w:Text text=" i udało mi się włączyć rzutnik. Te wszystkie działania zajęły mi 15 minut i aby zmieścić się z materiałem wykładowym, musiałem wykład przeciągnąć na przerwę. A wystarczyło, aby technicy instalujący nowy sprzęt zostawili kopię instrukcji obsługi na pulpicie." />
@@ -32794,9 +32746,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="65FCB845" textId="4DDED989" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -34813,8 +34763,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -34838,8 +34786,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -35145,8 +35091,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
     </m:OfficeMath>
   </m:Paragraph>
@@ -35163,8 +35107,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -35175,8 +35117,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -35187,8 +35127,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -35207,8 +35145,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -35234,8 +35170,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -35793,9 +35727,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3BE8FE6D" textId="74118DD5" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -37940,19 +37872,15 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -38134,27 +38062,21 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="08A213CC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4CDE40F7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="056F24FE" textId="520BF1AC" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -38622,9 +38544,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7E3CA87A" textId="588CF8CA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -39431,9 +39351,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6A9910B9" textId="1DCB6F38" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -39639,7 +39557,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -39706,8 +39623,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -39725,7 +39640,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -39751,8 +39665,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -39866,7 +39778,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -39931,8 +39842,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -39956,7 +39865,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -39998,8 +39906,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -40023,8 +39929,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -40054,7 +39958,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -40097,8 +40000,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -40132,7 +40033,6 @@
   <m:Paragraph>
     <m:OfficeMath>
       <m:Run>
-        <mathRunProperties />
         <runProperties italic="true" />
       </m:Run>
     </m:OfficeMath>
@@ -40344,9 +40244,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1F5D88FA" textId="2B104CA6" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -40459,9 +40357,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2FC82CF5" textId="6CC1E297" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -40562,9 +40458,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="758EAAA9" textId="3908929E" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -42186,15 +42080,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42203,8 +42094,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42214,15 +42103,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42231,8 +42117,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42242,15 +42126,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42259,8 +42140,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42270,11 +42149,9 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42283,8 +42160,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42694,50 +42569,39 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
-    <m:Nary>
-      <naryProperties />
-      <subArgument />
-      <superArgument />
-      <base />
-    </m:Nary>
+    <m:Nary />
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
     <w:Text text=")" />
@@ -42892,15 +42756,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42909,8 +42770,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42920,15 +42779,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42937,8 +42793,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42948,15 +42802,12 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42965,8 +42816,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -42976,11 +42825,9 @@
   </paragraphProperties>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Fraction>
@@ -42989,8 +42836,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
 </w:Paragraph>
@@ -43209,7 +43054,6 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -43693,21 +43537,18 @@
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -44476,19 +44317,11 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
-      <m:Nary>
-        <naryProperties />
-        <subArgument />
-        <superArgument />
-        <base />
-      </m:Nary>
+      <m:Nary />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -44521,7 +44354,6 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
@@ -44530,19 +44362,11 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
-      <m:Nary>
-        <naryProperties />
-        <subArgument />
-        <superArgument />
-        <base />
-      </m:Nary>
+      <m:Nary />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -44686,8 +44510,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -44698,8 +44520,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -44710,8 +44530,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidAdd="00C8282E">
@@ -44754,8 +44572,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -44766,8 +44582,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -44778,8 +44592,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidAdd="006337E3">
@@ -45259,7 +45071,6 @@
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -45276,8 +45087,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -45301,14 +45110,12 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Fraction>
@@ -45317,8 +45124,6 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -45348,7 +45153,6 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -45358,7 +45162,6 @@
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Fraction>
@@ -45367,8 +45170,6 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -45385,11 +45186,8 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Accent>
@@ -45398,7 +45196,6 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -45408,7 +45205,6 @@
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
     </m:OfficeMath>
@@ -45554,7 +45350,6 @@
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -45572,8 +45367,6 @@
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -45599,7 +45392,6 @@
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </accentProperties>
-        <base />
       </m:Accent>
       <m:Delimiter>
         <delimiterProperties>
@@ -45617,8 +45409,6 @@
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -45678,8 +45468,6 @@
             <runProperties runStyle="texhtml" italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
       <m:Run>
         <runProperties runStyle="texhtml" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -45985,12 +45773,7 @@
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
-      <m:Nary>
-        <naryProperties />
-        <subArgument />
-        <superArgument />
-        <base />
-      </m:Nary>
+      <m:Nary />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -46051,7 +45834,6 @@
   </w:Run>
   <m:OfficeMath>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Run>
@@ -46670,8 +46452,6 @@
           <runProperties italicCS="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </controlProperties>
       </fractionProperties>
-      <numerator />
-      <denominator />
     </m:Fraction>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -49424,7 +49204,6 @@
         </delimiterProperties>
       </m:Delimiter>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
     </m:OfficeMath>
@@ -49558,11 +49337,8 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -49915,9 +49691,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties languageEA="pl-PL" noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2F16D9BC" textId="4D9CDDCD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -50109,9 +49883,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3FE30036" textId="05CBD374" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="001F40F5">
@@ -50312,9 +50084,7 @@
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2652A837" textId="437CA8A9" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -50767,9 +50537,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2FA21D2F" textId="1C57C708" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -51516,9 +51284,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3E360E76" textId="4ED102C9" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -54809,9 +54575,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run rsidProps="00001019">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7ADF471F" textId="1625FDE7" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -58801,9 +58565,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00B31558">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="56019F36" textId="12591E88" rsidParagraphAddition="00B31558" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00B31558">
@@ -59125,9 +58887,7 @@
   <w:Run rsidProps="008C16D7">
     <runProperties noProof="true" fontNameAscii="MinorHighAnsi" fontNameHighAnsi="MinorHighAnsi" fontNameCS="MinorHighAnsi" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6AC71B48" textId="0E00C67C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -64424,8 +64184,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -69954,8 +69712,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidAdd="00B6111E">
@@ -69977,8 +69733,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidAdd="00B6111E">
@@ -69994,8 +69748,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidAdd="00B6111E">
@@ -70028,8 +69780,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70040,8 +69790,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70052,8 +69800,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70064,8 +69810,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70094,8 +69838,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70106,8 +69848,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70118,8 +69858,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70130,8 +69868,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -70847,11 +70583,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70860,11 +70593,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70873,11 +70603,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70886,11 +70613,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -70910,11 +70634,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70923,11 +70644,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70936,11 +70654,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
     <m:Subscript>
@@ -70949,11 +70664,8 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
-      <mathRunProperties />
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
   </m:OfficeMath>
@@ -73692,11 +73404,7 @@
     <w:Text text="Six Sigma jest metodą zwiększenia jakości procesu produkcyjnego poprzez zmniejszenie współczynnika defektów do rzędu " />
   </w:Run>
   <m:OfficeMath>
-    <m:Superscript>
-      <superscriptProperties />
-      <base />
-      <superArgument />
-    </m:Superscript>
+    <m:Superscript />
   </m:OfficeMath>
   <w:Run rsidProps="008B55F9">
     <w:Text text="." />
@@ -73796,8 +73504,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Delimiter>
         <delimiterProperties>
@@ -73815,11 +73521,8 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Delimiter>
@@ -73920,9 +73623,7 @@
   <w:Run>
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6C2B9472" textId="1D205F22" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -74942,9 +74643,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties language="en-US" noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="74EB10BE" textId="4E014213" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00411FF7">
@@ -76114,9 +75813,7 @@
   <w:Run rsidProps="002C307E">
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1C405F0C" textId="6F0B0A03" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00DE1A67">
@@ -76362,9 +76059,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6992AC73" textId="7551E3A1" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -76418,9 +76113,7 @@
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00BD16CA">
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6F516623" textId="54DD7439" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -76537,8 +76230,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76549,8 +76240,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Subscript>
         <subscriptProperties>
@@ -76558,8 +76247,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76570,8 +76257,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Subscript>
         <subscriptProperties>
@@ -76579,8 +76264,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76591,8 +76274,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Subscript>
         <subscriptProperties>
@@ -76600,8 +76281,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76628,8 +76307,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -76767,11 +76444,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76779,11 +76454,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76791,11 +76464,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -76826,16 +76497,11 @@
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
-      <m:Radical>
-        <radicalProperties />
-        <base />
-      </m:Radical>
+      <m:Radical />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -76851,10 +76517,9 @@
     <m:Accent>
       <accentProperties accentChar="̅">
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </accentProperties>
-      <base />
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -76929,11 +76594,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -76944,11 +76607,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -76995,16 +76656,11 @@
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+            <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
-      <m:Radical>
-        <radicalProperties />
-        <base />
-      </m:Radical>
+      <m:Radical />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -77021,10 +76677,9 @@
     <m:Accent>
       <accentProperties accentChar="̅">
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </accentProperties>
-      <base />
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -77040,10 +76695,9 @@
     <m:Accent>
       <accentProperties accentChar="̅">
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </accentProperties>
-      <base />
     </m:Accent>
   </m:OfficeMath>
   <w:Run>
@@ -77054,11 +76708,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+          <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -77069,11 +76721,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -77084,11 +76734,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -77099,11 +76747,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="MinorEastAsia" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run>
@@ -77132,11 +76778,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -77144,11 +76788,9 @@
     <m:Subscript>
       <subscriptProperties>
         <m:ControlProperties>
-          <runProperties italic="true" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+          <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -77522,12 +77164,7 @@
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
-      <m:Nary>
-        <naryProperties />
-        <subArgument />
-        <superArgument />
-        <base />
-      </m:Nary>
+      <m:Nary />
     </m:OfficeMath>
   </m:Paragraph>
 </w:Paragraph>
@@ -77603,14 +77240,12 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -77685,8 +77320,6 @@
             <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -78064,37 +77697,30 @@
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
       <m:Run>
-        <mathRunProperties />
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
+            <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -78452,14 +78078,12 @@
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -78781,11 +78405,9 @@
       <m:Subscript>
         <subscriptProperties>
           <m:ControlProperties>
-            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+            <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
@@ -78793,11 +78415,9 @@
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+            <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -78822,11 +78442,9 @@
       <m:Subscript>
         <subscriptProperties>
           <m:ControlProperties>
-            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+            <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
@@ -78834,11 +78452,9 @@
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+            <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -79130,21 +78746,16 @@
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
       </m:Run>
-      <m:Nary>
-        <naryProperties />
-        <base />
-      </m:Nary>
+      <m:Nary />
       <m:Run>
         <runProperties languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
       </m:Run>
       <m:Fraction>
         <fractionProperties>
           <controlProperties>
-            <runProperties italic="true" italicCS="false" languageEA="pl-PL" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
+            <runProperties italic="true" italicCS="false" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" fontNameEA="Times New Roman" />
           </controlProperties>
         </fractionProperties>
-        <numerator />
-        <denominator />
       </m:Fraction>
     </m:OfficeMath>
   </m:Paragraph>
@@ -79736,11 +79347,7 @@
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
-    <m:Superscript>
-      <superscriptProperties />
-      <base />
-      <superArgument />
-    </m:Superscript>
+    <m:Superscript />
   </m:OfficeMath>
   <w:Run>
     <w:Text text="." />
@@ -79769,11 +79376,7 @@
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
-    <m:Superscript>
-      <superscriptProperties />
-      <base />
-      <superArgument />
-    </m:Superscript>
+    <m:Superscript />
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
     </m:Run>
@@ -81535,9 +81138,7 @@
   <w:Run>
     <runProperties noProof="true" />
     <w:LastRenderedPageBreak />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="790DC33B" textId="2F113EEA" rsidParagraphAddition="00BE54F7" rsidParagraphProperties="00116675" rsidRunAdditionDefault="00BE54F7" rsidParagraphMarkRevision="00001019">
@@ -84195,8 +83796,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -84209,8 +83808,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -84223,8 +83820,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -84241,8 +83836,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -84261,8 +83854,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89616,8 +89207,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89628,8 +89217,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89653,8 +89240,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89667,8 +89252,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89718,8 +89301,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89730,8 +89311,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89742,8 +89321,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89767,8 +89344,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89779,8 +89354,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89791,8 +89364,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89813,8 +89384,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89827,8 +89396,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89841,8 +89408,6 @@
           <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89892,8 +89457,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89904,8 +89467,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89929,8 +89490,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -89941,8 +89500,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89964,8 +89521,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89978,8 +89533,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -89992,8 +89545,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -90063,8 +89614,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
     <m:Run>
       <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
@@ -90075,8 +89624,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -90101,8 +89648,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -90118,8 +89663,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -90180,7 +89723,6 @@
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Run>
@@ -90192,11 +89734,8 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
       <m:Run>
-        <mathRunProperties />
         <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
       </m:Run>
       <m:Subscript>
@@ -90205,8 +89744,6 @@
             <runProperties fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
           </m:ControlProperties>
         </subscriptProperties>
-        <base />
-        <subArgument />
       </m:Subscript>
     </m:OfficeMath>
   </m:Paragraph>
@@ -90228,8 +89765,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -90242,8 +89777,6 @@
           <runProperties italic="true" fontNameAscii="Cambria Math" fontNameHighAnsi="Cambria Math" />
         </m:ControlProperties>
       </subscriptProperties>
-      <base />
-      <subArgument />
     </m:Subscript>
   </m:OfficeMath>
   <w:Run rsidProps="00001019">
@@ -92328,9 +91861,7 @@
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" justification="Center" />
   <w:Run>
     <runProperties noProof="true" />
-    <w:Drawing>
-      <inline />
-    </w:Drawing>
+    <w:Drawing />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="02FC1BE8" textId="5A4F9893" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">

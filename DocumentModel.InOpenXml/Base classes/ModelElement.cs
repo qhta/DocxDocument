@@ -863,8 +863,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     foreach (var prop in this.GetType().GetProperties(BindingFlags.Public | BindingFlags.Instance))
     {
-      if (prop.GetIndexParameters().Length == 0 && prop.CanWrite &&
-          prop.GetCustomAttributeDiag<NotMappedAttribute>() == null)
+      if (prop.GetCustomAttributeDiag<DataMemberAttribute>() != null)
       {
         var value = prop.GetValue(this);
         if (value != null)

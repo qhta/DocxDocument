@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.OpenXml;
+﻿using System.Runtime.Serialization;
+
+namespace DocumentModel.OpenXml;
 
 /// <summary>
 /// Provides conversion methods for complex types between model objects and Open XML types.
@@ -265,7 +267,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlType">The type of the Open XML element.</param>
   public static bool UpdateData(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
-    if (modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() != null)
+    if (modelProperty.GetCustomAttributeDiag<DataMemberAttribute>() == null)
       return false;
     if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
     if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
@@ -413,14 +415,7 @@ public static partial class OpenXmlModelConverter
     var updatePropertyMethod = OpenXmlPropertyMap.GetUpdateDataMethod(modelProperty, openXmlType);
     if (updatePropertyMethod != null)
     {
-      var targetParameters = updatePropertyMethod.GetParameters();
-      if (targetParameters.Length == 1)
-      {
-        updatePropertyMethod.Invoke(modelObject, [openXmlObject]);
-        return true;
-      }
-      throw new InvalidOperationException(
-        $"Invalid number of parameters in method {updatePropertyMethod.DeclaringType}.{updatePropertyMethod.Name}");
+      updatePropertyMethod.Invoke(modelObject, new[] { openXmlObject });
     }
     return false;
   }
@@ -675,7 +670,7 @@ public static partial class OpenXmlModelConverter
     bool loaded = false;
     foreach (var modelProperty in modelType.GetModelProperties())
     {
-      if (modelProperty.CanWrite && modelProperty.GetCustomAttributeDiag<NotMappedAttribute>() == null)
+      if (modelProperty.GetCustomAttributeDiag<DataMemberAttribute>() != null)
       {
         if (LoadProperty(modelObject, modelProperty, openXmlObject)) loaded = true;
       }
@@ -1127,12 +1122,11 @@ public static partial class OpenXmlModelConverter
     /// Gets the writable model properties of the specified OpenXML type.
     /// </summary>
     /// <returns>Array of writable model properties</returns>
-    /// <remarks>Properties with NotMappedAttribute will be ignored</remarks>
+    /// <remarks>Properties without DataMemberAttribute will be ignored</remarks>
     public PropertyInfo[] GetModelProperties(bool sorted = false)
     {
       var result = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance).Where(prop =>
-        prop.GetIndexParameters().Length == 0 && prop.CanWrite &&
-        !prop.GetCustomAttributes(typeof(NotMappedAttribute), true).Any()).ToArray();
+        prop.GetCustomAttributes(typeof(DataMemberAttribute), true).Any()).ToArray();
       if (sorted)
       {
         Array.Sort(result, (x, y) =>

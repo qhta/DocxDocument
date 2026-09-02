@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.OpenXml;
+﻿namespace DocumentModel;
 
 /// <summary>
 /// Provides methods for mapping model element properties to their corresponding OpenXML properties.
@@ -64,10 +64,16 @@ public static class OpenXmlPropertyMap
     {
       methodInfo = modelProperty.DeclaringType?
         .GetMethod(methodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+      if (methodInfo != null)
+      {
+        if (methodInfo.GetParameters().Length != 1)
+          throw new InvalidOperationException(
+            $"Invalid number of parameters in method {methodInfo.DeclaringType}.{methodInfo.Name}");
+      }
     }
 
     UpdateMethodInfos[modelProperty] = methodInfo;
-    return methodInfo;
+    return UpdateMethodInfos[modelProperty];
   }
 
   /// <summary>

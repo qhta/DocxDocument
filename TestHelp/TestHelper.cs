@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Runtime.Serialization;
+
+namespace DocumentModel;
 
 using Qhta.DiagnosticTools;
 
@@ -176,7 +178,7 @@ public static class TestHelper
     }
 
     foreach (var property in comparedType.GetProperties()
-               .Where(p => p.CanWrite && p.GetIndexParameters().Length == 0 && !p.IsDefined(typeof(NotMappedAttribute), true)))
+               .Where(p => p.GetCustomAttributeDiag<DataMemberAttribute>() != null))
     {
       var propName = /*property.DeclaringType?.Name +"."+ */property.Name;
       var obj1Value = property.GetValue(obj1);
@@ -283,7 +285,7 @@ public static class TestHelper
       throw new ArgumentNullException(nameof(instance));
     //Debug.WriteLine($"Populating test data for instance of type {instance.GetType().Name}");
     var properties = instance.GetType().GetProperties()
-      .Where(prop => !prop.IsIndexer() && prop.CanWrite && prop.GetCustomAttributeDiag<NotMappedAttribute>() == null
+      .Where(prop => prop.GetCustomAttributeDiag<DataMemberAttribute>() != null
       && prop.GetCustomAttributeDiag<ObsoleteAttribute>() == null);
     foreach (var prop in properties)
     {

@@ -37,7 +37,7 @@
     <PackageReference Include="Qhta.Collections" Version="5.4.0" />
     <PackageReference Include="Qhta.Xml" Version="3.3.0" />
     <PackageReference Include="Qhta.Xml.Serialization" Version="4.2.0" />
-    <PackageReference Include="System.IO.Packaging" Version="10.0.8" />
+    <PackageReference Include="System.IO.Packaging" Version="10.0.11" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
