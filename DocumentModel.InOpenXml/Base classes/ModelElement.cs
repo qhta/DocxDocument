@@ -646,7 +646,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual bool UpdateData(object openXmlObject, object? context)
   {
     var openXmlType = openXmlObject.GetType();
-    return OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
+    var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
+    DiagnosticTools.CountDirectCall(typeof(ModelElement), "UpdateData", $"Updating {openXmlType.Name}");
+    return result;
   }
 
   /// <summary>

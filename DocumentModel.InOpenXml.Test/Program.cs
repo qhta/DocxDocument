@@ -63,13 +63,22 @@ internal class Program
     Console.WriteLine($"Total Update In OpenXml Time:   {(int)(_AbstractTestClass.TotalUpdateInOpenXml),6} ms");
     Console.WriteLine($"Total Validate In OpenXml Time: {(int)(_AbstractTestClass.TotalValidateInOpenXml),6} ms");
     Console.WriteLine($"Total Edge Cases Time:          {(int)(_AbstractTestClass.TotalEdgeCases),6} ms");
+    //Console.WriteLine();
+    //foreach (var kvp in Qhta.DiagnosticTools.DiagnosticTools.GetCustomAttributeCounts.OrderByDescending(kvp => kvp.Value.Count))
+    //{
+    //  Console.WriteLine($"GetCustomAttributeDiag<{kvp.Key.Name}> called {kvp.Value.Count} times.");
+    //  foreach (var callerKvp in kvp.Value.SubCounters.OrderByDescending(callerKvp => callerKvp.Value))
+    //  {
+    //    Console.WriteLine($"  {callerKvp.Key} called it {callerKvp.Value} times.");
+    //  }
+    //}
     Console.WriteLine();
-    foreach (var kvp in Qhta.DiagnosticTools.DiagnosticTools.GetCustomAttributeCounts.OrderByDescending(kvp => kvp.Value.Count))
+    foreach (var kvp in Qhta.DiagnosticTools.DiagnosticTools.DirectCallCounters.OrderByDescending(kvp => kvp.Value.Count))
     {
-      Console.WriteLine($"GetCustomAttributeDiag<{kvp.Key.Name}> called {kvp.Value.Count} times.");
-      foreach (var callerKvp in kvp.Value.Callers.OrderByDescending(callerKvp => callerKvp.Value))
+      Console.WriteLine($"DirectCallCounters<{kvp.Key}> called {kvp.Value.Count} times.");
+      foreach (var subcountKvp in kvp.Value.SubCounters.OrderByDescending(item => item.Value))
       {
-        Console.WriteLine($"  {callerKvp.Key} called it {callerKvp.Value} times.");
+        Console.WriteLine($"  {subcountKvp.Key} counted {subcountKvp.Value.Count} times.");
       }
     }
   }
