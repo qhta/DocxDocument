@@ -364,11 +364,16 @@ public static class ModelTypeMapping
       modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
       if (ModelTypeRegistry.TryGet(modelType, out var precomputed))
       {
+        modelTypeInfo.XmlRootName = precomputed.XmlRootName;
+        modelTypeInfo.XmlRootNamespace = precomputed.XmlRootNamespace;
         modelTypeInfo.HasDirectAccess = precomputed.HasDirectAccess;
         modelTypeInfo.IsLazyLoad = precomputed.IsLazyLoad;
       }
       else
       {
+        var (xmlRootName, xmlRootNamespace) = GetXmlRootInfo(modelType);
+        modelTypeInfo.XmlRootName = xmlRootName;
+        modelTypeInfo.XmlRootNamespace = xmlRootNamespace;
         modelTypeInfo.HasDirectAccess = IsEnabledAttribute(modelType, DirectAccessAttributeTypeName);
         modelTypeInfo.IsLazyLoad = IsEnabledAttribute(modelType, LazyLoadAttributeTypeName);
       }
@@ -426,6 +431,59 @@ public static class ModelTypeMapping
   {
     var info = GetOrCreateModelTypeInfo(modelType);
     return info.IsLazyLoad;
+  }
+
+  /// <summary>
+  /// Gets XML root metadata for the specified model type.
+  /// </summary>
+  /// <param name="modelType">Type to inspect.</param>
+  /// <returns>Tuple containing XML root element name and namespace.</returns>
+  public static (string? XmlRootName, string? XmlRootNamespace) GetXmlRoot(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    return (info.XmlRootName, info.XmlRootNamespace);
+  }
+
+  private static (string? XmlRootName, string? XmlRootNamespace) GetXmlRootInfo(Type modelType)
+  {
+    for (var current = modelType; current != null; current = current.BaseType)
+    {
+      var attr = current.CustomAttributes
+        .FirstOrDefault(a => a.AttributeType.FullName == "System.Xml.Serialization.XmlRootAttribute");
+      if (attr is null)
+        continue;
+
+      string? xmlRootName = null;
+      string? xmlRootNamespace = null;
+
+      if (attr.ConstructorArguments.Count > 0 &&
+          attr.ConstructorArguments[0].ArgumentType == typeof(string) &&
+          attr.ConstructorArguments[0].Value is string constructorName &&
+          !string.IsNullOrEmpty(constructorName))
+      {
+        xmlRootName = constructorName;
+      }
+
+      foreach (var namedArgument in attr.NamedArguments)
+      {
+        if (namedArgument.MemberName == "ElementName" &&
+            namedArgument.TypedValue.Value is string elementName &&
+            !string.IsNullOrEmpty(elementName))
+        {
+          xmlRootName = elementName;
+        }
+        else if (namedArgument.MemberName == "Namespace" &&
+                 namedArgument.TypedValue.Value is string elementNamespace &&
+                 !string.IsNullOrEmpty(elementNamespace))
+        {
+          xmlRootNamespace = elementNamespace;
+        }
+      }
+
+      return (xmlRootName, xmlRootNamespace);
+    }
+
+    return (null, null);
   }
 
   private static bool IsEnabledAttribute(Type modelType, string attributeTypeFullName)

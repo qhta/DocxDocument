@@ -163,10 +163,11 @@ public class RunTest : _AbstractTestClass
   private bool IsXmlAnonymousType(Type type)
   {
     var xmlType = type.GetCustomAttributeDiag<XmlTypeAttribute>();
-    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
+    var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+    var hasXmlRoot = !string.IsNullOrEmpty(xmlRootName) || !string.IsNullOrEmpty(xmlRootNamespace);
 
     return (xmlType?.AnonymousType ?? false)
-           || (xmlRoot != null);
+           || hasXmlRoot;
   }
 
   /// <summary>

@@ -76,9 +76,9 @@ public static class XmlSerializationHelper
   /// <returns></returns>
   public static (string ElementName, string Namespace) GetElementNameAndNamespace(Type elementType, string fallbackName)
   {
-    var xmlRoot = elementType.GetCustomAttributeDiag<XmlRootAttribute>();
-    var elementName = string.IsNullOrEmpty(xmlRoot?.ElementName) ? fallbackName : xmlRoot!.ElementName;
-    var elementNamespace = string.IsNullOrEmpty(xmlRoot?.Namespace) ? "" : xmlRoot.Namespace;
+    var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(elementType);
+    var elementName = string.IsNullOrEmpty(xmlRootName) ? fallbackName : xmlRootName;
+    var elementNamespace = string.IsNullOrEmpty(xmlRootNamespace) ? "" : xmlRootNamespace;
     return (elementName, elementNamespace);
   }
 
@@ -355,9 +355,9 @@ public static class XmlSerializationHelper
   /// <returns>The XML namespace for the specified type, or null if none is found.</returns>
   private static string? GetXmlNamespace(Type type)
   {
-    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
-    if (!string.IsNullOrEmpty(xmlRoot?.Namespace))
-      return xmlRoot?.Namespace;
+    var (_, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+    if (!string.IsNullOrEmpty(xmlRootNamespace))
+      return xmlRootNamespace;
     return type.Namespace;
   }
 
@@ -368,17 +368,15 @@ public static class XmlSerializationHelper
   /// <returns>The XmlRootAttribute for the specified type, or null if none is found.</returns>
   private static XmlRootAttribute? GetXmlRootAttribute(Type type)
   {
-    var xmlRoot = type.GetCustomAttributeDiag<XmlRootAttribute>();
-    if (xmlRoot != null)
+    var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+    if (!string.IsNullOrEmpty(xmlRootName) || !string.IsNullOrEmpty(xmlRootNamespace))
     {
-      if (!string.IsNullOrEmpty(xmlRoot.Namespace))
+      if (!string.IsNullOrEmpty(xmlRootNamespace))
         return null;
 
-      return new XmlRootAttribute(xmlRoot.ElementName)
+      return new XmlRootAttribute(xmlRootName)
       {
         Namespace = type.Namespace,
-        DataType = xmlRoot.DataType,
-        IsNullable = xmlRoot.IsNullable,
       };
     }
 
@@ -507,9 +505,9 @@ public static class XmlSerializationHelper
   /// <returns>The element name for the specified type.</returns>
   public static string? GetElementName(this Type type)
   {
-    var rootElementAttribute = type.GetCustomAttributeDiag<XmlRootAttribute>();
-    if (rootElementAttribute != null && !string.IsNullOrEmpty(rootElementAttribute.ElementName))
-      return rootElementAttribute.Namespace + "." + rootElementAttribute.ElementName;
+    var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+    if (!string.IsNullOrEmpty(xmlRootName))
+      return xmlRootNamespace + "." + xmlRootName;
     var str = type.FullName ?? type.Name;
     var ss = str.Split(',');
     str = ss[0];

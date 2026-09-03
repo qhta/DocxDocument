@@ -235,6 +235,16 @@
             Gets or sets a value indicating whether OpenXml item metadata has been initialized.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.XmlRootName">
+            <summary>
+            Gets or sets the XML root name for the model type, if specified via <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.XmlRootNamespace">
+            <summary>
+            Gets or sets the XML root namespace for the model type, if specified via <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>.
+            </summary>
+        </member>
         <member name="T:DocumentModel.ConvertFromOpenXmlDelegate">
             <summary>
             Defines a delegate to convert an object from OpenXml to a model type.
@@ -369,12 +379,19 @@
             <param name="modelType">Model type to inspect.</param>
             <returns>true when LazyLoad is enabled; otherwise false.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.GetXmlRoot(System.Type)">
+            <summary>
+            Gets XML root metadata for the specified model type.
+            </summary>
+            <param name="modelType">Type to inspect.</param>
+            <returns>Tuple containing XML root element name and namespace.</returns>
+        </member>
         <member name="T:DocumentModel.PrecomputedModelTypeInfo">
             <summary>
             Contains precomputed serializable property names for a model type.
             </summary>
         </member>
-        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
@@ -382,6 +399,16 @@
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.ModelProperties">
             <summary>
             Gets property names considered serializable.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.XmlRootName">
+            <summary>
+            Gets the XML root element name from <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.XmlRootNamespace">
+            <summary>
+            Gets the XML root namespace from <see cref="T:System.Xml.Serialization.XmlRootAttribute"/>, if any.
             </summary>
         </member>
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.LoadMethodName">
@@ -419,15 +446,10 @@
             Registry for precomputed serializable metadata generated at build time.
             </summary>
         </member>
-        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
             <summary>
             Registers precomputed serializable metadata for a model type.
             </summary>
-            <param name="type">The model type.</param>
-            <param name="modelProperties">Property names considered serializable.</param>
-            <param name="updateMethodName">Model-level update method name.</param>
-            <param name="openXmlItemAttributeCount">Count of OpenXmlItem attributes on the model type.</param>
-            <param name="openXmlItemType">Mapped OpenXml item type from OpenXmlItem attribute.</param>
         </member>
         <member name="M:DocumentModel.ModelTypeRegistry.TryGet(System.Type,DocumentModel.PrecomputedModelTypeInfo@)">
             <summary>

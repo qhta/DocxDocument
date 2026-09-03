@@ -385,9 +385,9 @@ public partial class ModelElement : IXmlSerializableObject
 
   private static (string ElementName, string? Namespace) GetElementNameAndNamespace(Type elementType, string fallbackName)
   {
-    var xmlRoot = elementType.GetCustomAttributeDiag<XmlRootAttribute>();
-    var elementName = string.IsNullOrEmpty(xmlRoot?.ElementName) ? fallbackName : xmlRoot!.ElementName;
-    var elementNamespace = string.IsNullOrEmpty(xmlRoot?.Namespace) ? null : xmlRoot.Namespace;
+    var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(elementType);
+    var elementName = string.IsNullOrEmpty(xmlRootName) ? fallbackName : xmlRootName;
+    var elementNamespace = string.IsNullOrEmpty(xmlRootNamespace) ? null : xmlRootNamespace;
     return (elementName, elementNamespace);
   }
 

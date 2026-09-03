@@ -53,6 +53,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       if (propertyInfos.Length == 0)
         continue;
 
+      var (xmlRootName, xmlRootNamespace) = GetTypeXmlRootInfo(typeSymbol);
       var loadMethodName = GetTypeLoadMethodName(typeSymbol);
       var updateMethodName = GetTypeUpdateMethodName(typeSymbol);
       var hasDirectAccess = GetTypeAttributeEnabled(typeSymbol, "DocumentModel.DirectAccessAttribute");
@@ -60,7 +61,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var (openXmlItemAttributeCount, openXmlItemTypeName) = GetTypeOpenXmlItemInfo(typeSymbol);
 
       var fullyQualifiedTypeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
-      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, new Dictionary<string, GeneratedPropertyFlags>(System.StringComparer.Ordinal)");
+      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, new Dictionary<string, GeneratedPropertyFlags>(System.StringComparer.Ordinal)");
       source.AppendLine("    {");
 
       foreach (var propertyInfo in propertyInfos)
@@ -92,7 +93,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
     source.AppendLine("  }");
     source.AppendLine();
-    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, Dictionary<string, GeneratedPropertyFlags> flagsByName)");
+    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, Dictionary<string, GeneratedPropertyFlags> flagsByName)");
     source.AppendLine("  {");
     source.AppendLine("    var reflectionProperties = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance);");
     source.AppendLine("    var modelProperties = new List<global::DocumentModel.ModelPropertyInfo>(reflectionProperties.Length);");
@@ -131,7 +132,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("      modelProperties.Add(modelPropertyInfo);");
     source.AppendLine("    }");
     source.AppendLine();
-    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType);");
+    source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType);");
     source.AppendLine("  }");
     source.AppendLine();
     source.AppendLine("  private sealed class GeneratedPropertyFlags");
@@ -447,6 +448,45 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       return typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
 
     return null;
+  }
+
+  private static (string? ElementName, string? Namespace) GetTypeXmlRootInfo(INamedTypeSymbol typeSymbol)
+  {
+    var current = typeSymbol;
+    while (current is not null)
+    {
+      var xmlRootAttribute = current.GetAttributes()
+        .FirstOrDefault(item => IsAttributeMatch(item, "System.Xml.Serialization.XmlRootAttribute"));
+
+      if (xmlRootAttribute is not null)
+      {
+        string? elementName = null;
+        string? xmlNamespace = null;
+
+        if (xmlRootAttribute.ConstructorArguments.Length > 0 &&
+            xmlRootAttribute.ConstructorArguments[0].Value is string constructorElementName &&
+            !string.IsNullOrEmpty(constructorElementName))
+        {
+          elementName = constructorElementName;
+        }
+
+        foreach (var argument in xmlRootAttribute.NamedArguments)
+        {
+          if (argument.Key == "ElementName" && argument.Value.Value is string namedElementName &&
+              !string.IsNullOrEmpty(namedElementName))
+            elementName = namedElementName;
+          else if (argument.Key == "Namespace" && argument.Value.Value is string namedNamespace &&
+                   !string.IsNullOrEmpty(namedNamespace))
+            xmlNamespace = namedNamespace;
+        }
+
+        return (elementName, xmlNamespace);
+      }
+
+      current = current.BaseType;
+    }
+
+    return (null, null);
   }
 
   private static string? GetTypeLoadMethodName(INamedTypeSymbol typeSymbol)

@@ -305,25 +305,23 @@ public static class XmlSerializationHelper
 
     static string? GetXmlNamespace(Type type)
     {
-      var xmlRoot = type.GetCustomAttribute<XmlRootAttribute>();
-      if (!string.IsNullOrEmpty(xmlRoot?.Namespace))
-        return xmlRoot?.Namespace;
+      var (_, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+      if (!string.IsNullOrEmpty(xmlRootNamespace))
+        return xmlRootNamespace;
       return type.Namespace;
     }
 
     static XmlRootAttribute? GetXmlRootAttribute(Type type)
     {
-      var xmlRoot = type.GetCustomAttribute<XmlRootAttribute>();
-      if (xmlRoot != null)
+      var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
+      if (!string.IsNullOrEmpty(xmlRootName) || !string.IsNullOrEmpty(xmlRootNamespace))
       {
-        if (!string.IsNullOrEmpty(xmlRoot.Namespace))
+        if (!string.IsNullOrEmpty(xmlRootNamespace))
           return null;
 
-        return new XmlRootAttribute(xmlRoot.ElementName)
+        return new XmlRootAttribute(xmlRootName)
         {
           Namespace = type.Namespace,
-          DataType = xmlRoot.DataType,
-          IsNullable = xmlRoot.IsNullable,
         };
       }
 

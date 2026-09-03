@@ -12,6 +12,8 @@ public class PrecomputedModelTypeInfo
   /// </summary>
   public PrecomputedModelTypeInfo(
     ModelPropertyInfo[] modelProperties,
+    string? xmlRootName,
+    string? xmlRootNamespace,
     string? loadMethodName,
     string? updateMethodName,
     bool hasDirectAccess,
@@ -20,6 +22,8 @@ public class PrecomputedModelTypeInfo
     Type? openXmlItemType)
   {
     ModelProperties = modelProperties;
+    XmlRootName = xmlRootName;
+    XmlRootNamespace = xmlRootNamespace;
     LoadMethodName = loadMethodName;
     UpdateMethodName = updateMethodName;
     HasDirectAccess = hasDirectAccess;
@@ -32,6 +36,16 @@ public class PrecomputedModelTypeInfo
   /// Gets property names considered serializable.
   /// </summary>
   public ModelPropertyInfo[] ModelProperties { get; }
+
+  /// <summary>
+  /// Gets the XML root element name from <see cref="System.Xml.Serialization.XmlRootAttribute"/>, if any.
+  /// </summary>
+  public string? XmlRootName { get; }
+
+  /// <summary>
+  /// Gets the XML root namespace from <see cref="System.Xml.Serialization.XmlRootAttribute"/>, if any.
+  /// </summary>
+  public string? XmlRootNamespace { get; }
 
   /// <summary>
   /// Gets the model-level load method name from <see cref="OpenXmlLoadDataAttribute"/>, if any.
@@ -74,14 +88,11 @@ public static class ModelTypeRegistry
   /// <summary>
   /// Registers precomputed serializable metadata for a model type.
   /// </summary>
-  /// <param name="type">The model type.</param>
-  /// <param name="modelProperties">Property names considered serializable.</param>
-  /// <param name="updateMethodName">Model-level update method name.</param>
-  /// <param name="openXmlItemAttributeCount">Count of OpenXmlItem attributes on the model type.</param>
-  /// <param name="openXmlItemType">Mapped OpenXml item type from OpenXmlItem attribute.</param>
   public static void Register(
     Type type,
     ModelPropertyInfo[] modelProperties,
+    string? xmlRootName,
+    string? xmlRootNamespace,
     string? loadMethodName,
     string? updateMethodName,
     bool hasDirectAccess,
@@ -89,7 +100,8 @@ public static class ModelTypeRegistry
     int openXmlItemAttributeCount,
     Type? openXmlItemType)
   {
-    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, loadMethodName, updateMethodName,
+    PropertiesMap[type] = new PrecomputedModelTypeInfo(modelProperties, xmlRootName, xmlRootNamespace,
+      loadMethodName, updateMethodName,
       hasDirectAccess, isLazyLoad,
       openXmlItemAttributeCount, openXmlItemType);
   }

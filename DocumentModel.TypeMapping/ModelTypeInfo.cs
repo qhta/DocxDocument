@@ -50,4 +50,14 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   /// </summary>
   public bool OpenXmlItemInfoInitialized { get; set; }
 
+  /// <summary>
+  /// Gets or sets the XML root name for the model type, if specified via <see cref="XmlRootAttribute"/>.
+  /// </summary>
+  public string? XmlRootName { get; set; }
+
+  /// <summary>
+  /// Gets or sets the XML root namespace for the model type, if specified via <see cref="XmlRootAttribute"/>.
+  /// </summary>
+  public string? XmlRootNamespace { get; set; }
+
 }
