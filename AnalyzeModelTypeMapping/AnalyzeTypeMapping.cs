@@ -87,8 +87,8 @@ public class AnalyzeTypeMapping
     {
       foreach (var prop Iin type.GetModelProperties())
       {
-        var openXmlPropertyAttribute = prop.GetCustomAttribute<OpenXmlPropertyAttribute>();
-        if (openXmlPropertyAttribute == null)
+        var modelPropertyInfo = type.GetModelPropertyInfo(prop.Name);
+        if (modelPropertyInfo?.OpenXmlPropertyName == null)
           continue;
         var propType = prop.PropertyType.GetNotNullableType();
 

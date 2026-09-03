@@ -12,7 +12,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidRPr))]
-  public HexInt? RsidRPr { get => _RsidRPr; set => UpdateField(ref _RsidRPr, value, nameof(RsidRPr)); }
+  public HexInt? RsidRPr { get => _RsidRPr ??= GetValueProperty<HexInt>(GetBackstageElement(), "RsidRPr"); set => UpdateField(ref _RsidRPr, value, nameof(RsidRPr)); }
   private HexInt? _RsidRPr;
 
   /// <summary>
@@ -20,7 +20,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidDel))]
-  public HexInt? RsidDel { get => _RsidDel; set => UpdateField(ref _RsidDel, value, nameof(RsidDel)); }
+  public HexInt? RsidDel { get => _RsidDel ??= GetValueProperty<HexInt>(GetBackstageElement(), "RsidDel"); set => UpdateField(ref _RsidDel, value, nameof(RsidDel)); }
   private HexInt? _RsidDel;
 
   /// <summary>
@@ -28,7 +28,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidR))]
-  public HexInt? RsidR { get => _RsidR; set => UpdateField(ref _RsidR, value, nameof(RsidR)); }
+  public HexInt? RsidR { get => _RsidR ??= GetValueProperty<HexInt>(GetBackstageElement(), "RsidR"); set => UpdateField(ref _RsidR, value, nameof(RsidR)); }
   private HexInt? _RsidR;
 
   /// <summary>
@@ -36,7 +36,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.SectionProperties.RsidSect))]
-  public HexInt? RsidSect { get => _RsidSect; set => UpdateField(ref _RsidSect, value, nameof(RsidSect)); }
+  public HexInt? RsidSect { get => _RsidSect ??= GetValueProperty<HexInt>(GetBackstageElement(), "RsidSect"); set => UpdateField(ref _RsidSect, value, nameof(RsidSect)); }
   private HexInt? _RsidSect;
 
   /// <summary>
@@ -44,7 +44,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.SectionMarkValues))]
-  public SectionStart? SectionType { get => _SectionType; set => UpdateField(ref _SectionType, value, nameof(SectionType)); }
+  public SectionStart? SectionType { get => _SectionType ??= GetValueProperty<SectionStart>(GetBackstageElement(), "SectionType"); set => UpdateField(ref _SectionType, value, nameof(SectionType)); }
   private SectionStart? _SectionType;
 
   /// <summary>
@@ -52,7 +52,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.FormProtection))]
-  public bool? FormProtection { get => _FormProtection; set => UpdateField(ref _FormProtection, value, nameof(FormProtection)); }
+  public bool? FormProtection { get => _FormProtection ??= GetValueProperty<bool>(GetBackstageElement(), "FormProtection"); set => UpdateField(ref _FormProtection, value, nameof(FormProtection)); }
   private bool? _FormProtection;
 
   /// <summary>
@@ -60,7 +60,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.VerticalTextAlignment))]
-  public VerticalJustification? VerticalTextAlignmentOnPage { get => _VerticalTextAlignmentOnPage; set => UpdateField(ref _VerticalTextAlignmentOnPage, value, nameof(VerticalTextAlignmentOnPage)); }
+  public VerticalJustification? VerticalTextAlignmentOnPage { get => _VerticalTextAlignmentOnPage ??= GetValueProperty<VerticalJustification>(GetBackstageElement(), "VerticalTextAlignmentOnPage"); set => UpdateField(ref _VerticalTextAlignmentOnPage, value, nameof(VerticalTextAlignmentOnPage)); }
   private VerticalJustification? _VerticalTextAlignmentOnPage;
 
   /// <summary>
@@ -68,7 +68,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.NoEndnote))]
-  public bool? NoEndnote { get => _NoEndnote; set => UpdateField(ref _NoEndnote, value, nameof(NoEndnote)); }
+  public bool? NoEndnote { get => _NoEndnote ??= GetValueProperty<bool>(GetBackstageElement(), "NoEndnote"); set => UpdateField(ref _NoEndnote, value, nameof(NoEndnote)); }
   private bool? _NoEndnote;
 
   /// <summary>
@@ -76,7 +76,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TitlePage))]
-  public bool? TitlePage { get => _TitlePage; set => UpdateField(ref _TitlePage, value, nameof(TitlePage)); }
+  public bool? TitlePage { get => _TitlePage ??= GetValueProperty<bool>(GetBackstageElement(), "TitlePage"); set => UpdateField(ref _TitlePage, value, nameof(TitlePage)); }
   private bool? _TitlePage;
 
   /// <summary>
@@ -84,7 +84,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TextDirection))]
-  public TextDirection? TextDirection { get => _TextDirection; set => UpdateField(ref _TextDirection, value, nameof(TextDirection)); }
+  public TextDirection? TextDirection { get => _TextDirection ??= GetValueProperty<TextDirection>(GetBackstageElement(), "TextDirection"); set => UpdateField(ref _TextDirection, value, nameof(TextDirection)); }
   private TextDirection? _TextDirection;
 
   /// <summary>
@@ -92,7 +92,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.BiDi))]
-  public bool? BiDi { get => _BiDi; set => UpdateField(ref _BiDi, value, nameof(BiDi)); }
+  public bool? BiDi { get => _BiDi ??= GetValueProperty<bool>(GetBackstageElement(), "BiDi"); set => UpdateField(ref _BiDi, value, nameof(BiDi)); }
   private bool? _BiDi;
 
   /// <summary>
@@ -100,7 +100,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.GutterOnRight))]
-  public bool? GutterOnRight { get => _GutterOnRight; set => UpdateField(ref _GutterOnRight, value, nameof(GutterOnRight)); }
+  public bool? GutterOnRight { get => _GutterOnRight ??= GetValueProperty<bool>(GetBackstageElement(), "GutterOnRight"); set => UpdateField(ref _GutterOnRight, value, nameof(GutterOnRight)); }
   private bool? _GutterOnRight;
 
   /// <summary>
@@ -108,7 +108,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13W.FootnoteColumns))]
-  public Int32? FootnoteColumns { get => _FootnoteColumns; set => UpdateField(ref _FootnoteColumns, value, nameof(FootnoteColumns)); }
+  public Int32? FootnoteColumns { get => _FootnoteColumns ??= GetValueProperty<Int32>(GetBackstageElement(), "FootnoteColumns"); set => UpdateField(ref _FootnoteColumns, value, nameof(FootnoteColumns)); }
   private Int32? _FootnoteColumns;
 
   /// <summary>
@@ -116,7 +116,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.FootnoteProperties))]
-  public FootnoteProperties? FootnoteProperties { get => _FootnoteProperties; set => UpdateField(ref _FootnoteProperties, value, nameof(FootnoteProperties)); }
+  public FootnoteProperties? FootnoteProperties { get => _FootnoteProperties ??= GetElement<FootnoteProperties, DXW.FootnoteProperties>(GetBackstageElement()); set => UpdateField(ref _FootnoteProperties, value, nameof(FootnoteProperties)); }
   private FootnoteProperties? _FootnoteProperties;
 
   /// <summary>
@@ -124,7 +124,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.EndnoteProperties))]
-  public EndnoteProperties? EndnoteProperties { get => _EndnoteProperties; set => UpdateField(ref _EndnoteProperties, value, nameof(EndnoteProperties)); }
+  public EndnoteProperties? EndnoteProperties { get => _EndnoteProperties ??= GetElement<EndnoteProperties, DXW.EndnoteProperties>(GetBackstageElement()); set => UpdateField(ref _EndnoteProperties, value, nameof(EndnoteProperties)); }
   private EndnoteProperties? _EndnoteProperties;
 
   /// <summary>
@@ -132,7 +132,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PageSize))]
-  public PageSize? PageSize { get => _PageSize; set => UpdateField(ref _PageSize, value, nameof(PageSize)); }
+  public PageSize? PageSize { get => _PageSize ??= GetElement<PageSize, DXW.PageSize>(GetBackstageElement()); set => UpdateField(ref _PageSize, value, nameof(PageSize)); }
   private PageSize? _PageSize;
 
   /// <summary>
@@ -140,7 +140,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PageMargin))]
-  public PageMargin? PageMargin { get => _PageMargin; set => UpdateField(ref _PageMargin, value, nameof(PageMargin)); }
+  public PageMargin? PageMargin { get => _PageMargin ??= GetElement<PageMargin, DXW.PageMargin>(GetBackstageElement()); set => UpdateField(ref _PageMargin, value, nameof(PageMargin)); }
   private PageMargin? _PageMargin;
 
   /// <summary>
@@ -148,7 +148,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PaperSource))]
-  public PaperSource? PaperSource { get => _PaperSource; set => UpdateField(ref _PaperSource, value, nameof(PaperSource)); }
+  public PaperSource? PaperSource { get => _PaperSource ??= GetElement<PaperSource, DXW.PaperSource>(GetBackstageElement()); set => UpdateField(ref _PaperSource, value, nameof(PaperSource)); }
   private PaperSource? _PaperSource;
 
   /// <summary>
@@ -156,7 +156,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PageBorders))]
-  public PageBorders? PageBorders { get => _PageBorders; set => UpdateField(ref _PageBorders, value, nameof(PageBorders)); }
+  public PageBorders? PageBorders { get => _PageBorders ??= GetElement<PageBorders, DXW.PageBorders>(GetBackstageElement()); set => UpdateField(ref _PageBorders, value, nameof(PageBorders)); }
   private PageBorders? _PageBorders;
 
   /// <summary>
@@ -164,7 +164,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.LineNumberType))]
-  public LineNumberType? LineNumberType { get => _LineNumberType; set => UpdateField(ref _LineNumberType, value, nameof(LineNumberType)); }
+  public LineNumberType? LineNumberType { get => _LineNumberType ??= GetElement<LineNumberType, DXW.LineNumberType>(GetBackstageElement()); set => UpdateField(ref _LineNumberType, value, nameof(LineNumberType)); }
   private LineNumberType? _LineNumberType;
 
   /// <summary>
@@ -172,7 +172,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PageNumberType))]
-  public PageNumberType? PageNumberType { get => _PageNumberType; set => UpdateField(ref _PageNumberType, value, nameof(PageNumberType)); }
+  public PageNumberType? PageNumberType { get => _PageNumberType ??= GetElement<PageNumberType, DXW.PageNumberType>(GetBackstageElement()); set => UpdateField(ref _PageNumberType, value, nameof(PageNumberType)); }
   private PageNumberType? _PageNumberType;
 
   /// <summary>
@@ -180,7 +180,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Columns))]
-  public TextColumns? Columns { get => _Columns; set => UpdateField(ref _Columns, value, nameof(Columns)); }
+  public TextColumns? Columns { get => _Columns ??= GetElement<TextColumns, DXW.Columns>(GetBackstageElement()); set => UpdateField(ref _Columns, value, nameof(Columns)); }
   private TextColumns? _Columns;
 
   /// <summary>
@@ -188,7 +188,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.DocGrid))]
-  public DocGrid? DocGrid { get => _DocGrid; set => UpdateField(ref _DocGrid, value, nameof(DocGrid)); }
+  public DocGrid? DocGrid { get => _DocGrid ??= GetElement<DocGrid, DXW.DocGrid>(GetBackstageElement()); set => UpdateField(ref _DocGrid, value, nameof(DocGrid)); }
   private DocGrid? _DocGrid;
 
   /// <summary>
@@ -196,7 +196,7 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.PrinterSettingsReference))]
-  public PrinterSettingsReference? PrinterSettingsReference { get => _PrinterSettingsReference; set => UpdateField(ref _PrinterSettingsReference, value, nameof(PrinterSettingsReference)); }
+  public PrinterSettingsReference? PrinterSettingsReference { get => _PrinterSettingsReference ??= GetElement<PrinterSettingsReference, DXW.PrinterSettingsReference>(GetBackstageElement()); set => UpdateField(ref _PrinterSettingsReference, value, nameof(PrinterSettingsReference)); }
   private PrinterSettingsReference? _PrinterSettingsReference;
 }
 

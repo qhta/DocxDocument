@@ -6,6 +6,8 @@
     <RootNamespace>DocumentModel</RootNamespace>
     <AppDesignerFolder>Properties and settings</AppDesignerFolder>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>obj\Generated</CompilerGeneratedFilesOutputPath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
     <NoWarn>1701;1702;0659;0612;1574</NoWarn>

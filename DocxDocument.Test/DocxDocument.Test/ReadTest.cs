@@ -131,8 +131,10 @@ public class ReadTest
         {
           var settings = document.DocumentSettings;
           if (settings != null)
-            foreach (var prop in settings.GetType().GetProperties()
-              .Where(prop => prop.GetCustomAttribute<DataMemberAttribute>() != null).ToArray())
+            foreach (var prop in settings.GetType().GetModelPropertiesInfo().Properties
+              .Where(prop => prop.IsDataMember)
+              .Select(prop => prop.PropertyInfo)
+              .ToArray())
             {
               var val = prop.GetValue(settings);
               //if (val != null)

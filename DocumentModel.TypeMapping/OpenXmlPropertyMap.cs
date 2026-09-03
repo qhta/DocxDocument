@@ -26,13 +26,9 @@ public static class OpenXmlPropertyMap
   /// <exception cref="ArgumentException">Thrown if no corresponding OpenXML property is found for the specified model element property.</exception>
   public static PropertyInfo? GetOpenXmlProperty(PropertyInfo modelProperty, Type openXmlType)
   {
-    var (type, openXmlPropertyName) =
-      modelProperty.GetCustomAttributeDiag<OpenXmlPropertyAttribute>() is { } openXmlPropertyAttribute ?
-        (openXmlPropertyAttribute.Type, openXmlPropertyAttribute.PropertyName) : (openXmlType, modelProperty.Name);
-    type ??= openXmlType;
-    if (type != openXmlType)
-      return null;
-    var result = type.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
+    var modelPropertyInfo = modelProperty.DeclaringType?.GetModelPropertyInfo(modelProperty.Name);
+    var openXmlPropertyName = modelPropertyInfo?.OpenXmlPropertyName ?? modelProperty.Name;
+    var result = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     return result;
   }
 
@@ -58,7 +54,10 @@ public static class OpenXmlPropertyMap
 
     if (UpdateMethodInfos.TryGetValue(modelProperty, out var cachedMethodInfo))
       return cachedMethodInfo;
-    var methodName = modelProperty.GetCustomAttributeDiag<OpenXmlUpdateDataAttribute>()?.MethodName;
+    var modelPropertyInfo = sourceType.GetModelPropertyInfo(memberName);
+    var methodName = modelPropertyInfo?.UpdateMethod?.Name;
+    if (methodName == null)
+      methodName = GetPropertyMethodName(modelProperty, "DocumentModel.OpenXmlUpdateDataAttribute");
     MethodInfo? methodInfo = null;
     if (methodName != null)
     {
@@ -95,13 +94,36 @@ public static class OpenXmlPropertyMap
       return null;
     }
 
-    var methodName = modelProperty.GetCustomAttributeDiag<OpenXmlLoadDataAttribute>()?.MethodName;
+    var modelPropertyInfo = sourceType.GetModelPropertyInfo(memberName);
+    var methodName = modelPropertyInfo?.LoadMethod?.Name;
+    if (methodName == null)
+      methodName = GetPropertyMethodName(modelProperty, "DocumentModel.OpenXmlLoadDataAttribute");
     if (methodName != null)
     {
       var methodInfo = modelProperty.DeclaringType?
         .GetMethod(methodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
       if (methodInfo != null)
         return methodInfo;
+    }
+
+    return null;
+  }
+
+  private static string? GetPropertyMethodName(PropertyInfo modelProperty, string attributeTypeFullName)
+  {
+    var attr = modelProperty.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
+    if (attr is null)
+      return null;
+
+    if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(string)
+        && attr.ConstructorArguments[0].Value is string constructorName && !string.IsNullOrEmpty(constructorName))
+      return constructorName;
+
+    foreach (var namedArgument in attr.NamedArguments)
+    {
+      if (namedArgument.MemberName == "MethodName" && namedArgument.TypedValue.Value is string namedName
+          && !string.IsNullOrEmpty(namedName))
+        return namedName;
     }
 
     return null;

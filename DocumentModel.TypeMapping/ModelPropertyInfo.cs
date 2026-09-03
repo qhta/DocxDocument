@@ -27,37 +27,42 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public bool CanWrite { get; } = propertyInfo.CanWrite;
 
   /// <summary>
+  /// Specifies if the property has DataMember attribute specified.
+  /// </summary>
+  public bool IsDataMember { get; set; }
+
+  /// <summary>
   /// Specifies if the property is serializable.
   /// </summary>
   public bool IsSerializable { get; set; }
 
   /// <summary>
-  /// Specifies if the property has XmlAttribute custom attribute.
+  /// Specifies if the property has XmlAttribute attribute specified.
   /// </summary>
   public bool IsXmlAttribute { get; set; }
 
   /// <summary>
-  /// Specifies if the property has XmlElement custom attribute.
+  /// Specifies if the property has XmlElement attribute specified.
   /// </summary>
   public bool IsXmlElement { get; set; }
 
   /// <summary>
-  /// Specifies if the property has XmlIgnore custom attribute.
+  /// Specifies if the property has XmlIgnore attribute specified.
   /// </summary>
   public bool IsXmlIgnore { get; set; }
 
   /// <summary>
-  /// Specifies if the property has XmlArray custom attribute.
+  /// Specifies if the property has XmlArray attribute specified.
   /// </summary>
   public bool IsXmlArray { get; set; }
 
   /// <summary>
-  /// Specifies the XML name for the property, if any, as specified in the XmlAttribute, XmlElement, or XmlArray custom attribute.
+  /// Specifies the XML name for the property, if any, as specified in the XmlAttribute, XmlElement, or XmlArray attribute.
   /// </summary>
   public string? XmlName { get; set; }
 
   /// <summary>
-  /// Specifies if the property name is specified in the ContentProperty custom attribute of the type.
+  /// Specifies if the property name is specified in the ContentProperty attribute of the type.
   /// </summary>
   public bool IsContentProperty { get; set; }
 
@@ -65,6 +70,11 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// Gets or sets the measure unit associated with the model property, if any.
   /// </summary>
   public MeasureUnit? MeasureUnit { get; set; }
+
+  /// <summary>
+  /// Gets or sets the <see cref="MethodInfo"/> for the load method associated with the model property.
+  /// </summary>
+  public MethodInfo? LoadMethod { get; set; }
 
   /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model property.
@@ -77,9 +87,30 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public bool IsNotMapped { get; set; }
 
   /// <summary>
-  /// Gets or sets the <see cref="Type"/> of the OpenXmlElement associated with the model property, if any.
+  /// Gets or sets the name  of the <see cref="OpenXmlPropertyAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public string? OpenXmlPropertyName { get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether OpenXml property mapping should use direct access.
+  /// </summary>
+  public bool OpenXmlPropertyDirectAccess { get; set; }
+
+  /// <summary>
+  /// Gets or sets the Type of the <see cref="OpenXmlElementAttribute"/> associated with the model property, if any.
   /// </summary>
   public Type? OpenXmlElementType { get; set; }
+
+  /// <summary>
+  /// Gets or sets the Type of the <see cref="OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public Type? OpenXmlElementCollectionType { get; set; }
+
+
+  /// <summary>
+  /// Gets or sets the Type of the <see cref="OpenXmlItemAttribute"/> associated with the model property, if any.
+  /// </summary>
+  public Type? OpenXmlItemType { get; set; }
 
   /// <summary>
   /// Gets the value of the model property from the given model instance.
@@ -104,10 +135,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
     PropertyInfo.SetValue(modelInstance, value);
   }
 
-  /// <summary>
-  /// Gets or sets the <see cref="OpenXmlPropertyInfo"/> associated with the model property.
-  /// </summary>  
-  public OpenXmlPropertyInfo? OpenXmlPropertyInfo { get; set; }
-
+  /// <inheritdoc />
+  public override string ToString() => Name;
 
 }

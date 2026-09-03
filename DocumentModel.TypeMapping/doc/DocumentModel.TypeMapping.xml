@@ -77,6 +77,11 @@
             Gets a value indicating whether the model property can be written to.
             </summary>    
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.IsDataMember">
+            <summary>
+            Specifies if the property has DataMember attribute specified.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsSerializable">
             <summary>
             Specifies if the property is serializable.
@@ -84,37 +89,42 @@
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsXmlAttribute">
             <summary>
-            Specifies if the property has XmlAttribute custom attribute.
+            Specifies if the property has XmlAttribute attribute specified.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsXmlElement">
             <summary>
-            Specifies if the property has XmlElement custom attribute.
+            Specifies if the property has XmlElement attribute specified.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsXmlIgnore">
             <summary>
-            Specifies if the property has XmlIgnore custom attribute.
+            Specifies if the property has XmlIgnore attribute specified.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsXmlArray">
             <summary>
-            Specifies if the property has XmlArray custom attribute.
+            Specifies if the property has XmlArray attribute specified.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.XmlName">
             <summary>
-            Specifies the XML name for the property, if any, as specified in the XmlAttribute, XmlElement, or XmlArray custom attribute.
+            Specifies the XML name for the property, if any, as specified in the XmlAttribute, XmlElement, or XmlArray attribute.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.IsContentProperty">
             <summary>
-            Specifies if the property name is specified in the ContentProperty custom attribute of the type.
+            Specifies if the property name is specified in the ContentProperty attribute of the type.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.MeasureUnit">
             <summary>
             Gets or sets the measure unit associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.LoadMethod">
+            <summary>
+            Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the load method associated with the model property.
             </summary>
         </member>
         <member name="P:DocumentModel.ModelPropertyInfo.UpdateMethod">
@@ -127,9 +137,29 @@
             Gets or sets a value indicating whether the property is not mapped to any XML representation.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyName">
+            <summary>
+            Gets or sets the name  of the <see cref="T:DocumentModel.OpenXmlPropertyAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyDirectAccess">
+            <summary>
+            Gets or sets a value indicating whether OpenXml property mapping should use direct access.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementType">
             <summary>
-            Gets or sets the <see cref="T:System.Type"/> of the OpenXmlElement associated with the model property, if any.
+            Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementCollectionType">
+            <summary>
+            Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlItemType">
+            <summary>
+            Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlItemAttribute"/> associated with the model property, if any.
             </summary>
         </member>
         <member name="M:DocumentModel.ModelPropertyInfo.GetValue(System.Object)">
@@ -147,10 +177,8 @@
             <param name="value">The value to set for the property.</param>
             <exception cref="T:System.InvalidOperationException">Thrown if the property is read-only and cannot be set.</exception>
         </member>
-        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyInfo">
-            <summary>
-            Gets or sets the <see cref="P:DocumentModel.ModelPropertyInfo.OpenXmlPropertyInfo"/> associated with the model property.
-            </summary>  
+        <member name="M:DocumentModel.ModelPropertyInfo.ToString">
+            <inheritdoc />
         </member>
         <member name="T:DocumentModel.ModelTypeInfo">
             <summary>
@@ -172,9 +200,39 @@
             Information about the serializable properties of the model type, used for XML serialization.
             </summary>
         </member>
+        <member name="P:DocumentModel.ModelTypeInfo.HasDirectAccess">
+            <summary>
+            Gets or sets a value indicating whether the model type has <see cref="T:DocumentModel.DirectAccessAttribute"/> specified.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.IsLazyLoad">
+            <summary>
+            Gets or sets a value indicating whether the model type has <see cref="T:DocumentModel.LazyLoadAttribute"/> specified
+            </summary>  
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.LoadMethod">
+            <summary>
+            Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the load method associated with the model type.
+            </summary>
+        </member>
         <member name="P:DocumentModel.ModelTypeInfo.UpdateMethod">
             <summary>
             Gets or sets the <see cref="T:System.Reflection.MethodInfo"/> for the update method associated with the model type.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.OpenXmlItemAttributeCount">
+            <summary>
+            Gets or sets the number of <see cref="T:DocumentModel.OpenXmlItemAttribute"/> instances defined for the model type.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.OpenXmlItemType">
+            <summary>
+            Gets or sets the mapped OpenXml item type from <see cref="T:DocumentModel.OpenXmlItemAttribute"/>, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ModelTypeInfo.OpenXmlItemInfoInitialized">
+            <summary>
+            Gets or sets a value indicating whether OpenXml item metadata has been initialized.
             </summary>
         </member>
         <member name="T:DocumentModel.ConvertFromOpenXmlDelegate">
@@ -231,6 +289,28 @@
             <param name="aType">The type whose properties are to be split.</param>
             <returns>A <see cref="T:DocumentModel.ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.HasOpenXmlItemAttribute(System.Type)">
+            <summary>
+            Gets a value indicating whether the specified model type has OpenXml item mapping metadata.
+            </summary>
+            <param name="modelType">Model type to inspect.</param>
+            <returns>True if OpenXmlItem metadata exists; otherwise false.</returns>
+        </member>
+        <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlItemType(System.Type)">
+            <summary>
+            Gets the mapped OpenXml item type for the specified model type.
+            </summary>
+            <param name="modelType">Model type to inspect.</param>
+            <returns>The mapped OpenXml item type, if any.</returns>
+        </member>
+        <member name="M:DocumentModel.ModelTypeMapping.TryGetGeneratedModelPropertiesInfo(System.Type,DocumentModel.ModelPropertiesInfo@)">
+            <summary>
+            Tries to get the precomputed model properties info for the given type from the <see cref="T:DocumentModel.ModelTypeRegistry"/>.
+            </summary>
+            <param name="aType">The type whose precomputed model properties info is to be retrieved.</param>
+            <param name="modelPropertiesInfo">When this method returns, contains the precomputed model properties info if available; otherwise, null.</param>
+            <returns>true if the precomputed model properties info was found; otherwise, false.</returns>
+        </member>
         <member name="M:DocumentModel.ModelTypeMapping.InternalGetModelPropertiesInfo(System.Type)">
             <summary>
             Gets the model properties of the given type by reflecting on the type and recognize properties attributes.
@@ -275,12 +355,26 @@
             </remarks>
             <returns>A method info is found; otherwise, null.</returns>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.HasDirectAccess(System.Type)">
+            <summary>
+            Gets a value indicating whether DirectAccess is enabled for the specified model type.
+            </summary>
+            <param name="modelType">Model type to inspect.</param>
+            <returns>true when DirectAccess is enabled; otherwise false.</returns>
+        </member>
+        <member name="M:DocumentModel.ModelTypeMapping.IsLazyLoad(System.Type)">
+            <summary>
+            Gets a value indicating whether LazyLoad is enabled for the specified model type.
+            </summary>
+            <param name="modelType">Model type to inspect.</param>
+            <returns>true when LazyLoad is enabled; otherwise false.</returns>
+        </member>
         <member name="T:DocumentModel.PrecomputedModelTypeInfo">
             <summary>
             Contains precomputed serializable property names for a model type.
             </summary>
         </member>
-        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String)">
+        <member name="M:DocumentModel.PrecomputedModelTypeInfo.#ctor(DocumentModel.ModelPropertyInfo[],System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
             <summary>
             Initializes a new instance of the <see cref="T:DocumentModel.PrecomputedModelTypeInfo"/> class.
             </summary>
@@ -290,9 +384,34 @@
             Gets property names considered serializable.
             </summary>
         </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.LoadMethodName">
+            <summary>
+            Gets the model-level load method name from <see cref="T:DocumentModel.OpenXmlLoadDataAttribute"/>, if any.
+            </summary>
+        </member>
         <member name="P:DocumentModel.PrecomputedModelTypeInfo.UpdateMethodName">
             <summary>
             Gets the model-level update method name from <see cref="T:DocumentModel.OpenXmlUpdateDataAttribute"/>, if any.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.HasDirectAccess">
+            <summary>
+            Gets a value indicating whether the model type has DirectAccess enabled.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.IsLazyLoad">
+            <summary>
+            Gets a value indicating whether the model type has LazyLoad enabled.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.OpenXmlItemAttributeCount">
+            <summary>
+            Gets the number of <see cref="T:DocumentModel.OpenXmlItemAttribute"/> instances on the model type.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.PrecomputedModelTypeInfo.OpenXmlItemType">
+            <summary>
+            Gets the mapped OpenXml item type from <see cref="T:DocumentModel.OpenXmlItemAttribute"/>, if any.
             </summary>
         </member>
         <member name="T:DocumentModel.ModelTypeRegistry">
@@ -300,13 +419,15 @@
             Registry for precomputed serializable metadata generated at build time.
             </summary>
         </member>
-        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String)">
+        <member name="M:DocumentModel.ModelTypeRegistry.Register(System.Type,DocumentModel.ModelPropertyInfo[],System.String,System.String,System.Boolean,System.Boolean,System.Int32,System.Type)">
             <summary>
             Registers precomputed serializable metadata for a model type.
             </summary>
             <param name="type">The model type.</param>
             <param name="modelProperties">Property names considered serializable.</param>
             <param name="updateMethodName">Model-level update method name.</param>
+            <param name="openXmlItemAttributeCount">Count of OpenXmlItem attributes on the model type.</param>
+            <param name="openXmlItemType">Mapped OpenXml item type from OpenXmlItem attribute.</param>
         </member>
         <member name="M:DocumentModel.ModelTypeRegistry.TryGet(System.Type,DocumentModel.PrecomputedModelTypeInfo@)">
             <summary>

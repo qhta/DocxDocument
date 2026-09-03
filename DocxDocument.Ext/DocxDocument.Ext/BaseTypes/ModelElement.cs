@@ -76,8 +76,10 @@ public class ModelElement : IEquatable<ModelElement>, ICloneable, IModelElement
     if (constructor==null)
       throw new InvalidOperationException($"Type {this.GetType()} must have a parameterless constructor to clone");
     var newInstance = constructor.Invoke(new object[]{ });
-    var props = this.GetType().GetProperties()
-      .Where(item => item.GetCustomAttribute<DataMemberAttribute>() != null && item.CanWrite).ToArray();
+    var props = this.GetType().GetModelPropertiesInfo().Properties
+      .Where(item => item.IsDataMember && item.CanWrite)
+      .Select(item => item.PropertyInfo)
+      .ToArray();
     foreach (var prop in props)
     {
       var value = prop.GetValue(this);

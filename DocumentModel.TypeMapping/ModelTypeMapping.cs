@@ -25,6 +25,12 @@ public static class ModelTypeMapping
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
 
+  private const string OpenXmlItemAttributeTypeName = "DocumentModel.OpenXmlItemAttribute";
+  private const string OpenXmlPropertyAttributeTypeName = "DocumentModel.OpenXmlPropertyAttribute";
+  private const string OpenXmlElementCollectionAttributeTypeName = "DocumentModel.OpenXmlElementCollectionAttribute";
+  private const string DirectAccessAttributeTypeName = "DocumentModel.DirectAccessAttribute";
+  private const string LazyLoadAttributeTypeName = "DocumentModel.LazyLoadAttribute";
+
 
   /// <summary>
   /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
@@ -37,11 +43,7 @@ public static class ModelTypeMapping
   // ReSharper disable InvokeAsExtensionMember
   public static ModelPropertiesInfo GetDataMemberProperties(this Type aType)
   {
-    if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
-    {
-      modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
-      _modelTypeInfoCache[aType] = modelTypeInfo;
-    }
+    var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
     if (modelTypeInfo.ModelPropertiesInfo == null)
     {
       modelTypeInfo.ModelPropertiesInfo =
@@ -63,11 +65,7 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(propertyName))
       return null;
 
-    if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
-    {
-      modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
-      _modelTypeInfoCache[aType] = modelTypeInfo;
-    }
+    var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
 
     if (modelTypeInfo.ModelPropertiesInfo == null)
       modelTypeInfo.ModelPropertiesInfo = TryGetGeneratedModelPropertiesInfo(aType, out var generatedInfo)
@@ -99,11 +97,7 @@ public static class ModelTypeMapping
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
   public static ModelPropertiesInfo GetModelPropertiesInfo(this Type aType)
   {
-    if (!_modelTypeInfoCache.TryGetValue(aType, out var modelTypeInfo))
-    {
-      modelTypeInfo = new ModelTypeInfo(aType.GetTypeInfo());
-      _modelTypeInfoCache[aType] = modelTypeInfo;
-    }
+    var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
     if (modelTypeInfo.ModelPropertiesInfo == null)
     {
       modelTypeInfo.ModelPropertiesInfo =
@@ -114,6 +108,36 @@ public static class ModelTypeMapping
     return modelTypeInfo.ModelPropertiesInfo;
   }
 
+  /// <summary>
+  /// Gets a value indicating whether the specified model type has OpenXml item mapping metadata.
+  /// </summary>
+  /// <param name="modelType">Model type to inspect.</param>
+  /// <returns>True if OpenXmlItem metadata exists; otherwise false.</returns>
+  public static bool HasOpenXmlItemAttribute(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    EnsureOpenXmlItemInfo(modelType, info);
+    return info.OpenXmlItemAttributeCount > 0;
+  }
+
+  /// <summary>
+  /// Gets the mapped OpenXml item type for the specified model type.
+  /// </summary>
+  /// <param name="modelType">Model type to inspect.</param>
+  /// <returns>The mapped OpenXml item type, if any.</returns>
+  public static Type? GetOpenXmlItemType(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    EnsureOpenXmlItemInfo(modelType, info);
+    return info.OpenXmlItemType;
+  }
+
+  /// <summary>
+  /// Tries to get the precomputed model properties info for the given type from the <see cref="ModelTypeRegistry"/>.
+  /// </summary>
+  /// <param name="aType">The type whose precomputed model properties info is to be retrieved.</param>
+  /// <param name="modelPropertiesInfo">When this method returns, contains the precomputed model properties info if available; otherwise, null.</param>
+  /// <returns>true if the precomputed model properties info was found; otherwise, false.</returns>
   private static bool TryGetGeneratedModelPropertiesInfo(Type aType, out ModelPropertiesInfo modelPropertiesInfo)
   {
     modelPropertiesInfo = null!;
@@ -172,12 +196,13 @@ public static class ModelTypeMapping
     foreach (var modelPropertyInfo in modelProperties)
     {
       var property = modelPropertyInfo.PropertyInfo;
+      modelPropertyInfo.IsDataMember = property.CustomAttributes
+        .Any(attribute => attribute.AttributeType.FullName == "System.Runtime.Serialization.DataMemberAttribute");
+      modelPropertyInfo.IsXmlIgnore = property.GetCustomAttributeDiag<XmlIgnoreAttribute>() != null;
 
       modelPropertyInfo.IsNotMapped = property.GetCustomAttributes(true)
         .Any(attribute => attribute.GetType().Name == "NotMappedAttribute");
-      modelPropertyInfo.IsSerializable = IsSerializableProperty(property);
-
-      modelPropertyInfo.IsXmlIgnore = property.GetCustomAttribute<XmlIgnoreAttribute>() != null;
+      modelPropertyInfo.IsSerializable = IsSerializableProperty(property, modelPropertyInfo.IsXmlIgnore, modelPropertyInfo.IsDataMember);
       if (modelPropertyInfo.IsXmlIgnore)
         continue;
       if (property.Name == contentPropertyName)
@@ -233,12 +258,12 @@ public static class ModelTypeMapping
   }
 
 
-  private static bool IsSerializableProperty(PropertyInfo property)
+  private static bool IsSerializableProperty(PropertyInfo property, bool isXmlIgnore, bool isDataMember)
   {
     return
       (property.CanRead && (property.CanWrite || property.PropertyType.IsEnumerable()) && !property.IsIndexer()) &&
-      property.GetCustomAttributeDiag<XmlIgnoreAttribute>() == null &&
-      (property.GetCustomAttributeDiag<DataMemberAttribute>() != null);
+      !isXmlIgnore &&
+      isDataMember;
 
   }
 
@@ -253,13 +278,13 @@ public static class ModelTypeMapping
     if (modelType.GetCustomAttributeDiag<OpenXmlTypeAttribute>() is { } openXmlTypeAttr)
       return openXmlTypeAttr.Type;
 
-    var openXmlItemAttrs = modelType.GetCustomAttributes<OpenXmlItemAttribute>().ToArray();
-    if (openXmlItemAttrs.Length > 1)
+    var info = GetOrCreateModelTypeInfo(modelType);
+    EnsureOpenXmlItemInfo(modelType, info);
+    if (info.OpenXmlItemAttributeCount > 1)
       throw new InvalidOperationException($"Multiple OpenXML item type mappings for model element type {modelType}");
 
-    var openXmlItemAttr = openXmlItemAttrs.FirstOrDefault();
-    if (openXmlItemAttr is not null)
-      return openXmlItemAttr.Type;
+    if (info.OpenXmlItemType is not null)
+      return info.OpenXmlItemType;
 
     var typeCandidates = Assembly.Load(nameof(DocumentFormat.OpenXml)).GetTypes().Where(t => t.Name == modelType.Name).ToList();
 
@@ -277,11 +302,7 @@ public static class ModelTypeMapping
   /// <returns>A method info is found; otherwise, null.</returns>
   public static MethodInfo? GetUpdateDataMethod(Type modelType)
   {
-    if (!_modelTypeInfoCache.TryGetValue(modelType, out var modelTypeInfo))
-    {
-      modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
-      _modelTypeInfoCache[modelType] = modelTypeInfo;
-    }
+    var modelTypeInfo = GetOrCreateModelTypeInfo(modelType);
 
     if (modelTypeInfo.UpdateMethod != null)
       return modelTypeInfo.UpdateMethod;
@@ -310,16 +331,178 @@ public static class ModelTypeMapping
   /// <returns>A method info is found; otherwise, null.</returns>
   public static MethodInfo? GetLoadDataMethod(Type modelType, Type openXmlType)
   {
+    var modelTypeInfo = GetOrCreateModelTypeInfo(modelType);
 
-    var methodName = modelType.GetCustomAttributeDiag<OpenXmlLoadDataAttribute>(true)?.MethodName;
+    if (modelTypeInfo.LoadMethod != null)
+      return modelTypeInfo.LoadMethod;
+
+    if (ModelTypeRegistry.TryGet(modelType, out var precomputed) && !string.IsNullOrEmpty(precomputed.LoadMethodName))
+    {
+      if (precomputed.LoadMethodName != null)
+        modelTypeInfo.LoadMethod = modelType.GetMethod(precomputed.LoadMethodName,
+          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+      if (modelTypeInfo.LoadMethod != null)
+        return modelTypeInfo.LoadMethod;
+    }
+
+    var methodName = GetTypeMethodName(modelType, "DocumentModel.OpenXmlLoadDataAttribute");
     if (methodName != null)
     {
-      var methodInfo = modelType.GetMethod(methodName,
+      modelTypeInfo.LoadMethod = modelType.GetMethod(methodName,
         BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (methodInfo != null)
-        return methodInfo;
+      if (modelTypeInfo.LoadMethod != null)
+        return modelTypeInfo.LoadMethod;
     }
 
     return null;
   }
+
+  private static ModelTypeInfo GetOrCreateModelTypeInfo(Type modelType)
+  {
+    if (!_modelTypeInfoCache.TryGetValue(modelType, out var modelTypeInfo))
+    {
+      modelTypeInfo = new ModelTypeInfo(modelType.GetTypeInfo());
+      if (ModelTypeRegistry.TryGet(modelType, out var precomputed))
+      {
+        modelTypeInfo.HasDirectAccess = precomputed.HasDirectAccess;
+        modelTypeInfo.IsLazyLoad = precomputed.IsLazyLoad;
+      }
+      else
+      {
+        modelTypeInfo.HasDirectAccess = IsEnabledAttribute(modelType, DirectAccessAttributeTypeName);
+        modelTypeInfo.IsLazyLoad = IsEnabledAttribute(modelType, LazyLoadAttributeTypeName);
+      }
+      _modelTypeInfoCache[modelType] = modelTypeInfo;
+    }
+
+    return modelTypeInfo;
+  }
+
+  private static void EnsureOpenXmlItemInfo(Type modelType, ModelTypeInfo modelTypeInfo)
+  {
+    if (modelTypeInfo.OpenXmlItemInfoInitialized)
+      return;
+
+    if (ModelTypeRegistry.TryGet(modelType, out var precomputed))
+    {
+      modelTypeInfo.OpenXmlItemAttributeCount = precomputed.OpenXmlItemAttributeCount;
+      modelTypeInfo.OpenXmlItemType = precomputed.OpenXmlItemType;
+      modelTypeInfo.OpenXmlItemInfoInitialized = true;
+      return;
+    }
+
+    var attrs = modelType.CustomAttributes
+      .Where(a => a.AttributeType.FullName == OpenXmlItemAttributeTypeName)
+      .ToArray();
+
+    modelTypeInfo.OpenXmlItemAttributeCount = attrs.Length;
+    if (attrs.Length > 0)
+    {
+      var arg = attrs[0].ConstructorArguments.FirstOrDefault();
+      if (arg.ArgumentType == typeof(Type) && arg.Value is Type openXmlItemType)
+        modelTypeInfo.OpenXmlItemType = openXmlItemType;
+    }
+
+    modelTypeInfo.OpenXmlItemInfoInitialized = true;
+  }
+
+  /// <summary>
+  /// Gets a value indicating whether DirectAccess is enabled for the specified model type.
+  /// </summary>
+  /// <param name="modelType">Model type to inspect.</param>
+  /// <returns>true when DirectAccess is enabled; otherwise false.</returns>
+  public static bool HasDirectAccess(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    return info.HasDirectAccess;
+  }
+
+  /// <summary>
+  /// Gets a value indicating whether LazyLoad is enabled for the specified model type.
+  /// </summary>
+  /// <param name="modelType">Model type to inspect.</param>
+  /// <returns>true when LazyLoad is enabled; otherwise false.</returns>
+  public static bool IsLazyLoad(Type modelType)
+  {
+    var info = GetOrCreateModelTypeInfo(modelType);
+    return info.IsLazyLoad;
+  }
+
+  private static bool IsEnabledAttribute(Type modelType, string attributeTypeFullName)
+  {
+    var attr = modelType.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
+    if (attr is null)
+      return false;
+
+    if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(bool)
+        && attr.ConstructorArguments[0].Value is bool enabled)
+      return enabled;
+
+    return true;
+  }
+
+  private static string? GetTypeMethodName(Type modelType, string attributeTypeFullName)
+  {
+    for (var current = modelType; current != null; current = current.BaseType)
+    {
+      var attr = current.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
+      if (attr is null)
+        continue;
+
+      if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(string)
+          && attr.ConstructorArguments[0].Value is string constructorName && !string.IsNullOrEmpty(constructorName))
+        return constructorName;
+
+      foreach (var namedArgument in attr.NamedArguments)
+      {
+        if (namedArgument.MemberName == "MethodName" && namedArgument.TypedValue.Value is string namedName
+            && !string.IsNullOrEmpty(namedName))
+          return namedName;
+      }
+    }
+
+    return null;
+  }
+
+  private static (string? PropertyName, bool DirectAccess) GetOpenXmlPropertyInfo(PropertyInfo property)
+  {
+    var attr = property.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == OpenXmlPropertyAttributeTypeName);
+    if (attr is null)
+      return (null, false);
+
+    string? propertyName = null;
+    var constructorArguments = attr.ConstructorArguments;
+    if (constructorArguments.Count == 1 && constructorArguments[0].ArgumentType == typeof(string))
+      propertyName = constructorArguments[0].Value as string;
+    else if (constructorArguments.Count >= 2 && constructorArguments[1].ArgumentType == typeof(string))
+      propertyName = constructorArguments[1].Value as string;
+
+    bool directAccess = false;
+    foreach (var namedArgument in attr.NamedArguments)
+    {
+      if (namedArgument.MemberName == nameof(OpenXmlPropertyAttribute.DirectAccess) &&
+          namedArgument.TypedValue.Value is bool b)
+      {
+        directAccess = b;
+        break;
+      }
+    }
+
+    return (propertyName, directAccess);
+  }
+
+  private static Type? GetOpenXmlElementCollectionType(PropertyInfo property)
+  {
+    var attr = property.CustomAttributes
+      .FirstOrDefault(a => a.AttributeType.FullName == OpenXmlElementCollectionAttributeTypeName);
+    if (attr is null)
+      return null;
+
+    if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(Type) &&
+        attr.ConstructorArguments[0].Value is Type openXmlType)
+      return openXmlType;
+
+    return null;
+  }
+
 }

@@ -177,8 +177,9 @@ public static class TestHelper
       return result;
     }
 
-    foreach (var property in comparedType.GetProperties()
-               .Where(p => p.GetCustomAttributeDiag<DataMemberAttribute>() != null))
+    foreach (var property in comparedType.GetModelPropertiesInfo().Properties
+               .Where(p => p.IsDataMember)
+               .Select(p => p.PropertyInfo))
     {
       var propName = /*property.DeclaringType?.Name +"."+ */property.Name;
       var obj1Value = property.GetValue(obj1);
@@ -284,9 +285,10 @@ public static class TestHelper
     if (instance == null)
       throw new ArgumentNullException(nameof(instance));
     //Debug.WriteLine($"Populating test data for instance of type {instance.GetType().Name}");
-    var properties = instance.GetType().GetProperties()
-      .Where(prop => prop.GetCustomAttributeDiag<DataMemberAttribute>() != null
-      && prop.GetCustomAttributeDiag<ObsoleteAttribute>() == null);
+    var properties = instance.GetType().GetModelPropertiesInfo().Properties
+      .Where(prop => prop.IsDataMember
+      && prop.PropertyInfo.GetCustomAttributeDiag<ObsoleteAttribute>() == null)
+      .Select(prop => prop.PropertyInfo);
     foreach (var prop in properties)
     {
       var propType = prop.PropertyType.GetNotNullableType();

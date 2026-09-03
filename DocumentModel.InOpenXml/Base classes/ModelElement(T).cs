@@ -16,7 +16,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   protected ModelElement()
   {
-    _HasDirectAccess = this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>()?.IsEnabled == true;
+    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
     if (_HasDirectAccess)
     {
       if (!typeof(OpenXmlType).IsAbstract)
@@ -33,7 +33,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if the element has no parent.</param>
   protected ModelElement(ModelElement parent) : base(parent)
   {
-    _HasDirectAccess = this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>()?.IsEnabled == true;
+    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
   }
 
   /// <summary>
@@ -43,7 +43,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
   protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
-    _HasDirectAccess = this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>(true)?.IsEnabled == true;
+    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
     SetBackstageObject((OpenXmlType?)openXmlElement, null);
   }
 
@@ -54,7 +54,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name = "openXmlElement">The OpenXml element to wrap and synchronize with. It can't be null</param>
   protected ModelElement(DX.OpenXmlElement openXmlElement)
   {
-    _HasDirectAccess = this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>()?.IsEnabled == true;
+    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
     SetBackstageObject((OpenXmlType)openXmlElement, null);
   }
 

@@ -73,7 +73,10 @@ public static class ModelObjectComparer
       else
       {
         var canCheck = false;
-        var props = checkedType.GetProperties().Where(prop => prop.GetCustomAttribute<DataMemberAttribute>() != null).ToArray();
+        var props = checkedType.GetModelPropertiesInfo().Properties
+          .Where(prop => prop.IsDataMember)
+          .Select(prop => prop.PropertyInfo)
+          .ToArray();
         if (props.Length > 0)
         {
           canCheck = true;

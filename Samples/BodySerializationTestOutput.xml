@@ -22,6 +22,11 @@
         <w:FooterReference type="Default" id="rId10" />
         <w:FooterReference type="First" id="rId11" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="34 pt" footer="34 pt" gutter="0" />
+      <pageNumberType format="LowerRoman" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
     </sectionProperties>
     <tabs>
       <w:TabStop type="Left" position="166.55 pt" />
@@ -1783,6 +1788,11 @@
       <footerReferences>
         <w:FooterReference type="Default" id="rId16" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.45 pt" footer="34 pt" gutter="0" />
+      <pageNumberType format="LowerRoman" start="1" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
     </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
@@ -9359,7 +9369,13 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="782E7514" textId="77777777" rsidParagraphAddition="00240B37" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00240B37">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <sectionProperties rsidR="00240B37" rsidSect="0082038E" />
+    <sectionProperties rsidR="00240B37" rsidSect="0082038E">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
+      <pageNumberType start="1" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
+    </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="41C6CA36" textId="56CFAD0B" rsidParagraphAddition="00240B37" rsidParagraphProperties="00240B37" rsidRunAdditionDefault="00240B37" rsidParagraphMarkRevision="00001019">
@@ -22547,6 +22563,10 @@
       <footerReferences>
         <w:FooterReference type="Default" id="rId67" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
     </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
@@ -40465,6 +40485,9 @@
       <footerReferences>
         <w:FooterReference type="Default" id="rId138" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
+      <columns space="35.4 pt" />
     </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
@@ -49428,7 +49451,11 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="026500D4" textId="77777777" rsidParagraphAddition="009B061F" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="009B061F">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <sectionProperties rsidR="009B061F" rsidSect="00CA0AEF" />
+    <sectionProperties rsidR="009B061F" rsidSect="00CA0AEF">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
+      <columns space="35.4 pt" />
+    </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="571D6D04" textId="06839E85" rsidParagraphAddition="00A95873" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00A95873">
@@ -62739,7 +62766,11 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2012DA41" textId="71C2689E" rsidParagraphAddition="004F3BF4" rsidParagraphProperties="004F3BF4" rsidRunAdditionDefault="004F3BF4">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <sectionProperties rsidR="004F3BF4" rsidSect="009B061F" />
+    <sectionProperties rsidR="004F3BF4" rsidSect="009B061F">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
+      <columns space="35.4 pt" />
+    </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0E4BB839" textId="77777777" rsidParagraphAddition="005577F7" rsidParagraphProperties="005577F7" rsidRunAdditionDefault="005577F7">
@@ -68370,6 +68401,9 @@
       <footerReferences>
         <w:FooterReference type="Default" id="rId390" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
+      <columns space="35.4 pt" />
     </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
@@ -73329,7 +73363,11 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="79F709CB" textId="7AF54C10" rsidParagraphAddition="00B6111E" rsidParagraphProperties="00992309" rsidRunAdditionDefault="00B6111E">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <sectionProperties rsidR="00B6111E" rsidSect="00992309" />
+    <sectionProperties rsidR="00B6111E" rsidSect="00992309">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
+      <columns space="35.4 pt" />
+    </sectionProperties>
   </paragraphProperties>
   <w:Run>
     <w:Text text="Spośród dziesięciu obszarów wiedzy, które obejmuje " />
@@ -79805,6 +79843,10 @@
       <footerReferences>
         <w:FooterReference type="Default" id="rId418" />
       </footerReferences>
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
     </sectionProperties>
   </paragraphProperties>
   <w:Run>
@@ -92374,7 +92416,12 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="14EDC628" textId="77777777" rsidParagraphAddition="00CE14CA" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="00CE14CA">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <sectionProperties rsidR="00CE14CA" rsidSect="00CD7E28" />
+    <sectionProperties rsidR="00CE14CA" rsidSect="00CD7E28">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
+    </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4E8A20C5" textId="4577831D" rsidParagraphAddition="008B4431" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="008B4431">
@@ -92575,7 +92622,12 @@
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="34FD282A" textId="69F72D31" rsidParagraphAddition="000C35E4" rsidParagraphProperties="000C35E4" rsidRunAdditionDefault="000C35E4">
   <paragraphProperties paragraphStyleId="NormalIndent" leftIndent="0">
-    <sectionProperties rsidR="000C35E4" rsidSect="00CE14CA" />
+    <sectionProperties rsidR="000C35E4" rsidSect="00CE14CA">
+      <pageSize width="595.3 pt" height="841.9 pt" />
+      <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
+      <columns space="35.4 pt" />
+      <docGrid linePitch="16.3 pt" />
+    </sectionProperties>
   </paragraphProperties>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1A6284FC" textId="13621646" rsidParagraphAddition="008666FE" rsidParagraphProperties="008A6CA4" rsidRunAdditionDefault="008666FE" rsidParagraphMarkRevision="00001019">

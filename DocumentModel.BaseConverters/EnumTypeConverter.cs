@@ -191,7 +191,19 @@ public static partial class EnumTypeConverter
         string? mappedName = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType)?.EnumValueName;
         ;
         if (mappedName == null)
-          mappedName = modelEnumField.GetCustomAttributeDiag<OpenXmlPropertyAttribute>()?.PropertyName;
+        {
+          var openXmlPropertyAttribute = modelEnumField.CustomAttributes
+            .FirstOrDefault(a => a.AttributeType.FullName == "DocumentModel.OpenXmlPropertyAttribute");
+          if (openXmlPropertyAttribute != null)
+          {
+            if (openXmlPropertyAttribute.ConstructorArguments.Count == 1 &&
+                openXmlPropertyAttribute.ConstructorArguments[0].ArgumentType == typeof(string))
+              mappedName = openXmlPropertyAttribute.ConstructorArguments[0].Value as string;
+            else if (openXmlPropertyAttribute.ConstructorArguments.Count >= 2 &&
+                     openXmlPropertyAttribute.ConstructorArguments[1].ArgumentType == typeof(string))
+              mappedName = openXmlPropertyAttribute.ConstructorArguments[1].Value as string;
+          }
+        }
         if (mappedName == null || mappedName == string.Empty)
           mappedName = modelEnumField.Name;
         if (!openXmlEnumProperties.TryGetValue(mappedName, out var openXmlProperty))

@@ -69,7 +69,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   protected ValueCollection(ModelElement parent, DX.OpenXmlElement? openXmlElement = null) : base(parent)
   {
     DataSource = openXmlElement;
-    if (SourceOpenXmlCompositeElement != null && this.GetType().GetCustomAttributeDiag<DirectAccessAttribute>() == null)
+    if (SourceOpenXmlCompositeElement != null && !ModelTypeMapping.HasDirectAccess(this.GetType()))
       LoadData(SourceOpenXmlCompositeElement, "Create");
     InitCollectionChangedEventHandler();
   }

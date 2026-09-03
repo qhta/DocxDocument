@@ -16,8 +16,38 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   public ModelPropertiesInfo? ModelPropertiesInfo { get; set; }
 
   /// <summary>
+  /// Gets or sets a value indicating whether the model type has <see cref="DirectAccessAttribute"/> specified.
+  /// </summary>
+  public bool HasDirectAccess { get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether the model type has <see cref="LazyLoadAttribute"/> specified
+  /// </summary>  
+  public bool IsLazyLoad { get; set; }
+
+  /// <summary>
+  /// Gets or sets the <see cref="MethodInfo"/> for the load method associated with the model type.
+  /// </summary>
+  public MethodInfo? LoadMethod { get; set; }
+
+  /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model type.
   /// </summary>
   public MethodInfo? UpdateMethod { get; set; }
+
+  /// <summary>
+  /// Gets or sets the number of <see cref="OpenXmlItemAttribute"/> instances defined for the model type.
+  /// </summary>
+  public int OpenXmlItemAttributeCount { get; set; }
+
+  /// <summary>
+  /// Gets or sets the mapped OpenXml item type from <see cref="OpenXmlItemAttribute"/>, if any.
+  /// </summary>
+  public Type? OpenXmlItemType { get; set; }
+
+  /// <summary>
+  /// Gets or sets a value indicating whether OpenXml item metadata has been initialized.
+  /// </summary>
+  public bool OpenXmlItemInfoInitialized { get; set; }
 
 }

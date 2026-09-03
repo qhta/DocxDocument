@@ -125,7 +125,10 @@ public class ReadWriteTest : ReadTest
       using (var sourceDocument = DM.Document.Open(sourceFile, false))
       using (var targetDocument = DM.Document.Create(targetFile))
       {
-        var props = typeof(DM.BuiltInProperties).GetProperties().Where(p => p.GetCustomAttribute<DataMemberAttribute>() != null).ToArray();
+        var props = typeof(DM.BuiltInProperties).GetModelPropertiesInfo().Properties
+          .Where(p => p.IsDataMember)
+          .Select(p => p.PropertyInfo)
+          .ToArray();
         foreach (var property in props)
         {
           var val = property.GetValue(sourceDocument.BuiltInProperties);
@@ -181,7 +184,10 @@ public class ReadWriteTest : ReadTest
     {
       using (var targetDocument = DM.Document.Create(targetFile))
       {
-        var props = typeof(DM.BuiltInProperties).GetProperties().Where(p => p.GetCustomAttribute<DataMemberAttribute>() != null).ToArray();
+        var props = typeof(DM.BuiltInProperties).GetModelPropertiesInfo().Properties
+          .Where(p => p.IsDataMember)
+          .Select(p => p.PropertyInfo)
+          .ToArray();
         int n = 0;
         foreach (var prop in props)
         {
@@ -223,7 +229,10 @@ public class ReadWriteTest : ReadTest
     {
       using (var targetDocument = DM.Document.Create(targetFile))
       {
-        var props = typeof(DMW.DocumentSettings).GetProperties().Where(p => p.GetCustomAttribute<DataMemberAttribute>() != null).ToArray();
+        var props = typeof(DMW.DocumentSettings).GetModelPropertiesInfo().Properties
+          .Where(p => p.IsDataMember)
+          .Select(p => p.PropertyInfo)
+          .ToArray();
         foreach (var prop in props)
         {
           object? val = GenerateValue(prop);
@@ -368,7 +377,10 @@ public class ReadWriteTest : ReadTest
       if (constructor == null)
         throw new InvalidProgramException($"Property type {aType} should have parameterless constructor");
       var value = constructor.Invoke(new object[0]);
-      var props = aType.GetProperties().Where(p => p.GetCustomAttribute<DataMemberAttribute>() != null).ToArray();
+      var props = aType.GetModelPropertiesInfo().Properties
+        .Where(p => p.IsDataMember)
+        .Select(p => p.PropertyInfo)
+        .ToArray();
       foreach (var prop in props)
       {
         //if (prop1.Name=="CryptographicProviderTypeExtSource")
