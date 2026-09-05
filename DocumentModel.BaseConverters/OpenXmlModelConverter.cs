@@ -123,7 +123,7 @@ public static partial class OpenXmlModelConverter
     {
       var modelObject = Activator.CreateInstance(modelType)!;
       if (modelObject is ILoadable loadable)
-        loadable.TryLoadData(openXmlObject, null);
+        loadable.LoadData(openXmlObject, null);
       return modelObject;
     }
   }
@@ -152,10 +152,37 @@ public static partial class OpenXmlModelConverter
     if (openXmlType.Name == "PageSize" && openXmlObject != null)
       Debug.Assert(true);
     if (openXmlObject != null)
-      LoadData(modelObject, openXmlObject);
+      TryLoadData(modelObject, openXmlObject);
     return (ModelElementType?)modelObject;
   }
 
+  /// <summary>
+  /// Generic version of ConvertFrom that converts a collection of OpenXML elements to an instance of the specified model type.
+  /// </summary>
+  /// <typeparam name="ModelElementType">Type of the output model value</typeparam>
+  /// <typeparam name="OpenXmlElementType">Type of the OpenXml element to find.</typeparam>
+  /// <param name="openXmlObject">The collection of OpenXML elements to convert. Can be null.</param>
+  /// <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
+  public static ModelElementType? ConvertFrom<ModelElementType, OpenXmlElementType>(IEnumerable<OpenXmlElementType>? openXmlObject)
+  {
+    var modelType = typeof(ModelElementType).GetNotNullableType();
+    var openXmlType = typeof(OpenXmlElementType).GetNotNullableType();
+
+
+    if (ConvertFromOpenXmlDelegates.TryGetValue(modelType, out var convertFromOpenXml) ||
+        ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
+      return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType);
+
+    //if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementType>(openXmlObject, out var result))
+    //  return result;
+
+    var modelObject = Activator.CreateInstance(modelType)!;
+    if (openXmlType.Name == "FooterReferences" && openXmlObject != null)
+      Debug.Assert(true);
+    if (openXmlObject != null)
+      TryLoadData(modelObject, openXmlObject);
+    return (ModelElementType?)modelObject;
+  }
 
   /// <summary>
   /// Updates the properties of the specified model object by synchronizing their values with the corresponding Open XML
@@ -615,7 +642,7 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <param name="modelObject">The target model object that will receive the loaded data.</param>
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
-  public static bool LoadData(object modelObject, object openXmlObject)
+  public static bool TryLoadData(object modelObject, object openXmlObject)
   {
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();
@@ -788,7 +815,7 @@ public static partial class OpenXmlModelConverter
         else
         {
           var modelValue = Activator.CreateInstance(modelProperty.PropertyType)!;
-          (modelValue as ILoadable)?.TryLoadData(openXmlValue, null);
+          (modelValue as ILoadable)?.LoadData(openXmlValue, null);
           modelProperty.SetValue(modelObject, modelValue);
           return true;
         }

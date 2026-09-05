@@ -55,7 +55,7 @@ public class BodySerializationTest : _AbstractTestClass
 
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    //Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var totalItemsCount = 0;
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
@@ -142,7 +142,7 @@ public class BodySerializationTest : _AbstractTestClass
     }
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    //Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
     var xDocument = XDocument.Load(inputFileName);

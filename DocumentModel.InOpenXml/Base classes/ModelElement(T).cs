@@ -108,7 +108,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   }
 
   /// <summary>
-  /// Override of LoadData that loads data from the attached OpenXmlElement.
+  /// Override of TryLoadData that loads data from the attached OpenXmlElement.
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {

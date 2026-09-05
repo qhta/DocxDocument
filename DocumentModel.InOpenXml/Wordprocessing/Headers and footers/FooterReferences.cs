@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlElementCollection(typeof(DXW.FooterReference))]
 [DataContract]
 [XmlRoot("FooterReferences", Namespace = "DocumentModel.Wordprocessing")]
-public class FooterReferences : ElementCollection<FooterReference>
+public class FooterReferences : ModelElementCollection<FooterReference>
 {
 }

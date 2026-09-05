@@ -4692,6 +4692,15 @@
             <param name="openXmlObject"></param>
             <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.ConvertFrom``2(System.Collections.Generic.IEnumerable{``1})">
+            <summary>
+            Generic version of ConvertFrom that converts a collection of OpenXML elements to an instance of the specified model type.
+            </summary>
+            <typeparam name="ModelElementType">Type of the output model value</typeparam>
+            <typeparam name="OpenXmlElementType">Type of the OpenXml element to find.</typeparam>
+            <param name="openXmlObject">The collection of OpenXML elements to convert. Can be null.</param>
+            <returns>The created model object, or null if <paramref name="openXmlObject"/> is null.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.UpdateData(System.Object,System.Object,System.Type)">
             <summary>
             Updates the properties of the specified model object by synchronizing their values with the corresponding Open XML
@@ -4887,7 +4896,7 @@
             <param name="openXmlElement">The target Open XML element.</param>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.LoadData(System.Object,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryLoadData(System.Object,System.Object)">
             <summary>
             Loads data to model object from OpenXml object. This method will try to find a load method for the specified types and invoke it if available.
             </summary>
@@ -7917,15 +7926,6 @@
         <member name="M:DocumentModel.ILoadable.LoadData(System.Object,System.Object)">
             <summary>
             Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
-            </summary>
-            <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
-            <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
-            <returns>True if the data was successfully loaded; otherwise, false.</returns>
-        </member>
-        <member name="M:DocumentModel.ILoadable.TryLoadData(System.Object,System.Object)">
-            <summary>
-            Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
-            If the data cannot be loaded in current context, the method returns false and can load data later.
             </summary>
             <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
             <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>

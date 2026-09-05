@@ -32,7 +32,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   {
     if (HasDirectAccess)
     {
-      SetBackstageObject(openXmlElement, "LoadData");
+      SetBackstageObject(openXmlElement);
       return false;
     }
     return base.LoadData(openXmlElement, context);

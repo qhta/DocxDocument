@@ -63,7 +63,7 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    //Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var modelCount = modelBody.Items.Count;
     var t4 = DateTime.Now;
     if (verbose)
@@ -116,7 +116,7 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    //Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var modelCountIsEmpty = modelBody.Items.IsEmpty();
     var t4 = DateTime.Now;
     if (verbose)
@@ -166,7 +166,7 @@ public class BodyItemsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    //Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var itemsCount = 0;
     if (verbose)
       Console.WriteLine("-------------------------------------------------");

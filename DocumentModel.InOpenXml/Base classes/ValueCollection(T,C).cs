@@ -135,7 +135,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   }
 
   /// <summary>
-  /// Override of LoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
+  /// Override of TryLoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {

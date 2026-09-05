@@ -196,7 +196,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   //  base.AttachAndLoad(wordprocessingDocument);
   //  if (WordprocessingDocument == null)
   //    return;
-  //  LoadData(WordprocessingDocument);
+  //  TryLoadData(WordprocessingDocument);
   //}
   ///// <summary>
   ///// Attaches the specified WordprocessingDocument and updates the associated data.
@@ -229,7 +229,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// provided document, if available. If the relevant relationship is not present, the properties remain
   ///// unchanged.</remarks>
   ///// <param name = "document">The Document from which to load data.</param>
-  //public virtual void LoadData(DX.WordprocessingDocument document)
+  //public virtual void TryLoadData(DX.WordprocessingDocument document)
   //{
   //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageElement();
   //  if (updatedElement != null)

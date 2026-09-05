@@ -22,7 +22,11 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.FooterReference))]
-  public FooterReferences? FooterReferences { get => _FooterReferences; set => UpdateField(ref _FooterReferences, value, nameof(FooterReferences)); }
+  public FooterReferences? FooterReferences 
+  { 
+    get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageElement()); 
+    set => UpdateField(ref _FooterReferences, value, nameof(FooterReferences));
+  }
   private FooterReferences? _FooterReferences;
 
   /// <summary>

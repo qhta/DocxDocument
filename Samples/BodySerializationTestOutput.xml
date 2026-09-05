@@ -17,6 +17,11 @@
   <paragraphProperties>
     <paragraphMarkRunProperties languageEA="pl-PL" />
     <sectionProperties rsidRPr="000B1092" rsidR="000B1092" rsidSect="000B1092">
+      <footerReferences>
+        <w:FooterReference type="Even" id="rId9" />
+        <w:FooterReference type="Default" id="rId10" />
+        <w:FooterReference type="First" id="rId11" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="34 pt" footer="34 pt" gutter="0" />
       <pageNumberType format="LowerRoman" />
@@ -1777,6 +1782,12 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="094B1A74" textId="77777777" rsidParagraphAddition="00C140C5" rsidParagraphProperties="00C140C5" rsidRunAdditionDefault="00C140C5">
   <paragraphProperties paragraphStyleId="BodyText">
     <sectionProperties rsidR="00C140C5" rsidSect="000B1092">
+      <headerReferences>
+        <w:HeaderReference type="Default" id="rId15" />
+      </headerReferences>
+      <footerReferences>
+        <w:FooterReference type="Default" id="rId16" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.45 pt" footer="34 pt" gutter="0" />
       <pageNumberType format="LowerRoman" start="1" />
@@ -3628,10 +3639,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3648,10 +3659,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3672,10 +3683,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3696,10 +3707,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3720,10 +3731,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3740,10 +3751,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3764,10 +3775,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3788,10 +3799,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3812,10 +3823,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -3832,10 +3843,10 @@
   <paragraphProperties paragraphStyleId="ListBullet" spacingBefore="0" spacingAfter="0" spacingByContext="false" rightIndent="21.25 pt">
     <paragraphMarkRunProperties italic="true" italicCS="true" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="12" />
   </paragraphProperties>
@@ -7385,7 +7396,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="13BCD42D" textId="58348B14" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00C572C4" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="8422" dyaOriginal="5825" anchorId="4160FA74" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4E247C44" textId="1D2696DD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -7533,7 +7544,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3D68BEB2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="6461" dyaOriginal="3665" anchorId="4074F8AA" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7668775F" textId="560CF8B9" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -7698,7 +7709,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="21DC9187" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="9412" dyaOriginal="4350" anchorId="62745CAF" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="25C7B00D" textId="0768D665" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -22489,6 +22500,9 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5CFEF469" textId="77777777" rsidParagraphAddition="00377D49" rsidParagraphProperties="00FA6E13" rsidRunAdditionDefault="00377D49">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00377D49" rsidSect="007C1E4D">
+      <footerReferences>
+        <w:FooterReference type="Default" id="rId67" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
       <columns space="35.4 pt" />
@@ -24684,10 +24698,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6DB6335E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24698,10 +24712,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="01DD9E7B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24712,10 +24726,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2E157594" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24726,10 +24740,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="084C7EA5" textId="7E1347B5" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24746,10 +24760,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="79A33C2E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24760,10 +24774,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0648B26A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24778,10 +24792,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2DF1502B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24792,10 +24806,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1D9D5C49" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24806,10 +24820,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="38EA2E1E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24820,10 +24834,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0AF80753" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="23" />
   </paragraphProperties>
@@ -24860,10 +24874,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2041B518" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" keepNext="true">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24875,10 +24889,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="13CD2938" textId="1E34179B" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" keepNext="true">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24895,10 +24909,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="40B31878" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" keepNext="true">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24913,10 +24927,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="31BE863E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24927,10 +24941,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7530B969" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24941,10 +24955,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6945D685" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24955,10 +24969,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3743A361" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24969,10 +24983,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="38DF8BC4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -24983,10 +24997,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7301BBA3" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="24" />
   </paragraphProperties>
@@ -25010,10 +25024,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="1B77076A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25024,10 +25038,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4064354A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25038,10 +25052,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5F5D322B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25052,10 +25066,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="155A971B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25066,10 +25080,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4F63A779" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25080,10 +25094,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3D1C9D6E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25094,10 +25108,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0DD061F3" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25108,10 +25122,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0E4A6AB7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="25" />
   </paragraphProperties>
@@ -25138,10 +25152,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2ECB661F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25152,10 +25166,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4C19848F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25166,10 +25180,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="09FF3EDD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25180,10 +25194,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="201B60C1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25194,10 +25208,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="555B95FE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25208,10 +25222,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="35960EDC" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25222,10 +25236,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="58C4E2BD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25236,10 +25250,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="143B5E2E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25250,10 +25264,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4498C54E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25264,10 +25278,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="33D61CD3" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25278,10 +25292,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="381C9C2D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="26" />
   </paragraphProperties>
@@ -25313,10 +25327,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="693CCFF0" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25327,10 +25341,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5D021B8D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25341,10 +25355,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="34E7E99C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25355,10 +25369,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3FF9C30A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25370,10 +25384,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6BBC2767" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25384,10 +25398,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2C409347" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25398,10 +25412,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="445EE42F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -25412,10 +25426,10 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0764AD4E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
     <numberingProperties numberingLevelReference="Level1" numberingId="78" />
   </paragraphProperties>
@@ -34032,7 +34046,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="672C474A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="8364" dyaOriginal="5898" anchorId="251497FE" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="28B7CD55" textId="0275D70A" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -34180,7 +34194,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="640DFD48" textId="0CEA9C3F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00405C25" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="8506" dyaOriginal="6438" anchorId="2217ACC3" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="07BA940B" textId="0B9AC233" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -34536,7 +34550,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="46408697" textId="09AC2B57" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00E53D6D" rsidRunAdditionDefault="00405C25" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="6663" dyaOriginal="8600" anchorId="014B853E" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="3478361C" textId="51DF7ECA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="004B4D18" rsidParagraphMarkRevision="00001019">
@@ -34782,7 +34796,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7D810CCE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" justification="Center" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="7797" dyaOriginal="11999" anchorId="49434B2D" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5AD54826" textId="20AD2814" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
@@ -34834,7 +34848,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="77F661D7" textId="7AB6208C" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00CF02BA">
   <paragraphProperties paragraphStyleId="NormalIndent" />
   <w:Run rsidProps="00001019">
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="8506" dyaOriginal="6409" anchorId="35A7EB45" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="380B8C14" textId="188CCA81" rsidParagraphAddition="00E96225" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -40246,6 +40260,9 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="69C16E35" textId="77777777" rsidParagraphAddition="00CA0AEF" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00CA0AEF">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="00CA0AEF" rsidSect="00992309">
+      <footerReferences>
+        <w:FooterReference type="Default" id="rId138" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
       <columns space="35.4 pt" />
@@ -42936,7 +42953,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4DEAE02E" textId="595E47A1" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00C223C9" rsidRunAdditionDefault="00C223C9" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="7797" dyaOriginal="2636" anchorId="0F7A434F" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0EE377D8" textId="10FBC52F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -50172,7 +50189,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="12901290" textId="6FDD7F1E" rsidParagraphAddition="00C408B0" rsidParagraphProperties="00C408B0" rsidRunAdditionDefault="00946047" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="6402" dyaOriginal="845" anchorId="3864F0A8" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="55DD1FBE" textId="71B1384D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -50520,7 +50537,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7287AD01" textId="7A46AF50" rsidParagraphAddition="00C408B0" rsidParagraphProperties="00C408B0" rsidRunAdditionDefault="00C408B0" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="6942" dyaOriginal="1496" anchorId="71D9E360" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="048480BA" textId="7575F900" rsidParagraphAddition="002441A7" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -51332,7 +51349,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="4CAD77D4" textId="77777777" rsidParagraphAddition="002D6009" rsidParagraphProperties="002D6009" rsidRunAdditionDefault="002D6009">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="8487" dyaOriginal="2985" anchorId="17BF0869" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="6B2F78E5" textId="66273C90" rsidParagraphAddition="00F92EC7" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00001019">
@@ -61569,10 +61586,10 @@
   <paragraphProperties paragraphStyleId="NormalIndent">
     <paragraphMarkRunProperties italic="true" italicCS="false" />
     <borders>
-      <topBorder width="0.2 pt" space="0.05 pt" />
-      <leftBorder width="0.2 pt" space="0.2 pt" />
-      <bottomBorder width="0.2 pt" space="0.05 pt" />
-      <rightBorder width="0.2 pt" space="0.2 pt" />
+      <topBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <leftBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
+      <bottomBorder type="Single" color="auto" width="0.2 pt" space="0.05 pt" />
+      <rightBorder type="Single" color="auto" width="0.2 pt" space="0.2 pt" />
     </borders>
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -67869,6 +67886,9 @@
   <paragraphProperties paragraphStyleId="NormalIndent" leftIndent="0">
     <paragraphMarkRunProperties language="en-US" />
     <sectionProperties rsidR="005577F7" rsidSect="004B6FA3">
+      <footerReferences>
+        <w:FooterReference type="Default" id="rId390" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="35.4 pt" gutter="0" />
       <columns space="35.4 pt" />
@@ -74229,7 +74249,7 @@
   </paragraphProperties>
   <w:Run>
     <runProperties language="en-US" />
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="7542" dyaOriginal="4270" anchorId="21BD29E5" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0B851F1C" textId="6DD53603" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="007A1A24">
@@ -74357,7 +74377,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="2DEA29E7" textId="5A998B1D" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="00C032A1">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="7938" dyaOriginal="6529" anchorId="1884909F" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="0B565CE9" textId="1B59BE80" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="00900CAB">
@@ -74558,7 +74578,7 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="7EB358FC" textId="4D7017C1" rsidParagraphAddition="00FD3908" rsidParagraphProperties="00FD3908" rsidRunAdditionDefault="0049682B">
   <paragraphProperties paragraphStyleId="Figure" />
   <w:Run>
-    <w:EmbeddedObject />
+    <w:EmbeddedObject dxaOriginal="7407" dyaOriginal="1683" anchorId="32160532" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="5AA0B199" textId="6AC5201B" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7">
@@ -78950,6 +78970,9 @@
 <w:Paragraph xmlns="DocumentModel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:w="DocumentModel.Wordprocessing" xmlns:d="DocumentModel.Drawings" xmlns:wd="DocumentModel.Wordprocessing.Drawings" xmlns:dw="DocumentModel.Drawings.Wordprocessing" xmlns:m="DocumentModel.Math" xmlns:pr="DocumentModel.Properties" paragraphId="559C329B" textId="7E1F0AA6" rsidParagraphAddition="0092171E" rsidParagraphProperties="0092171E" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
     <sectionProperties rsidR="0092171E" rsidSect="00B6111E">
+      <footerReferences>
+        <w:FooterReference type="Default" id="rId418" />
+      </footerReferences>
       <pageSize width="595.3 pt" height="841.9 pt" />
       <pageMargin top="70.85 pt" right="70.85 pt" bottom="70.85 pt" left="70.85 pt" header="35.4 pt" footer="34 pt" gutter="0" />
       <columns space="35.4 pt" />

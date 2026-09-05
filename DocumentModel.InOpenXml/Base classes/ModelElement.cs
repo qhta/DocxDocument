@@ -241,6 +241,27 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     return OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>()
       .FirstOrDefault());
   }
+
+  /// <summary>
+  /// Gets a collection of elements of the specified OpenXmlType from OpenXmlCompositeElement and converts them to ModelType.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <typeparam name="OpenXmlType">Type of the OpenXml element to find.</typeparam>
+  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
+  /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
+  /// <returns>The collection of elements of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
+  protected ModelType? GetElementCollection<ModelType, OpenXmlType>(ref ModelType? field,
+    DX.OpenXmlCompositeElement? openXmlParentElement)
+    where OpenXmlType : DX.OpenXmlElement
+  {
+    if (field != null)
+      return field;
+    if (openXmlParentElement == null)
+      return default;
+
+    return OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>());
+  }
+
   /// <summary>
   /// Gets or creates the first element of the specified OpenXmlType from OpenXmlCompositeElement and converts it to ModelType.
   /// </summary>
@@ -645,7 +666,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
 
   /// <summary>
   /// Attempts to load data into the current model element from the specified Open XML object.
-  /// This method calls the LoadData method and returns its result, allowing for a more flexible approach to data loading that can be overridden in derived classes.
+  /// This method calls the TryLoadData method and returns its result, allowing for a more flexible approach to data loading that can be overridden in derived classes.
   /// </summary>
   /// <param name="openXmlObject">The Open XML object to load data from.</param>
   /// <param name="context">An optional context object for the load operation.</param>
@@ -653,7 +674,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual bool TryLoadData(object openXmlObject, object? context) => LoadData(openXmlObject, context);
 
   /// <summary>
-  /// This method wraps the virtual LoadData method to be called on initialization of the model element. 
+  /// This method wraps the virtual TryLoadData method to be called on initialization of the model element. 
   /// </summary>
   /// <param name="openXmlElement">The Open XML element to load data from.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
@@ -678,7 +699,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       return false;
     SetIsLoading(true);
     SetBackstageObject(openXmlObject);
-    OpenXmlModelConverter.LoadData(this, openXmlObject);
+    OpenXmlModelConverter.TryLoadData(this, openXmlObject);
     SetIsLoading(false);
     SetIsLoaded(true);
     return true;

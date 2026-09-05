@@ -68,7 +68,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
       }
       else
       {
-        //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and LoadData method.");
+        //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and TryLoadData method.");
         modelObject = Activator.CreateInstance<ItemType>();
         if (modelObject is ILoadable loadable)
           loadable.LoadData(openXmlElement, context);
