@@ -15,7 +15,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Axis))]
   public AxisType? Axis
   {
-    get => _Axis ??= GetValueProperty<AxisType>(GetBackstageElement()?.Axis);
+    get => GetValueProperty<AxisType>(ref _Axis, GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
+    get => GetValueProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
 
@@ -41,7 +41,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.HideLastTrans))]
   public Boolean? HideLastTrans
   {
-    get => _HideLastTrans ??= GetValueProperty<bool>(GetBackstageElement()?.HideLastTrans);
+    get => GetValueProperty<bool>(ref _HideLastTrans, GetBackstageElement()?.HideLastTrans);
     set => UpdateField(ref _HideLastTrans, value);
   }
 
@@ -54,7 +54,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Start))]
   public Int32? Start
   {
-    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
+    get => GetValueProperty<int>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
 
@@ -67,7 +67,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Count))]
   public UInt32? Count
   {
-    get => _Count ??= GetValueProperty<uint>(GetBackstageElement()?.Count);
+    get => GetValueProperty<uint>(ref _Count, GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value);
   }
 
@@ -80,7 +80,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.Step))]
   public Int32? Step
   {
-    get => _Step ??= GetValueProperty<int>(GetBackstageElement()?.Step);
+    get => GetValueProperty<int>(ref _Step, GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value);
   }
 

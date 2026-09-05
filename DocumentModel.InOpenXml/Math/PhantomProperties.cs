@@ -20,7 +20,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ShowPhantom))]
   public bool? ShowPhantom
   {
-    get => _ShowPhantom ??= GetValueProperty<bool>(GetBackstageElement()?.ShowPhantom);
+    get => GetValueProperty<bool>(ref _ShowPhantom, GetBackstageElement()?.ShowPhantom);
     set => UpdateField(ref _ShowPhantom, value);
   }
 
@@ -38,7 +38,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroWidth))]
   public bool? ZeroWidth
   {
-    get => _ZeroWidth ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroWidth);
+    get => GetValueProperty<bool>(ref _ZeroWidth, GetBackstageElement()?.ZeroWidth);
     set => UpdateField(ref _ZeroWidth, value);
   }
 
@@ -56,7 +56,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroAscent))]
   public bool? ZeroAscent
   {
-    get => _ZeroAscent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroAscent);
+    get => GetValueProperty<bool>(ref _ZeroAscent, GetBackstageElement()?.ZeroAscent);
     set => UpdateField(ref _ZeroAscent, value);
   }
 
@@ -74,7 +74,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.ZeroDescent))]
   public bool? ZeroDescent
   {
-    get => _ZeroDescent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroDescent);
+    get => GetValueProperty<bool>(ref _ZeroDescent, GetBackstageElement()?.ZeroDescent);
     set => UpdateField(ref _ZeroDescent, value);
   }
 
@@ -95,7 +95,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   [OpenXmlProperty(nameof(DXM.PhantomProperties.Transparent))]
   public bool? Transparent
   {
-    get => _Transparent ??= GetValueProperty<bool>(GetBackstageElement()?.Transparent);
+    get => GetValueProperty<bool>(ref _Transparent, GetBackstageElement()?.Transparent);
     set => UpdateField(ref _Transparent, value);
   }
 

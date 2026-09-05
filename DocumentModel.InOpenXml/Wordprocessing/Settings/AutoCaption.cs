@@ -17,14 +17,14 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
 
   /// <summary>
-  /// Specifies the caption defined in using the caption element (�17.15.1.16) which shall be
+  /// Specifies the caption defined in using the caption element (ďż˝17.15.1.16) which shall be
   /// used to automatically label a given type of object inserted in a WordprocessingML
   /// document. The caption settings are linked by matching the value of this attribute with
   /// the name attribute of the corresponding caption element.
@@ -33,7 +33,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   [OpenXmlProperty(nameof(DXW.AutoCaption.Caption))]
   public string? Caption
   {
-    get => _Caption ??= GetStringProperty(GetBackstageElement()?.Caption);
+    get => GetStringProperty(ref _Caption, GetBackstageElement()?.Caption);
     set => UpdateStringField(ref _Caption, value);
   }
 

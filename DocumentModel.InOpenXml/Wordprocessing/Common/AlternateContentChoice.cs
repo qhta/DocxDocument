@@ -44,7 +44,7 @@ public partial class
   [OpenXmlProperty(nameof(DX.AlternateContentChoice.Requires))]
   public string? Requires
   {
-    get => _Requires ??= GetStringProperty(GetBackstageElement()?.Requires);
+    get => GetStringProperty(ref _Requires, GetBackstageElement()?.Requires);
     set => UpdateStringField(ref _Requires, value);
   }
   private string? _Requires;

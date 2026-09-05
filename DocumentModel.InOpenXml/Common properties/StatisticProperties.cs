@@ -97,7 +97,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Pages))]
   public int? Pages
   {
-    get => _Pages ??= GetValueProperty<int>(OpenXmlProperties?.Pages);
+    get => GetValueProperty<int>(ref _Pages, OpenXmlProperties?.Pages);
     set => UpdateField(ref _Pages, value);
   }
   private int? _Pages;
@@ -110,7 +110,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Words))]
   public int? Words
   {
-    get => _Words ??= GetValueProperty<int>(OpenXmlProperties?.Words);
+    get => GetValueProperty<int>(ref _Words, OpenXmlProperties?.Words);
     set => UpdateField(ref _Words, value);
   }
   private int? _Words;
@@ -123,7 +123,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Characters))]
   public int? Characters
   {
-    get => _Characters ??= GetValueProperty<int>(OpenXmlProperties?.Characters);
+    get => GetValueProperty<int>(ref _Characters, OpenXmlProperties?.Characters);
     set => UpdateField(ref _Characters, value);
   }
   private int? _Characters;
@@ -136,7 +136,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Lines))]
   public int? Lines
   {
-    get => _Lines ??= GetValueProperty<int>(OpenXmlProperties?.Lines);
+    get => GetValueProperty<int>(ref _Lines, OpenXmlProperties?.Lines);
     set => UpdateField(ref _Lines, value);
   }
   private int? _Lines;
@@ -149,7 +149,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Paragraphs))]
   public int? Paragraphs
   {
-    get => _Paragraphs ??= GetValueProperty<int>(OpenXmlProperties?.Paragraphs);
+    get => GetValueProperty<int>(ref _Paragraphs, OpenXmlProperties?.Paragraphs);
     set => UpdateField(ref _Paragraphs, value);
   }
   private int? _Paragraphs;
@@ -162,7 +162,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.CharactersWithSpaces))]
   public int? CharactersWithSpaces
   {
-    get => _CharactersWithSpaces ??= GetValueProperty<int>(OpenXmlProperties?.CharactersWithSpaces);
+    get => GetValueProperty<int>(ref _CharactersWithSpaces, OpenXmlProperties?.CharactersWithSpaces);
     set => UpdateField(ref _CharactersWithSpaces, value);
   }
   private int? _CharactersWithSpaces;
@@ -175,7 +175,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Slides))]
   public int? Slides
   {
-    get => _Slides ??= GetValueProperty<int>(OpenXmlProperties?.Slides);
+    get => GetValueProperty<int>(ref _Slides, OpenXmlProperties?.Slides);
     set => UpdateField(ref _Slides, value);
   }
   private int? _Slides;
@@ -188,7 +188,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Notes))]
   public int? Notes
   {
-    get => _Notes ??= GetValueProperty<int>(OpenXmlProperties?.Notes);
+    get => GetValueProperty<int>(ref _Notes, OpenXmlProperties?.Notes);
     set => UpdateField(ref _Notes, value);
   }
   private int? _Notes;
@@ -201,7 +201,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HiddenSlides))]
   public int? HiddenSlides
   {
-    get => _HiddenSlides ??= GetValueProperty<int>(OpenXmlProperties?.HiddenSlides);
+    get => GetValueProperty<int>(ref _HiddenSlides, OpenXmlProperties?.HiddenSlides);
     set => UpdateField(ref _HiddenSlides, value);
   }
   private int? _HiddenSlides;
@@ -214,7 +214,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.MultimediaClips))]
   public int? MultimediaClips
   {
-    get => _MultimediaClips ??= GetValueProperty<int>(OpenXmlProperties?.MultimediaClips);
+    get => GetValueProperty<int>(ref _MultimediaClips, OpenXmlProperties?.MultimediaClips);
     set => UpdateField(ref _MultimediaClips, value);
   }
   private int? _MultimediaClips;
@@ -228,7 +228,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.TotalTime))]
   public int? TotalTime
   {
-    get => _TotalTime ??= GetValueProperty<int>(OpenXmlProperties?.TotalTime);
+    get => GetValueProperty<int>(ref _TotalTime, OpenXmlProperties?.TotalTime);
     set => UpdateField(ref _TotalTime, value);
   }
   private int? _TotalTime;

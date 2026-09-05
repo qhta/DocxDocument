@@ -23,7 +23,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowItemImage))]
   public Boolean? ShowItemImage
   {
-    get => _ShowItemImage ??= GetValueProperty<bool>(GetBackstageElement()?.ShowItemImage);
+    get => GetValueProperty<bool>(ref _ShowItemImage, GetBackstageElement()?.ShowItemImage);
     set => UpdateField(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
@@ -35,7 +35,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemCount))]
   public String? GetItemCount
   {
-    get => _GetItemCount ??= GetStringProperty(GetBackstageElement()?.GetItemCount);
+    get => GetStringProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
     set => UpdateStringField(ref _GetItemCount, value);
   }
   private String? _GetItemCount;
@@ -47,7 +47,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemLabel))]
   public String? GetItemLabel
   {
-    get => _GetItemLabel ??= GetStringProperty(GetBackstageElement()?.GetItemLabel);
+    get => GetStringProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
     set => UpdateStringField(ref _GetItemLabel, value);
   }
   private String? _GetItemLabel;
@@ -59,7 +59,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemScreentip))]
   public String? GetItemScreentip
   {
-    get => _GetItemScreentip ??= GetStringProperty(GetBackstageElement()?.GetItemScreentip);
+    get => GetStringProperty(ref _GetItemScreentip, GetBackstageElement()?.GetItemScreentip);
     set => UpdateStringField(ref _GetItemScreentip, value);
   }
   private String? _GetItemScreentip;
@@ -71,7 +71,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemSupertip))]
   public String? GetItemSupertip
   {
-    get => _GetItemSupertip ??= GetStringProperty(GetBackstageElement()?.GetItemSupertip);
+    get => GetStringProperty(ref _GetItemSupertip, GetBackstageElement()?.GetItemSupertip);
     set => UpdateStringField(ref _GetItemSupertip, value);
   }
   private String? _GetItemSupertip;
@@ -83,7 +83,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemImage))]
   public String? GetItemImage
   {
-    get => _GetItemImage ??= GetStringProperty(GetBackstageElement()?.GetItemImage);
+    get => GetStringProperty(ref _GetItemImage, GetBackstageElement()?.GetItemImage);
     set => UpdateStringField(ref _GetItemImage, value);
   }
   private String? _GetItemImage;
@@ -95,7 +95,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetItemID))]
   public String? GetItemID
   {
-    get => _GetItemID ??= GetStringProperty(GetBackstageElement()?.GetItemID);
+    get => GetStringProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
     set => UpdateStringField(ref _GetItemID, value);
   }
   private String? _GetItemID;
@@ -107,7 +107,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.SizeString))]
   public String? SizeString
   {
-    get => _SizeString ??= GetStringProperty(GetBackstageElement()?.SizeString);
+    get => GetStringProperty(ref _SizeString, GetBackstageElement()?.SizeString);
     set => UpdateStringField(ref _SizeString, value);
   }
   private String? _SizeString;
@@ -119,7 +119,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => _InvalidateContentOnDrop ??= GetValueProperty<bool>(GetBackstageElement()?.InvalidateContentOnDrop);
+    get => GetValueProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageElement()?.InvalidateContentOnDrop);
     set => UpdateField(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -131,7 +131,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
+    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -143,7 +143,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
+    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -155,7 +155,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Image))]
   public String? Image
   {
-    get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
+    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
@@ -167,7 +167,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
+    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -179,7 +179,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
+    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -191,7 +191,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.MaxLength))]
   public int? MaxLength
   {
-    get => _MaxLength ??= GetValueProperty<int>(GetBackstageElement()?.MaxLength);
+    get => GetValueProperty<int>(ref _MaxLength, GetBackstageElement()?.MaxLength);
     set => UpdateField(ref _MaxLength, value);
   }
   private int? _MaxLength;
@@ -203,7 +203,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetText))]
   public String? GetText
   {
-    get => _GetText ??= GetStringProperty(GetBackstageElement()?.GetText);
+    get => GetStringProperty(ref _GetText, GetBackstageElement()?.GetText);
     set => UpdateStringField(ref _GetText, value);
   }
   private String? _GetText;
@@ -215,7 +215,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.OnChange))]
   public String? OnChange
   {
-    get => _OnChange ??= GetStringProperty(GetBackstageElement()?.OnChange);
+    get => GetStringProperty(ref _OnChange, GetBackstageElement()?.OnChange);
     set => UpdateStringField(ref _OnChange, value);
   }
   private String? _OnChange;
@@ -227,7 +227,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -239,7 +239,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -251,7 +251,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -263,7 +263,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
+    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateStringField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -275,7 +275,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
+    get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateStringField(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -287,7 +287,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
+    get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
     set => UpdateStringField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -299,7 +299,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
+    get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateStringField(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -311,7 +311,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
+    get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
     set => UpdateStringField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -323,7 +323,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -335,7 +335,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -347,7 +347,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -359,7 +359,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -371,7 +371,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -383,7 +383,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -395,7 +395,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -407,7 +407,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -419,7 +419,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -431,7 +431,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -443,7 +443,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => _ShowLabel ??= GetValueProperty<bool>(GetBackstageElement()?.ShowLabel);
+    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -455,7 +455,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => _GetShowLabel ??= GetStringProperty(GetBackstageElement()?.GetShowLabel);
+    get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateStringField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
@@ -467,7 +467,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowImage))]
   public Boolean? ShowImage
   {
-    get => _ShowImage ??= GetValueProperty<bool>(GetBackstageElement()?.ShowImage);
+    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -479,7 +479,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.GetShowImage))]
   public String? GetShowImage
   {
-    get => _GetShowImage ??= GetStringProperty(GetBackstageElement()?.GetShowImage);
+    get => GetStringProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
     set => UpdateStringField(ref _GetShowImage, value);
   }
   private String? _GetShowImage;

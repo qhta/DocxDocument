@@ -15,7 +15,7 @@ public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategor
   [OpenXmlProperty(nameof(DXDD.StyleDisplayCategory.Type))]
   public string? Type
   {
-    get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
+    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateStringField(ref _Type, value);
   }
 
@@ -28,7 +28,7 @@ public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategor
   [OpenXmlProperty(nameof(DXDD.StyleDisplayCategory.Priority))]
   public UInt32? Priority
   {
-    get => _Priority ??= GetValueProperty<uint>(GetBackstageElement()?.Priority);
+    get => GetValueProperty<uint>(ref _Priority, GetBackstageElement()?.Priority);
     set => UpdateField(ref _Priority, value);
   }
 

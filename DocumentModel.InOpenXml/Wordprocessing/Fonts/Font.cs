@@ -18,7 +18,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Name))]
   public string? Typeface
   {
-    get => _typeface ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _typeface, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _typeface, value);
   }
   private string? _typeface;
@@ -54,7 +54,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlUpdateData(nameof(UpdateCharset))]
   public HexByte? Charset
   {
-    get => _charset ??= GetValueProperty<HexByte>(GetBackstageElement()?.FontCharSet);
+    get => GetValueProperty<HexByte>(ref _charset, GetBackstageElement()?.FontCharSet);
     set => UpdateField(ref _charset, value);
   }
   private HexByte? _charset;
@@ -66,7 +66,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.FontFamily))]
   public FontFamily? FontFamily
   {
-    get => _fontFamily ??= GetValueProperty<FontFamily>(GetBackstageElement()?.FontFamily);
+    get => GetValueProperty<FontFamily>(ref _fontFamily, GetBackstageElement()?.FontFamily);
     set => UpdateField(ref _fontFamily, value);
   }
   private FontFamily? _fontFamily;
@@ -78,7 +78,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Pitch))]
   public FontPitch? Pitch
   {
-    get => _Pitch ??= GetValueProperty<FontPitch>(GetBackstageElement()?.Pitch);
+    get => GetValueProperty<FontPitch>(ref _Pitch, GetBackstageElement()?.Pitch);
     set => UpdateField(ref _Pitch, value);
   }
   private FontPitch? _Pitch;
@@ -102,7 +102,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.NotTrueType))]
   public bool? NotTrueType
   {
-    get => _NotTrueType ??= GetValueProperty<bool>(GetBackstageElement()?.NotTrueType);
+    get => GetValueProperty<bool>(ref _NotTrueType, GetBackstageElement()?.NotTrueType);
     set => UpdateField(ref _NotTrueType, value);
   }
   private bool? _NotTrueType;

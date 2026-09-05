@@ -16,7 +16,7 @@ public partial class CommentId: ModelElement<DXO19WC.CommentId>
   [OpenXmlProperty(nameof(DXO19WC.CommentId.ParaId))]
   public HexInt? ParaId
   {
-    get => _ParaId ??= GetValueProperty<HexInt>(GetBackstageElement()?.ParaId);
+    get => GetValueProperty<HexInt>(ref _ParaId, GetBackstageElement()?.ParaId);
     set => UpdateField(ref _ParaId, value);
   }
 
@@ -29,7 +29,7 @@ public partial class CommentId: ModelElement<DXO19WC.CommentId>
   [OpenXmlProperty(nameof(DXO19WC.CommentId.DurableId))]
   public HexInt? DurableId
   {
-    get => _DurableId ??= GetValueProperty<HexInt>(GetBackstageElement()?.DurableId);
+    get => GetValueProperty<HexInt>(ref _DurableId, GetBackstageElement()?.DurableId);
     set => UpdateField(ref _DurableId, value);
   }
 

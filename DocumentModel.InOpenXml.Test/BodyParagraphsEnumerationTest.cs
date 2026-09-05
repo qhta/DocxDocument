@@ -59,7 +59,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
     if (verbose)
-      Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;
@@ -188,7 +188,7 @@ public class BodyParagraphsEnumerationTest : _AbstractTestClass
 
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
-    Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+    Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int paragraphIndex = 0;

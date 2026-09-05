@@ -100,7 +100,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Template))]
   public string? Template
   {
-    get => _Template ??= GetStringProperty(OpenXmlProperties?.Template);
+    get => GetStringProperty(ref _Template, OpenXmlProperties?.Template);
     set => UpdateStringField(ref _Template, value);
   }
   private string? _Template;
@@ -114,7 +114,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Manager))]
   public string? Manager
   {
-    get => _Manager ??= GetStringProperty(OpenXmlProperties?.Manager);
+    get => GetStringProperty(ref _Manager, OpenXmlProperties?.Manager);
     set => UpdateStringField(ref _Manager, value);
   }
   private string? _Manager;
@@ -128,7 +128,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Company))]
   public string? Company
   {
-    get => _Company ??= GetStringProperty(OpenXmlProperties?.Company);
+    get => GetStringProperty(ref _Company, OpenXmlProperties?.Company);
     set => UpdateStringField(ref _Company, value);
   }
   private string? _Company;
@@ -143,7 +143,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.PresentationFormat))]
   public string? PresentationFormat
   {
-    get => _PresentationFormat ??= GetStringProperty(OpenXmlProperties?.PresentationFormat);
+    get => GetStringProperty(ref _PresentationFormat, OpenXmlProperties?.PresentationFormat);
     set => UpdateStringField(ref _PresentationFormat, value);
   }
   private string? _PresentationFormat;
@@ -159,7 +159,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.ScaleCrop))]
   public bool? ScaleCrop
   {
-    get => _ScaleCrop ??= GetValueProperty<bool>(OpenXmlProperties?.ScaleCrop);
+    get => GetValueProperty(ref _ScaleCrop, OpenXmlProperties?.ScaleCrop);
     set => UpdateField(ref _ScaleCrop, value);
   }
   private bool? _ScaleCrop;
@@ -204,7 +204,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.LinksUpToDate))]
   public bool? LinksUpToDate
   {
-    get => _LinksUpToDate ??= GetValueProperty<bool>(OpenXmlProperties?.LinksUpToDate);
+    get => GetValueProperty<bool>(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
     set => UpdateField(ref _LinksUpToDate, value);
   }
   private bool? _LinksUpToDate;
@@ -219,7 +219,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.SharedDocument))]
   public bool? SharedDocument
   {
-    get => _SharedDocument ??= GetValueProperty<bool>(OpenXmlProperties?.SharedDocument);
+    get => GetValueProperty<bool>(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
     set => UpdateField(ref _SharedDocument, value);
   }
   private bool? _SharedDocument;
@@ -234,7 +234,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinkBase))]
   public string? HyperlinkBase
   {
-    get => _HyperlinkBase ??= GetStringProperty(OpenXmlProperties?.HyperlinkBase);
+    get => GetStringProperty(ref _HyperlinkBase, OpenXmlProperties?.HyperlinkBase);
     set => UpdateStringField(ref _HyperlinkBase, value);
   }
   private string? _HyperlinkBase;
@@ -263,7 +263,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinksChanged))]
   public bool? HyperlinksChanged
   {
-    get => _HyperlinksChanged ??= GetValueProperty<bool>(OpenXmlProperties?.HyperlinksChanged);
+    get => GetValueProperty<bool>(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
     set => UpdateField(ref _HyperlinksChanged, value);
   }
   private bool? _HyperlinksChanged;
@@ -283,7 +283,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.DocumentSecurity))]
   public DocumentSecurity? DocumentSecurity
   {
-    get => _DocumentSecurity ??= GetValueProperty<DocumentSecurity>(OpenXmlProperties?.DocumentSecurity);
+    get => GetValueProperty<DocumentSecurity>(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
     set => UpdateField(ref _DocumentSecurity, value);
   }
   private DocumentSecurity? _DocumentSecurity;
@@ -316,7 +316,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.Application))]
   public string? Application
   {
-    get => _Application ??= GetStringProperty(OpenXmlProperties?.Application);
+    get => GetStringProperty(ref _Application, OpenXmlProperties?.Application);
     set => UpdateStringField(ref _Application, value);
   }
   private string? _Application;
@@ -332,7 +332,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.ApplicationVersion))]
   public string? ApplicationVersion
   {
-    get => _ApplicationVersion ??= GetStringProperty(OpenXmlProperties?.ApplicationVersion);
+    get => GetStringProperty(ref _ApplicationVersion, OpenXmlProperties?.ApplicationVersion);
     set => UpdateStringField(ref _ApplicationVersion, value);
   }
   private string? _ApplicationVersion;

@@ -9,7 +9,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   This class defines the unit specification and labeling
 ///   for a chart axis, providing context for the scale and magnitude of values displayed. Axis units help
 ///   users interpret large or small numbers by indicating multipliers (such as "Millions", "Thousands",
-///   "Billions") or measurement units (such as "Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„C", "%", "USD"). The unit information includes both
+///   "Billions") or measurement units (such as "Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€žC", "%", "USD"). The unit information includes both
 ///   the unit type/value and an optional label that can be customized for display. This aids in chart
 ///   readability by keeping axis labels concise while still conveying the actual magnitude or measurement
 ///   type of the data.
@@ -26,7 +26,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.Unit))]
   public AxisUnit? Unit
   {
-    get => _Unit ??= GetValueProperty<AxisUnit>(GetBackstageElement()?.Unit);
+    get => GetValueProperty<AxisUnit>(ref _Unit, GetBackstageElement()?.Unit);
     set => UpdateField(ref _Unit, value);
   }
 

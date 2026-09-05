@@ -15,7 +15,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   [OpenXmlProperty(nameof(DXDC.PivotSource.PivotTableName))]
   public string? PivotTableName
   {
-    get => _PivotTableName ??= GetStringProperty(GetBackstageElement()?.PivotTableName);
+    get => GetStringProperty(ref _PivotTableName, GetBackstageElement()?.PivotTableName);
     set => UpdateStringField(ref _PivotTableName, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   [OpenXmlProperty(nameof(DXDC.PivotSource.FormatId))]
   public UInt32? FormatId
   {
-    get => _FormatId ??= GetValueProperty<uint>(GetBackstageElement()?.FormatId);
+    get => GetValueProperty<uint>(ref _FormatId, GetBackstageElement()?.FormatId);
     set => UpdateField(ref _FormatId, value);
   }
 

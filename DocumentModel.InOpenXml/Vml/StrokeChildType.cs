@@ -15,7 +15,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 
@@ -28,7 +28,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.On))]
   public bool? On
   {
-    get => _On ??= GetValueProperty<bool>(GetBackstageElement()?.On);
+    get => GetValueProperty<bool>(ref _On, GetBackstageElement()?.On);
     set => UpdateField(ref _On, value);
   }
 
@@ -41,7 +41,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Weight))]
   public string? Weight
   {
-    get => _Weight ??= GetStringProperty(GetBackstageElement()?.Weight);
+    get => GetStringProperty(ref _Weight, GetBackstageElement()?.Weight);
     set => UpdateStringField(ref _Weight, value);
   }
 
@@ -80,7 +80,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Opacity))]
   public string? Opacity
   {
-    get => _Opacity ??= GetStringProperty(GetBackstageElement()?.Opacity);
+    get => GetStringProperty(ref _Opacity, GetBackstageElement()?.Opacity);
     set => UpdateStringField(ref _Opacity, value);
   }
 
@@ -93,7 +93,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.LineStyle))]
   public StrokeLineStyle? LineStyle
   {
-    get => _LineStyle ??= GetValueProperty<StrokeLineStyle>(GetBackstageElement()?.LineStyle);
+    get => GetValueProperty<StrokeLineStyle>(ref _LineStyle, GetBackstageElement()?.LineStyle);
     set => UpdateField(ref _LineStyle, value);
   }
 
@@ -106,7 +106,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.MiterLimit))]
   public Decimal? MiterLimit
   {
-    get => _MiterLimit ??= GetValueProperty<Decimal>(GetBackstageElement()?.MiterLimit);
+    get => GetValueProperty<Decimal>(ref _MiterLimit, GetBackstageElement()?.MiterLimit);
     set => UpdateField(ref _MiterLimit, value);
   }
 
@@ -119,7 +119,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.JoinStyle))]
   public StrokeJoinStyle? JoinStyle
   {
-    get => _JoinStyle ??= GetValueProperty<StrokeJoinStyle>(GetBackstageElement()?.JoinStyle);
+    get => GetValueProperty<StrokeJoinStyle>(ref _JoinStyle, GetBackstageElement()?.JoinStyle);
     set => UpdateField(ref _JoinStyle, value);
   }
 
@@ -132,7 +132,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndCap))]
   public StrokeEndCap? EndCap
   {
-    get => _EndCap ??= GetValueProperty<StrokeEndCap>(GetBackstageElement()?.EndCap);
+    get => GetValueProperty<StrokeEndCap>(ref _EndCap, GetBackstageElement()?.EndCap);
     set => UpdateField(ref _EndCap, value);
   }
 
@@ -145,7 +145,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.DashStyle))]
   public string? DashStyle
   {
-    get => _DashStyle ??= GetStringProperty(GetBackstageElement()?.DashStyle);
+    get => GetStringProperty(ref _DashStyle, GetBackstageElement()?.DashStyle);
     set => UpdateStringField(ref _DashStyle, value);
   }
 
@@ -158,7 +158,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.InsetPen))]
   public bool? InsetPen
   {
-    get => _InsetPen ??= GetValueProperty<bool>(GetBackstageElement()?.InsetPen);
+    get => GetValueProperty<bool>(ref _InsetPen, GetBackstageElement()?.InsetPen);
     set => UpdateField(ref _InsetPen, value);
   }
 
@@ -171,7 +171,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.FillType))]
   public FillType? FillType
   {
-    get => _FillType ??= GetValueProperty<FillType>(GetBackstageElement()?.FillType);
+    get => GetValueProperty<FillType>(ref _FillType, GetBackstageElement()?.FillType);
     set => UpdateField(ref _FillType, value);
   }
 
@@ -184,7 +184,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Source))]
   public string? Source
   {
-    get => _Source ??= GetStringProperty(GetBackstageElement()?.Source);
+    get => GetStringProperty(ref _Source, GetBackstageElement()?.Source);
     set => UpdateStringField(ref _Source, value);
   }
 
@@ -197,7 +197,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageAspect))]
   public ImageAspectType? ImageAspect
   {
-    get => _ImageAspect ??= GetValueProperty<ImageAspectType>(GetBackstageElement()?.ImageAspect);
+    get => GetValueProperty<ImageAspectType>(ref _ImageAspect, GetBackstageElement()?.ImageAspect);
     set => UpdateField(ref _ImageAspect, value);
   }
 
@@ -210,7 +210,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageSize))]
   public string? ImageSize
   {
-    get => _ImageSize ??= GetStringProperty(GetBackstageElement()?.ImageSize);
+    get => GetStringProperty(ref _ImageSize, GetBackstageElement()?.ImageSize);
     set => UpdateStringField(ref _ImageSize, value);
   }
 
@@ -223,7 +223,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ImageAlignShape))]
   public bool? ImageAlignShape
   {
-    get => _ImageAlignShape ??= GetValueProperty<bool>(GetBackstageElement()?.ImageAlignShape);
+    get => GetValueProperty<bool>(ref _ImageAlignShape, GetBackstageElement()?.ImageAlignShape);
     set => UpdateField(ref _ImageAlignShape, value);
   }
 
@@ -236,7 +236,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrow))]
   public StrokeArrowStyle? StartArrow
   {
-    get => _StartArrow ??= GetValueProperty<StrokeArrowStyle>(GetBackstageElement()?.StartArrow);
+    get => GetValueProperty<StrokeArrowStyle>(ref _StartArrow, GetBackstageElement()?.StartArrow);
     set => UpdateField(ref _StartArrow, value);
   }
 
@@ -249,7 +249,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowWidth))]
   public StrokeArrowWidth? StartArrowWidth
   {
-    get => _StartArrowWidth ??= GetValueProperty<StrokeArrowWidth>(GetBackstageElement()?.StartArrowWidth);
+    get => GetValueProperty<StrokeArrowWidth>(ref _StartArrowWidth, GetBackstageElement()?.StartArrowWidth);
     set => UpdateField(ref _StartArrowWidth, value);
   }
 
@@ -262,7 +262,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.StartArrowLength))]
   public StrokeArrowLength? StartArrowLength
   {
-    get => _StartArrowLength ??= GetValueProperty<StrokeArrowLength>(GetBackstageElement()?.StartArrowLength);
+    get => GetValueProperty<StrokeArrowLength>(ref _StartArrowLength, GetBackstageElement()?.StartArrowLength);
     set => UpdateField(ref _StartArrowLength, value);
   }
 
@@ -275,7 +275,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrow))]
   public StrokeArrowStyle? EndArrow
   {
-    get => _EndArrow ??= GetValueProperty<StrokeArrowStyle>(GetBackstageElement()?.EndArrow);
+    get => GetValueProperty<StrokeArrowStyle>(ref _EndArrow, GetBackstageElement()?.EndArrow);
     set => UpdateField(ref _EndArrow, value);
   }
 
@@ -288,7 +288,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowWidth))]
   public StrokeArrowWidth? EndArrowWidth
   {
-    get => _EndArrowWidth ??= GetValueProperty<StrokeArrowWidth>(GetBackstageElement()?.EndArrowWidth);
+    get => GetValueProperty<StrokeArrowWidth>(ref _EndArrowWidth, GetBackstageElement()?.EndArrowWidth);
     set => UpdateField(ref _EndArrowWidth, value);
   }
 
@@ -301,7 +301,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.EndArrowLength))]
   public StrokeArrowLength? EndArrowLength
   {
-    get => _EndArrowLength ??= GetValueProperty<StrokeArrowLength>(GetBackstageElement()?.EndArrowLength);
+    get => GetValueProperty<StrokeArrowLength>(ref _EndArrowLength, GetBackstageElement()?.EndArrowLength);
     set => UpdateField(ref _EndArrowLength, value);
   }
 
@@ -314,7 +314,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Href))]
   public string? Href
   {
-    get => _Href ??= GetStringProperty(GetBackstageElement()?.Href);
+    get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateStringField(ref _Href, value);
   }
 
@@ -327,7 +327,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.AlternateImageReference))]
   public string? AlternateImageReference
   {
-    get => _AlternateImageReference ??= GetStringProperty(GetBackstageElement()?.AlternateImageReference);
+    get => GetStringProperty(ref _AlternateImageReference, GetBackstageElement()?.AlternateImageReference);
     set => UpdateStringField(ref _AlternateImageReference, value);
   }
 
@@ -340,7 +340,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.Title))]
   public string? Title
   {
-    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateStringField(ref _Title, value);
   }
 
@@ -353,7 +353,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   [OpenXmlProperty(nameof(DXVO.StrokeChildType.ForceDash))]
   public bool? ForceDash
   {
-    get => _ForceDash ??= GetValueProperty<bool>(GetBackstageElement()?.ForceDash);
+    get => GetValueProperty<bool>(ref _ForceDash, GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value);
   }
 

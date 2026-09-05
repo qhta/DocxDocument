@@ -31,7 +31,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.Title))]
   public String? Title
   {
-    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateStringField(ref _Title, value);
   }
   private String? _Title;
@@ -43,7 +43,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.GetTitle))]
   public String? GetTitle
   {
-    get => _GetTitle ??= GetStringProperty(GetBackstageElement()?.GetTitle);
+    get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
     set => UpdateStringField(ref _GetTitle, value);
   }
   private String? _GetTitle;
@@ -55,7 +55,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => _ItemSize ??= GetValueProperty<ItemSize>(GetBackstageElement()?.ItemSize);
+    get => GetValueProperty<ItemSize>(ref _ItemSize, GetBackstageElement()?.ItemSize);
     set => UpdateField(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;

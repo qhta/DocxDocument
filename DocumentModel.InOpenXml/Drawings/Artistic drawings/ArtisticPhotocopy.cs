@@ -26,7 +26,7 @@ public partial class ArtisticPhotocopy: ModelElement<DXO10D.ArtisticPhotocopy>
   [OpenXmlProperty(nameof(DXO10D.ArtisticPhotocopy.Detail))]
   public Int32? Detail
   {
-    get => _Detail ??= GetValueProperty<int>(GetBackstageElement()?.Detail);
+    get => GetValueProperty<int>(ref _Detail, GetBackstageElement()?.Detail);
     set => UpdateField(ref _Detail, value);
   }
 

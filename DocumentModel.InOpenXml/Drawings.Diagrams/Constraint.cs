@@ -15,7 +15,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Type))]
   public ConstraintType? Type
   {
-    get => _Type ??= GetValueProperty<ConstraintType>(GetBackstageElement()?.Type);
+    get => GetValueProperty<ConstraintType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.For))]
   public ConstraintRelationship? For
   {
-    get => _For ??= GetValueProperty<ConstraintRelationship>(GetBackstageElement()?.For);
+    get => GetValueProperty<ConstraintRelationship>(ref _For, GetBackstageElement()?.For);
     set => UpdateField(ref _For, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ForName))]
   public string? ForName
   {
-    get => _ForName ??= GetStringProperty(GetBackstageElement()?.ForName);
+    get => GetStringProperty(ref _ForName, GetBackstageElement()?.ForName);
     set => UpdateStringField(ref _ForName, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
+    get => GetValueProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
 
@@ -80,7 +80,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceFor))]
   public ConstraintRelationship? ReferenceFor
   {
-    get => _ReferenceFor ??= GetValueProperty<ConstraintRelationship>(GetBackstageElement()?.ReferenceFor);
+    get => GetValueProperty<ConstraintRelationship>(ref _ReferenceFor, GetBackstageElement()?.ReferenceFor);
     set => UpdateField(ref _ReferenceFor, value);
   }
 
@@ -93,7 +93,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferenceForName))]
   public string? ReferenceForName
   {
-    get => _ReferenceForName ??= GetStringProperty(GetBackstageElement()?.ReferenceForName);
+    get => GetStringProperty(ref _ReferenceForName, GetBackstageElement()?.ReferenceForName);
     set => UpdateStringField(ref _ReferenceForName, value);
   }
 
@@ -106,7 +106,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.ReferencePointType))]
   public ElementType? ReferencePointType
   {
-    get => _ReferencePointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.ReferencePointType);
+    get => GetValueProperty<ElementType>(ref _ReferencePointType, GetBackstageElement()?.ReferencePointType);
     set => UpdateField(ref _ReferencePointType, value);
   }
 
@@ -119,7 +119,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Operator))]
   public BoolOperator? Operator
   {
-    get => _Operator ??= GetValueProperty<BoolOperator>(GetBackstageElement()?.Operator);
+    get => GetValueProperty<BoolOperator>(ref _Operator, GetBackstageElement()?.Operator);
     set => UpdateField(ref _Operator, value);
   }
 
@@ -132,7 +132,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Val))]
   public Double? Val
   {
-    get => _Val ??= GetValueProperty<Double>(GetBackstageElement()?.Val);
+    get => GetValueProperty<Double>(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 
@@ -145,7 +145,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   [OpenXmlProperty(nameof(DXDD.Constraint.Fact))]
   public Double? Fact
   {
-    get => _Fact ??= GetValueProperty<Double>(GetBackstageElement()?.Fact);
+    get => GetValueProperty<Double>(ref _Fact, GetBackstageElement()?.Fact);
     set => UpdateField(ref _Fact, value);
   }
 

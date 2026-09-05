@@ -121,7 +121,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   }
 
   /// <summary>
-  /// Override of TryLoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
+  /// Override of LoadData that loads data from the attached OpenXmlCollection. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {

@@ -16,7 +16,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   [OpenXmlProperty(nameof(DXDC.ExternalData.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
 
@@ -29,7 +29,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   [OpenXmlProperty(nameof(DXDC.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {
-    get => _AutoUpdate ??= GetValueProperty<bool>(GetBackstageElement()?.AutoUpdate);
+    get => GetValueProperty<bool>(ref _AutoUpdate, GetBackstageElement()?.AutoUpdate);
     set => UpdateField(ref _AutoUpdate, value);
   }
 

@@ -238,8 +238,10 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (openXmlParentElement == null)
       return default;
 
-    return OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>()
+    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>()
       .FirstOrDefault());
+    field = result;
+    return result;
   }
 
   /// <summary>
@@ -259,7 +261,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (openXmlParentElement == null)
       return default;
 
-    return OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>());
+    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>());
+    field = result;
+    return result;
   }
 
   /// <summary>
@@ -355,15 +359,20 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     field = (ModelType?)modelValue;
     return (ModelType?)modelValue;
   }
+
   /// <summary>
   /// Convert a value of the OpenXmlElement property to ModelType.
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetValueProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
+  protected ModelType? GetValueProperty<ModelType>(ref ModelType? field,
+    DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
   {
+    if (field != null)
+      return field;
     if (openXmlElement == null)
       return null;
 
@@ -372,7 +381,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetValueProperty<ModelType>(valValue);
+        return GetValueProperty(ref field, valValue);
     }
     return null;
   }
@@ -380,30 +389,38 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Convert a value of the OpenXml value to ModelType.
   /// </summary>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetValueProperty<ModelType>(object? openXmlValue) where ModelType: struct
+  protected ModelType? GetValueProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: struct
   {
+    if (field != null)
+      return field;
     if (openXmlValue == null)
       return null;
 
     var modelValue = SimpleValueConverter.ConvertFrom(openXmlValue, typeof(ModelType));
+    field = (ModelType?)modelValue; 
     return (ModelType?)modelValue;
   }
 
   /// <summary>
   /// Convert a value of the OpenXml value to ModelType.
   /// </summary>
+  /// <param name="field">The field to be updated with the converted value.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected string? GetStringProperty(object? openXmlValue)
+  protected string? GetStringProperty(ref string? field, object? openXmlValue)
   {
+    if (field != null)
+      return field;
     if (openXmlValue == null)
       return null;
 
     var modelValue = StringConverter.ConvertFrom(openXmlValue);
-    return (String?)modelValue;
+    field = (string?)modelValue;
+    return (string?)modelValue;
   }
 
   /// <summary>
@@ -666,7 +683,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
 
   /// <summary>
   /// Attempts to load data into the current model element from the specified Open XML object.
-  /// This method calls the TryLoadData method and returns its result, allowing for a more flexible approach to data loading that can be overridden in derived classes.
+  /// This method calls the LoadData method and returns its result, allowing for a more flexible approach to data loading that can be overridden in derived classes.
   /// </summary>
   /// <param name="openXmlObject">The Open XML object to load data from.</param>
   /// <param name="context">An optional context object for the load operation.</param>
@@ -674,7 +691,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual bool TryLoadData(object openXmlObject, object? context) => LoadData(openXmlObject, context);
 
   /// <summary>
-  /// This method wraps the virtual TryLoadData method to be called on initialization of the model element. 
+  /// This method wraps the virtual LoadData method to be called on initialization of the model element. 
   /// </summary>
   /// <param name="openXmlElement">The Open XML element to load data from.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
@@ -699,7 +716,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       return false;
     SetIsLoading(true);
     SetBackstageObject(openXmlObject);
-    OpenXmlModelConverter.TryLoadData(this, openXmlObject);
+    OpenXmlModelConverter.LoadData(this, openXmlObject);
     SetIsLoading(false);
     SetIsLoaded(true);
     return true;

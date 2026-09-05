@@ -31,7 +31,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlProperty(nameof(DXDCD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
+    get => GetValueProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
 

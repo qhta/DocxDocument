@@ -30,7 +30,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunProperties))]
   public HexInt? RsidProps
   {
-    get => _RsidProps ??= GetValueProperty<HexInt>(GetBackstageElement()?.RsidRunProperties);
+    get => GetValueProperty<HexInt>(ref _RsidProps, GetBackstageElement()?.RsidRunProperties);
     set => UpdateField(ref _RsidProps, value);
   }
 
@@ -43,7 +43,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunDeletion))]
   public HexInt? RsidDel
   {
-    get => _RsidDel ??= GetValueProperty<HexInt>(GetBackstageElement()?.RsidRunDeletion);
+    get => GetValueProperty<HexInt>(ref _RsidDel, GetBackstageElement()?.RsidRunDeletion);
     set => UpdateField(ref _RsidDel, value);
   }
 
@@ -56,7 +56,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunAddition))]
   public HexInt? RsidAdd
   {
-    get => _RsidAdd ??= GetValueProperty<HexInt>(GetBackstageElement()?.RsidRunAddition);
+    get => GetValueProperty<HexInt>(ref _RsidAdd, GetBackstageElement()?.RsidRunAddition);
     set => UpdateField(ref _RsidAdd, value);
   }
 

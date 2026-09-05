@@ -59,7 +59,7 @@ public class BodyRunItemsEnumerationTest : _AbstractTestClass
     Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
     var t3 = DateTime.Now;
     if (verbose)
-      Console.WriteLine($"TryLoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+      Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
     var paragraphsCount = 0;
     if (verbose)
       Console.WriteLine("-------------------------------------------------");

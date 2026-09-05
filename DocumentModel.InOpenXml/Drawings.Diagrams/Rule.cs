@@ -28,7 +28,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.For))]
   public ConstraintRelationship? For
   {
-    get => _For ??= GetValueProperty<ConstraintRelationship>(GetBackstageElement()?.For);
+    get => GetValueProperty<ConstraintRelationship>(ref _For, GetBackstageElement()?.For);
     set => UpdateField(ref _For, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.ForName))]
   public string? ForName
   {
-    get => _ForName ??= GetStringProperty(GetBackstageElement()?.ForName);
+    get => GetStringProperty(ref _ForName, GetBackstageElement()?.ForName);
     set => UpdateStringField(ref _ForName, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
+    get => GetValueProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
 
@@ -67,7 +67,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Val))]
   public Double? Val
   {
-    get => _Val ??= GetValueProperty<Double>(GetBackstageElement()?.Val);
+    get => GetValueProperty<Double>(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 
@@ -80,7 +80,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Fact))]
   public Double? Fact
   {
-    get => _Fact ??= GetValueProperty<Double>(GetBackstageElement()?.Fact);
+    get => GetValueProperty<Double>(ref _Fact, GetBackstageElement()?.Fact);
     set => UpdateField(ref _Fact, value);
   }
 
@@ -93,7 +93,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.Max))]
   public Double? Max
   {
-    get => _Max ??= GetValueProperty<Double>(GetBackstageElement()?.Max);
+    get => GetValueProperty<Double>(ref _Max, GetBackstageElement()?.Max);
     set => UpdateField(ref _Max, value);
   }
 

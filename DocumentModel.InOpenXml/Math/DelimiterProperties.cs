@@ -16,7 +16,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.BeginChar))]
   public string? BeginChar
   {
-    get => _BeginChar ??= GetStringProperty(GetBackstageElement()?.BeginChar);
+    get => GetStringProperty(ref _BeginChar, GetBackstageElement()?.BeginChar);
     set => UpdateStringField(ref _BeginChar, value);
   }
 
@@ -29,7 +29,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.SeparatorChar))]
   public string? SeparatorChar
   {
-    get => _SeparatorChar ??= GetStringProperty(GetBackstageElement()?.SeparatorChar);
+    get => GetStringProperty(ref _SeparatorChar, GetBackstageElement()?.SeparatorChar);
     set => UpdateStringField(ref _SeparatorChar, value);
   }
 
@@ -42,7 +42,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.EndChar))]
   public string? EndChar
   {
-    get => _EndChar ??= GetStringProperty(GetBackstageElement()?.EndChar);
+    get => GetStringProperty(ref _EndChar, GetBackstageElement()?.EndChar);
     set => UpdateStringField(ref _EndChar, value);
   }
 
@@ -55,7 +55,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.GrowOperators))]
   public bool? GrowOperators
   {
-    get => _GrowOperators ??= GetValueProperty<bool>(GetBackstageElement()?.GrowOperators);
+    get => GetValueProperty<bool>(ref _GrowOperators, GetBackstageElement()?.GrowOperators);
     set => UpdateField(ref _GrowOperators, value);
   }
 
@@ -69,7 +69,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.Shape))]
   public ShapeDelimiter? Shape
   {
-    get => _Shape ??= GetValueProperty<ShapeDelimiter>(GetBackstageElement()?.Shape);
+    get => GetValueProperty<ShapeDelimiter>(ref _Shape, GetBackstageElement()?.Shape);
     set => UpdateField(ref _Shape, value);
   }
 

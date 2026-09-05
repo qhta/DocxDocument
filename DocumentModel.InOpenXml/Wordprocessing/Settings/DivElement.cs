@@ -13,7 +13,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.Id))]
-  public Int32? Id { get => _Id ??= GetValueProperty<int>(GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
+  public Int32? Id { get => GetValueProperty<int>(ref _Id, GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
   private Int32? _Id;
 
   /// <summary>

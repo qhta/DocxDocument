@@ -16,7 +16,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   [OpenXmlProperty(nameof(DXW.FitText.Id))]
   public Int32? Id
   {
-    get => _Id ??= GetValueProperty<int>(GetBackstageElement()?.Id);
+    get => GetValueProperty<int>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 

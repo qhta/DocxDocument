@@ -21,7 +21,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
 
@@ -34,7 +34,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Style))]
   public string? Style
   {
-    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateStringField(ref _Style, value);
   }
 
@@ -47,7 +47,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Href))]
   public string? Href
   {
-    get => _Href ??= GetStringProperty(GetBackstageElement()?.Href);
+    get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateStringField(ref _Href, value);
   }
 
@@ -60,7 +60,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Target))]
   public string? Target
   {
-    get => _Target ??= GetStringProperty(GetBackstageElement()?.Target);
+    get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
     set => UpdateStringField(ref _Target, value);
   }
 
@@ -73,7 +73,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Class))]
   public string? Class
   {
-    get => _Class ??= GetStringProperty(GetBackstageElement()?.Class);
+    get => GetStringProperty(ref _Class, GetBackstageElement()?.Class);
     set => UpdateStringField(ref _Class, value);
   }
 
@@ -86,7 +86,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Title))]
   public string? Title
   {
-    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateStringField(ref _Title, value);
   }
 
@@ -99,7 +99,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= GetStringProperty(GetBackstageElement()?.Alternate);
+    get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
     set => UpdateStringField(ref _Alternate, value);
   }
 
@@ -112,7 +112,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= GetStringProperty(GetBackstageElement()?.CoordinateSize);
+    get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
     set => UpdateStringField(ref _CoordinateSize, value);
   }
 
@@ -125,7 +125,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => _CoordinateOrigin ??= GetStringProperty(GetBackstageElement()?.CoordinateOrigin);
+    get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
     set => UpdateStringField(ref _CoordinateOrigin, value);
   }
 
@@ -138,7 +138,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => _WrapCoordinates ??= GetStringProperty(GetBackstageElement()?.WrapCoordinates);
+    get => GetStringProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
     set => UpdateStringField(ref _WrapCoordinates, value);
   }
 
@@ -151,7 +151,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Print))]
   public bool? Print
   {
-    get => _Print ??= GetValueProperty<bool>(GetBackstageElement()?.Print);
+    get => GetValueProperty<bool>(ref _Print, GetBackstageElement()?.Print);
     set => UpdateField(ref _Print, value);
   }
 
@@ -164,7 +164,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= GetStringProperty(GetBackstageElement()?.OptionalString);
+    get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
     set => UpdateStringField(ref _OptionalString, value);
   }
 
@@ -177,7 +177,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Oned))]
   public bool? Oned
   {
-    get => _Oned ??= GetValueProperty<bool>(GetBackstageElement()?.Oned);
+    get => GetValueProperty<bool>(ref _Oned, GetBackstageElement()?.Oned);
     set => UpdateField(ref _Oned, value);
   }
 
@@ -190,7 +190,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.RegroupId))]
   public Int64? RegroupId
   {
-    get => _RegroupId ??= GetValueProperty<Int64>(GetBackstageElement()?.RegroupId);
+    get => GetValueProperty<Int64>(ref _RegroupId, GetBackstageElement()?.RegroupId);
     set => UpdateField(ref _RegroupId, value);
   }
 
@@ -203,7 +203,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => _DoubleClickNotify ??= GetValueProperty<bool>(GetBackstageElement()?.DoubleClickNotify);
+    get => GetValueProperty<bool>(ref _DoubleClickNotify, GetBackstageElement()?.DoubleClickNotify);
     set => UpdateField(ref _DoubleClickNotify, value);
   }
 
@@ -216,7 +216,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Button))]
   public bool? Button
   {
-    get => _Button ??= GetValueProperty<bool>(GetBackstageElement()?.Button);
+    get => GetValueProperty<bool>(ref _Button, GetBackstageElement()?.Button);
     set => UpdateField(ref _Button, value);
   }
 
@@ -229,7 +229,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.UserHidden))]
   public bool? UserHidden
   {
-    get => _UserHidden ??= GetValueProperty<bool>(GetBackstageElement()?.UserHidden);
+    get => GetValueProperty<bool>(ref _UserHidden, GetBackstageElement()?.UserHidden);
     set => UpdateField(ref _UserHidden, value);
   }
 
@@ -242,7 +242,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Bullet))]
   public bool? Bullet
   {
-    get => _Bullet ??= GetValueProperty<bool>(GetBackstageElement()?.Bullet);
+    get => GetValueProperty<bool>(ref _Bullet, GetBackstageElement()?.Bullet);
     set => UpdateField(ref _Bullet, value);
   }
 
@@ -255,7 +255,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Horizontal))]
   public bool? Horizontal
   {
-    get => _Horizontal ??= GetValueProperty<bool>(GetBackstageElement()?.Horizontal);
+    get => GetValueProperty<bool>(ref _Horizontal, GetBackstageElement()?.Horizontal);
     set => UpdateField(ref _Horizontal, value);
   }
 
@@ -268,7 +268,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => _HorizontalStandard ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalStandard);
+    get => GetValueProperty<bool>(ref _HorizontalStandard, GetBackstageElement()?.HorizontalStandard);
     set => UpdateField(ref _HorizontalStandard, value);
   }
 
@@ -281,7 +281,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => _HorizontalNoShade ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalNoShade);
+    get => GetValueProperty<bool>(ref _HorizontalNoShade, GetBackstageElement()?.HorizontalNoShade);
     set => UpdateField(ref _HorizontalNoShade, value);
   }
 
@@ -294,7 +294,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => _HorizontalPercentage ??= GetValueProperty<Single>(GetBackstageElement()?.HorizontalPercentage);
+    get => GetValueProperty<Single>(ref _HorizontalPercentage, GetBackstageElement()?.HorizontalPercentage);
     set => UpdateField(ref _HorizontalPercentage, value);
   }
 
@@ -307,7 +307,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => _HorizontalAlignment ??= GetValueProperty<HorizontalRuleAlignment>(GetBackstageElement()?.HorizontalAlignment);
+    get => GetValueProperty<HorizontalRuleAlignment>(ref _HorizontalAlignment, GetBackstageElement()?.HorizontalAlignment);
     set => UpdateField(ref _HorizontalAlignment, value);
   }
 
@@ -320,7 +320,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.AllowInCell))]
   public bool? AllowInCell
   {
-    get => _AllowInCell ??= GetValueProperty<bool>(GetBackstageElement()?.AllowInCell);
+    get => GetValueProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value);
   }
 
@@ -333,7 +333,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => _AllowOverlap ??= GetValueProperty<bool>(GetBackstageElement()?.AllowOverlap);
+    get => GetValueProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value);
   }
 
@@ -346,7 +346,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.UserDrawn))]
   public bool? UserDrawn
   {
-    get => _UserDrawn ??= GetValueProperty<bool>(GetBackstageElement()?.UserDrawn);
+    get => GetValueProperty<bool>(ref _UserDrawn, GetBackstageElement()?.UserDrawn);
     set => UpdateField(ref _UserDrawn, value);
   }
 
@@ -411,7 +411,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => _DiagramLayout ??= GetValueProperty<Int64>(GetBackstageElement()?.DiagramLayout);
+    get => GetValueProperty<Int64>(ref _DiagramLayout, GetBackstageElement()?.DiagramLayout);
     set => UpdateField(ref _DiagramLayout, value);
   }
 
@@ -424,7 +424,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => _DiagramNodeKind ??= GetValueProperty<Int64>(GetBackstageElement()?.DiagramNodeKind);
+    get => GetValueProperty<Int64>(ref _DiagramNodeKind, GetBackstageElement()?.DiagramNodeKind);
     set => UpdateField(ref _DiagramNodeKind, value);
   }
 
@@ -437,7 +437,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => _DiagramLayoutMostRecentUsed ??= GetValueProperty<Int64>(GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    get => GetValueProperty<Int64>(ref _DiagramLayoutMostRecentUsed, GetBackstageElement()?.DiagramLayoutMostRecentUsed);
     set => UpdateField(ref _DiagramLayoutMostRecentUsed, value);
   }
 
@@ -450,7 +450,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= GetValueProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
+    get => GetValueProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value);
   }
 
@@ -463,7 +463,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Filled))]
   public bool? Filled
   {
-    get => _Filled ??= GetValueProperty<bool>(GetBackstageElement()?.Filled);
+    get => GetValueProperty<bool>(ref _Filled, GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value);
   }
 
@@ -489,7 +489,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Stroked))]
   public bool? Stroked
   {
-    get => _Stroked ??= GetValueProperty<bool>(GetBackstageElement()?.Stroked);
+    get => GetValueProperty<bool>(ref _Stroked, GetBackstageElement()?.Stroked);
     set => UpdateField(ref _Stroked, value);
   }
 
@@ -515,7 +515,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => _StrokeWeight ??= GetStringProperty(GetBackstageElement()?.StrokeWeight);
+    get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
     set => UpdateStringField(ref _StrokeWeight, value);
   }
 
@@ -528,7 +528,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.InsetPen))]
   public bool? InsetPen
   {
-    get => _InsetPen ??= GetValueProperty<bool>(GetBackstageElement()?.InsetPen);
+    get => GetValueProperty<bool>(ref _InsetPen, GetBackstageElement()?.InsetPen);
     set => UpdateField(ref _InsetPen, value);
   }
 
@@ -541,7 +541,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => _OptionalNumber ??= GetValueProperty<int>(GetBackstageElement()?.OptionalNumber);
+    get => GetValueProperty<int>(ref _OptionalNumber, GetBackstageElement()?.OptionalNumber);
     set => UpdateField(ref _OptionalNumber, value);
   }
 
@@ -554,7 +554,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => _ConnectorType ??= GetValueProperty<ConnectorType>(GetBackstageElement()?.ConnectorType);
+    get => GetValueProperty<ConnectorType>(ref _ConnectorType, GetBackstageElement()?.ConnectorType);
     set => UpdateField(ref _ConnectorType, value);
   }
 
@@ -567,7 +567,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetValueProperty<BlackAndWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
+    get => GetValueProperty<BlackAndWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
 
@@ -580,7 +580,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => _PureBlackWhiteMode ??= GetValueProperty<BlackAndWhiteMode>(GetBackstageElement()?.PureBlackWhiteMode);
+    get => GetValueProperty<BlackAndWhiteMode>(ref _PureBlackWhiteMode, GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value);
   }
 
@@ -593,7 +593,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => _NormalBlackWhiteMode ??= GetValueProperty<BlackAndWhiteMode>(GetBackstageElement()?.NormalBlackWhiteMode);
+    get => GetValueProperty<BlackAndWhiteMode>(ref _NormalBlackWhiteMode, GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value);
   }
 
@@ -606,7 +606,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.ForceDash))]
   public bool? ForceDash
   {
-    get => _ForceDash ??= GetValueProperty<bool>(GetBackstageElement()?.ForceDash);
+    get => GetValueProperty<bool>(ref _ForceDash, GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value);
   }
 
@@ -619,7 +619,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.OleIcon))]
   public bool? OleIcon
   {
-    get => _OleIcon ??= GetValueProperty<bool>(GetBackstageElement()?.OleIcon);
+    get => GetValueProperty<bool>(ref _OleIcon, GetBackstageElement()?.OleIcon);
     set => UpdateField(ref _OleIcon, value);
   }
 
@@ -632,7 +632,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Ole))]
   public bool? Ole
   {
-    get => _Ole ??= GetValueProperty<bool>(GetBackstageElement()?.Ole);
+    get => GetValueProperty<bool>(ref _Ole, GetBackstageElement()?.Ole);
     set => UpdateField(ref _Ole, value);
   }
 
@@ -645,7 +645,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.PreferRelative))]
   public bool? PreferRelative
   {
-    get => _PreferRelative ??= GetValueProperty<bool>(GetBackstageElement()?.PreferRelative);
+    get => GetValueProperty<bool>(ref _PreferRelative, GetBackstageElement()?.PreferRelative);
     set => UpdateField(ref _PreferRelative, value);
   }
 
@@ -658,7 +658,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.ClipToWrap))]
   public bool? ClipToWrap
   {
-    get => _ClipToWrap ??= GetValueProperty<bool>(GetBackstageElement()?.ClipToWrap);
+    get => GetValueProperty<bool>(ref _ClipToWrap, GetBackstageElement()?.ClipToWrap);
     set => UpdateField(ref _ClipToWrap, value);
   }
 
@@ -671,7 +671,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Clip))]
   public bool? Clip
   {
-    get => _Clip ??= GetValueProperty<bool>(GetBackstageElement()?.Clip);
+    get => GetValueProperty<bool>(ref _Clip, GetBackstageElement()?.Clip);
     set => UpdateField(ref _Clip, value);
   }
 
@@ -684,7 +684,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Adjustment))]
   public string? Adjustment
   {
-    get => _Adjustment ??= GetStringProperty(GetBackstageElement()?.Adjustment);
+    get => GetStringProperty(ref _Adjustment, GetBackstageElement()?.Adjustment);
     set => UpdateStringField(ref _Adjustment, value);
   }
 
@@ -697,7 +697,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.EdgePath))]
   public string? EdgePath
   {
-    get => _EdgePath ??= GetStringProperty(GetBackstageElement()?.EdgePath);
+    get => GetStringProperty(ref _EdgePath, GetBackstageElement()?.EdgePath);
     set => UpdateStringField(ref _EdgePath, value);
   }
 
@@ -710,7 +710,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   [OpenXmlProperty(nameof(DXV.Shapetype.Master))]
   public string? Master
   {
-    get => _Master ??= GetStringProperty(GetBackstageElement()?.Master);
+    get => GetStringProperty(ref _Master, GetBackstageElement()?.Master);
     set => UpdateStringField(ref _Master, value);
   }
 

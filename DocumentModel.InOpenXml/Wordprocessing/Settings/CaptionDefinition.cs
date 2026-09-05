@@ -24,7 +24,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
@@ -37,7 +37,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Position))]
   public CaptionPosition? Position
   {
-    get => _Position ??= GetValueProperty<CaptionPosition>(GetBackstageElement()?.Position);
+    get => GetValueProperty<CaptionPosition>(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
 
@@ -53,7 +53,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.ChapterNumber))]
   public bool? ChapterNumber
   {
-    get => _ChapterNumber ??= GetValueProperty<bool>(GetBackstageElement()?.ChapterNumber);
+    get => GetValueProperty<bool>(ref _ChapterNumber, GetBackstageElement()?.ChapterNumber);
     set => UpdateField(ref _ChapterNumber, value);
   }
 
@@ -68,7 +68,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Heading))]
   public int? Heading
   {
-    get => _Heading ??= GetValueProperty<int>(GetBackstageElement()?.Heading);
+    get => GetValueProperty<int>(ref _Heading, GetBackstageElement()?.Heading);
     set => UpdateField(ref _Heading, value);
   }
 
@@ -83,7 +83,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.NoLabel))]
   public bool? NoLabel
   {
-    get => _NoLabel ??= GetValueProperty<bool>(GetBackstageElement()?.NoLabel);
+    get => GetValueProperty<bool>(ref _NoLabel, GetBackstageElement()?.NoLabel);
     set => UpdateField(ref _NoLabel, value);
   }
 
@@ -96,7 +96,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.NumberFormat))]
   public NumberFormat? NumberFormat
   {
-    get => _NumberFormat ??= GetValueProperty<NumberFormat>(GetBackstageElement()?.NumberFormat);
+    get => GetValueProperty<NumberFormat>(ref _NumberFormat, GetBackstageElement()?.NumberFormat);
     set => UpdateField(ref _NumberFormat, value);
   }
 
@@ -118,7 +118,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   [OpenXmlProperty(nameof(DXW.Caption.Separator))]
   public ChapterSeparator? Separator
   {
-    get => _Separator ??= GetValueProperty<ChapterSeparator>(GetBackstageElement()?.Separator);
+    get => GetValueProperty<ChapterSeparator>(ref _Separator, GetBackstageElement()?.Separator);
     set => UpdateField(ref _Separator, value);
   }
 

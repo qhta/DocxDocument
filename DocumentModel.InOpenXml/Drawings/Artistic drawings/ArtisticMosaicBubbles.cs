@@ -26,7 +26,7 @@ public partial class ArtisticMosaicBubbles: ModelElement<DXO10D.ArtisticMosaicBu
   [OpenXmlProperty(nameof(DXO10D.ArtisticMosaicBubbles.Pressure))]
   public Int32? Pressure
   {
-    get => _Pressure ??= GetValueProperty<int>(GetBackstageElement()?.Pressure);
+    get => GetValueProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value);
   }
 

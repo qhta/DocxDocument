@@ -23,7 +23,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetStringProperty(GetBackstageElement()?.Macro);
+    get => GetStringProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateStringField(ref _Macro, value);
   }
 
@@ -36,7 +36,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Published))]
   public bool? Published
   {
-    get => _Published ??= GetValueProperty<bool>(GetBackstageElement()?.Published);
+    get => GetValueProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
 

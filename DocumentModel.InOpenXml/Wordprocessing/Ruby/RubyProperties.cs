@@ -16,7 +16,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.RubyAlign))]
   public RubyAlign? RubyAlign
   {
-    get => _RubyAlign ??= GetValueProperty<RubyAlign>(GetBackstageElement()?.RubyAlign);
+    get => GetValueProperty<RubyAlign>(ref _RubyAlign, GetBackstageElement()?.RubyAlign);
     set => UpdateField(ref _RubyAlign, value);
   }
 
@@ -42,7 +42,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideRaise))]
   public Int16? PhoneticGuideRaise
   {
-    get => _PhoneticGuideRaise ??= GetValueProperty<Int16>(GetBackstageElement()?.PhoneticGuideRaise);
+    get => GetValueProperty<Int16>(ref _PhoneticGuideRaise, GetBackstageElement()?.PhoneticGuideRaise);
     set => UpdateField(ref _PhoneticGuideRaise, value);
   }
 
@@ -68,7 +68,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
-    get => _LanguageId ??= GetStringProperty(GetBackstageElement()?.LanguageId);
+    get => GetStringProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
     set => UpdateStringField(ref _LanguageId, value);
   }
 
@@ -81,7 +81,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.Dirty))]
   public bool? Dirty
   {
-    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
+    get => GetValueProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
     set => UpdateField(ref _Dirty, value);
   }
 

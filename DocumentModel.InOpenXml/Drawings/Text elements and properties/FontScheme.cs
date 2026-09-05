@@ -16,7 +16,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   [XmlAttribute("name")]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 

@@ -12,7 +12,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.Name))]
-  public string? Name { get => _Name ??= GetStringProperty(GetBackstageElement()?.Name); set => UpdateStringField(ref _Name, value); }
+  public string? Name { get => GetStringProperty(ref _Name, GetBackstageElement()?.Name); set => UpdateStringField(ref _Name, value); }
   private string? _Name;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.StyleLabel))]
-  public string? StyleLabel { get => _StyleLabel ??= GetStringProperty(GetBackstageElement()?.StyleLabel); set => UpdateStringField(ref _StyleLabel, value); }
+  public string? StyleLabel { get => GetStringProperty(ref _StyleLabel, GetBackstageElement()?.StyleLabel); set => UpdateStringField(ref _StyleLabel, value); }
   private string? _StyleLabel;
 
   /// <summary>
@@ -28,7 +28,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.ChildOrder))]
-  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetValueProperty<ChildOrder>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value); }
+  public ChildOrder? ChildOrder { get => GetValueProperty<ChildOrder>(ref _ChildOrder, GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value); }
   private ChildOrder? _ChildOrder;
 
   /// <summary>
@@ -36,7 +36,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.MoveWith))]
-  public string? MoveWith { get => _MoveWith ??= GetStringProperty(GetBackstageElement()?.MoveWith); set => UpdateStringField(ref _MoveWith, value); }
+  public string? MoveWith { get => GetStringProperty(ref _MoveWith, GetBackstageElement()?.MoveWith); set => UpdateStringField(ref _MoveWith, value); }
   private string? _MoveWith;
 
   /// <summary>

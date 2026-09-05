@@ -28,7 +28,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Background1))]
   public ColorSchemeIndex? Background1
   {
-    get => _Background1 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Background1);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Background1, GetBackstageElement()?.Background1);
     set => UpdateField(ref _Background1, value);
   }
 
@@ -41,7 +41,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Text1))]
   public ColorSchemeIndex? Text1
   {
-    get => _Text1 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Text1);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Text1, GetBackstageElement()?.Text1);
     set => UpdateField(ref _Text1, value);
   }
 
@@ -54,7 +54,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Background2))]
   public ColorSchemeIndex? Background2
   {
-    get => _Background2 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Background2);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Background2, GetBackstageElement()?.Background2);
     set => UpdateField(ref _Background2, value);
   }
 
@@ -67,7 +67,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Text2))]
   public ColorSchemeIndex? Text2
   {
-    get => _Text2 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Text2);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Text2, GetBackstageElement()?.Text2);
     set => UpdateField(ref _Text2, value);
   }
 
@@ -80,7 +80,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent1))]
   public ColorSchemeIndex? Accent1
   {
-    get => _Accent1 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent1);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent1, GetBackstageElement()?.Accent1);
     set => UpdateField(ref _Accent1, value);
   }
 
@@ -93,7 +93,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent2))]
   public ColorSchemeIndex? Accent2
   {
-    get => _Accent2 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent2);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent2, GetBackstageElement()?.Accent2);
     set => UpdateField(ref _Accent2, value);
   }
 
@@ -106,7 +106,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent3))]
   public ColorSchemeIndex? Accent3
   {
-    get => _Accent3 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent3);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent3, GetBackstageElement()?.Accent3);
     set => UpdateField(ref _Accent3, value);
   }
 
@@ -119,7 +119,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent4))]
   public ColorSchemeIndex? Accent4
   {
-    get => _Accent4 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent4);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent4, GetBackstageElement()?.Accent4);
     set => UpdateField(ref _Accent4, value);
   }
 
@@ -132,7 +132,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent5))]
   public ColorSchemeIndex? Accent5
   {
-    get => _Accent5 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent5);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent5, GetBackstageElement()?.Accent5);
     set => UpdateField(ref _Accent5, value);
   }
 
@@ -145,7 +145,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Accent6))]
   public ColorSchemeIndex? Accent6
   {
-    get => _Accent6 ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Accent6);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Accent6, GetBackstageElement()?.Accent6);
     set => UpdateField(ref _Accent6, value);
   }
 
@@ -158,7 +158,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.Hyperlink))]
   public ColorSchemeIndex? Hyperlink
   {
-    get => _Hyperlink ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.Hyperlink);
+    get => GetValueProperty<ColorSchemeIndex>(ref _Hyperlink, GetBackstageElement()?.Hyperlink);
     set => UpdateField(ref _Hyperlink, value);
   }
 
@@ -171,7 +171,7 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
   [OpenXmlProperty(nameof(DXO16DCD.ColorMappingType.FollowedHyperlink))]
   public ColorSchemeIndex? FollowedHyperlink
   {
-    get => _FollowedHyperlink ??= GetValueProperty<ColorSchemeIndex>(GetBackstageElement()?.FollowedHyperlink);
+    get => GetValueProperty<ColorSchemeIndex>(ref _FollowedHyperlink, GetBackstageElement()?.FollowedHyperlink);
     set => UpdateField(ref _FollowedHyperlink, value);
   }
 

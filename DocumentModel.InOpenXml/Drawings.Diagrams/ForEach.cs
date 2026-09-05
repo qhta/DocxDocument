@@ -15,7 +15,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Reference))]
   public string? Reference
   {
-    get => _Reference ??= GetStringProperty(GetBackstageElement()?.Reference);
+    get => GetStringProperty(ref _Reference, GetBackstageElement()?.Reference);
     set => UpdateStringField(ref _Reference, value);
   }
   private string? _Reference;
@@ -39,7 +39,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Axis))]
   public AxisType? Axis
   {
-    get => _Axis ??= GetValueProperty<AxisType>(GetBackstageElement()?.Axis);
+    get => GetValueProperty<AxisType>(ref _Axis, GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value);
   }
   private AxisType? _Axis;
@@ -51,7 +51,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.PointType))]
   public ElementType? PointType
   {
-    get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
+    get => GetValueProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
   private ElementType? _PointType;
@@ -63,7 +63,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.HideLastTrans))]
   public Boolean? HideLastTrans
   {
-    get => _HideLastTrans ??= GetValueProperty<bool>(GetBackstageElement()?.HideLastTrans);
+    get => GetValueProperty<bool>(ref _HideLastTrans, GetBackstageElement()?.HideLastTrans);
     set => UpdateField(ref _HideLastTrans, value);
   }
   private Boolean? _HideLastTrans;
@@ -75,7 +75,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Start))]
   public Int32? Start
   {
-    get => _Start ??= GetValueProperty<int>(GetBackstageElement()?.Start);
+    get => GetValueProperty<int>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
   private Int32? _Start;
@@ -87,7 +87,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Count))]
   public UInt32? Count
   {
-    get => _Count ??= GetValueProperty<uint>(GetBackstageElement()?.Count);
+    get => GetValueProperty<uint>(ref _Count, GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value);
   }
   private UInt32? _Count;
@@ -99,7 +99,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Step))]
   public Int32? Step
   {
-    get => _Step ??= GetValueProperty<int>(GetBackstageElement()?.Step);
+    get => GetValueProperty<int>(ref _Step, GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value);
   }
   private Int32? _Step;

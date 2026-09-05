@@ -26,7 +26,7 @@ public partial class ArtisticMarker: ModelElement<DXO10D.ArtisticMarker>
   [OpenXmlProperty(nameof(DXO10D.ArtisticMarker.Size))]
   public Int32? Size
   {
-    get => _Size ??= GetValueProperty<int>(GetBackstageElement()?.Size);
+    get => GetValueProperty<int>(ref _Size, GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value);
   }
 

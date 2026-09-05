@@ -16,7 +16,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.UdlConnectionString))]
   public string? UdlConnectionString
   {
-    get => _UdlConnectionString ??= GetStringProperty(GetBackstageElement()?.UdlConnectionString);
+    get => GetStringProperty(ref _UdlConnectionString, GetBackstageElement()?.UdlConnectionString);
     set => UpdateStringField(ref _UdlConnectionString, value);
   }
 
@@ -29,7 +29,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.DataSourceTableName))]
   public string? DataSourceTableName
   {
-    get => _DataSourceTableName ??= GetStringProperty(GetBackstageElement()?.DataSourceTableName);
+    get => GetStringProperty(ref _DataSourceTableName, GetBackstageElement()?.DataSourceTableName);
     set => UpdateStringField(ref _DataSourceTableName, value);
   }
 
@@ -55,7 +55,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.ColumnDelimiter))]
   public UInt32? ColumnDelimiter
   {
-    get => _ColumnDelimiter ??= GetValueProperty<uint>(GetBackstageElement()?.ColumnDelimiter);
+    get => GetValueProperty<uint>(ref _ColumnDelimiter, GetBackstageElement()?.ColumnDelimiter);
     set => UpdateField(ref _ColumnDelimiter, value);
   }
 
@@ -68,7 +68,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.MailMergeSource))]
   public MailMergeSource? MailMergeSource
   {
-    get => _MailMergeSource ??= GetValueProperty<MailMergeSource>(GetBackstageElement()?.MailMergeSource);
+    get => GetValueProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageElement()?.MailMergeSource);
     set => UpdateField(ref _MailMergeSource, value);
   }
 
@@ -81,7 +81,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.FirstRowHeader))]
   public bool? FirstRowHeader
   {
-    get => _FirstRowHeader ??= GetValueProperty<bool>(GetBackstageElement()?.FirstRowHeader);
+    get => GetValueProperty<bool>(ref _FirstRowHeader, GetBackstageElement()?.FirstRowHeader);
     set => UpdateField(ref _FirstRowHeader, value);
   }
 

@@ -15,7 +15,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Visible))]
   public bool? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
 
@@ -353,7 +353,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.Saturation))]
   public Percentage? Saturation
   {
-    get => _Saturation ??= GetValueProperty<Percentage>(GetBackstageElement()?.Saturation);
+    get => GetValueProperty<Percentage>(ref _Saturation, GetBackstageElement()?.Saturation);
     set => UpdateField(ref _Saturation, value);
   }
 
@@ -366,7 +366,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   [OpenXmlProperty(nameof(DXO10D.ImageEffect.SharpenSoften))]
   public Int32? SharpenSoften
   {
-    get => _SharpenSoften ??= GetValueProperty<int>(GetBackstageElement()?.SharpenSoften);
+    get => GetValueProperty<int>(ref _SharpenSoften, GetBackstageElement()?.SharpenSoften);
     set => UpdateField(ref _SharpenSoften, value);
   }
 

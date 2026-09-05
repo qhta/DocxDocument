@@ -17,7 +17,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
 
@@ -26,13 +26,13 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   /// <summary>
   /// Specifies the key which was used to obfuscate this embedded font. This key can be used
   /// to retrieve the embedded font for the purposes of viewing this WordprocessingML
-  ///  document only, using the algorithm described in §17.8.1.    
+  ///  document only, using the algorithm described in Ă‚Â§17.8.1.    
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
-    get => _FontKey ??= GetValueProperty<Guid>(GetBackstageElement()?.FontKey);
+    get => GetValueProperty<Guid>(ref _FontKey, GetBackstageElement()?.FontKey);
     set => UpdateField(ref _FontKey, value);
   }
 
@@ -49,7 +49,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Subsetted))]
   public bool? Subsetted
   {
-    get => _Subsetted ??= GetValueProperty<bool>(GetBackstageElement()?.Subsetted);
+    get => GetValueProperty<bool>(ref _Subsetted, GetBackstageElement()?.Subsetted);
     set => UpdateField(ref _Subsetted, value);
   }
 
@@ -196,7 +196,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   //  base.AttachAndLoad(wordprocessingDocument);
   //  if (WordprocessingDocument == null)
   //    return;
-  //  TryLoadData(WordprocessingDocument);
+  //  LoadData(WordprocessingDocument);
   //}
   ///// <summary>
   ///// Attaches the specified WordprocessingDocument and updates the associated data.
@@ -229,7 +229,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   ///// provided document, if available. If the relevant relationship is not present, the properties remain
   ///// unchanged.</remarks>
   ///// <param name = "document">The Document from which to load data.</param>
-  //public virtual void TryLoadData(DX.WordprocessingDocument document)
+  //public virtual void LoadData(DX.WordprocessingDocument document)
   //{
   //  DXW.FontRelationshipType? updatedElement = (DXW.FontRelationshipType?)GetBackstageElement();
   //  if (updatedElement != null)

@@ -15,7 +15,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Version))]
   public string? Version
   {
-    get => _Version ??= GetStringProperty(GetBackstageElement()?.Version);
+    get => GetStringProperty(ref _Version, GetBackstageElement()?.Version);
     set => UpdateStringField(ref _Version, value);
   }
   private string? _Version;
@@ -39,7 +39,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Store))]
   public string? Store
   {
-    get => _Store ??= GetStringProperty(GetBackstageElement()?.Store);
+    get => GetStringProperty(ref _Store, GetBackstageElement()?.Store);
     set => UpdateStringField(ref _Store, value);
   }
   private string? _Store;
@@ -51,7 +51,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.StoreType))]
   public string? StoreType
   {
-    get => _StoreType ??= GetStringProperty(GetBackstageElement()?.StoreType);
+    get => GetStringProperty(ref _StoreType, GetBackstageElement()?.StoreType);
     set => UpdateStringField(ref _StoreType, value);
   }
   private string? _StoreType;

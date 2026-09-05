@@ -15,7 +15,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlProperty(nameof(DXDC.NumberingCache.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= GetStringProperty(GetBackstageElement()?.FormatCode);
+    get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
     set => UpdateStringField(ref _FormatCode, value);
   }
 
@@ -28,7 +28,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlProperty(nameof(DXDC.NumberingCache.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
+    get => GetValueProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
 

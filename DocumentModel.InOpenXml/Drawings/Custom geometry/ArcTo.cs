@@ -15,7 +15,7 @@ namespace DocumentModel.Drawings;
 ///   StartAngle and SwingAngle.
 ///   </para>
 ///   <para>
-///   All angle values are expressed in 60,000ths of a degree (e.g., 90� = 5,400,000).
+///   All angle values are expressed in 60,000ths of a degree (e.g., 90ďż˝ = 5,400,000).
 ///   All distance values are expressed as shape coordinate units which are relative to the shape's width and height.
 ///   </para>
 /// </remarks>
@@ -49,7 +49,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.WidthRadius))]
   public string? WidthRadius
   {
-    get => _WidthRadius ??= GetStringProperty(GetBackstageElement()?.WidthRadius);
+    get => GetStringProperty(ref _WidthRadius, GetBackstageElement()?.WidthRadius);
     set => UpdateStringField(ref _WidthRadius, value);
   }
 
@@ -80,7 +80,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.HeightRadius))]
   public string? HeightRadius
   {
-    get => _HeightRadius ??= GetStringProperty(GetBackstageElement()?.HeightRadius);
+    get => GetStringProperty(ref _HeightRadius, GetBackstageElement()?.HeightRadius);
     set => UpdateStringField(ref _HeightRadius, value);
   }
 
@@ -97,10 +97,10 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   <para>
   ///   Common angle values:
   ///   <list type="bullet">
-  ///     <item><description>0� (0) - 3 o'clock position (right)</description></item>
-  ///     <item><description>90� (5,400,000) - 6 o'clock position (bottom)</description></item>
-  ///     <item><description>180� (10,800,000) - 9 o'clock position (left)</description></item>
-  ///     <item><description>270� (16,200,000) - 12 o'clock position (top)</description></item>
+  ///     <item><description>0ďż˝ (0) - 3 o'clock position (right)</description></item>
+  ///     <item><description>90ďż˝ (5,400,000) - 6 o'clock position (bottom)</description></item>
+  ///     <item><description>180ďż˝ (10,800,000) - 9 o'clock position (left)</description></item>
+  ///     <item><description>270ďż˝ (16,200,000) - 12 o'clock position (top)</description></item>
   ///   </list>
   ///   </para>
   ///   <para>
@@ -119,7 +119,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.StartAngle))]
   public string? StartAngle
   {
-    get => _StartAngle ??= GetStringProperty(GetBackstageElement()?.StartAngle);
+    get => GetStringProperty(ref _StartAngle, GetBackstageElement()?.StartAngle);
     set => UpdateStringField(ref _StartAngle, value);
   }
 
@@ -137,10 +137,10 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   The swing angle determines the length of the arc:
   ///   <list type="bullet">
   ///     <item><description>Positive values sweep clockwise</description></item>
-  ///     <item><description>90� (5,400,000) creates a quarter arc</description></item>
-  ///     <item><description>180� (10,800,000) creates a half arc (semicircle)</description></item>
-  ///     <item><description>270� (16,200,000) creates a three-quarter arc</description></item>
-  ///     <item><description>360� (21,600,000) creates a full ellipse</description></item>
+  ///     <item><description>90ďż˝ (5,400,000) creates a quarter arc</description></item>
+  ///     <item><description>180ďż˝ (10,800,000) creates a half arc (semicircle)</description></item>
+  ///     <item><description>270ďż˝ (16,200,000) creates a three-quarter arc</description></item>
+  ///     <item><description>360ďż˝ (21,600,000) creates a full ellipse</description></item>
   ///   </list>
   ///   </para>
   ///   <para>
@@ -159,7 +159,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.SwingAngle))]
   public string? SwingAngle
   {
-    get => _SwingAngle ??= GetStringProperty(GetBackstageElement()?.SwingAngle);
+    get => GetStringProperty(ref _SwingAngle, GetBackstageElement()?.SwingAngle);
     set => UpdateStringField(ref _SwingAngle, value);
   }
 

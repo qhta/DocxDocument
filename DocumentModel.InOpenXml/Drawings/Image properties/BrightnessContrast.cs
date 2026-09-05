@@ -15,7 +15,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   [OpenXmlProperty(nameof(DXO10D.BrightnessContrast.Bright))]
   public Int32? Bright
   {
-    get => _Bright ??= GetValueProperty<int>(GetBackstageElement()?.Bright);
+    get => GetValueProperty<int>(ref _Bright, GetBackstageElement()?.Bright);
     set => UpdateField(ref _Bright, value);
   }
 
@@ -28,7 +28,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   [OpenXmlProperty(nameof(DXO10D.BrightnessContrast.Contrast))]
   public Int32? Contrast
   {
-    get => _Contrast ??= GetValueProperty<int>(GetBackstageElement()?.Contrast);
+    get => GetValueProperty<int>(ref _Contrast, GetBackstageElement()?.Contrast);
     set => UpdateField(ref _Contrast, value);
   }
 

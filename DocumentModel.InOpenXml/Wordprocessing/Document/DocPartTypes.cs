@@ -16,7 +16,7 @@ public partial class DocPartTypes: ModelElement<DXW.DocPartTypes>
   [OpenXmlProperty(nameof(DXW.DocPartTypes.All))]
   public bool? All
   {
-    get => _All ??= GetValueProperty<bool>(GetBackstageElement()?.All);
+    get => GetValueProperty<bool>(ref _All, GetBackstageElement()?.All);
     set => UpdateField(ref _All, value);
   }
 

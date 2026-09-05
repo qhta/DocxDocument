@@ -15,7 +15,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   [OpenXmlProperty(nameof(DXVO.ColorMenu.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 

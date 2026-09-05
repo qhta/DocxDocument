@@ -15,7 +15,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
+    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 
@@ -28,7 +28,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   [OpenXmlProperty(nameof(DXDC.LineChartSeries.Order))]
   public UInt32? Order
   {
-    get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
+    get => GetValueProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
 

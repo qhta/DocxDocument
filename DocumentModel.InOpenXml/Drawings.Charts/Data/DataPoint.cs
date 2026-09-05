@@ -17,7 +17,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
+    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 
@@ -30,7 +30,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => _InvertIfNegative ??= GetValueProperty<bool>(GetBackstageElement()?.InvertIfNegative);
+    get => GetValueProperty<bool>(ref _InvertIfNegative, GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value);
   }
 
@@ -56,7 +56,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.Bubble3D))]
   public bool? Bubble3D
   {
-    get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
+    get => GetValueProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value);
   }
 
@@ -69,7 +69,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   [OpenXmlProperty(nameof(DXDC.DataPoint.Explosion))]
   public UInt32? Explosion
   {
-    get => _Explosion ??= GetValueProperty<uint>(GetBackstageElement()?.Explosion);
+    get => GetValueProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
 

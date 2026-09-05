@@ -36,7 +36,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -48,7 +48,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -60,7 +60,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -72,7 +72,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -84,7 +84,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -96,7 +96,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -108,7 +108,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -120,7 +120,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -132,7 +132,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -144,7 +144,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.BoxStyle))]
   public BoxStyle? BoxStyle
   {
-    get => _BoxStyle ??= GetValueProperty<BoxStyle>(GetBackstageElement()?.BoxStyle);
+    get => GetValueProperty<BoxStyle>(ref _BoxStyle, GetBackstageElement()?.BoxStyle);
     set => UpdateField(ref _BoxStyle, value);
   }
   private BoxStyle? _BoxStyle;

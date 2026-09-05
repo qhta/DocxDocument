@@ -15,7 +15,7 @@ public partial class FormulaReference: ModelElement<DXO13DC.FormulaReference>
   [OpenXmlProperty(nameof(DXO13DC.FormulaReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => _SequenceOfReferences ??= GetStringProperty(GetBackstageElement()?.SequenceOfReferences);
+    get => GetStringProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
     set => UpdateStringField(ref _SequenceOfReferences, value);
   }
 

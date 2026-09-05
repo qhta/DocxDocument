@@ -17,7 +17,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.ApplicationName))]
   public string? ApplicationName
   {
-    get => _ApplicationName ??= GetStringProperty(GetBackstageElement()?.ApplicationName);
+    get => GetStringProperty(ref _ApplicationName, GetBackstageElement()?.ApplicationName);
     set => UpdateStringField(ref _ApplicationName, value);
   }
   private string? _ApplicationName;
@@ -32,7 +32,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.CheckStyle))]
   public bool? CheckStyle
   {
-    get => _CheckStyle ??= GetValueProperty<bool>(GetBackstageElement()?.CheckStyle);
+    get => GetValueProperty<bool>(ref _CheckStyle, GetBackstageElement()?.CheckStyle);
     set => UpdateField(ref _CheckStyle, value);
   }
   private bool? _CheckStyle;
@@ -45,7 +45,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.DllVersion))]
   public Int32? DllVersion
   {
-    get => _DllVersion ??= GetValueProperty<int>(GetBackstageElement()?.DllVersion);
+    get => GetValueProperty<int>(ref _DllVersion, GetBackstageElement()?.DllVersion);
     set => UpdateField(ref _DllVersion, value);
   }
   private Int32? _DllVersion;
@@ -58,7 +58,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.VendorID))]
   public UInt16? VendorID
   {
-    get => _VendorID ??= GetValueProperty<UInt16>(GetBackstageElement()?.VendorID);
+    get => GetValueProperty<UInt16>(ref _VendorID, GetBackstageElement()?.VendorID);
     set => UpdateField(ref _VendorID, value);
   }
   private UInt16? _VendorID;
@@ -70,7 +70,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.Language))]
   public string? Language
   {
-    get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
+    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateStringField(ref _Language, value);
   }
   private string? _Language;
@@ -83,7 +83,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.NaturalLanguageGrammarCheck))]
   public bool? NaturalLanguageGrammarCheck
   {
-    get => _NaturalLanguageGrammarCheck ??= GetValueProperty<bool>(GetBackstageElement()?.NaturalLanguageGrammarCheck);
+    get => GetValueProperty<bool>(ref _NaturalLanguageGrammarCheck, GetBackstageElement()?.NaturalLanguageGrammarCheck);
     set => UpdateField(ref _NaturalLanguageGrammarCheck, value);
   }
   private bool? _NaturalLanguageGrammarCheck;

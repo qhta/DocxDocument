@@ -15,7 +15,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
+    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Order))]
   public UInt32? Order
   {
-    get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
+    get => GetValueProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
 
@@ -80,7 +80,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlProperty(nameof(DXDC.PieChartSeries.Explosion))]
   public UInt32? Explosion
   {
-    get => _Explosion ??= GetValueProperty<uint>(GetBackstageElement()?.Explosion);
+    get => GetValueProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
 

@@ -16,7 +16,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.UseActualPages))]
   public bool? UseActualPages
   {
-    get => _UseActualPages ??= GetValueProperty<bool>(GetBackstageElement()?.UseActualPages);
+    get => GetValueProperty<bool>(ref _UseActualPages, GetBackstageElement()?.UseActualPages);
     set => UpdateField(ref _UseActualPages, value);
   }
 
@@ -55,7 +55,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   [OpenXmlProperty(nameof(DXW.ReadModeInkLockDown.FontSize))]
   public Percentage? FontSize
   {
-    get => _FontSize ??= GetValueProperty<Percentage>(GetBackstageElement()?.FontSize);
+    get => GetValueProperty<Percentage>(ref _FontSize, GetBackstageElement()?.FontSize);
     set => UpdateField(ref _FontSize, value);
   }
 

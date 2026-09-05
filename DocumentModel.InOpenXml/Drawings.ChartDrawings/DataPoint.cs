@@ -31,7 +31,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   [OpenXmlProperty(nameof(DXO16DCD.DataPoint.Idx))]
   public UInt32? Idx
   {
-    get => _Idx ??= GetValueProperty<uint>(GetBackstageElement()?.Idx);
+    get => GetValueProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
     set => UpdateField(ref _Idx, value);
   }
 

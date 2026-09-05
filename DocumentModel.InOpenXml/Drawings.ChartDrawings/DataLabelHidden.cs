@@ -27,7 +27,7 @@ public partial class DataLabelHidden: ModelElement<DXO16DCD.DataLabelHidden>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelHidden.Idx))]
   public UInt32? Idx
   {
-    get => _Idx ??= GetValueProperty<uint>(GetBackstageElement()?.Idx);
+    get => GetValueProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
     set => UpdateField(ref _Idx, value);
   }
 

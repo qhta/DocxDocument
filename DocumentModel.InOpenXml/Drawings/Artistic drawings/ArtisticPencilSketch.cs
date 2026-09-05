@@ -26,7 +26,7 @@ public partial class ArtisticPencilSketch: ModelElement<DXO10D.ArtisticPencilSke
   [OpenXmlProperty(nameof(DXO10D.ArtisticPencilSketch.Pressure))]
   public Int32? Pressure
   {
-    get => _Pressure ??= GetValueProperty<int>(GetBackstageElement()?.Pressure);
+    get => GetValueProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value);
   }
 

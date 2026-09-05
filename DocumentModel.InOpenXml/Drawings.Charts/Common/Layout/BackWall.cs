@@ -18,7 +18,7 @@ public partial class BackWall: ModelElement<DXDC.BackWall>
   [OpenXmlProperty(nameof(DXDC.BackWall.Thickness))]
   public Byte? Thickness
   {
-    get => _Thickness ??= GetValueProperty<Byte>(GetBackstageElement()?.Thickness);
+    get => GetValueProperty<Byte>(ref _Thickness, GetBackstageElement()?.Thickness);
     set => UpdateField(ref _Thickness, value);
   }
 

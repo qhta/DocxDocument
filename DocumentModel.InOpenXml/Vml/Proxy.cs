@@ -15,7 +15,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.Start))]
   public bool? Start
   {
-    get => _Start ??= GetValueProperty<bool>(GetBackstageElement()?.Start);
+    get => GetValueProperty<bool>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.End))]
   public bool? End
   {
-    get => _End ??= GetValueProperty<bool>(GetBackstageElement()?.End);
+    get => GetValueProperty<bool>(ref _End, GetBackstageElement()?.End);
     set => UpdateField(ref _End, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.ShapeReference))]
   public string? ShapeReference
   {
-    get => _ShapeReference ??= GetStringProperty(GetBackstageElement()?.ShapeReference);
+    get => GetStringProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
     set => UpdateStringField(ref _ShapeReference, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.ConnectionLocation))]
   public Int32? ConnectionLocation
   {
-    get => _ConnectionLocation ??= GetValueProperty<int>(GetBackstageElement()?.ConnectionLocation);
+    get => GetValueProperty<int>(ref _ConnectionLocation, GetBackstageElement()?.ConnectionLocation);
     set => UpdateField(ref _ConnectionLocation, value);
   }
 

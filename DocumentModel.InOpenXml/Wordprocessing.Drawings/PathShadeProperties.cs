@@ -16,7 +16,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.Path))]
   public DMD.PathShade? Path
   {
-    get => _Path ??= GetValueProperty<DMD.PathShade>(GetBackstageElement()?.Path);
+    get => GetValueProperty<DMD.PathShade>(ref _Path, GetBackstageElement()?.Path);
     set => UpdateField(ref _Path, value);
   }
 

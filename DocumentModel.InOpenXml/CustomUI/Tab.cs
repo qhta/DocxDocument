@@ -23,7 +23,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -35,7 +35,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -47,7 +47,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -59,7 +59,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
+    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateStringField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -71,7 +71,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -83,7 +83,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -95,7 +95,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -107,7 +107,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -119,7 +119,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -131,7 +131,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -143,7 +143,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -155,7 +155,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -167,7 +167,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -179,7 +179,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;

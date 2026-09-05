@@ -23,7 +23,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Description))]
   public String? Description
   {
-    get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
+    get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
     set => UpdateStringField(ref _Description, value);
   }
   private String? _Description;
@@ -35,7 +35,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetDescription))]
   public String? GetDescription
   {
-    get => _GetDescription ??= GetStringProperty(GetBackstageElement()?.GetDescription);
+    get => GetStringProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
     set => UpdateStringField(ref _GetDescription, value);
   }
   private String? _GetDescription;
@@ -47,7 +47,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -59,7 +59,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -71,7 +71,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -83,7 +83,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
+    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -95,7 +95,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
+    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -107,7 +107,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -119,7 +119,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -131,7 +131,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -143,7 +143,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -155,7 +155,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Image))]
   public String? Image
   {
-    get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
+    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
@@ -167,7 +167,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
+    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -179,7 +179,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
+    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -191,7 +191,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -203,7 +203,7 @@ public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageSubMenu.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;

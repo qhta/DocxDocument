@@ -15,7 +15,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Rotation))]
   public Double? Rotation
   {
-    get => _Rotation ??= GetValueProperty<Double>(GetBackstageElement()?.Rotation);
+    get => GetValueProperty<Double>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Type))]
   public string? Type
   {
-    get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
+    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateStringField(ref _Type, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Blip))]
   public string? Blip
   {
-    get => _Blip ??= GetStringProperty(GetBackstageElement()?.Blip);
+    get => GetStringProperty(ref _Blip, GetBackstageElement()?.Blip);
     set => UpdateStringField(ref _Blip, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.ZOrderOffset))]
   public Int32? ZOrderOffset
   {
-    get => _ZOrderOffset ??= GetValueProperty<int>(GetBackstageElement()?.ZOrderOffset);
+    get => GetValueProperty<int>(ref _ZOrderOffset, GetBackstageElement()?.ZOrderOffset);
     set => UpdateField(ref _ZOrderOffset, value);
   }
 
@@ -67,7 +67,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.HideGeometry))]
   public bool? HideGeometry
   {
-    get => _HideGeometry ??= GetValueProperty<bool>(GetBackstageElement()?.HideGeometry);
+    get => GetValueProperty<bool>(ref _HideGeometry, GetBackstageElement()?.HideGeometry);
     set => UpdateField(ref _HideGeometry, value);
   }
 
@@ -80,7 +80,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.LockedText))]
   public bool? LockedText
   {
-    get => _LockedText ??= GetValueProperty<bool>(GetBackstageElement()?.LockedText);
+    get => GetValueProperty<bool>(ref _LockedText, GetBackstageElement()?.LockedText);
     set => UpdateField(ref _LockedText, value);
   }
 
@@ -93,7 +93,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.BlipPlaceholder))]
   public bool? BlipPlaceholder
   {
-    get => _BlipPlaceholder ??= GetValueProperty<bool>(GetBackstageElement()?.BlipPlaceholder);
+    get => GetValueProperty<bool>(ref _BlipPlaceholder, GetBackstageElement()?.BlipPlaceholder);
     set => UpdateField(ref _BlipPlaceholder, value);
   }
 

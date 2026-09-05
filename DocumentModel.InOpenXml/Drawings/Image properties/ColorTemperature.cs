@@ -15,7 +15,7 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
   [OpenXmlProperty(nameof(DXO10D.ColorTemperature.ColorTemperatureValue))]
   public Int32? ColorTemperatureValue
   {
-    get => _ColorTemperatureValue ??= GetValueProperty<int>(GetBackstageElement()?.ColorTemperatureValue);
+    get => GetValueProperty<int>(ref _ColorTemperatureValue, GetBackstageElement()?.ColorTemperatureValue);
     set => UpdateField(ref _ColorTemperatureValue, value);
   }
 

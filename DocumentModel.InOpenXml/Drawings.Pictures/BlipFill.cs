@@ -16,7 +16,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.Dpi))]
   public UInt32? Dpi
   {
-    get => _Dpi ??= GetValueProperty<uint>(GetBackstageElement()?.Dpi);
+    get => GetValueProperty<uint>(ref _Dpi, GetBackstageElement()?.Dpi);
     set => UpdateField(ref _Dpi, value);
   }
 
@@ -29,7 +29,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlProperty(nameof(DXDP.BlipFill.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => _RotateWithShape ??= GetValueProperty<bool>(GetBackstageElement()?.RotateWithShape);
+    get => GetValueProperty<bool>(ref _RotateWithShape, GetBackstageElement()?.RotateWithShape);
     set => UpdateField(ref _RotateWithShape, value);
   }
 

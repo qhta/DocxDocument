@@ -22,7 +22,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   [OpenXmlProperty(nameof(DXVO.RelationTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 

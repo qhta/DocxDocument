@@ -39,7 +39,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.CountryRegion))]
   public string? CountryRegion
   {
-    get => _CountryRegion ??= GetStringProperty(GetBackstageElement()?.CountryRegion);
+    get => GetStringProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
     set => UpdateStringField(ref _CountryRegion, value);
   }
 
@@ -52,7 +52,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict1))]
   public string? AdminDistrict1
   {
-    get => _AdminDistrict1 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict1);
+    get => GetStringProperty(ref _AdminDistrict1, GetBackstageElement()?.AdminDistrict1);
     set => UpdateStringField(ref _AdminDistrict1, value);
   }
 
@@ -65,7 +65,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.AdminDistrict2))]
   public string? AdminDistrict2
   {
-    get => _AdminDistrict2 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict2);
+    get => GetStringProperty(ref _AdminDistrict2, GetBackstageElement()?.AdminDistrict2);
     set => UpdateStringField(ref _AdminDistrict2, value);
   }
 
@@ -78,7 +78,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.PostalCode))]
   public string? PostalCode
   {
-    get => _PostalCode ??= GetStringProperty(GetBackstageElement()?.PostalCode);
+    get => GetStringProperty(ref _PostalCode, GetBackstageElement()?.PostalCode);
     set => UpdateStringField(ref _PostalCode, value);
   }
 
@@ -91,7 +91,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocationQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
+    get => GetValueProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value);
   }
 

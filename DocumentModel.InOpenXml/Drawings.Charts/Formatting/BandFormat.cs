@@ -16,7 +16,7 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
   [OpenXmlProperty(nameof(DXDC.BandFormat.Index))]
   public UInt32? Index
   {
-    get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
+    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 

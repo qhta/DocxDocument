@@ -15,7 +15,7 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualInkContentPartProperties.IsComment))]
   public bool? IsComment
   {
-    get => _IsComment ??= GetValueProperty<bool>(GetBackstageElement()?.IsComment);
+    get => GetValueProperty<bool>(ref _IsComment, GetBackstageElement()?.IsComment);
     set => UpdateField(ref _IsComment, value);
   }
 

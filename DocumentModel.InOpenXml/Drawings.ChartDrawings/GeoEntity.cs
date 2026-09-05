@@ -36,7 +36,7 @@ public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
   [OpenXmlProperty(nameof(DXO16DCD.GeoEntity.EntityName))]
   public string? EntityName
   {
-    get => _EntityName ??= GetStringProperty(GetBackstageElement()?.EntityName);
+    get => GetStringProperty(ref _EntityName, GetBackstageElement()?.EntityName);
     set => UpdateStringField(ref _EntityName, value);
   }
 
@@ -49,7 +49,7 @@ public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
   [OpenXmlProperty(nameof(DXO16DCD.GeoEntity.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
+    get => GetValueProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value);
   }
 

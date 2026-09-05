@@ -132,7 +132,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       }
       else
       {
-        //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and TryLoadData method.");
+        //Debug.WriteLine($"Constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Typeface}) not found for type {typeof(ItemType).FullName}. Falling back to parameterless constructor and LoadData method.");
         modelObject = (ModelElement)Activator.CreateInstance(modelItemType)!;
         (modelObject as ILoadable)?.LoadData(openXmlElement, context);
       }

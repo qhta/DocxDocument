@@ -41,7 +41,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kumimoji))]
   public bool? Kumimoji
   {
-    get => _Kumimoji ??= GetValueProperty<bool>(GetBackstageElement()?.Kumimoji);
+    get => GetValueProperty<bool>(ref _Kumimoji, GetBackstageElement()?.Kumimoji);
     set => UpdateField(ref _Kumimoji, value);
   }
 
@@ -54,7 +54,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Language))]
   public string? Language
   {
-    get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
+    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateStringField(ref _Language, value);
   }
 
@@ -67,7 +67,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
-    get => _AlternativeLanguage ??= GetStringProperty(GetBackstageElement()?.AlternativeLanguage);
+    get => GetStringProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
     set => UpdateStringField(ref _AlternativeLanguage, value);
   }
 
@@ -80,7 +80,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.FontSize))]
   public Int32? FontSize
   {
-    get => _FontSize ??= GetValueProperty<int>(GetBackstageElement()?.FontSize);
+    get => GetValueProperty<int>(ref _FontSize, GetBackstageElement()?.FontSize);
     set => UpdateField(ref _FontSize, value);
   }
 
@@ -93,7 +93,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bold))]
   public bool? Bold
   {
-    get => _Bold ??= GetValueProperty<bool>(GetBackstageElement()?.Bold);
+    get => GetValueProperty<bool>(ref _Bold, GetBackstageElement()?.Bold);
     set => UpdateField(ref _Bold, value);
   }
 
@@ -106,7 +106,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Italic))]
   public bool? Italic
   {
-    get => _Italic ??= GetValueProperty<bool>(GetBackstageElement()?.Italic);
+    get => GetValueProperty<bool>(ref _Italic, GetBackstageElement()?.Italic);
     set => UpdateField(ref _Italic, value);
   }
 
@@ -119,7 +119,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Underline))]
   public TextUnderline? Underline
   {
-    get => _Underline ??= GetValueProperty<TextUnderline>(GetBackstageElement()?.Underline);
+    get => GetValueProperty<TextUnderline>(ref _Underline, GetBackstageElement()?.Underline);
     set => UpdateField(ref _Underline, value);
   }
 
@@ -132,7 +132,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Strike))]
   public TextStrike? Strike
   {
-    get => _Strike ??= GetValueProperty<TextStrike>(GetBackstageElement()?.Strike);
+    get => GetValueProperty<TextStrike>(ref _Strike, GetBackstageElement()?.Strike);
     set => UpdateField(ref _Strike, value);
   }
 
@@ -145,7 +145,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kerning))]
   public Int32? Kerning
   {
-    get => _Kerning ??= GetValueProperty<int>(GetBackstageElement()?.Kerning);
+    get => GetValueProperty<int>(ref _Kerning, GetBackstageElement()?.Kerning);
     set => UpdateField(ref _Kerning, value);
   }
 
@@ -158,7 +158,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Capital))]
   public TextCaps? Capital
   {
-    get => _Capital ??= GetValueProperty<TextCaps>(GetBackstageElement()?.Capital);
+    get => GetValueProperty<TextCaps>(ref _Capital, GetBackstageElement()?.Capital);
     set => UpdateField(ref _Capital, value);
   }
 
@@ -171,7 +171,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Spacing))]
   public Int32? Spacing
   {
-    get => _Spacing ??= GetValueProperty<int>(GetBackstageElement()?.Spacing);
+    get => GetValueProperty<int>(ref _Spacing, GetBackstageElement()?.Spacing);
     set => UpdateField(ref _Spacing, value);
   }
 
@@ -184,7 +184,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NormalizeHeight))]
   public bool? NormalizeHeight
   {
-    get => _NormalizeHeight ??= GetValueProperty<bool>(GetBackstageElement()?.NormalizeHeight);
+    get => GetValueProperty<bool>(ref _NormalizeHeight, GetBackstageElement()?.NormalizeHeight);
     set => UpdateField(ref _NormalizeHeight, value);
   }
 
@@ -197,7 +197,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Baseline))]
   public Int32? Baseline
   {
-    get => _Baseline ??= GetValueProperty<int>(GetBackstageElement()?.Baseline);
+    get => GetValueProperty<int>(ref _Baseline, GetBackstageElement()?.Baseline);
     set => UpdateField(ref _Baseline, value);
   }
 
@@ -210,7 +210,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NoProof))]
   public bool? NoProof
   {
-    get => _NoProof ??= GetValueProperty<bool>(GetBackstageElement()?.NoProof);
+    get => GetValueProperty<bool>(ref _NoProof, GetBackstageElement()?.NoProof);
     set => UpdateField(ref _NoProof, value);
   }
 
@@ -223,7 +223,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Dirty))]
   public bool? Dirty
   {
-    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
+    get => GetValueProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
     set => UpdateField(ref _Dirty, value);
   }
 
@@ -236,7 +236,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SpellingError))]
   public bool? SpellingError
   {
-    get => _SpellingError ??= GetValueProperty<bool>(GetBackstageElement()?.SpellingError);
+    get => GetValueProperty<bool>(ref _SpellingError, GetBackstageElement()?.SpellingError);
     set => UpdateField(ref _SpellingError, value);
   }
 
@@ -249,7 +249,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagClean))]
   public bool? SmartTagClean
   {
-    get => _SmartTagClean ??= GetValueProperty<bool>(GetBackstageElement()?.SmartTagClean);
+    get => GetValueProperty<bool>(ref _SmartTagClean, GetBackstageElement()?.SmartTagClean);
     set => UpdateField(ref _SmartTagClean, value);
   }
 
@@ -262,7 +262,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagId))]
   public UInt32? SmartTagId
   {
-    get => _SmartTagId ??= GetValueProperty<uint>(GetBackstageElement()?.SmartTagId);
+    get => GetValueProperty<uint>(ref _SmartTagId, GetBackstageElement()?.SmartTagId);
     set => UpdateField(ref _SmartTagId, value);
   }
 
@@ -275,7 +275,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
-    get => _Bookmark ??= GetStringProperty(GetBackstageElement()?.Bookmark);
+    get => GetStringProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
     set => UpdateStringField(ref _Bookmark, value);
   }
 

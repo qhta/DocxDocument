@@ -149,10 +149,10 @@ public static partial class OpenXmlModelConverter
       return result;
 
     var modelObject = Activator.CreateInstance(modelType)!;
-    if (openXmlType.Name == "PageSize" && openXmlObject != null)
+    if (openXmlType.Name == "ControlProperties" && openXmlObject != null)
       Debug.Assert(true);
     if (openXmlObject != null)
-      TryLoadData(modelObject, openXmlObject);
+      LoadData(modelObject, openXmlObject);
     return (ModelElementType?)modelObject;
   }
 
@@ -180,7 +180,7 @@ public static partial class OpenXmlModelConverter
     if (openXmlType.Name == "FooterReferences" && openXmlObject != null)
       Debug.Assert(true);
     if (openXmlObject != null)
-      TryLoadData(modelObject, openXmlObject);
+      LoadData(modelObject, openXmlObject);
     return (ModelElementType?)modelObject;
   }
 
@@ -642,7 +642,7 @@ public static partial class OpenXmlModelConverter
   /// </summary>
   /// <param name="modelObject">The target model object that will receive the loaded data.</param>
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
-  public static bool TryLoadData(object modelObject, object openXmlObject)
+  public static bool LoadData(object modelObject, object openXmlObject)
   {
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();

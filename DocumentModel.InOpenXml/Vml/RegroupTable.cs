@@ -15,7 +15,7 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   [OpenXmlProperty(nameof(DXVO.RegroupTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 

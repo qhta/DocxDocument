@@ -18,7 +18,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
+    get => GetValueProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
 
@@ -31,7 +31,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.RelationshipId))]
   public string? RelationshipId
   {
-    get => _RelationshipId ??= GetStringProperty(GetBackstageElement()?.RelationshipId);
+    get => GetStringProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
     set => UpdateStringField(ref _RelationshipId, value);
   }
 

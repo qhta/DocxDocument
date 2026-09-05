@@ -26,7 +26,7 @@ public partial class ArtisticCutout: ModelElement<DXO10D.ArtisticCutout>
   [OpenXmlProperty(nameof(DXO10D.ArtisticCutout.NumberOfShades))]
   public Int32? NumberOfShades
   {
-    get => _NumberOfShades ??= GetValueProperty<int>(GetBackstageElement()?.NumberOfShades);
+    get => GetValueProperty<int>(ref _NumberOfShades, GetBackstageElement()?.NumberOfShades);
     set => UpdateField(ref _NumberOfShades, value);
   }
 

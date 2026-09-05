@@ -15,7 +15,7 @@ public partial class FillExtendedProperties: ModelElement<DXVO.FillExtendedPrope
   [OpenXmlProperty(nameof(DXVO.FillExtendedProperties.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 
@@ -28,7 +28,7 @@ public partial class FillExtendedProperties: ModelElement<DXVO.FillExtendedPrope
   [OpenXmlProperty(nameof(DXVO.FillExtendedProperties.Type))]
   public FillKind? Type
   {
-    get => _Type ??= GetValueProperty<FillKind>(GetBackstageElement()?.Type);
+    get => GetValueProperty<FillKind>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

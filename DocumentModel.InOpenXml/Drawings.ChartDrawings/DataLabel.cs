@@ -30,7 +30,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Idx))]
   public UInt32? Idx
   {
-    get => _Idx ??= GetValueProperty<uint>(GetBackstageElement()?.Idx);
+    get => GetValueProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
     set => UpdateField(ref _Idx, value);
   }
 
@@ -43,7 +43,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Pos))]
   public DataLabelPos? Pos
   {
-    get => _Pos ??= GetValueProperty<DataLabelPos>(GetBackstageElement()?.Pos);
+    get => GetValueProperty<DataLabelPos>(ref _Pos, GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value);
   }
 
@@ -108,7 +108,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.SeparatorXsdstring))]
   public string? SeparatorXsdString
   {
-    get => _SeparatorXsdString ??= GetStringProperty(GetBackstageElement()?.SeparatorXsdstring);
+    get => GetStringProperty(ref _SeparatorXsdString, GetBackstageElement()?.SeparatorXsdstring);
     set => UpdateStringField(ref _SeparatorXsdString, value);
   }
 

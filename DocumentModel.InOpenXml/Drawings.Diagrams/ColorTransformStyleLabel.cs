@@ -15,7 +15,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 

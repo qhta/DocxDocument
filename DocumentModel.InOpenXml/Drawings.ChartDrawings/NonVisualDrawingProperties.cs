@@ -15,7 +15,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
-    get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id);
+    get => GetValueProperty<uint>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -28,7 +28,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
@@ -41,7 +41,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Description))]
   public string? Description
   {
-    get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
+    get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
     set => UpdateStringField(ref _Description, value);
   }
 
@@ -54,7 +54,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
-    get => _Hidden ??= GetValueProperty<bool>(GetBackstageElement()?.Hidden);
+    get => GetValueProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value);
   }
 
@@ -67,7 +67,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Title))]
   public string? Title
   {
-    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateStringField(ref _Title, value);
   }
 

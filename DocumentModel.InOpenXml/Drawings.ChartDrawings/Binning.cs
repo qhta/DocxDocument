@@ -26,7 +26,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.IntervalClosed))]
   public IntervalClosedSide? IntervalClosed
   {
-    get => _IntervalClosed ??= GetValueProperty<IntervalClosedSide>(GetBackstageElement()?.IntervalClosed);
+    get => GetValueProperty<IntervalClosedSide>(ref _IntervalClosed, GetBackstageElement()?.IntervalClosed);
     set => UpdateField(ref _IntervalClosed, value);
   }
 
@@ -39,7 +39,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Underflow))]
   public string? Underflow
   {
-    get => _Underflow ??= GetStringProperty(GetBackstageElement()?.Underflow);
+    get => GetStringProperty(ref _Underflow, GetBackstageElement()?.Underflow);
     set => UpdateStringField(ref _Underflow, value);
   }
 
@@ -52,7 +52,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Overflow))]
   public string? Overflow
   {
-    get => _Overflow ??= GetStringProperty(GetBackstageElement()?.Overflow);
+    get => GetStringProperty(ref _Overflow, GetBackstageElement()?.Overflow);
     set => UpdateStringField(ref _Overflow, value);
   }
 
@@ -65,7 +65,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Xsddouble))]
   public string? Xsddouble
   {
-    get => _Xsddouble ??= GetStringProperty(GetBackstageElement()?.Xsddouble);
+    get => GetStringProperty(ref _Xsddouble, GetBackstageElement()?.Xsddouble);
     set => UpdateStringField(ref _Xsddouble, value);
   }
 
@@ -78,7 +78,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.BinCountXsdunsignedInt))]
   public string? BinCountXsdunsignedInt
   {
-    get => _BinCountXsdunsignedInt ??= GetStringProperty(GetBackstageElement()?.BinCountXsdunsignedInt);
+    get => GetStringProperty(ref _BinCountXsdunsignedInt, GetBackstageElement()?.BinCountXsdunsignedInt);
     set => UpdateStringField(ref _BinCountXsdunsignedInt, value);
   }
 

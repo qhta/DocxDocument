@@ -15,7 +15,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
   public ScatterStyle? ScatterStyle
   {
-    get => _ScatterStyle ??= GetValueProperty<ScatterStyle>(GetBackstageElement()?.ScatterStyle);
+    get => GetValueProperty<ScatterStyle>(ref _ScatterStyle, GetBackstageElement()?.ScatterStyle);
     set => UpdateField(ref _ScatterStyle, value);
   }
 
@@ -28,7 +28,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.VaryColors))]
   public bool? VaryColors
   {
-    get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
+    get => GetValueProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
 

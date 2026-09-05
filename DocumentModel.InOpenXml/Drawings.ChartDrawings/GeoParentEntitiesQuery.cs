@@ -20,7 +20,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   area). Common scenarios include determining which state contains a selected county for context, identifying which
 ///   country contains a city for international data visualization, finding regional groupings for local administrative
 ///   divisions, or establishing hierarchical navigation paths that show the complete containment structure (such as
-///   City Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„ County Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„ State Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„ Country Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„ Continent). The parent entity query enables bidirectional navigation through
+///   City Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž County Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž State Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž Country Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž Continent). The parent entity query enables bidirectional navigation through
 ///   geographic hierarchies, complementing child entity queries to provide complete hierarchical exploration capabilities.
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.GeoParentEntitiesQuery))]
@@ -35,7 +35,7 @@ public partial class GeoParentEntitiesQuery: ModelElement<DXO16DCD.GeoParentEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntitiesQuery.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
+    get => GetStringProperty(ref _EntityId, GetBackstageElement()?.EntityId);
     set => UpdateStringField(ref _EntityId, value);
   }
 

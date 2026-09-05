@@ -26,7 +26,7 @@ public partial class ArtisticWatercolorSponge: ModelElement<DXO10D.ArtisticWater
   [OpenXmlProperty(nameof(DXO10D.ArtisticWatercolorSponge.BrushSize))]
   public Int32? BrushSize
   {
-    get => _BrushSize ??= GetValueProperty<int>(GetBackstageElement()?.BrushSize);
+    get => GetValueProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
     set => UpdateField(ref _BrushSize, value);
   }
 

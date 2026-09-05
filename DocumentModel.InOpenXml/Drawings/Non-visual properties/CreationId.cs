@@ -15,7 +15,7 @@ public partial class CreationId: ModelElement<DXO16D.CreationId>
   [OpenXmlProperty(nameof(DXO16D.CreationId.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
 

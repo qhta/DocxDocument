@@ -16,7 +16,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => _NoGrouping ??= GetValueProperty<bool>(GetBackstageElement()?.NoGrouping);
+    get => GetValueProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value);
   }
 
@@ -29,7 +29,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => _NoSelection ??= GetValueProperty<bool>(GetBackstageElement()?.NoSelection);
+    get => GetValueProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value);
   }
 
@@ -42,7 +42,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoRotation))]
   public bool? NoRotation
   {
-    get => _NoRotation ??= GetValueProperty<bool>(GetBackstageElement()?.NoRotation);
+    get => GetValueProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
     set => UpdateField(ref _NoRotation, value);
   }
 
@@ -55,7 +55,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => _NoChangeAspect ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeAspect);
+    get => GetValueProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value);
   }
 
@@ -68,7 +68,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoMove))]
   public bool? NoMove
   {
-    get => _NoMove ??= GetValueProperty<bool>(GetBackstageElement()?.NoMove);
+    get => GetValueProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value);
   }
 
@@ -81,7 +81,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoResize))]
   public bool? NoResize
   {
-    get => _NoResize ??= GetValueProperty<bool>(GetBackstageElement()?.NoResize);
+    get => GetValueProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value);
   }
 
@@ -94,7 +94,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
-    get => _NoEditPoints ??= GetValueProperty<bool>(GetBackstageElement()?.NoEditPoints);
+    get => GetValueProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
     set => UpdateField(ref _NoEditPoints, value);
   }
 
@@ -107,7 +107,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
-    get => _NoAdjustHandles ??= GetValueProperty<bool>(GetBackstageElement()?.NoAdjustHandles);
+    get => GetValueProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
     set => UpdateField(ref _NoAdjustHandles, value);
   }
 
@@ -120,7 +120,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
-    get => _NoChangeArrowheads ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeArrowheads);
+    get => GetValueProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
     set => UpdateField(ref _NoChangeArrowheads, value);
   }
 
@@ -133,7 +133,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
-    get => _NoChangeShapeType ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeShapeType);
+    get => GetValueProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
     set => UpdateField(ref _NoChangeShapeType, value);
   }
 

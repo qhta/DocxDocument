@@ -15,7 +15,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.RotateX))]
   public SByte? RotateX
   {
-    get => _RotateX ??= GetValueProperty<SByte>(GetBackstageElement()?.RotateX);
+    get => GetValueProperty<SByte>(ref _RotateX, GetBackstageElement()?.RotateX);
     set => UpdateField(ref _RotateX, value);
   }
 
@@ -28,7 +28,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.HeightPercent))]
   public UInt16? HeightPercent
   {
-    get => _HeightPercent ??= GetValueProperty<UInt16>(GetBackstageElement()?.HeightPercent);
+    get => GetValueProperty<UInt16>(ref _HeightPercent, GetBackstageElement()?.HeightPercent);
     set => UpdateField(ref _HeightPercent, value);
   }
 
@@ -41,7 +41,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.RotateY))]
   public UInt16? RotateY
   {
-    get => _RotateY ??= GetValueProperty<UInt16>(GetBackstageElement()?.RotateY);
+    get => GetValueProperty<UInt16>(ref _RotateY, GetBackstageElement()?.RotateY);
     set => UpdateField(ref _RotateY, value);
   }
 
@@ -54,7 +54,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.DepthPercent))]
   public UInt16? DepthPercent
   {
-    get => _DepthPercent ??= GetValueProperty<UInt16>(GetBackstageElement()?.DepthPercent);
+    get => GetValueProperty<UInt16>(ref _DepthPercent, GetBackstageElement()?.DepthPercent);
     set => UpdateField(ref _DepthPercent, value);
   }
 
@@ -67,7 +67,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.RightAngleAxes))]
   public bool? RightAngleAxes
   {
-    get => _RightAngleAxes ??= GetValueProperty<bool>(GetBackstageElement()?.RightAngleAxes);
+    get => GetValueProperty<bool>(ref _RightAngleAxes, GetBackstageElement()?.RightAngleAxes);
     set => UpdateField(ref _RightAngleAxes, value);
   }
 
@@ -80,7 +80,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   [OpenXmlProperty(nameof(DXDC.View3D.Perspective))]
   public Byte? Perspective
   {
-    get => _Perspective ??= GetValueProperty<Byte>(GetBackstageElement()?.Perspective);
+    get => GetValueProperty<Byte>(ref _Perspective, GetBackstageElement()?.Perspective);
     set => UpdateField(ref _Perspective, value);
   }
 

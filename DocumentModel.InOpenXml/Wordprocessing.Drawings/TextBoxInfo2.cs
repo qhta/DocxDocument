@@ -16,7 +16,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.Id))]
   public UInt16? Id
   {
-    get => _Id ??= GetValueProperty<UInt16>(GetBackstageElement()?.Id);
+    get => GetValueProperty<UInt16>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 

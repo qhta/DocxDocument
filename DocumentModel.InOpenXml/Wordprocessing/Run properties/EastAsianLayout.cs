@@ -16,7 +16,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
-    get => _Id ??= GetValueProperty<int>(GetBackstageElement()?.Id);
+    get => GetValueProperty<int>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -29,7 +29,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
-    get => _Combine ??= GetValueProperty<bool>(GetBackstageElement()?.Combine);
+    get => GetValueProperty<bool>(ref _Combine, GetBackstageElement()?.Combine);
     set => UpdateField(ref _Combine, value);
   }
 
@@ -42,7 +42,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
-    get => _CombineBrackets ??= GetValueProperty<CombineBracket>(GetBackstageElement()?.CombineBrackets);
+    get => GetValueProperty<CombineBracket>(ref _CombineBrackets, GetBackstageElement()?.CombineBrackets);
     set => UpdateField(ref _CombineBrackets, value);
   }
 
@@ -55,7 +55,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
-    get => _Vertical ??= GetValueProperty<bool>(GetBackstageElement()?.Vertical);
+    get => GetValueProperty<bool>(ref _Vertical, GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value);
   }
 
@@ -68,7 +68,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {
-    get => _VerticalCompress ??= GetValueProperty<bool>(GetBackstageElement()?.VerticalCompress);
+    get => GetValueProperty<bool>(ref _VerticalCompress, GetBackstageElement()?.VerticalCompress);
     set => UpdateField(ref _VerticalCompress, value);
   }
 

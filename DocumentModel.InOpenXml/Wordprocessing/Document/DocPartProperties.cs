@@ -21,7 +21,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.StyleId))]
-  public string? StyleId { get => _StyleId ??= GetStringProperty(GetBackstageElement()?.StyleId); set => UpdateStringField(ref _StyleId, value); }
+  public string? StyleId { get => GetStringProperty(ref _StyleId, GetBackstageElement()?.StyleId); set => UpdateStringField(ref _StyleId, value); }
   private string? _StyleId;
 
   /// <summary>
@@ -53,7 +53,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Description))]
-  public string? Description { get => _Description ??= GetStringProperty(GetBackstageElement()?.Description); set => UpdateStringField(ref _Description, value); }
+  public string? Description { get => GetStringProperty(ref _Description, GetBackstageElement()?.Description); set => UpdateStringField(ref _Description, value); }
   private string? _Description;
 
   /// <summary>
@@ -61,6 +61,6 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartId))]
-  public string? DocPartId { get => _DocPartId ??= GetStringProperty(GetBackstageElement()?.DocPartId); set => UpdateStringField(ref _DocPartId, value); }
+  public string? DocPartId { get => GetStringProperty(ref _DocPartId, GetBackstageElement()?.DocPartId); set => UpdateStringField(ref _DocPartId, value); }
   private string? _DocPartId;
 }

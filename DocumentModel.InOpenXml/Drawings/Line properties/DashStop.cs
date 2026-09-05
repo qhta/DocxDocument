@@ -15,7 +15,7 @@ public partial class DashStop: ModelElement<DXD.DashStop>
   [OpenXmlProperty(nameof(DXD.DashStop.DashLength))]
   public Int32? DashLength
   {
-    get => _DashLength ??= GetValueProperty<int>(GetBackstageElement()?.DashLength);
+    get => GetValueProperty<int>(ref _DashLength, GetBackstageElement()?.DashLength);
     set => UpdateField(ref _DashLength, value);
   }
 
@@ -28,7 +28,7 @@ public partial class DashStop: ModelElement<DXD.DashStop>
   [OpenXmlProperty(nameof(DXD.DashStop.SpaceLength))]
   public Int32? SpaceLength
   {
-    get => _SpaceLength ??= GetValueProperty<int>(GetBackstageElement()?.SpaceLength);
+    get => GetValueProperty<int>(ref _SpaceLength, GetBackstageElement()?.SpaceLength);
     set => UpdateField(ref _SpaceLength, value);
   }
 

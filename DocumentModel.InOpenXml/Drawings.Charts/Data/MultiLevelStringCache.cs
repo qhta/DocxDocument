@@ -15,7 +15,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringCache.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
+    get => GetValueProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
 

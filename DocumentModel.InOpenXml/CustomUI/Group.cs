@@ -38,7 +38,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -50,7 +50,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -62,7 +62,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -74,7 +74,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
+    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateStringField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -86,7 +86,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -98,7 +98,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -110,7 +110,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Image))]
   public String? Image
   {
-    get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
+    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
@@ -122,7 +122,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
+    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -134,7 +134,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
+    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -146,7 +146,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -158,7 +158,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -170,7 +170,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -182,7 +182,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -194,7 +194,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
+    get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateStringField(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -206,7 +206,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
+    get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
     set => UpdateStringField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -218,7 +218,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
+    get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateStringField(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -230,7 +230,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
+    get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
     set => UpdateStringField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -242,7 +242,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -254,7 +254,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -266,7 +266,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -278,7 +278,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -290,7 +290,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.AutoScale))]
   public Boolean? AutoScale
   {
-    get => _AutoScale ??= GetValueProperty<bool>(GetBackstageElement()?.AutoScale);
+    get => GetValueProperty<bool>(ref _AutoScale, GetBackstageElement()?.AutoScale);
     set => UpdateField(ref _AutoScale, value);
   }
   private Boolean? _AutoScale;
@@ -302,7 +302,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.CenterVertically))]
   public Boolean? CenterVertically
   {
-    get => _CenterVertically ??= GetValueProperty<bool>(GetBackstageElement()?.CenterVertically);
+    get => GetValueProperty<bool>(ref _CenterVertically, GetBackstageElement()?.CenterVertically);
     set => UpdateField(ref _CenterVertically, value);
   }
   private Boolean? _CenterVertically;

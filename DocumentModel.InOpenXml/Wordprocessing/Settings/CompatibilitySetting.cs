@@ -16,7 +16,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
@@ -36,7 +36,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Val))]
   public string? Val
   {
-    get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
+    get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateStringField(ref _Val, value);
   }
 

@@ -15,7 +15,7 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.Link))]
   public string? Link
   {
-    get => _Link ??= GetStringProperty(GetBackstageElement()?.Link);
+    get => GetStringProperty(ref _Link, GetBackstageElement()?.Link);
     set => UpdateStringField(ref _Link, value);
   }
 

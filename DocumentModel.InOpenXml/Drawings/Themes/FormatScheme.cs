@@ -15,7 +15,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 

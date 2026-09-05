@@ -17,7 +17,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Description))]
   public String? Description
   {
-    get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
+    get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
     set => UpdateStringField(ref _Description, value);
   }
   private String? _Description;
@@ -29,7 +29,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetDescription))]
   public String? GetDescription
   {
-    get => _GetDescription ??= GetStringProperty(GetBackstageElement()?.GetDescription);
+    get => GetStringProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
     set => UpdateStringField(ref _GetDescription, value);
   }
   private String? _GetDescription;
@@ -41,7 +41,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -53,7 +53,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -65,7 +65,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -77,7 +77,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.OnAction))]
   public String? OnAction
   {
-    get => _OnAction ??= GetStringProperty(GetBackstageElement()?.OnAction);
+    get => GetStringProperty(ref _OnAction, GetBackstageElement()?.OnAction);
     set => UpdateStringField(ref _OnAction, value);
   }
   private String? _OnAction;
@@ -89,7 +89,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetPressed))]
   public String? GetPressed
   {
-    get => _GetPressed ??= GetStringProperty(GetBackstageElement()?.GetPressed);
+    get => GetStringProperty(ref _GetPressed, GetBackstageElement()?.GetPressed);
     set => UpdateStringField(ref _GetPressed, value);
   }
   private String? _GetPressed;
@@ -101,7 +101,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Enabled))]
   public Boolean? Enabled
   {
-    get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
+    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -113,7 +113,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
+    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -125,7 +125,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -137,7 +137,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -149,7 +149,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -161,7 +161,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -173,7 +173,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -185,7 +185,7 @@ public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuC
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuCheckBox.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;

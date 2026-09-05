@@ -26,7 +26,7 @@ public partial class ArtisticPastelsSmooth: ModelElement<DXO10D.ArtisticPastelsS
   [OpenXmlProperty(nameof(DXO10D.ArtisticPastelsSmooth.BrushSize))]
   public Int32? BrushSize
   {
-    get => _BrushSize ??= GetValueProperty<int>(GetBackstageElement()?.BrushSize);
+    get => GetValueProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
     set => UpdateField(ref _BrushSize, value);
   }
 

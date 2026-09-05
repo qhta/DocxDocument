@@ -26,7 +26,7 @@ public partial class ArtisticLightScreen: ModelElement<DXO10D.ArtisticLightScree
   [OpenXmlProperty(nameof(DXO10D.ArtisticLightScreen.GridSize))]
   public Int32? GridSize
   {
-    get => _GridSize ??= GetValueProperty<int>(GetBackstageElement()?.GridSize);
+    get => GetValueProperty<int>(ref _GridSize, GetBackstageElement()?.GridSize);
     set => UpdateField(ref _GridSize, value);
   }
 

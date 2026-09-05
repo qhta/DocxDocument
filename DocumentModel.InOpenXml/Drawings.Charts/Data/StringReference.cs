@@ -16,7 +16,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
+    get => GetStringProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateStringField(ref _Formula, value);
   }
 

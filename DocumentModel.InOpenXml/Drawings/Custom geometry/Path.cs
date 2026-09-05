@@ -15,7 +15,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Width))]
   public Int64? Width
   {
-    get => _Width ??= GetValueProperty<Int64>(GetBackstageElement()?.Width);
+    get => GetValueProperty<Int64>(ref _Width, GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Height))]
   public Int64? Height
   {
-    get => _Height ??= GetValueProperty<Int64>(GetBackstageElement()?.Height);
+    get => GetValueProperty<Int64>(ref _Height, GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Fill))]
   public PathFillMode? Fill
   {
-    get => _Fill ??= GetValueProperty<PathFillMode>(GetBackstageElement()?.Fill);
+    get => GetValueProperty<PathFillMode>(ref _Fill, GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Stroke))]
   public bool? Stroke
   {
-    get => _Stroke ??= GetValueProperty<bool>(GetBackstageElement()?.Stroke);
+    get => GetValueProperty<bool>(ref _Stroke, GetBackstageElement()?.Stroke);
     set => UpdateField(ref _Stroke, value);
   }
 
@@ -67,7 +67,7 @@ public partial class Path: ModelElement<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.ExtrusionOk))]
   public bool? ExtrusionOk
   {
-    get => _ExtrusionOk ??= GetValueProperty<bool>(GetBackstageElement()?.ExtrusionOk);
+    get => GetValueProperty<bool>(ref _ExtrusionOk, GetBackstageElement()?.ExtrusionOk);
     set => UpdateField(ref _ExtrusionOk, value);
   }
 
@@ -106,7 +106,7 @@ public partial class Path: ModelElement<DXD.Path>
   private ArcTo? _ArcTo;
 
   /// <summary>
-  ///   Quadratic B�zier curve-to command for the path.
+  ///   Quadratic Bďż˝zier curve-to command for the path.
   /// </summary>
   public QuadraticBezierCurveTo? QuadraticBezierCurveTo
   {
@@ -117,7 +117,7 @@ public partial class Path: ModelElement<DXD.Path>
   private QuadraticBezierCurveTo? _QuadraticBezierCurveTo;
 
   /// <summary>
-  ///   Cubic B�zier curve-to command for the path.
+  ///   Cubic Bďż˝zier curve-to command for the path.
   /// </summary>
   public CubicBezierCurveTo? CubicBezierCurveTo
   {

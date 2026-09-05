@@ -16,7 +16,7 @@ public partial class Category: ModelElement<DXW.Category>
   [OpenXmlProperty(nameof(DXW.Category.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
@@ -29,7 +29,7 @@ public partial class Category: ModelElement<DXW.Category>
   [OpenXmlProperty(nameof(DXW.Category.Gallery))]
   public DocPartGalleryType? Gallery
   {
-    get => _Gallery ??= GetValueProperty<DocPartGalleryType>(GetBackstageElement()?.Gallery);
+    get => GetValueProperty<DocPartGalleryType>(ref _Gallery, GetBackstageElement()?.Gallery);
     set => UpdateField(ref _Gallery, value);
   }
 

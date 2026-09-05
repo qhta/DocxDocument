@@ -33,7 +33,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -45,7 +45,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -57,7 +57,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -69,7 +69,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Expand))]
   public Expand? Expand
   {
-    get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
+    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -81,7 +81,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Label))]
   public String? Label
   {
-    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
@@ -93,7 +93,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;

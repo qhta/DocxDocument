@@ -35,7 +35,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityName))]
   public string? EntityName
   {
-    get => _EntityName ??= GetStringProperty(GetBackstageElement()?.EntityName);
+    get => GetStringProperty(ref _EntityName, GetBackstageElement()?.EntityName);
     set => UpdateStringField(ref _EntityName, value);
   }
 
@@ -48,7 +48,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
+    get => GetStringProperty(ref _EntityId, GetBackstageElement()?.EntityId);
     set => UpdateStringField(ref _EntityId, value);
   }
 
@@ -61,7 +61,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.East))]
   public Double? East
   {
-    get => _East ??= GetValueProperty<Double>(GetBackstageElement()?.East);
+    get => GetValueProperty<Double>(ref _East, GetBackstageElement()?.East);
     set => UpdateField(ref _East, value);
   }
 
@@ -74,7 +74,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.West))]
   public Double? West
   {
-    get => _West ??= GetValueProperty<Double>(GetBackstageElement()?.West);
+    get => GetValueProperty<Double>(ref _West, GetBackstageElement()?.West);
     set => UpdateField(ref _West, value);
   }
 
@@ -87,7 +87,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.North))]
   public Double? North
   {
-    get => _North ??= GetValueProperty<Double>(GetBackstageElement()?.North);
+    get => GetValueProperty<Double>(ref _North, GetBackstageElement()?.North);
     set => UpdateField(ref _North, value);
   }
 
@@ -100,7 +100,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.South))]
   public Double? South
   {
-    get => _South ??= GetValueProperty<Double>(GetBackstageElement()?.South);
+    get => GetValueProperty<Double>(ref _South, GetBackstageElement()?.South);
     set => UpdateField(ref _South, value);
   }
 

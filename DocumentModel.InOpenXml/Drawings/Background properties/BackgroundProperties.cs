@@ -15,7 +15,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Mode))]
   public BlackWhiteMode? Mode
   {
-    get => _Mode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.Mode);
+    get => GetValueProperty<BlackWhiteMode>(ref _Mode, GetBackstageElement()?.Mode);
     set => UpdateField(ref _Mode, value);
   }
   private BlackWhiteMode? _Mode;
@@ -27,7 +27,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Pure))]
   public BlackWhiteMode? Pure
   {
-    get => _Pure ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.Pure);
+    get => GetValueProperty<BlackWhiteMode>(ref _Pure, GetBackstageElement()?.Pure);
     set => UpdateField(ref _Pure, value);
   }
   private BlackWhiteMode? _Pure;
@@ -39,7 +39,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.Normal))]
   public BlackWhiteMode? Normal
   {
-    get => _Normal ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.Normal);
+    get => GetValueProperty<BlackWhiteMode>(ref _Normal, GetBackstageElement()?.Normal);
     set => UpdateField(ref _Normal, value);
   }
   private BlackWhiteMode? _Normal;
@@ -51,7 +51,7 @@ public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundPropert
   [OpenXmlProperty(nameof(DXO13D.BackgroundProperties.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {
-    get => _TargetScreenSize ??= GetValueProperty<TargetScreenSize>(GetBackstageElement()?.TargetScreenSize);
+    get => GetValueProperty<TargetScreenSize>(ref _TargetScreenSize, GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value);
   }
   private TargetScreenSize? _TargetScreenSize;

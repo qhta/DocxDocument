@@ -26,7 +26,7 @@ public partial class ArtisticTexturizer: ModelElement<DXO10D.ArtisticTexturizer>
   [OpenXmlProperty(nameof(DXO10D.ArtisticTexturizer.Scaling))]
   public Int32? Scaling
   {
-    get => _Scaling ??= GetValueProperty<int>(GetBackstageElement()?.Scaling);
+    get => GetValueProperty<int>(ref _Scaling, GetBackstageElement()?.Scaling);
     set => UpdateField(ref _Scaling, value);
   }
 

@@ -4896,7 +4896,7 @@
             <param name="openXmlElement">The target Open XML element.</param>
             <exception cref="T:System.InvalidOperationException">Thrown if the update fails.</exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryLoadData(System.Object,System.Object)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.LoadData(System.Object,System.Object)">
             <summary>
             Loads data to model object from OpenXml object. This method will try to find a load method for the specified types and invoke it if available.
             </summary>

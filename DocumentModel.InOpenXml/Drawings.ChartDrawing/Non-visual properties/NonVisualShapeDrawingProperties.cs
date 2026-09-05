@@ -16,7 +16,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualShapeDrawingProperties.TextBox))]
   public bool? TextBox
   {
-    get => _TextBox ??= GetValueProperty<bool>(GetBackstageElement()?.TextBox);
+    get => GetValueProperty<bool>(ref _TextBox, GetBackstageElement()?.TextBox);
     set => UpdateField(ref _TextBox, value);
   }
 

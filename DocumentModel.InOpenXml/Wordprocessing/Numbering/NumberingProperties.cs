@@ -16,7 +16,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingLevelReference))]
   public NumLevel? NumberingLevelReference
   {
-    get => _NumberingLevelReference ??= GetValueProperty<NumLevel>(GetBackstageElement()?.NumberingLevelReference);
+    get => GetValueProperty<NumLevel>(ref _NumberingLevelReference, GetBackstageElement()?.NumberingLevelReference);
     set => UpdateField(ref _NumberingLevelReference, value);
   }
 
@@ -29,7 +29,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   [OpenXmlProperty(nameof(DXW.NumberingProperties.NumberingId))]
   public Int32? NumberingId
   {
-    get => _NumberingId ??= GetValueProperty<int>(GetBackstageElement()?.NumberingId);
+    get => GetValueProperty<int>(ref _NumberingId, GetBackstageElement()?.NumberingId);
     set => UpdateField(ref _NumberingId, value);
   }
 

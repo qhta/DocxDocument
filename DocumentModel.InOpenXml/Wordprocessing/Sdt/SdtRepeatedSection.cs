@@ -16,7 +16,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.SectionTitle))]
   public string? SectionTitle
   {
-    get => _SectionTitle ??= GetStringProperty(GetBackstageElement()?.SectionTitle);
+    get => GetStringProperty(ref _SectionTitle, GetBackstageElement()?.SectionTitle);
     set => UpdateStringField(ref _SectionTitle, value);
   }
 
@@ -29,7 +29,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.DoNotAllowInsertDeleteSection))]
   public bool? DoNotAllowInsertDeleteSection
   {
-    get => _DoNotAllowInsertDeleteSection ??= GetValueProperty<bool>(GetBackstageElement()?.DoNotAllowInsertDeleteSection);
+    get => GetValueProperty<bool>(ref _DoNotAllowInsertDeleteSection, GetBackstageElement()?.DoNotAllowInsertDeleteSection);
     set => UpdateField(ref _DoNotAllowInsertDeleteSection, value);
   }
 

@@ -16,7 +16,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   [OpenXmlProperty(nameof(DXO10W.SdtContentCheckBox.Checked))]
   public Boolean? Checked
   {
-    get => _Checked ??= GetValueProperty<bool>(GetBackstageElement()?.Checked);
+    get => GetValueProperty<bool>(ref _Checked, GetBackstageElement()?.Checked);
     set => UpdateField(ref _Checked, value);
   }
 

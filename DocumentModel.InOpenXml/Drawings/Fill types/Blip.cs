@@ -12,7 +12,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
-  public string? Embed { get => _Embed ??= GetStringProperty(GetBackstageElement()?.Embed); set => UpdateStringField(ref _Embed, value); }
+  public string? Embed { get => GetStringProperty(ref _Embed, GetBackstageElement()?.Embed); set => UpdateStringField(ref _Embed, value); }
   private string? _Embed;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
-  public string? Link { get => _Link ??= GetStringProperty(GetBackstageElement()?.Link); set => UpdateStringField(ref _Link, value); }
+  public string? Link { get => GetStringProperty(ref _Link, GetBackstageElement()?.Link); set => UpdateStringField(ref _Link, value); }
   private string? _Link;
 
   /// <summary>
@@ -28,7 +28,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.CompressionState))]
-  public BlipCompression? CompressionState { get => _CompressionState ??= GetValueProperty<BlipCompression>(GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value); }
+  public BlipCompression? CompressionState { get => GetValueProperty<BlipCompression>(ref _CompressionState, GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value); }
   private BlipCompression? _CompressionState;
 
   /// <summary>

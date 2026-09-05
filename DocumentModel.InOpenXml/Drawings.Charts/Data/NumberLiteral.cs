@@ -15,7 +15,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.FormatCode))]
   public string? FormatCode
   {
-    get => _FormatCode ??= GetStringProperty(GetBackstageElement()?.FormatCode);
+    get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
     set => UpdateStringField(ref _FormatCode, value);
   }
 
@@ -28,7 +28,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.PointCount))]
   public UInt32? PointCount
   {
-    get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
+    get => GetValueProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
 

@@ -48,7 +48,7 @@ public partial class ArgumentProperties: ModelElement<DXM.ArgumentProperties>
   [OpenXmlProperty(nameof(DXM.ArgumentProperties.ArgumentSize))]
   public Int32? ArgumentSize
   {
-    get => _ArgumentSize ??= GetValueProperty<int>(GetBackstageElement()?.ArgumentSize);
+    get => GetValueProperty<int>(ref _ArgumentSize, GetBackstageElement()?.ArgumentSize);
     set => UpdateField(ref _ArgumentSize, value);
   }
 

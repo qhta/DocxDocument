@@ -20,7 +20,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [Required]
   public NumLevel? LevelIndex
   {
-    get => _LevelIndex ??= GetValueProperty<NumLevel>(GetBackstageElement()?.LevelIndex);
+    get => GetValueProperty<NumLevel>(ref _LevelIndex, GetBackstageElement()?.LevelIndex);
     set => UpdateField(ref _LevelIndex, value);
   }
 
@@ -33,7 +33,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.Tentative))]
   public bool? Tentative
   {
-    get => _Tentative ??= GetValueProperty<bool>(GetBackstageElement()?.Tentative);
+    get => GetValueProperty<bool>(ref _Tentative, GetBackstageElement()?.Tentative);
     set => UpdateField(ref _Tentative, value);
   }
 
@@ -46,7 +46,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.StartNumberingValue))]
   public Int32? StartNumberingValue
   {
-    get => _StartNumberingValue ??= GetValueProperty<int>(GetBackstageElement()?.StartNumberingValue);
+    get => GetValueProperty<int>(ref _StartNumberingValue, GetBackstageElement()?.StartNumberingValue);
     set => UpdateField(ref _StartNumberingValue, value);
   }
 
@@ -62,7 +62,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelRestart))]
   public NumLevel? LevelRestart
   {
-    get => _LevelRestart ??= GetValueProperty<NumLevel>(GetBackstageElement()?.LevelRestart);
+    get => GetValueProperty<NumLevel>(ref _LevelRestart, GetBackstageElement()?.LevelRestart);
     set => UpdateField(ref _LevelRestart, value);
   }
 
@@ -88,7 +88,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.ParagraphStyleIdInLevel))]
   public string? ParagraphStyleIdInLevel
   {
-    get => _ParagraphStyleIdInLevel ??= GetStringProperty(GetBackstageElement()?.ParagraphStyleIdInLevel);
+    get => GetStringProperty(ref _ParagraphStyleIdInLevel, GetBackstageElement()?.ParagraphStyleIdInLevel);
     set => UpdateStringField(ref _ParagraphStyleIdInLevel, value);
   }
 
@@ -101,7 +101,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.IsLegalNumberingStyle))]
   public bool? IsLegalNumberingStyle
   {
-    get => _IsLegalNumberingStyle ??= GetValueProperty<bool>(GetBackstageElement()?.IsLegalNumberingStyle);
+    get => GetValueProperty<bool>(ref _IsLegalNumberingStyle, GetBackstageElement()?.IsLegalNumberingStyle);
     set => UpdateField(ref _IsLegalNumberingStyle, value);
   }
 
@@ -114,7 +114,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelSuffix))]
   public LevelSuffix? LevelSuffix
   {
-    get => _LevelSuffix ??= GetValueProperty<LevelSuffix>(GetBackstageElement()?.LevelSuffix);
+    get => GetValueProperty<LevelSuffix>(ref _LevelSuffix, GetBackstageElement()?.LevelSuffix);
     set => UpdateField(ref _LevelSuffix, value);
   }
 
@@ -140,7 +140,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelPictureBulletId))]
   public Int32? LevelPictureBulletId
   {
-    get => _LevelPictureBulletId ??= GetValueProperty<int>(GetBackstageElement()?.LevelPictureBulletId);
+    get => GetValueProperty<int>(ref _LevelPictureBulletId, GetBackstageElement()?.LevelPictureBulletId);
     set => UpdateField(ref _LevelPictureBulletId, value);
   }
 
@@ -153,7 +153,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.TemplateCode))]
   public HexInt? TemplateCode
   {
-    get => _TemplateCode ??= GetValueProperty<HexInt>(GetBackstageElement()?.TemplateCode);
+    get => GetValueProperty<HexInt>(ref _TemplateCode, GetBackstageElement()?.TemplateCode);
     set => UpdateField(ref _TemplateCode, value);
   }
 
@@ -179,7 +179,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelJustification))]
   public LevelJustification? Justification
   {
-    get => _justification ??= GetValueProperty<LevelJustification>(GetBackstageElement()?.LevelJustification);
+    get => GetValueProperty<LevelJustification>(ref _justification, GetBackstageElement()?.LevelJustification);
     set => UpdateField(ref _justification, value);
   }
 

@@ -15,7 +15,7 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
   [OpenXmlProperty(nameof(DXD.ShapeGuide.Name))]
   public string? Name
   {
-    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateStringField(ref _Name, value);
   }
 
@@ -28,7 +28,7 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
   [OpenXmlProperty(nameof(DXD.ShapeGuide.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
+    get => GetStringProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateStringField(ref _Formula, value);
   }
 

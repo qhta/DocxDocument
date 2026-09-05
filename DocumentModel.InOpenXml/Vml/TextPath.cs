@@ -15,7 +15,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Id))]
   public string? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
 
@@ -28,7 +28,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Style))]
   public string? Style
   {
-    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateStringField(ref _Style, value);
   }
 
@@ -41,7 +41,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.On))]
   public bool? On
   {
-    get => _On ??= GetValueProperty<bool>(GetBackstageElement()?.On);
+    get => GetValueProperty<bool>(ref _On, GetBackstageElement()?.On);
     set => UpdateField(ref _On, value);
   }
 
@@ -54,7 +54,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.FitShape))]
   public bool? FitShape
   {
-    get => _FitShape ??= GetValueProperty<bool>(GetBackstageElement()?.FitShape);
+    get => GetValueProperty<bool>(ref _FitShape, GetBackstageElement()?.FitShape);
     set => UpdateField(ref _FitShape, value);
   }
 
@@ -67,7 +67,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.FitPath))]
   public bool? FitPath
   {
-    get => _FitPath ??= GetValueProperty<bool>(GetBackstageElement()?.FitPath);
+    get => GetValueProperty<bool>(ref _FitPath, GetBackstageElement()?.FitPath);
     set => UpdateField(ref _FitPath, value);
   }
 
@@ -80,7 +80,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Trim))]
   public bool? Trim
   {
-    get => _Trim ??= GetValueProperty<bool>(GetBackstageElement()?.Trim);
+    get => GetValueProperty<bool>(ref _Trim, GetBackstageElement()?.Trim);
     set => UpdateField(ref _Trim, value);
   }
 
@@ -93,7 +93,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.XScale))]
   public bool? XScale
   {
-    get => _XScale ??= GetValueProperty<bool>(GetBackstageElement()?.XScale);
+    get => GetValueProperty<bool>(ref _XScale, GetBackstageElement()?.XScale);
     set => UpdateField(ref _XScale, value);
   }
 
@@ -106,7 +106,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.String))]
   public string? String
   {
-    get => _String ??= GetStringProperty(GetBackstageElement()?.String);
+    get => GetStringProperty(ref _String, GetBackstageElement()?.String);
     set => UpdateStringField(ref _String, value);
   }
 

@@ -15,7 +15,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.MaxShapeId))]
   public Int64? MaxShapeId
   {
-    get => _MaxShapeId ??= GetValueProperty<Int64>(GetBackstageElement()?.MaxShapeId);
+    get => GetValueProperty<Int64>(ref _MaxShapeId, GetBackstageElement()?.MaxShapeId);
     set => UpdateField(ref _MaxShapeId, value);
   }
   private Int64? _MaxShapeId;
@@ -27,7 +27,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
-    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateStringField(ref _Style, value);
   }
   private string? _Style;
@@ -39,7 +39,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.BeFilled))]
   public bool? BeFilled
   {
-    get => _BeFilled ??= GetValueProperty<bool>(GetBackstageElement()?.BeFilled);
+    get => GetValueProperty<bool>(ref _BeFilled, GetBackstageElement()?.BeFilled);
     set => UpdateField(ref _BeFilled, value);
   }
   private bool? _BeFilled;
@@ -63,7 +63,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.IsStroke))]
   public bool? IsStroke
   {
-    get => _IsStroke ??= GetValueProperty<bool>(GetBackstageElement()?.IsStroke);
+    get => GetValueProperty<bool>(ref _IsStroke, GetBackstageElement()?.IsStroke);
     set => UpdateField(ref _IsStroke, value);
   }
   private bool? _IsStroke;
@@ -87,7 +87,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowInCell))]
   public bool? AllowInCell
   {
-    get => _AllowInCell ??= GetValueProperty<bool>(GetBackstageElement()?.AllowInCell);
+    get => GetValueProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
@@ -99,7 +99,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => _AllowOverlap ??= GetValueProperty<bool>(GetBackstageElement()?.AllowOverlap);
+    get => GetValueProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
@@ -111,7 +111,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => _InsetMode ??= GetValueProperty<InsetMargin>(GetBackstageElement()?.InsetMode);
+    get => GetValueProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
@@ -256,7 +256,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
+    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;

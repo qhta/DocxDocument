@@ -40,7 +40,7 @@ public interface ILoadable
   ///// <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
   ///// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   ///// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  //public bool TryLoadData(object openXmlElement, object? context);
+  //public bool LoadData(object openXmlElement, object? context);
 
 
 }

@@ -31,7 +31,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphStyleId))]
   public string? ParagraphStyleId
   {
-    get => _ParagraphStyleId ??= GetStringProperty(GetBackstageElement()?.ParagraphStyleId);
+    get => GetStringProperty(ref _ParagraphStyleId, GetBackstageElement()?.ParagraphStyleId);
     set => UpdateStringField(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;
@@ -43,7 +43,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.DivId))]
   public string? DivId
   {
-    get => _DivId ??= GetStringProperty(GetBackstageElement()?.DivId);
+    get => GetStringProperty(ref _DivId, GetBackstageElement()?.DivId);
     set => UpdateStringField(ref _DivId, value);
   }
   private string? _DivId;
@@ -55,8 +55,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
-    get => _ConditionalFormatStyle ??=
-      GetValueProperty<ConditionalFormatFlags>(GetBackstageElement()?.ConditionalFormatStyle);
+    get => GetValueProperty<ConditionalFormatFlags>(ref _ConditionalFormatStyle, GetBackstageElement()?.ConditionalFormatStyle);
     set => UpdateField(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;

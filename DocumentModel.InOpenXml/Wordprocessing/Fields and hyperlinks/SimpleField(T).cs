@@ -7,7 +7,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   IParagraphContent, ISdtRunContent, IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
-  /// Field codes for the simple field, as defined in the WordprocessingML schema (§17.16.5).
+  /// Field codes for the simple field, as defined in the WordprocessingML schema (Â§17.16.5).
   /// </summary>
   [DataMember]
   public string? Instruction
@@ -23,7 +23,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? FieldLock
   {
-    get => _FieldLock ??= GetValueProperty<bool>(GetBackstageElement(), "FieldLock");
+    get => GetValueProperty<bool>(ref _FieldLock, GetBackstageElement(), "FieldLock");
     set => UpdateField(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -34,7 +34,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? Dirty
   {
-    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement(), "Dirty");
+    get => GetValueProperty<bool>(ref _Dirty, GetBackstageElement(), "Dirty");
     set => UpdateField(ref _Dirty, value);
   }
   private bool? _Dirty;

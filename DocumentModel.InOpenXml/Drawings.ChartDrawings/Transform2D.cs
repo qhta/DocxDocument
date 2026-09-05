@@ -15,7 +15,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.Rotation))]
   public Int32? Rotation
   {
-    get => _Rotation ??= GetValueProperty<int>(GetBackstageElement()?.Rotation);
+    get => GetValueProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => _HorizontalFlip ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalFlip);
+    get => GetValueProperty<bool>(ref _HorizontalFlip, GetBackstageElement()?.HorizontalFlip);
     set => UpdateField(ref _HorizontalFlip, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   [OpenXmlProperty(nameof(DXO10DCD.Transform2D.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => _VerticalFlip ??= GetValueProperty<bool>(GetBackstageElement()?.VerticalFlip);
+    get => GetValueProperty<bool>(ref _VerticalFlip, GetBackstageElement()?.VerticalFlip);
     set => UpdateField(ref _VerticalFlip, value);
   }
 

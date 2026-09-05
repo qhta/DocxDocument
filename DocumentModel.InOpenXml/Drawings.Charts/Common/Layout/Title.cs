@@ -41,7 +41,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= GetValueProperty<bool>(GetBackstageElement()?.Overlay);
+    get => GetValueProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value);
   }
 

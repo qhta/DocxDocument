@@ -16,7 +16,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   [OpenXmlProperty(nameof(DXO13W.PresenceInfo.ProviderId))]
   public string? ProviderId
   {
-    get => _ProviderId ??= GetStringProperty(GetBackstageElement()?.ProviderId);
+    get => GetStringProperty(ref _ProviderId, GetBackstageElement()?.ProviderId);
     set => UpdateStringField(ref _ProviderId, value);
   }
 
@@ -29,7 +29,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   [OpenXmlProperty(nameof(DXO13W.PresenceInfo.UserId))]
   public string? UserId
   {
-    get => _UserId ??= GetStringProperty(GetBackstageElement()?.UserId);
+    get => GetStringProperty(ref _UserId, GetBackstageElement()?.UserId);
     set => UpdateStringField(ref _UserId, value);
   }
 

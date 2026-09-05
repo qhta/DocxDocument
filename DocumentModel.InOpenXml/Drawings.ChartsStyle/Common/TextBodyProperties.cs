@@ -15,7 +15,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Rotation))]
   public Int32? Rotation
   {
-    get => _Rotation ??= GetValueProperty<int>(GetBackstageElement()?.Rotation);
+    get => GetValueProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
 
@@ -28,7 +28,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.UseParagraphSpacing))]
   public bool? UseParagraphSpacing
   {
-    get => _UseParagraphSpacing ??= GetValueProperty<bool>(GetBackstageElement()?.UseParagraphSpacing);
+    get => GetValueProperty<bool>(ref _UseParagraphSpacing, GetBackstageElement()?.UseParagraphSpacing);
     set => UpdateField(ref _UseParagraphSpacing, value);
   }
 
@@ -41,7 +41,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.VerticalOverflow))]
   public TextVerticalOverflow? VerticalOverflow
   {
-    get => _VerticalOverflow ??= GetValueProperty<TextVerticalOverflow>(GetBackstageElement()?.VerticalOverflow);
+    get => GetValueProperty<TextVerticalOverflow>(ref _VerticalOverflow, GetBackstageElement()?.VerticalOverflow);
     set => UpdateField(ref _VerticalOverflow, value);
   }
 
@@ -54,7 +54,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.HorizontalOverflow))]
   public TextHorizontalOverflow? HorizontalOverflow
   {
-    get => _HorizontalOverflow ??= GetValueProperty<TextHorizontalOverflow>(GetBackstageElement()?.HorizontalOverflow);
+    get => GetValueProperty<TextHorizontalOverflow>(ref _HorizontalOverflow, GetBackstageElement()?.HorizontalOverflow);
     set => UpdateField(ref _HorizontalOverflow, value);
   }
 
@@ -67,7 +67,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Vertical))]
   public TextVertical? Vertical
   {
-    get => _Vertical ??= GetValueProperty<TextVertical>(GetBackstageElement()?.Vertical);
+    get => GetValueProperty<TextVertical>(ref _Vertical, GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value);
   }
 
@@ -80,7 +80,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Wrap))]
   public DMW.TextWrapping? Wrap
   {
-    get => _Wrap ??= GetValueProperty<DMW.TextWrapping>(GetBackstageElement()?.Wrap);
+    get => GetValueProperty<DMW.TextWrapping>(ref _Wrap, GetBackstageElement()?.Wrap);
     set => UpdateField(ref _Wrap, value);
   }
 
@@ -93,7 +93,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.LeftInset))]
   public Int32? LeftInset
   {
-    get => _LeftInset ??= GetValueProperty<int>(GetBackstageElement()?.LeftInset);
+    get => GetValueProperty<int>(ref _LeftInset, GetBackstageElement()?.LeftInset);
     set => UpdateField(ref _LeftInset, value);
   }
 
@@ -106,7 +106,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.TopInset))]
   public Int32? TopInset
   {
-    get => _TopInset ??= GetValueProperty<int>(GetBackstageElement()?.TopInset);
+    get => GetValueProperty<int>(ref _TopInset, GetBackstageElement()?.TopInset);
     set => UpdateField(ref _TopInset, value);
   }
 
@@ -119,7 +119,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.RightInset))]
   public Int32? RightInset
   {
-    get => _RightInset ??= GetValueProperty<int>(GetBackstageElement()?.RightInset);
+    get => GetValueProperty<int>(ref _RightInset, GetBackstageElement()?.RightInset);
     set => UpdateField(ref _RightInset, value);
   }
 
@@ -132,7 +132,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.BottomInset))]
   public Int32? BottomInset
   {
-    get => _BottomInset ??= GetValueProperty<int>(GetBackstageElement()?.BottomInset);
+    get => GetValueProperty<int>(ref _BottomInset, GetBackstageElement()?.BottomInset);
     set => UpdateField(ref _BottomInset, value);
   }
 
@@ -145,7 +145,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ColumnCount))]
   public Int32? ColumnCount
   {
-    get => _ColumnCount ??= GetValueProperty<int>(GetBackstageElement()?.ColumnCount);
+    get => GetValueProperty<int>(ref _ColumnCount, GetBackstageElement()?.ColumnCount);
     set => UpdateField(ref _ColumnCount, value);
   }
 
@@ -158,7 +158,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ColumnSpacing))]
   public Int32? ColumnSpacing
   {
-    get => _ColumnSpacing ??= GetValueProperty<int>(GetBackstageElement()?.ColumnSpacing);
+    get => GetValueProperty<int>(ref _ColumnSpacing, GetBackstageElement()?.ColumnSpacing);
     set => UpdateField(ref _ColumnSpacing, value);
   }
 
@@ -171,7 +171,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.RightToLeftColumns))]
   public bool? RightToLeftColumns
   {
-    get => _RightToLeftColumns ??= GetValueProperty<bool>(GetBackstageElement()?.RightToLeftColumns);
+    get => GetValueProperty<bool>(ref _RightToLeftColumns, GetBackstageElement()?.RightToLeftColumns);
     set => UpdateField(ref _RightToLeftColumns, value);
   }
 
@@ -184,7 +184,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.FromWordArt))]
   public bool? FromWordArt
   {
-    get => _FromWordArt ??= GetValueProperty<bool>(GetBackstageElement()?.FromWordArt);
+    get => GetValueProperty<bool>(ref _FromWordArt, GetBackstageElement()?.FromWordArt);
     set => UpdateField(ref _FromWordArt, value);
   }
 
@@ -197,7 +197,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Anchor))]
   public TextAnchoring? Anchor
   {
-    get => _Anchor ??= GetValueProperty<TextAnchoring>(GetBackstageElement()?.Anchor);
+    get => GetValueProperty<TextAnchoring>(ref _Anchor, GetBackstageElement()?.Anchor);
     set => UpdateField(ref _Anchor, value);
   }
 
@@ -210,7 +210,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.AnchorCenter))]
   public bool? AnchorCenter
   {
-    get => _AnchorCenter ??= GetValueProperty<bool>(GetBackstageElement()?.AnchorCenter);
+    get => GetValueProperty<bool>(ref _AnchorCenter, GetBackstageElement()?.AnchorCenter);
     set => UpdateField(ref _AnchorCenter, value);
   }
 
@@ -223,7 +223,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.ForceAntiAlias))]
   public bool? ForceAntiAlias
   {
-    get => _ForceAntiAlias ??= GetValueProperty<bool>(GetBackstageElement()?.ForceAntiAlias);
+    get => GetValueProperty<bool>(ref _ForceAntiAlias, GetBackstageElement()?.ForceAntiAlias);
     set => UpdateField(ref _ForceAntiAlias, value);
   }
 
@@ -236,7 +236,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.UpRight))]
   public bool? UpRight
   {
-    get => _UpRight ??= GetValueProperty<bool>(GetBackstageElement()?.UpRight);
+    get => GetValueProperty<bool>(ref _UpRight, GetBackstageElement()?.UpRight);
     set => UpdateField(ref _UpRight, value);
   }
 
@@ -249,7 +249,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.CompatibleLineSpacing))]
   public bool? CompatibleLineSpacing
   {
-    get => _CompatibleLineSpacing ??= GetValueProperty<bool>(GetBackstageElement()?.CompatibleLineSpacing);
+    get => GetValueProperty<bool>(ref _CompatibleLineSpacing, GetBackstageElement()?.CompatibleLineSpacing);
     set => UpdateField(ref _CompatibleLineSpacing, value);
   }
 

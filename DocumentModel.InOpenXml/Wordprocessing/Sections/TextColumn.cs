@@ -16,7 +16,7 @@ public partial class TextColumn: ModelElement<DXW.Column>
   [OpenXmlProperty(nameof(DXW.Column.Width))]
   public string? Width
   {
-    get => _Width ??= GetStringProperty(GetBackstageElement()?.Width);
+    get => GetStringProperty(ref _Width, GetBackstageElement()?.Width);
     set => UpdateStringField(ref _Width, value);
   }
 
@@ -29,7 +29,7 @@ public partial class TextColumn: ModelElement<DXW.Column>
   [OpenXmlProperty(nameof(DXW.Column.Space))]
   public string? Space
   {
-    get => _Space ??= GetStringProperty(GetBackstageElement()?.Space);
+    get => GetStringProperty(ref _Space, GetBackstageElement()?.Space);
     set => UpdateStringField(ref _Space, value);
   }
 

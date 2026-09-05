@@ -30,7 +30,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -42,7 +42,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -54,7 +54,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -66,7 +66,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Visible))]
   public Boolean? Visible
   {
-    get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
+    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -78,7 +78,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -90,7 +90,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -102,7 +102,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -114,7 +114,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -126,7 +126,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;

@@ -26,7 +26,7 @@ public partial class ArtisticFilmGrain: ModelElement<DXO10D.ArtisticFilmGrain>
   [OpenXmlProperty(nameof(DXO10D.ArtisticFilmGrain.GrainSize))]
   public Int32? GrainSize
   {
-    get => _GrainSize ??= GetValueProperty<int>(GetBackstageElement()?.GrainSize);
+    get => GetValueProperty<int>(ref _GrainSize, GetBackstageElement()?.GrainSize);
     set => UpdateField(ref _GrainSize, value);
   }
 

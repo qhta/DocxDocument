@@ -17,7 +17,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Id))]
   public String? Id
   {
-    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
@@ -53,7 +53,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -65,7 +65,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -77,7 +77,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -89,7 +89,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -101,7 +101,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.Title))]
   public String? Title
   {
-    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateStringField(ref _Title, value);
   }
   private String? _Title;
@@ -113,7 +113,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   [OpenXmlProperty(nameof(DXO10CUI.MenuSeparator.GetTitle))]
   public String? GetTitle
   {
-    get => _GetTitle ??= GetStringProperty(GetBackstageElement()?.GetTitle);
+    get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
     set => UpdateStringField(ref _GetTitle, value);
   }
   private String? _GetTitle;

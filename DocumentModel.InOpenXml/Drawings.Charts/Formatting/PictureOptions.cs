@@ -16,7 +16,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToFront))]
   public bool? ApplyToFront
   {
-    get => _ApplyToFront ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToFront);
+    get => GetValueProperty<bool>(ref _ApplyToFront, GetBackstageElement()?.ApplyToFront);
     set => UpdateField(ref _ApplyToFront, value);
   }
 
@@ -29,7 +29,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToSides))]
   public bool? ApplyToSides
   {
-    get => _ApplyToSides ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToSides);
+    get => GetValueProperty<bool>(ref _ApplyToSides, GetBackstageElement()?.ApplyToSides);
     set => UpdateField(ref _ApplyToSides, value);
   }
 
@@ -42,7 +42,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.ApplyToEnd))]
   public bool? ApplyToEnd
   {
-    get => _ApplyToEnd ??= GetValueProperty<bool>(GetBackstageElement()?.ApplyToEnd);
+    get => GetValueProperty<bool>(ref _ApplyToEnd, GetBackstageElement()?.ApplyToEnd);
     set => UpdateField(ref _ApplyToEnd, value);
   }
 
@@ -55,7 +55,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureFormat))]
   public PictureFormat? PictureFormat
   {
-    get => _PictureFormat ??= GetValueProperty<PictureFormat>(GetBackstageElement()?.PictureFormat);
+    get => GetValueProperty<PictureFormat>(ref _PictureFormat, GetBackstageElement()?.PictureFormat);
     set => UpdateField(ref _PictureFormat, value);
   }
 
@@ -68,7 +68,7 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
   [OpenXmlProperty(nameof(DXDC.PictureOptions.PictureStackUnit))]
   public Double? PictureStackUnit
   {
-    get => _PictureStackUnit ??= GetValueProperty<Double>(GetBackstageElement()?.PictureStackUnit);
+    get => GetValueProperty<Double>(ref _PictureStackUnit, GetBackstageElement()?.PictureStackUnit);
     set => UpdateField(ref _PictureStackUnit, value);
   }
 

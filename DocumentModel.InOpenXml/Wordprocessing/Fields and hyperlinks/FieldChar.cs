@@ -16,7 +16,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldCharType))]
   public FieldCharType? FieldCharType
   {
-    get => _FieldCharType ??= GetValueProperty<FieldCharType>(GetBackstageElement()?.FieldCharType);
+    get => GetValueProperty<FieldCharType>(ref _FieldCharType, GetBackstageElement()?.FieldCharType);
     set => UpdateField(ref _FieldCharType, value);
   }
   private FieldCharType? _FieldCharType;
@@ -28,7 +28,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldLock))]
   public bool? FieldLock
   {
-    get => _FieldLock ??= GetValueProperty<bool>(GetBackstageElement()?.FieldLock);
+    get => GetValueProperty<bool>(ref _FieldLock, GetBackstageElement()?.FieldLock);
     set => UpdateField(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -40,7 +40,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.Dirty))]
   public bool? Dirty
   {
-    get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
+    get => GetValueProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
     set => UpdateField(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -52,7 +52,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldData))]
   public string? FieldData
   {
-    get => _FieldData ??= GetStringProperty(GetBackstageElement()?.FieldData);
+    get => GetStringProperty(ref _FieldData, GetBackstageElement()?.FieldData);
     set => UpdateStringField(ref _FieldData, value);
   }
   private string? _FieldData;

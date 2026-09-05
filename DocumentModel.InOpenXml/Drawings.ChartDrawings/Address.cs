@@ -24,7 +24,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.Address1))]
   public string? Address1
   {
-    get => _Address1 ??= GetStringProperty(GetBackstageElement()?.Address1);
+    get => GetStringProperty(ref _Address1, GetBackstageElement()?.Address1);
     set => UpdateStringField(ref _Address1, value);
   }
   private string? _Address1;
@@ -36,7 +36,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.CountryRegion))]
   public string? CountryRegion
   {
-    get => _CountryRegion ??= GetStringProperty(GetBackstageElement()?.CountryRegion);
+    get => GetStringProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
     set => UpdateStringField(ref _CountryRegion, value);
   }
   private string? _CountryRegion;
@@ -48,7 +48,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.AdminDistrict1))]
   public string? AdminDistrict1
   {
-    get => _AdminDistrict1 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict1);
+    get => GetStringProperty(ref _AdminDistrict1, GetBackstageElement()?.AdminDistrict1);
     set => UpdateStringField(ref _AdminDistrict1, value);
   }
   private string? _AdminDistrict1;
@@ -60,7 +60,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.AdminDistrict2))]
   public string? AdminDistrict2
   {
-    get => _AdminDistrict2 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict2);
+    get => GetStringProperty(ref _AdminDistrict2, GetBackstageElement()?.AdminDistrict2);
     set => UpdateStringField(ref _AdminDistrict2, value);
   }
   private string? _AdminDistrict2;
@@ -72,7 +72,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.PostalCode))]
   public string? PostalCode
   {
-    get => _PostalCode ??= GetStringProperty(GetBackstageElement()?.PostalCode);
+    get => GetStringProperty(ref _PostalCode, GetBackstageElement()?.PostalCode);
     set => UpdateStringField(ref _PostalCode, value);
   }
   private string? _PostalCode;
@@ -84,7 +84,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.Locality))]
   public string? Locality
   {
-    get => _Locality ??= GetStringProperty(GetBackstageElement()?.Locality);
+    get => GetStringProperty(ref _Locality, GetBackstageElement()?.Locality);
     set => UpdateStringField(ref _Locality, value);
   }
   private string? _Locality;
@@ -96,7 +96,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   [OpenXmlProperty(nameof(DXO16DCD.Address.IsoCountryCode))]
   public string? IsoCountryCode
   {
-    get => _IsoCountryCode ??= GetStringProperty(GetBackstageElement()?.IsoCountryCode);
+    get => GetStringProperty(ref _IsoCountryCode, GetBackstageElement()?.IsoCountryCode);
     set => UpdateStringField(ref _IsoCountryCode, value);
   }
   private string? _IsoCountryCode;
