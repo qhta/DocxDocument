@@ -29,7 +29,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
-    get => _StringPoints ??= GetElement<StringPoints, DXDC.StringPoint>(GetBackstageElement());
+    get => GetElement<StringPoints, DXDC.StringPoint>(ref _StringPoints, GetBackstageElement());
     set => UpdateField(ref _StringPoints, value, nameof(StringPoints));
   }
 
@@ -42,7 +42,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {
-    get => _StrDataExtension ??= GetElement<StrDataExtension, DXDC.StrDataExtensionList>(GetBackstageElement());
+    get => GetElement<StrDataExtension, DXDC.StrDataExtensionList>(ref _StrDataExtension, GetBackstageElement());
     set => UpdateField(ref _StrDataExtension, value, nameof(StrDataExtension));
   }
 

@@ -39,7 +39,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetBackstageElement());
+    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
     set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
   }
   private PieChartSeriesList? _PieChartSeries;
@@ -51,7 +51,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
   private DataLabels? _DataLabels;
@@ -63,7 +63,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetElement<UInt16, DXDC.GapWidth>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageElement());
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
   private UInt16? _GapWidth;
@@ -75,7 +75,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SplitType))]
   public Split? SplitType
   {
-    get => _SplitType ??= GetElement<Split, DXDC.SplitType>(GetBackstageElement());
+    get => GetElement<Split?, DXDC.SplitType>(ref _SplitType, GetBackstageElement());
     set => UpdateField(ref _SplitType, value, nameof(SplitType));
   }
   private Split? _SplitType;
@@ -87,7 +87,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SplitPosition))]
   public Double? SplitPosition
   {
-    get => _SplitPosition ??= GetElement<Double, DXDC.SplitPosition>(GetBackstageElement());
+    get => GetElement<Double?, DXDC.SplitPosition>(ref _SplitPosition, GetBackstageElement());
     set => UpdateField(ref _SplitPosition, value, nameof(SplitPosition));
   }
   private Double? _SplitPosition;
@@ -99,7 +99,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.CustomSplit))]
   public CustomSplit? CustomSplit
   {
-    get => _CustomSplit ??= GetElement<CustomSplit, DXDC.CustomSplit>(GetBackstageElement());
+    get => GetElement<CustomSplit, DXDC.CustomSplit>(ref _CustomSplit, GetBackstageElement());
     set => UpdateField(ref _CustomSplit, value, nameof(CustomSplit));
   }
   private CustomSplit? _CustomSplit;
@@ -111,7 +111,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SecondPieSize))]
   public UInt16? SecondPieSize
   {
-    get => _SecondPieSize ??= GetElement<UInt16, DXDC.SecondPieSize>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.SecondPieSize>(ref _SecondPieSize, GetBackstageElement());
     set => UpdateField(ref _SecondPieSize, value, nameof(SecondPieSize));
   }
   private UInt16? _SecondPieSize;
@@ -123,7 +123,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SeriesLines))]
   public SeriesLinesList? SeriesLines
   {
-    get => _SeriesLines ??= GetElement<SeriesLinesList, DXDC.SeriesLines>(GetBackstageElement());
+    get => GetElement<SeriesLinesList, DXDC.SeriesLines>(ref _SeriesLines, GetBackstageElement());
     set => UpdateField(ref _SeriesLines, value, nameof(SeriesLines));
   }
   private SeriesLinesList? _SeriesLines;
@@ -135,7 +135,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private IExtensionList? _ExtensionList;

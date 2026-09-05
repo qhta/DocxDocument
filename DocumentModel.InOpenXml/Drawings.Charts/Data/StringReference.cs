@@ -42,7 +42,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlElement(typeof(DXDC.StrRefExtensionList))]
   public StrRefExtension? StrRefExtension
   {
-    get => _StrRefExtension ??= GetElement<StrRefExtension, DXDC.StrRefExtensionList>(GetBackstageElement());
+    get => GetElement<StrRefExtension, DXDC.StrRefExtensionList>(ref _StrRefExtension, GetBackstageElement());
     set => UpdateField(ref _StrRefExtension, value, nameof(StrRefExtension));
   }
 

@@ -41,7 +41,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlElement(typeof(DXDC.NumericPoint))]
   public NumericPoints? NumericPoints
   {
-    get => _NumericPoints ??= GetElement<NumericPoints, DXDC.NumericPoint>(GetBackstageElement());
+    get => GetElement<NumericPoints, DXDC.NumericPoint>(ref _NumericPoints, GetBackstageElement());
     set => UpdateField(ref _NumericPoints, value, nameof(NumericPoints));
   }
 
@@ -54,7 +54,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -71,7 +71,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public Collection<DataPoint>? DataPoints
   {
-    get => _DataPoints ??= GetElement<Collection<DataPoint>, DXDC.DataPoint>(GetBackstageElement());
+    get => GetElement<Collection<DataPoint>?, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
     set => UpdateField(ref _DataPoints, value, nameof(DataPoints));
   }
 
@@ -84,7 +84,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -97,7 +97,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ChartShapeProperties>(GetBackstageElement());
+    get => GetElement<ShapeProperties, DXDC.ChartShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -110,7 +110,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.AreaSerExtensionList))]
   public AreaSerExtensionList? AreaSerExtensionList
   {
-    get => _AreaSerExtensionList ??= GetElement<AreaSerExtensionList, DXDC.AreaSerExtensionList>(GetBackstageElement());
+    get => GetElement<AreaSerExtensionList, DXDC.AreaSerExtensionList>(ref _AreaSerExtensionList, GetBackstageElement());
     set => UpdateField(ref _AreaSerExtensionList, value, nameof(AreaSerExtensionList));
   }
 

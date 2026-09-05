@@ -28,7 +28,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetBackstageElement());
+    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
     set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
   }
 
@@ -41,7 +41,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -54,7 +54,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
   public UInt16? FirstSliceAngle
   {
-    get => _FirstSliceAngle ??= GetElement<UInt16, DXDC.FirstSliceAngle>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement());
     set => UpdateField(ref _FirstSliceAngle, value, nameof(FirstSliceAngle));
   }
 
@@ -67,8 +67,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartExtensionList))]
   public PieChartExtensionList? PieChartExtensionList
   {
-    get => _PieChartExtensionList ??=
-      GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(GetBackstageElement());
+    get => GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(ref _PieChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _PieChartExtensionList, value, nameof(PieChartExtensionList));
   }
 

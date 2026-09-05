@@ -41,7 +41,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.ScatterChartSeries))]
   public ScatterChartSeriesList? ScatterChartSeries
   {
-    get => _ScatterChartSeries ??= GetElement<ScatterChartSeriesList, DXDC.ScatterChartSeries>(GetBackstageElement());
+    get => GetElement<ScatterChartSeriesList, DXDC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageElement());
     set => UpdateField(ref _ScatterChartSeries, value, nameof(ScatterChartSeries));
   }
 
@@ -54,7 +54,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -67,7 +67,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -80,8 +80,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.ScatterChartExtensionList))]
   public ScatterChartExtensionList? ScatterChartExtensionList
   {
-    get => _ScatterChartExtensionList ??=
-      GetElement<ScatterChartExtensionList, DXDC.ScatterChartExtensionList>(GetBackstageElement());
+    get => GetElement<ScatterChartExtensionList, DXDC.ScatterChartExtensionList>(ref _ScatterChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _ScatterChartExtensionList, value, nameof(ScatterChartExtensionList));
   }
 

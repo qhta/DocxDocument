@@ -30,7 +30,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.Delete))]
   public bool? Delete
   {
-    get => _Delete ??= GetElement<bool, DXDC.Delete>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
     set => UpdateField(ref _Delete, value, nameof(Delete));
   }
 
@@ -43,7 +43,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetBackstageElement());
+    get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -56,7 +56,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ChartText))]
   public ChartText? ChartText
   {
-    get => _ChartText ??= GetElement<ChartText, DXDC.ChartText>(GetBackstageElement());
+    get => GetElement<ChartText, DXDC.ChartText>(ref _ChartText, GetBackstageElement());
     set => UpdateField(ref _ChartText, value, nameof(ChartText));
   }
 
@@ -69,7 +69,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= GetElement<NumberingFormat, DXDC.NumberingFormat>(GetBackstageElement());
+    get => GetElement<NumberingFormat, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 
@@ -82,7 +82,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(GetBackstageElement());
+    get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -95,7 +95,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
+    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -108,7 +108,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.DataLabelPosition))]
   public XlDataLabelPosition? DataLabelPosition
   {
-    get => _DataLabelPosition ??= GetElement<XlDataLabelPosition, DXDC.DataLabelPosition>(GetBackstageElement());
+    get => GetElement<XlDataLabelPosition?, DXDC.DataLabelPosition>(ref _DataLabelPosition, GetBackstageElement());
     set => UpdateField(ref _DataLabelPosition, value, nameof(DataLabelPosition));
   }
 
@@ -121,7 +121,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowLegendKey))]
   public bool? ShowLegendKey
   {
-    get => _ShowLegendKey ??= GetElement<bool, DXDC.ShowLegendKey>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowLegendKey>(ref _ShowLegendKey, GetBackstageElement());
     set => UpdateField(ref _ShowLegendKey, value, nameof(ShowLegendKey));
   }
 
@@ -134,7 +134,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowValue))]
   public bool? ShowValue
   {
-    get => _ShowValue ??= GetElement<bool, DXDC.ShowValue>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowValue>(ref _ShowValue, GetBackstageElement());
     set => UpdateField(ref _ShowValue, value, nameof(ShowValue));
   }
 
@@ -147,7 +147,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowCategoryName))]
   public bool? ShowCategoryName
   {
-    get => _ShowCategoryName ??= GetElement<bool, DXDC.ShowCategoryName>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowCategoryName>(ref _ShowCategoryName, GetBackstageElement());
     set => UpdateField(ref _ShowCategoryName, value, nameof(ShowCategoryName));
   }
 
@@ -160,7 +160,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowSeriesName))]
   public bool? ShowSeriesName
   {
-    get => _ShowSeriesName ??= GetElement<bool, DXDC.ShowSeriesName>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowSeriesName>(ref _ShowSeriesName, GetBackstageElement());
     set => UpdateField(ref _ShowSeriesName, value, nameof(ShowSeriesName));
   }
 
@@ -173,7 +173,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowPercent))]
   public bool? ShowPercent
   {
-    get => _ShowPercent ??= GetElement<bool, DXDC.ShowPercent>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowPercent>(ref _ShowPercent, GetBackstageElement());
     set => UpdateField(ref _ShowPercent, value, nameof(ShowPercent));
   }
 
@@ -186,7 +186,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.ShowBubbleSize))]
   public bool? ShowBubbleSize
   {
-    get => _ShowBubbleSize ??= GetElement<bool, DXDC.ShowBubbleSize>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowBubbleSize>(ref _ShowBubbleSize, GetBackstageElement());
     set => UpdateField(ref _ShowBubbleSize, value, nameof(ShowBubbleSize));
   }
 
@@ -199,7 +199,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.Separator))]
   public string? Separator
   {
-    get => _Separator ??= GetElement<string, DXDC.Separator>(GetBackstageElement());
+    get => GetElement<string, DXDC.Separator>(ref _Separator, GetBackstageElement());
     set => UpdateStringField(ref _Separator, value, nameof(Separator));
   }
 
@@ -212,7 +212,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlElement(typeof(DXDC.DLblExtensionList))]
   public DLblExtensionList? DLblExtensionList
   {
-    get => _DLblExtensionList ??= GetElement<DLblExtensionList, DXDC.DLblExtensionList>(GetBackstageElement());
+    get => GetElement<DLblExtensionList, DXDC.DLblExtensionList>(ref _DLblExtensionList, GetBackstageElement());
     set => UpdateField(ref _DLblExtensionList, value, nameof(DLblExtensionList));
   }
 

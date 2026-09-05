@@ -15,7 +15,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
-    get => _Fill ??= GetElement<Fill, DXD.NoFill>(GetBackstageElement());
+    get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 
@@ -28,7 +28,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetBackstageElement());
+    get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
 
@@ -41,7 +41,7 @@ public partial class Background: ModelElement<DXDD.Background>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetBackstageElement());
+    get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
 

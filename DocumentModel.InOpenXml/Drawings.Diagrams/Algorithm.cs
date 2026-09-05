@@ -39,7 +39,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.Parameter))]
   public Parameters? Parameters
   {
-    get => _Parameters ??= GetElement<Parameters, DXDD.Parameter>(GetBackstageElement());
+    get => GetElement<Parameters, DXDD.Parameter>(ref _Parameters, GetBackstageElement());
     set => UpdateField(ref _Parameters, value, nameof(Parameters));
   }
   private Parameters? _Parameters;
@@ -51,7 +51,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private IExtensionList? _ExtensionList;

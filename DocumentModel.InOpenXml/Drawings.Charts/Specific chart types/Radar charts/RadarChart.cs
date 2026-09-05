@@ -41,7 +41,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.RadarChartSeries))]
   public RadarChartSeriesList? RadarChartSeries
   {
-    get => _RadarChartSeries ??= GetElement<RadarChartSeriesList, DXDC.RadarChartSeries>(GetBackstageElement());
+    get => GetElement<RadarChartSeriesList, DXDC.RadarChartSeries>(ref _RadarChartSeries, GetBackstageElement());
     set => UpdateField(ref _RadarChartSeries, value, nameof(RadarChartSeries));
   }
 
@@ -54,7 +54,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -67,7 +67,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -80,8 +80,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.RadarChartExtensionList))]
   public RadarChartExtensionList? RadarChartExtensionList
   {
-    get => _RadarChartExtensionList ??=
-      GetElement<RadarChartExtensionList, DXDC.RadarChartExtensionList>(GetBackstageElement());
+    get => GetElement<RadarChartExtensionList, DXDC.RadarChartExtensionList>(ref _RadarChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _RadarChartExtensionList, value, nameof(RadarChartExtensionList));
   }
 

@@ -20,7 +20,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
- public PieChartSeriesList? PieChartSeries { get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetBackstageElement()); set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries)); }
+ public PieChartSeriesList? PieChartSeries { get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement()); set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries)); }
  private PieChartSeriesList? _PieChartSeries;
 
  /// <summary>
@@ -28,7 +28,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabels))]
- public DataLabels? DataLabels { get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement()); set => UpdateField(ref _DataLabels, value, nameof(DataLabels)); }
+ public DataLabels? DataLabels { get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement()); set => UpdateField(ref _DataLabels, value, nameof(DataLabels)); }
  private DataLabels? _DataLabels;
 
  /// <summary>
@@ -36,7 +36,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
- public UInt16? FirstSliceAngle { get => _FirstSliceAngle ??= GetElement<UInt16, DXDC.FirstSliceAngle>(GetBackstageElement()); set => UpdateField(ref _FirstSliceAngle, value, nameof(FirstSliceAngle)); }
+ public UInt16? FirstSliceAngle { get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement()); set => UpdateField(ref _FirstSliceAngle, value, nameof(FirstSliceAngle)); }
  private UInt16? _FirstSliceAngle;
 
  /// <summary>
@@ -44,7 +44,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.HoleSize))]
- public Byte? HoleSize { get => _HoleSize ??= GetElement<Byte, DXDC.HoleSize>(GetBackstageElement()); set => UpdateField(ref _HoleSize, value, nameof(HoleSize)); }
+ public Byte? HoleSize { get => GetElement<Byte?, DXDC.HoleSize>(ref _HoleSize, GetBackstageElement()); set => UpdateField(ref _HoleSize, value, nameof(HoleSize)); }
  private Byte? _HoleSize;
 
  /// <summary>
@@ -52,6 +52,6 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
- public IExtensionList? ExtensionList { get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement()); set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+ public IExtensionList? ExtensionList { get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement()); set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
  private IExtensionList? _ExtensionList;
 }

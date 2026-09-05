@@ -158,7 +158,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
-    get => _Algorithm ??= GetElement<Algorithm, DXDD.Algorithm>(GetBackstageElement());
+    get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
     set => UpdateField(ref _Algorithm, value, nameof(Algorithm));
   }
 
@@ -171,7 +171,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDD.Shape>(GetBackstageElement());
+    get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -184,7 +184,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
-    get => _PresentationOf ??= GetElement<PresentationOf, DXDD.PresentationOf>(GetBackstageElement());
+    get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
     set => UpdateField(ref _PresentationOf, value, nameof(PresentationOf));
   }
 
@@ -197,7 +197,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
-    get => _Constraints ??= GetElement<Constraints, DXDD.Constraints>(GetBackstageElement());
+    get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
     set => UpdateField(ref _Constraints, value, nameof(Constraints));
   }
 
@@ -210,7 +210,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
-    get => _RuleList ??= GetElement<RuleList, DXDD.RuleList>(GetBackstageElement());
+    get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
     set => UpdateField(ref _RuleList, value, nameof(RuleList));
   }
 
@@ -223,7 +223,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ForEach
   {
-    get => _ForEach ??= GetElement<ForEach, DXDD.ForEach>(GetBackstageElement());
+    get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement());
     set => UpdateField(ref _ForEach, value, nameof(ForEach));
   }
 
@@ -236,7 +236,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => _LayoutNode ??= GetElement<LayoutNode, DXDD.LayoutNode>(GetBackstageElement());
+    get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
     set => UpdateField(ref _LayoutNode, value, nameof(LayoutNode));
   }
 
@@ -249,7 +249,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
-    get => _Choose ??= GetElement<Choose, DXDD.Choose>(GetBackstageElement());
+    get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
     set => UpdateField(ref _Choose, value, nameof(Choose));
   }
 
@@ -262,7 +262,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

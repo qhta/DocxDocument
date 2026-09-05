@@ -42,7 +42,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {
-    get => _Paragraph ??= GetElement<Paragraph, DXD.Paragraph>(GetBackstageElement());
+    get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageElement());
     set => UpdateField(ref _Paragraph, value, nameof(Paragraph));
   }
 

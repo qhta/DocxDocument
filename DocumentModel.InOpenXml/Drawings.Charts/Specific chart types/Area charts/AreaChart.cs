@@ -41,7 +41,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
   public AreaChartSeriesList? AreaChartSeries
   {
-    get => _AreaChartSeries ??= GetElement<AreaChartSeriesList, DXDC.AreaChartSeries>(GetBackstageElement());
+    get => GetElement<AreaChartSeriesList, DXDC.AreaChartSeries>(ref _AreaChartSeries, GetBackstageElement());
     set => UpdateField(ref _AreaChartSeries, value, nameof(AreaChartSeries));
   }
 
@@ -54,7 +54,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -67,7 +67,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetBackstageElement());
+    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
     set => UpdateField(ref _DropLines, value, nameof(DropLines));
   }
 
@@ -80,7 +80,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -93,7 +93,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlElement(typeof(DXDC.AreaChartExtensionList))]
   public AreaChartExtension? AreaChartExtension
   {
-    get => _AreaChartExtension ??= GetElement<AreaChartExtension, DXDC.AreaChartExtensionList>(GetBackstageElement());
+    get => GetElement<AreaChartExtension, DXDC.AreaChartExtensionList>(ref _AreaChartExtension, GetBackstageElement());
     set => UpdateField(ref _AreaChartExtension, value, nameof(AreaChartExtension));
   }
 

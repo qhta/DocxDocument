@@ -28,7 +28,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.Delete))]
   public bool? Delete
   {
-    get => _Delete ??= GetElement<bool, DXDC.Delete>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
     set => UpdateField(ref _Delete, value, nameof(Delete));
   }
 
@@ -41,7 +41,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
+    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -54,7 +54,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

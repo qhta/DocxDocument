@@ -275,7 +275,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlElement(typeof(DXDD.Style))]
   public Int32? HightScale
   {
-    get => _HightScale ??= GetElement<Int32, DXDD.Style>(GetBackstageElement());
+    get => GetElement<Int32?, DXDD.Style>(ref _HightScale, GetBackstageElement());
     set => UpdateField(ref _HightScale, value, nameof(HightScale));
   }
 

@@ -18,7 +18,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   [OpenXmlElement(typeof(DXVO.ShapeDefaults))]
   public ShapeDefaults? ShapeDefaults
   {
-    get => _ShapeDefaults ??= GetElement<ShapeDefaults?, DXVO.ShapeDefaults>(GetBackstageElement());
+    get => GetElement<ShapeDefaults?, DXVO.ShapeDefaults>(ref _ShapeDefaults, GetBackstageElement());
     set => UpdateField(ref _ShapeDefaults, value, nameof(ShapeDefaults));
   }
   private ShapeDefaults? _ShapeDefaults;
@@ -30,7 +30,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   [OpenXmlElement(typeof(DXVO.ShapeLayout))]
   public ShapeLayout? ShapeLayout
   {
-    get => _ShapeLayout ??= GetElement<ShapeLayout?, DXVO.ShapeLayout>(GetBackstageElement());
+    get => GetElement<ShapeLayout?, DXVO.ShapeLayout>(ref _ShapeLayout, GetBackstageElement());
     set => UpdateField(ref _ShapeLayout, value, nameof(ShapeLayout));
   }
   private ShapeLayout? _ShapeLayout;

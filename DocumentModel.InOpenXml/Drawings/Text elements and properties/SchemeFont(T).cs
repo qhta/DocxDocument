@@ -13,7 +13,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   [OpenXmlElement(typeof(DXD.LatinFont))]
   public TextFontType? LatinFont 
   {
-    get => _LatinFont ??= GetElement<TextFontType?, DXD.LatinFont>(GetBackstageElement());
+    get => GetElement<TextFontType?, DXD.LatinFont>(ref _LatinFont, GetBackstageElement());
     set => UpdateField(ref _LatinFont, value, nameof(LatinFont));
   }
   private TextFontType? _LatinFont;
@@ -25,7 +25,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   [OpenXmlElement(typeof(DXD.EastAsianFont))]
   public TextFontType? EastAsianFont 
   {
-    get => _EastAsianFont ??= GetElement<TextFontType?, DXD.EastAsianFont>(GetBackstageElement());
+    get => GetElement<TextFontType?, DXD.EastAsianFont>(ref _EastAsianFont, GetBackstageElement());
     set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont));
   }
   private TextFontType? _EastAsianFont;
@@ -37,7 +37,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   [OpenXmlElement(typeof(DXD.ComplexScriptFont))]
   public TextFontType? ComplexScriptFont 
   {
-    get => _ComplexScriptFont ??= GetElement<TextFontType?, DXD.ComplexScriptFont>(GetBackstageElement());
+    get => GetElement<TextFontType?, DXD.ComplexScriptFont>(ref _ComplexScriptFont, GetBackstageElement());
     set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont));
   }
   private TextFontType? _ComplexScriptFont;
@@ -97,7 +97,7 @@ public abstract partial class SchemeFont<T> : ModelElement<T>, IExtendableElemen
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList 
   {
-    get => _ExtensionList ??= GetElement<ExtensionList?, DXD.ExtensionList>(GetBackstageElement());
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private ExtensionList? _ExtensionList;

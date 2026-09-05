@@ -16,7 +16,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   [OpenXmlElement(typeof(DXVO.ShapeDefaults))]
   public DocumentModel.Vml.ShapeDefaults? ChildShapeDefaults
   {
-    get => _ChildShapeDefaults ??= GetElement<DMV.ShapeDefaults, DXVO.ShapeDefaults>(GetBackstageElement());
+    get => GetElement<DMV.ShapeDefaults, DXVO.ShapeDefaults>(ref _ChildShapeDefaults, GetBackstageElement());
     set => UpdateField(ref _ChildShapeDefaults, value, nameof(ChildShapeDefaults));
   }
   private DocumentModel.Vml.ShapeDefaults? _ChildShapeDefaults;
@@ -27,7 +27,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   [OpenXmlElement(typeof(DXVO.ShapeLayout))]
   public ShapeLayout? ShapeLayout
   {
-    get => _ShapeLayout ??= GetElement<ShapeLayout, DXVO.ShapeLayout>(GetBackstageElement());
+    get => GetElement<ShapeLayout, DXVO.ShapeLayout>(ref _ShapeLayout, GetBackstageElement());
     set => UpdateField(ref _ShapeLayout, value, nameof(ShapeLayout));
   }
   private ShapeLayout? _ShapeLayout;

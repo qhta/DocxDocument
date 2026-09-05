@@ -54,7 +54,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
-    get => _BarChartSeries ??= GetElement<BarChartSeriesList, DXDC.BarChartSeries>(GetBackstageElement());
+    get => GetElement<BarChartSeriesList, DXDC.BarChartSeries>(ref _BarChartSeries, GetBackstageElement());
     set => UpdateField(ref _BarChartSeries, value, nameof(BarChartSeries));
   }
 
@@ -67,7 +67,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -80,7 +80,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetElement<UInt16, DXDC.GapWidth>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageElement());
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
 
@@ -93,7 +93,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.GapDepth))]
   public UInt16? GapDepth
   {
-    get => _GapDepth ??= GetElement<UInt16, DXDC.GapDepth>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.GapDepth>(ref _GapDepth, GetBackstageElement());
     set => UpdateField(ref _GapDepth, value, nameof(GapDepth));
   }
 
@@ -106,7 +106,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDC.Shape>(GetBackstageElement());
+    get => GetElement<Shape?, DXDC.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -119,7 +119,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -132,8 +132,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   [OpenXmlElement(typeof(DXDC.Bar3DChartExtensionList))]
   public Bar3DChartExtensionList? Bar3DChartExtensionList
   {
-    get => _Bar3DChartExtensionList ??=
-      GetElement<Bar3DChartExtensionList, DXDC.Bar3DChartExtensionList>(GetBackstageElement());
+    get => GetElement<Bar3DChartExtensionList, DXDC.Bar3DChartExtensionList>(ref _Bar3DChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _Bar3DChartExtensionList, value, nameof(Bar3DChartExtensionList));
   }
 

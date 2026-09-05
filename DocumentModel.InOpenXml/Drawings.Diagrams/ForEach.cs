@@ -111,7 +111,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
-    get => _Algorithm ??= GetElement<Algorithm, DXDD.Algorithm>(GetBackstageElement());
+    get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
     set => UpdateField(ref _Algorithm, value, nameof(Algorithm));
   }
   private Algorithm? _Algorithm;
@@ -123,7 +123,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDD.Shape>(GetBackstageElement());
+    get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
   private Shape? _Shape;
@@ -135,7 +135,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
-    get => _PresentationOf ??= GetElement<PresentationOf, DXDD.PresentationOf>(GetBackstageElement());
+    get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
     set => UpdateField(ref _PresentationOf, value, nameof(PresentationOf));
   }
   private PresentationOf? _PresentationOf;
@@ -147,7 +147,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
-    get => _Constraints ??= GetElement<Constraints, DXDD.Constraints>(GetBackstageElement());
+    get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
     set => UpdateField(ref _Constraints, value, nameof(Constraints));
   }
   private Constraints? _Constraints;
@@ -159,7 +159,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
-    get => _RuleList ??= GetElement<RuleList, DXDD.RuleList>(GetBackstageElement());
+    get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
     set => UpdateField(ref _RuleList, value, nameof(RuleList));
   }
   private RuleList? _RuleList;
@@ -171,7 +171,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ChildForEach
   {
-    get => _ChildForEach ??= GetElement<ForEach, DXDD.ForEach>(GetBackstageElement());
+    get => GetElement<ForEach, DXDD.ForEach>(ref _ChildForEach, GetBackstageElement());
     set => UpdateField(ref _ChildForEach, value, nameof(ChildForEach));
   }
   private ForEach? _ChildForEach;
@@ -183,7 +183,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => _LayoutNode ??= GetElement<LayoutNode, DXDD.LayoutNode>(GetBackstageElement());
+    get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
     set => UpdateField(ref _LayoutNode, value, nameof(LayoutNode));
   }
   private LayoutNode? _LayoutNode;
@@ -195,7 +195,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
-    get => _Choose ??= GetElement<Choose, DXDD.Choose>(GetBackstageElement());
+    get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
     set => UpdateField(ref _Choose, value, nameof(Choose));
   }
   private Choose? _Choose;
@@ -207,7 +207,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDD.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private IExtensionList? _ExtensionList;

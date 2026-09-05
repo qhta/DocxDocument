@@ -54,7 +54,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Style))]
   public Byte? Style
   {
-    get => _Style ??= GetElement<Byte, DXDC.Style>(GetBackstageElement());
+    get => GetElement<Byte?, DXDC.Style>(ref _Style, GetBackstageElement());
     set => UpdateField(ref _Style, value, nameof(Style));
   }
 
@@ -67,7 +67,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ColorMapOverride))]
   public ColorMapOverride? ColorMapOverride
   {
-    get => _ColorMapOverride ??= GetElement<ColorMapOverride, DXDC.ColorMapOverride>(GetBackstageElement());
+    get => GetElement<ColorMapOverride?, DXDC.ColorMapOverride>(ref _ColorMapOverride, GetBackstageElement());
     set => UpdateField(ref _ColorMapOverride, value, nameof(ColorMapOverride));
   }
 
@@ -80,7 +80,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PivotSource))]
   public PivotSource? PivotSource
   {
-    get => _PivotSource ??= GetElement<PivotSource, DXDC.PivotSource>(GetBackstageElement());
+    get => GetElement<PivotSource?, DXDC.PivotSource>(ref _PivotSource, GetBackstageElement());
     set => UpdateField(ref _PivotSource, value, nameof(PivotSource));
   }
 
@@ -93,7 +93,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Protection))]
   public Protection? Protection
   {
-    get => _Protection ??= GetElement<Protection, DXDC.Protection>(GetBackstageElement());
+    get => GetElement<Protection?, DXDC.Protection>(ref _Protection, GetBackstageElement());
     set => UpdateField(ref _Protection, value, nameof(Protection));
   }
 
@@ -106,7 +106,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Chart))]
   public Chart? Chart
   {
-    get => _Chart ??= GetElement<Chart, DXDC.Chart>(GetBackstageElement());
+    get => GetElement<Chart?, DXDC.Chart>(ref _Chart, GetBackstageElement());
     set => UpdateField(ref _Chart, value, nameof(Chart));
   }
 
@@ -119,7 +119,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetElement<ShapeProperties, DXDC.ShapeProperties>(GetBackstageElement());
+    get => GetElement<ShapeProperties?, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -132,7 +132,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
+    get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -145,7 +145,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ExternalData))]
   public ExternalData? ExternalData
   {
-    get => _ExternalData ??= GetElement<ExternalData, DXDC.ExternalData>(GetBackstageElement());
+    get => GetElement<ExternalData?, DXDC.ExternalData>(ref _ExternalData, GetBackstageElement());
     set => UpdateField(ref _ExternalData, value, nameof(ExternalData));
   }
 
@@ -158,7 +158,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PrintSettings))]
   public PrintSettings? PrintSettings
   {
-    get => _PrintSettings ??= GetElement<PrintSettings, DXDC.PrintSettings>(GetBackstageElement());
+    get => GetElement<PrintSettings?, DXDC.PrintSettings>(ref _PrintSettings, GetBackstageElement());
     set => UpdateField(ref _PrintSettings, value, nameof(PrintSettings));
   }
 
@@ -171,7 +171,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.UserShapesReference))]
   public RelationshipIdType? UserShapesReference
   {
-    get => _UserShapesReference ??= GetElement<RelationshipIdType, DXDC.UserShapesReference>(GetBackstageElement());
+    get => GetElement<RelationshipIdType?, DXDC.UserShapesReference>(ref _UserShapesReference, GetBackstageElement());
     set => UpdateField(ref _UserShapesReference, value, nameof(UserShapesReference));
   }
 
@@ -184,8 +184,8 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ChartSpaceExtensionList))]
   public ChartSpaceExtensionList? ChartSpaceExtensionList
   {
-    get => _ChartSpaceExtensionList ??=
-      GetElement<ChartSpaceExtensionList, DXDC.ChartSpaceExtensionList>(GetBackstageElement());
+    get => GetElement<ChartSpaceExtensionList?, DXDC.ChartSpaceExtensionList>(
+      ref _ChartSpaceExtensionList, GetBackstageElement());
     set => UpdateField(ref _ChartSpaceExtensionList, value, nameof(ChartSpaceExtensionList));
   }
 

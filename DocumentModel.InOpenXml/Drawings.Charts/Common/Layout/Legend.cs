@@ -28,7 +28,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.LegendEntry))]
   public LegendEntries? LegendEntries
   {
-    get => _LegendEntries ??= GetElement<LegendEntries, DXDC.LegendEntry>(GetBackstageElement());
+    get => GetElement<LegendEntries, DXDC.LegendEntry>(ref _LegendEntries, GetBackstageElement());
     set => UpdateField(ref _LegendEntries, value, nameof(LegendEntries));
   }
 
@@ -41,7 +41,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetElement<Layout, DXDC.Layout>(GetBackstageElement());
+    get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -54,7 +54,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Overlay))]
   public bool? Overlay
   {
-    get => _Overlay ??= GetElement<bool, DXDC.Overlay>(GetBackstageElement());
+    get => GetElement<bool?, DXDC.Overlay>(ref _Overlay, GetBackstageElement());
     set => UpdateField(ref _Overlay, value, nameof(Overlay));
   }
 
@@ -67,7 +67,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(GetBackstageElement());
+    get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -80,7 +80,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetElement<TextProperties, DXDC.TextProperties>(GetBackstageElement());
+    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 

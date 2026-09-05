@@ -41,7 +41,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlElement(typeof(DXDC.NumRefExtensionList))]
   public NumRefExtension? NumRefExtension
   {
-    get => _NumRefExtension ??= GetElement<NumRefExtension, DXDC.NumRefExtensionList>(GetBackstageElement());
+    get => GetElement<NumRefExtension, DXDC.NumRefExtensionList>(ref _NumRefExtension, GetBackstageElement());
     set => UpdateField(ref _NumRefExtension, value, nameof(NumRefExtension));
   }
 

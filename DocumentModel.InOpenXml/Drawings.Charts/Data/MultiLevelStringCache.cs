@@ -28,7 +28,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   [OpenXmlElement(typeof(DXDC.Level))]
   public Levels? Levels
   {
-    get => _Levels ??= GetElement<Levels, DXDC.Level>(GetBackstageElement());
+    get => GetElement<Levels, DXDC.Level>(ref _Levels, GetBackstageElement());
     set => UpdateField(ref _Levels, value, nameof(Levels));
   }
 
@@ -41,7 +41,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXDC.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

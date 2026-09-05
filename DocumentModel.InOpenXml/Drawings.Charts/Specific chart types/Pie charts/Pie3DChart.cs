@@ -28,7 +28,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => _PieChartSeries ??= GetElement<PieChartSeriesList, DXDC.PieChartSeries>(GetBackstageElement());
+    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
     set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
   }
 
@@ -41,7 +41,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -54,8 +54,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Pie3DChartExtensionList))]
   public Pie3DChartExtensionList? Pie3DChartExtensionList
   {
-    get => _Pie3DChartExtensionList ??=
-      GetElement<Pie3DChartExtensionList, DXDC.Pie3DChartExtensionList>(GetBackstageElement());
+    get => GetElement<Pie3DChartExtensionList, DXDC.Pie3DChartExtensionList>(ref _Pie3DChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _Pie3DChartExtensionList, value, nameof(Pie3DChartExtensionList));
   }
 

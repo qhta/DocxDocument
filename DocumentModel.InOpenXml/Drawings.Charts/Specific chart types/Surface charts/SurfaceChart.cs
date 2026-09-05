@@ -28,7 +28,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
-    get => _SurfaceChartSeries ??= GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(GetBackstageElement());
+    get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
     set => UpdateField(ref _SurfaceChartSeries, value, nameof(SurfaceChartSeries));
   }
 
@@ -41,7 +41,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
-    get => _BandFormats ??= GetElement<BandFormats, DXDC.BandFormats>(GetBackstageElement());
+    get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
     set => UpdateField(ref _BandFormats, value, nameof(BandFormats));
   }
 
@@ -54,7 +54,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -67,8 +67,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartExtensionList))]
   public SurfaceChartExtensionList? SurfaceChartExtensionList
   {
-    get => _SurfaceChartExtensionList ??=
-      GetElement<SurfaceChartExtensionList, DXDC.SurfaceChartExtensionList>(GetBackstageElement());
+    get => GetElement<SurfaceChartExtensionList, DXDC.SurfaceChartExtensionList>(ref _SurfaceChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _SurfaceChartExtensionList, value, nameof(SurfaceChartExtensionList));
   }
 

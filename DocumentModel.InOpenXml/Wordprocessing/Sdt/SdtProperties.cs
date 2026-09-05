@@ -16,7 +16,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtId))]
   public HexInt? SdtId
   {
-    get => _SdtId ??= GetElement<HexInt, DXW.SdtId>(GetBackstageElement());
+    get => GetElement<HexInt?, DXW.SdtId>(ref _SdtId, GetBackstageElement());
     set => UpdateField(ref _SdtId, value, nameof(SdtId));
   }
   private HexInt? _SdtId;
@@ -28,7 +28,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetElement<RunProperties, DXW.RunProperties>(GetBackstageElement());
+    get => GetElement<RunProperties, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
   private RunProperties? _RunProperties;
@@ -40,7 +40,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtAlias))]
   public string? SdtAlias
   {
-    get => _SdtAlias ??= GetElement<string, DXW.SdtAlias>(GetBackstageElement());
+    get => GetElement<string, DXW.SdtAlias>(ref _SdtAlias, GetBackstageElement());
     set => UpdateStringField(ref _SdtAlias, value, nameof(SdtAlias));
   }
   private string? _SdtAlias;
@@ -52,7 +52,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.Lock))]
   public Locking? Lock
   {
-    get => _Lock ??= GetElement<Locking, DXW.Lock>(GetBackstageElement());
+    get => GetElement<Locking?, DXW.Lock>(ref _Lock, GetBackstageElement());
     set => UpdateField(ref _Lock, value, nameof(Lock));
   }
   private Locking? _Lock;
@@ -64,7 +64,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtPlaceholder))]
   public SdtPlaceholder? SdtPlaceholder
   {
-    get => _SdtPlaceholder ??= GetElement<SdtPlaceholder, DXW.SdtPlaceholder>(GetBackstageElement());
+    get => GetElement<SdtPlaceholder, DXW.SdtPlaceholder>(ref _SdtPlaceholder, GetBackstageElement());
     set => UpdateField(ref _SdtPlaceholder, value, nameof(SdtPlaceholder));
   }
   private SdtPlaceholder? _SdtPlaceholder;
@@ -76,7 +76,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.ShowingPlaceholder))]
   public bool? ShowingPlaceholder
   {
-    get => _ShowingPlaceholder ??= GetElement<bool, DXW.ShowingPlaceholder>(GetBackstageElement());
+    get => GetElement<bool?, DXW.ShowingPlaceholder>(ref _ShowingPlaceholder, GetBackstageElement());
     set => UpdateField(ref _ShowingPlaceholder, value, nameof(ShowingPlaceholder));
   }
   private bool? _ShowingPlaceholder;
@@ -88,7 +88,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.DataBinding))]
   public SdtDataBinding? DataBinding
   {
-    get => _DataBinding ??= GetElement<SdtDataBinding, DXW.DataBinding>(GetBackstageElement());
+    get => GetElement<SdtDataBinding, DXW.DataBinding>(ref _DataBinding, GetBackstageElement());
     set => UpdateField(ref _DataBinding, value, nameof(DataBinding));
   }
   private SdtDataBinding? _DataBinding;
@@ -100,7 +100,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.TemporarySdt))]
   public bool? TemporarySdt
   {
-    get => _TemporarySdt ??= GetElement<bool, DXW.TemporarySdt>(GetBackstageElement());
+    get => GetElement<bool?, DXW.TemporarySdt>(ref _TemporarySdt, GetBackstageElement());
     set => UpdateField(ref _TemporarySdt, value, nameof(TemporarySdt));
   }
   private bool? _TemporarySdt;
@@ -112,7 +112,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.Tag))]
   public string? Tag
   {
-    get => _Tag ??= GetElement<string, DXW.Tag>(GetBackstageElement());
+    get => GetElement<string, DXW.Tag>(ref _Tag, GetBackstageElement());
     set => UpdateStringField(ref _Tag, value, nameof(Tag));
   }
   private string? _Tag;
@@ -124,7 +124,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.Color))]
   public WordColor? Color
   {
-    get => _Color ??= GetElement<WordColor, DXW.Color>(GetBackstageElement());
+    get => GetElement<WordColor, DXW.Color>(ref _Color, GetBackstageElement());
     set => UpdateField(ref _Color, value, nameof(Color));
   }
   private WordColor? _Color;
@@ -136,7 +136,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO13W.Appearance))]
   public SdtAppearance? Appearance
   {
-    get => _Appearance ??= GetElement<SdtAppearance, DXO13W.Appearance>(GetBackstageElement());
+    get => GetElement<SdtAppearance?, DXO13W.Appearance>(ref _Appearance, GetBackstageElement());
     set => UpdateField(ref _Appearance, value, nameof(Appearance));
   }
   private SdtAppearance? _Appearance;
@@ -148,7 +148,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO13W.WebExtensionLinked))]
   public bool? WebExtensionLinked
   {
-    get => _WebExtensionLinked ??= GetElement<bool, DXO13W.WebExtensionLinked>(GetBackstageElement());
+    get => GetElement<bool?, DXO13W.WebExtensionLinked>(ref _WebExtensionLinked, GetBackstageElement());
     set => UpdateField(ref _WebExtensionLinked, value, nameof(WebExtensionLinked));
   }
   private bool? _WebExtensionLinked;
@@ -160,7 +160,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO13W.WebExtensionCreated))]
   public bool? WebExtensionCreated
   {
-    get => _WebExtensionCreated ??= GetElement<bool, DXO13W.WebExtensionCreated>(GetBackstageElement());
+    get => GetElement<bool?, DXO13W.WebExtensionCreated>(ref _WebExtensionCreated, GetBackstageElement());
     set => UpdateField(ref _WebExtensionCreated, value, nameof(WebExtensionCreated));
   }
   private bool? _WebExtensionCreated;
@@ -172,7 +172,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentEquation))]
   public bool? SdtContentEquation
   {
-    get => _SdtContentEquation ??= GetElement<bool, DXW.SdtContentEquation>(GetBackstageElement());
+    get => GetElement<bool?, DXW.SdtContentEquation>(ref _SdtContentEquation, GetBackstageElement());
     set => UpdateField(ref _SdtContentEquation, value, nameof(SdtContentEquation));
   }
   private bool? _SdtContentEquation;
@@ -184,7 +184,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.Picture))]
   public bool? SdtContentPicture
   {
-    get => _SdtContentPicture ??= GetElement<bool, DXW.Picture>(GetBackstageElement());
+    get => GetElement<bool?, DXW.Picture>(ref _SdtContentPicture, GetBackstageElement());
     set => UpdateField(ref _SdtContentPicture, value, nameof(SdtContentPicture));
   }
   private bool? _SdtContentPicture;
@@ -196,7 +196,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentRichText))]
   public bool? SdtContentRichText
   {
-    get => _SdtContentRichText ??= GetElement<bool, DXW.SdtContentRichText>(GetBackstageElement());
+    get => GetElement<bool?, DXW.SdtContentRichText>(ref _SdtContentRichText, GetBackstageElement());
     set => UpdateField(ref _SdtContentRichText, value, nameof(SdtContentRichText));
   }
   private bool? _SdtContentRichText;
@@ -208,7 +208,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentCitation))]
   public bool? SdtContentCitation
   {
-    get => _SdtContentCitation ??= GetElement<bool, DXW.SdtContentCitation>(GetBackstageElement());
+    get => GetElement<bool?, DXW.SdtContentCitation>(ref _SdtContentCitation, GetBackstageElement());
     set => UpdateField(ref _SdtContentCitation, value, nameof(SdtContentCitation));
   }
   private bool? _SdtContentCitation;
@@ -220,7 +220,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentGroup))]
   public bool? SdtContentGroup
   {
-    get => _SdtContentGroup ??= GetElement<bool, DXW.SdtContentGroup>(GetBackstageElement());
+    get => GetElement<bool?, DXW.SdtContentGroup>(ref _SdtContentGroup, GetBackstageElement());
     set => UpdateField(ref _SdtContentGroup, value, nameof(SdtContentGroup));
   }
   private bool? _SdtContentGroup;
@@ -232,7 +232,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentBibliography))]
   public bool? SdtContentBibliography
   {
-    get => _SdtContentBibliography ??= GetElement<bool, DXW.SdtContentBibliography>(GetBackstageElement());
+    get => GetElement<bool?, DXW.SdtContentBibliography>(ref _SdtContentBibliography, GetBackstageElement());
     set => UpdateField(ref _SdtContentBibliography, value, nameof(SdtContentBibliography));
   }
   private bool? _SdtContentBibliography;
@@ -244,7 +244,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO10W.EntityPickerEmpty))]
   public bool? EntityPickerEmpty
   {
-    get => _EntityPickerEmpty ??= GetElement<bool, DXO10W.EntityPickerEmpty>(GetBackstageElement());
+    get => GetElement<bool?, DXO10W.EntityPickerEmpty>(ref _EntityPickerEmpty, GetBackstageElement());
     set => UpdateField(ref _EntityPickerEmpty, value, nameof(EntityPickerEmpty));
   }
   private bool? _EntityPickerEmpty;
@@ -268,7 +268,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentText))]
   public SdtContentText? SdtContentText
   {
-    get => _SdtContentText ??= GetElement<SdtContentText, DXW.SdtContentText>(GetBackstageElement());
+    get => GetElement<SdtContentText, DXW.SdtContentText>(ref _SdtContentText, GetBackstageElement());
     set => UpdateField(ref _SdtContentText, value, nameof(SdtContentText));
   }
   private SdtContentText? _SdtContentText;
@@ -280,7 +280,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO10W.SdtContentCheckBox))]
   public SdtContentCheckBox? SdtContentCheckBox
   {
-    get => _SdtContentCheckBox ??= GetElement<SdtContentCheckBox, DXO10W.SdtContentCheckBox>(GetBackstageElement());
+    get => GetElement<SdtContentCheckBox, DXO10W.SdtContentCheckBox>(ref _SdtContentCheckBox, GetBackstageElement());
     set => UpdateField(ref _SdtContentCheckBox, value, nameof(SdtContentCheckBox));
   }
   private SdtContentCheckBox? _SdtContentCheckBox;
@@ -304,7 +304,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentDate))]
   public SdtContentDate? SdtContentDate
   {
-    get => _SdtContentDate ??= GetElement<SdtContentDate, DXW.SdtContentDate>(GetBackstageElement());
+    get => GetElement<SdtContentDate, DXW.SdtContentDate>(ref _SdtContentDate, GetBackstageElement());
     set => UpdateField(ref _SdtContentDate, value, nameof(SdtContentDate));
   }
   private SdtContentDate? _SdtContentDate;
@@ -316,8 +316,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentDocPartObject))]
   public SdtContentDocPartObject? SdtContentDocPartObject
   {
-    get => _SdtContentDocPartObject ??=
-      GetElement<SdtContentDocPartObject, DXW.SdtContentDocPartObject>(GetBackstageElement());
+    get => GetElement<SdtContentDocPartObject, DXW.SdtContentDocPartObject>(ref _SdtContentDocPartObject, GetBackstageElement());
     set => UpdateField(ref _SdtContentDocPartObject, value, nameof(SdtContentDocPartObject));
   }
   private SdtContentDocPartObject? _SdtContentDocPartObject;
@@ -329,8 +328,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentDocPartList))]
   public SdtContentDocPartObject? SdtContentDocPartList
   {
-    get => _SdtContentDocPartList ??=
-      GetElement<SdtContentDocPartObject, DXW.SdtContentDocPartList>(GetBackstageElement());
+    get => GetElement<SdtContentDocPartObject, DXW.SdtContentDocPartList>(ref _SdtContentDocPartList, GetBackstageElement());
     set => UpdateField(ref _SdtContentDocPartList, value, nameof(SdtContentDocPartList));
   }
   private SdtContentDocPartObject? _SdtContentDocPartList;
@@ -342,8 +340,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentDropDownList))]
   public SdtContentDropDownList? SdtContentDropDownList
   {
-    get => _SdtContentDropDownList ??=
-      GetElement<SdtContentDropDownList, DXW.SdtContentDropDownList>(GetBackstageElement());
+    get => GetElement<SdtContentDropDownList, DXW.SdtContentDropDownList>(ref _SdtContentDropDownList, GetBackstageElement());
     set => UpdateField(ref _SdtContentDropDownList, value, nameof(SdtContentDropDownList));
   }
   private SdtContentDropDownList? _SdtContentDropDownList;
@@ -355,7 +352,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSection))]
   public SdtRepeatedSection? SdtRepeatedSection
   {
-    get => _SdtRepeatedSection ??= GetElement<SdtRepeatedSection, DXO13W.SdtRepeatedSection>(GetBackstageElement());
+    get => GetElement<SdtRepeatedSection, DXO13W.SdtRepeatedSection>(ref _SdtRepeatedSection, GetBackstageElement());
     set => UpdateField(ref _SdtRepeatedSection, value, nameof(SdtRepeatedSection));
   }
   private SdtRepeatedSection? _SdtRepeatedSection;

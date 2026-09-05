@@ -54,7 +54,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
-    get => _BarChartSeries ??= GetElement<BarChartSeriesList, DXDC.BarChartSeries>(GetBackstageElement());
+    get => GetElement<BarChartSeriesList, DXDC.BarChartSeries>(ref _BarChartSeries, GetBackstageElement());
     set => UpdateField(ref _BarChartSeries, value, nameof(BarChartSeries));
   }
 
@@ -67,7 +67,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -80,7 +80,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
-    get => _GapWidth ??= GetElement<UInt16, DXDC.GapWidth>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageElement());
     set => UpdateField(ref _GapWidth, value, nameof(GapWidth));
   }
 
@@ -93,7 +93,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Overlap))]
   public SByte? Overlap
   {
-    get => _Overlap ??= GetElement<SByte, DXDC.Overlap>(GetBackstageElement());
+    get => GetElement<SByte?, DXDC.Overlap>(ref _Overlap, GetBackstageElement());
     set => UpdateField(ref _Overlap, value, nameof(Overlap));
   }
 
@@ -106,7 +106,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SeriesLines))]
   public SeriesLinesList? SeriesLines
   {
-    get => _SeriesLines ??= GetElement<SeriesLinesList, DXDC.SeriesLines>(GetBackstageElement());
+    get => GetElement<SeriesLinesList, DXDC.SeriesLines>(ref _SeriesLines, GetBackstageElement());
     set => UpdateField(ref _SeriesLines, value, nameof(SeriesLines));
   }
 
@@ -119,7 +119,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
 
@@ -132,8 +132,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.BarChartExtensionList))]
   public BarChartExtensionList? BarChartExtensionList
   {
-    get => _BarChartExtensionList ??=
-      GetElement<BarChartExtensionList, DXDC.BarChartExtensionList>(GetBackstageElement());
+    get => GetElement<BarChartExtensionList, DXDC.BarChartExtensionList>(ref _BarChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _BarChartExtensionList, value, nameof(BarChartExtensionList));
   }
 

@@ -93,7 +93,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => _DataPoints ??= GetElement<DataPoints, DXDC.DataPoint>(GetBackstageElement());
+    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
     set => UpdateField(ref _DataPoints, value, nameof(DataPoints));
   }
 
@@ -106,7 +106,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
 
@@ -119,7 +119,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
-    get => _Trendline ??= GetElement<Trendline, DXDC.Trendline>(GetBackstageElement());
+    get => GetElement<Trendline, DXDC.Trendline>(ref _Trendline, GetBackstageElement());
     set => UpdateField(ref _Trendline, value, nameof(Trendline));
   }
 
@@ -132,7 +132,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
-    get => _ErrorBars ??= GetElement<ErrorBars, DXDC.ErrorBars>(GetBackstageElement());
+    get => GetElement<ErrorBars, DXDC.ErrorBars>(ref _ErrorBars, GetBackstageElement());
     set => UpdateField(ref _ErrorBars, value, nameof(ErrorBars));
   }
 
@@ -145,7 +145,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => _CategoryAxisData ??= GetElement<CategoryAxisData, DXDC.CategoryAxisData>(GetBackstageElement());
+    get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement());
     set => UpdateField(ref _CategoryAxisData, value, nameof(CategoryAxisData));
   }
 
@@ -158,7 +158,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
-    get => _Values ??= GetElement<Values, DXDC.Values>(GetBackstageElement());
+    get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageElement());
     set => UpdateField(ref _Values, value, nameof(Values));
   }
 
@@ -171,7 +171,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDC.Shape>(GetBackstageElement());
+    get => GetElement<Shape?, DXDC.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
 
@@ -184,7 +184,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlElement(typeof(DXDC.BarSerExtensionList))]
   public BarSerExtensionList? BarSerExtensionList
   {
-    get => _BarSerExtensionList ??= GetElement<BarSerExtensionList, DXDC.BarSerExtensionList>(GetBackstageElement());
+    get => GetElement<BarSerExtensionList, DXDC.BarSerExtensionList>(ref _BarSerExtensionList, GetBackstageElement());
     set => UpdateField(ref _BarSerExtensionList, value, nameof(BarSerExtensionList));
   }
 

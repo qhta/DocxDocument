@@ -16,8 +16,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   [OpenXmlElement(typeof(DXDC.MultiLevelStringReference))]
   public MultiLevelStringReference? MultiLevelStringReference
   {
-    get => _MultiLevelStringReference ??=
-      GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(GetBackstageElement());
+    get => GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(ref _MultiLevelStringReference, GetBackstageElement());
     set => UpdateField(ref _MultiLevelStringReference, value, nameof(MultiLevelStringReference));
   }
 
@@ -30,7 +29,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   [OpenXmlElement(typeof(DXDC.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => _NumberReference ??= GetElement<NumberReference, DXDC.NumberReference>(GetBackstageElement());
+    get => GetElement<NumberReference, DXDC.NumberReference>(ref _NumberReference, GetBackstageElement());
     set => UpdateField(ref _NumberReference, value, nameof(NumberReference));
   }
 
@@ -43,7 +42,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   [OpenXmlElement(typeof(DXDC.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => _NumberLiteral ??= GetElement<NumberLiteral, DXDC.NumberLiteral>(GetBackstageElement());
+    get => GetElement<NumberLiteral, DXDC.NumberLiteral>(ref _NumberLiteral, GetBackstageElement());
     set => UpdateField(ref _NumberLiteral, value, nameof(NumberLiteral));
   }
 
@@ -56,7 +55,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   [OpenXmlElement(typeof(DXDC.StringReference))]
   public StringReference? StringReference
   {
-    get => _StringReference ??= GetElement<StringReference, DXDC.StringReference>(GetBackstageElement());
+    get => GetElement<StringReference, DXDC.StringReference>(ref _StringReference, GetBackstageElement());
     set => UpdateField(ref _StringReference, value, nameof(StringReference));
   }
 
@@ -69,7 +68,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   [OpenXmlElement(typeof(DXDC.StringLiteral))]
   public StringLiteral? StringLiteral
   {
-    get => _StringLiteral ??= GetElement<StringLiteral, DXDC.StringLiteral>(GetBackstageElement());
+    get => GetElement<StringLiteral, DXDC.StringLiteral>(ref _StringLiteral, GetBackstageElement());
     set => UpdateField(ref _StringLiteral, value, nameof(StringLiteral));
   }
 

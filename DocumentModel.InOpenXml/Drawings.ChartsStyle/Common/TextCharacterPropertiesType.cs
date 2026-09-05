@@ -15,7 +15,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.Outline))]
   public bool? SmtClean
   {
-    get => _SmtClean ??= GetElement<bool, DXD.Outline>(GetBackstageElement());
+    get => GetElement<bool?, DXD.Outline>(ref _SmtClean, GetBackstageElement());
     set => UpdateField(ref _SmtClean, value, nameof(SmtClean));
   }
 
@@ -28,7 +28,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.NoFill))]
   public UInt32? SmtId
   {
-    get => _SmtId ??= GetElement<UInt32, DXD.NoFill>(GetBackstageElement());
+    get => GetElement<UInt32?, DXD.NoFill>(ref _SmtId, GetBackstageElement());
     set => UpdateField(ref _SmtId, value, nameof(SmtId));
   }
 
@@ -301,7 +301,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.NoFill))]
   public Fill? Fill
   {
-    get => _Fill ??= GetElement<Fill, DXD.NoFill>(GetBackstageElement());
+    get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
 
@@ -314,7 +314,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetBackstageElement());
+    get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
 
@@ -327,7 +327,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetBackstageElement());
+    get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
 
@@ -340,7 +340,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.Highlight))]
   public Highlight? Highlight
   {
-    get => _Highlight ??= GetElement<Highlight, DXD.Highlight>(GetBackstageElement());
+    get => GetElement<Highlight, DXD.Highlight>(ref _Highlight, GetBackstageElement());
     set => UpdateField(ref _Highlight, value, nameof(Highlight));
   }
 
@@ -353,7 +353,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.UnderlineFollowsText))]
   public bool? UnderlineFollowsText
   {
-    get => _UnderlineFollowsText ??= GetElement<bool, DXD.UnderlineFollowsText>(GetBackstageElement());
+    get => GetElement<bool?, DXD.UnderlineFollowsText>(ref _UnderlineFollowsText, GetBackstageElement());
     set => UpdateField(ref _UnderlineFollowsText, value, nameof(UnderlineFollowsText));
   }
 
@@ -366,7 +366,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.UnderlineFillText))]
   public bool? UnderlineFillText
   {
-    get => _UnderlineFillText ??= GetElement<bool, DXD.UnderlineFillText>(GetBackstageElement());
+    get => GetElement<bool?, DXD.UnderlineFillText>(ref _UnderlineFillText, GetBackstageElement());
     set => UpdateField(ref _UnderlineFillText, value, nameof(UnderlineFillText));
   }
 
@@ -379,7 +379,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.UnderlineFill))]
   public Fill? UnderlineFill
   {
-    get => _UnderlineFill ??= GetElement<Fill, DXD.UnderlineFill>(GetBackstageElement());
+    get => GetElement<Fill, DXD.UnderlineFill>(ref _UnderlineFill, GetBackstageElement());
     set => UpdateField(ref _UnderlineFill, value, nameof(UnderlineFill));
   }
 
@@ -392,7 +392,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.LatinFont))]
   public TextFontType? LatinFont
   {
-    get => _LatinFont ??= GetElement<TextFontType, DXD.LatinFont>(GetBackstageElement());
+    get => GetElement<TextFontType, DXD.LatinFont>(ref _LatinFont, GetBackstageElement());
     set => UpdateField(ref _LatinFont, value, nameof(LatinFont));
   }
 
@@ -405,7 +405,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.EastAsianFont))]
   public TextFontType? EastAsianFont
   {
-    get => _EastAsianFont ??= GetElement<TextFontType, DXD.EastAsianFont>(GetBackstageElement());
+    get => GetElement<TextFontType, DXD.EastAsianFont>(ref _EastAsianFont, GetBackstageElement());
     set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont));
   }
 
@@ -418,7 +418,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.ComplexScriptFont))]
   public TextFontType? ComplexScriptFont
   {
-    get => _ComplexScriptFont ??= GetElement<TextFontType, DXD.ComplexScriptFont>(GetBackstageElement());
+    get => GetElement<TextFontType, DXD.ComplexScriptFont>(ref _ComplexScriptFont, GetBackstageElement());
     set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont));
   }
 
@@ -431,7 +431,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.SymbolFont))]
   public TextFontType? SymbolFont
   {
-    get => _SymbolFont ??= GetElement<TextFontType, DXD.SymbolFont>(GetBackstageElement());
+    get => GetElement<TextFontType, DXD.SymbolFont>(ref _SymbolFont, GetBackstageElement());
     set => UpdateField(ref _SymbolFont, value, nameof(SymbolFont));
   }
 
@@ -444,7 +444,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
-    get => _HyperlinkOnClick ??= GetElement<HyperlinkOnClick, DXD.HyperlinkOnClick>(GetBackstageElement());
+    get => GetElement<HyperlinkOnClick, DXD.HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement());
     set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick));
   }
 
@@ -457,7 +457,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
-    get => _HyperlinkOnMouseOver ??= GetElement<HyperlinkOnMouseOver, DXD.HyperlinkOnMouseOver>(GetBackstageElement());
+    get => GetElement<HyperlinkOnMouseOver, DXD.HyperlinkOnMouseOver>(ref _HyperlinkOnMouseOver, GetBackstageElement());
     set => UpdateField(ref _HyperlinkOnMouseOver, value, nameof(HyperlinkOnMouseOver));
   }
 
@@ -470,7 +470,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.RightToLeft))]
   public bool? RightToLeft
   {
-    get => _RightToLeft ??= GetElement<bool, DXD.RightToLeft>(GetBackstageElement());
+    get => GetElement<bool?, DXD.RightToLeft>(ref _RightToLeft, GetBackstageElement());
     set => UpdateField(ref _RightToLeft, value, nameof(RightToLeft));
   }
 
@@ -483,7 +483,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetElement<IExtensionList, DXD.ExtensionList>(GetBackstageElement());
+    get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Math;
+namespace DocumentModel.Math;
 
 /// <summary>
 ///  The base class for properties of the MathElement object.
@@ -13,7 +13,7 @@ public abstract class MathElementProperties<OpenXmlType> : ModelElement<OpenXmlT
   [DataMember]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetElement<ControlProperties, DXM.ControlProperties>(GetBackstageElement());
+    get => GetElement<ControlProperties, DXM.ControlProperties>(ref _ControlProperties, GetBackstageElement());
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
   private ControlProperties? _ControlProperties;

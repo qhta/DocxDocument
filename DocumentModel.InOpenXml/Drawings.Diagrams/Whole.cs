@@ -27,7 +27,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => _EffectList ??= GetElement<EffectList, DXD.EffectList>(GetBackstageElement());
+    get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value, nameof(EffectList));
   }
   private EffectList? _EffectList;
@@ -39,7 +39,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => _EffectDag ??= GetElement<EffectDag, DXD.EffectDag>(GetBackstageElement());
+    get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
   }
   private EffectDag? _EffectDag;

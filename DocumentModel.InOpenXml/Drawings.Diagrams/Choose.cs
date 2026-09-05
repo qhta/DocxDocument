@@ -28,7 +28,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlElement(typeof(DXDD.DiagramChooseIf))]
   public DiagramChooseIf? DiagramChooseIf
   {
-    get => _DiagramChooseIf ??= GetElement<DiagramChooseIf, DXDD.DiagramChooseIf>(GetBackstageElement());
+    get => GetElement<DiagramChooseIf, DXDD.DiagramChooseIf>(ref _DiagramChooseIf, GetBackstageElement());
     set => UpdateField(ref _DiagramChooseIf, value, nameof(DiagramChooseIf));
   }
 
@@ -41,7 +41,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   [OpenXmlElement(typeof(DXDD.DiagramChooseElse))]
   public DiagramChooseElse? DiagramChooseElse
   {
-    get => _DiagramChooseElse ??= GetElement<DiagramChooseElse, DXDD.DiagramChooseElse>(GetBackstageElement());
+    get => GetElement<DiagramChooseElse, DXDD.DiagramChooseElse>(ref _DiagramChooseElse, GetBackstageElement());
     set => UpdateField(ref _DiagramChooseElse, value, nameof(DiagramChooseElse));
   }
 

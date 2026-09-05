@@ -15,7 +15,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   [OpenXmlElement(typeof(DXW.FormFieldSize))]
   public HPS? FormFieldSize 
   {
-    get => _FormFieldSize ??= GetElement<HPS?, DXW.FormFieldSize>(GetBackstageElement());
+    get => GetElement<HPS?, DXW.FormFieldSize>(ref _FormFieldSize, GetBackstageElement());
     set => UpdateField(ref _FormFieldSize, value, nameof(FormFieldSize));
   }
   private HPS? _FormFieldSize;
@@ -27,7 +27,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   [OpenXmlElement(typeof(DXW.AutomaticallySizeFormField))]
   public bool? AutomaticallySizeFormField 
   {
-    get => _AutomaticallySizeFormField ??= GetElement<bool?, DXW.AutomaticallySizeFormField>(GetBackstageElement());
+    get => GetElement<bool?, DXW.AutomaticallySizeFormField>(ref _AutomaticallySizeFormField, GetBackstageElement());
     set => UpdateField(ref _AutomaticallySizeFormField, value, nameof(AutomaticallySizeFormField));
   }
   private bool? _AutomaticallySizeFormField;
@@ -39,7 +39,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   [OpenXmlElement(typeof(DXW.DefaultCheckBoxFormFieldState))]
   public bool? DefaultCheckBoxFormFieldState 
   {
-    get => _DefaultCheckBoxFormFieldState ??= GetElement<bool?, DXW.DefaultCheckBoxFormFieldState>(GetBackstageElement());
+    get => GetElement<bool?, DXW.DefaultCheckBoxFormFieldState>(ref _DefaultCheckBoxFormFieldState, GetBackstageElement());
     set => UpdateField(ref _DefaultCheckBoxFormFieldState, value, nameof(DefaultCheckBoxFormFieldState));
   }
   private bool? _DefaultCheckBoxFormFieldState;
@@ -51,7 +51,7 @@ public partial class CheckBox : ModelElement<DXW.CheckBox>
   [OpenXmlElement(typeof(DXW.Checked))]
   public bool? Checked 
   {
-    get => _Checked ??= GetElement<bool?, DXW.Checked>(GetBackstageElement());
+    get => GetElement<bool?, DXW.Checked>(ref _Checked, GetBackstageElement());
     set => UpdateField(ref _Checked, value, nameof(Checked));
   }
   private bool? _Checked;

@@ -94,7 +94,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlElement(typeof(DXW.FieldMapData))]
   public FieldMapData? FieldMap
   {
-    get => _FieldMap ??= GetElement<FieldMapData, DXW.FieldMapData>(GetBackstageElement());
+    get => GetElement<FieldMapData, DXW.FieldMapData>(ref _FieldMap, GetBackstageElement());
     set => UpdateField(ref _FieldMap, value, nameof(FieldMap));
   }
 
@@ -107,8 +107,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlElement(typeof(DXW.RecipientDataReference))]
   public RecipientDataReference? RecipientDataReference
   {
-    get => _recipientDataReference ??=
-      GetElement<RecipientDataReference, DXW.RecipientDataReference>(GetBackstageElement());
+    get => GetElement<RecipientDataReference, DXW.RecipientDataReference>(ref _recipientDataReference, GetBackstageElement());
     set => UpdateField(ref _recipientDataReference, value, nameof(RecipientDataReference));
   }
 

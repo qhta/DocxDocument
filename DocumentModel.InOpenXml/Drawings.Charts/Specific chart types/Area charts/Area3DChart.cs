@@ -39,7 +39,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.AreaChartSeries))]
   public AreaChartSeriesList? AreaChartSeries
   {
-    get => _AreaChartSeries ??= GetElement<AreaChartSeriesList, DXDC.AreaChartSeries>(GetBackstageElement());
+    get => GetElement<AreaChartSeriesList, DXDC.AreaChartSeries>(ref _AreaChartSeries, GetBackstageElement());
     set => UpdateField(ref _AreaChartSeries, value, nameof(AreaChartSeries));
   }
   private AreaChartSeriesList? _AreaChartSeries;
@@ -51,7 +51,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => _DataLabels ??= GetElement<DataLabels, DXDC.DataLabels>(GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
   }
   private DataLabels? _DataLabels;
@@ -63,7 +63,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => _DropLines ??= GetElement<DropLines, DXDC.DropLines>(GetBackstageElement());
+    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
     set => UpdateField(ref _DropLines, value, nameof(DropLines));
   }
   private DropLines? _DropLines;
@@ -75,7 +75,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.GapDepth))]
   public UInt16? GapDepth
   {
-    get => _GapDepth ??= GetElement<UInt16, DXDC.GapDepth>(GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.GapDepth>(ref _GapDepth, GetBackstageElement());
     set => UpdateField(ref _GapDepth, value, nameof(GapDepth));
   }
   private UInt16? _GapDepth;
@@ -87,7 +87,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => _AxisIds ??= GetElement<AxisIds, DXDC.AxisId>(GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
   }
   private AxisIds? _AxisIds;
@@ -99,8 +99,7 @@ public partial class Area3DChart : ModelElement<DXDC.Area3DChart>
   [OpenXmlElement(typeof(DXDC.Area3DChartExtensionList))]
   public Area3DChartExtension? Area3DChartExtension
   {
-    get => _Area3DChartExtension ??=
-      GetElement<Area3DChartExtension, DXDC.Area3DChartExtensionList>(GetBackstageElement());
+    get => GetElement<Area3DChartExtension, DXDC.Area3DChartExtensionList>(ref _Area3DChartExtension, GetBackstageElement());
     set => UpdateField(ref _Area3DChartExtension, value, nameof(Area3DChartExtension));
   }
   private Area3DChartExtension? _Area3DChartExtension;
