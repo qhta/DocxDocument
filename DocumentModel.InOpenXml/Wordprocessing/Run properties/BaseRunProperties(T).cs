@@ -298,8 +298,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [OpenXmlElement(typeof(DXW.Languages))]
   [MultiCategory("Languages and proofing")]
-  public Languages? Languages { get => _Language ??= GetElement<Languages?, DXW.Languages>(GetBackstageElement()); set => UpdateField(ref _Language, value, nameof(Language)); }
-  private Languages? _Language;
+  public Languages? Languages
+  {
+    get => _Languages ??= GetElement<Languages?, DXW.Languages>(GetBackstageElement());
+    set => UpdateField(ref _Languages, value, nameof(Languages));
+  }
+  private Languages? _Languages;
 
   /// <summary>
   /// Normal language ID for the run, used for spell checking and grammar. This property is a shortcut to the Val property of the Languages element.
@@ -321,7 +325,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   public string? LanguageEA
   {
-    get => Languages?.EastAsia;
+    get { var result = Languages?.EastAsia; return result; }
     set
     {
       if (Languages == null) Languages = new Languages();

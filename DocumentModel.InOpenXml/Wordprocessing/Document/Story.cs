@@ -153,11 +153,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   [NotMapped]
   public DMW.Paragraphs Paragraphs
   {
-    get
-    {
-      var result = _Paragraphs ??= new DMW.Paragraphs(this, Items);
-      return result;
-    }
+    get => _Paragraphs ??= new DMW.Paragraphs(this, Items);
   }
 
   private DMW.Paragraphs? _Paragraphs;

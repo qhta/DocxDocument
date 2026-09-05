@@ -22,6 +22,11 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   public Type PropertyType { get; } = propertyInfo.PropertyType.GetNotNullableType();
 
   /// <summary>
+  /// Gets the type that declares the model property.
+  /// </summary>
+  public Type DeclaringType { get; } = propertyInfo.DeclaringType!;
+
+  /// <summary>
   /// Gets a value indicating whether the model property can be written to.
   /// </summary>    
   public bool CanWrite { get; } = propertyInfo.CanWrite;
@@ -106,11 +111,20 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// </summary>
   public Type? OpenXmlElementCollectionType { get; set; }
 
+  /// <summary>
+  /// Gets or sets the sort order for the model property, if any.
+  /// </summary>
+  public int? SortOrder { get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlItemAttribute"/> associated with the model property, if any.
   /// </summary>
   public Type? OpenXmlItemType { get; set; }
+
+  ///// <summary>
+  ///// Gets or sets the <see cref="OpenXmlPropertyInfo"/> associated with the model property, if any.
+  ///// </summary>
+  //public OpenXmlPropertyInfo? OpenXmlProperty { get; set; }
 
   /// <summary>
   /// Gets the value of the model property from the given model instance.
@@ -119,7 +133,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <returns>The value of the model property.</returns>
   public object? GetValue(object modelInstance)
   {
-    return PropertyInfo.GetValue(modelInstance);
+    return PropertyInfo.GetValueDiag(modelInstance);
   }
 
   /// <summary>

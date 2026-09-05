@@ -1,5 +1,6 @@
 ﻿using System.Diagnostics;
-
+// ReSharper disable ConvertToExtensionBlock
+// ReSharper disable InvokeAsExtensionMember
 namespace DocumentModel;
 
 /// <summary>
@@ -33,6 +34,16 @@ public static class ModelTypeMapping
   private const string DirectAccessAttributeTypeName = "DocumentModel.DirectAccessAttribute";
   private const string LazyLoadAttributeTypeName = "DocumentModel.LazyLoadAttribute";
 
+  /// <summary>
+  /// Gets the cached <see cref="ModelTypeInfo"/> for the specified model type. If not present, it creates a new instance and caches it.
+  /// </summary>
+  /// <param name="aType">The model type for which to get the cached <see cref="ModelTypeInfo"/>.</param>
+  /// <returns>The cached <see cref="ModelTypeInfo"/> for the specified model type.</returns>
+  public static ModelTypeInfo GetModelTypeInfo(this Type aType)
+  {
+    var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
+    return modelTypeInfo;
+  }
 
   /// <summary>
   /// Gets the serializable properties of the given and split them into two groups: those that are marked with the <see cref="XmlAttributeAttribute"/> and those that are not.
@@ -41,8 +52,7 @@ public static class ModelTypeMapping
   /// </summary>
   /// <param name="aType">The type whose properties are to be split.</param>
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing the attribute properties, element properties, and an optional content property.</returns>
-  // ReSharper disable ConvertToExtensionBlock
-  // ReSharper disable InvokeAsExtensionMember
+
   public static ModelPropertiesInfo GetDataMemberProperties(this Type aType)
   {
     var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
@@ -67,7 +77,7 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(propertyName))
       return null;
 
-    if (propertyName=="Item")
+    if (propertyName == "Item")
       Debug.Assert(true);
     var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
 
@@ -113,6 +123,25 @@ public static class ModelTypeMapping
   }
 
   /// <summary>
+  /// Gets the array of ModelPropertyInfo for the given type with an option to sort them by SortOrder.
+  /// </summary>
+  /// <returns>Array of writable model properties</returns>
+  public static ModelPropertyInfo[] GetModelProperties(this Type aType, bool sorted = false)
+  {
+    var result = aType.GetModelPropertiesInfo().ToArray();
+    if (sorted)
+    {
+      Array.Sort(result, (x, y) =>
+      {
+        var xOrder = x.SortOrder ?? -1;
+        var yOrder = y.SortOrder ?? -1;
+        return xOrder.CompareTo(yOrder);
+      });
+    }
+    return result;
+  }
+
+  /// <summary>
   /// Gets a value indicating whether the specified model type has OpenXml item mapping metadata.
   /// </summary>
   /// <param name="modelType">Model type to inspect.</param>
@@ -148,14 +177,14 @@ public static class ModelTypeMapping
     if (!ModelTypeRegistry.TryGet(aType, out var precomputed))
       return false;
 
-    var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
-    var propertiesByName = new Dictionary<string, PropertyInfo>(StringComparer.OrdinalIgnoreCase);
-    foreach (var propertyInfo in allProperties)
-    {
-      // ReSharper disable once CanSimplifyDictionaryLookupWithTryAdd
-      if (!propertiesByName.ContainsKey(propertyInfo.Name))
-        propertiesByName.Add(propertyInfo.Name, propertyInfo);
-    }
+    //var allProperties = aType.GetProperties(BindingFlags.Public | BindingFlags.Instance);
+    //var propertiesByName = new Dictionary<string, PropertyInfo>(StringComparer.OrdinalIgnoreCase);
+    //foreach (var propertyInfo in allProperties)
+    //{
+    //  // ReSharper disable once CanSimplifyDictionaryLookupWithTryAdd
+    //  if (!propertiesByName.ContainsKey(propertyInfo.Name))
+    //    propertiesByName.Add(propertyInfo.Name, propertyInfo);
+    //}
 
     //static ModelPropertyInfo[] ResolveProperties(Dictionary<string, PropertyInfo> source, IEnumerable<ModelPropertyInfo> precomputed)
     //{
@@ -168,6 +197,8 @@ public static class ModelTypeMapping
     //  return list.ToArray();
     //}
 
+    if (precomputed.ModelProperties.Any(item=>item.Name=="Item"))
+      Debug.Assert(true);
     modelPropertiesInfo = new ModelPropertiesInfo
     {
       Properties = precomputed.ModelProperties
@@ -192,9 +223,13 @@ public static class ModelTypeMapping
   /// <returns>A <see cref="ModelPropertiesInfo"/> object containing model property infos.</returns>
   private static ModelPropertiesInfo InternalGetModelPropertiesInfo(Type aType)
   {
+    if (aType.IsGenericType) Debug.Assert(true);
     var modelProperties =
-   aType.GetProperties(BindingFlags.Public | BindingFlags.Instance)
-     .Select(item => new ModelPropertyInfo(item)).ToArray();
+       aType.GetProperties(BindingFlags.Public | BindingFlags.Instance)
+       .Where(item => !item.IsIndexer())
+       .Select(item => new ModelPropertyInfo(item)).ToArray();
+    if (modelProperties.Any(item=>item.Name=="Item"))
+      Debug.Assert(true);
     var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
 
     foreach (var modelPropertyInfo in modelProperties)
@@ -307,20 +342,7 @@ public static class ModelTypeMapping
   public static MethodInfo? GetUpdateDataMethod(Type modelType)
   {
     var modelTypeInfo = GetOrCreateModelTypeInfo(modelType);
-
-    if (modelTypeInfo.UpdateMethod != null)
-      return modelTypeInfo.UpdateMethod;
-
-    if (ModelTypeRegistry.TryGet(modelType, out var precomputed) && !string.IsNullOrEmpty(precomputed.UpdateMethodName))
-    {
-      if (precomputed.UpdateMethodName != null)
-        modelTypeInfo.UpdateMethod = modelType.GetMethod(precomputed.UpdateMethodName,
-          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (modelTypeInfo.UpdateMethod != null)
-        return modelTypeInfo.UpdateMethod;
-    }
-
-    return null;
+    return modelTypeInfo.UpdateMethod;
   }
 
   /// <summary>
@@ -336,31 +358,14 @@ public static class ModelTypeMapping
   public static MethodInfo? GetLoadDataMethod(Type modelType, Type openXmlType)
   {
     var modelTypeInfo = GetOrCreateModelTypeInfo(modelType);
-
-    if (modelTypeInfo.LoadMethod != null)
-      return modelTypeInfo.LoadMethod;
-
-    if (ModelTypeRegistry.TryGet(modelType, out var precomputed) && !string.IsNullOrEmpty(precomputed.LoadMethodName))
-    {
-      if (precomputed.LoadMethodName != null)
-        modelTypeInfo.LoadMethod = modelType.GetMethod(precomputed.LoadMethodName,
-          BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (modelTypeInfo.LoadMethod != null)
-        return modelTypeInfo.LoadMethod;
-    }
-
-    var methodName = GetTypeMethodName(modelType, "DocumentModel.OpenXmlLoadDataAttribute");
-    if (methodName != null)
-    {
-      modelTypeInfo.LoadMethod = modelType.GetMethod(methodName,
-        BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
-      if (modelTypeInfo.LoadMethod != null)
-        return modelTypeInfo.LoadMethod;
-    }
-
-    return null;
+    return modelTypeInfo.LoadMethod;
   }
 
+  /// <summary>
+  /// Gets or creates a ModelTypeInfo for the specified model type. If the ModelTypeInfo is already cached, it returns the cached instance; otherwise, it creates a new instance, populates it with metadata, and caches it for future use.
+  /// </summary>
+  /// <param name="modelType">The model type for which to get or create the ModelTypeInfo.</param>
+  /// <returns>The cached or newly created ModelTypeInfo for the specified model type.</returns>
   private static ModelTypeInfo GetOrCreateModelTypeInfo(Type modelType)
   {
     if (!_modelTypeInfoCache.TryGetValue(modelType, out var modelTypeInfo))
@@ -372,6 +377,13 @@ public static class ModelTypeMapping
         modelTypeInfo.XmlRootNamespace = precomputed.XmlRootNamespace;
         modelTypeInfo.HasDirectAccess = precomputed.HasDirectAccess;
         modelTypeInfo.IsLazyLoad = precomputed.IsLazyLoad;
+        modelTypeInfo.LoadMethod = !string.IsNullOrEmpty(precomputed.LoadMethodName)
+          ? modelType.GetMethod(precomputed.LoadMethodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
+          : null;
+        modelTypeInfo.UpdateMethod = !string.IsNullOrEmpty(precomputed.UpdateMethodName)
+          ? modelType.GetMethod(precomputed.UpdateMethodName, BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
+          : null;
+        modelTypeInfo.ModelPropertiesInfo = new ModelPropertiesInfo { Properties = precomputed.ModelProperties };
       }
       else
       {
@@ -380,6 +392,20 @@ public static class ModelTypeMapping
         modelTypeInfo.XmlRootNamespace = xmlRootNamespace;
         modelTypeInfo.HasDirectAccess = IsEnabledAttribute(modelType, DirectAccessAttributeTypeName);
         modelTypeInfo.IsLazyLoad = IsEnabledAttribute(modelType, LazyLoadAttributeTypeName);
+        var methodName = GetTypeMethodName(modelType, "DocumentModel.OpenXmlLoadDataAttribute");
+        if (methodName != null)
+        {
+          modelTypeInfo.LoadMethod = modelType.GetMethod(methodName,
+            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+        }
+        methodName = GetTypeMethodName(modelType, "DocumentModel.OpenXmlUpdateDataAttribute");
+        if (methodName != null)
+        {
+          modelTypeInfo.UpdateMethod = modelType.GetMethod(methodName,
+            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+        }
+        modelTypeInfo.ModelPropertiesInfo = InternalGetModelPropertiesInfo(modelType);
+
       }
       _modelTypeInfoCache[modelType] = modelTypeInfo;
     }
@@ -387,6 +413,11 @@ public static class ModelTypeMapping
     return modelTypeInfo;
   }
 
+  /// <summary>
+  /// Ensures that the OpenXml item mapping metadata for the specified model type is initialized in the provided ModelTypeInfo instance.
+  /// </summary>
+  /// <param name="modelType">The model type for which to ensure OpenXml item mapping metadata is initialized.</param>
+  /// <param name="modelTypeInfo">The ModelTypeInfo instance to populate with OpenXml item mapping metadata.</param>
   private static void EnsureOpenXmlItemInfo(Type modelType, ModelTypeInfo modelTypeInfo)
   {
     if (modelTypeInfo.OpenXmlItemInfoInitialized)
@@ -448,6 +479,11 @@ public static class ModelTypeMapping
     return (info.XmlRootName, info.XmlRootNamespace);
   }
 
+  /// <summary>
+  /// Retrieves the XML root element name and namespace for the specified model type by inspecting its custom attributes.
+  /// </summary>
+  /// <param name="modelType">The model type to inspect.</param>
+  /// <returns>Tuple containing the XML root element name and namespace.</returns>
   private static (string? XmlRootName, string? XmlRootNamespace) GetXmlRootInfo(Type modelType)
   {
     for (var current = modelType; current != null; current = current.BaseType)
@@ -490,6 +526,12 @@ public static class ModelTypeMapping
     return (null, null);
   }
 
+  /// <summary>
+  /// Determines whether the specified model type has an enabled attribute of the given type.
+  /// </summary>
+  /// <param name="modelType">The model type to inspect.</param>
+  /// <param name="attributeTypeFullName">The full name of the attribute type to check.</param>
+  /// <returns>true if the attribute is enabled; otherwise, false.</returns>
   private static bool IsEnabledAttribute(Type modelType, string attributeTypeFullName)
   {
     var attr = modelType.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
@@ -503,6 +545,12 @@ public static class ModelTypeMapping
     return true;
   }
 
+  /// <summary>
+  /// Retrieves the method name specified in the attribute of the given type for the specified model type.  
+  /// </summary>
+  /// <param name="modelType"></param>
+  /// <param name="attributeTypeFullName"></param>
+  /// <returns></returns>
   private static string? GetTypeMethodName(Type modelType, string attributeTypeFullName)
   {
     for (var current = modelType; current != null; current = current.BaseType)
@@ -525,6 +573,7 @@ public static class ModelTypeMapping
 
     return null;
   }
+
 
   private static (string? PropertyName, bool DirectAccess) GetOpenXmlPropertyInfo(PropertyInfo property)
   {
@@ -567,4 +616,22 @@ public static class ModelTypeMapping
     return null;
   }
 
+  /// <summary>
+  /// Gets the OpenXmlPropertyInfo for the specified model property and OpenXml type. If the model property has an OpenXmlPropertyName defined, it retrieves the corresponding property from the OpenXml type and creates an OpenXmlPropertyInfo instance. The result is cached in the model property for future use.
+  /// </summary>
+  /// <param name="modelProperty">The model property for which to get the OpenXmlPropertyInfo.</param>
+  /// <param name="openXmlType">The OpenXml type from which to retrieve the property.</param>
+  /// <returns>The OpenXmlPropertyInfo for the specified model property and OpenXml type, or null if not found.</returns>
+  public static OpenXmlPropertyInfo? GetOpenXmlPropertyInfo(this ModelPropertyInfo modelProperty, Type openXmlType)
+  {
+    if (modelProperty.OpenXmlPropertyName == null) return null;
+    var modelPropertyInfo = modelProperty.DeclaringType?.GetModelPropertyInfo(modelProperty.Name);
+    var openXmlPropertyName = modelPropertyInfo?.OpenXmlPropertyName ?? modelProperty.Name;
+    var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
+    if (openXmlProperty == null) return null;
+
+    var result = new OpenXmlPropertyInfo(openXmlProperty);
+    //modelProperty.OpenXmlProperty = result;
+    return result;  
+  }
 }

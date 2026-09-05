@@ -111,6 +111,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    var modelProperties = new List<global::DocumentModel.ModelPropertyInfo>(reflectionProperties.Length);");
     source.AppendLine("    foreach (var reflectionProperty in reflectionProperties)");
     source.AppendLine("    {");
+    source.AppendLine("      if (reflectionProperty.GetIndexParameters().Length > 0)");
+    source.AppendLine("        continue;");
     source.AppendLine("      var modelPropertyInfo = new global::DocumentModel.ModelPropertyInfo(reflectionProperty);");
     source.AppendLine("      if (flagsByName.TryGetValue(reflectionProperty.Name, out var flags))");
     source.AppendLine("      {");
@@ -192,7 +194,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         Name = property.Name
       };
 
-      generated.IsNotMapped = HasPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute");
+      generated.IsNotMapped = HasPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute")
+        || HasPropertyAttribute(property, "DocumentModel.OpenXmlNotMappedAttribute");
       generated.IsXmlIgnore = HasPropertyAttribute(property, "System.Xml.Serialization.XmlIgnoreAttribute");
       generated.IsDataMember = HasPropertyAttribute(property, "System.Runtime.Serialization.DataMemberAttribute");
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
@@ -263,6 +266,9 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           continue;
 
         if (property.DeclaredAccessibility != Accessibility.Public)
+          continue;
+
+        if (property.IsIndexer)
           continue;
 
         if (seenNames.Add(property.Name))

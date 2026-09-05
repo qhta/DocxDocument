@@ -187,8 +187,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <param name = "modelItem">The modelItem to add.</param>
   public void AddModelElement(ModelElement modelItem)
   {
-    if (modelItem is DMW.BookmarkStart)
-      Debug.Assert(true);
     var backstageElement = GetBackstageObject();
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
       throw new ApplicationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");

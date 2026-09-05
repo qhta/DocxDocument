@@ -230,11 +230,12 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="writer">The <see cref="XmlWriter"/> to which the XML representation of the current instance will be written.</param>
   public virtual void WriteXml(XmlWriter writer)
   {
-    if (this is Wordprocessing.SectionProperties)
-      Debug.Assert(true);
+
     var modelProperties = this.GetType().GetModelPropertiesInfo();
     WriteAttributes(writer, modelProperties.AttributeProperties, out var extraElementProperties);
+#pragma warning disable IDE0028
     WriteProperties(writer, modelProperties.ElementProperties.Concat(extraElementProperties).ToArray());
+#pragma warning restore IDE0028
     if (modelProperties.ContentProperty != null)
       WriteContentProperty(writer, modelProperties.ContentProperty);
     else

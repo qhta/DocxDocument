@@ -45,7 +45,7 @@ public static class OpenXmlPropertyMap
   /// <returns>A method info is found; otherwise, null.</returns>
   public static MethodInfo? GetUpdateDataMethod(PropertyInfo modelProperty, Type openXmlType)
   {
-    var sourceType = modelProperty.DeclaringType;
+    var sourceType = modelProperty.DeclaringType?.GetModelTypeInfo();
     var memberName = modelProperty.Name;
     if (sourceType == null || string.IsNullOrEmpty(memberName))
     {
@@ -85,11 +85,11 @@ public static class OpenXmlPropertyMap
   /// Attempts to find a method name specified in the OpenXmlLoadDataAttribute applied to the model property.
   /// </remarks>
   /// <returns>A method info is found; otherwise, null.</returns>
-  public static MethodInfo? GetLoadDataMethod(PropertyInfo modelProperty, Type openXmlType)
+  public static MethodInfo? GetLoadDataMethod(ModelPropertyInfo modelProperty, Type openXmlType)
   {
-    var sourceType = modelProperty.DeclaringType;
+    var sourceType = modelProperty.DeclaringType.GetModelTypeInfo();
     var memberName = modelProperty.Name;
-    if (sourceType == null || string.IsNullOrEmpty(memberName))
+    if (string.IsNullOrEmpty(memberName))
     {
       return null;
     }
@@ -97,7 +97,7 @@ public static class OpenXmlPropertyMap
     var modelPropertyInfo = sourceType.GetModelPropertyInfo(memberName);
     var methodName = modelPropertyInfo?.LoadMethod?.Name;
     if (methodName == null)
-      methodName = GetPropertyMethodName(modelProperty, "DocumentModel.OpenXmlLoadDataAttribute");
+      methodName = modelProperty.LoadMethod;
     if (methodName != null)
     {
       var methodInfo = modelProperty.DeclaringType?
@@ -109,7 +109,7 @@ public static class OpenXmlPropertyMap
     return null;
   }
 
-  private static string? GetPropertyMethodName(PropertyInfo modelProperty, string attributeTypeFullName)
+  private static string? GetPropertyMethodName(ModelPropertyInfo modelProperty, string attributeTypeFullName)
   {
     var attr = modelProperty.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
     if (attr is null)

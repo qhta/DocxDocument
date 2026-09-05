@@ -81,6 +81,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <summary>
   /// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
   /// </summary>
+  [OpenXmlNotMapped]
   public OpenXmlType? BackstageElement { get => BackstageObject as OpenXmlType; set => BackstageObject = value; }
 
   /// <summary>
@@ -157,7 +158,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
-  public bool HasDirectAccess  => ModelTypeMapping.HasDirectAccess(this.GetType());
+  public bool HasDirectAccess => true;//ModelTypeMapping.HasDirectAccess(this.GetType());
 
   /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.

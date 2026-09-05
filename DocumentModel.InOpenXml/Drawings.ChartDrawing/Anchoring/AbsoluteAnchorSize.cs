@@ -15,7 +15,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.FromAnchor))]
   public FromAnchor? FromAnchor
   {
-    get => _FromAnchor ??= GetElement<FromAnchor, DXDCD.FromAnchor>(GetBackstageElement());
+    get => GetElement<FromAnchor, DXDCD.FromAnchor>(ref _FromAnchor, GetBackstageElement());
     set => UpdateField(ref _FromAnchor, value, nameof(FromAnchor));
   }
   private FromAnchor? _FromAnchor;
@@ -27,7 +27,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Extent))]
   public Extent? Extent
   {
-    get => _Extent ??= GetElement<Extent, DXDCD.Extent>(GetBackstageElement());
+    get => GetElement<Extent, DXDCD.Extent>(ref _Extent, GetBackstageElement());
     set => UpdateField(ref _Extent, value, nameof(Extent));
   }
   private Extent? _Extent;
@@ -39,7 +39,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
-    get => _Shape ??= GetElement<Shape, DXDCD.Shape>(GetBackstageElement());
+    get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value, nameof(Shape));
   }
   private Shape? _Shape;

@@ -60,4 +60,9 @@ public class ModelTypeInfo(TypeInfo typeInfo)
   /// </summary>
   public string? XmlRootNamespace { get; set; }
 
+  /// <summary>
+  /// Gets or sets a value indicating whether the model type has <see cref="XmlRootAttribute"/> specified.
+  /// </summary>
+  /// <returns></returns>
+  public override string? ToString() => TypeInfo.Name;
 }

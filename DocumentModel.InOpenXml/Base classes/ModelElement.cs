@@ -47,7 +47,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual void CopyFrom(ModelElement otherInstance)
   {
     var modelType = otherInstance.GetType();
-    foreach (var modelProperty in modelType.GetModelProperties())
+    foreach (var modelProperty in modelType.GetModelProperties(true))
     {
       var otherValue = modelProperty.GetValue(otherInstance);
       if (otherValue is ModelElement otherElement)
@@ -226,11 +226,15 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <typeparam name="OpenXmlType">Type of the OpenXml element to find.</typeparam>
+  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
   /// <returns>The first element of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
-  protected ModelType? GetElement<ModelType, OpenXmlType>(DX.OpenXmlCompositeElement? openXmlParentElement)
+  protected ModelType? GetElement<ModelType, OpenXmlType>(ref ModelType? field,
+    DX.OpenXmlCompositeElement? openXmlParentElement)
     where OpenXmlType : DX.OpenXmlElement
   {
+    if (field != null)
+      return field;
     if (openXmlParentElement == null)
       return default;
 
@@ -268,7 +272,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// Convert an object of the OpenXmlElement property to ModelType.
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
@@ -290,7 +294,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Convert an object of the OpenXmlElement property to ModelType.
   /// </summary>
-  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
@@ -317,6 +321,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
   protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: class
   {
+    if (field != null)
+      return field;
     if (openXmlValue == null)
       return null;
 
@@ -439,10 +445,11 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
           var propertyInfo = this.GetType().GetProperty(propertyName);
           if (propertyInfo != null)
           {
+            var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
+            if (modelPropertyInfo == null)
+              return;
             DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
-            if (propertyName == "ParagraphProperties")
-              Debug.Assert(true);
-            OpenXmlModelConverter.TryUpdateModelProperty(this, propertyInfo, backstageObject,
+            OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
               backstageObject.GetType(), newValue);
           }
         }
@@ -724,12 +731,12 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (updatableObject == null)
       return;
 
-    var modelProperty = this.GetType().GetProperty(propertyName);
+    var modelProperty = this.GetType().GetModelPropertyInfo(propertyName);
     if (modelProperty == null)
       return;
 
     var openXmlType = updatableObject.GetType()!;
-    var openXmlProperty = OpenXmlPropertyMap.GetOpenXmlProperty(modelProperty, openXmlType);
+    var openXmlProperty = OpenXmlPropertyMap.GetOpenXmlProperty(modelProperty.PropertyInfo, openXmlType);
     if (openXmlProperty == null)
       return;
 

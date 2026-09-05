@@ -93,8 +93,6 @@ public static class ObjectToStringConverter
       return null;
 
     var type = value.GetType();
-    if (type == typeof(Twips))
-      Debug.Assert(true);
     if (_converts.TryGetValue(type, out var converter))
     {
       if (converter is IUniversalMeasureToStringConverter umConverter && measureUnits != null)
