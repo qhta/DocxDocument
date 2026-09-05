@@ -17,7 +17,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   public StringReference? StringReference
   {
     get => GetProperty<StringReference>(ref _StringReference, GetBackstageElement()?.StringReference);
-    set => UpdateField(ref _StringReference, value, nameof(StringReference));
+    set => UpdateField(ref _StringReference, value);
   }
 
   private StringReference? _StringReference;
@@ -30,7 +30,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   public string? NumericValue
   {
     get => _NumericValue ??= GetStringProperty(GetBackstageElement()?.NumericValue);
-    set => UpdateStringField(ref _NumericValue, value, nameof(NumericValue));
+    set => UpdateStringField(ref _NumericValue, value);
   }
 
   private string? _NumericValue;

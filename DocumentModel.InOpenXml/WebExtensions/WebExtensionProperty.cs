@@ -16,7 +16,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
   private string? _Name;
 
@@ -28,7 +28,7 @@ public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
   public string? Value
   {
     get => _Value ??= GetStringProperty(GetBackstageElement()?.Value);
-    set => UpdateStringField(ref _Value, value, nameof(Value));
+    set => UpdateStringField(ref _Value, value);
   }
   private string? _Value;
 }

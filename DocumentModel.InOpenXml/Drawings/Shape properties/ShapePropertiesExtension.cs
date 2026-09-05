@@ -14,7 +14,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public Fill? HiddenFillProperties
   {
     get => _HiddenFillProperties;
-    set => UpdateField(ref _HiddenFillProperties, value, nameof(HiddenFillProperties));
+    set => UpdateField(ref _HiddenFillProperties, value);
   }
 
   private Fill? _HiddenFillProperties;
@@ -25,7 +25,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public HiddenLineProperties? HiddenLineProperties
   {
     get => _HiddenLineProperties;
-    set => UpdateField(ref _HiddenLineProperties, value, nameof(HiddenLineProperties));
+    set => UpdateField(ref _HiddenLineProperties, value);
   }
 
   private HiddenLineProperties? _HiddenLineProperties;
@@ -36,7 +36,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public HiddenEffectsProperties? HiddenEffectsProperties
   {
     get => _HiddenEffectsProperties;
-    set => UpdateField(ref _HiddenEffectsProperties, value, nameof(HiddenEffectsProperties));
+    set => UpdateField(ref _HiddenEffectsProperties, value);
   }
 
   private HiddenEffectsProperties? _HiddenEffectsProperties;
@@ -47,7 +47,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public HiddenScene3D? HiddenScene3D
   {
     get => _HiddenScene3D;
-    set => UpdateField(ref _HiddenScene3D, value, nameof(HiddenScene3D));
+    set => UpdateField(ref _HiddenScene3D, value);
   }
 
   private HiddenScene3D? _HiddenScene3D;
@@ -58,7 +58,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public HiddenShape3D? HiddenShape3D
   {
     get => _HiddenShape3D;
-    set => UpdateField(ref _HiddenShape3D, value, nameof(HiddenShape3D));
+    set => UpdateField(ref _HiddenShape3D, value);
   }
 
   private HiddenShape3D? _HiddenShape3D;
@@ -69,7 +69,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public bool? ShadowObscured
   {
     get => _ShadowObscured;
-    set => UpdateField(ref _ShadowObscured, value, nameof(ShadowObscured));
+    set => UpdateField(ref _ShadowObscured, value);
   }
 
   private bool? _ShadowObscured;
@@ -82,7 +82,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   public UriString? Uri
   {
     get => _Uri ??= GetValueProperty<UriString>(GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value, nameof(Uri));
+    set => UpdateField(ref _Uri, value);
   }
 
   private UriString? _Uri;

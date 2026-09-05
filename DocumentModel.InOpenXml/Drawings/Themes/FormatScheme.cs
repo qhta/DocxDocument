@@ -16,7 +16,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -29,7 +29,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   public FillStyleList? FillStyleList
   {
     get => GetProperty<FillStyleList>(ref _FillStyleList, GetBackstageElement()?.FillStyleList);
-    set => UpdateField(ref _FillStyleList, value, nameof(FillStyleList));
+    set => UpdateField(ref _FillStyleList, value);
   }
 
   private FillStyleList? _FillStyleList;
@@ -42,7 +42,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   public LineStyleList? LineStyleList
   {
     get => GetProperty<LineStyleList>(ref _LineStyleList, GetBackstageElement()?.LineStyleList);
-    set => UpdateField(ref _LineStyleList, value, nameof(LineStyleList));
+    set => UpdateField(ref _LineStyleList, value);
   }
 
   private LineStyleList? _LineStyleList;
@@ -55,7 +55,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   public EffectStyleList? EffectStyleList
   {
     get => GetProperty<EffectStyleList>(ref _EffectStyleList, GetBackstageElement()?.EffectStyleList);
-    set => UpdateField(ref _EffectStyleList, value, nameof(EffectStyleList));
+    set => UpdateField(ref _EffectStyleList, value);
   }
 
   private EffectStyleList? _EffectStyleList;
@@ -68,7 +68,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   public FillStyleList? BackgroundFillStyleList
   {
     get => GetProperty<FillStyleList>(ref _BackgroundFillStyleList, GetBackstageElement()?.BackgroundFillStyleList);
-    set => UpdateField(ref _BackgroundFillStyleList, value, nameof(BackgroundFillStyleList));
+    set => UpdateField(ref _BackgroundFillStyleList, value);
   }
 
   private FillStyleList? _BackgroundFillStyleList;

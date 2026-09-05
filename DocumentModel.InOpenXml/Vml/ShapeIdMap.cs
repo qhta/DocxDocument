@@ -16,7 +16,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   public string? Data
   {
     get => _Data ??= GetStringProperty(GetBackstageElement()?.Data);
-    set => UpdateStringField(ref _Data, value, nameof(Data));
+    set => UpdateStringField(ref _Data, value);
   }
 
   private string? _Data;

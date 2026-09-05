@@ -12,7 +12,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.CrossBetween))]
- public CrossBetween? CrossBetween { get => _CrossBetween; set => UpdateField(ref _CrossBetween, value, nameof(CrossBetween)); }
+ public CrossBetween? CrossBetween { get => _CrossBetween; set => UpdateField(ref _CrossBetween, value); }
  private CrossBetween? _CrossBetween;
 
  /// <summary>
@@ -20,7 +20,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.MajorUnit))]
- public Double? MajorUnit { get => _MajorUnit; set => UpdateField(ref _MajorUnit, value, nameof(MajorUnit)); }
+ public Double? MajorUnit { get => _MajorUnit; set => UpdateField(ref _MajorUnit, value); }
  private Double? _MajorUnit;
 
  /// <summary>
@@ -28,7 +28,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.MinorUnit))]
- public Double? MinorUnit { get => _MinorUnit; set => UpdateField(ref _MinorUnit, value, nameof(MinorUnit)); }
+ public Double? MinorUnit { get => _MinorUnit; set => UpdateField(ref _MinorUnit, value); }
  private Double? _MinorUnit;
 
  /// <summary>
@@ -36,7 +36,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.DisplayUnits))]
- public DisplayUnits? DisplayUnits { get => _DisplayUnits; set => UpdateField(ref _DisplayUnits, value, nameof(DisplayUnits)); }
+ public DisplayUnits? DisplayUnits { get => _DisplayUnits; set => UpdateField(ref _DisplayUnits, value); }
  private DisplayUnits? _DisplayUnits;
 
  /// <summary>
@@ -44,6 +44,6 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ValAxExtensionList))]
- public ValAxExtensionList? ValAxExtensionList { get => _ValAxExtensionList; set => UpdateField(ref _ValAxExtensionList, value, nameof(ValAxExtensionList)); }
+ public ValAxExtensionList? ValAxExtensionList { get => _ValAxExtensionList; set => UpdateField(ref _ValAxExtensionList, value); }
  private ValAxExtensionList? _ValAxExtensionList;
 }

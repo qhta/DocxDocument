@@ -17,7 +17,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
+    set => UpdateField(ref _BodyProperties, value);
   }
 
   private BodyProperties? _BodyProperties;
@@ -30,7 +30,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
+    set => UpdateField(ref _ListStyle, value);
   }
 
   private ListStyle? _ListStyle;
@@ -43,7 +43,7 @@ public partial class TextProperties: ModelElement<DXDC.TextProperties>
   public Paragraph? Paragraph
   {
     get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageElement());
-    set => UpdateField(ref _Paragraph, value, nameof(Paragraph));
+    set => UpdateField(ref _Paragraph, value);
   }
 
   private Paragraph? _Paragraph;

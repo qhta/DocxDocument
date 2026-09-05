@@ -11,7 +11,7 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
  /// <summary>
  ///   The name of the color mapping or font scheme, used to identify the color mapping configuration for drawing elements.
  /// </summary>
- public string? Name { get => _Name; set => UpdateStringField(ref _Name, value, nameof(Name)); }
+ public string? Name { get => _Name; set => UpdateStringField(ref _Name, value); }
  private string? _Name;
 
  /// <summary>
@@ -19,6 +19,6 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorMappingType.ExtensionList))]
- public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+ public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private ExtensionList? _ExtensionList;
 }

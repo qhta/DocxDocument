@@ -11,6 +11,6 @@ public partial class VTVStreamData : ModelElement
   /// <summary>
   ///   VSTREAM Version Attribute
   /// </summary>
-  public string? Version { get => _Version; set => UpdateStringField(ref _Version, value, nameof(Version)); }
+  public string? Version { get => _Version; set => UpdateStringField(ref _Version, value); }
   private string? _Version;
 }

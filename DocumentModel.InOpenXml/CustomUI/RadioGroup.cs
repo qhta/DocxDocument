@@ -24,7 +24,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -36,7 +36,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -48,7 +48,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -60,7 +60,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public Expand? AlignLabel
   {
     get => _AlignLabel ??= GetValueProperty<Expand>(GetBackstageElement()?.AlignLabel);
-    set => UpdateField(ref _AlignLabel, value, nameof(AlignLabel));
+    set => UpdateField(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
 
@@ -72,7 +72,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public Expand? Expand
   {
     get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
-    set => UpdateField(ref _Expand, value, nameof(Expand));
+    set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
 
@@ -84,7 +84,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -96,7 +96,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -108,7 +108,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -120,7 +120,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -132,7 +132,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -144,7 +144,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -156,7 +156,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? OnAction
   {
     get => _OnAction ??= GetStringProperty(GetBackstageElement()?.OnAction);
-    set => UpdateStringField(ref _OnAction, value, nameof(OnAction));
+    set => UpdateStringField(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -168,7 +168,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? Keytip
   {
     get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value, nameof(Keytip));
+    set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -180,7 +180,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetKeytip
   {
     get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value, nameof(GetKeytip));
+    set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -192,7 +192,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetSelectedItemIndex
   {
     get => _GetSelectedItemIndex ??= GetStringProperty(GetBackstageElement()?.GetSelectedItemIndex);
-    set => UpdateStringField(ref _GetSelectedItemIndex, value, nameof(GetSelectedItemIndex));
+    set => UpdateStringField(ref _GetSelectedItemIndex, value);
   }
   private String? _GetSelectedItemIndex;
 
@@ -204,7 +204,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetItemCount
   {
     get => _GetItemCount ??= GetStringProperty(GetBackstageElement()?.GetItemCount);
-    set => UpdateStringField(ref _GetItemCount, value, nameof(GetItemCount));
+    set => UpdateStringField(ref _GetItemCount, value);
   }
   private String? _GetItemCount;
 
@@ -216,7 +216,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetItemLabel
   {
     get => _GetItemLabel ??= GetStringProperty(GetBackstageElement()?.GetItemLabel);
-    set => UpdateStringField(ref _GetItemLabel, value, nameof(GetItemLabel));
+    set => UpdateStringField(ref _GetItemLabel, value);
   }
   private String? _GetItemLabel;
 
@@ -228,7 +228,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   public String? GetItemID
   {
     get => _GetItemID ??= GetStringProperty(GetBackstageElement()?.GetItemID);
-    set => UpdateStringField(ref _GetItemID, value, nameof(GetItemID));
+    set => UpdateStringField(ref _GetItemID, value);
   }
   private String? _GetItemID;
 }

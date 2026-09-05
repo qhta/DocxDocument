@@ -16,7 +16,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? KeepNext
   {
     get => _KeepNext ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.KeepNext));
-    set => UpdateField(ref _KeepNext, value, nameof(KeepNext));
+    set => UpdateField(ref _KeepNext, value);
   }
   private bool? _KeepNext;
 
@@ -28,7 +28,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? KeepLines
   {
     get => _KeepLines ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.KeepLines));
-    set => UpdateField(ref _KeepLines, value, nameof(KeepLines));
+    set => UpdateField(ref _KeepLines, value);
   }
   private bool? _KeepLines;
 
@@ -41,7 +41,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _PageBreakBefore ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.PageBreakBefore));
-    set => UpdateField(ref _PageBreakBefore, value, nameof(PageBreakBefore));
+    set => UpdateField(ref _PageBreakBefore, value);
   }
   private bool? _PageBreakBefore;
 
@@ -54,7 +54,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => GetProperty<FrameProperties>(ref _FrameProperties, GetBackstageElement(),
         nameof(DXW.ParagraphProperties.FrameProperties));
-    set => UpdateField(ref _FrameProperties, value, nameof(FrameProperties));
+    set => UpdateField(ref _FrameProperties, value);
   }
   private FrameProperties? _FrameProperties;
 
@@ -67,7 +67,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _WidowControl ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.WidowControl));
-    set => UpdateField(ref _WidowControl, value, nameof(WidowControl));
+    set => UpdateField(ref _WidowControl, value);
   }
   private bool? _WidowControl;
 
@@ -80,7 +80,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _SuppressLineNumbers ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.SuppressLineNumbers));
-    set => UpdateField(ref _SuppressLineNumbers, value, nameof(SuppressLineNumbers));
+    set => UpdateField(ref _SuppressLineNumbers, value);
   }
   private bool? _SuppressLineNumbers;
 
@@ -93,7 +93,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => GetProperty<ParagraphBorders>(ref _borders, GetBackstageElement(),
       nameof(DXW.ParagraphProperties.ParagraphBorders));
-    set => UpdateField(ref _borders, value, nameof(Borders));
+    set => UpdateField(ref _borders, value);
   }
   private ParagraphBorders? _borders;
 
@@ -105,7 +105,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public Shading? Shading
   {
     get => GetProperty<Shading>(ref _Shading, GetBackstageElement(), nameof(DXW.ParagraphProperties.Shading));
-    set => UpdateField(ref _Shading, value, nameof(Shading));
+    set => UpdateField(ref _Shading, value);
   }
   private Shading? _Shading;
 
@@ -117,7 +117,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public Tabs? Tabs
   {
     get => GetProperty<Tabs>(ref _Tabs, GetBackstageElement(), nameof(DXW.ParagraphProperties.Tabs));
-    set => UpdateField(ref _Tabs, value, nameof(Tabs));
+    set => UpdateField(ref _Tabs, value);
   }
   private Tabs? _Tabs;
 
@@ -130,7 +130,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _SuppressAutoHyphens ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.SuppressAutoHyphens));
-    set => UpdateField(ref _SuppressAutoHyphens, value, nameof(SuppressAutoHyphens));
+    set => UpdateField(ref _SuppressAutoHyphens, value);
   }
   private bool? _SuppressAutoHyphens;
 
@@ -142,7 +142,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? Kinsoku
   {
     get => _Kinsoku ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Kinsoku));
-    set => UpdateField(ref _Kinsoku, value, nameof(Kinsoku));
+    set => UpdateField(ref _Kinsoku, value);
   }
   private bool? _Kinsoku;
 
@@ -154,7 +154,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? WordWrap
   {
     get => _WordWrap ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.WordWrap));
-    set => UpdateField(ref _WordWrap, value, nameof(WordWrap));
+    set => UpdateField(ref _WordWrap, value);
   }
   private bool? _WordWrap;
 
@@ -167,7 +167,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _OverflowPunctuation ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.OverflowPunctuation));
-    set => UpdateField(ref _OverflowPunctuation, value, nameof(OverflowPunctuation));
+    set => UpdateField(ref _OverflowPunctuation, value);
   }
   private bool? _OverflowPunctuation;
 
@@ -180,7 +180,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _TopLinePunctuation ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.TopLinePunctuation));
-    set => UpdateField(ref _TopLinePunctuation, value, nameof(TopLinePunctuation));
+    set => UpdateField(ref _TopLinePunctuation, value);
   }
   private bool? _TopLinePunctuation;
 
@@ -193,7 +193,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _AutoSpaceDE ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.AutoSpaceDE));
-    set => UpdateField(ref _AutoSpaceDE, value, nameof(AutoSpaceDE));
+    set => UpdateField(ref _AutoSpaceDE, value);
   }
   private bool? _AutoSpaceDE;
 
@@ -206,7 +206,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _AutoSpaceDN ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.AutoSpaceDN));
-    set => UpdateField(ref _AutoSpaceDN, value, nameof(AutoSpaceDN));
+    set => UpdateField(ref _AutoSpaceDN, value);
   }
   private bool? _AutoSpaceDN;
 
@@ -218,7 +218,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? BiDi
   {
     get => _BiDi ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.BiDi));
-    set => UpdateField(ref _BiDi, value, nameof(BiDi));
+    set => UpdateField(ref _BiDi, value);
   }
   private bool? _BiDi;
 
@@ -231,7 +231,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _AdjustRightIndent ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.AdjustRightIndent));
-    set => UpdateField(ref _AdjustRightIndent, value, nameof(AdjustRightIndent));
+    set => UpdateField(ref _AdjustRightIndent, value);
   }
   private bool? _AdjustRightIndent;
 
@@ -243,7 +243,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public bool? SnapToGrid
   {
     get => _SnapToGrid ??= GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.SnapToGrid));
-    set => UpdateField(ref _SnapToGrid, value, nameof(SnapToGrid));
+    set => UpdateField(ref _SnapToGrid, value);
   }
   private bool? _SnapToGrid;
 
@@ -256,7 +256,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphSpacing? SpacingBefore
   {
     get => _SpacingBefore ??= LoadBefore(GetBackstageElement());
-    set => UpdateField(ref _SpacingBefore, value, nameof(SpacingBefore));
+    set => UpdateField(ref _SpacingBefore, value);
   }
   private ParagraphSpacing? _SpacingBefore;
 
@@ -269,7 +269,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphSpacing? SpacingAfter
   {
     get => _SpacingAfter ??= LoadAfter(GetBackstageElement());
-    set => UpdateField(ref _SpacingAfter, value, nameof(SpacingAfter));
+    set => UpdateField(ref _SpacingAfter, value);
   }
   private ParagraphSpacing? _SpacingAfter;
 
@@ -282,7 +282,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public Interline? SpacingInterline
   {
     get => _SpacingInterline ??= LoadInterlines(GetBackstageElement());
-    set => UpdateField(ref _SpacingInterline, value, nameof(SpacingInterline));
+    set => UpdateField(ref _SpacingInterline, value);
   }
   private Interline? _SpacingInterline;
 
@@ -295,7 +295,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _spacingByContext ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.ContextualSpacing));
-    set => UpdateField(ref _spacingByContext, value, nameof(SpacingByContext));
+    set => UpdateField(ref _spacingByContext, value);
   }
   private bool? _spacingByContext;
 
@@ -308,7 +308,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? LeftIndent
   {
     get => _LeftIndent ??= LoadLeftIndent(GetBackstageElement());
-    set => UpdateField(ref _LeftIndent, value, nameof(LeftIndent));
+    set => UpdateField(ref _LeftIndent, value);
   }
   private ParagraphIndent? _LeftIndent;
   
@@ -321,7 +321,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? RightIndent
   {
     get => _RightIndent ??= LoadRightIndent(GetBackstageElement());
-    set => UpdateField(ref _RightIndent, value, nameof(RightIndent));
+    set => UpdateField(ref _RightIndent, value);
   }
   private ParagraphIndent? _RightIndent;
   
@@ -334,7 +334,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? StartIndent
   {
     get => _StartIndent ??= LoadStartIndent(GetBackstageElement());
-    set => UpdateField(ref _StartIndent, value, nameof(StartIndent));
+    set => UpdateField(ref _StartIndent, value);
   }
   private ParagraphIndent? _StartIndent;
 
@@ -347,7 +347,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? EndIndent
   {
     get => _EndIndent ??= LoadEndIndent(GetBackstageElement());
-    set => UpdateField(ref _EndIndent, value, nameof(EndIndent));
+    set => UpdateField(ref _EndIndent, value);
   }
   private ParagraphIndent? _EndIndent;
 
@@ -360,7 +360,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? HangingIndent
   {
     get => _HangingIndent ??= LoadHangingIndent(GetBackstageElement());
-    set => UpdateField(ref _HangingIndent, value, nameof(HangingIndent));
+    set => UpdateField(ref _HangingIndent, value);
   }
   private ParagraphIndent? _HangingIndent;
 
@@ -373,7 +373,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   public ParagraphIndent? FirstLineIndent
   {
     get => _FirstLineIndent ??= LoadFirstLineIndent(GetBackstageElement());
-    set => UpdateField(ref _FirstLineIndent, value, nameof(FirstLineIndent));
+    set => UpdateField(ref _FirstLineIndent, value);
   }
   private ParagraphIndent? _FirstLineIndent;
 
@@ -386,7 +386,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _MirrorIndents ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.MirrorIndents));
-    set => UpdateField(ref _MirrorIndents, value, nameof(MirrorIndents));
+    set => UpdateField(ref _MirrorIndents, value);
   }
   private bool? _MirrorIndents;
 
@@ -399,7 +399,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _SuppressOverlap ??=
       GetValueProperty<bool>(GetBackstageElement(), nameof(DXW.ParagraphProperties.SuppressOverlap));
-    set => UpdateField(ref _SuppressOverlap, value, nameof(SuppressOverlap));
+    set => UpdateField(ref _SuppressOverlap, value);
   }
   private bool? _SuppressOverlap;
 
@@ -412,7 +412,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _Justification ??=
       GetValueProperty<Justification>(GetBackstageElement(), nameof(DXW.ParagraphProperties.Justification));
-    set => UpdateField(ref _Justification, value, nameof(Justification));
+    set => UpdateField(ref _Justification, value);
   }
   private Justification? _Justification;
 
@@ -425,7 +425,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _TextDirection ??=
       GetValueProperty<TextDirection>(GetBackstageElement(), nameof(DXW.ParagraphProperties.TextDirection));
-    set => UpdateField(ref _TextDirection, value, nameof(TextDirection));
+    set => UpdateField(ref _TextDirection, value);
   }
   private TextDirection? _TextDirection;
 
@@ -439,7 +439,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     get => _verticalTextAlignment ??=
       GetValueProperty<VerticalTextAlignment>(GetBackstageElement(),
         nameof(DXW.ParagraphProperties.TextAlignment));
-    set => UpdateField(ref _verticalTextAlignment, value, nameof(VerticalTextAlignment));
+    set => UpdateField(ref _verticalTextAlignment, value);
   }
   private VerticalTextAlignment? _verticalTextAlignment;
 
@@ -452,7 +452,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _TextBoxTightWrap ??= GetValueProperty<TextBoxTightWrap>(GetBackstageElement(),
       nameof(DXW.ParagraphProperties.TextBoxTightWrap));
-    set => UpdateField(ref _TextBoxTightWrap, value, nameof(TextBoxTightWrap));
+    set => UpdateField(ref _TextBoxTightWrap, value);
   }
   private TextBoxTightWrap? _TextBoxTightWrap;
 
@@ -465,7 +465,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => _OutlineLevel ??=
       GetValueProperty<OutlineLevel>(GetBackstageElement(), nameof(DXW.ParagraphProperties.OutlineLevel));
-    set => UpdateField(ref _OutlineLevel, value, nameof(OutlineLevel));
+    set => UpdateField(ref _OutlineLevel, value);
   }
   private OutlineLevel? _OutlineLevel;
 
@@ -478,7 +478,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
   {
     get => GetProperty<NumberingProperties>(ref _NumberingProperties, GetBackstageElement(),
       nameof(DXW.ParagraphProperties.NumberingProperties));
-    set => UpdateField(ref _NumberingProperties, value, nameof(NumberingProperties));
+    set => UpdateField(ref _NumberingProperties, value);
   }
   private NumberingProperties? _NumberingProperties;
 

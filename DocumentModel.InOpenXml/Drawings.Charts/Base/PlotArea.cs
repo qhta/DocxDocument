@@ -45,7 +45,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public Layout? Layout
   {
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
-    set => UpdateField(ref _Layout, value, nameof(Layout));
+    set => UpdateField(ref _Layout, value);
   }
 
   private Layout? _Layout;
@@ -58,7 +58,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public Charts? Charts
   {
     get => GetElement<Charts, DXDC.BarChart>(ref _Charts, GetBackstageElement());
-    set => UpdateField(ref _Charts, value, nameof(Charts));
+    set => UpdateField(ref _Charts, value);
   }
 
   private Charts? _Charts;
@@ -71,7 +71,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public AxisList? Axes
   {
     get => GetElement<AxisList, DXDC.DateAxis>(ref _Axes, GetBackstageElement());
-    set => UpdateField(ref _Axes, value, nameof(Axes));
+    set => UpdateField(ref _Axes, value);
   }
 
   private AxisList? _Axes;
@@ -84,7 +84,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public DataTable? DataTable
   {
     get => GetElement<DataTable, DXDC.DataTable>(ref _DataTable, GetBackstageElement());
-    set => UpdateField(ref _DataTable, value, nameof(DataTable));
+    set => UpdateField(ref _DataTable, value);
   }
 
   private DataTable? _DataTable;
@@ -97,7 +97,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -110,7 +110,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

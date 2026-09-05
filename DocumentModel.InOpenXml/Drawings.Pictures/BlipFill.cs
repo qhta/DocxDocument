@@ -17,7 +17,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public UInt32? Dpi
   {
     get => _Dpi ??= GetValueProperty<uint>(GetBackstageElement()?.Dpi);
-    set => UpdateField(ref _Dpi, value, nameof(Dpi));
+    set => UpdateField(ref _Dpi, value);
   }
 
   private UInt32? _Dpi;
@@ -30,7 +30,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public bool? RotateWithShape
   {
     get => _RotateWithShape ??= GetValueProperty<bool>(GetBackstageElement()?.RotateWithShape);
-    set => UpdateField(ref _RotateWithShape, value, nameof(RotateWithShape));
+    set => UpdateField(ref _RotateWithShape, value);
   }
 
   private bool? _RotateWithShape;
@@ -43,7 +43,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public Blip? Blip
   {
     get => GetProperty<Blip>(ref _Blip, GetBackstageElement()?.Blip);
-    set => UpdateField(ref _Blip, value, nameof(Blip));
+    set => UpdateField(ref _Blip, value);
   }
 
   private Blip? _Blip;
@@ -56,7 +56,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public RelativeRectangleType? SourceRectangle
   {
     get => GetProperty<RelativeRectangleType>(ref _SourceRectangle, GetBackstageElement()?.SourceRectangle);
-    set => UpdateField(ref _SourceRectangle, value, nameof(SourceRectangle));
+    set => UpdateField(ref _SourceRectangle, value);
   }
 
   private RelativeRectangleType? _SourceRectangle;
@@ -64,14 +64,14 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Tiling configuration for the picture fill, specifying how the image is repeated to fill the shape.
   /// </summary>
-  public Tile? Tile { get => _Tile; set => UpdateField(ref _Tile, value, nameof(Tile)); }
+  public Tile? Tile { get => _Tile; set => UpdateField(ref _Tile, value); }
 
   private Tile? _Tile;
 
   /// <summary>
   ///   Stretch configuration for the picture fill, specifying how the image is stretched to fit the shape.
   /// </summary>
-  public Stretch? Stretch { get => _Stretch; set => UpdateField(ref _Stretch, value, nameof(Stretch)); }
+  public Stretch? Stretch { get => _Stretch; set => UpdateField(ref _Stretch, value); }
 
   private Stretch? _Stretch;
 }

@@ -1,4 +1,4 @@
-﻿using System.Runtime.Serialization.DataContracts;
+using System.Runtime.Serialization.DataContracts;
 
 namespace DocumentModel.Wordprocessing;
 
@@ -21,7 +21,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   public int? Id
   {
     get => _Id ??= GetValueProperty<int>(GetBackstageElement(), "Id");
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
   private int? _Id;
 
@@ -33,7 +33,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   public bool? CustomMarkFollows
   {
     get => _CustomMarkFollows ??= GetValueProperty<bool>(GetBackstageElement(), "CustomMarkFollows");
-    set => UpdateField(ref _CustomMarkFollows, value, nameof(CustomMarkFollows));
+    set => UpdateField(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;
 

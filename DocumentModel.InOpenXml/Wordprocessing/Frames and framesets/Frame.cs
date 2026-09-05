@@ -17,7 +17,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public UInt32? FrameSize
   {
     get => _FrameSize ??= GetValueProperty<uint>(GetBackstageElement()?.FrameSize);
-    set => UpdateField(ref _FrameSize, value, nameof(FrameSize));
+    set => UpdateField(ref _FrameSize, value);
   }
 
   private UInt32? _FrameSize;
@@ -30,7 +30,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public string? FrameName
   {
     get => _FrameName ??= GetStringProperty(GetBackstageElement()?.FrameName);
-    set => UpdateStringField(ref _FrameName, value, nameof(FrameName));
+    set => UpdateStringField(ref _FrameName, value);
   }
 
   private string? _FrameName;
@@ -43,7 +43,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public SourceReference? SourceFileReference
   {
     get => GetProperty<SourceReference>(ref _SourceFileReference, GetBackstageElement()?.SourceFileReference);
-    set => UpdateField(ref _SourceFileReference, value, nameof(SourceFileReference));
+    set => UpdateField(ref _SourceFileReference, value);
   }
 
   private SourceReference? _SourceFileReference;
@@ -56,7 +56,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public UInt32? MarginWidth
   {
     get => _MarginWidth ??= GetValueProperty<uint>(GetBackstageElement()?.MarginWidth);
-    set => UpdateField(ref _MarginWidth, value, nameof(MarginWidth));
+    set => UpdateField(ref _MarginWidth, value);
   }
 
   private UInt32? _MarginWidth;
@@ -69,7 +69,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public UInt32? MarginHeight
   {
     get => _MarginHeight ??= GetValueProperty<uint>(GetBackstageElement()?.MarginHeight);
-    set => UpdateField(ref _MarginHeight, value, nameof(MarginHeight));
+    set => UpdateField(ref _MarginHeight, value);
   }
 
   private UInt32? _MarginHeight;
@@ -82,7 +82,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public FrameScrollbarVisibility? ScrollbarVisibility
   {
     get => _ScrollbarVisibility ??= GetValueProperty<FrameScrollbarVisibility>(GetBackstageElement()?.ScrollbarVisibility);
-    set => UpdateField(ref _ScrollbarVisibility, value, nameof(ScrollbarVisibility));
+    set => UpdateField(ref _ScrollbarVisibility, value);
   }
 
   private FrameScrollbarVisibility? _ScrollbarVisibility;
@@ -95,7 +95,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public bool? NoResizeAllowed
   {
     get => _NoResizeAllowed ??= GetValueProperty<bool>(GetBackstageElement()?.NoResizeAllowed);
-    set => UpdateField(ref _NoResizeAllowed, value, nameof(NoResizeAllowed));
+    set => UpdateField(ref _NoResizeAllowed, value);
   }
 
   private bool? _NoResizeAllowed;
@@ -108,7 +108,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public bool? LinkedToFile
   {
     get => _LinkedToFile ??= GetValueProperty<bool>(GetBackstageElement()?.LinkedToFile);
-    set => UpdateField(ref _LinkedToFile, value, nameof(LinkedToFile));
+    set => UpdateField(ref _LinkedToFile, value);
   }
 
   private bool? _LinkedToFile;

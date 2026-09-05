@@ -16,7 +16,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterStyle? ScatterStyle
   {
     get => _ScatterStyle ??= GetValueProperty<ScatterStyle>(GetBackstageElement()?.ScatterStyle);
-    set => UpdateField(ref _ScatterStyle, value, nameof(ScatterStyle));
+    set => UpdateField(ref _ScatterStyle, value);
   }
 
   private ScatterStyle? _ScatterStyle;
@@ -29,7 +29,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public bool? VaryColors
   {
     get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
+    set => UpdateField(ref _VaryColors, value);
   }
 
   private bool? _VaryColors;
@@ -42,7 +42,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterChartSeriesList? ScatterChartSeries
   {
     get => GetElement<ScatterChartSeriesList, DXDC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageElement());
-    set => UpdateField(ref _ScatterChartSeries, value, nameof(ScatterChartSeries));
+    set => UpdateField(ref _ScatterChartSeries, value);
   }
 
   private ScatterChartSeriesList? _ScatterChartSeries;
@@ -55,7 +55,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -68,7 +68,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
+    set => UpdateField(ref _AxisIds, value);
   }
 
   private AxisIds? _AxisIds;
@@ -81,7 +81,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterChartExtensionList? ScatterChartExtensionList
   {
     get => GetElement<ScatterChartExtensionList, DXDC.ScatterChartExtensionList>(ref _ScatterChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ScatterChartExtensionList, value, nameof(ScatterChartExtensionList));
+    set => UpdateField(ref _ScatterChartExtensionList, value);
   }
 
   private ScatterChartExtensionList? _ScatterChartExtensionList;

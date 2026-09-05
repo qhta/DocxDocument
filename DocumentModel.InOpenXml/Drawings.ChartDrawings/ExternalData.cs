@@ -35,7 +35,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -48,7 +48,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   public bool? AutoUpdate
   {
     get => _AutoUpdate ??= GetValueProperty<bool>(GetBackstageElement()?.AutoUpdate);
-    set => UpdateField(ref _AutoUpdate, value, nameof(AutoUpdate));
+    set => UpdateField(ref _AutoUpdate, value);
   }
 
   private bool? _AutoUpdate;

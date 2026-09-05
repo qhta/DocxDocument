@@ -37,7 +37,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   public EntityTypeEnum? EntityType
   {
     get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
-    set => UpdateField(ref _EntityType, value, nameof(EntityType));
+    set => UpdateField(ref _EntityType, value);
   }
 
   private EntityTypeEnum? _EntityType;
@@ -50,7 +50,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   public string? EntityId
   {
     get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
-    set => UpdateStringField(ref _EntityId, value, nameof(EntityId));
+    set => UpdateStringField(ref _EntityId, value);
   }
 
   private string? _EntityId;

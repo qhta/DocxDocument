@@ -18,7 +18,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -30,7 +30,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -42,7 +42,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -54,7 +54,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public Expand? AlignLabel
   {
     get => _AlignLabel ??= GetValueProperty<Expand>(GetBackstageElement()?.AlignLabel);
-    set => UpdateField(ref _AlignLabel, value, nameof(AlignLabel));
+    set => UpdateField(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
 
@@ -66,7 +66,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public Expand? Expand
   {
     get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
-    set => UpdateField(ref _Expand, value, nameof(Expand));
+    set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
 
@@ -78,7 +78,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -90,7 +90,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -102,7 +102,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -114,7 +114,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -126,7 +126,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -138,7 +138,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -150,7 +150,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   public Boolean? NoWrap
   {
     get => _NoWrap ??= GetValueProperty<bool>(GetBackstageElement()?.NoWrap);
-    set => UpdateField(ref _NoWrap, value, nameof(NoWrap));
+    set => UpdateField(ref _NoWrap, value);
   }
   private Boolean? _NoWrap;
 }

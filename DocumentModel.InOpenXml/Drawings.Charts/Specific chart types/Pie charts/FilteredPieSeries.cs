@@ -17,7 +17,7 @@ public partial class FilteredPieSeries: ModelElement<DXO13DC.FilteredPieSeries>
   public PieChartSeries? PieChartSeries
   {
     get => GetProperty<PieChartSeries>(ref _PieChartSeries, GetBackstageElement()?.PieChartSeries);
-    set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
+    set => UpdateField(ref _PieChartSeries, value);
   }
 
   private PieChartSeries? _PieChartSeries;

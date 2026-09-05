@@ -17,7 +17,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   public string? Val
   {
     get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value, nameof(Val));
+    set => UpdateStringField(ref _Val, value);
   }
 
   private string? _Val;
@@ -30,7 +30,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   public bool? Decorated
   {
     get => _Decorated ??= GetValueProperty<bool>(GetBackstageElement()?.Decorated);
-    set => UpdateField(ref _Decorated, value, nameof(Decorated));
+    set => UpdateField(ref _Decorated, value);
   }
 
   private bool? _Decorated;

@@ -9,6 +9,6 @@ public partial class AxisExtension<T> : Extension<T> where T : DX.OpenXmlElement
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
-  public NumberingFormat3? NumberingFormat { get => _NumberingFormat; set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat)); }
+  public NumberingFormat3? NumberingFormat { get => _NumberingFormat; set => UpdateField(ref _NumberingFormat, value); }
   private NumberingFormat3? _NumberingFormat;
 }

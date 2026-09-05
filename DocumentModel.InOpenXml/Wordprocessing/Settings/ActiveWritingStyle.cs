@@ -18,7 +18,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public string? ApplicationName
   {
     get => _ApplicationName ??= GetStringProperty(GetBackstageElement()?.ApplicationName);
-    set => UpdateStringField(ref _ApplicationName, value, nameof(ApplicationName));
+    set => UpdateStringField(ref _ApplicationName, value);
   }
   private string? _ApplicationName;
 
@@ -33,7 +33,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public bool? CheckStyle
   {
     get => _CheckStyle ??= GetValueProperty<bool>(GetBackstageElement()?.CheckStyle);
-    set => UpdateField(ref _CheckStyle, value, nameof(CheckStyle));
+    set => UpdateField(ref _CheckStyle, value);
   }
   private bool? _CheckStyle;
 
@@ -46,7 +46,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public Int32? DllVersion
   {
     get => _DllVersion ??= GetValueProperty<int>(GetBackstageElement()?.DllVersion);
-    set => UpdateField(ref _DllVersion, value, nameof(DllVersion));
+    set => UpdateField(ref _DllVersion, value);
   }
   private Int32? _DllVersion;
 
@@ -59,7 +59,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public UInt16? VendorID
   {
     get => _VendorID ??= GetValueProperty<UInt16>(GetBackstageElement()?.VendorID);
-    set => UpdateField(ref _VendorID, value, nameof(VendorID));
+    set => UpdateField(ref _VendorID, value);
   }
   private UInt16? _VendorID;
 
@@ -71,7 +71,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public string? Language
   {
     get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
-    set => UpdateStringField(ref _Language, value, nameof(Language));
+    set => UpdateStringField(ref _Language, value);
   }
   private string? _Language;
 
@@ -84,7 +84,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public bool? NaturalLanguageGrammarCheck
   {
     get => _NaturalLanguageGrammarCheck ??= GetValueProperty<bool>(GetBackstageElement()?.NaturalLanguageGrammarCheck);
-    set => UpdateField(ref _NaturalLanguageGrammarCheck, value, nameof(NaturalLanguageGrammarCheck));
+    set => UpdateField(ref _NaturalLanguageGrammarCheck, value);
   }
   private bool? _NaturalLanguageGrammarCheck;
 }

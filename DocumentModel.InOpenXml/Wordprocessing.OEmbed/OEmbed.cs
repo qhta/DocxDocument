@@ -11,18 +11,18 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// The URL used for oEmbed, referencing the external media resource to be embedded in the document.
   /// </summary>
-  public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateStringField(ref _OEmbedUrl, value, nameof(OEmbedUrl)); }
+  public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateStringField(ref _OEmbedUrl, value); }
   private string? _OEmbedUrl;
 
   /// <summary>
   /// The media type of the embedded content, such as image, video, or rich media.
   /// </summary>
-  public string? MediaType { get => _MediaType; set => UpdateStringField(ref _MediaType, value, nameof(MediaType)); }
+  public string? MediaType { get => _MediaType; set => UpdateStringField(ref _MediaType, value); }
   private string? _MediaType;
 
   /// <summary>
   /// Indicates whether picture locking is automatically applied for oEmbed content, controlling edit restrictions on the embedded media.
   /// </summary>
-  public bool? PicLocksAutoForOEmbed { get => _PicLocksAutoForOEmbed; set => UpdateField(ref _PicLocksAutoForOEmbed, value, nameof(PicLocksAutoForOEmbed)); }
+  public bool? PicLocksAutoForOEmbed { get => _PicLocksAutoForOEmbed; set => UpdateField(ref _PicLocksAutoForOEmbed, value); }
   private bool? _PicLocksAutoForOEmbed;
 }

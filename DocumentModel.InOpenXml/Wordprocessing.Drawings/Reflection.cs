@@ -19,7 +19,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int64? BlurRadius
   {
     get => _BlurRadius ??= GetValueProperty<Int64>(GetBackstageElement()?.BlurRadius);
-    set => UpdateField(ref _BlurRadius, value, nameof(BlurRadius));
+    set => UpdateField(ref _BlurRadius, value);
   }
 
   private Int64? _BlurRadius;
@@ -32,7 +32,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? StartingOpacity
   {
     get => _StartingOpacity ??= GetValueProperty<int>(GetBackstageElement()?.StartingOpacity);
-    set => UpdateField(ref _StartingOpacity, value, nameof(StartingOpacity));
+    set => UpdateField(ref _StartingOpacity, value);
   }
 
   private Int32? _StartingOpacity;
@@ -45,7 +45,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? StartPosition
   {
     get => _StartPosition ??= GetValueProperty<int>(GetBackstageElement()?.StartPosition);
-    set => UpdateField(ref _StartPosition, value, nameof(StartPosition));
+    set => UpdateField(ref _StartPosition, value);
   }
 
   private Int32? _StartPosition;
@@ -58,7 +58,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? EndingOpacity
   {
     get => _EndingOpacity ??= GetValueProperty<int>(GetBackstageElement()?.EndingOpacity);
-    set => UpdateField(ref _EndingOpacity, value, nameof(EndingOpacity));
+    set => UpdateField(ref _EndingOpacity, value);
   }
 
   private Int32? _EndingOpacity;
@@ -71,7 +71,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? EndPosition
   {
     get => _EndPosition ??= GetValueProperty<int>(GetBackstageElement()?.EndPosition);
-    set => UpdateField(ref _EndPosition, value, nameof(EndPosition));
+    set => UpdateField(ref _EndPosition, value);
   }
 
   private Int32? _EndPosition;
@@ -84,7 +84,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int64? DistanceFromText
   {
     get => _DistanceFromText ??= GetValueProperty<Int64>(GetBackstageElement()?.DistanceFromText);
-    set => UpdateField(ref _DistanceFromText, value, nameof(DistanceFromText));
+    set => UpdateField(ref _DistanceFromText, value);
   }
 
   private Int64? _DistanceFromText;
@@ -97,7 +97,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? DirectionAngle
   {
     get => _DirectionAngle ??= GetValueProperty<int>(GetBackstageElement()?.DirectionAngle);
-    set => UpdateField(ref _DirectionAngle, value, nameof(DirectionAngle));
+    set => UpdateField(ref _DirectionAngle, value);
   }
 
   private Int32? _DirectionAngle;
@@ -110,7 +110,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? FadeDirection
   {
     get => _FadeDirection ??= GetValueProperty<int>(GetBackstageElement()?.FadeDirection);
-    set => UpdateField(ref _FadeDirection, value, nameof(FadeDirection));
+    set => UpdateField(ref _FadeDirection, value);
   }
 
   private Int32? _FadeDirection;
@@ -123,7 +123,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? HorizontalScalingFactor
   {
     get => _HorizontalScalingFactor ??= GetValueProperty<int>(GetBackstageElement()?.HorizontalScalingFactor);
-    set => UpdateField(ref _HorizontalScalingFactor, value, nameof(HorizontalScalingFactor));
+    set => UpdateField(ref _HorizontalScalingFactor, value);
   }
 
   private Int32? _HorizontalScalingFactor;
@@ -136,7 +136,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? VerticalScalingFactor
   {
     get => _VerticalScalingFactor ??= GetValueProperty<int>(GetBackstageElement()?.VerticalScalingFactor);
-    set => UpdateField(ref _VerticalScalingFactor, value, nameof(VerticalScalingFactor));
+    set => UpdateField(ref _VerticalScalingFactor, value);
   }
 
   private Int32? _VerticalScalingFactor;
@@ -149,7 +149,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? HorizontalSkewAngle
   {
     get => _HorizontalSkewAngle ??= GetValueProperty<int>(GetBackstageElement()?.HorizontalSkewAngle);
-    set => UpdateField(ref _HorizontalSkewAngle, value, nameof(HorizontalSkewAngle));
+    set => UpdateField(ref _HorizontalSkewAngle, value);
   }
 
   private Int32? _HorizontalSkewAngle;
@@ -162,7 +162,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public Int32? VerticalSkewAngle
   {
     get => _VerticalSkewAngle ??= GetValueProperty<int>(GetBackstageElement()?.VerticalSkewAngle);
-    set => UpdateField(ref _VerticalSkewAngle, value, nameof(VerticalSkewAngle));
+    set => UpdateField(ref _VerticalSkewAngle, value);
   }
 
   private Int32? _VerticalSkewAngle;
@@ -175,7 +175,7 @@ public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProper
   public RectangleAlignment? Alignment
   {
     get => _Alignment ??= GetValueProperty<RectangleAlignment>(GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value, nameof(Alignment));
+    set => UpdateField(ref _Alignment, value);
   }
 
   private RectangleAlignment? _Alignment;

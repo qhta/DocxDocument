@@ -12,6 +12,6 @@ public partial class AreaChartExtension : Extension<DXDC.AreaChartExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredAreaSeries))]
- public FilteredAreaSeries? FilteredAreaSeries { get => _FilteredAreaSeries; set => UpdateField(ref _FilteredAreaSeries, value, nameof(FilteredAreaSeries)); }
+ public FilteredAreaSeries? FilteredAreaSeries { get => _FilteredAreaSeries; set => UpdateField(ref _FilteredAreaSeries, value); }
  private FilteredAreaSeries? _FilteredAreaSeries;
 }

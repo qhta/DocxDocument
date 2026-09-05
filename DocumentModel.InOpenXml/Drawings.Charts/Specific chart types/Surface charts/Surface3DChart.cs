@@ -16,7 +16,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public bool? Wireframe
   {
     get => _Wireframe ??= GetValueProperty<bool>(GetBackstageElement()?.Wireframe);
-    set => UpdateField(ref _Wireframe, value, nameof(Wireframe));
+    set => UpdateField(ref _Wireframe, value);
   }
 
   private bool? _Wireframe;
@@ -29,7 +29,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public bool? VaryColors
   {
     get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
+    set => UpdateField(ref _VaryColors, value);
   }
 
   private bool? _VaryColors;
@@ -42,7 +42,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
     get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
-    set => UpdateField(ref _SurfaceChartSeries, value, nameof(SurfaceChartSeries));
+    set => UpdateField(ref _SurfaceChartSeries, value);
   }
 
   private SurfaceChartSeriesList? _SurfaceChartSeries;
@@ -55,7 +55,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public BandFormats? BandFormats
   {
     get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
-    set => UpdateField(ref _BandFormats, value, nameof(BandFormats));
+    set => UpdateField(ref _BandFormats, value);
   }
 
   private BandFormats? _BandFormats;
@@ -68,7 +68,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
+    set => UpdateField(ref _AxisIds, value);
   }
 
   private AxisIds? _AxisIds;
@@ -81,7 +81,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   public Surface3DChartExtensionList? Surface3DChartExtensionList
   {
     get => GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(ref _Surface3DChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _Surface3DChartExtensionList, value, nameof(Surface3DChartExtensionList));
+    set => UpdateField(ref _Surface3DChartExtensionList, value);
   }
 
   private Surface3DChartExtensionList? _Surface3DChartExtensionList;

@@ -17,7 +17,7 @@ public partial class DocPartTypes: ModelElement<DXW.DocPartTypes>
   public bool? All
   {
     get => _All ??= GetValueProperty<bool>(GetBackstageElement()?.All);
-    set => UpdateField(ref _All, value, nameof(All));
+    set => UpdateField(ref _All, value);
   }
 
   private bool? _All;
@@ -28,7 +28,7 @@ public partial class DocPartTypes: ModelElement<DXW.DocPartTypes>
   public DocPartType? DocPartType
   {
     get => _DocPartType;
-    set => UpdateField(ref _DocPartType, value, nameof(DocPartType));
+    set => UpdateField(ref _DocPartType, value);
   }
 
   private DocPartType? _DocPartType;

@@ -11,6 +11,6 @@ public partial class NonVisualDrawingPropertiesExtension : NonVisualDrawingPrope
   /// <summary>
   ///   URI string identifying the extension type or schema for the non-visual drawing properties extension.
   /// </summary>
-  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
+  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
   private UriString? _Uri;
 }

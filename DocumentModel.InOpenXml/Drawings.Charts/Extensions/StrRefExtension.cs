@@ -13,7 +13,7 @@ public partial class StrRefExtension : Extension<DXDC.StrRefExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FullReference))]
- public FullReference? FullReference { get => _FullReference; set => UpdateField(ref _FullReference, value, nameof(FullReference)); }
+ public FullReference? FullReference { get => _FullReference; set => UpdateField(ref _FullReference, value); }
  private FullReference? _FullReference;
 
  /// <summary>
@@ -21,7 +21,7 @@ public partial class StrRefExtension : Extension<DXDC.StrRefExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.LevelReference))]
- public LevelReference? LevelReference { get => _LevelReference; set => UpdateField(ref _LevelReference, value, nameof(LevelReference)); }
+ public LevelReference? LevelReference { get => _LevelReference; set => UpdateField(ref _LevelReference, value); }
  private LevelReference? _LevelReference;
 
  /// <summary>
@@ -29,6 +29,6 @@ public partial class StrRefExtension : Extension<DXDC.StrRefExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FormulaReference))]
- public FormulaReference? FormulaReference { get => _FormulaReference; set => UpdateField(ref _FormulaReference, value, nameof(FormulaReference)); }
+ public FormulaReference? FormulaReference { get => _FormulaReference; set => UpdateField(ref _FormulaReference, value); }
  private FormulaReference? _FormulaReference;
 }

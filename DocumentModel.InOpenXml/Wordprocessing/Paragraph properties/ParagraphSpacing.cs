@@ -21,21 +21,21 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// Spacing specified in twentieths of a point.
   /// </summary>
   [DataMember]
-  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value, nameof(Distance)); }
+  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
   private Twips? _distance;
 
   /// <summary>
   /// Spacing between lines, specified in line units.
   /// </summary>
   [DataMember]
-  public Int32? Lines { get => _Lines; set => UpdateField(ref _Lines, value, nameof(Lines)); }
+  public Int32? Lines { get => _Lines; set => UpdateField(ref _Lines, value); }
   private Int32? _Lines;
 
   /// <summary>
   /// Indicates whether spacing is determined automatically.
   /// </summary>
   [DataMember]
-  public bool? AutoSpacing { get => _AutoSpacing; set => UpdateField(ref _AutoSpacing, value, nameof(AutoSpacing)); }
+  public bool? AutoSpacing { get => _AutoSpacing; set => UpdateField(ref _AutoSpacing, value); }
   private bool? _AutoSpacing;
 
   /// <summary>

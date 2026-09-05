@@ -19,7 +19,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   public PresetZoom? Preset
   {
     get => InternalValue as PresetZoom?;
-    set => UpdateField(ref InternalValue, value, nameof(Preset));
+    set => UpdateField(ref InternalValue, value);
   }
 
 
@@ -31,7 +31,7 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
   public BytePercent? Percent
   {
     get => InternalValue as BytePercent?;
-    set => UpdateField(ref InternalValue, value, nameof(Percent));
+    set => UpdateField(ref InternalValue, value);
   }
 
   /// <summary>

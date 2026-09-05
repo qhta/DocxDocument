@@ -27,7 +27,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   public ChartTitle? ChartTitle
   {
     get => GetProperty<ChartTitle>(ref _ChartTitle, GetBackstageElement()?.ChartTitle);
-    set => UpdateField(ref _ChartTitle, value, nameof(ChartTitle));
+    set => UpdateField(ref _ChartTitle, value);
   }
 
   private ChartTitle? _ChartTitle;
@@ -40,7 +40,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   public PlotArea? PlotArea
   {
     get => GetProperty<PlotArea>(ref _PlotArea, GetBackstageElement()?.PlotArea);
-    set => UpdateField(ref _PlotArea, value, nameof(PlotArea));
+    set => UpdateField(ref _PlotArea, value);
   }
 
   private PlotArea? _PlotArea;
@@ -53,7 +53,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   public Legend? Legend
   {
     get => GetProperty<Legend>(ref _Legend, GetBackstageElement()?.Legend);
-    set => UpdateField(ref _Legend, value, nameof(Legend));
+    set => UpdateField(ref _Legend, value);
   }
 
   private Legend? _Legend;
@@ -66,7 +66,7 @@ public partial class Chart: ModelElement<DXO16DCD.Chart>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

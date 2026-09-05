@@ -58,7 +58,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   public int? LastRevAbstractNumbering
   {
     get => GetElement<int?, DXW.NumberingIdMacAtCleanup>(ref _lastRevAbstractNumbering, GetBackstageElement());
-    set => UpdateField(ref _lastRevAbstractNumbering, value, nameof(LastRevAbstractNumbering));
+    set => UpdateField(ref _lastRevAbstractNumbering, value);
   }
 
   private int? _lastRevAbstractNumbering;
@@ -95,7 +95,7 @@ public sealed partial class Numbering: ModelElement<DXW.Numbering>
   //  public NumberingPictureBullets? NumberingPictureBullets
   //  {
   //    get => _NumberingPictureBullets;
-  //    set => UpdateField(ref _NumberingPictureBullets, value, nameof(NumberingPictureBullets));
+  //    set => UpdateField(ref _NumberingPictureBullets, value);
   //  }
   //  private NumberingPictureBullets? _NumberingPictureBullets;
 }

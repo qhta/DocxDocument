@@ -16,7 +16,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   public SubscriptProperties? SubscriptProperties
   {
     get => GetProperty<SubscriptProperties>(ref _SubscriptProperties, GetBackstageElement()?.SubscriptProperties);
-    set => UpdateField(ref _SubscriptProperties, value, nameof(SubscriptProperties));
+    set => UpdateField(ref _SubscriptProperties, value);
   }
 
   private SubscriptProperties? _SubscriptProperties;
@@ -29,7 +29,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   public Base? Base
   {
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
-    set => UpdateField(ref _Base, value, nameof(Base));
+    set => UpdateField(ref _Base, value);
   }
 
   private Base? _Base;
@@ -42,7 +42,7 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   public SubArgument? SubArgument
   {
     get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
-    set => UpdateField(ref _SubArgument, value, nameof(SubArgument));
+    set => UpdateField(ref _SubArgument, value);
   }
 
   private SubArgument? _SubArgument;

@@ -16,7 +16,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   public string? Language
   {
     get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
-    set => UpdateStringField(ref _Language, value, nameof(Language));
+    set => UpdateStringField(ref _Language, value);
   }
 
   private string? _Language;
@@ -29,7 +29,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   public string? Val
   {
     get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value, nameof(Val));
+    set => UpdateStringField(ref _Val, value);
   }
 
   private string? _Val;

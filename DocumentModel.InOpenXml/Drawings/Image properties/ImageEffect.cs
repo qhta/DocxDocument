@@ -16,7 +16,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public bool? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
 
   private bool? _Visible;
@@ -29,7 +29,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticBlur? ArtisticBlur
   {
     get => GetProperty<ArtisticBlur>(ref _ArtisticBlur, GetBackstageElement()?.ArtisticBlur);
-    set => UpdateField(ref _ArtisticBlur, value, nameof(ArtisticBlur));
+    set => UpdateField(ref _ArtisticBlur, value);
   }
 
   private ArtisticBlur? _ArtisticBlur;
@@ -42,7 +42,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticCement? ArtisticCement
   {
     get => GetProperty<ArtisticCement>(ref _ArtisticCement, GetBackstageElement()?.ArtisticCement);
-    set => UpdateField(ref _ArtisticCement, value, nameof(ArtisticCement));
+    set => UpdateField(ref _ArtisticCement, value);
   }
 
   private ArtisticCement? _ArtisticCement;
@@ -55,7 +55,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticChalkSketch? ArtisticChalkSketch
   {
     get => GetProperty<ArtisticChalkSketch>(ref _ArtisticChalkSketch, GetBackstageElement()?.ArtisticChalkSketch);
-    set => UpdateField(ref _ArtisticChalkSketch, value, nameof(ArtisticChalkSketch));
+    set => UpdateField(ref _ArtisticChalkSketch, value);
   }
 
   private ArtisticChalkSketch? _ArtisticChalkSketch;
@@ -68,7 +68,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticCrisscrossEtching? ArtisticCrisscrossEtching
   {
     get => GetProperty<ArtisticCrisscrossEtching>(ref _ArtisticCrisscrossEtching, GetBackstageElement()?.ArtisticCrisscrossEtching);
-    set => UpdateField(ref _ArtisticCrisscrossEtching, value, nameof(ArtisticCrisscrossEtching));
+    set => UpdateField(ref _ArtisticCrisscrossEtching, value);
   }
 
   private ArtisticCrisscrossEtching? _ArtisticCrisscrossEtching;
@@ -81,7 +81,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticCutout? ArtisticCutout
   {
     get => GetProperty<ArtisticCutout>(ref _ArtisticCutout, GetBackstageElement()?.ArtisticCutout);
-    set => UpdateField(ref _ArtisticCutout, value, nameof(ArtisticCutout));
+    set => UpdateField(ref _ArtisticCutout, value);
   }
 
   private ArtisticCutout? _ArtisticCutout;
@@ -94,7 +94,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticFilmGrain? ArtisticFilmGrain
   {
     get => GetProperty<ArtisticFilmGrain>(ref _ArtisticFilmGrain, GetBackstageElement()?.ArtisticFilmGrain);
-    set => UpdateField(ref _ArtisticFilmGrain, value, nameof(ArtisticFilmGrain));
+    set => UpdateField(ref _ArtisticFilmGrain, value);
   }
 
   private ArtisticFilmGrain? _ArtisticFilmGrain;
@@ -107,7 +107,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticGlass? ArtisticGlass
   {
     get => GetProperty<ArtisticGlass>(ref _ArtisticGlass, GetBackstageElement()?.ArtisticGlass);
-    set => UpdateField(ref _ArtisticGlass, value, nameof(ArtisticGlass));
+    set => UpdateField(ref _ArtisticGlass, value);
   }
 
   private ArtisticGlass? _ArtisticGlass;
@@ -120,7 +120,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticGlowDiffused? ArtisticGlowDiffused
   {
     get => GetProperty<ArtisticGlowDiffused>(ref _ArtisticGlowDiffused, GetBackstageElement()?.ArtisticGlowDiffused);
-    set => UpdateField(ref _ArtisticGlowDiffused, value, nameof(ArtisticGlowDiffused));
+    set => UpdateField(ref _ArtisticGlowDiffused, value);
   }
 
   private ArtisticGlowDiffused? _ArtisticGlowDiffused;
@@ -133,7 +133,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticGlowEdges? ArtisticGlowEdges
   {
     get => GetProperty<ArtisticGlowEdges>(ref _ArtisticGlowEdges, GetBackstageElement()?.ArtisticGlowEdges);
-    set => UpdateField(ref _ArtisticGlowEdges, value, nameof(ArtisticGlowEdges));
+    set => UpdateField(ref _ArtisticGlowEdges, value);
   }
 
   private ArtisticGlowEdges? _ArtisticGlowEdges;
@@ -146,7 +146,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticLightScreen? ArtisticLightScreen
   {
     get => GetProperty<ArtisticLightScreen>(ref _ArtisticLightScreen, GetBackstageElement()?.ArtisticLightScreen);
-    set => UpdateField(ref _ArtisticLightScreen, value, nameof(ArtisticLightScreen));
+    set => UpdateField(ref _ArtisticLightScreen, value);
   }
 
   private ArtisticLightScreen? _ArtisticLightScreen;
@@ -159,7 +159,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticLineDrawing? ArtisticLineDrawing
   {
     get => GetProperty<ArtisticLineDrawing>(ref _ArtisticLineDrawing, GetBackstageElement()?.ArtisticLineDrawing);
-    set => UpdateField(ref _ArtisticLineDrawing, value, nameof(ArtisticLineDrawing));
+    set => UpdateField(ref _ArtisticLineDrawing, value);
   }
 
   private ArtisticLineDrawing? _ArtisticLineDrawing;
@@ -172,7 +172,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticMarker? ArtisticMarker
   {
     get => GetProperty<ArtisticMarker>(ref _ArtisticMarker, GetBackstageElement()?.ArtisticMarker);
-    set => UpdateField(ref _ArtisticMarker, value, nameof(ArtisticMarker));
+    set => UpdateField(ref _ArtisticMarker, value);
   }
 
   private ArtisticMarker? _ArtisticMarker;
@@ -185,7 +185,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticMosaicBubbles? ArtisticMosaicBubbles
   {
     get => GetProperty<ArtisticMosaicBubbles>(ref _ArtisticMosaicBubbles, GetBackstageElement()?.ArtisticMosaicBubbles);
-    set => UpdateField(ref _ArtisticMosaicBubbles, value, nameof(ArtisticMosaicBubbles));
+    set => UpdateField(ref _ArtisticMosaicBubbles, value);
   }
 
   private ArtisticMosaicBubbles? _ArtisticMosaicBubbles;
@@ -198,7 +198,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPaintStrokes? ArtisticPaintStrokes
   {
     get => GetProperty<ArtisticPaintStrokes>(ref _ArtisticPaintStrokes, GetBackstageElement()?.ArtisticPaintStrokes);
-    set => UpdateField(ref _ArtisticPaintStrokes, value, nameof(ArtisticPaintStrokes));
+    set => UpdateField(ref _ArtisticPaintStrokes, value);
   }
 
   private ArtisticPaintStrokes? _ArtisticPaintStrokes;
@@ -211,7 +211,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPaintBrush? ArtisticPaintBrush
   {
     get => GetProperty<ArtisticPaintBrush>(ref _ArtisticPaintBrush, GetBackstageElement()?.ArtisticPaintBrush);
-    set => UpdateField(ref _ArtisticPaintBrush, value, nameof(ArtisticPaintBrush));
+    set => UpdateField(ref _ArtisticPaintBrush, value);
   }
 
   private ArtisticPaintBrush? _ArtisticPaintBrush;
@@ -224,7 +224,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPastelsSmooth? ArtisticPastelsSmooth
   {
     get => GetProperty<ArtisticPastelsSmooth>(ref _ArtisticPastelsSmooth, GetBackstageElement()?.ArtisticPastelsSmooth);
-    set => UpdateField(ref _ArtisticPastelsSmooth, value, nameof(ArtisticPastelsSmooth));
+    set => UpdateField(ref _ArtisticPastelsSmooth, value);
   }
 
   private ArtisticPastelsSmooth? _ArtisticPastelsSmooth;
@@ -237,7 +237,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPencilGrayscale? ArtisticPencilGrayscale
   {
     get => GetProperty<ArtisticPencilGrayscale>(ref _ArtisticPencilGrayscale, GetBackstageElement()?.ArtisticPencilGrayscale);
-    set => UpdateField(ref _ArtisticPencilGrayscale, value, nameof(ArtisticPencilGrayscale));
+    set => UpdateField(ref _ArtisticPencilGrayscale, value);
   }
 
   private ArtisticPencilGrayscale? _ArtisticPencilGrayscale;
@@ -250,7 +250,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPencilSketch? ArtisticPencilSketch
   {
     get => GetProperty<ArtisticPencilSketch>(ref _ArtisticPencilSketch, GetBackstageElement()?.ArtisticPencilSketch);
-    set => UpdateField(ref _ArtisticPencilSketch, value, nameof(ArtisticPencilSketch));
+    set => UpdateField(ref _ArtisticPencilSketch, value);
   }
 
   private ArtisticPencilSketch? _ArtisticPencilSketch;
@@ -263,7 +263,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPhotocopy? ArtisticPhotocopy
   {
     get => GetProperty<ArtisticPhotocopy>(ref _ArtisticPhotocopy, GetBackstageElement()?.ArtisticPhotocopy);
-    set => UpdateField(ref _ArtisticPhotocopy, value, nameof(ArtisticPhotocopy));
+    set => UpdateField(ref _ArtisticPhotocopy, value);
   }
 
   private ArtisticPhotocopy? _ArtisticPhotocopy;
@@ -276,7 +276,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticPlasticWrap? ArtisticPlasticWrap
   {
     get => GetProperty<ArtisticPlasticWrap>(ref _ArtisticPlasticWrap, GetBackstageElement()?.ArtisticPlasticWrap);
-    set => UpdateField(ref _ArtisticPlasticWrap, value, nameof(ArtisticPlasticWrap));
+    set => UpdateField(ref _ArtisticPlasticWrap, value);
   }
 
   private ArtisticPlasticWrap? _ArtisticPlasticWrap;
@@ -289,7 +289,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticTexturizer? ArtisticTexturizer
   {
     get => GetProperty<ArtisticTexturizer>(ref _ArtisticTexturizer, GetBackstageElement()?.ArtisticTexturizer);
-    set => UpdateField(ref _ArtisticTexturizer, value, nameof(ArtisticTexturizer));
+    set => UpdateField(ref _ArtisticTexturizer, value);
   }
 
   private ArtisticTexturizer? _ArtisticTexturizer;
@@ -302,7 +302,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ArtisticWatercolorSponge? ArtisticWatercolorSponge
   {
     get => GetProperty<ArtisticWatercolorSponge>(ref _ArtisticWatercolorSponge, GetBackstageElement()?.ArtisticWatercolorSponge);
-    set => UpdateField(ref _ArtisticWatercolorSponge, value, nameof(ArtisticWatercolorSponge));
+    set => UpdateField(ref _ArtisticWatercolorSponge, value);
   }
 
   private ArtisticWatercolorSponge? _ArtisticWatercolorSponge;
@@ -315,7 +315,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public BackgroundRemoval? BackgroundRemoval
   {
     get => GetProperty<BackgroundRemoval>(ref _BackgroundRemoval, GetBackstageElement()?.BackgroundRemoval);
-    set => UpdateField(ref _BackgroundRemoval, value, nameof(BackgroundRemoval));
+    set => UpdateField(ref _BackgroundRemoval, value);
   }
 
   private BackgroundRemoval? _BackgroundRemoval;
@@ -328,7 +328,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public BrightnessContrast? BrightnessContrast
   {
     get => GetProperty<BrightnessContrast>(ref _BrightnessContrast, GetBackstageElement()?.BrightnessContrast);
-    set => UpdateField(ref _BrightnessContrast, value, nameof(BrightnessContrast));
+    set => UpdateField(ref _BrightnessContrast, value);
   }
 
   private BrightnessContrast? _BrightnessContrast;
@@ -341,7 +341,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ColorTemperature? ColorTemperature
   {
     get => GetProperty<ColorTemperature>(ref _ColorTemperature, GetBackstageElement()?.ColorTemperature);
-    set => UpdateField(ref _ColorTemperature, value, nameof(ColorTemperature));
+    set => UpdateField(ref _ColorTemperature, value);
   }
 
   private ColorTemperature? _ColorTemperature;
@@ -354,7 +354,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public Percentage? Saturation
   {
     get => _Saturation ??= GetValueProperty<Percentage>(GetBackstageElement()?.Saturation);
-    set => UpdateField(ref _Saturation, value, nameof(Saturation));
+    set => UpdateField(ref _Saturation, value);
   }
 
   private Percentage? _Saturation;
@@ -367,7 +367,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public Int32? SharpenSoften
   {
     get => _SharpenSoften ??= GetValueProperty<int>(GetBackstageElement()?.SharpenSoften);
-    set => UpdateField(ref _SharpenSoften, value, nameof(SharpenSoften));
+    set => UpdateField(ref _SharpenSoften, value);
   }
 
   private Int32? _SharpenSoften;
@@ -378,7 +378,7 @@ public partial class ImageEffect: ModelElement<DXO10D.ImageEffect>, IExtendableE
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

@@ -17,7 +17,7 @@ public partial class
   public string? AutoBulletPrefix
   {
     get => _AutoBulletPrefix ??= GetStringProperty(GetBackstageElement()?.AutoBulletPrefix);
-    set => UpdateStringField(ref _AutoBulletPrefix, value, nameof(AutoBulletPrefix));
+    set => UpdateStringField(ref _AutoBulletPrefix, value);
   }
 
   private string? _AutoBulletPrefix;
@@ -30,7 +30,7 @@ public partial class
   public bool? LeadZeros
   {
     get => _LeadZeros ??= GetValueProperty<bool>(GetBackstageElement()?.LeadZeros);
-    set => UpdateField(ref _LeadZeros, value, nameof(LeadZeros));
+    set => UpdateField(ref _LeadZeros, value);
   }
 
   private bool? _LeadZeros;
@@ -43,7 +43,7 @@ public partial class
   public bool? NoBullet
   {
     get => _NoBullet ??= GetValueProperty<bool>(GetBackstageElement()?.NoBullet);
-    set => UpdateField(ref _NoBullet, value, nameof(NoBullet));
+    set => UpdateField(ref _NoBullet, value);
   }
 
   private bool? _NoBullet;
@@ -56,7 +56,7 @@ public partial class
   public AutoNumberedBullet? AutoNumberedBullet
   {
     get => GetProperty<AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageElement()?.AutoNumberedBullet);
-    set => UpdateField(ref _AutoNumberedBullet, value, nameof(AutoNumberedBullet));
+    set => UpdateField(ref _AutoNumberedBullet, value);
   }
 
   private AutoNumberedBullet? _AutoNumberedBullet;
@@ -69,7 +69,7 @@ public partial class
   public CharacterBullet? CharacterBullet
   {
     get => GetProperty<CharacterBullet>(ref _CharacterBullet, GetBackstageElement()?.CharacterBullet);
-    set => UpdateField(ref _CharacterBullet, value, nameof(CharacterBullet));
+    set => UpdateField(ref _CharacterBullet, value);
   }
 
   private CharacterBullet? _CharacterBullet;
@@ -82,7 +82,7 @@ public partial class
   public PictureBullet? PictureBullet
   {
     get => GetProperty<PictureBullet>(ref _PictureBullet, GetBackstageElement()?.PictureBullet);
-    set => UpdateField(ref _PictureBullet, value, nameof(PictureBullet));
+    set => UpdateField(ref _PictureBullet, value);
   }
 
   private PictureBullet? _PictureBullet;

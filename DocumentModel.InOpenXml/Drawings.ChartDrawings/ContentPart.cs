@@ -27,7 +27,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public string? RelationshipId
   {
     get => _RelationshipId ??= GetStringProperty(GetBackstageElement()?.RelationshipId);
-    set => UpdateStringField(ref _RelationshipId, value, nameof(RelationshipId));
+    set => UpdateStringField(ref _RelationshipId, value);
   }
 
   private string? _RelationshipId;
@@ -40,7 +40,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -53,7 +53,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public NonVisualContentPartProperties? NonVisualContentPartProperties
   {
     get => GetProperty<NonVisualContentPartProperties>(ref _NonVisualContentPartProperties, GetBackstageElement()?.NonVisualContentPartProperties);
-    set => UpdateField(ref _NonVisualContentPartProperties, value, nameof(NonVisualContentPartProperties));
+    set => UpdateField(ref _NonVisualContentPartProperties, value);
   }
 
   private NonVisualContentPartProperties? _NonVisualContentPartProperties;
@@ -66,8 +66,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public ApplicationNonVisualDrawingProperties? ApplicationNonVisualDrawingProperties
   {
     get => GetProperty<ApplicationNonVisualDrawingProperties>(ref _ApplicationNonVisualDrawingProperties, GetBackstageElement()?.ApplicationNonVisualDrawingProperties);
-    set => UpdateField(ref _ApplicationNonVisualDrawingProperties, value,
-      nameof(ApplicationNonVisualDrawingProperties));
+    set => UpdateField(ref _ApplicationNonVisualDrawingProperties, value);
   }
 
   private ApplicationNonVisualDrawingProperties? _ApplicationNonVisualDrawingProperties;
@@ -80,7 +79,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Transform2D? _Transform2D;

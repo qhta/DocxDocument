@@ -32,7 +32,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public string? Typeface
   {
     get => GetElement<string, DXM.MathFont>(ref _typeface, GetBackstageElement());
-    set => UpdateStringField(ref _typeface, value, nameof(Typeface));
+    set => UpdateStringField(ref _typeface, value);
   }
   private string? _typeface;
 
@@ -46,7 +46,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public BreakBinaryOperator? BreakBinary
   {
     get => GetElement<BreakBinaryOperator?, DXM.BreakBinary>(ref _BreakBinary, GetBackstageElement());
-    set => UpdateField(ref _BreakBinary, value, nameof(BreakBinary));
+    set => UpdateField(ref _BreakBinary, value);
   }
   private BreakBinaryOperator? _BreakBinary;
 
@@ -60,7 +60,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public BreakBinarySubtraction? BreakBinarySubtraction
   {
     get => GetElement<BreakBinarySubtraction?, DXM.BreakBinarySubtraction>(ref _BreakBinarySubtraction, GetBackstageElement());
-    set => UpdateField(ref _BreakBinarySubtraction, value, nameof(BreakBinarySubtraction));
+    set => UpdateField(ref _BreakBinarySubtraction, value);
   }
   private BreakBinarySubtraction? _BreakBinarySubtraction;
 
@@ -76,7 +76,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public bool? SmallFraction
   {
     get => GetElement<bool?, DXM.SmallFraction>(ref _SmallFraction, GetBackstageElement());
-    set => UpdateField(ref _SmallFraction, value, nameof(SmallFraction));
+    set => UpdateField(ref _SmallFraction, value);
   }
   private bool? _SmallFraction;
 
@@ -91,7 +91,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public bool? DisplayDefaults
   {
     get => GetElement<bool?, DXM.DisplayDefaults>(ref _DisplayDefaults, GetBackstageElement());
-    set => UpdateField(ref _DisplayDefaults, value, nameof(DisplayDefaults));
+    set => UpdateField(ref _DisplayDefaults, value);
   }
   private bool? _DisplayDefaults;
 
@@ -107,7 +107,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? LeftMargin
   {
     get => GetElement<Twips, DXM.LeftMargin>(ref _LeftMargin, GetBackstageElement());
-    set => UpdateField(ref _LeftMargin, value, nameof(LeftMargin));
+    set => UpdateField(ref _LeftMargin, value);
   }
   private Twips? _LeftMargin;
 
@@ -124,7 +124,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? RightMargin
   {
     get => GetElement<Twips, DXM.RightMargin>(ref _RightMargin, GetBackstageElement());
-    set => UpdateField(ref _RightMargin, value, nameof(RightMargin));
+    set => UpdateField(ref _RightMargin, value);
   }
   private Twips? _RightMargin;
 
@@ -143,7 +143,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public MathJustification? DefaultJustification
   {
     get => GetElement<MathJustification?, DXM.DefaultJustification>(ref _DefaultJustification, GetBackstageElement());
-    set => UpdateField(ref _DefaultJustification, value, nameof(DefaultJustification));
+    set => UpdateField(ref _DefaultJustification, value);
   }
   private MathJustification? _DefaultJustification;
 
@@ -156,7 +156,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? PreSpacing
   {
     get => GetElement<Twips, DXM.PreSpacing>(ref _PreSpacing, GetBackstageElement());
-    set => UpdateField(ref _PreSpacing, value, nameof(PreSpacing));
+    set => UpdateField(ref _PreSpacing, value);
   }
   private Twips? _PreSpacing;
 
@@ -169,7 +169,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? PostSpacing
   {
     get => GetElement<Twips, DXM.PostSpacing>(ref _PostSpacing, GetBackstageElement());
-    set => UpdateField(ref _PostSpacing, value, nameof(PostSpacing));
+    set => UpdateField(ref _PostSpacing, value);
   }
   private Twips? _PostSpacing;
 
@@ -181,7 +181,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? InterSpacing
   {
     get => GetElement<Twips, DXM.InterSpacing>(ref _InterSpacing, GetBackstageElement());
-    set => UpdateField(ref _InterSpacing, value, nameof(InterSpacing));
+    set => UpdateField(ref _InterSpacing, value);
   }
   private Twips? _InterSpacing;
 
@@ -194,7 +194,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public Twips? IntraSpacing
   {
     get => GetElement<Twips, DXM.IntraSpacing>(ref _IntraSpacing, GetBackstageElement());
-    set => UpdateField(ref _IntraSpacing, value, nameof(IntraSpacing));
+    set => UpdateField(ref _IntraSpacing, value);
   }
   private Twips? _IntraSpacing;
 
@@ -214,7 +214,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
     {
       if (WrapRight != null)
         WrapRight = null;
-      UpdateField(ref _WrapIndent, value, nameof(WrapIndent));
+      UpdateField(ref _WrapIndent, value);
     }
   }
   private Twips? _WrapIndent;
@@ -237,7 +237,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
     {
       if (WrapIndent != null)
         WrapIndent = null;
-      UpdateField(ref _WrapRight, value, nameof(WrapRight));
+      UpdateField(ref _WrapRight, value);
     }
   }
   private bool? _WrapRight;
@@ -252,7 +252,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public LimitLocation? IntegralLimitLocation
   {
     get => GetElement<LimitLocation?, DXM.IntegralLimitLocation>(ref _IntegralLimitLocation, GetBackstageElement());
-    set => UpdateField(ref _IntegralLimitLocation, value, nameof(IntegralLimitLocation));
+    set => UpdateField(ref _IntegralLimitLocation, value);
   }
   private LimitLocation? _IntegralLimitLocation;
 
@@ -265,7 +265,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public LimitLocation? NaryLimitLocation
   {
     get => GetElement<LimitLocation?, DXM.NaryLimitLocation>(ref _NaryLimitLocation, GetBackstageElement());
-    set => UpdateField(ref _NaryLimitLocation, value, nameof(NaryLimitLocation));
+    set => UpdateField(ref _NaryLimitLocation, value);
   }
   private LimitLocation? _NaryLimitLocation;
 }

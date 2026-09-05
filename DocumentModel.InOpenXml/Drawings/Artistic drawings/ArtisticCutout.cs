@@ -14,7 +14,7 @@ public partial class ArtisticCutout: ModelElement<DXO10D.ArtisticCutout>
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticCutout: ModelElement<DXO10D.ArtisticCutout>
   public Int32? NumberOfShades
   {
     get => _NumberOfShades ??= GetValueProperty<int>(GetBackstageElement()?.NumberOfShades);
-    set => UpdateField(ref _NumberOfShades, value, nameof(NumberOfShades));
+    set => UpdateField(ref _NumberOfShades, value);
   }
 
   private Int32? _NumberOfShades;

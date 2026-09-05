@@ -17,7 +17,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -30,7 +30,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public bool? Locked
   {
     get => _Locked ??= GetValueProperty<bool>(GetBackstageElement()?.Locked);
-    set => UpdateField(ref _Locked, value, nameof(Locked));
+    set => UpdateField(ref _Locked, value);
   }
 
   private bool? _Locked;
@@ -43,7 +43,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public Int32? UiPriority
   {
     get => _UiPriority ??= GetValueProperty<int>(GetBackstageElement()?.UiPriority);
-    set => UpdateField(ref _UiPriority, value, nameof(UiPriority));
+    set => UpdateField(ref _UiPriority, value);
   }
 
   private Int32? _UiPriority;
@@ -56,7 +56,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public bool? SemiHidden
   {
     get => _SemiHidden ??= GetValueProperty<bool>(GetBackstageElement()?.SemiHidden);
-    set => UpdateField(ref _SemiHidden, value, nameof(SemiHidden));
+    set => UpdateField(ref _SemiHidden, value);
   }
 
   private bool? _SemiHidden;
@@ -69,7 +69,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public bool? UnhideWhenUsed
   {
     get => _UnhideWhenUsed ??= GetValueProperty<bool>(GetBackstageElement()?.UnhideWhenUsed);
-    set => UpdateField(ref _UnhideWhenUsed, value, nameof(UnhideWhenUsed));
+    set => UpdateField(ref _UnhideWhenUsed, value);
   }
 
   private bool? _UnhideWhenUsed;
@@ -82,7 +82,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   public bool? PrimaryStyle
   {
     get => _PrimaryStyle ??= GetValueProperty<bool>(GetBackstageElement()?.PrimaryStyle);
-    set => UpdateField(ref _PrimaryStyle, value, nameof(PrimaryStyle));
+    set => UpdateField(ref _PrimaryStyle, value);
   }
 
   private bool? _PrimaryStyle;

@@ -15,13 +15,13 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   public int? Id
   {
     get => _Id ??= GetValueProperty<int>(GetBackstageElement(), "Id");
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
   private int? _Id;
 
   /// <summary>
   /// Gets the element that forms the matching pair for this markup range element, if one exists.
   /// </summary>
-  public MarkupStartRangeElement<T1, T2>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value, nameof(PairedElement)); }
+  public MarkupStartRangeElement<T1, T2>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value); }
   private MarkupStartRangeElement<T1, T2>? _PairedElement;
 }

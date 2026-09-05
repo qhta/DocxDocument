@@ -10,6 +10,6 @@ public partial class Highlight : ModelElement<DXD.Highlight>
   /// <summary>
   ///   Highlight color.
   /// </summary>
-  public AnyColor? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }
+  public AnyColor? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private AnyColor? _Color;
 }

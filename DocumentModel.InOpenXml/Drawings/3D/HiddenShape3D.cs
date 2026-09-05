@@ -16,7 +16,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public Int64? Z
   {
     get => _Z ??= GetValueProperty<Int64>(GetBackstageElement()?.Z);
-    set => UpdateField(ref _Z, value, nameof(Z));
+    set => UpdateField(ref _Z, value);
   }
   private Int64? _Z;
 
@@ -28,7 +28,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public Int64? ExtrusionHeight
   {
     get => _ExtrusionHeight ??= GetValueProperty<Int64>(GetBackstageElement()?.ExtrusionHeight);
-    set => UpdateField(ref _ExtrusionHeight, value, nameof(ExtrusionHeight));
+    set => UpdateField(ref _ExtrusionHeight, value);
   }
   private Int64? _ExtrusionHeight;
 
@@ -40,7 +40,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public Int64? ContourWidth
   {
     get => _ContourWidth ??= GetValueProperty<Int64>(GetBackstageElement()?.ContourWidth);
-    set => UpdateField(ref _ContourWidth, value, nameof(ContourWidth));
+    set => UpdateField(ref _ContourWidth, value);
   }
   private Int64? _ContourWidth;
 
@@ -52,7 +52,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public PresetMaterial? PresetMaterial
   {
     get => _PresetMaterial ??= GetValueProperty<PresetMaterial>(GetBackstageElement()?.PresetMaterial);
-    set => UpdateField(ref _PresetMaterial, value, nameof(PresetMaterial));
+    set => UpdateField(ref _PresetMaterial, value);
   }
   private PresetMaterial? _PresetMaterial;
 
@@ -64,7 +64,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public Bevel? BevelTop
   {
     get => GetProperty<Bevel>(ref _BevelTop, GetBackstageElement()?.BevelTop);
-    set => UpdateField(ref _BevelTop, value, nameof(BevelTop));
+    set => UpdateField(ref _BevelTop, value);
   }
   private Bevel? _BevelTop;
 
@@ -76,7 +76,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public Bevel? BevelBottom
   {
     get => GetProperty<Bevel>(ref _BevelBottom, GetBackstageElement()?.BevelBottom);
-    set => UpdateField(ref _BevelBottom, value, nameof(BevelBottom));
+    set => UpdateField(ref _BevelBottom, value);
   }
   private Bevel? _BevelBottom;
 
@@ -88,7 +88,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public ExtrusionColor? ExtrusionColor
   {
     get => GetProperty<ExtrusionColor>(ref _ExtrusionColor, GetBackstageElement()?.ExtrusionColor);
-    set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
+    set => UpdateField(ref _ExtrusionColor, value);
   }
   private ExtrusionColor? _ExtrusionColor;
 
@@ -100,7 +100,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public ContourColor? ContourColor
   {
     get => GetProperty<ContourColor>(ref _ContourColor, GetBackstageElement()?.ContourColor);
-    set => UpdateField(ref _ContourColor, value, nameof(ContourColor));
+    set => UpdateField(ref _ContourColor, value);
   }
   private ContourColor? _ContourColor;
 
@@ -112,7 +112,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

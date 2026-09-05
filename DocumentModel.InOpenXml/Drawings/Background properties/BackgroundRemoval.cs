@@ -16,7 +16,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public Int32? MarqueeTop
   {
     get => _MarqueeTop ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeTop);
-    set => UpdateField(ref _MarqueeTop, value, nameof(MarqueeTop));
+    set => UpdateField(ref _MarqueeTop, value);
   }
 
   private Int32? _MarqueeTop;
@@ -29,7 +29,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public Int32? MarqueeBottom
   {
     get => _MarqueeBottom ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeBottom);
-    set => UpdateField(ref _MarqueeBottom, value, nameof(MarqueeBottom));
+    set => UpdateField(ref _MarqueeBottom, value);
   }
 
   private Int32? _MarqueeBottom;
@@ -42,7 +42,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public Int32? MarqueeLeft
   {
     get => _MarqueeLeft ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeLeft);
-    set => UpdateField(ref _MarqueeLeft, value, nameof(MarqueeLeft));
+    set => UpdateField(ref _MarqueeLeft, value);
   }
 
   private Int32? _MarqueeLeft;
@@ -55,7 +55,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public Int32? MarqueeRight
   {
     get => _MarqueeRight ??= GetValueProperty<int>(GetBackstageElement()?.MarqueeRight);
-    set => UpdateField(ref _MarqueeRight, value, nameof(MarqueeRight));
+    set => UpdateField(ref _MarqueeRight, value);
   }
 
   private Int32? _MarqueeRight;
@@ -68,7 +68,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public ForegroundMarks? ForegroundMarks
   {
     get => _ForegroundMarks;
-    set => UpdateField(ref _ForegroundMarks, value, nameof(ForegroundMarks));
+    set => UpdateField(ref _ForegroundMarks, value);
   }
 
   private ForegroundMarks? _ForegroundMarks;
@@ -81,7 +81,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   public BackgroundMarks? BackgroundMarks
   {
     get => _BackgroundMarks;
-    set => UpdateField(ref _BackgroundMarks, value, nameof(BackgroundMarks));
+    set => UpdateField(ref _BackgroundMarks, value);
   }
 
   private BackgroundMarks? _BackgroundMarks;

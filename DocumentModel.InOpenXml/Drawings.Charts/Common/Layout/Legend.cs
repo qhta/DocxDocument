@@ -16,7 +16,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public LegendPosition? LegendPosition
   {
     get => _LegendPosition ??= GetValueProperty<LegendPosition>(GetBackstageElement()?.LegendPosition);
-    set => UpdateField(ref _LegendPosition, value, nameof(LegendPosition));
+    set => UpdateField(ref _LegendPosition, value);
   }
 
   private LegendPosition? _LegendPosition;
@@ -29,7 +29,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public LegendEntries? LegendEntries
   {
     get => GetElement<LegendEntries, DXDC.LegendEntry>(ref _LegendEntries, GetBackstageElement());
-    set => UpdateField(ref _LegendEntries, value, nameof(LegendEntries));
+    set => UpdateField(ref _LegendEntries, value);
   }
 
   private LegendEntries? _LegendEntries;
@@ -42,7 +42,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public Layout? Layout
   {
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
-    set => UpdateField(ref _Layout, value, nameof(Layout));
+    set => UpdateField(ref _Layout, value);
   }
 
   private Layout? _Layout;
@@ -55,7 +55,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public bool? Overlay
   {
     get => GetElement<bool?, DXDC.Overlay>(ref _Overlay, GetBackstageElement());
-    set => UpdateField(ref _Overlay, value, nameof(Overlay));
+    set => UpdateField(ref _Overlay, value);
   }
 
   private bool? _Overlay;
@@ -68,7 +68,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -81,7 +81,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   public TextProperties? TextProperties
   {
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
-    set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
+    set => UpdateField(ref _TextProperties, value);
   }
 
   private TextProperties? _TextProperties;

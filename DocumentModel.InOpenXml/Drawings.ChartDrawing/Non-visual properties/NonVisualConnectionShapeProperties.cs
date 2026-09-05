@@ -17,7 +17,7 @@ public partial class
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
     get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageElement()?.ConnectionShapeLocks);
-    set => UpdateField(ref _ConnectionShapeLocks, value, nameof(ConnectionShapeLocks));
+    set => UpdateField(ref _ConnectionShapeLocks, value);
   }
 
   private ConnectionShapeLocks? _ConnectionShapeLocks;
@@ -30,7 +30,7 @@ public partial class
   public ConnectionType? StartConnection
   {
     get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageElement()?.StartConnection);
-    set => UpdateField(ref _StartConnection, value, nameof(StartConnection));
+    set => UpdateField(ref _StartConnection, value);
   }
 
   private ConnectionType? _StartConnection;
@@ -43,7 +43,7 @@ public partial class
   public ConnectionType? EndConnection
   {
     get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageElement()?.EndConnection);
-    set => UpdateField(ref _EndConnection, value, nameof(EndConnection));
+    set => UpdateField(ref _EndConnection, value);
   }
 
   private ConnectionType? _EndConnection;

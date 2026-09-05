@@ -40,7 +40,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.Val))]
-  public HexColor? Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
+  public HexColor? Value { get => _value; set => UpdateField(ref _value, value); }
   private HexColor? _value;
 
   /// <summary>
@@ -48,7 +48,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.ThemeColor))]
-  public DMD.SchemeColors? ThemeColor { get => _ThemeColor; set => UpdateField(ref _ThemeColor, value, nameof(ThemeColor)); }
+  public DMD.SchemeColors? ThemeColor { get => _ThemeColor; set => UpdateField(ref _ThemeColor, value); }
   private DMD.SchemeColors? _ThemeColor;
 
   /// <summary>
@@ -58,7 +58,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.ThemeTint))]
   [XmlIgnore]
   [JsonIgnore]
-  public HexPercent? ThemeTint { get => _tint; set => UpdateField(ref _tint, value, nameof(Tint)); }
+  public HexPercent? ThemeTint { get => _tint; set => UpdateField(ref _tint, value); }
   private HexPercent? _tint;
 
   /// <summary>
@@ -73,7 +73,7 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.ThemeShade))]
   [XmlIgnore]
   [JsonIgnore]
-  public HexPercent? ThemeShade { get => _shade; set => UpdateField(ref _shade, value, nameof(Shade)); }
+  public HexPercent? ThemeShade { get => _shade; set => UpdateField(ref _shade, value); }
   private HexPercent? _shade;
 
   /// <summary>

@@ -26,7 +26,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorDirection))]
- public XlErrorBarDirection? ErrorDirection { get => _ErrorDirection; set => UpdateField(ref _ErrorDirection, value, nameof(ErrorDirection)); }
+ public XlErrorBarDirection? ErrorDirection { get => _ErrorDirection; set => UpdateField(ref _ErrorDirection, value); }
  private XlErrorBarDirection? _ErrorDirection;
 
  /// <summary>
@@ -34,7 +34,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBarType))]
- public XlErrorBarType? ErrorBarType { get => _ErrorBarType; set => UpdateField(ref _ErrorBarType, value, nameof(ErrorBarType)); }
+ public XlErrorBarType? ErrorBarType { get => _ErrorBarType; set => UpdateField(ref _ErrorBarType, value); }
  private XlErrorBarType? _ErrorBarType;
 
  /// <summary>
@@ -42,7 +42,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBarValueType))]
- public ErrorType? ErrorBarValueType { get => _ErrorBarValueType; set => UpdateField(ref _ErrorBarValueType, value, nameof(ErrorBarValueType)); }
+ public ErrorType? ErrorBarValueType { get => _ErrorBarValueType; set => UpdateField(ref _ErrorBarValueType, value); }
  private ErrorType? _ErrorBarValueType;
 
  /// <summary>
@@ -50,7 +50,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.NoEndCap))]
- public bool? NoEndCap { get => _NoEndCap; set => UpdateField(ref _NoEndCap, value, nameof(NoEndCap)); }
+ public bool? NoEndCap { get => _NoEndCap; set => UpdateField(ref _NoEndCap, value); }
  private bool? _NoEndCap;
 
  /// <summary>
@@ -58,7 +58,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.Plus))]
- public Plus? Plus { get => _Plus; set => UpdateField(ref _Plus, value, nameof(Plus)); }
+ public Plus? Plus { get => _Plus; set => UpdateField(ref _Plus, value); }
  private Plus? _Plus;
 
  /// <summary>
@@ -66,7 +66,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.Minus))]
- public Minus? Minus { get => _Minus; set => UpdateField(ref _Minus, value, nameof(Minus)); }
+ public Minus? Minus { get => _Minus; set => UpdateField(ref _Minus, value); }
  private Minus? _Minus;
 
  /// <summary>
@@ -74,7 +74,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ErrorBarValue))]
- public Double? ErrorBarValue { get => _ErrorBarValue; set => UpdateField(ref _ErrorBarValue, value, nameof(ErrorBarValue)); }
+ public Double? ErrorBarValue { get => _ErrorBarValue; set => UpdateField(ref _ErrorBarValue, value); }
  private Double? _ErrorBarValue;
 
  /// <summary>
@@ -82,7 +82,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
- public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties)); }
+ public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value); }
  private ChartShapeProperties? _ChartShapeProperties;
 
  /// <summary>
@@ -90,6 +90,6 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
- public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+ public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private IExtensionList? _ExtensionList;
 }

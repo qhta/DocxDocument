@@ -18,7 +18,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -30,7 +30,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -42,7 +42,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -54,7 +54,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -66,7 +66,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -78,7 +78,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -90,7 +90,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -102,7 +102,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Image
   {
     get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value, nameof(Image));
+    set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
 
@@ -114,7 +114,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? ImageMso
   {
     get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value, nameof(ImageMso));
+    set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -126,7 +126,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetImage
   {
     get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
-    set => UpdateStringField(ref _GetImage, value, nameof(GetImage));
+    set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -138,7 +138,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? AltText
   {
     get => _AltText ??= GetStringProperty(GetBackstageElement()?.AltText);
-    set => UpdateStringField(ref _AltText, value, nameof(AltText));
+    set => UpdateStringField(ref _AltText, value);
   }
   private String? _AltText;
 
@@ -150,7 +150,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetAltText
   {
     get => _GetAltText ??= GetStringProperty(GetBackstageElement()?.GetAltText);
-    set => UpdateStringField(ref _GetAltText, value, nameof(GetAltText));
+    set => UpdateStringField(ref _GetAltText, value);
   }
   private String? _GetAltText;
 }

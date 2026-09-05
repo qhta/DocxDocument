@@ -16,7 +16,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
+    set => UpdateField(ref _BodyProperties, value);
   }
 
   private BodyProperties? _BodyProperties;
@@ -29,7 +29,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
+    set => UpdateField(ref _ListStyle, value);
   }
 
   private ListStyle? _ListStyle;
@@ -37,7 +37,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   /// <summary>
   /// Specifies the paragraph.
   /// </summary>
-  public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value, nameof(Paragraph)); }
+  public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value); }
 
   private Paragraph? _Paragraph;
 }

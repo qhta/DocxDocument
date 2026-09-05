@@ -16,7 +16,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   public BlendMode? Blend
   {
     get => _Blend ??= GetValueProperty<BlendMode>(GetBackstageElement()?.Blend);
-    set => UpdateField(ref _Blend, value, nameof(Blend));
+    set => UpdateField(ref _Blend, value);
   }
 
   private BlendMode? _Blend;
@@ -24,7 +24,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   /// <summary>
   ///   NoFill.
   /// </summary>
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value, nameof(Fill)); }
+  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
 }

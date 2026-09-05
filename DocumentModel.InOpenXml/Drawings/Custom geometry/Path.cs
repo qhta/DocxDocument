@@ -16,7 +16,7 @@ public partial class Path: ModelElement<DXD.Path>
   public Int64? Width
   {
     get => _Width ??= GetValueProperty<Int64>(GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value, nameof(Width));
+    set => UpdateField(ref _Width, value);
   }
 
   private Int64? _Width;
@@ -29,7 +29,7 @@ public partial class Path: ModelElement<DXD.Path>
   public Int64? Height
   {
     get => _Height ??= GetValueProperty<Int64>(GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value, nameof(Height));
+    set => UpdateField(ref _Height, value);
   }
 
   private Int64? _Height;
@@ -42,7 +42,7 @@ public partial class Path: ModelElement<DXD.Path>
   public PathFillMode? Fill
   {
     get => _Fill ??= GetValueProperty<PathFillMode>(GetBackstageElement()?.Fill);
-    set => UpdateField(ref _Fill, value, nameof(Fill));
+    set => UpdateField(ref _Fill, value);
   }
 
   private PathFillMode? _Fill;
@@ -55,7 +55,7 @@ public partial class Path: ModelElement<DXD.Path>
   public bool? Stroke
   {
     get => _Stroke ??= GetValueProperty<bool>(GetBackstageElement()?.Stroke);
-    set => UpdateField(ref _Stroke, value, nameof(Stroke));
+    set => UpdateField(ref _Stroke, value);
   }
 
   private bool? _Stroke;
@@ -68,7 +68,7 @@ public partial class Path: ModelElement<DXD.Path>
   public bool? ExtrusionOk
   {
     get => _ExtrusionOk ??= GetValueProperty<bool>(GetBackstageElement()?.ExtrusionOk);
-    set => UpdateField(ref _ExtrusionOk, value, nameof(ExtrusionOk));
+    set => UpdateField(ref _ExtrusionOk, value);
   }
 
   private bool? _ExtrusionOk;
@@ -79,7 +79,7 @@ public partial class Path: ModelElement<DXD.Path>
   public bool? CloseShapePath
   {
     get => _CloseShapePath;
-    set => UpdateField(ref _CloseShapePath, value, nameof(CloseShapePath));
+    set => UpdateField(ref _CloseShapePath, value);
   }
 
   private bool? _CloseShapePath;
@@ -87,21 +87,21 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Move-to command for the path.
   /// </summary>
-  public MoveTo? MoveTo { get => _MoveTo; set => UpdateField(ref _MoveTo, value, nameof(MoveTo)); }
+  public MoveTo? MoveTo { get => _MoveTo; set => UpdateField(ref _MoveTo, value); }
 
   private MoveTo? _MoveTo;
 
   /// <summary>
   ///   Distance-to command for the path.
   /// </summary>
-  public LineTo? LineTo { get => _LineTo; set => UpdateField(ref _LineTo, value, nameof(LineTo)); }
+  public LineTo? LineTo { get => _LineTo; set => UpdateField(ref _LineTo, value); }
 
   private LineTo? _LineTo;
 
   /// <summary>
   ///   Arc-to command for the path.
   /// </summary>
-  public ArcTo? ArcTo { get => _ArcTo; set => UpdateField(ref _ArcTo, value, nameof(ArcTo)); }
+  public ArcTo? ArcTo { get => _ArcTo; set => UpdateField(ref _ArcTo, value); }
 
   private ArcTo? _ArcTo;
 
@@ -111,7 +111,7 @@ public partial class Path: ModelElement<DXD.Path>
   public QuadraticBezierCurveTo? QuadraticBezierCurveTo
   {
     get => _QuadraticBezierCurveTo;
-    set => UpdateField(ref _QuadraticBezierCurveTo, value, nameof(QuadraticBezierCurveTo));
+    set => UpdateField(ref _QuadraticBezierCurveTo, value);
   }
 
   private QuadraticBezierCurveTo? _QuadraticBezierCurveTo;
@@ -122,7 +122,7 @@ public partial class Path: ModelElement<DXD.Path>
   public CubicBezierCurveTo? CubicBezierCurveTo
   {
     get => _CubicBezierCurveTo;
-    set => UpdateField(ref _CubicBezierCurveTo, value, nameof(CubicBezierCurveTo));
+    set => UpdateField(ref _CubicBezierCurveTo, value);
   }
 
   private CubicBezierCurveTo? _CubicBezierCurveTo;

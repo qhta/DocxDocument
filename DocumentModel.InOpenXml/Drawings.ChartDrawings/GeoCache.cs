@@ -34,7 +34,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   public string? Provider
   {
     get => _Provider ??= GetStringProperty(GetBackstageElement()?.Provider);
-    set => UpdateStringField(ref _Provider, value, nameof(Provider));
+    set => UpdateStringField(ref _Provider, value);
   }
 
   private string? _Provider;
@@ -45,7 +45,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   public string? XsdBase64Binary
   {
     get => _XsdBase64Binary;
-    set => UpdateStringField(ref _XsdBase64Binary, value, nameof(XsdBase64Binary));
+    set => UpdateStringField(ref _XsdBase64Binary, value);
   }
 
   private string? _XsdBase64Binary;
@@ -53,7 +53,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   /// <summary>
   /// Specifies the clear.
   /// </summary>
-  public Clear? Clear { get => _Clear; set => UpdateField(ref _Clear, value, nameof(Clear)); }
+  public Clear? Clear { get => _Clear; set => UpdateField(ref _Clear, value); }
 
   private Clear? _Clear;
 }

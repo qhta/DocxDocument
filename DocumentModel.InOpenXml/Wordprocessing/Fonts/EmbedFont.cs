@@ -18,7 +18,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -33,7 +33,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   public Guid? FontKey
   {
     get => _FontKey ??= GetValueProperty<Guid>(GetBackstageElement()?.FontKey);
-    set => UpdateField(ref _FontKey, value, nameof(FontKey));
+    set => UpdateField(ref _FontKey, value);
   }
 
   private Guid? _FontKey;
@@ -50,7 +50,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   public bool? Subsetted
   {
     get => _Subsetted ??= GetValueProperty<bool>(GetBackstageElement()?.Subsetted);
-    set => UpdateField(ref _Subsetted, value, nameof(Subsetted));
+    set => UpdateField(ref _Subsetted, value);
   }
 
   private bool? _Subsetted;
@@ -63,7 +63,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
     get => _FontData ?? LoadFontData();
     set
     {
-      UpdateField(ref _FontData, value, nameof(FontData));
+      UpdateField(ref _FontData, value);
       UpdateFontData();
     }
   }

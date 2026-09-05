@@ -16,7 +16,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Left
   {
     get => _Left ??= GetValueProperty<Double>(GetBackstageElement()?.Left);
-    set => UpdateField(ref _Left, value, nameof(Left));
+    set => UpdateField(ref _Left, value);
   }
 
   private Double? _Left;
@@ -29,7 +29,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Right
   {
     get => _Right ??= GetValueProperty<Double>(GetBackstageElement()?.Right);
-    set => UpdateField(ref _Right, value, nameof(Right));
+    set => UpdateField(ref _Right, value);
   }
 
   private Double? _Right;
@@ -42,7 +42,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Top
   {
     get => _Top ??= GetValueProperty<Double>(GetBackstageElement()?.Top);
-    set => UpdateField(ref _Top, value, nameof(Top));
+    set => UpdateField(ref _Top, value);
   }
 
   private Double? _Top;
@@ -55,7 +55,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Bottom
   {
     get => _Bottom ??= GetValueProperty<Double>(GetBackstageElement()?.Bottom);
-    set => UpdateField(ref _Bottom, value, nameof(Bottom));
+    set => UpdateField(ref _Bottom, value);
   }
 
   private Double? _Bottom;
@@ -68,7 +68,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Header
   {
     get => _Header ??= GetValueProperty<Double>(GetBackstageElement()?.Header);
-    set => UpdateField(ref _Header, value, nameof(Header));
+    set => UpdateField(ref _Header, value);
   }
 
   private Double? _Header;
@@ -81,7 +81,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   public Double? Footer
   {
     get => _Footer ??= GetValueProperty<Double>(GetBackstageElement()?.Footer);
-    set => UpdateField(ref _Footer, value, nameof(Footer));
+    set => UpdateField(ref _Footer, value);
   }
 
   private Double? _Footer;

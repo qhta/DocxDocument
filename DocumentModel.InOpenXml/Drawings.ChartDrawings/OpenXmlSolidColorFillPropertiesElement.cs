@@ -10,6 +10,6 @@ public partial class OpenXmlSolidColorFillPropertiesElement : ModelElement<DXO16
   /// <summary>
   /// Color.
   /// </summary>
-  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }
+  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private ColorType? _Color;
 }

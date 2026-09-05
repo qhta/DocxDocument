@@ -16,7 +16,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? Rotation
   {
     get => _Rotation ??= GetValueProperty<int>(GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value, nameof(Rotation));
+    set => UpdateField(ref _Rotation, value);
   }
 
   private Int32? _Rotation;
@@ -29,7 +29,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? UseParagraphSpacing
   {
     get => _UseParagraphSpacing ??= GetValueProperty<bool>(GetBackstageElement()?.UseParagraphSpacing);
-    set => UpdateField(ref _UseParagraphSpacing, value, nameof(UseParagraphSpacing));
+    set => UpdateField(ref _UseParagraphSpacing, value);
   }
 
   private bool? _UseParagraphSpacing;
@@ -42,7 +42,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public TextVerticalOverflow? VerticalOverflow
   {
     get => _VerticalOverflow ??= GetValueProperty<TextVerticalOverflow>(GetBackstageElement()?.VerticalOverflow);
-    set => UpdateField(ref _VerticalOverflow, value, nameof(VerticalOverflow));
+    set => UpdateField(ref _VerticalOverflow, value);
   }
 
   private TextVerticalOverflow? _VerticalOverflow;
@@ -55,7 +55,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public TextHorizontalOverflow? HorizontalOverflow
   {
     get => _HorizontalOverflow ??= GetValueProperty<TextHorizontalOverflow>(GetBackstageElement()?.HorizontalOverflow);
-    set => UpdateField(ref _HorizontalOverflow, value, nameof(HorizontalOverflow));
+    set => UpdateField(ref _HorizontalOverflow, value);
   }
 
   private TextHorizontalOverflow? _HorizontalOverflow;
@@ -68,7 +68,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public TextVertical? Vertical
   {
     get => _Vertical ??= GetValueProperty<TextVertical>(GetBackstageElement()?.Vertical);
-    set => UpdateField(ref _Vertical, value, nameof(Vertical));
+    set => UpdateField(ref _Vertical, value);
   }
 
   private TextVertical? _Vertical;
@@ -81,7 +81,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public DMW.TextWrapping? Wrap
   {
     get => _Wrap ??= GetValueProperty<DMW.TextWrapping>(GetBackstageElement()?.Wrap);
-    set => UpdateField(ref _Wrap, value, nameof(Wrap));
+    set => UpdateField(ref _Wrap, value);
   }
 
   private DMW.TextWrapping? _Wrap;
@@ -94,7 +94,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? LeftInset
   {
     get => _LeftInset ??= GetValueProperty<int>(GetBackstageElement()?.LeftInset);
-    set => UpdateField(ref _LeftInset, value, nameof(LeftInset));
+    set => UpdateField(ref _LeftInset, value);
   }
 
   private Int32? _LeftInset;
@@ -107,7 +107,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? TopInset
   {
     get => _TopInset ??= GetValueProperty<int>(GetBackstageElement()?.TopInset);
-    set => UpdateField(ref _TopInset, value, nameof(TopInset));
+    set => UpdateField(ref _TopInset, value);
   }
 
   private Int32? _TopInset;
@@ -120,7 +120,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? RightInset
   {
     get => _RightInset ??= GetValueProperty<int>(GetBackstageElement()?.RightInset);
-    set => UpdateField(ref _RightInset, value, nameof(RightInset));
+    set => UpdateField(ref _RightInset, value);
   }
 
   private Int32? _RightInset;
@@ -133,7 +133,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? BottomInset
   {
     get => _BottomInset ??= GetValueProperty<int>(GetBackstageElement()?.BottomInset);
-    set => UpdateField(ref _BottomInset, value, nameof(BottomInset));
+    set => UpdateField(ref _BottomInset, value);
   }
 
   private Int32? _BottomInset;
@@ -146,7 +146,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? ColumnCount
   {
     get => _ColumnCount ??= GetValueProperty<int>(GetBackstageElement()?.ColumnCount);
-    set => UpdateField(ref _ColumnCount, value, nameof(ColumnCount));
+    set => UpdateField(ref _ColumnCount, value);
   }
 
   private Int32? _ColumnCount;
@@ -159,7 +159,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Int32? ColumnSpacing
   {
     get => _ColumnSpacing ??= GetValueProperty<int>(GetBackstageElement()?.ColumnSpacing);
-    set => UpdateField(ref _ColumnSpacing, value, nameof(ColumnSpacing));
+    set => UpdateField(ref _ColumnSpacing, value);
   }
 
   private Int32? _ColumnSpacing;
@@ -172,7 +172,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? RightToLeftColumns
   {
     get => _RightToLeftColumns ??= GetValueProperty<bool>(GetBackstageElement()?.RightToLeftColumns);
-    set => UpdateField(ref _RightToLeftColumns, value, nameof(RightToLeftColumns));
+    set => UpdateField(ref _RightToLeftColumns, value);
   }
 
   private bool? _RightToLeftColumns;
@@ -185,7 +185,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? FromWordArt
   {
     get => _FromWordArt ??= GetValueProperty<bool>(GetBackstageElement()?.FromWordArt);
-    set => UpdateField(ref _FromWordArt, value, nameof(FromWordArt));
+    set => UpdateField(ref _FromWordArt, value);
   }
 
   private bool? _FromWordArt;
@@ -198,7 +198,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public TextAnchoring? Anchor
   {
     get => _Anchor ??= GetValueProperty<TextAnchoring>(GetBackstageElement()?.Anchor);
-    set => UpdateField(ref _Anchor, value, nameof(Anchor));
+    set => UpdateField(ref _Anchor, value);
   }
 
   private TextAnchoring? _Anchor;
@@ -211,7 +211,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? AnchorCenter
   {
     get => _AnchorCenter ??= GetValueProperty<bool>(GetBackstageElement()?.AnchorCenter);
-    set => UpdateField(ref _AnchorCenter, value, nameof(AnchorCenter));
+    set => UpdateField(ref _AnchorCenter, value);
   }
 
   private bool? _AnchorCenter;
@@ -224,7 +224,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? ForceAntiAlias
   {
     get => _ForceAntiAlias ??= GetValueProperty<bool>(GetBackstageElement()?.ForceAntiAlias);
-    set => UpdateField(ref _ForceAntiAlias, value, nameof(ForceAntiAlias));
+    set => UpdateField(ref _ForceAntiAlias, value);
   }
 
   private bool? _ForceAntiAlias;
@@ -237,7 +237,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? UpRight
   {
     get => _UpRight ??= GetValueProperty<bool>(GetBackstageElement()?.UpRight);
-    set => UpdateField(ref _UpRight, value, nameof(UpRight));
+    set => UpdateField(ref _UpRight, value);
   }
 
   private bool? _UpRight;
@@ -250,7 +250,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? CompatibleLineSpacing
   {
     get => _CompatibleLineSpacing ??= GetValueProperty<bool>(GetBackstageElement()?.CompatibleLineSpacing);
-    set => UpdateField(ref _CompatibleLineSpacing, value, nameof(CompatibleLineSpacing));
+    set => UpdateField(ref _CompatibleLineSpacing, value);
   }
 
   private bool? _CompatibleLineSpacing;
@@ -263,7 +263,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public PresetTextWrap? PresetTextWrap
   {
     get => GetElement<PresetTextWrap, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
-    set => UpdateField(ref _PresetTextWrap, value, nameof(PresetTextWrap));
+    set => UpdateField(ref _PresetTextWrap, value);
   }
 
   private PresetTextWrap? _PresetTextWrap;
@@ -276,7 +276,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? NoAutoFit
   {
     get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageElement());
-    set => UpdateField(ref _NoAutoFit, value, nameof(NoAutoFit));
+    set => UpdateField(ref _NoAutoFit, value);
   }
 
   private bool? _NoAutoFit;
@@ -289,7 +289,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public NormalAutoFit? NormalAutoFit
   {
     get => GetElement<NormalAutoFit, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageElement());
-    set => UpdateField(ref _NormalAutoFit, value, nameof(NormalAutoFit));
+    set => UpdateField(ref _NormalAutoFit, value);
   }
 
   private NormalAutoFit? _NormalAutoFit;
@@ -302,7 +302,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public bool? ShapeAutoFit
   {
     get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageElement());
-    set => UpdateField(ref _ShapeAutoFit, value, nameof(ShapeAutoFit));
+    set => UpdateField(ref _ShapeAutoFit, value);
   }
 
   private bool? _ShapeAutoFit;
@@ -315,7 +315,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Scene3DType? Scene3DType
   {
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -328,7 +328,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public Shape3DType? Shape3DType
   {
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
-    set => UpdateField(ref _Shape3DType, value, nameof(Shape3DType));
+    set => UpdateField(ref _Shape3DType, value);
   }
 
   private Shape3DType? _Shape3DType;
@@ -341,7 +341,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public FlatText? FlatText
   {
     get => GetElement<FlatText, DXD.FlatText>(ref _FlatText, GetBackstageElement());
-    set => UpdateField(ref _FlatText, value, nameof(FlatText));
+    set => UpdateField(ref _FlatText, value);
   }
 
   private FlatText? _FlatText;
@@ -354,7 +354,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

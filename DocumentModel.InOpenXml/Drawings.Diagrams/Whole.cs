@@ -16,7 +16,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   public LineProperties? Outline
   {
     get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
-    set => UpdateField(ref _Outline, value, nameof(Outline));
+    set => UpdateField(ref _Outline, value);
   }
   private LineProperties? _Outline;
 
@@ -28,7 +28,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value, nameof(EffectList));
+    set => UpdateField(ref _EffectList, value);
   }
   private EffectList? _EffectList;
 
@@ -40,7 +40,7 @@ public partial class Whole : ModelElement<DXDD.Whole>
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
+    set => UpdateField(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
 }

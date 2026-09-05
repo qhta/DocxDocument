@@ -16,7 +16,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.Shading))]
- public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value, nameof(Shading)); }
+ public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value); }
  private Shading? _Shading;
 
  /// <summary>
@@ -24,7 +24,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.NoWrap))]
- public bool? NoWrap { get => _NoWrap; set => UpdateField(ref _NoWrap, value, nameof(NoWrap)); }
+ public bool? NoWrap { get => _NoWrap; set => UpdateField(ref _NoWrap, value); }
  private bool? _NoWrap;
 
  /// <summary>
@@ -32,7 +32,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellMargin))]
- public TableCellMargin? TableCellMargin { get => _TableCellMargin; set => UpdateField(ref _TableCellMargin, value, nameof(TableCellMargin)); }
+ public TableCellMargin? TableCellMargin { get => _TableCellMargin; set => UpdateField(ref _TableCellMargin, value); }
  private TableCellMargin? _TableCellMargin;
 
  /// <summary>
@@ -40,7 +40,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellVerticalAlignment))]
- public TableVerticalAlignment? TableCellVerticalAlignment { get => _TableCellVerticalAlignment; set => UpdateField(ref _TableCellVerticalAlignment, value, nameof(TableCellVerticalAlignment)); }
+ public TableVerticalAlignment? TableCellVerticalAlignment { get => _TableCellVerticalAlignment; set => UpdateField(ref _TableCellVerticalAlignment, value); }
  private TableVerticalAlignment? _TableCellVerticalAlignment;
 }
 

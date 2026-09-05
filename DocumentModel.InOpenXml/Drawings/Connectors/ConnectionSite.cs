@@ -16,7 +16,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   public string? Angle
   {
     get => _Angle ??= GetStringProperty(GetBackstageElement()?.Angle);
-    set => UpdateStringField(ref _Angle, value, nameof(Angle));
+    set => UpdateStringField(ref _Angle, value);
   }
 
   private string? _Angle;
@@ -29,7 +29,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   public AdjustPoint2DType? Position
   {
     get => GetProperty<AdjustPoint2DType>(ref _Position, GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    set => UpdateField(ref _Position, value);
   }
 
   private AdjustPoint2DType? _Position;

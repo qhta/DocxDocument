@@ -16,7 +16,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? UniqueId
   {
     get => _UniqueId ??= GetStringProperty(GetBackstageElement()?.UniqueId);
-    set => UpdateStringField(ref _UniqueId, value, nameof(UniqueId));
+    set => UpdateStringField(ref _UniqueId, value);
   }
 
   private string? _UniqueId;
@@ -29,7 +29,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? MinVersion
   {
     get => _MinVersion ??= GetStringProperty(GetBackstageElement()?.MinVersion);
-    set => UpdateStringField(ref _MinVersion, value, nameof(MinVersion));
+    set => UpdateStringField(ref _MinVersion, value);
   }
 
   private string? _MinVersion;
@@ -42,7 +42,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? DefaultStyle
   {
     get => _DefaultStyle ??= GetStringProperty(GetBackstageElement()?.DefaultStyle);
-    set => UpdateStringField(ref _DefaultStyle, value, nameof(DefaultStyle));
+    set => UpdateStringField(ref _DefaultStyle, value);
   }
 
   private string? _DefaultStyle;
@@ -55,7 +55,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public Titles? Titles
   {
     get => GetElement<Titles, DXDD.Title>(ref _Titles, GetBackstageElement());
-    set => UpdateField(ref _Titles, value, nameof(Titles));
+    set => UpdateField(ref _Titles, value);
   }
 
   private Titles? _Titles;
@@ -68,7 +68,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public Descriptions? Descriptions
   {
     get => GetElement<Descriptions, DXDD.Description>(ref _Descriptions, GetBackstageElement());
-    set => UpdateField(ref _Descriptions, value, nameof(Descriptions));
+    set => UpdateField(ref _Descriptions, value);
   }
 
   private Descriptions? _Descriptions;
@@ -81,7 +81,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public CategoryList? CategoryList
   {
     get => GetElement<CategoryList, DXDD.CategoryList>(ref _CategoryList, GetBackstageElement());
-    set => UpdateField(ref _CategoryList, value, nameof(CategoryList));
+    set => UpdateField(ref _CategoryList, value);
   }
 
   private CategoryList? _CategoryList;
@@ -94,7 +94,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public SampleData? SampleData
   {
     get => GetElement<SampleData, DXDD.SampleData>(ref _SampleData, GetBackstageElement());
-    set => UpdateField(ref _SampleData, value, nameof(SampleData));
+    set => UpdateField(ref _SampleData, value);
   }
 
   private SampleData? _SampleData;
@@ -107,7 +107,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public StyleData? StyleData
   {
     get => GetElement<StyleData, DXDD.StyleData>(ref _StyleData, GetBackstageElement());
-    set => UpdateField(ref _StyleData, value, nameof(StyleData));
+    set => UpdateField(ref _StyleData, value);
   }
 
   private StyleData? _StyleData;
@@ -120,7 +120,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public ColorData? ColorData
   {
     get => GetElement<ColorData, DXDD.ColorData>(ref _ColorData, GetBackstageElement());
-    set => UpdateField(ref _ColorData, value, nameof(ColorData));
+    set => UpdateField(ref _ColorData, value);
   }
 
   private ColorData? _ColorData;
@@ -133,7 +133,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public LayoutNode? LayoutNode
   {
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
-    set => UpdateField(ref _LayoutNode, value, nameof(LayoutNode));
+    set => UpdateField(ref _LayoutNode, value);
   }
 
   private LayoutNode? _LayoutNode;
@@ -146,7 +146,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public DiagramDefinitionExtensionList? DiagramDefinitionExtensionList
   {
     get => GetElement<DiagramDefinitionExtensionList, DXDD.DiagramDefinitionExtensionList>(ref _DiagramDefinitionExtensionList, GetBackstageElement());
-    set => UpdateField(ref _DiagramDefinitionExtensionList, value, nameof(DiagramDefinitionExtensionList));
+    set => UpdateField(ref _DiagramDefinitionExtensionList, value);
   }
 
   private DiagramDefinitionExtensionList? _DiagramDefinitionExtensionList;

@@ -11,6 +11,6 @@ public partial class FilteredBubbleSeries : ModelElement<DXO13DC.FilteredBubbleS
  ///   Bubble chart series associated with the filtered bubble series.
  /// </summary>
  [OpenXmlType(typeof(DXO13DC.BubbleChartSeries))]
- public BubbleChartSeries? BubbleChartSeries { get => _BubbleChartSeries; set => UpdateField(ref _BubbleChartSeries, value, nameof(BubbleChartSeries)); }
+ public BubbleChartSeries? BubbleChartSeries { get => _BubbleChartSeries; set => UpdateField(ref _BubbleChartSeries, value); }
  private BubbleChartSeries? _BubbleChartSeries;
 }

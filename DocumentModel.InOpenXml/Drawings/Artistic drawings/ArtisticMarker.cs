@@ -14,7 +14,7 @@ public partial class ArtisticMarker: ModelElement<DXO10D.ArtisticMarker>
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticMarker: ModelElement<DXO10D.ArtisticMarker>
   public Int32? Size
   {
     get => _Size ??= GetValueProperty<int>(GetBackstageElement()?.Size);
-    set => UpdateField(ref _Size, value, nameof(Size));
+    set => UpdateField(ref _Size, value);
   }
 
   private Int32? _Size;

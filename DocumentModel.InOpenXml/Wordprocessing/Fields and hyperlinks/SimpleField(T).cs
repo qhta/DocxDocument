@@ -13,7 +13,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public string? Instruction
   {
     get => GetStringProperty(ref _Instruction,GetBackstageElement(), "Instruction");
-    set => UpdateStringField(ref _Instruction, value, nameof(Instruction));
+    set => UpdateStringField(ref _Instruction, value);
   }
   private string? _Instruction;
 
@@ -24,7 +24,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public bool? FieldLock
   {
     get => _FieldLock ??= GetValueProperty<bool>(GetBackstageElement(), "FieldLock");
-    set => UpdateField(ref _FieldLock, value, nameof(FieldLock));
+    set => UpdateField(ref _FieldLock, value);
   }
   private bool? _FieldLock;
 
@@ -35,7 +35,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public bool? Dirty
   {
     get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement(), "Dirty");
-    set => UpdateField(ref _Dirty, value, nameof(Dirty));
+    set => UpdateField(ref _Dirty, value);
   }
   private bool? _Dirty;
 
@@ -46,7 +46,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public string? FieldData
   {
     get => GetStringProperty(ref _FieldData,GetBackstageElement(), "FieldData");
-    set => UpdateStringField(ref _FieldData, value, nameof(FieldData));
+    set => UpdateStringField(ref _FieldData, value);
   }
   private string? _FieldData;
 }

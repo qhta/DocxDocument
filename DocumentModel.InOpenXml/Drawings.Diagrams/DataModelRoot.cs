@@ -16,7 +16,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public PointList? PointList
   {
     get => GetProperty<PointList>(ref _PointList, GetBackstageElement()?.PointList);
-    set => UpdateField(ref _PointList, value, nameof(PointList));
+    set => UpdateField(ref _PointList, value);
   }
 
   private PointList? _PointList;
@@ -29,7 +29,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public ConnectionList? ConnectionList
   {
     get => GetProperty<ConnectionList>(ref _ConnectionList, GetBackstageElement()?.ConnectionList);
-    set => UpdateField(ref _ConnectionList, value, nameof(ConnectionList));
+    set => UpdateField(ref _ConnectionList, value);
   }
 
   private ConnectionList? _ConnectionList;
@@ -42,7 +42,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public Background? Background
   {
     get => GetProperty<Background>(ref _Background, GetBackstageElement()?.Background);
-    set => UpdateField(ref _Background, value, nameof(Background));
+    set => UpdateField(ref _Background, value);
   }
 
   private Background? _Background;
@@ -55,7 +55,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public Whole? Whole
   {
     get => GetProperty<Whole>(ref _Whole, GetBackstageElement()?.Whole);
-    set => UpdateField(ref _Whole, value, nameof(Whole));
+    set => UpdateField(ref _Whole, value);
   }
 
   private Whole? _Whole;
@@ -68,7 +68,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   public DataModelExtensionList? DataModelExtensionList
   {
     get => GetProperty<DataModelExtensionList>(ref _DataModelExtensionList, GetBackstageElement()?.DataModelExtensionList);
-    set => UpdateField(ref _DataModelExtensionList, value, nameof(DataModelExtensionList));
+    set => UpdateField(ref _DataModelExtensionList, value);
   }
 
   private DataModelExtensionList? _DataModelExtensionList;

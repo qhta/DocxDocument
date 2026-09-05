@@ -33,7 +33,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public uint? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private uint? _Index;
@@ -46,7 +46,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public uint? Order
   {
     get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
-    set => UpdateField(ref _Order, value, nameof(Order));
+    set => UpdateField(ref _Order, value);
   }
 
   private uint? _Order;
@@ -59,7 +59,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public SeriesText? SeriesText
   {
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
-    set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
+    set => UpdateField(ref _SeriesText, value);
   }
 
   private SeriesText? _SeriesText;
@@ -72,7 +72,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public Collection<DataPoint>? DataPoints
   {
     get => GetElement<Collection<DataPoint>?, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
-    set => UpdateField(ref _DataPoints, value, nameof(DataPoints));
+    set => UpdateField(ref _DataPoints, value);
   }
 
   private Collection<DataPoint>? _DataPoints;
@@ -85,7 +85,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -98,7 +98,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties, DXDC.ChartShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -111,7 +111,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   public AreaSerExtensionList? AreaSerExtensionList
   {
     get => GetElement<AreaSerExtensionList, DXDC.AreaSerExtensionList>(ref _AreaSerExtensionList, GetBackstageElement());
-    set => UpdateField(ref _AreaSerExtensionList, value, nameof(AreaSerExtensionList));
+    set => UpdateField(ref _AreaSerExtensionList, value);
   }
 
   private AreaSerExtensionList? _AreaSerExtensionList;

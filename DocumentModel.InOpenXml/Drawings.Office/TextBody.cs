@@ -17,7 +17,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
+    set => UpdateField(ref _BodyProperties, value);
   }
 
   private BodyProperties? _BodyProperties;
@@ -30,7 +30,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
+    set => UpdateField(ref _ListStyle, value);
   }
 
   private ListStyle? _ListStyle;
@@ -38,7 +38,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   /// <summary>
   ///   The paragraph content of the text body, containing text runs, fields, and inline formatting.
   /// </summary>
-  public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value, nameof(Paragraph)); }
+  public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value); }
 
   private Paragraph? _Paragraph;
 }

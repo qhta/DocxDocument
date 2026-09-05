@@ -16,7 +16,7 @@ public partial class GroupShapeType: ModelElement<DXOD.GroupShapeType>
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
     get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
-    set => UpdateField(ref _GroupShapeNonVisualProperties, value, nameof(GroupShapeNonVisualProperties));
+    set => UpdateField(ref _GroupShapeNonVisualProperties, value);
   }
 
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -29,7 +29,7 @@ public partial class GroupShapeType: ModelElement<DXOD.GroupShapeType>
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
-    set => UpdateField(ref _GroupShapeProperties, value, nameof(GroupShapeProperties));
+    set => UpdateField(ref _GroupShapeProperties, value);
   }
 
   private GroupShapeProperties? _GroupShapeProperties;

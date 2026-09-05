@@ -77,7 +77,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   public Int64? X
   {
     get => _X ??= GetValueProperty<Int64>(GetBackstageElement()?.X);
-    set => UpdateField(ref _X, value, nameof(X));
+    set => UpdateField(ref _X, value);
   }
   private Int64? _X;
 
@@ -114,7 +114,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   public Int64? Y
   {
     get => _Y ??= GetValueProperty<Int64>(GetBackstageElement()?.Y);
-    set => UpdateField(ref _Y, value, nameof(Y));
+    set => UpdateField(ref _Y, value);
   }
   private Int64? _Y;
 
@@ -156,7 +156,7 @@ public partial class Anchor: ModelElement<DXD.Anchor>
   public Int64? Z
   {
     get => _Z ??= GetValueProperty<Int64>(GetBackstageElement()?.Z);
-    set => UpdateField(ref _Z, value, nameof(Z));
+    set => UpdateField(ref _Z, value);
   }
   private Int64? _Z;
 }

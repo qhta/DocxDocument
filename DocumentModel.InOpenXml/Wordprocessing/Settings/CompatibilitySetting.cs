@@ -17,7 +17,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -25,7 +25,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   /// <summary>
   /// UriString associated with the compatibility setting, identifying the namespace or context for the setting.
   /// </summary>
-  public string? UriString { get => _UriString; set => UpdateStringField(ref _UriString, value, nameof(UriString)); }
+  public string? UriString { get => _UriString; set => UpdateStringField(ref _UriString, value); }
 
   private string? _UriString;
 
@@ -37,7 +37,7 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   public string? Val
   {
     get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value, nameof(Val));
+    set => UpdateStringField(ref _Val, value);
   }
 
   private string? _Val;

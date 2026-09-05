@@ -21,7 +21,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumLevel? LevelIndex
   {
     get => _LevelIndex ??= GetValueProperty<NumLevel>(GetBackstageElement()?.LevelIndex);
-    set => UpdateField(ref _LevelIndex, value, nameof(LevelIndex));
+    set => UpdateField(ref _LevelIndex, value);
   }
 
   private NumLevel? _LevelIndex;
@@ -34,7 +34,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public bool? Tentative
   {
     get => _Tentative ??= GetValueProperty<bool>(GetBackstageElement()?.Tentative);
-    set => UpdateField(ref _Tentative, value, nameof(Tentative));
+    set => UpdateField(ref _Tentative, value);
   }
 
   private bool? _Tentative;
@@ -47,7 +47,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public Int32? StartNumberingValue
   {
     get => _StartNumberingValue ??= GetValueProperty<int>(GetBackstageElement()?.StartNumberingValue);
-    set => UpdateField(ref _StartNumberingValue, value, nameof(StartNumberingValue));
+    set => UpdateField(ref _StartNumberingValue, value);
   }
 
   private Int32? _StartNumberingValue;
@@ -63,7 +63,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumLevel? LevelRestart
   {
     get => _LevelRestart ??= GetValueProperty<NumLevel>(GetBackstageElement()?.LevelRestart);
-    set => UpdateField(ref _LevelRestart, value, nameof(LevelRestart));
+    set => UpdateField(ref _LevelRestart, value);
   }
 
   private NumLevel? _LevelRestart;
@@ -76,7 +76,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumberingFormat? NumberingFormat
   {
     get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageElement()?.NumberingFormat);
-    set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
+    set => UpdateField(ref _NumberingFormat, value);
   }
 
   private NumberingFormat? _NumberingFormat;
@@ -89,7 +89,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public string? ParagraphStyleIdInLevel
   {
     get => _ParagraphStyleIdInLevel ??= GetStringProperty(GetBackstageElement()?.ParagraphStyleIdInLevel);
-    set => UpdateStringField(ref _ParagraphStyleIdInLevel, value, nameof(ParagraphStyleIdInLevel));
+    set => UpdateStringField(ref _ParagraphStyleIdInLevel, value);
   }
 
   private string? _ParagraphStyleIdInLevel;
@@ -102,7 +102,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public bool? IsLegalNumberingStyle
   {
     get => _IsLegalNumberingStyle ??= GetValueProperty<bool>(GetBackstageElement()?.IsLegalNumberingStyle);
-    set => UpdateField(ref _IsLegalNumberingStyle, value, nameof(IsLegalNumberingStyle));
+    set => UpdateField(ref _IsLegalNumberingStyle, value);
   }
 
   private bool? _IsLegalNumberingStyle;
@@ -115,7 +115,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public LevelSuffix? LevelSuffix
   {
     get => _LevelSuffix ??= GetValueProperty<LevelSuffix>(GetBackstageElement()?.LevelSuffix);
-    set => UpdateField(ref _LevelSuffix, value, nameof(LevelSuffix));
+    set => UpdateField(ref _LevelSuffix, value);
   }
 
   private LevelSuffix? _LevelSuffix;
@@ -128,7 +128,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumberingLevelText? LevelText
   {
     get => GetProperty<NumberingLevelText>(ref _LevelText, GetBackstageElement()?.LevelText);
-    set => UpdateField(ref _LevelText, value, nameof(LevelText));
+    set => UpdateField(ref _LevelText, value);
   }
 
   private NumberingLevelText? _LevelText;
@@ -141,7 +141,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public Int32? LevelPictureBulletId
   {
     get => _LevelPictureBulletId ??= GetValueProperty<int>(GetBackstageElement()?.LevelPictureBulletId);
-    set => UpdateField(ref _LevelPictureBulletId, value, nameof(LevelPictureBulletId));
+    set => UpdateField(ref _LevelPictureBulletId, value);
   }
 
   private Int32? _LevelPictureBulletId;
@@ -154,7 +154,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public HexInt? TemplateCode
   {
     get => _TemplateCode ??= GetValueProperty<HexInt>(GetBackstageElement()?.TemplateCode);
-    set => UpdateField(ref _TemplateCode, value, nameof(TemplateCode));
+    set => UpdateField(ref _TemplateCode, value);
   }
 
   private HexInt? _TemplateCode;
@@ -167,7 +167,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public LegacyNumbering? LegacyNumbering
   {
     get => GetProperty<LegacyNumbering>(ref _LegacyNumbering, GetBackstageElement()?.LegacyNumbering);
-    set => UpdateField(ref _LegacyNumbering, value, nameof(LegacyNumbering));
+    set => UpdateField(ref _LegacyNumbering, value);
   }
 
   private LegacyNumbering? _LegacyNumbering;
@@ -180,7 +180,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public LevelJustification? Justification
   {
     get => _justification ??= GetValueProperty<LevelJustification>(GetBackstageElement()?.LevelJustification);
-    set => UpdateField(ref _justification, value, nameof(Justification));
+    set => UpdateField(ref _justification, value);
   }
 
   private LevelJustification? _justification;
@@ -193,7 +193,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumberingSymbolRunProperties? NumberingSymbolRunProperties
   {
     get => GetProperty<NumberingSymbolRunProperties>(ref _NumberingSymbolRunProperties, GetBackstageElement()?.NumberingSymbolRunProperties);
-    set => UpdateField(ref _NumberingSymbolRunProperties, value, nameof(NumberingSymbolRunProperties));
+    set => UpdateField(ref _NumberingSymbolRunProperties, value);
   }
 
   private NumberingSymbolRunProperties? _NumberingSymbolRunProperties;
@@ -206,7 +206,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public NumberingLevelParagraphProperties? ParagraphProperties
   {
     get => GetProperty<NumberingLevelParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.PreviousParagraphProperties);
-    set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
+    set => UpdateField(ref _ParagraphProperties, value);
   }
 
   private NumberingLevelParagraphProperties? _ParagraphProperties;

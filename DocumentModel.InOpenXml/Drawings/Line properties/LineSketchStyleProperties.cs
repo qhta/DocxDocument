@@ -18,7 +18,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public UInt32? Sd
   {
     get => _Sd ??= GetValueProperty<uint>(GetBackstageElement()?.Sd);
-    set => UpdateField(ref _Sd, value, nameof(Sd));
+    set => UpdateField(ref _Sd, value);
   }
 
   private UInt32? _Sd;
@@ -29,7 +29,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public CustomGeometry? CustomGeometry
   {
     get => _CustomGeometry;
-    set => UpdateField(ref _CustomGeometry, value, nameof(CustomGeometry));
+    set => UpdateField(ref _CustomGeometry, value);
   }
 
   private CustomGeometry? _CustomGeometry;
@@ -40,7 +40,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public PresetGeometry? PresetGeometry
   {
     get => _PresetGeometry;
-    set => UpdateField(ref _PresetGeometry, value, nameof(PresetGeometry));
+    set => UpdateField(ref _PresetGeometry, value);
   }
 
   private PresetGeometry? _PresetGeometry;
@@ -51,7 +51,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public LineSketchTypeProperties? LineSketchTypeProperties
   {
     get => _LineSketchTypeProperties;
-    set => UpdateField(ref _LineSketchTypeProperties, value, nameof(LineSketchTypeProperties));
+    set => UpdateField(ref _LineSketchTypeProperties, value);
   }
 
   private LineSketchTypeProperties? _LineSketchTypeProperties;
@@ -62,7 +62,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public string? LineSketchSeed
   {
     get => _LineSketchSeed;
-    set => UpdateStringField(ref _LineSketchSeed, value, nameof(LineSketchSeed));
+    set => UpdateStringField(ref _LineSketchSeed, value);
   }
 
   private string? _LineSketchSeed;
@@ -73,7 +73,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList;
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

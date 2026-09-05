@@ -16,7 +16,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Type))]
-  public StyleType? Type { get => _Type; set => UpdateField(ref _Type, value, nameof(Type)); }
+  public StyleType? Type { get => _Type; set => UpdateField(ref _Type, value); }
   private StyleType? _Type;
 
   /// <summary>
@@ -24,7 +24,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
-  public string? StyleId { get => _StyleId; set => UpdateStringField(ref _StyleId, value, nameof(StyleId)); }
+  public string? StyleId { get => _StyleId; set => UpdateStringField(ref _StyleId, value); }
   private string? _StyleId;
 
   /// <summary>
@@ -32,7 +32,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
-  public string? StyleName { get => _StyleName; set => UpdateStringField(ref _StyleName, value, nameof(StyleName)); }
+  public string? StyleName { get => _StyleName; set => UpdateStringField(ref _StyleName, value); }
   private string? _StyleName;
 
   /// <summary>
@@ -40,7 +40,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Default))]
-  public bool? IsDefault { get => _IsDefault; set => UpdateField(ref _IsDefault, value, nameof(IsDefault)); }
+  public bool? IsDefault { get => _IsDefault; set => UpdateField(ref _IsDefault, value); }
   private bool? _IsDefault;
 
   /// <summary>
@@ -48,7 +48,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.CustomStyle))]
-  public bool? IsCustom { get => _IsCustom; set => UpdateField(ref _IsCustom, value, nameof(IsCustom)); }
+  public bool? IsCustom { get => _IsCustom; set => UpdateField(ref _IsCustom, value); }
   private bool? _IsCustom;
 
   /// <summary>
@@ -56,7 +56,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
-  public string? BasedOn { get => _BasedOn; set => UpdateStringField(ref _BasedOn, value, nameof(BasedOn)); }
+  public string? BasedOn { get => _BasedOn; set => UpdateStringField(ref _BasedOn, value); }
   private string? _BasedOn;
 
   /// <summary>
@@ -64,7 +64,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
-  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateStringField(ref _NextParagraphStyle, value, nameof(NextParagraphStyle)); }
+  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateStringField(ref _NextParagraphStyle, value); }
   private string? _NextParagraphStyle;
 
   /// <summary>
@@ -72,7 +72,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
-  public string? LinkedStyle { get => _LinkedStyle; set => UpdateStringField(ref _LinkedStyle, value, nameof(LinkedStyle)); }
+  public string? LinkedStyle { get => _LinkedStyle; set => UpdateStringField(ref _LinkedStyle, value); }
   private string? _LinkedStyle;
 
   /// <summary>
@@ -81,7 +81,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.AutoRedefine))]
   [DefaultValue(false)]
-  public Boolean? IsAutoRedefined { get => _IsAutoRedefined; set => UpdateField(ref _IsAutoRedefined, value, nameof(IsAutoRedefined)); }
+  public Boolean? IsAutoRedefined { get => _IsAutoRedefined; set => UpdateField(ref _IsAutoRedefined, value); }
   private Boolean? _IsAutoRedefined;
 
   /// <summary>
@@ -89,7 +89,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [OpenXmlLoadData(nameof(LoadStyleHide))]
   [OpenXmlUpdateData(nameof(UpdateStyleHide))]
-  public StyleHide? IsHidden { get => _IsHidden; set => UpdateField(ref _IsHidden, value, nameof(IsHidden)); }
+  public StyleHide? IsHidden { get => _IsHidden; set => UpdateField(ref _IsHidden, value); }
   private StyleHide? _IsHidden;
 
   /// <summary>
@@ -152,7 +152,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.UIPriority))]
-  public Int32? UIPriority { get => _UIPriority; set => UpdateField(ref _UIPriority, value, nameof(UIPriority)); }
+  public Int32? UIPriority { get => _UIPriority; set => UpdateField(ref _UIPriority, value); }
   private Int32? _UIPriority;
 
   /// <summary>
@@ -161,7 +161,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PrimaryStyle))]
   [DefaultValue(false)]
-  public Boolean? IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value, nameof(IsPrimary)); }
+  public Boolean? IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value); }
   private Boolean? _IsPrimary;
 
   /// <summary>
@@ -170,7 +170,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Locked))]
   [DefaultValue(false)]
-  public Boolean? IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value, nameof(IsLocked)); }
+  public Boolean? IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value); }
   private Boolean? _IsLocked;
 
   /// <summary>
@@ -178,7 +178,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Personal))]
-  public Boolean? IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value, nameof(IsPersonal)); }
+  public Boolean? IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value); }
 
   [DefaultValue(false)]
   private Boolean? _IsPersonal;
@@ -189,7 +189,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalCompose))]
   [DefaultValue(false)]
-  public Boolean? IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value, nameof(IsPersonalCompose)); }
+  public Boolean? IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value); }
   private Boolean? _IsPersonalCompose;
 
   /// <summary>
@@ -198,7 +198,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalReply))]
   [DefaultValue(false)]
-  public Boolean? IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value, nameof(IsPersonalReply)); }
+  public Boolean? IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value); }
   private Boolean? _IsPersonalReply;
 
   /// <summary>
@@ -206,7 +206,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Rsid))]
-  public HexInt? Rsid { get => _Rsid; set => UpdateField(ref _Rsid, value, nameof(Rsid)); }
+  public HexInt? Rsid { get => _Rsid; set => UpdateField(ref _Rsid, value); }
   private HexInt? _Rsid;
   ///// <summary>
   ///// GroupStyle paragraph properties, specifying formatting for paragraphs in the style.
@@ -214,7 +214,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleParagraphProperties? StyleParagraphProperties
   //{
   //  get => _StyleParagraphProperties;
-  //  set => UpdateField(ref _StyleParagraphProperties, value, nameof(StyleParagraphProperties));
+  //  set => UpdateField(ref _StyleParagraphProperties, value);
   //}
   //private StyleParagraphProperties? _StyleParagraphProperties;
   ///// <summary>
@@ -223,7 +223,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleRunProperties? StyleRunProperties
   //{
   //  get => _StyleRunProperties;
-  //  set => UpdateField(ref _StyleRunProperties, value, nameof(StyleRunProperties));
+  //  set => UpdateField(ref _StyleRunProperties, value);
   //}
   //private StyleRunProperties? _StyleRunProperties;
   ///// <summary>
@@ -232,7 +232,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleTableProperties? StyleTableProperties
   //{
   //  get => _StyleTableProperties;
-  //  set => UpdateField(ref _StyleTableProperties, value, nameof(StyleTableProperties));
+  //  set => UpdateField(ref _StyleTableProperties, value);
   //}
   //private StyleTableProperties? _StyleTableProperties;
   ///// <summary>
@@ -251,7 +251,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleTableCellProperties? StyleTableCellProperties
   //{
   //  get => _StyleTableCellProperties;
-  //  set => UpdateField(ref _StyleTableCellProperties, value, nameof(StyleTableCellProperties));
+  //  set => UpdateField(ref _StyleTableCellProperties, value);
   //}
   //private StyleTableCellProperties? _StyleTableCellProperties;
   ///// <summary>
@@ -260,7 +260,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public TableStyleConditionalProperties? TableStyleConditionalProperties
   //{
   //  get => _TableStyleConditionalProperties;
-  //  set => UpdateField(ref _TableStyleConditionalProperties, value, nameof(TableStyleConditionalProperties));
+  //  set => UpdateField(ref _TableStyleConditionalProperties, value);
   //}
   //private TableStyleConditionalProperties? _TableStyleConditionalProperties;
 }

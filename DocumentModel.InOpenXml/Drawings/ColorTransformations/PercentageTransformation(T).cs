@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings;
+namespace DocumentModel.Drawings;
 
 
 /// <summary>
@@ -14,7 +14,7 @@ public abstract partial class PercentageTransformation<T> : ColorTransformation,
   public Percentage? Value
   {
     get => _Val ??= GetValueProperty<Percentage>((GetBackstageObject("Value") as T), "Distance");
-    set => UpdateField(ref _Val, value, nameof(Value));
+    set => UpdateField(ref _Val, value);
   }
   private Percentage? _Val;
 }

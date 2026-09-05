@@ -17,7 +17,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? LeftFromText
   {
     get => _LeftFromText ??= GetValueProperty<Int16>(GetBackstageElement()?.LeftFromText);
-    set => UpdateField(ref _LeftFromText, value, nameof(LeftFromText));
+    set => UpdateField(ref _LeftFromText, value);
   }
 
   private Int16? _LeftFromText;
@@ -30,7 +30,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? RightFromText
   {
     get => _RightFromText ??= GetValueProperty<Int16>(GetBackstageElement()?.RightFromText);
-    set => UpdateField(ref _RightFromText, value, nameof(RightFromText));
+    set => UpdateField(ref _RightFromText, value);
   }
 
   private Int16? _RightFromText;
@@ -43,7 +43,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? TopFromText
   {
     get => _TopFromText ??= GetValueProperty<Int16>(GetBackstageElement()?.TopFromText);
-    set => UpdateField(ref _TopFromText, value, nameof(TopFromText));
+    set => UpdateField(ref _TopFromText, value);
   }
 
   private Int16? _TopFromText;
@@ -56,7 +56,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? BottomFromText
   {
     get => _BottomFromText ??= GetValueProperty<Int16>(GetBackstageElement()?.BottomFromText);
-    set => UpdateField(ref _BottomFromText, value, nameof(BottomFromText));
+    set => UpdateField(ref _BottomFromText, value);
   }
 
   private Int16? _BottomFromText;
@@ -69,7 +69,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public VerticalAnchor? VerticalAnchor
   {
     get => _VerticalAnchor ??= GetValueProperty<VerticalAnchor>(GetBackstageElement()?.VerticalAnchor);
-    set => UpdateField(ref _VerticalAnchor, value, nameof(VerticalAnchor));
+    set => UpdateField(ref _VerticalAnchor, value);
   }
 
   private VerticalAnchor? _VerticalAnchor;
@@ -82,7 +82,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public HorizontalAnchor? HorizontalAnchor
   {
     get => _HorizontalAnchor ??= GetValueProperty<HorizontalAnchor>(GetBackstageElement()?.HorizontalAnchor);
-    set => UpdateField(ref _HorizontalAnchor, value, nameof(HorizontalAnchor));
+    set => UpdateField(ref _HorizontalAnchor, value);
   }
 
   private HorizontalAnchor? _HorizontalAnchor;
@@ -96,7 +96,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   {
     get => _TablePositionXAlignment ??=
       GetValueProperty<HorizontalAlignment>(GetBackstageElement()?.TablePositionXAlignment);
-    set => UpdateField(ref _TablePositionXAlignment, value, nameof(TablePositionXAlignment));
+    set => UpdateField(ref _TablePositionXAlignment, value);
   }
 
   private HorizontalAlignment? _TablePositionXAlignment;
@@ -109,7 +109,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int32? TablePositionX
   {
     get => _TablePositionX ??= GetValueProperty<int>(GetBackstageElement()?.TablePositionX);
-    set => UpdateField(ref _TablePositionX, value, nameof(TablePositionX));
+    set => UpdateField(ref _TablePositionX, value);
   }
 
   private Int32? _TablePositionX;
@@ -122,7 +122,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public VerticalAlignment? TablePositionYAlignment
   {
     get => _TablePositionYAlignment ??= GetValueProperty<VerticalAlignment>(GetBackstageElement()?.TablePositionYAlignment);
-    set => UpdateField(ref _TablePositionYAlignment, value, nameof(TablePositionYAlignment));
+    set => UpdateField(ref _TablePositionYAlignment, value);
   }
 
   private VerticalAlignment? _TablePositionYAlignment;
@@ -135,7 +135,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int32? TablePositionY
   {
     get => _TablePositionY ??= GetValueProperty<int>(GetBackstageElement()?.TablePositionY);
-    set => UpdateField(ref _TablePositionY, value, nameof(TablePositionY));
+    set => UpdateField(ref _TablePositionY, value);
   }
 
   private Int32? _TablePositionY;

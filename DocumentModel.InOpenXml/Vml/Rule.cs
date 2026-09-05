@@ -16,7 +16,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -29,7 +29,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public RuleType? Type
   {
     get => _Type ??= GetValueProperty<RuleType>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
 
   private RuleType? _Type;
@@ -42,7 +42,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public Alignment? How
   {
     get => _How ??= GetValueProperty<Alignment>(GetBackstageElement()?.How);
-    set => UpdateField(ref _How, value, nameof(How));
+    set => UpdateField(ref _How, value);
   }
 
   private Alignment? _How;
@@ -55,7 +55,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? ShapeReference
   {
     get => _ShapeReference ??= GetStringProperty(GetBackstageElement()?.ShapeReference);
-    set => UpdateStringField(ref _ShapeReference, value, nameof(ShapeReference));
+    set => UpdateStringField(ref _ShapeReference, value);
   }
 
   private string? _ShapeReference;
@@ -65,7 +65,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXVO.Proxy))]
-  public Proxies? Proxies { get => _Proxies; set => UpdateField(ref _Proxies, value, nameof(Proxies)); }
+  public Proxies? Proxies { get => _Proxies; set => UpdateField(ref _Proxies, value); }
 
   private Proxies? _Proxies;
 }

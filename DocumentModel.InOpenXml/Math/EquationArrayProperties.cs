@@ -16,7 +16,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   public VertAlignmentType? BaseJustification
   {
     get => _BaseJustification ??= GetValueProperty<VertAlignmentType>(GetBackstageElement()?.BaseJustification);
-    set => UpdateField(ref _BaseJustification, value, nameof(BaseJustification));
+    set => UpdateField(ref _BaseJustification, value);
   }
 
   private VertAlignmentType? _BaseJustification;
@@ -29,7 +29,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   public bool? MaxDistribution
   {
     get => _MaxDistribution ??= GetValueProperty<bool>(GetBackstageElement()?.MaxDistribution);
-    set => UpdateField(ref _MaxDistribution, value, nameof(MaxDistribution));
+    set => UpdateField(ref _MaxDistribution, value);
   }
 
   private bool? _MaxDistribution;
@@ -42,7 +42,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   public bool? ObjectDistribution
   {
     get => _ObjectDistribution ??= GetValueProperty<bool>(GetBackstageElement()?.ObjectDistribution);
-    set => UpdateField(ref _ObjectDistribution, value, nameof(ObjectDistribution));
+    set => UpdateField(ref _ObjectDistribution, value);
   }
 
   private bool? _ObjectDistribution;
@@ -55,7 +55,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   public RowSpacing? RowSpacing
   {
     get => _RowSpacing ??= GetValueProperty<RowSpacing>(GetBackstageElement()?.RowSpacing);
-    set => UpdateField(ref _RowSpacing, value, nameof(RowSpacing));
+    set => UpdateField(ref _RowSpacing, value);
   }
 
   private RowSpacing? _RowSpacing;
@@ -68,7 +68,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
+    set => UpdateField(ref _ControlProperties, value);
   }
 
   private ControlProperties? _ControlProperties;

@@ -8,18 +8,18 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   /// <summary>
   /// Identifier of the change.
   /// </summary>
-  public int? Id { get => _Id; set => UpdateField(ref _Id, value, nameof(Id)); }
+  public int? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private int? _Id;
 
   /// <summary>
   /// Author of the change.
   /// </summary>
-  public string? Author { get => _Author; set => UpdateStringField(ref _Author, value, nameof(Author)); }
+  public string? Author { get => _Author; set => UpdateStringField(ref _Author, value); }
   private string? _Author;
 
   /// <summary>
   /// Date of the change.
   /// </summary>
-  public DateTime? Date { get => _Date; set => UpdateField(ref _Date, value, nameof(Date)); }
+  public DateTime? Date { get => _Date; set => UpdateField(ref _Date, value); }
   private DateTime? _Date;
 }

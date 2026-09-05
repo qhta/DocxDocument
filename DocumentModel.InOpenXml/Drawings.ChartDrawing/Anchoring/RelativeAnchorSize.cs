@@ -16,7 +16,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public FromAnchor? FromAnchor
   {
     get => GetElement<FromAnchor, DXDCD.FromAnchor>(ref _FromAnchor, GetBackstageElement());
-    set => UpdateField(ref _FromAnchor, value, nameof(FromAnchor));
+    set => UpdateField(ref _FromAnchor, value);
   }
 
   private FromAnchor? _FromAnchor;
@@ -29,7 +29,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public ToAnchor? ToAnchor
   {
     get => GetElement<ToAnchor, DXDCD.ToAnchor>(ref _ToAnchor, GetBackstageElement());
-    set => UpdateField(ref _ToAnchor, value, nameof(ToAnchor));
+    set => UpdateField(ref _ToAnchor, value);
   }
 
   private ToAnchor? _ToAnchor;
@@ -42,7 +42,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public Shape? Shape
   {
     get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value, nameof(Shape));
+    set => UpdateField(ref _Shape, value);
   }
 
   private Shape? _Shape;
@@ -55,7 +55,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public GroupShape? GroupShape
   {
     get => GetElement<GroupShape, DXDCD.GroupShape>(ref _GroupShape, GetBackstageElement());
-    set => UpdateField(ref _GroupShape, value, nameof(GroupShape));
+    set => UpdateField(ref _GroupShape, value);
   }
 
   private GroupShape? _GroupShape;
@@ -68,7 +68,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public GraphicFrame? GraphicFrame
   {
     get => GetElement<GraphicFrame, DXDCD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
-    set => UpdateField(ref _GraphicFrame, value, nameof(GraphicFrame));
+    set => UpdateField(ref _GraphicFrame, value);
   }
 
   private GraphicFrame? _GraphicFrame;
@@ -81,7 +81,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public ConnectionShape? ConnectionShape
   {
     get => GetElement<ConnectionShape, DXDCD.ConnectionShape>(ref _ConnectionShape, GetBackstageElement());
-    set => UpdateField(ref _ConnectionShape, value, nameof(ConnectionShape));
+    set => UpdateField(ref _ConnectionShape, value);
   }
 
   private ConnectionShape? _ConnectionShape;
@@ -94,7 +94,7 @@ public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
   public Picture? Picture
   {
     get => GetElement<Picture, DXDCD.Picture>(ref _Picture, GetBackstageElement());
-    set => UpdateField(ref _Picture, value, nameof(Picture));
+    set => UpdateField(ref _Picture, value);
   }
 
   private Picture? _Picture;

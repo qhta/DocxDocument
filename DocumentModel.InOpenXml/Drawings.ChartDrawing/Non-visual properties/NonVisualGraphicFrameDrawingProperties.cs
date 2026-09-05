@@ -18,7 +18,7 @@ public partial class
   public GraphicFrameLocks? GraphicFrameLocks
   {
     get => GetProperty<GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);
-    set => UpdateField(ref _GraphicFrameLocks, value, nameof(GraphicFrameLocks));
+    set => UpdateField(ref _GraphicFrameLocks, value);
   }
 
   private GraphicFrameLocks? _GraphicFrameLocks;

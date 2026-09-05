@@ -16,7 +16,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   public bool? Wireframe
   {
     get => _Wireframe ??= GetValueProperty<bool>(GetBackstageElement()?.Wireframe);
-    set => UpdateField(ref _Wireframe, value, nameof(Wireframe));
+    set => UpdateField(ref _Wireframe, value);
   }
 
   private bool? _Wireframe;
@@ -29,7 +29,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
     get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
-    set => UpdateField(ref _SurfaceChartSeries, value, nameof(SurfaceChartSeries));
+    set => UpdateField(ref _SurfaceChartSeries, value);
   }
 
   private SurfaceChartSeriesList? _SurfaceChartSeries;
@@ -42,7 +42,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   public BandFormats? BandFormats
   {
     get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
-    set => UpdateField(ref _BandFormats, value, nameof(BandFormats));
+    set => UpdateField(ref _BandFormats, value);
   }
 
   private BandFormats? _BandFormats;
@@ -55,7 +55,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
+    set => UpdateField(ref _AxisIds, value);
   }
 
   private AxisIds? _AxisIds;
@@ -68,7 +68,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   public SurfaceChartExtensionList? SurfaceChartExtensionList
   {
     get => GetElement<SurfaceChartExtensionList, DXDC.SurfaceChartExtensionList>(ref _SurfaceChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _SurfaceChartExtensionList, value, nameof(SurfaceChartExtensionList));
+    set => UpdateField(ref _SurfaceChartExtensionList, value);
   }
 
   private SurfaceChartExtensionList? _SurfaceChartExtensionList;

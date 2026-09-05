@@ -417,7 +417,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateField<FieldType>(ref FieldType? field, FieldType? value, string propertyName) 
+  protected void UpdateField<FieldType>(ref FieldType? field, FieldType? value, [CallerMemberName] string propertyName = "")
   {
     object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
@@ -488,7 +488,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateStringField(ref string? fieldValue, string? newValue, string propertyName)
+  protected void UpdateStringField(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = null;

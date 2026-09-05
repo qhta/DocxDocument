@@ -16,7 +16,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public SByte? RotateX
   {
     get => _RotateX ??= GetValueProperty<SByte>(GetBackstageElement()?.RotateX);
-    set => UpdateField(ref _RotateX, value, nameof(RotateX));
+    set => UpdateField(ref _RotateX, value);
   }
 
   private SByte? _RotateX;
@@ -29,7 +29,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public UInt16? HeightPercent
   {
     get => _HeightPercent ??= GetValueProperty<UInt16>(GetBackstageElement()?.HeightPercent);
-    set => UpdateField(ref _HeightPercent, value, nameof(HeightPercent));
+    set => UpdateField(ref _HeightPercent, value);
   }
 
   private UInt16? _HeightPercent;
@@ -42,7 +42,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public UInt16? RotateY
   {
     get => _RotateY ??= GetValueProperty<UInt16>(GetBackstageElement()?.RotateY);
-    set => UpdateField(ref _RotateY, value, nameof(RotateY));
+    set => UpdateField(ref _RotateY, value);
   }
 
   private UInt16? _RotateY;
@@ -55,7 +55,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public UInt16? DepthPercent
   {
     get => _DepthPercent ??= GetValueProperty<UInt16>(GetBackstageElement()?.DepthPercent);
-    set => UpdateField(ref _DepthPercent, value, nameof(DepthPercent));
+    set => UpdateField(ref _DepthPercent, value);
   }
 
   private UInt16? _DepthPercent;
@@ -68,7 +68,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public bool? RightAngleAxes
   {
     get => _RightAngleAxes ??= GetValueProperty<bool>(GetBackstageElement()?.RightAngleAxes);
-    set => UpdateField(ref _RightAngleAxes, value, nameof(RightAngleAxes));
+    set => UpdateField(ref _RightAngleAxes, value);
   }
 
   private bool? _RightAngleAxes;
@@ -81,7 +81,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public Byte? Perspective
   {
     get => _Perspective ??= GetValueProperty<Byte>(GetBackstageElement()?.Perspective);
-    set => UpdateField(ref _Perspective, value, nameof(Perspective));
+    set => UpdateField(ref _Perspective, value);
   }
 
   private Byte? _Perspective;
@@ -94,7 +94,7 @@ public partial class View3D: ModelElement<DXDC.View3D>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

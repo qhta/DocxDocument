@@ -10,18 +10,18 @@ public partial class NonVisualPictureDrawingProperties : ModelElement<DXDP.NonVi
   /// <summary>
   ///   preferRelativeResize
   /// </summary>
-  public bool? PreferRelativeResize { get => _PreferRelativeResize; set => UpdateField(ref _PreferRelativeResize, value, nameof(PreferRelativeResize)); }
+  public bool? PreferRelativeResize { get => _PreferRelativeResize; set => UpdateField(ref _PreferRelativeResize, value); }
   private bool? _PreferRelativeResize;
 
   /// <summary>
   ///   PictureLocks.
   /// </summary>
-  public PictureLocks? PictureLocks { get => _PictureLocks; set => UpdateField(ref _PictureLocks, value, nameof(PictureLocks)); }
+  public PictureLocks? PictureLocks { get => _PictureLocks; set => UpdateField(ref _PictureLocks, value); }
   private PictureLocks? _PictureLocks;
 
   /// <summary>
   ///   NonVisualPicturePropertiesExtensionList.
   /// </summary>
-  public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList { get => _NonVisualPicturePropertiesExtensionList; set => UpdateField(ref _NonVisualPicturePropertiesExtensionList, value, nameof(NonVisualPicturePropertiesExtensionList)); }
+  public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList { get => _NonVisualPicturePropertiesExtensionList; set => UpdateField(ref _NonVisualPicturePropertiesExtensionList, value); }
   private NonVisualPicturePropertiesExtensionList? _NonVisualPicturePropertiesExtensionList;
 }

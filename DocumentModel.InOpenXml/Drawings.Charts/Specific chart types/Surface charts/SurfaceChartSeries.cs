@@ -16,7 +16,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -29,7 +29,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public UInt32? Order
   {
     get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
-    set => UpdateField(ref _Order, value, nameof(Order));
+    set => UpdateField(ref _Order, value);
   }
 
   private UInt32? _Order;
@@ -42,7 +42,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public SeriesText? SeriesText
   {
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
-    set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
+    set => UpdateField(ref _SeriesText, value);
   }
 
   private SeriesText? _SeriesText;
@@ -55,7 +55,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -68,7 +68,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public PictureOptions? PictureOptions
   {
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
-    set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
+    set => UpdateField(ref _PictureOptions, value);
   }
 
   private PictureOptions? _PictureOptions;
@@ -81,7 +81,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public CategoryAxisData? CategoryAxisData
   {
     get => GetProperty<CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement()?.CategoryAxisData);
-    set => UpdateField(ref _CategoryAxisData, value, nameof(CategoryAxisData));
+    set => UpdateField(ref _CategoryAxisData, value);
   }
 
   private CategoryAxisData? _CategoryAxisData;
@@ -94,7 +94,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public Values? Values
   {
     get => GetProperty<Values>(ref _Values, GetBackstageElement()?.Values);
-    set => UpdateField(ref _Values, value, nameof(Values));
+    set => UpdateField(ref _Values, value);
   }
 
   private Values? _Values;
@@ -107,7 +107,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public bool? Bubble3D
   {
     get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
-    set => UpdateField(ref _Bubble3D, value, nameof(Bubble3D));
+    set => UpdateField(ref _Bubble3D, value);
   }
 
   private bool? _Bubble3D;
@@ -120,7 +120,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   public SurfaceSerExtensionList? SurfaceSerExtensionList
   {
     get => GetProperty<SurfaceSerExtensionList>(ref _SurfaceSerExtensionList, GetBackstageElement()?.SurfaceSerExtensionList);
-    set => UpdateField(ref _SurfaceSerExtensionList, value, nameof(SurfaceSerExtensionList));
+    set => UpdateField(ref _SurfaceSerExtensionList, value);
   }
 
   private SurfaceSerExtensionList? _SurfaceSerExtensionList;

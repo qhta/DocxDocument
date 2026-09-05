@@ -16,7 +16,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -99,7 +99,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// </summary>
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
-  public new ColorType? Color { get => _color; set => UpdateField(ref _color, value, nameof(Color)); }
+  public new ColorType? Color { get => _color; set => UpdateField(ref _color, value); }
 
   private ColorType? _color;
 

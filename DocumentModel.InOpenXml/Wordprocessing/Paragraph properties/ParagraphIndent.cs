@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
+namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents indentation settings for a paragraph in a WordprocessingML document.
@@ -22,14 +22,14 @@ public class ParagraphIndent: ModelElement
   /// Intent specified in twentieths of a point.
   /// </summary>
   [DataMember]
-  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value, nameof(Distance)); }
+  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
   private Twips? _distance;
 
   /// <summary>
   /// Intent between lines, specified in line units.
   /// </summary>
   [DataMember]
-  public Int32? Chars { get => _chars; set => UpdateField(ref _chars, value, nameof(Chars)); }
+  public Int32? Chars { get => _chars; set => UpdateField(ref _chars, value); }
   private Int32? _chars;
 
   /// <summary>

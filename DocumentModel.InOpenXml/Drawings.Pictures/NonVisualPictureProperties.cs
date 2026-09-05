@@ -10,12 +10,12 @@ public partial class NonVisualPictureProperties : ModelElement<DXDP.NonVisualDra
   /// <summary>
   ///   Non-Visual Drawing Properties.
   /// </summary>
-  public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties)); }
+  public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value); }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
   ///   Non-Visual Picture Drawing Properties.
   /// </summary>
-  public NonVisualPictureDrawingProperties? NonVisualPictureDrawingProperties { get => _NonVisualPictureDrawingProperties; set => UpdateField(ref _NonVisualPictureDrawingProperties, value, nameof(NonVisualPictureDrawingProperties)); }
+  public NonVisualPictureDrawingProperties? NonVisualPictureDrawingProperties { get => _NonVisualPictureDrawingProperties; set => UpdateField(ref _NonVisualPictureDrawingProperties, value); }
   private NonVisualPictureDrawingProperties? _NonVisualPictureDrawingProperties;
 }

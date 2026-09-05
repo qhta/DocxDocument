@@ -11,6 +11,6 @@ public partial class Behaviors : ModelElement<DXW.Behaviors>
   /// <summary>
   /// Entry insertion behavior type, specifying how the document part behaves during insertion.
   /// </summary>
-  public DocPartBehavior? Behavior { get => _Behavior; set => UpdateField(ref _Behavior, value, nameof(Behavior)); }
+  public DocPartBehavior? Behavior { get => _Behavior; set => UpdateField(ref _Behavior, value); }
   private DocPartBehavior? _Behavior;
 }

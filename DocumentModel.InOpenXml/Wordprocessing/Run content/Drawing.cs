@@ -21,7 +21,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   public DMWD.Anchor? Anchor
   {
     get => GetProperty<DMWD.Anchor>(ref _Anchor, GetBackstageElement()?.Anchor);
-    set => UpdateField(ref _Anchor, value, nameof(Anchor));
+    set => UpdateField(ref _Anchor, value);
   }
 
   private DMWD.Anchor? _Anchor;
@@ -34,7 +34,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   public DMWD.Inline? Inline
   {
     get => GetProperty<DMWD.Inline>(ref _Inline, GetBackstageElement()?.Inline);
-    set => UpdateField(ref _Inline, value, nameof(Inline));
+    set => UpdateField(ref _Inline, value);
   }
   private DMWD.Inline? _Inline;
 }

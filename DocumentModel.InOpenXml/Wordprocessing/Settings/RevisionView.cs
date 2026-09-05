@@ -15,7 +15,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   public bool? Markup 
   { 
     get => _Markup ?? GetValueProperty<bool>(GetBackstageElement()?.Markup); 
-    set => UpdateField(ref _Markup, value, nameof(Markup));
+    set => UpdateField(ref _Markup, value);
   }
   private bool? _Markup;
 
@@ -27,7 +27,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   public bool? Comments 
   { 
     get => _Comments ?? GetValueProperty<bool>(GetBackstageElement()?.Comments); 
-    set => UpdateField(ref _Comments, value, nameof(Comments));
+    set => UpdateField(ref _Comments, value);
   }
   private bool? _Comments;
 
@@ -39,7 +39,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   public bool? DisplayRevision
   {
     get => _DisplayRevision ?? GetValueProperty<bool>(GetBackstageElement()?.DisplayRevision);
-    set => UpdateField(ref _DisplayRevision, value, nameof(DisplayRevision));
+    set => UpdateField(ref _DisplayRevision, value);
   }
   private bool? _DisplayRevision;
 
@@ -51,7 +51,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   public bool? Formatting
   {
     get => _Formatting ?? GetValueProperty<bool>(GetBackstageElement()?.Formatting);
-    set => UpdateField(ref _Formatting, value, nameof(Formatting));
+    set => UpdateField(ref _Formatting, value);
   }
   private bool? _Formatting;
 
@@ -63,7 +63,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   public bool? InkAnnotations 
   {
     get => _InkAnnotations ?? GetValueProperty<bool>(GetBackstageElement()?.InkAnnotations);
-    set => UpdateField(ref _InkAnnotations, value, nameof(InkAnnotations));
+    set => UpdateField(ref _InkAnnotations, value);
   }
   private bool? _InkAnnotations;
 }

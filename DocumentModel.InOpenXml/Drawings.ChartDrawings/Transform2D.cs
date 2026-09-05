@@ -16,7 +16,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   public Int32? Rotation
   {
     get => _Rotation ??= GetValueProperty<int>(GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value, nameof(Rotation));
+    set => UpdateField(ref _Rotation, value);
   }
 
   private Int32? _Rotation;
@@ -29,7 +29,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   public bool? HorizontalFlip
   {
     get => _HorizontalFlip ??= GetValueProperty<bool>(GetBackstageElement()?.HorizontalFlip);
-    set => UpdateField(ref _HorizontalFlip, value, nameof(HorizontalFlip));
+    set => UpdateField(ref _HorizontalFlip, value);
   }
 
   private bool? _HorizontalFlip;
@@ -42,7 +42,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   public bool? VerticalFlip
   {
     get => _VerticalFlip ??= GetValueProperty<bool>(GetBackstageElement()?.VerticalFlip);
-    set => UpdateField(ref _VerticalFlip, value, nameof(VerticalFlip));
+    set => UpdateField(ref _VerticalFlip, value);
   }
 
   private bool? _VerticalFlip;
@@ -55,7 +55,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   public Point2DType? Offset
   {
     get => GetProperty<Point2DType>(ref _Offset, GetBackstageElement()?.Offset);
-    set => UpdateField(ref _Offset, value, nameof(Offset));
+    set => UpdateField(ref _Offset, value);
   }
 
   private Point2DType? _Offset;
@@ -68,7 +68,7 @@ public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
   public PositiveSize2DType? Extents
   {
     get => GetProperty<PositiveSize2DType>(ref _Extents, GetBackstageElement()?.Extents);
-    set => UpdateField(ref _Extents, value, nameof(Extents));
+    set => UpdateField(ref _Extents, value);
   }
 
   private PositiveSize2DType? _Extents;

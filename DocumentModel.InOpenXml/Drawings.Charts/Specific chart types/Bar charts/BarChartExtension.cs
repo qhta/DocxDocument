@@ -12,6 +12,6 @@ public partial class BarChartExtension : Extension<DXDC.BarChartExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredBarSeries))]
-  public FilteredBarSeries? FilteredBarSeries { get => _FilteredBarSeries; set => UpdateField(ref _FilteredBarSeries, value, nameof(FilteredBarSeries)); }
+  public FilteredBarSeries? FilteredBarSeries { get => _FilteredBarSeries; set => UpdateField(ref _FilteredBarSeries, value); }
   private FilteredBarSeries? _FilteredBarSeries;
 }

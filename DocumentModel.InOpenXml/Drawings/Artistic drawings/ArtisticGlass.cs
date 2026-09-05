@@ -14,7 +14,7 @@ public partial class ArtisticGlass: ModelElement<DXO10D.ArtisticGlass>
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticGlass: ModelElement<DXO10D.ArtisticGlass>
   public Int32? Scaling
   {
     get => _Scaling ??= GetValueProperty<int>(GetBackstageElement()?.Scaling);
-    set => UpdateField(ref _Scaling, value, nameof(Scaling));
+    set => UpdateField(ref _Scaling, value);
   }
 
   private Int32? _Scaling;

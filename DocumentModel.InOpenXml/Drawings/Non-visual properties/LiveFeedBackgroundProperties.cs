@@ -10,30 +10,30 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// <summary>
   ///   Properties for a normal background in the live feed.
   /// </summary>
-  public BackgroundNormalProperties? BackgroundNormalProperties { get => _BackgroundNormalProperties; set => UpdateField(ref _BackgroundNormalProperties, value, nameof(BackgroundNormalProperties)); }
+  public BackgroundNormalProperties? BackgroundNormalProperties { get => _BackgroundNormalProperties; set => UpdateField(ref _BackgroundNormalProperties, value); }
   private BackgroundNormalProperties? _BackgroundNormalProperties;
 
   /// <summary>
   ///   Properties for a removed background in the live feed.
   /// </summary>
-  public BackgroundRemovedProperties? BackgroundRemovedProperties { get => _BackgroundRemovedProperties; set => UpdateField(ref _BackgroundRemovedProperties, value, nameof(BackgroundRemovedProperties)); }
+  public BackgroundRemovedProperties? BackgroundRemovedProperties { get => _BackgroundRemovedProperties; set => UpdateField(ref _BackgroundRemovedProperties, value); }
   private BackgroundRemovedProperties? _BackgroundRemovedProperties;
 
   /// <summary>
   ///   Properties for a blurred background in the live feed.
   /// </summary>
-  public BackgroundBlurProperties? BackgroundBlurProperties { get => _BackgroundBlurProperties; set => UpdateField(ref _BackgroundBlurProperties, value, nameof(BackgroundBlurProperties)); }
+  public BackgroundBlurProperties? BackgroundBlurProperties { get => _BackgroundBlurProperties; set => UpdateField(ref _BackgroundBlurProperties, value); }
   private BackgroundBlurProperties? _BackgroundBlurProperties;
 
   /// <summary>
   ///   Properties for a custom background in the live feed.
   /// </summary>
-  public BackgroundCustomProperties? BackgroundCustomProperties { get => _BackgroundCustomProperties; set => UpdateField(ref _BackgroundCustomProperties, value, nameof(BackgroundCustomProperties)); }
+  public BackgroundCustomProperties? BackgroundCustomProperties { get => _BackgroundCustomProperties; set => UpdateField(ref _BackgroundCustomProperties, value); }
   private BackgroundCustomProperties? _BackgroundCustomProperties;
 
   /// <summary>
   ///   List of extension elements for additional background properties.
   /// </summary>
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList)); }
+  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

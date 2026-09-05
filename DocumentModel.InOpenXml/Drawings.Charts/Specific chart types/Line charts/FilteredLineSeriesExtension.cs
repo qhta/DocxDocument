@@ -11,6 +11,6 @@ public partial class FilteredLineSeriesExtension : Extension<DXO13DC.FilteredLin
   ///   Distance chart series associated with the filtered line series extension.
   /// </summary>
   [OpenXmlType(typeof(DXO13DC.LineChartSeries))]
-  public LineChartSeries? LineChartSeries { get => _LineChartSeries; set => UpdateField(ref _LineChartSeries, value, nameof(LineChartSeries)); }
+  public LineChartSeries? LineChartSeries { get => _LineChartSeries; set => UpdateField(ref _LineChartSeries, value); }
   private LineChartSeries? _LineChartSeries;
 }

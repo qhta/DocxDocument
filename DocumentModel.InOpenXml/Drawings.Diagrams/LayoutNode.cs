@@ -12,7 +12,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.Name))]
-  public string? Name { get => _Name ??= GetStringProperty(GetBackstageElement()?.Name); set => UpdateStringField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name ??= GetStringProperty(GetBackstageElement()?.Name); set => UpdateStringField(ref _Name, value); }
   private string? _Name;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.StyleLabel))]
-  public string? StyleLabel { get => _StyleLabel ??= GetStringProperty(GetBackstageElement()?.StyleLabel); set => UpdateStringField(ref _StyleLabel, value, nameof(StyleLabel)); }
+  public string? StyleLabel { get => _StyleLabel ??= GetStringProperty(GetBackstageElement()?.StyleLabel); set => UpdateStringField(ref _StyleLabel, value); }
   private string? _StyleLabel;
 
   /// <summary>
@@ -28,7 +28,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.ChildOrder))]
-  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetValueProperty<ChildOrder>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value, nameof(ChildOrder)); }
+  public ChildOrder? ChildOrder { get => _ChildOrder ??= GetValueProperty<ChildOrder>(GetBackstageElement()?.ChildOrder); set => UpdateField(ref _ChildOrder, value); }
   private ChildOrder? _ChildOrder;
 
   /// <summary>
@@ -36,7 +36,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutNode.MoveWith))]
-  public string? MoveWith { get => _MoveWith ??= GetStringProperty(GetBackstageElement()?.MoveWith); set => UpdateStringField(ref _MoveWith, value, nameof(MoveWith)); }
+  public string? MoveWith { get => _MoveWith ??= GetStringProperty(GetBackstageElement()?.MoveWith); set => UpdateStringField(ref _MoveWith, value); }
   private string? _MoveWith;
 
   /// <summary>
@@ -44,7 +44,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.Algorithm))]
-  public Algorithm? Algorithm { get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement()); set => UpdateField(ref _Algorithm, value, nameof(Algorithm)); }
+  public Algorithm? Algorithm { get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement()); set => UpdateField(ref _Algorithm, value); }
   private Algorithm? _Algorithm;
 
   /// <summary>
@@ -52,7 +52,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.Shape))]
-  public Shape? Shape { get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement()); set => UpdateField(ref _Shape, value, nameof(Shape)); }
+  public Shape? Shape { get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement()); set => UpdateField(ref _Shape, value); }
   private Shape? _Shape;
 
   /// <summary>
@@ -60,7 +60,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
-  public PresentationOf? PresentationOf { get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement()); set => UpdateField(ref _PresentationOf, value, nameof(PresentationOf)); }
+  public PresentationOf? PresentationOf { get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement()); set => UpdateField(ref _PresentationOf, value); }
   private PresentationOf? _PresentationOf;
 
   /// <summary>
@@ -68,7 +68,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.Constraints))]
-  public Constraints? Constraints { get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement()); set => UpdateField(ref _Constraints, value, nameof(Constraints)); }
+  public Constraints? Constraints { get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement()); set => UpdateField(ref _Constraints, value); }
   private Constraints? _Constraints;
 
   /// <summary>
@@ -76,7 +76,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.RuleList))]
-  public RuleList? RuleList { get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement()); set => UpdateField(ref _RuleList, value, nameof(RuleList)); }
+  public RuleList? RuleList { get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement()); set => UpdateField(ref _RuleList, value); }
   private RuleList? _RuleList;
 
   /// <summary>
@@ -84,7 +84,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.VariableList))]
-  public VariableList? VariableList { get => GetElement<VariableList, DXDD.VariableList>(ref _VariableList, GetBackstageElement()); set => UpdateField(ref _VariableList, value, nameof(VariableList)); }
+  public VariableList? VariableList { get => GetElement<VariableList, DXDD.VariableList>(ref _VariableList, GetBackstageElement()); set => UpdateField(ref _VariableList, value); }
   private VariableList? _VariableList;
 
   /// <summary>
@@ -92,7 +92,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.ForEach))]
-  public ForEach? ForEach { get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement()); set => UpdateField(ref _ForEach, value, nameof(ForEach)); }
+  public ForEach? ForEach { get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement()); set => UpdateField(ref _ForEach, value); }
   private ForEach? _ForEach;
 
   /// <summary>
@@ -100,7 +100,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
-  public LayoutNode? ChildLayoutNode { get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _ChildLayoutNode, GetBackstageElement()); set => UpdateField(ref _ChildLayoutNode, value, nameof(ChildLayoutNode)); }
+  public LayoutNode? ChildLayoutNode { get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _ChildLayoutNode, GetBackstageElement()); set => UpdateField(ref _ChildLayoutNode, value); }
   private LayoutNode? _ChildLayoutNode;
 
   /// <summary>
@@ -108,7 +108,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.Choose))]
-  public Choose? Choose { get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement()); set => UpdateField(ref _Choose, value, nameof(Choose)); }
+  public Choose? Choose { get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement()); set => UpdateField(ref _Choose, value); }
   private Choose? _Choose;
 
   /// <summary>
@@ -116,6 +116,6 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
-  public IExtensionList? ExtensionList { get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement()); set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+  public IExtensionList? ExtensionList { get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement()); set => UpdateField(ref _ExtensionList, value); }
   private IExtensionList? _ExtensionList;
 }

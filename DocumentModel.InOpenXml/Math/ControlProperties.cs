@@ -21,7 +21,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   public DMW.RunProperties? RunProperties
   {
     get => GetElement<DMW.RunProperties, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
-    set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
+    set => UpdateField(ref _RunProperties, value);
   }
   private DMW.RunProperties? _RunProperties;
 
@@ -33,7 +33,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   public DMW.InsertedMathControl? InsertedMathControl
   {
     get => GetElement<DMW.InsertedMathControl, DXW.InsertedMathControl>(ref _InsertedMathControl, GetBackstageElement());
-    set => UpdateField(ref _InsertedMathControl, value, nameof(InsertedMathControl));
+    set => UpdateField(ref _InsertedMathControl, value);
   }
   private DMW.InsertedMathControl? _InsertedMathControl;
 
@@ -45,7 +45,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   public DMW.DeletedMathControl? DeletedMathControl
   {
     get => GetElement<DMW.DeletedMathControl, DXW.DeletedMathControl>(ref _DeletedMathControl, GetBackstageElement());
-    set => UpdateField(ref _DeletedMathControl, value, nameof(DeletedMathControl));
+    set => UpdateField(ref _DeletedMathControl, value);
   }
   private DMW.DeletedMathControl? _DeletedMathControl;
 
@@ -57,7 +57,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   public DMW.MoveFromMathControl? MoveFromMathControl
   {
     get => GetElement<DMW.MoveFromMathControl, DXW.MoveFromMathControl>(ref _MoveFromMathControl, GetBackstageElement());
-    set => UpdateField(ref _MoveFromMathControl, value, nameof(MoveFromMathControl));
+    set => UpdateField(ref _MoveFromMathControl, value);
   }
   private DMW.MoveFromMathControl? _MoveFromMathControl;
 
@@ -69,7 +69,7 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   public DMW.MoveToMathControl? MoveToMathControl
   {
     get => GetElement<DMW.MoveToMathControl, DXW.MoveToMathControl>(ref _MoveToMathControl, GetBackstageElement());
-    set => UpdateField(ref _MoveToMathControl, value, nameof(MoveToMathControl));
+    set => UpdateField(ref _MoveToMathControl, value);
   }
   private DMW.MoveToMathControl? _MoveToMathControl;
 }

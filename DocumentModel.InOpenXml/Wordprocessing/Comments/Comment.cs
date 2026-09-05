@@ -17,7 +17,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -30,7 +30,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Author
   {
     get => _Author ??= GetStringProperty(GetBackstageElement()?.Author);
-    set => UpdateStringField(ref _Author, value, nameof(Author));
+    set => UpdateStringField(ref _Author, value);
   }
 
   private string? _Author;
@@ -43,7 +43,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Initials
   {
     get => _Initials ??= GetStringProperty(GetBackstageElement()?.Initials);
-    set => UpdateStringField(ref _Initials, value, nameof(Initials));
+    set => UpdateStringField(ref _Initials, value);
   }
 
   private string? _Initials;
@@ -56,7 +56,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public DateTime? Date
   {
     get => _Date ??= GetValueProperty<DateTime>(GetBackstageElement()?.Date);
-    set => UpdateField(ref _Date, value, nameof(Date));
+    set => UpdateField(ref _Date, value);
   }
 
   private DateTime? _Date;
@@ -64,14 +64,14 @@ public partial class Comment: ModelElement<DXW.Comment>
   /// <summary>
   /// Hexadecimal identifier of the first paragraph in the comment content, used for tracking paragraph-level changes and synchronization.
   /// </summary>
-  public HexInt? ParaId { get => _ParaId; set => UpdateField(ref _ParaId, value, nameof(ParaId)); }
+  public HexInt? ParaId { get => _ParaId; set => UpdateField(ref _ParaId, value); }
 
   private HexInt? _ParaId;
 
   /// <summary>
   /// Durable identifier that persists across document versions and platforms, supporting consistent comment tracking and synchronization.
   /// </summary>
-  public HexInt? DurableId { get => _DurableId; set => UpdateField(ref _DurableId, value, nameof(DurableId)); }
+  public HexInt? DurableId { get => _DurableId; set => UpdateField(ref _DurableId, value); }
 
   private HexInt? _DurableId;
 }

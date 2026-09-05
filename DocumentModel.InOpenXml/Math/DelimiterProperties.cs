@@ -17,7 +17,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? BeginChar
   {
     get => _BeginChar ??= GetStringProperty(GetBackstageElement()?.BeginChar);
-    set => UpdateStringField(ref _BeginChar, value, nameof(BeginChar));
+    set => UpdateStringField(ref _BeginChar, value);
   }
 
   private string? _BeginChar;
@@ -30,7 +30,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? SeparatorChar
   {
     get => _SeparatorChar ??= GetStringProperty(GetBackstageElement()?.SeparatorChar);
-    set => UpdateStringField(ref _SeparatorChar, value, nameof(SeparatorChar));
+    set => UpdateStringField(ref _SeparatorChar, value);
   }
 
   private string? _SeparatorChar;
@@ -43,7 +43,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? EndChar
   {
     get => _EndChar ??= GetStringProperty(GetBackstageElement()?.EndChar);
-    set => UpdateStringField(ref _EndChar, value, nameof(EndChar));
+    set => UpdateStringField(ref _EndChar, value);
   }
 
   private string? _EndChar;
@@ -56,7 +56,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public bool? GrowOperators
   {
     get => _GrowOperators ??= GetValueProperty<bool>(GetBackstageElement()?.GrowOperators);
-    set => UpdateField(ref _GrowOperators, value, nameof(GrowOperators));
+    set => UpdateField(ref _GrowOperators, value);
   }
 
   private bool? _GrowOperators;
@@ -70,7 +70,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public ShapeDelimiter? Shape
   {
     get => _Shape ??= GetValueProperty<ShapeDelimiter>(GetBackstageElement()?.Shape);
-    set => UpdateField(ref _Shape, value, nameof(Shape));
+    set => UpdateField(ref _Shape, value);
   }
 
   private ShapeDelimiter? _Shape;
@@ -83,7 +83,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
+    set => UpdateField(ref _ControlProperties, value);
   }
 
   private ControlProperties? _ControlProperties;

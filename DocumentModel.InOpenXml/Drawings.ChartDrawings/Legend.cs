@@ -18,7 +18,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   public SidePos? Pos
   {
     get => _Pos ??= GetValueProperty<SidePos>(GetBackstageElement()?.Pos);
-    set => UpdateField(ref _Pos, value, nameof(Pos));
+    set => UpdateField(ref _Pos, value);
   }
 
   private SidePos? _Pos;
@@ -31,7 +31,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   public PosAlign? Align
   {
     get => _Align ??= GetValueProperty<PosAlign>(GetBackstageElement()?.Align);
-    set => UpdateField(ref _Align, value, nameof(Align));
+    set => UpdateField(ref _Align, value);
   }
 
   private PosAlign? _Align;
@@ -44,7 +44,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   public bool? Overlay
   {
     get => _Overlay ??= GetValueProperty<bool>(GetBackstageElement()?.Overlay);
-    set => UpdateField(ref _Overlay, value, nameof(Overlay));
+    set => UpdateField(ref _Overlay, value);
   }
 
   private bool? _Overlay;
@@ -57,7 +57,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -70,7 +70,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   public TxPrTextBody? TxPrTextBody
   {
     get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
-    set => UpdateField(ref _TxPrTextBody, value, nameof(TxPrTextBody));
+    set => UpdateField(ref _TxPrTextBody, value);
   }
 
   private TxPrTextBody? _TxPrTextBody;

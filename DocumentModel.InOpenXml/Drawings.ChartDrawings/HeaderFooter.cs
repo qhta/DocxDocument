@@ -29,7 +29,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.AlignWithMargins))]
-  public bool? AlignWithMargins { get => _AlignWithMargins ??= GetValueProperty<bool>(GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value, nameof(AlignWithMargins)); }
+  public bool? AlignWithMargins { get => _AlignWithMargins ??= GetValueProperty<bool>(GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value); }
 
   private bool? _AlignWithMargins;
   /// <summary>
@@ -37,7 +37,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentOddEven))]
-  public bool? DifferentOddEven { get => _DifferentOddEven ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value, nameof(DifferentOddEven)); }
+  public bool? DifferentOddEven { get => _DifferentOddEven ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value); }
 
   private bool? _DifferentOddEven;
   /// <summary>
@@ -45,7 +45,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentFirst))]
-  public bool? DifferentFirst { get => _DifferentFirst ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value, nameof(DifferentFirst)); }
+  public bool? DifferentFirst { get => _DifferentFirst ??= GetValueProperty<bool>(GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value); }
 
   private bool? _DifferentFirst;
   /// <summary>
@@ -53,7 +53,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddHeaderXsdstring))]
-  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateStringField(ref _OddHeaderXsdString, value, nameof(OddHeaderXsdString)); }
+  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateStringField(ref _OddHeaderXsdString, value); }
 
   private string? _OddHeaderXsdString;
   /// <summary>
@@ -61,7 +61,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddFooterXsdstring))]
-  public string? OddFooterXsdString { get => _OddFooterXsdString ??= GetStringProperty(GetBackstageElement()?.OddFooterXsdstring); set => UpdateStringField(ref _OddFooterXsdString, value, nameof(OddFooterXsdString)); }
+  public string? OddFooterXsdString { get => _OddFooterXsdString ??= GetStringProperty(GetBackstageElement()?.OddFooterXsdstring); set => UpdateStringField(ref _OddFooterXsdString, value); }
 
   private string? _OddFooterXsdString;
   /// <summary>
@@ -69,7 +69,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenHeaderXsdstring))]
-  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateStringField(ref _EvenHeaderXsdString, value, nameof(EvenHeaderXsdString)); }
+  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateStringField(ref _EvenHeaderXsdString, value); }
 
   private string? _EvenHeaderXsdString;
   /// <summary>
@@ -77,7 +77,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenFooterXsdstring))]
-  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= GetStringProperty(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateStringField(ref _EvenFooterXsdString, value, nameof(EvenFooterXsdString)); }
+  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= GetStringProperty(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateStringField(ref _EvenFooterXsdString, value); }
 
   private string? _EvenFooterXsdString;
   /// <summary>
@@ -85,7 +85,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstHeaderXsdstring))]
-  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateStringField(ref _FirstHeaderXsdString, value, nameof(FirstHeaderXsdString)); }
+  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateStringField(ref _FirstHeaderXsdString, value); }
 
   private string? _FirstHeaderXsdString;
   /// <summary>
@@ -93,7 +93,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstFooterXsdstring))]
-  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= GetStringProperty(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateStringField(ref _FirstFooterXsdString, value, nameof(FirstFooterXsdString)); }
+  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= GetStringProperty(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateStringField(ref _FirstFooterXsdString, value); }
 
   private string? _FirstFooterXsdString;
 }

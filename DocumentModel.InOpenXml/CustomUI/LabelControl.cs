@@ -18,7 +18,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private String? _Id;
@@ -31,7 +31,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
 
   private String? _QualifiedId;
@@ -44,7 +44,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
 
   private String? _Tag;
@@ -57,7 +57,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? IdMso
   {
     get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
+    set => UpdateStringField(ref _IdMso, value);
   }
 
   private String? _IdMso;
@@ -70,7 +70,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? Screentip
   {
     get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value, nameof(Screentip));
+    set => UpdateStringField(ref _Screentip, value);
   }
 
   private String? _Screentip;
@@ -83,7 +83,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetScreentip
   {
     get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
-    set => UpdateStringField(ref _GetScreentip, value, nameof(GetScreentip));
+    set => UpdateStringField(ref _GetScreentip, value);
   }
 
   private String? _GetScreentip;
@@ -96,7 +96,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? Supertip
   {
     get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value, nameof(Supertip));
+    set => UpdateStringField(ref _Supertip, value);
   }
 
   private String? _Supertip;
@@ -109,7 +109,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetSupertip
   {
     get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
-    set => UpdateStringField(ref _GetSupertip, value, nameof(GetSupertip));
+    set => UpdateStringField(ref _GetSupertip, value);
   }
 
   private String? _GetSupertip;
@@ -122,7 +122,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
 
   private Boolean? _Enabled;
@@ -135,7 +135,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
 
   private String? _GetEnabled;
@@ -148,7 +148,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
 
   private String? _Label;
@@ -161,7 +161,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
 
   private String? _GetLabel;
@@ -174,7 +174,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? InsertAfterMso
   {
     get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
+    set => UpdateStringField(ref _InsertAfterMso, value);
   }
 
   private String? _InsertAfterMso;
@@ -187,7 +187,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? InsertBeforeMso
   {
     get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
+    set => UpdateStringField(ref _InsertBeforeMso, value);
   }
 
   private String? _InsertBeforeMso;
@@ -200,7 +200,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? InsertAfterQualifiedId
   {
     get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
+    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
 
   private String? _InsertAfterQualifiedId;
@@ -213,7 +213,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? InsertBeforeQualifiedId
   {
     get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
+    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
 
   private String? _InsertBeforeQualifiedId;
@@ -226,7 +226,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
 
   private Boolean? _Visible;
@@ -239,7 +239,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
 
   private String? _GetVisible;
@@ -252,7 +252,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public Boolean? ShowLabel
   {
     get => _ShowLabel ??= GetValueProperty<bool>(GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value, nameof(ShowLabel));
+    set => UpdateField(ref _ShowLabel, value);
   }
 
   private Boolean? _ShowLabel;
@@ -265,7 +265,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   public String? GetShowLabel
   {
     get => _GetShowLabel ??= GetStringProperty(GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value, nameof(GetShowLabel));
+    set => UpdateStringField(ref _GetShowLabel, value);
   }
 
   private String? _GetShowLabel;

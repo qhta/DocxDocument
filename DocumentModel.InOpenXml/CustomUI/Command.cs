@@ -18,7 +18,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   public String? OnAction
   {
     get => _OnAction ??= GetStringProperty(GetBackstageElement()?.OnAction);
-    set => UpdateStringField(ref _OnAction, value, nameof(OnAction));
+    set => UpdateStringField(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -30,7 +30,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -42,7 +42,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -54,7 +54,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   public String? IdMso
   {
     get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
+    set => UpdateStringField(ref _IdMso, value);
   }
   private String? _IdMso;
 }

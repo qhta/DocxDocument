@@ -16,7 +16,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   public UInt32? Id
   {
     get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
 
   private UInt32? _Id;
@@ -29,7 +29,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;

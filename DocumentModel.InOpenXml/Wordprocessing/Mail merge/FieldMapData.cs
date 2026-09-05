@@ -17,7 +17,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public MailMergeOdsoField? MailMergeFieldType
   {
     get => GetElement<MailMergeOdsoField?, DXW.MailMergeFieldType>(ref _MailMergeFieldType, GetBackstageElement());
-    set => UpdateField(ref _MailMergeFieldType, value, nameof(MailMergeFieldType));
+    set => UpdateField(ref _MailMergeFieldType, value);
   }
 
   private MailMergeOdsoField? _MailMergeFieldType;
@@ -30,7 +30,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? Name
   {
     get => GetElement<string, DXW.Name>(ref _Name, GetBackstageElement());
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -43,7 +43,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? MappedName
   {
     get => GetElement<string, DXW.MappedName>(ref _MappedName, GetBackstageElement());
-    set => UpdateStringField(ref _MappedName, value, nameof(MappedName));
+    set => UpdateStringField(ref _MappedName, value);
   }
 
   private string? _MappedName;
@@ -56,7 +56,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public UInt16? ColumnIndex
   {
     get => GetElement<UInt16?, DXW.ColumnIndex>(ref _ColumnIndex, GetBackstageElement());
-    set => UpdateField(ref _ColumnIndex, value, nameof(ColumnIndex));
+    set => UpdateField(ref _ColumnIndex, value);
   }
 
   private UInt16? _ColumnIndex;
@@ -69,7 +69,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? LanguageId
   {
     get => GetElement<string, DXW.LanguageId>(ref _LanguageId, GetBackstageElement());
-    set => UpdateStringField(ref _LanguageId, value, nameof(LanguageId));
+    set => UpdateStringField(ref _LanguageId, value);
   }
 
   private string? _LanguageId;
@@ -82,7 +82,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public bool? DynamicAddress
   {
     get => GetElement<bool?, DXW.DynamicAddress>(ref _DynamicAddress, GetBackstageElement());
-    set => UpdateField(ref _DynamicAddress, value, nameof(DynamicAddress));
+    set => UpdateField(ref _DynamicAddress, value);
   }
 
   private bool? _DynamicAddress;

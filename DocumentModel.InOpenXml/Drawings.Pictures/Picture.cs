@@ -10,30 +10,30 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// <summary>
  ///   Non-Visual Picture Properties.
  /// </summary>
- public NonVisualPictureProperties? NonVisualPictureProperties { get => _NonVisualPictureProperties; set => UpdateField(ref _NonVisualPictureProperties, value, nameof(NonVisualPictureProperties)); }
+ public NonVisualPictureProperties? NonVisualPictureProperties { get => _NonVisualPictureProperties; set => UpdateField(ref _NonVisualPictureProperties, value); }
  private NonVisualPictureProperties? _NonVisualPictureProperties;
 
  /// <summary>
  ///   Picture Fill.
  /// </summary>
- public BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value, nameof(BlipFill)); }
+ public BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value); }
  private BlipFill? _BlipFill;
 
  /// <summary>
  ///   Shape Properties.
  /// </summary>
- public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties)); }
+ public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
  private ShapeProperties? _ShapeProperties;
 
  /// <summary>
  ///   ShapeStyle.
  /// </summary>
- public ShapeStyle? ShapeStyle { get => _ShapeStyle; set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle)); }
+ public ShapeStyle? ShapeStyle { get => _ShapeStyle; set => UpdateField(ref _ShapeStyle, value); }
  private ShapeStyle? _ShapeStyle;
 
  /// <summary>
  ///   OfficeArtExtensionList.
  /// </summary>
- public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList)); }
+ public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
  private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

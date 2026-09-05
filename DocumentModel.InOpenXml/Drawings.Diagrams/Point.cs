@@ -16,7 +16,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ModelId
   {
     get => _ModelId ??= GetStringProperty(GetBackstageElement()?.ModelId);
-    set => UpdateStringField(ref _ModelId, value, nameof(ModelId));
+    set => UpdateStringField(ref _ModelId, value);
   }
 
   private string? _ModelId;
@@ -29,7 +29,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public Point? Type
   {
     get => GetProperty<Point>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
 
   private Point? _Type;
@@ -42,7 +42,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ConnectionId
   {
     get => _ConnectionId ??= GetStringProperty(GetBackstageElement()?.ConnectionId);
-    set => UpdateStringField(ref _ConnectionId, value, nameof(ConnectionId));
+    set => UpdateStringField(ref _ConnectionId, value);
   }
 
   private string? _ConnectionId;
@@ -55,7 +55,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public PropertySet? PropertySet
   {
     get => GetProperty<PropertySet>(ref _PropertySet, GetBackstageElement()?.PropertySet);
-    set => UpdateField(ref _PropertySet, value, nameof(PropertySet));
+    set => UpdateField(ref _PropertySet, value);
   }
 
   private PropertySet? _PropertySet;
@@ -68,7 +68,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -81,7 +81,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public TextBody? TextBody
   {
     get => GetProperty<TextBody>(ref _TextBody, GetBackstageElement()?.TextBody);
-    set => UpdateField(ref _TextBody, value, nameof(TextBody));
+    set => UpdateField(ref _TextBody, value);
   }
 
   private TextBody? _TextBody;
@@ -94,7 +94,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public PtExtensionList? PtExtensionList
   {
     get => GetProperty<PtExtensionList>(ref _PtExtensionList, GetBackstageElement()?.PtExtensionList);
-    set => UpdateField(ref _PtExtensionList, value, nameof(PtExtensionList));
+    set => UpdateField(ref _PtExtensionList, value);
   }
 
   private PtExtensionList? _PtExtensionList;

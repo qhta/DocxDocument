@@ -25,7 +25,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Size? Size
   {
     get => _Size ??= GetValueProperty<Size>(GetBackstageElement()?.Size);
-    set => UpdateField(ref _Size, value, nameof(Size));
+    set => UpdateField(ref _Size, value);
   }
   private Size? _Size;
 
@@ -37,7 +37,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetSize
   {
     get => _GetSize ??= GetStringProperty(GetBackstageElement()?.GetSize);
-    set => UpdateStringField(ref _GetSize, value, nameof(GetSize));
+    set => UpdateStringField(ref _GetSize, value);
   }
   private String? _GetSize;
 
@@ -49,7 +49,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Description
   {
     get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
-    set => UpdateStringField(ref _Description, value, nameof(Description));
+    set => UpdateStringField(ref _Description, value);
   }
   private String? _Description;
 
@@ -61,7 +61,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetDescription
   {
     get => _GetDescription ??= GetStringProperty(GetBackstageElement()?.GetDescription);
-    set => UpdateStringField(ref _GetDescription, value, nameof(GetDescription));
+    set => UpdateStringField(ref _GetDescription, value);
   }
   private String? _GetDescription;
 
@@ -73,7 +73,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? InvalidateContentOnDrop
   {
     get => _InvalidateContentOnDrop ??= GetValueProperty<bool>(GetBackstageElement()?.InvalidateContentOnDrop);
-    set => UpdateField(ref _InvalidateContentOnDrop, value, nameof(InvalidateContentOnDrop));
+    set => UpdateField(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
 
@@ -85,7 +85,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public int? Columns
   {
     get => _Columns ??= GetValueProperty<int>(GetBackstageElement()?.Columns);
-    set => UpdateField(ref _Columns, value, nameof(Columns));
+    set => UpdateField(ref _Columns, value);
   }
   private int? _Columns;
 
@@ -97,7 +97,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public int? Rows
   {
     get => _Rows ??= GetValueProperty<int>(GetBackstageElement()?.Rows);
-    set => UpdateField(ref _Rows, value, nameof(Rows));
+    set => UpdateField(ref _Rows, value);
   }
   private int? _Rows;
 
@@ -109,7 +109,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public int? ItemWidth
   {
     get => _ItemWidth ??= GetValueProperty<int>(GetBackstageElement()?.ItemWidth);
-    set => UpdateField(ref _ItemWidth, value, nameof(ItemWidth));
+    set => UpdateField(ref _ItemWidth, value);
   }
   private int? _ItemWidth;
 
@@ -121,7 +121,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public int? ItemHeight
   {
     get => _ItemHeight ??= GetValueProperty<int>(GetBackstageElement()?.ItemHeight);
-    set => UpdateField(ref _ItemHeight, value, nameof(ItemHeight));
+    set => UpdateField(ref _ItemHeight, value);
   }
   private int? _ItemHeight;
 
@@ -133,7 +133,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemWidth
   {
     get => _GetItemWidth ??= GetStringProperty(GetBackstageElement()?.GetItemWidth);
-    set => UpdateStringField(ref _GetItemWidth, value, nameof(GetItemWidth));
+    set => UpdateStringField(ref _GetItemWidth, value);
   }
   private String? _GetItemWidth;
 
@@ -145,7 +145,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemHeight
   {
     get => _GetItemHeight ??= GetStringProperty(GetBackstageElement()?.GetItemHeight);
-    set => UpdateStringField(ref _GetItemHeight, value, nameof(GetItemHeight));
+    set => UpdateStringField(ref _GetItemHeight, value);
   }
   private String? _GetItemHeight;
 
@@ -157,7 +157,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? ShowItemLabel
   {
     get => _ShowItemLabel ??= GetValueProperty<bool>(GetBackstageElement()?.ShowItemLabel);
-    set => UpdateField(ref _ShowItemLabel, value, nameof(ShowItemLabel));
+    set => UpdateField(ref _ShowItemLabel, value);
   }
   private Boolean? _ShowItemLabel;
 
@@ -169,7 +169,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public GalleryShowInRibbon? ShowInRibbon
   {
     get => _ShowInRibbon ??= GetValueProperty<GalleryShowInRibbon>(GetBackstageElement()?.ShowInRibbon);
-    set => UpdateField(ref _ShowInRibbon, value, nameof(ShowInRibbon));
+    set => UpdateField(ref _ShowInRibbon, value);
   }
   private GalleryShowInRibbon? _ShowInRibbon;
 
@@ -181,7 +181,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? OnAction
   {
     get => _OnAction ??= GetStringProperty(GetBackstageElement()?.OnAction);
-    set => UpdateStringField(ref _OnAction, value, nameof(OnAction));
+    set => UpdateStringField(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -193,7 +193,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -205,7 +205,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -217,7 +217,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Image
   {
     get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value, nameof(Image));
+    set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
 
@@ -229,7 +229,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? ImageMso
   {
     get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value, nameof(ImageMso));
+    set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -241,7 +241,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetImage
   {
     get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
-    set => UpdateStringField(ref _GetImage, value, nameof(GetImage));
+    set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -253,7 +253,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? ShowItemImage
   {
     get => _ShowItemImage ??= GetValueProperty<bool>(GetBackstageElement()?.ShowItemImage);
-    set => UpdateField(ref _ShowItemImage, value, nameof(ShowItemImage));
+    set => UpdateField(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
 
@@ -265,7 +265,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemCount
   {
     get => _GetItemCount ??= GetStringProperty(GetBackstageElement()?.GetItemCount);
-    set => UpdateStringField(ref _GetItemCount, value, nameof(GetItemCount));
+    set => UpdateStringField(ref _GetItemCount, value);
   }
   private String? _GetItemCount;
 
@@ -277,7 +277,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemLabel
   {
     get => _GetItemLabel ??= GetStringProperty(GetBackstageElement()?.GetItemLabel);
-    set => UpdateStringField(ref _GetItemLabel, value, nameof(GetItemLabel));
+    set => UpdateStringField(ref _GetItemLabel, value);
   }
   private String? _GetItemLabel;
 
@@ -289,7 +289,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemScreentip
   {
     get => _GetItemScreentip ??= GetStringProperty(GetBackstageElement()?.GetItemScreentip);
-    set => UpdateStringField(ref _GetItemScreentip, value, nameof(GetItemScreentip));
+    set => UpdateStringField(ref _GetItemScreentip, value);
   }
   private String? _GetItemScreentip;
 
@@ -301,7 +301,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemSupertip
   {
     get => _GetItemSupertip ??= GetStringProperty(GetBackstageElement()?.GetItemSupertip);
-    set => UpdateStringField(ref _GetItemSupertip, value, nameof(GetItemSupertip));
+    set => UpdateStringField(ref _GetItemSupertip, value);
   }
   private String? _GetItemSupertip;
 
@@ -313,7 +313,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemImage
   {
     get => _GetItemImage ??= GetStringProperty(GetBackstageElement()?.GetItemImage);
-    set => UpdateStringField(ref _GetItemImage, value, nameof(GetItemImage));
+    set => UpdateStringField(ref _GetItemImage, value);
   }
   private String? _GetItemImage;
 
@@ -325,7 +325,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetItemID
   {
     get => _GetItemID ??= GetStringProperty(GetBackstageElement()?.GetItemID);
-    set => UpdateStringField(ref _GetItemID, value, nameof(GetItemID));
+    set => UpdateStringField(ref _GetItemID, value);
   }
   private String? _GetItemID;
 
@@ -337,7 +337,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? SizeString
   {
     get => _SizeString ??= GetStringProperty(GetBackstageElement()?.SizeString);
-    set => UpdateStringField(ref _SizeString, value, nameof(SizeString));
+    set => UpdateStringField(ref _SizeString, value);
   }
   private String? _SizeString;
 
@@ -349,7 +349,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetSelectedItemID
   {
     get => _GetSelectedItemID ??= GetStringProperty(GetBackstageElement()?.GetSelectedItemID);
-    set => UpdateStringField(ref _GetSelectedItemID, value, nameof(GetSelectedItemID));
+    set => UpdateStringField(ref _GetSelectedItemID, value);
   }
   private String? _GetSelectedItemID;
 
@@ -361,7 +361,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetSelectedItemIndex
   {
     get => _GetSelectedItemIndex ??= GetStringProperty(GetBackstageElement()?.GetSelectedItemIndex);
-    set => UpdateStringField(ref _GetSelectedItemIndex, value, nameof(GetSelectedItemIndex));
+    set => UpdateStringField(ref _GetSelectedItemIndex, value);
   }
   private String? _GetSelectedItemIndex;
 
@@ -373,7 +373,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -385,7 +385,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -397,7 +397,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -409,7 +409,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? IdMso
   {
     get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
+    set => UpdateStringField(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -421,7 +421,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Screentip
   {
     get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value, nameof(Screentip));
+    set => UpdateStringField(ref _Screentip, value);
   }
   private String? _Screentip;
 
@@ -433,7 +433,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetScreentip
   {
     get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
-    set => UpdateStringField(ref _GetScreentip, value, nameof(GetScreentip));
+    set => UpdateStringField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
 
@@ -445,7 +445,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Supertip
   {
     get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value, nameof(Supertip));
+    set => UpdateStringField(ref _Supertip, value);
   }
   private String? _Supertip;
 
@@ -457,7 +457,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetSupertip
   {
     get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
-    set => UpdateStringField(ref _GetSupertip, value, nameof(GetSupertip));
+    set => UpdateStringField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
 
@@ -469,7 +469,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -481,7 +481,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -493,7 +493,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? InsertAfterMso
   {
     get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
+    set => UpdateStringField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -505,7 +505,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? InsertBeforeMso
   {
     get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
+    set => UpdateStringField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -517,7 +517,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? InsertAfterQualifiedId
   {
     get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
+    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -529,7 +529,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? InsertBeforeQualifiedId
   {
     get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
+    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -541,7 +541,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -553,7 +553,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -565,7 +565,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? Keytip
   {
     get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value, nameof(Keytip));
+    set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -577,7 +577,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetKeytip
   {
     get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value, nameof(GetKeytip));
+    set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -589,7 +589,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? ShowLabel
   {
     get => _ShowLabel ??= GetValueProperty<bool>(GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value, nameof(ShowLabel));
+    set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
 
@@ -601,7 +601,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetShowLabel
   {
     get => _GetShowLabel ??= GetStringProperty(GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value, nameof(GetShowLabel));
+    set => UpdateStringField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 
@@ -613,7 +613,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public Boolean? ShowImage
   {
     get => _ShowImage ??= GetValueProperty<bool>(GetBackstageElement()?.ShowImage);
-    set => UpdateField(ref _ShowImage, value, nameof(ShowImage));
+    set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
 
@@ -625,7 +625,7 @@ public partial class Gallery: ModelElement<DXO10CUI.Gallery>
   public String? GetShowImage
   {
     get => _GetShowImage ??= GetStringProperty(GetBackstageElement()?.GetShowImage);
-    set => UpdateStringField(ref _GetShowImage, value, nameof(GetShowImage));
+    set => UpdateStringField(ref _GetShowImage, value);
   }
   private String? _GetShowImage;
 }

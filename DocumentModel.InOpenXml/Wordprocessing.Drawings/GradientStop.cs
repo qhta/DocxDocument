@@ -17,7 +17,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   public Int32? StopPosition
   {
     get => _StopPosition ??= GetValueProperty<int>(GetBackstageElement()?.StopPosition);
-    set => UpdateField(ref _StopPosition, value, nameof(StopPosition));
+    set => UpdateField(ref _StopPosition, value);
   }
 
   private Int32? _StopPosition;
@@ -25,7 +25,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   /// <summary>
   /// The RGB color value for the gradient stop, allowing precise color specification.
   /// </summary>
-  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value, nameof(RgbColor)); }
+  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
 
   private RgbColorHex? _RgbColor;
 
@@ -37,7 +37,7 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   public SchemeColor? SchemeColor
   {
     get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
-    set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor));
+    set => UpdateField(ref _SchemeColor, value);
   }
 
   private SchemeColor? _SchemeColor;

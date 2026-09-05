@@ -19,7 +19,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -32,7 +32,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   public TransformGroup? TransformGroup
   {
     get => GetProperty<TransformGroup>(ref _TransformGroup, GetBackstageElement()?.TransformGroup);
-    set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
+    set => UpdateField(ref _TransformGroup, value);
   }
 
   private TransformGroup? _TransformGroup;
@@ -40,21 +40,21 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// Fill settings for the group shape, specifying color, gradient, or pattern fills.
   /// </summary>
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value, nameof(Fill)); }
+  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
 
   /// <summary>
   /// List of visual effects applied to the group shape, such as shadows, glows, and reflections.
   /// </summary>
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value, nameof(EffectList)); }
+  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
 
   /// <summary>
   /// Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering on the group shape.
   /// </summary>
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value, nameof(EffectDag)); }
+  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
 
@@ -64,7 +64,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -75,7 +75,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

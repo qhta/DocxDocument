@@ -16,7 +16,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? SmtClean
   {
     get => GetElement<bool?, DXD.Outline>(ref _SmtClean, GetBackstageElement());
-    set => UpdateField(ref _SmtClean, value, nameof(SmtClean));
+    set => UpdateField(ref _SmtClean, value);
   }
 
   private bool? _SmtClean;
@@ -29,7 +29,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public UInt32? SmtId
   {
     get => GetElement<UInt32?, DXD.NoFill>(ref _SmtId, GetBackstageElement());
-    set => UpdateField(ref _SmtId, value, nameof(SmtId));
+    set => UpdateField(ref _SmtId, value);
   }
 
   private UInt32? _SmtId;
@@ -42,7 +42,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? Kumimoji
   {
     get => _Kumimoji ??= GetValueProperty<bool>(GetBackstageElement()?.Kumimoji);
-    set => UpdateField(ref _Kumimoji, value, nameof(Kumimoji));
+    set => UpdateField(ref _Kumimoji, value);
   }
 
   private bool? _Kumimoji;
@@ -55,7 +55,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public string? Language
   {
     get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
-    set => UpdateStringField(ref _Language, value, nameof(Language));
+    set => UpdateStringField(ref _Language, value);
   }
 
   private string? _Language;
@@ -68,7 +68,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public string? AlternativeLanguage
   {
     get => _AlternativeLanguage ??= GetStringProperty(GetBackstageElement()?.AlternativeLanguage);
-    set => UpdateStringField(ref _AlternativeLanguage, value, nameof(AlternativeLanguage));
+    set => UpdateStringField(ref _AlternativeLanguage, value);
   }
 
   private string? _AlternativeLanguage;
@@ -81,7 +81,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Int32? FontSize
   {
     get => _FontSize ??= GetValueProperty<int>(GetBackstageElement()?.FontSize);
-    set => UpdateField(ref _FontSize, value, nameof(FontSize));
+    set => UpdateField(ref _FontSize, value);
   }
 
   private Int32? _FontSize;
@@ -94,7 +94,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? Bold
   {
     get => _Bold ??= GetValueProperty<bool>(GetBackstageElement()?.Bold);
-    set => UpdateField(ref _Bold, value, nameof(Bold));
+    set => UpdateField(ref _Bold, value);
   }
 
   private bool? _Bold;
@@ -107,7 +107,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? Italic
   {
     get => _Italic ??= GetValueProperty<bool>(GetBackstageElement()?.Italic);
-    set => UpdateField(ref _Italic, value, nameof(Italic));
+    set => UpdateField(ref _Italic, value);
   }
 
   private bool? _Italic;
@@ -120,7 +120,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextUnderline? Underline
   {
     get => _Underline ??= GetValueProperty<TextUnderline>(GetBackstageElement()?.Underline);
-    set => UpdateField(ref _Underline, value, nameof(Underline));
+    set => UpdateField(ref _Underline, value);
   }
 
   private TextUnderline? _Underline;
@@ -133,7 +133,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextStrike? Strike
   {
     get => _Strike ??= GetValueProperty<TextStrike>(GetBackstageElement()?.Strike);
-    set => UpdateField(ref _Strike, value, nameof(Strike));
+    set => UpdateField(ref _Strike, value);
   }
 
   private TextStrike? _Strike;
@@ -146,7 +146,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Int32? Kerning
   {
     get => _Kerning ??= GetValueProperty<int>(GetBackstageElement()?.Kerning);
-    set => UpdateField(ref _Kerning, value, nameof(Kerning));
+    set => UpdateField(ref _Kerning, value);
   }
 
   private Int32? _Kerning;
@@ -159,7 +159,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextCaps? Capital
   {
     get => _Capital ??= GetValueProperty<TextCaps>(GetBackstageElement()?.Capital);
-    set => UpdateField(ref _Capital, value, nameof(Capital));
+    set => UpdateField(ref _Capital, value);
   }
 
   private TextCaps? _Capital;
@@ -172,7 +172,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Int32? Spacing
   {
     get => _Spacing ??= GetValueProperty<int>(GetBackstageElement()?.Spacing);
-    set => UpdateField(ref _Spacing, value, nameof(Spacing));
+    set => UpdateField(ref _Spacing, value);
   }
 
   private Int32? _Spacing;
@@ -185,7 +185,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? NormalizeHeight
   {
     get => _NormalizeHeight ??= GetValueProperty<bool>(GetBackstageElement()?.NormalizeHeight);
-    set => UpdateField(ref _NormalizeHeight, value, nameof(NormalizeHeight));
+    set => UpdateField(ref _NormalizeHeight, value);
   }
 
   private bool? _NormalizeHeight;
@@ -198,7 +198,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Int32? Baseline
   {
     get => _Baseline ??= GetValueProperty<int>(GetBackstageElement()?.Baseline);
-    set => UpdateField(ref _Baseline, value, nameof(Baseline));
+    set => UpdateField(ref _Baseline, value);
   }
 
   private Int32? _Baseline;
@@ -211,7 +211,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? NoProof
   {
     get => _NoProof ??= GetValueProperty<bool>(GetBackstageElement()?.NoProof);
-    set => UpdateField(ref _NoProof, value, nameof(NoProof));
+    set => UpdateField(ref _NoProof, value);
   }
 
   private bool? _NoProof;
@@ -224,7 +224,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? Dirty
   {
     get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
-    set => UpdateField(ref _Dirty, value, nameof(Dirty));
+    set => UpdateField(ref _Dirty, value);
   }
 
   private bool? _Dirty;
@@ -237,7 +237,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? SpellingError
   {
     get => _SpellingError ??= GetValueProperty<bool>(GetBackstageElement()?.SpellingError);
-    set => UpdateField(ref _SpellingError, value, nameof(SpellingError));
+    set => UpdateField(ref _SpellingError, value);
   }
 
   private bool? _SpellingError;
@@ -250,7 +250,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? SmartTagClean
   {
     get => _SmartTagClean ??= GetValueProperty<bool>(GetBackstageElement()?.SmartTagClean);
-    set => UpdateField(ref _SmartTagClean, value, nameof(SmartTagClean));
+    set => UpdateField(ref _SmartTagClean, value);
   }
 
   private bool? _SmartTagClean;
@@ -263,7 +263,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public UInt32? SmartTagId
   {
     get => _SmartTagId ??= GetValueProperty<uint>(GetBackstageElement()?.SmartTagId);
-    set => UpdateField(ref _SmartTagId, value, nameof(SmartTagId));
+    set => UpdateField(ref _SmartTagId, value);
   }
 
   private UInt32? _SmartTagId;
@@ -276,7 +276,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public string? Bookmark
   {
     get => _Bookmark ??= GetStringProperty(GetBackstageElement()?.Bookmark);
-    set => UpdateStringField(ref _Bookmark, value, nameof(Bookmark));
+    set => UpdateStringField(ref _Bookmark, value);
   }
 
   private string? _Bookmark;
@@ -289,7 +289,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public LineProperties? Outline
   {
     get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
-    set => UpdateField(ref _Outline, value, nameof(Outline));
+    set => UpdateField(ref _Outline, value);
   }
 
   private LineProperties? _Outline;
@@ -302,7 +302,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Fill? Fill
   {
     get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value, nameof(Fill));
+    set => UpdateField(ref _Fill, value);
   }
 
   private Fill? _Fill;
@@ -315,7 +315,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value, nameof(EffectList));
+    set => UpdateField(ref _EffectList, value);
   }
 
   private EffectList? _EffectList;
@@ -328,7 +328,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
+    set => UpdateField(ref _EffectDag, value);
   }
 
   private EffectDag? _EffectDag;
@@ -341,7 +341,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Highlight? Highlight
   {
     get => GetElement<Highlight, DXD.Highlight>(ref _Highlight, GetBackstageElement());
-    set => UpdateField(ref _Highlight, value, nameof(Highlight));
+    set => UpdateField(ref _Highlight, value);
   }
 
   private Highlight? _Highlight;
@@ -354,7 +354,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? UnderlineFollowsText
   {
     get => GetElement<bool?, DXD.UnderlineFollowsText>(ref _UnderlineFollowsText, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFollowsText, value, nameof(UnderlineFollowsText));
+    set => UpdateField(ref _UnderlineFollowsText, value);
   }
 
   private bool? _UnderlineFollowsText;
@@ -367,7 +367,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? UnderlineFillText
   {
     get => GetElement<bool?, DXD.UnderlineFillText>(ref _UnderlineFillText, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFillText, value, nameof(UnderlineFillText));
+    set => UpdateField(ref _UnderlineFillText, value);
   }
 
   private bool? _UnderlineFillText;
@@ -380,7 +380,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public Fill? UnderlineFill
   {
     get => GetElement<Fill, DXD.UnderlineFill>(ref _UnderlineFill, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFill, value, nameof(UnderlineFill));
+    set => UpdateField(ref _UnderlineFill, value);
   }
 
   private Fill? _UnderlineFill;
@@ -393,7 +393,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? LatinFont
   {
     get => GetElement<TextFontType, DXD.LatinFont>(ref _LatinFont, GetBackstageElement());
-    set => UpdateField(ref _LatinFont, value, nameof(LatinFont));
+    set => UpdateField(ref _LatinFont, value);
   }
 
   private TextFontType? _LatinFont;
@@ -406,7 +406,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? EastAsianFont
   {
     get => GetElement<TextFontType, DXD.EastAsianFont>(ref _EastAsianFont, GetBackstageElement());
-    set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont));
+    set => UpdateField(ref _EastAsianFont, value);
   }
 
   private TextFontType? _EastAsianFont;
@@ -419,7 +419,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? ComplexScriptFont
   {
     get => GetElement<TextFontType, DXD.ComplexScriptFont>(ref _ComplexScriptFont, GetBackstageElement());
-    set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont));
+    set => UpdateField(ref _ComplexScriptFont, value);
   }
 
   private TextFontType? _ComplexScriptFont;
@@ -432,7 +432,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public TextFontType? SymbolFont
   {
     get => GetElement<TextFontType, DXD.SymbolFont>(ref _SymbolFont, GetBackstageElement());
-    set => UpdateField(ref _SymbolFont, value, nameof(SymbolFont));
+    set => UpdateField(ref _SymbolFont, value);
   }
 
   private TextFontType? _SymbolFont;
@@ -445,7 +445,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => GetElement<HyperlinkOnClick, DXD.HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement());
-    set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick));
+    set => UpdateField(ref _HyperlinkOnClick, value);
   }
 
   private HyperlinkOnClick? _HyperlinkOnClick;
@@ -458,7 +458,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
     get => GetElement<HyperlinkOnMouseOver, DXD.HyperlinkOnMouseOver>(ref _HyperlinkOnMouseOver, GetBackstageElement());
-    set => UpdateField(ref _HyperlinkOnMouseOver, value, nameof(HyperlinkOnMouseOver));
+    set => UpdateField(ref _HyperlinkOnMouseOver, value);
   }
 
   private HyperlinkOnMouseOver? _HyperlinkOnMouseOver;
@@ -471,7 +471,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public bool? RightToLeft
   {
     get => GetElement<bool?, DXD.RightToLeft>(ref _RightToLeft, GetBackstageElement());
-    set => UpdateField(ref _RightToLeft, value, nameof(RightToLeft));
+    set => UpdateField(ref _RightToLeft, value);
   }
 
   private bool? _RightToLeft;
@@ -484,7 +484,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

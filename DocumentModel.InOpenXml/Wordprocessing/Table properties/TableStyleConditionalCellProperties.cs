@@ -10,30 +10,30 @@ public partial class TableStyleConditionalCellProperties : ModelElement //<DXO10
   /// <summary>
   /// Table cell borders, specifying the style and appearance of cell edges.
   /// </summary>
-  public TableCellBorders? TableCellBorders { get => _TableCellBorders; set => UpdateField(ref _TableCellBorders, value, nameof(TableCellBorders)); }
+  public TableCellBorders? TableCellBorders { get => _TableCellBorders; set => UpdateField(ref _TableCellBorders, value); }
   private TableCellBorders? _TableCellBorders;
 
   /// <summary>
   /// Shading applied to the table cell, specifying background and pattern formatting.
   /// </summary>
-  public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value, nameof(Shading)); }
+  public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value); }
   private Shading? _Shading;
 
   /// <summary>
   /// Indicates whether text wrapping is disabled for the cell.
   /// </summary>
-  public bool? NoWrap { get => _NoWrap; set => UpdateField(ref _NoWrap, value, nameof(NoWrap)); }
+  public bool? NoWrap { get => _NoWrap; set => UpdateField(ref _NoWrap, value); }
   private bool? _NoWrap;
 
   /// <summary>
   /// Margins for the table cell, specifying padding on each side.
   /// </summary>
-  public TableCellMargin? TableCellMargin { get => _TableCellMargin; set => UpdateField(ref _TableCellMargin, value, nameof(TableCellMargin)); }
+  public TableCellMargin? TableCellMargin { get => _TableCellMargin; set => UpdateField(ref _TableCellMargin, value); }
   private TableCellMargin? _TableCellMargin;
 
   /// <summary>
   /// Vertical alignment of content within the table cell.
   /// </summary>
-  public TableVerticalAlignment? TableCellVerticalAlignment { get => _TableCellVerticalAlignment; set => UpdateField(ref _TableCellVerticalAlignment, value, nameof(TableCellVerticalAlignment)); }
+  public TableVerticalAlignment? TableCellVerticalAlignment { get => _TableCellVerticalAlignment; set => UpdateField(ref _TableCellVerticalAlignment, value); }
   private TableVerticalAlignment? _TableCellVerticalAlignment;
 }

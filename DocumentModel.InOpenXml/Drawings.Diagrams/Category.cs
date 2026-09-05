@@ -16,7 +16,7 @@ public partial class Category : ModelElement<DXDD.Category>
   public string? Type
   {
     get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value, nameof(Type));
+    set => UpdateStringField(ref _Type, value);
   }
   private string? _Type;
 
@@ -28,7 +28,7 @@ public partial class Category : ModelElement<DXDD.Category>
   public UInt32? Priority
   {
     get => _Priority ??= GetValueProperty<uint>(GetBackstageElement()?.Priority);
-    set => UpdateField(ref _Priority, value, nameof(Priority));
+    set => UpdateField(ref _Priority, value);
   }
   private UInt32? _Priority;
 }

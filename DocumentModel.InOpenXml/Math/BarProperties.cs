@@ -17,7 +17,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   public VerticalJustification? Position
   {
     get => _Position ??= GetValueProperty<VerticalJustification>(GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    set => UpdateField(ref _Position, value);
   }
 
   private VerticalJustification? _Position;
@@ -30,7 +30,7 @@ public partial class BarProperties: ModelElement<DXM.BarProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
+    set => UpdateField(ref _ControlProperties, value);
   }
 
   private ControlProperties? _ControlProperties;

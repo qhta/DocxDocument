@@ -25,7 +25,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public string? Macro
   {
     get => _Macro ??= GetStringProperty(GetBackstageElement()?.Macro);
-    set => UpdateStringField(ref _Macro, value, nameof(Macro));
+    set => UpdateStringField(ref _Macro, value);
   }
 
   private string? _Macro;
@@ -38,7 +38,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public bool? Published
   {
     get => _Published ??= GetValueProperty<bool>(GetBackstageElement()?.Published);
-    set => UpdateField(ref _Published, value, nameof(Published));
+    set => UpdateField(ref _Published, value);
   }
 
   private bool? _Published;
@@ -51,7 +51,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public Style? Style
   {
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
-    set => UpdateField(ref _Style, value, nameof(Style));
+    set => UpdateField(ref _Style, value);
   }
 
   private Style? _Style;
@@ -65,7 +65,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   {
     get => GetElement<NonVisualPictureProperties, DXDCD.NonVisualPictureProperties>(
       ref _NonVisualPictureProperties, GetBackstageElement());
-    set => UpdateField(ref _NonVisualPictureProperties, value, nameof(NonVisualPictureProperties));
+    set => UpdateField(ref _NonVisualPictureProperties, value);
   }
 
   private NonVisualPictureProperties? _NonVisualPictureProperties;
@@ -78,7 +78,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public BlipFill? BlipFill
   {
     get => GetElement<BlipFill, DXDCD.BlipFill>(ref _BlipFill, GetBackstageElement());
-    set => UpdateField(ref _BlipFill, value, nameof(BlipFill));
+    set => UpdateField(ref _BlipFill, value);
   }
 
   private BlipFill? _BlipFill;
@@ -91,7 +91,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;

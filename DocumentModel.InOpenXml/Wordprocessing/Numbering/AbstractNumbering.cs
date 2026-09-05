@@ -37,7 +37,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public Int32? AbstractNumId
   {
     get => _abstractNumId ??= GetValueProperty<int>(GetBackstageElement()?.AbstractNumberId);
-    set => UpdateField(ref _abstractNumId, value, nameof(AbstractNumId));
+    set => UpdateField(ref _abstractNumId, value);
   }
   private Int32? _abstractNumId;
 
@@ -51,7 +51,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public HexInt? NsId
   {
     get => _NsId ??= GetValueProperty<HexInt>(GetBackstageElement()?.Nsid);
-    set => UpdateField(ref _NsId, value, nameof(NsId));
+    set => UpdateField(ref _NsId, value);
   }
   private HexInt? _NsId;
 
@@ -65,7 +65,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? Name
   {
     get => _name ??= GetStringProperty(GetBackstageElement()?.AbstractNumDefinitionName);
-    set => UpdateStringField(ref _name, value, nameof(Name));
+    set => UpdateStringField(ref _name, value);
   }
   private string? _name;
 
@@ -80,7 +80,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public MultiLevel? MultiLevelType
   {
     get => _MultiLevelType ??= GetValueProperty<MultiLevel>(GetBackstageElement()?.MultiLevelType);
-    set => UpdateField(ref _MultiLevelType, value, nameof(MultiLevelType));
+    set => UpdateField(ref _MultiLevelType, value);
   }
   private MultiLevel? _MultiLevelType;
 
@@ -93,7 +93,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public HexInt? TemplateCode
   {
     get => _TemplateCode ??= GetValueProperty<HexInt>(GetBackstageElement()?.TemplateCode);
-    set => UpdateField(ref _TemplateCode, value, nameof(TemplateCode));
+    set => UpdateField(ref _TemplateCode, value);
   }
   private HexInt? _TemplateCode;
 
@@ -106,7 +106,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? StyleLink
   {
     get => _StyleLink ??= GetStringProperty(GetBackstageElement()?.StyleLink);
-    set => UpdateStringField(ref _StyleLink, value, nameof(StyleLink));
+    set => UpdateStringField(ref _StyleLink, value);
   }
   private string? _StyleLink;
 
@@ -120,7 +120,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? NumberingStyleLink
   {
     get => _NumberingStyleLink ??= GetStringProperty(GetBackstageElement()?.NumberingStyleLink);
-    set => UpdateStringField(ref _NumberingStyleLink, value, nameof(NumberingStyleLink));
+    set => UpdateStringField(ref _NumberingStyleLink, value);
   }
   private string? _NumberingStyleLink;
 
@@ -139,7 +139,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
         _Levels = new NumberingLevels(this);
       return _Levels;
     }
-    set => UpdateField(ref _Levels, value, nameof(Levels));
+    set => UpdateField(ref _Levels, value);
   }
   private NumberingLevels? _Levels;
 

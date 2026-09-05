@@ -17,7 +17,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public DateTime? FullDate
   {
     get => _FullDate ??= GetValueProperty<DateTime>(GetBackstageElement()?.FullDate);
-    set => UpdateField(ref _FullDate, value, nameof(FullDate));
+    set => UpdateField(ref _FullDate, value);
   }
 
   private DateTime? _FullDate;
@@ -30,7 +30,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public string? DateFormat
   {
     get => _DateFormat ??= GetStringProperty(GetBackstageElement()?.DateFormat);
-    set => UpdateStringField(ref _DateFormat, value, nameof(DateFormat));
+    set => UpdateStringField(ref _DateFormat, value);
   }
 
   private string? _DateFormat;
@@ -43,7 +43,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public string? LanguageId
   {
     get => _LanguageId ??= GetStringProperty(GetBackstageElement()?.LanguageId);
-    set => UpdateStringField(ref _LanguageId, value, nameof(LanguageId));
+    set => UpdateStringField(ref _LanguageId, value);
   }
 
   private string? _LanguageId;
@@ -56,7 +56,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public DateFormat? SdtDateMappingType
   {
     get => _SdtDateMappingType ??= GetValueProperty<DateFormat>(GetBackstageElement()?.SdtDateMappingType);
-    set => UpdateField(ref _SdtDateMappingType, value, nameof(SdtDateMappingType));
+    set => UpdateField(ref _SdtDateMappingType, value);
   }
 
   private DateFormat? _SdtDateMappingType;
@@ -69,7 +69,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public Calendar? Calendar
   {
     get => _Calendar ??= GetValueProperty<Calendar>(GetBackstageElement()?.Calendar);
-    set => UpdateField(ref _Calendar, value, nameof(Calendar));
+    set => UpdateField(ref _Calendar, value);
   }
 
   private Calendar? _Calendar;

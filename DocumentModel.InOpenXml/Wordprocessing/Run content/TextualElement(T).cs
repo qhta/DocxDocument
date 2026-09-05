@@ -10,7 +10,7 @@ public abstract partial class TextualElement<T> : ModelElement<T>, ITextualEleme
   /// <summary>
   /// Indicates whether this textual element is deleted.
   /// </summary>
-  public bool? IsDeleted { get => _IsDeleted; set => UpdateField(ref _IsDeleted, value, nameof(IsDeleted)); }
+  public bool? IsDeleted { get => _IsDeleted; set => UpdateField(ref _IsDeleted, value); }
   private bool? _IsDeleted;
 
   /// <summary>

@@ -16,7 +16,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   public string? EventDocNewXsdString
   {
     get => _EventDocNewXsdString ??= GetStringProperty(GetBackstageElement()?.EventDocNewXsdString);
-    set => UpdateStringField(ref _EventDocNewXsdString, value, nameof(EventDocNewXsdString));
+    set => UpdateStringField(ref _EventDocNewXsdString, value);
   }
 
   private string? _EventDocNewXsdString;
@@ -29,7 +29,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   public string? EventDocOpenXsdString
   {
     get => _EventDocOpenXsdString ??= GetStringProperty(GetBackstageElement()?.EventDocOpenXsdString);
-    set => UpdateStringField(ref _EventDocOpenXsdString, value, nameof(EventDocOpenXsdString));
+    set => UpdateStringField(ref _EventDocOpenXsdString, value);
   }
 
   private string? _EventDocOpenXsdString;
@@ -42,7 +42,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   public string? EventDocCloseXsdString
   {
     get => _EventDocCloseXsdString ??= GetStringProperty(GetBackstageElement()?.EventDocCloseXsdString);
-    set => UpdateStringField(ref _EventDocCloseXsdString, value, nameof(EventDocCloseXsdString));
+    set => UpdateStringField(ref _EventDocCloseXsdString, value);
   }
 
   private string? _EventDocCloseXsdString;
@@ -55,7 +55,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   public string? EventDocSyncXsdString
   {
     get => _EventDocSyncXsdString ??= GetStringProperty(GetBackstageElement()?.EventDocSyncXsdString);
-    set => UpdateStringField(ref _EventDocSyncXsdString, value, nameof(EventDocSyncXsdString));
+    set => UpdateStringField(ref _EventDocSyncXsdString, value);
   }
 
   private string? _EventDocSyncXsdString;
@@ -69,7 +69,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocXmlAfterInsertXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocXmlAfterInsertXsdString);
-    set => UpdateStringField(ref _EventDocXmlAfterInsertXsdString, value, nameof(EventDocXmlAfterInsertXsdString));
+    set => UpdateStringField(ref _EventDocXmlAfterInsertXsdString, value);
   }
 
   private string? _EventDocXmlAfterInsertXsdString;
@@ -83,7 +83,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocXmlBeforeDeleteXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocXmlBeforeDeleteXsdString);
-    set => UpdateStringField(ref _EventDocXmlBeforeDeleteXsdString, value, nameof(EventDocXmlBeforeDeleteXsdString));
+    set => UpdateStringField(ref _EventDocXmlBeforeDeleteXsdString, value);
   }
 
   private string? _EventDocXmlBeforeDeleteXsdString;
@@ -97,8 +97,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocContentControlAfterInsertXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocContentControlAfterInsertXsdString);
-    set => UpdateStringField(ref _EventDocContentControlAfterInsertXsdString, value,
-      nameof(EventDocContentControlAfterInsertXsdString));
+    set => UpdateStringField(ref _EventDocContentControlAfterInsertXsdString, value);
   }
 
   private string? _EventDocContentControlAfterInsertXsdString;
@@ -112,8 +111,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocContentControlBeforeDeleteXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocContentControlBeforeDeleteXsdString);
-    set => UpdateStringField(ref _EventDocContentControlBeforeDeleteXsdString, value,
-      nameof(EventDocContentControlBeforeDeleteXsdString));
+    set => UpdateStringField(ref _EventDocContentControlBeforeDeleteXsdString, value);
   }
 
   private string? _EventDocContentControlBeforeDeleteXsdString;
@@ -127,8 +125,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocContentControlOnExistXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocContentControlOnExistXsdString);
-    set => UpdateStringField(ref _EventDocContentControlOnExistXsdString, value,
-      nameof(EventDocContentControlOnExistXsdString));
+    set => UpdateStringField(ref _EventDocContentControlOnExistXsdString, value);
   }
 
   private string? _EventDocContentControlOnExistXsdString;
@@ -142,8 +139,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocContentControlOnEnterXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocContentControlOnEnterXsdString);
-    set => UpdateStringField(ref _EventDocContentControlOnEnterXsdString, value,
-      nameof(EventDocContentControlOnEnterXsdString));
+    set => UpdateStringField(ref _EventDocContentControlOnEnterXsdString, value);
   }
 
   private string? _EventDocContentControlOnEnterXsdString;
@@ -156,7 +152,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   public string? EventDocStoreUpdateXsdString
   {
     get => _EventDocStoreUpdateXsdString ??= GetStringProperty(GetBackstageElement()?.EventDocStoreUpdateXsdString);
-    set => UpdateStringField(ref _EventDocStoreUpdateXsdString, value, nameof(EventDocStoreUpdateXsdString));
+    set => UpdateStringField(ref _EventDocStoreUpdateXsdString, value);
   }
 
   private string? _EventDocStoreUpdateXsdString;
@@ -170,8 +166,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocContentControlUpdateXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocContentControlUpdateXsdString);
-    set => UpdateStringField(ref _EventDocContentControlUpdateXsdString, value,
-      nameof(EventDocContentControlUpdateXsdString));
+    set => UpdateStringField(ref _EventDocContentControlUpdateXsdString, value);
   }
 
   private string? _EventDocContentControlUpdateXsdString;
@@ -185,8 +180,7 @@ public class DocEvents: ModelElement<DXOW.DocEvents>
   {
     get => _EventDocBuildingBlockAfterInsertXsdString ??=
       GetStringProperty(GetBackstageElement()?.EventDocBuildingBlockAfterInsertXsdString);
-    set => UpdateStringField(ref _EventDocBuildingBlockAfterInsertXsdString, value,
-      nameof(EventDocBuildingBlockAfterInsertXsdString));
+    set => UpdateStringField(ref _EventDocBuildingBlockAfterInsertXsdString, value);
   }
 
   private string? _EventDocBuildingBlockAfterInsertXsdString;

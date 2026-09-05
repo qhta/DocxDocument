@@ -25,7 +25,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -38,7 +38,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public CaptionPosition? Position
   {
     get => _Position ??= GetValueProperty<CaptionPosition>(GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    set => UpdateField(ref _Position, value);
   }
 
   private CaptionPosition? _Position;
@@ -54,7 +54,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public bool? ChapterNumber
   {
     get => _ChapterNumber ??= GetValueProperty<bool>(GetBackstageElement()?.ChapterNumber);
-    set => UpdateField(ref _ChapterNumber, value, nameof(ChapterNumber));
+    set => UpdateField(ref _ChapterNumber, value);
   }
 
   private bool? _ChapterNumber;
@@ -69,7 +69,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public int? Heading
   {
     get => _Heading ??= GetValueProperty<int>(GetBackstageElement()?.Heading);
-    set => UpdateField(ref _Heading, value, nameof(Heading));
+    set => UpdateField(ref _Heading, value);
   }
 
   private int? _Heading;
@@ -84,7 +84,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public bool? NoLabel
   {
     get => _NoLabel ??= GetValueProperty<bool>(GetBackstageElement()?.NoLabel);
-    set => UpdateField(ref _NoLabel, value, nameof(NoLabel));
+    set => UpdateField(ref _NoLabel, value);
   }
 
   private bool? _NoLabel;
@@ -97,7 +97,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public NumberFormat? NumberFormat
   {
     get => _NumberFormat ??= GetValueProperty<NumberFormat>(GetBackstageElement()?.NumberFormat);
-    set => UpdateField(ref _NumberFormat, value, nameof(NumberFormat));
+    set => UpdateField(ref _NumberFormat, value);
   }
 
   private NumberFormat? _NumberFormat;
@@ -119,7 +119,7 @@ public partial class CaptionDefinition: ModelElement<DXW.Caption>
   public ChapterSeparator? Separator
   {
     get => _Separator ??= GetValueProperty<ChapterSeparator>(GetBackstageElement()?.Separator);
-    set => UpdateField(ref _Separator, value, nameof(Separator));
+    set => UpdateField(ref _Separator, value);
   }
 
   private ChapterSeparator? _Separator;

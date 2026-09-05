@@ -10,24 +10,24 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  /// <summary>
  /// Specifies a custom display unit value for the axis.
  /// </summary>
- public Double? CustomDisplayUnit { get => _CustomDisplayUnit; set => UpdateField(ref _CustomDisplayUnit, value, nameof(CustomDisplayUnit)); }
+ public Double? CustomDisplayUnit { get => _CustomDisplayUnit; set => UpdateField(ref _CustomDisplayUnit, value); }
  private Double? _CustomDisplayUnit;
 
  /// <summary>
  /// Specifies a built-in display unit for the axis.
  /// </summary>
- public BuiltInUnit? BuiltInUnit { get => _BuiltInUnit; set => UpdateField(ref _BuiltInUnit, value, nameof(BuiltInUnit)); }
+ public BuiltInUnit? BuiltInUnit { get => _BuiltInUnit; set => UpdateField(ref _BuiltInUnit, value); }
  private BuiltInUnit? _BuiltInUnit;
 
  /// <summary>
  /// Specifies the display units label configuration.
  /// </summary>
- public DisplayUnitsLabel? DisplayUnitsLabel { get => _DisplayUnitsLabel; set => UpdateField(ref _DisplayUnitsLabel, value, nameof(DisplayUnitsLabel)); }
+ public DisplayUnitsLabel? DisplayUnitsLabel { get => _DisplayUnitsLabel; set => UpdateField(ref _DisplayUnitsLabel, value); }
  private DisplayUnitsLabel? _DisplayUnitsLabel;
 
  /// <summary>
  /// Specifies the extension list for additional display unit settings.
  /// </summary>
- public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+ public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private IExtensionList? _ExtensionList;
 }

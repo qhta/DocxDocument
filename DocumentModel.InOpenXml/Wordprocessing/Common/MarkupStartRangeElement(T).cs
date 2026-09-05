@@ -16,14 +16,14 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   { 
     get => _DisplacedByCustomXml 
       ??= GetValueProperty<DisplacedByCustomXml>(GetBackstageElement(), "DisplacedByCustomXml"); 
-    set => UpdateField(ref _DisplacedByCustomXml, value, nameof(DisplacedByCustomXml)); 
+    set => UpdateField(ref _DisplacedByCustomXml, value); 
   }
   private DisplacedByCustomXml? _DisplacedByCustomXml;
 
   /// <summary>
   ///   The element that forms the matching pair for this markup range start element, if one exists (e.g., the corresponding range end element).
   /// </summary>
-  public MarkupEndRangeElement<T2, T1>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value, nameof(PairedElement)); }
+  public MarkupEndRangeElement<T2, T1>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value); }
   private MarkupEndRangeElement<T2, T1>? _PairedElement;
 
   /// <summary>
@@ -33,7 +33,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   public int? Id
   {
     get => _Id ??= GetValueProperty<int>(GetBackstageElement(), "Id"); 
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
   private int? _Id;
 
@@ -44,7 +44,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   public string? Author
   {
     get => GetStringProperty(ref _Author,GetBackstageElement(), "Author"); 
-    set => UpdateStringField(ref _Author, value, nameof(Author));
+    set => UpdateStringField(ref _Author, value);
   }
   private string? _Author;
 
@@ -55,7 +55,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   public DateTime? Date
   {
     get => _Date ??= GetValueProperty<DateTime>(GetBackstageElement(), "Date"); 
-    set => UpdateField(ref _Date, value, nameof(Date));
+    set => UpdateField(ref _Date, value);
   }
   private DateTime? _Date;
 }

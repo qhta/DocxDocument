@@ -19,7 +19,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -32,7 +32,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   public string? RelationshipId
   {
     get => _RelationshipId ??= GetStringProperty(GetBackstageElement()?.RelationshipId);
-    set => UpdateStringField(ref _RelationshipId, value, nameof(RelationshipId));
+    set => UpdateStringField(ref _RelationshipId, value);
   }
 
   private string? _RelationshipId;
@@ -46,8 +46,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   {
     get => GetProperty<WordNonVisualContentPartShapeProperties>(ref _WordNonVisualContentPartShapeProperties, GetBackstageElement()
         ?.WordNonVisualContentPartShapeProperties);
-    set => UpdateField(ref _WordNonVisualContentPartShapeProperties, value,
-      nameof(WordNonVisualContentPartShapeProperties));
+    set => UpdateField(ref _WordNonVisualContentPartShapeProperties, value);
   }
 
   private WordNonVisualContentPartShapeProperties? _WordNonVisualContentPartShapeProperties;
@@ -60,7 +59,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Transform2D? _Transform2D;
@@ -73,7 +72,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -16,7 +16,7 @@ public partial class CameraTool: ModelElement<DXO10D.CameraTool>
   public string? CellRange
   {
     get => _CellRange ??= GetStringProperty(GetBackstageElement()?.CellRange);
-    set => UpdateStringField(ref _CellRange, value, nameof(CellRange));
+    set => UpdateStringField(ref _CellRange, value);
   }
 
   private string? _CellRange;
@@ -29,7 +29,7 @@ public partial class CameraTool: ModelElement<DXO10D.CameraTool>
   public string? ShapeId
   {
     get => _ShapeId ??= GetStringProperty(GetBackstageElement()?.ShapeId);
-    set => UpdateStringField(ref _ShapeId, value, nameof(ShapeId));
+    set => UpdateStringField(ref _ShapeId, value);
   }
 
   private string? _ShapeId;

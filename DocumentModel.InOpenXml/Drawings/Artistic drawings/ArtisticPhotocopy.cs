@@ -14,7 +14,7 @@ public partial class ArtisticPhotocopy: ModelElement<DXO10D.ArtisticPhotocopy>
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticPhotocopy: ModelElement<DXO10D.ArtisticPhotocopy>
   public Int32? Detail
   {
     get => _Detail ??= GetValueProperty<int>(GetBackstageElement()?.Detail);
-    set => UpdateField(ref _Detail, value, nameof(Detail));
+    set => UpdateField(ref _Detail, value);
   }
 
   private Int32? _Detail;

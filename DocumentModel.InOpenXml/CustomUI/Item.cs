@@ -18,7 +18,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -30,7 +30,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -42,7 +42,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? Image
   {
     get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value, nameof(Image));
+    set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
 
@@ -54,7 +54,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? ImageMso
   {
     get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value, nameof(ImageMso));
+    set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -66,7 +66,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? Screentip
   {
     get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value, nameof(Screentip));
+    set => UpdateStringField(ref _Screentip, value);
   }
   private String? _Screentip;
 
@@ -78,7 +78,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   public String? Supertip
   {
     get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value, nameof(Supertip));
+    set => UpdateStringField(ref _Supertip, value);
   }
   private String? _Supertip;
 }

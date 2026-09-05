@@ -17,7 +17,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -30,7 +30,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public Drawings.Transform2D? Transform2D
   {
     get => GetProperty<Drawings.Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Drawings.Transform2D? _Transform2D;
@@ -41,7 +41,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public CustomGeometry? CustomGeometry
   {
     get => _CustomGeometry;
-    set => UpdateField(ref _CustomGeometry, value, nameof(CustomGeometry));
+    set => UpdateField(ref _CustomGeometry, value);
   }
 
   private CustomGeometry? _CustomGeometry;
@@ -52,7 +52,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public PresetGeometry? PresetGeometry
   {
     get => _PresetGeometry;
-    set => UpdateField(ref _PresetGeometry, value, nameof(PresetGeometry));
+    set => UpdateField(ref _PresetGeometry, value);
   }
 
   private PresetGeometry? _PresetGeometry;
@@ -60,28 +60,28 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Fill formatting for the shape, specifying solid, gradient, pattern, or image fill.
   /// </summary>
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value, nameof(Fill)); }
+  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
 
   /// <summary>
   ///   Outline (stroke) formatting for the shape, specifying line color, width, and style.
   /// </summary>
-  public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value, nameof(Outline)); }
+  public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
 
   private LineProperties? _Outline;
 
   /// <summary>
   ///   List of visual effects applied to the shape, such as shadows, glows, and reflections.
   /// </summary>
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value, nameof(EffectList)); }
+  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
 
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering.
   /// </summary>
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value, nameof(EffectDag)); }
+  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
 
@@ -91,7 +91,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -102,7 +102,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public Shape3DType? Shape3DType
   {
     get => _Shape3DType;
-    set => UpdateField(ref _Shape3DType, value, nameof(Shape3DType));
+    set => UpdateField(ref _Shape3DType, value);
   }
 
   private Shape3DType? _Shape3DType;
@@ -113,7 +113,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
     get => _ShapePropertiesExtensionList;
-    set => UpdateField(ref _ShapePropertiesExtensionList, value, nameof(ShapePropertiesExtensionList));
+    set => UpdateField(ref _ShapePropertiesExtensionList, value);
   }
 
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;

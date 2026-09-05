@@ -18,7 +18,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   public UInt32? PointCount
   {
     get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
-    set => UpdateField(ref _PointCount, value, nameof(PointCount));
+    set => UpdateField(ref _PointCount, value);
   }
 
   private UInt32? _PointCount;
@@ -31,7 +31,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   public StringPoints? StringPoints
   {
     get => GetElement<StringPoints, DXDC.StringPoint>(ref _StringPoints, GetBackstageElement());
-    set => UpdateField(ref _StringPoints, value, nameof(StringPoints));
+    set => UpdateField(ref _StringPoints, value);
   }
 
   private StringPoints? _StringPoints;
@@ -44,7 +44,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   public StrDataExtension? StrDataExtension
   {
     get => GetElement<StrDataExtension, DXDC.StrDataExtensionList>(ref _StrDataExtension, GetBackstageElement());
-    set => UpdateField(ref _StrDataExtension, value, nameof(StrDataExtension));
+    set => UpdateField(ref _StrDataExtension, value);
   }
 
   private StrDataExtension? _StrDataExtension;

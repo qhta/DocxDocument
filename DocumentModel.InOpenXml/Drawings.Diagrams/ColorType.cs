@@ -12,7 +12,7 @@ public partial class ColorType : Drawings.ColorType
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsType.Method))]
- public ColorApplicationMethod? Method { get => _Method; set => UpdateField(ref _Method, value, nameof(Method)); }
+ public ColorApplicationMethod? Method { get => _Method; set => UpdateField(ref _Method, value); }
  private ColorApplicationMethod? _Method;
 
  /// <summary>
@@ -20,6 +20,6 @@ public partial class ColorType : Drawings.ColorType
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsType.HueDirection))]
- public HueDirection? HueDirection { get => _HueDirection; set => UpdateField(ref _HueDirection, value, nameof(HueDirection)); }
+ public HueDirection? HueDirection { get => _HueDirection; set => UpdateField(ref _HueDirection, value); }
  private HueDirection? _HueDirection;
 }

@@ -16,7 +16,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   public Int64? Radius
   {
     get => _Radius ??= GetValueProperty<Int64>(GetBackstageElement()?.Radius);
-    set => UpdateField(ref _Radius, value, nameof(Radius));
+    set => UpdateField(ref _Radius, value);
   }
 
   private Int64? _Radius;
@@ -29,7 +29,7 @@ public partial class Blur: ModelElement<DXD.Blur>
   public bool? Grow
   {
     get => _Grow ??= GetValueProperty<bool>(GetBackstageElement()?.Grow);
-    set => UpdateField(ref _Grow, value, nameof(Grow));
+    set => UpdateField(ref _Grow, value);
   }
 
   private bool? _Grow;

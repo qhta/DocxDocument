@@ -25,49 +25,49 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the pos.
   /// </summary>
-  public DataLabelPos? Pos { get => _Pos; set => UpdateField(ref _Pos, value, nameof(Pos)); }
+  public DataLabelPos? Pos { get => _Pos; set => UpdateField(ref _Pos, value); }
 
   private DataLabelPos? _Pos;
   /// <summary>
   /// Specifies the number format.
   /// </summary>
-  public NumberFormat? NumberFormat { get => _NumberFormat; set => UpdateField(ref _NumberFormat, value, nameof(NumberFormat)); }
+  public NumberFormat? NumberFormat { get => _NumberFormat; set => UpdateField(ref _NumberFormat, value); }
 
   private NumberFormat? _NumberFormat;
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
-  public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties)); }
+  public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
 
   private ShapeProperties? _ShapeProperties;
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
-  public TxPrTextBody? TxPrTextBody { get => _TxPrTextBody; set => UpdateField(ref _TxPrTextBody, value, nameof(TxPrTextBody)); }
+  public TxPrTextBody? TxPrTextBody { get => _TxPrTextBody; set => UpdateField(ref _TxPrTextBody, value); }
 
   private TxPrTextBody? _TxPrTextBody;
   /// <summary>
   /// Specifies the data label visibilities.
   /// </summary>
-  public DataLabelVisibilities? DataLabelVisibilities { get => _DataLabelVisibilities; set => UpdateField(ref _DataLabelVisibilities, value, nameof(DataLabelVisibilities)); }
+  public DataLabelVisibilities? DataLabelVisibilities { get => _DataLabelVisibilities; set => UpdateField(ref _DataLabelVisibilities, value); }
 
   private DataLabelVisibilities? _DataLabelVisibilities;
   /// <summary>
   /// Specifies the separator.
   /// </summary>
-  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value, nameof(Separator)); }
+  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value); }
 
   private string? _Separator;
   /// <summary>
   /// Specifies the hidden data labels.
   /// </summary>
-  public HiddenDataLabels? HiddenDataLabels { get => _HiddenDataLabels; set => UpdateField(ref _HiddenDataLabels, value, nameof(HiddenDataLabels)); }
+  public HiddenDataLabels? HiddenDataLabels { get => _HiddenDataLabels; set => UpdateField(ref _HiddenDataLabels, value); }
 
   private HiddenDataLabels? _HiddenDataLabels;
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
-  public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+  public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
 
   private IExtensionList? _ExtensionList;
 }

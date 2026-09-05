@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Drawings;
+namespace DocumentModel.Drawings;
 
 
 /// <summary>
@@ -14,7 +14,7 @@ public abstract partial class DegreesTransformation<T> : ColorTransformation, ID
   public Degrees? Value
   {
     get => _Val ??= GetValueProperty<Degrees>((GetBackstageObject("Value") as T), "Distance");
-    set => UpdateField(ref _Val, value, nameof(Value));
+    set => UpdateField(ref _Val, value);
   }
   private Degrees? _Val;
 }

@@ -47,14 +47,14 @@ public partial class VmlColor : ModelElement
   /// <remarks>
   /// xmlns:w=http://schemas.openxmlformats.org/wordprocessingml/2006/main
   /// </remarks>
-  public HexColor? Value { get => _Value; set => UpdateField(ref _Value, value, nameof(Value)); }
+  public HexColor? Value { get => _Value; set => UpdateField(ref _Value, value); }
   private HexColor? _Value;
 
   /// <summary>
   /// Name of the color, which can be used to specify a color by name, such as "Red", "Black", etc.
   /// If the color is not found in the PresetColors enumeration, an exception is raised.
   /// </summary>
-  public string? Name { get => _Name; set => UpdateStringField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name; set => UpdateStringField(ref _Name, value); }
   private string? _Name;
 
   /// <summary>

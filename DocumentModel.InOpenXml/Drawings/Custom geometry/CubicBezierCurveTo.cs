@@ -12,6 +12,6 @@ public partial class CubicBezierCurveTo : ModelElement<DXD.CubicBezierCurveTo>
  ///   Collection of points that define the cubic B�zier curve.
  ///   Typically includes two control points and an endpoint.
  /// </summary>
- public AdjustPoints? Points { get => _Points; set => UpdateField(ref _Points, value, nameof(Points)); }
+ public AdjustPoints? Points { get => _Points; set => UpdateField(ref _Points, value); }
  private AdjustPoints? _Points;
 }

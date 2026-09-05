@@ -13,7 +13,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Camera tool settings associated with the picture, enabling advanced camera and perspective effects.
   /// </summary>
-  public CameraTool? CameraTool { get => _CameraTool; set => UpdateField(ref _CameraTool, value, nameof(CameraTool)); }
+  public CameraTool? CameraTool { get => _CameraTool; set => UpdateField(ref _CameraTool, value); }
 
   private CameraTool? _CameraTool;
 
@@ -23,7 +23,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   public SignatureLine? SignatureLine
   {
     get => _SignatureLine;
-    set => UpdateField(ref _SignatureLine, value, nameof(SignatureLine));
+    set => UpdateField(ref _SignatureLine, value);
   }
 
   private SignatureLine? _SignatureLine;
@@ -34,7 +34,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   public ObjectProperties? ObjectProperties
   {
     get => _ObjectProperties;
-    set => UpdateField(ref _ObjectProperties, value, nameof(ObjectProperties));
+    set => UpdateField(ref _ObjectProperties, value);
   }
 
   private ObjectProperties? _ObjectProperties;
@@ -45,7 +45,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   public LiveFeedProperties? LiveFeedProperties
   {
     get => _LiveFeedProperties;
-    set => UpdateField(ref _LiveFeedProperties, value, nameof(LiveFeedProperties));
+    set => UpdateField(ref _LiveFeedProperties, value);
   }
 
   private LiveFeedProperties? _LiveFeedProperties;
@@ -58,7 +58,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   public UriString? Uri
   {
     get => _Uri ??= GetValueProperty<UriString>(GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value, nameof(Uri));
+    set => UpdateField(ref _Uri, value);
   }
 
   private UriString? _Uri;

@@ -14,7 +14,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode;
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -25,7 +25,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public Transform2D? Transform2D
   {
     get => _Transform2D;
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Transform2D? _Transform2D;
@@ -38,7 +38,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public CustomGeometry? CustomGeometry
   {
     get => GetElement<CustomGeometry, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageElement());
-    set => UpdateField(ref _CustomGeometry, value, nameof(CustomGeometry));
+    set => UpdateField(ref _CustomGeometry, value);
   }
 
   private CustomGeometry? _CustomGeometry;
@@ -51,7 +51,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public PresetGeometry? PresetGeometry
   {
     get => GetElement<PresetGeometry, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageElement());
-    set => UpdateField(ref _PresetGeometry, value, nameof(PresetGeometry));
+    set => UpdateField(ref _PresetGeometry, value);
   }
 
   private PresetGeometry? _PresetGeometry;
@@ -64,7 +64,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public Fill? Fill
   {
     get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value, nameof(Fill));
+    set => UpdateField(ref _Fill, value);
   }
 
   private Fill? _Fill;
@@ -77,7 +77,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public LineProperties? Outline
   {
     get => GetElement<LineProperties, DXD.Outline>(ref _Outline, GetBackstageElement());
-    set => UpdateField(ref _Outline, value, nameof(Outline));
+    set => UpdateField(ref _Outline, value);
   }
 
   private LineProperties? _Outline;
@@ -90,7 +90,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value, nameof(EffectList));
+    set => UpdateField(ref _EffectList, value);
   }
 
   private EffectList? _EffectList;
@@ -103,7 +103,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
+    set => UpdateField(ref _EffectDag, value);
   }
 
   private EffectDag? _EffectDag;
@@ -116,7 +116,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public Scene3DType? Scene3DType
   {
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -129,7 +129,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public Shape3DType? Shape3DType
   {
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
-    set => UpdateField(ref _Shape3DType, value, nameof(Shape3DType));
+    set => UpdateField(ref _Shape3DType, value);
   }
 
   private Shape3DType? _Shape3DType;
@@ -142,7 +142,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
     get => GetElement<ShapePropertiesExtensionList, DXD.ShapePropertiesExtensionList>(ref _ShapePropertiesExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ShapePropertiesExtensionList, value, nameof(ShapePropertiesExtensionList));
+    set => UpdateField(ref _ShapePropertiesExtensionList, value);
   }
 
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;

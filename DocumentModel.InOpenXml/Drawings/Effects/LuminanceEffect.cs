@@ -10,12 +10,12 @@ public partial class LuminanceEffect : ModelElement<DXD.LuminanceEffect>
   /// <summary>
   ///   Brightness adjustment value.
   /// </summary>
-  public Int32? Brightness { get => _Brightness; set => UpdateField(ref _Brightness, value, nameof(Brightness)); }
+  public Int32? Brightness { get => _Brightness; set => UpdateField(ref _Brightness, value); }
   private Int32? _Brightness;
 
   /// <summary>
   ///   Contrast adjustment value.
   /// </summary>
-  public Int32? Contrast { get => _Contrast; set => UpdateField(ref _Contrast, value, nameof(Contrast)); }
+  public Int32? Contrast { get => _Contrast; set => UpdateField(ref _Contrast, value); }
   private Int32? _Contrast;
 }

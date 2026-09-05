@@ -17,7 +17,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties;
-    set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
+    set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
 
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -30,7 +30,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
     get => GetProperty<NonVisualGraphicFrameProperties>(ref _NonVisualGraphicFrameProperties, GetBackstageElement()?.NonVisualGraphicFrameProperties);
-    set => UpdateField(ref _NonVisualGraphicFrameProperties, value, nameof(NonVisualGraphicFrameProperties));
+    set => UpdateField(ref _NonVisualGraphicFrameProperties, value);
   }
 
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
@@ -43,7 +43,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Transform2D? _Transform2D;
@@ -56,7 +56,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   public Graphic? Graphic
   {
     get => GetProperty<Graphic>(ref _Graphic, GetBackstageElement()?.Graphic);
-    set => UpdateField(ref _Graphic, value, nameof(Graphic));
+    set => UpdateField(ref _Graphic, value);
   }
 
   private Graphic? _Graphic;
@@ -67,7 +67,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList;
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -12,6 +12,6 @@ public partial class BulletColor : ColorHolder<DXD.BulletColor>, IExtendableElem
  /// <summary>
  /// List of extensions for the bullet color.
  /// </summary>
- public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList)); }
+ public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private ExtensionList? _ExtensionList;
 }

@@ -16,7 +16,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   public Int64? Width
   {
     get => _Width ??= GetValueProperty<Int64>(GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value, nameof(Width));
+    set => UpdateField(ref _Width, value);
   }
   private Int64? _Width;
 
@@ -28,7 +28,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   public Int64? Height
   {
     get => _Height ??= GetValueProperty<Int64>(GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value, nameof(Height));
+    set => UpdateField(ref _Height, value);
   }
   private Int64? _Height;
 
@@ -40,7 +40,7 @@ public partial class Bevel: ModelElement<DXD.BevelType>
   public BevelPresets? Preset
   {
     get => _Preset ??= GetValueProperty<BevelPresets>(GetBackstageElement()?.Preset);
-    set => UpdateField(ref _Preset, value, nameof(Preset));
+    set => UpdateField(ref _Preset, value);
   }
   private BevelPresets? _Preset;
 }

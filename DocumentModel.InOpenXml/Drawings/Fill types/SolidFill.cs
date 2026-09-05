@@ -12,7 +12,7 @@ public partial class SolidFill : Fill<DXD.SolidFill>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.SolidFill.RgbColorModelPercentage))]
-  public ColorType? Color { get => _color; set => UpdateField(ref _color, value, nameof(Color)); }
+  public ColorType? Color { get => _color; set => UpdateField(ref _color, value); }
   private ColorType? _color;
 
   

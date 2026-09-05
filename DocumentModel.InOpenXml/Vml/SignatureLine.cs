@@ -16,7 +16,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public bool? IsSignatureLine
   {
     get => _IsSignatureLine ??= GetValueProperty<bool>(GetBackstageElement()?.IsSignatureLine);
-    set => UpdateField(ref _IsSignatureLine, value, nameof(IsSignatureLine));
+    set => UpdateField(ref _IsSignatureLine, value);
   }
 
   private bool? _IsSignatureLine;
@@ -42,7 +42,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -55,7 +55,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? ProviderId
   {
     get => _ProviderId ??= GetStringProperty(GetBackstageElement()?.ProviderId);
-    set => UpdateStringField(ref _ProviderId, value, nameof(ProviderId));
+    set => UpdateStringField(ref _ProviderId, value);
   }
 
   private string? _ProviderId;
@@ -68,7 +68,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public bool? SigningInstructionsSet
   {
     get => _SigningInstructionsSet ??= GetValueProperty<bool>(GetBackstageElement()?.SigningInstructionsSet);
-    set => UpdateField(ref _SigningInstructionsSet, value, nameof(SigningInstructionsSet));
+    set => UpdateField(ref _SigningInstructionsSet, value);
   }
 
   private bool? _SigningInstructionsSet;
@@ -81,7 +81,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public bool? AllowComments
   {
     get => _AllowComments ??= GetValueProperty<bool>(GetBackstageElement()?.AllowComments);
-    set => UpdateField(ref _AllowComments, value, nameof(AllowComments));
+    set => UpdateField(ref _AllowComments, value);
   }
 
   private bool? _AllowComments;
@@ -94,7 +94,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public bool? ShowSignDate
   {
     get => _ShowSignDate ??= GetValueProperty<bool>(GetBackstageElement()?.ShowSignDate);
-    set => UpdateField(ref _ShowSignDate, value, nameof(ShowSignDate));
+    set => UpdateField(ref _ShowSignDate, value);
   }
 
   private bool? _ShowSignDate;
@@ -107,7 +107,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? SuggestedSigner
   {
     get => _SuggestedSigner ??= GetStringProperty(GetBackstageElement()?.SuggestedSigner);
-    set => UpdateStringField(ref _SuggestedSigner, value, nameof(SuggestedSigner));
+    set => UpdateStringField(ref _SuggestedSigner, value);
   }
 
   private string? _SuggestedSigner;
@@ -120,7 +120,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? SuggestedSigner2
   {
     get => _SuggestedSigner2 ??= GetStringProperty(GetBackstageElement()?.SuggestedSigner2);
-    set => UpdateStringField(ref _SuggestedSigner2, value, nameof(SuggestedSigner2));
+    set => UpdateStringField(ref _SuggestedSigner2, value);
   }
 
   private string? _SuggestedSigner2;
@@ -133,7 +133,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? SuggestedSignerEmail
   {
     get => _SuggestedSignerEmail ??= GetStringProperty(GetBackstageElement()?.SuggestedSignerEmail);
-    set => UpdateStringField(ref _SuggestedSignerEmail, value, nameof(SuggestedSignerEmail));
+    set => UpdateStringField(ref _SuggestedSignerEmail, value);
   }
 
   private string? _SuggestedSignerEmail;
@@ -146,7 +146,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? SigningInstructions
   {
     get => _SigningInstructions ??= GetStringProperty(GetBackstageElement()?.SigningInstructions);
-    set => UpdateStringField(ref _SigningInstructions, value, nameof(SigningInstructions));
+    set => UpdateStringField(ref _SigningInstructions, value);
   }
 
   private string? _SigningInstructions;
@@ -159,7 +159,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? AdditionalXml
   {
     get => _AdditionalXml ??= GetStringProperty(GetBackstageElement()?.AdditionalXml);
-    set => UpdateStringField(ref _AdditionalXml, value, nameof(AdditionalXml));
+    set => UpdateStringField(ref _AdditionalXml, value);
   }
 
   private string? _AdditionalXml;
@@ -172,7 +172,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   public string? SignatureProviderUrl
   {
     get => _SignatureProviderUrl ??= GetStringProperty(GetBackstageElement()?.SignatureProviderUrl);
-    set => UpdateStringField(ref _SignatureProviderUrl, value, nameof(SignatureProviderUrl));
+    set => UpdateStringField(ref _SignatureProviderUrl, value);
   }
 
   private string? _SignatureProviderUrl;

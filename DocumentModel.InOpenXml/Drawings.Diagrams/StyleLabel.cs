@@ -16,7 +16,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -29,7 +29,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public Scene3D? Scene3D
   {
     get => GetProperty<Scene3D>(ref _Scene3D, GetBackstageElement()?.Scene3D);
-    set => UpdateField(ref _Scene3D, value, nameof(Scene3D));
+    set => UpdateField(ref _Scene3D, value);
   }
 
   private Scene3D? _Scene3D;
@@ -42,7 +42,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public Shape3D? Shape3D
   {
     get => GetProperty<Shape3D>(ref _Shape3D, GetBackstageElement()?.Shape3D);
-    set => UpdateField(ref _Shape3D, value, nameof(Shape3D));
+    set => UpdateField(ref _Shape3D, value);
   }
 
   private Shape3D? _Shape3D;
@@ -55,7 +55,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public TextProperties? TextProperties
   {
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
-    set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
+    set => UpdateField(ref _TextProperties, value);
   }
 
   private TextProperties? _TextProperties;
@@ -68,7 +68,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public Style? Style
   {
     get => GetProperty<Style>(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value, nameof(Style));
+    set => UpdateField(ref _Style, value);
   }
 
   private Style? _Style;
@@ -81,7 +81,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

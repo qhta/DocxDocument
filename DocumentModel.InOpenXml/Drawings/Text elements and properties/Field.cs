@@ -20,7 +20,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -33,7 +33,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Type
   {
     get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value, nameof(Type));
+    set => UpdateStringField(ref _Type, value);
   }
 
   private string? _Type;
@@ -46,7 +46,7 @@ public partial class Field: ModelElement<DXD.Field>
   public RunProperties? RunProperties
   {
     get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
-    set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
+    set => UpdateField(ref _RunProperties, value);
   }
 
   private RunProperties? _RunProperties;
@@ -59,7 +59,7 @@ public partial class Field: ModelElement<DXD.Field>
   public ParagraphProperties? ParagraphProperties
   {
     get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties);
-    set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
+    set => UpdateField(ref _ParagraphProperties, value);
   }
 
   private ParagraphProperties? _ParagraphProperties;
@@ -72,7 +72,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Text
   {
     get => _Text ??= GetStringProperty(GetBackstageElement()?.Text);
-    set => UpdateStringField(ref _Text, value, nameof(Text));
+    set => UpdateStringField(ref _Text, value);
   }
 
   private string? _Text;

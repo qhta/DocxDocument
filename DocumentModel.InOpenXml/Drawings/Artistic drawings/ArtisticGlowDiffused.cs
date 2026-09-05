@@ -14,7 +14,7 @@ public partial class ArtisticGlowDiffused: ModelElement<DXO10D.ArtisticGlowDiffu
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticGlowDiffused: ModelElement<DXO10D.ArtisticGlowDiffu
   public Int32? Intensity
   {
     get => _Intensity ??= GetValueProperty<int>(GetBackstageElement()?.Intensity);
-    set => UpdateField(ref _Intensity, value, nameof(Intensity));
+    set => UpdateField(ref _Intensity, value);
   }
 
   private Int32? _Intensity;

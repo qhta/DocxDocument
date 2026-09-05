@@ -16,7 +16,7 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -29,7 +29,7 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   public string? NumericValue
   {
     get => _NumericValue ??= GetStringProperty(GetBackstageElement()?.NumericValue);
-    set => UpdateStringField(ref _NumericValue, value, nameof(NumericValue));
+    set => UpdateStringField(ref _NumericValue, value);
   }
 
   private string? _NumericValue;

@@ -16,7 +16,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   public Base64Binary? InkData
   {
     get => GetProperty<Base64Binary>(ref _InkData, GetBackstageElement()?.InkData);
-    set => UpdateField(ref _InkData, value, nameof(InkData));
+    set => UpdateField(ref _InkData, value);
   }
 
   private Base64Binary? _InkData;
@@ -29,7 +29,7 @@ public partial class Ink: ModelElement<DXVO.Ink>
   public bool? AnnotationFlag
   {
     get => _AnnotationFlag ??= GetValueProperty<bool>(GetBackstageElement()?.AnnotationFlag);
-    set => UpdateField(ref _AnnotationFlag, value, nameof(AnnotationFlag));
+    set => UpdateField(ref _AnnotationFlag, value);
   }
 
   private bool? _AnnotationFlag;

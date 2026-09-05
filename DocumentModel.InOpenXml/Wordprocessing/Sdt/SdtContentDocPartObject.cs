@@ -17,7 +17,7 @@ public partial class SdtContentDocPartObject: ModelElement<DXW.SdtContentDocPart
   public string? DocPartGallery
   {
     get => _DocPartGallery ??= GetStringProperty(GetBackstageElement()?.DocPartGallery);
-    set => UpdateStringField(ref _DocPartGallery, value, nameof(DocPartGallery));
+    set => UpdateStringField(ref _DocPartGallery, value);
   }
 
   private string? _DocPartGallery;
@@ -30,7 +30,7 @@ public partial class SdtContentDocPartObject: ModelElement<DXW.SdtContentDocPart
   public string? DocPartCategory
   {
     get => _DocPartCategory ??= GetStringProperty(GetBackstageElement()?.DocPartCategory);
-    set => UpdateStringField(ref _DocPartCategory, value, nameof(DocPartCategory));
+    set => UpdateStringField(ref _DocPartCategory, value);
   }
 
   private string? _DocPartCategory;
@@ -43,7 +43,7 @@ public partial class SdtContentDocPartObject: ModelElement<DXW.SdtContentDocPart
   public bool? DocPartUnique
   {
     get => _DocPartUnique ??= GetValueProperty<bool>(GetBackstageElement()?.DocPartUnique);
-    set => UpdateField(ref _DocPartUnique, value, nameof(DocPartUnique));
+    set => UpdateField(ref _DocPartUnique, value);
   }
 
   private bool? _DocPartUnique;

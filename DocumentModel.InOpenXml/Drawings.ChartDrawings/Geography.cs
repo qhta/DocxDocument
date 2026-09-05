@@ -38,7 +38,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoProjectionType? ProjectionType
   {
     get => _ProjectionType ??= GetValueProperty<GeoProjectionType>(GetBackstageElement()?.ProjectionType);
-    set => UpdateField(ref _ProjectionType, value, nameof(ProjectionType));
+    set => UpdateField(ref _ProjectionType, value);
   }
 
   private GeoProjectionType? _ProjectionType;
@@ -51,7 +51,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoMappingLevel? ViewedRegionType
   {
     get => _ViewedRegionType ??= GetValueProperty<GeoMappingLevel>(GetBackstageElement()?.ViewedRegionType);
-    set => UpdateField(ref _ViewedRegionType, value, nameof(ViewedRegionType));
+    set => UpdateField(ref _ViewedRegionType, value);
   }
 
   private GeoMappingLevel? _ViewedRegionType;
@@ -64,7 +64,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureLanguage
   {
     get => _CultureLanguage ??= GetStringProperty(GetBackstageElement()?.CultureLanguage);
-    set => UpdateStringField(ref _CultureLanguage, value, nameof(CultureLanguage));
+    set => UpdateStringField(ref _CultureLanguage, value);
   }
 
   private string? _CultureLanguage;
@@ -77,7 +77,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureRegion
   {
     get => _CultureRegion ??= GetStringProperty(GetBackstageElement()?.CultureRegion);
-    set => UpdateStringField(ref _CultureRegion, value, nameof(CultureRegion));
+    set => UpdateStringField(ref _CultureRegion, value);
   }
 
   private string? _CultureRegion;
@@ -90,7 +90,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? Attribution
   {
     get => _Attribution ??= GetStringProperty(GetBackstageElement()?.Attribution);
-    set => UpdateStringField(ref _Attribution, value, nameof(Attribution));
+    set => UpdateStringField(ref _Attribution, value);
   }
 
   private string? _Attribution;
@@ -103,7 +103,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoCache? GeoCache
   {
     get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageElement()?.GeoCache);
-    set => UpdateField(ref _GeoCache, value, nameof(GeoCache));
+    set => UpdateField(ref _GeoCache, value);
   }
 
   private GeoCache? _GeoCache;

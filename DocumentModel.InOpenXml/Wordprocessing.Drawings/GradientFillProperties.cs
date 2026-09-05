@@ -17,7 +17,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   public GradientStopList? GradientStopList
   {
     get => GetProperty<GradientStopList>(ref _GradientStopList, GetBackstageElement()?.GradientStopList);
-    set => UpdateField(ref _GradientStopList, value, nameof(GradientStopList));
+    set => UpdateField(ref _GradientStopList, value);
   }
 
   private GradientStopList? _GradientStopList;
@@ -28,7 +28,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   public LinearShadeProperties? LinearShadeProperties
   {
     get => _LinearShadeProperties;
-    set => UpdateField(ref _LinearShadeProperties, value, nameof(LinearShadeProperties));
+    set => UpdateField(ref _LinearShadeProperties, value);
   }
 
   private LinearShadeProperties? _LinearShadeProperties;
@@ -39,7 +39,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   public PathShadeProperties? PathShadeProperties
   {
     get => _PathShadeProperties;
-    set => UpdateField(ref _PathShadeProperties, value, nameof(PathShadeProperties));
+    set => UpdateField(ref _PathShadeProperties, value);
   }
 
   private PathShadeProperties? _PathShadeProperties;

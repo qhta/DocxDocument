@@ -16,7 +16,7 @@ public partial class FullReference: ModelElement<DXO13DC.FullReference>
   public string? SequenceOfReferences
   {
     get => _SequenceOfReferences ??= GetStringProperty(GetBackstageElement()?.SequenceOfReferences);
-    set => UpdateStringField(ref _SequenceOfReferences, value, nameof(SequenceOfReferences));
+    set => UpdateStringField(ref _SequenceOfReferences, value);
   }
 
   private string? _SequenceOfReferences;

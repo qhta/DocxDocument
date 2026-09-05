@@ -16,7 +16,7 @@ public partial class MaxValueColorEndPosition: ModelElement<DXO16DCD.MaxValueCol
   public bool? ExtremeValueColorPosition
   {
     get => _ExtremeValueColorPosition ??= GetValueProperty<bool>(GetBackstageElement()?.ExtremeValueColorPosition);
-    set => UpdateField(ref _ExtremeValueColorPosition, value, nameof(ExtremeValueColorPosition));
+    set => UpdateField(ref _ExtremeValueColorPosition, value);
   }
 
   private bool? _ExtremeValueColorPosition;
@@ -29,7 +29,7 @@ public partial class MaxValueColorEndPosition: ModelElement<DXO16DCD.MaxValueCol
   public Double? NumberColorPosition
   {
     get => _NumberColorPosition ??= GetValueProperty<Double>(GetBackstageElement()?.NumberColorPosition);
-    set => UpdateField(ref _NumberColorPosition, value, nameof(NumberColorPosition));
+    set => UpdateField(ref _NumberColorPosition, value);
   }
 
   private Double? _NumberColorPosition;
@@ -42,7 +42,7 @@ public partial class MaxValueColorEndPosition: ModelElement<DXO16DCD.MaxValueCol
   public Double? PercentageColorPosition
   {
     get => _PercentageColorPosition ??= GetValueProperty<Double>(GetBackstageElement()?.PercentageColorPosition);
-    set => UpdateField(ref _PercentageColorPosition, value, nameof(PercentageColorPosition));
+    set => UpdateField(ref _PercentageColorPosition, value);
   }
 
   private Double? _PercentageColorPosition;

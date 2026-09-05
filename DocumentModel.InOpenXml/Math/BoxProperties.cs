@@ -18,7 +18,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? OperatorEmulator
   {
     get => _OperatorEmulator ??= GetValueProperty<bool>(GetBackstageElement()?.OperatorEmulator);
-    set => UpdateField(ref _OperatorEmulator, value, nameof(OperatorEmulator));
+    set => UpdateField(ref _OperatorEmulator, value);
   }
 
   private bool? _OperatorEmulator;
@@ -31,7 +31,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? NoBreak
   {
     get => _NoBreak ??= GetValueProperty<bool>(GetBackstageElement()?.NoBreak);
-    set => UpdateField(ref _NoBreak, value, nameof(NoBreak));
+    set => UpdateField(ref _NoBreak, value);
   }
 
   private bool? _NoBreak;
@@ -44,7 +44,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? Differential
   {
     get => _Differential ??= GetValueProperty<bool>(GetBackstageElement()?.Differential);
-    set => UpdateField(ref _Differential, value, nameof(Differential));
+    set => UpdateField(ref _Differential, value);
   }
 
   private bool? _Differential;
@@ -57,7 +57,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public Break? Break
   {
     get => GetProperty<Break>(ref _Break, GetBackstageElement()?.Break);
-    set => UpdateField(ref _Break, value, nameof(Break));
+    set => UpdateField(ref _Break, value);
   }
 
   private Break? _Break;
@@ -70,7 +70,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? Alignment
   {
     get => _Alignment ??= GetValueProperty<bool>(GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value, nameof(Alignment));
+    set => UpdateField(ref _Alignment, value);
   }
 
   private bool? _Alignment;
@@ -83,7 +83,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
+    set => UpdateField(ref _ControlProperties, value);
   }
 
   private ControlProperties? _ControlProperties;

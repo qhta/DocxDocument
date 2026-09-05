@@ -20,7 +20,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
     get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageElement()?.ConnectionShapeLocks);
-    set => UpdateField(ref _ConnectionShapeLocks, value, nameof(ConnectionShapeLocks));
+    set => UpdateField(ref _ConnectionShapeLocks, value);
   }
 
   private ConnectionShapeLocks? _ConnectionShapeLocks;
@@ -33,7 +33,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   public ConnectionType? StartConnection
   {
     get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageElement()?.StartConnection);
-    set => UpdateField(ref _StartConnection, value, nameof(StartConnection));
+    set => UpdateField(ref _StartConnection, value);
   }
 
   private ConnectionType? _StartConnection;
@@ -46,7 +46,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   public ConnectionType? EndConnection
   {
     get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageElement()?.EndConnection);
-    set => UpdateField(ref _EndConnection, value, nameof(EndConnection));
+    set => UpdateField(ref _EndConnection, value);
   }
 
   private ConnectionType? _EndConnection;
@@ -59,7 +59,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

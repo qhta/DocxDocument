@@ -20,7 +20,7 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   public SchemeColors? Index
   {
     get => _index; 
-    set => UpdateField(ref _index, value, nameof(Index));
+    set => UpdateField(ref _index, value);
   }
   private SchemeColors? _index;
 
@@ -31,7 +31,7 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   public HexColor? LastColor 
   { 
     get => _LastColor ??= GetColorScheme(); 
-    set => UpdateField(ref _LastColor, value, nameof(LastColor));
+    set => UpdateField(ref _LastColor, value);
   }
   private HexColor? _LastColor;
 

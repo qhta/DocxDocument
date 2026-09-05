@@ -10,24 +10,24 @@ public partial class DocComments : ModelElement
  /// <summary>
  /// Collection of comments, providing access to standard comment annotations in the document.
  /// </summary>
- public Comments? Comments { get => _Comments; set => UpdateField(ref _Comments, value, nameof(Comments)); }
+ public Comments? Comments { get => _Comments; set => UpdateField(ref _Comments, value); }
  private Comments? _Comments;
 
  /// <summary>
  /// Collection of extended comments, providing access to additional metadata and behaviors for comments.
  /// </summary>
- public CommentsEx? CommentsEx { get => _CommentsEx; set => UpdateField(ref _CommentsEx, value, nameof(CommentsEx)); }
+ public CommentsEx? CommentsEx { get => _CommentsEx; set => UpdateField(ref _CommentsEx, value); }
  private CommentsEx? _CommentsEx;
 
  /// <summary>
  /// Collection of comment identifiers, enabling persistent and stable references to comments for tracking and synchronization.
  /// </summary>
- public CommentsIds? CommentsIds { get => _CommentsIds; set => UpdateField(ref _CommentsIds, value, nameof(CommentsIds)); }
+ public CommentsIds? CommentsIds { get => _CommentsIds; set => UpdateField(ref _CommentsIds, value); }
  private CommentsIds? _CommentsIds;
 
  /// <summary>
  /// Collection of extensible comments, supporting advanced extensibility and custom metadata for comments.
  /// </summary>
- public CommentsExtensible? CommentsExtensible { get => _CommentsExtensible; set => UpdateField(ref _CommentsExtensible, value, nameof(CommentsExtensible)); }
+ public CommentsExtensible? CommentsExtensible { get => _CommentsExtensible; set => UpdateField(ref _CommentsExtensible, value); }
  private CommentsExtensible? _CommentsExtensible;
 }

@@ -35,7 +35,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public RunFonts? RunFonts
   {
     get => GetElement<DMW.RunFonts, DXW.RunFonts>(ref _RunFonts, GetBackstageElement()); 
-    set => UpdateField(ref _RunFonts, value, nameof(RunFonts));
+    set => UpdateField(ref _RunFonts, value);
   }
   private RunFonts? _RunFonts;
 
@@ -48,7 +48,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public Boolean? Bold
   {
     get => GetElement<bool?, DXW.Bold>(ref _Bold, GetBackstageElement());
-    set => UpdateField(ref _Bold, value, nameof(RunFonts));
+    set => UpdateField(ref _Bold, value);
   }
   private Boolean? _Bold;
 
@@ -61,7 +61,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public Boolean? BoldCS
   {
     get => GetElement<bool?, DXW.BoldComplexScript>(ref _BoldCS, GetBackstageElement());
-    set => UpdateField(ref _BoldCS, value, nameof(BoldCS));
+    set => UpdateField(ref _BoldCS, value);
   }
   private Boolean? _BoldCS;
 
@@ -74,7 +74,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public Boolean? Italic
   {
     get => GetElement<bool?, DXW.Italic>(ref _Italic, GetBackstageElement());
-    set => UpdateField(ref _Italic, value, nameof(Italic));
+    set => UpdateField(ref _Italic, value);
   }
   private Boolean? _Italic;
 
@@ -87,7 +87,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public Boolean? ItalicCS
   {
     get => GetElement<bool?, DXW.ItalicComplexScript>(ref _ItalicCS, GetBackstageElement());
-    set => UpdateField(ref _ItalicCS, value, nameof(ItalicCS));
+    set => UpdateField(ref _ItalicCS, value);
   }
   private Boolean? _ItalicCS;
 
@@ -97,7 +97,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.FontSize))]
   [MultiCategory("Fonts and attributes")]
-  public HPS? FontSize { get => GetElement<HPS?, DXW.FontSize>(ref _FontSize, GetBackstageElement()); set => UpdateField(ref _FontSize, value, nameof(FontSize)); }
+  public HPS? FontSize { get => GetElement<HPS?, DXW.FontSize>(ref _FontSize, GetBackstageElement()); set => UpdateField(ref _FontSize, value); }
   private HPS? _FontSize;
 
   /// <summary>
@@ -106,7 +106,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.FontSizeComplexScript))]
   [MultiCategory("Fonts and attributes")]
-  public HPS? FontSizeCS { get => GetElement<HPS?, DXW.FontSizeComplexScript>(ref _FontSizeCS, GetBackstageElement()); set => UpdateField(ref _FontSizeCS, value, nameof(FontSizeCS)); }
+  public HPS? FontSizeCS { get => GetElement<HPS?, DXW.FontSizeComplexScript>(ref _FontSizeCS, GetBackstageElement()); set => UpdateField(ref _FontSizeCS, value); }
   private HPS? _FontSizeCS;
 
   /// <summary>
@@ -115,7 +115,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Caps))]
   [MultiCategory("Fonts and attributes")]
-  public bool? AllCaps { get => GetElement<bool?, DXW.Caps>(ref _AllCaps, GetBackstageElement()); set => UpdateField(ref _AllCaps, value, nameof(AllCaps)); }
+  public bool? AllCaps { get => GetElement<bool?, DXW.Caps>(ref _AllCaps, GetBackstageElement()); set => UpdateField(ref _AllCaps, value); }
   private bool? _AllCaps;
 
   /// <summary>
@@ -124,7 +124,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.SmallCaps))]
   [MultiCategory("Fonts and attributes")]
-  public bool? SmallCaps { get => GetElement<bool?, DXW.SmallCaps>(ref _SmallCaps, GetBackstageElement()); set => UpdateField(ref _SmallCaps, value, nameof(SmallCaps)); }
+  public bool? SmallCaps { get => GetElement<bool?, DXW.SmallCaps>(ref _SmallCaps, GetBackstageElement()); set => UpdateField(ref _SmallCaps, value); }
   private bool? _SmallCaps;
 
   /// <summary>
@@ -133,7 +133,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Underline))]
   [MultiCategory("Fonts and attributes")]
-  public Underline? Underline { get => GetElement<Underline?, DXW.Underline>(ref _Underline, GetBackstageElement()); set => UpdateField(ref _Underline, value, nameof(Underline)); }
+  public Underline? Underline { get => GetElement<Underline?, DXW.Underline>(ref _Underline, GetBackstageElement()); set => UpdateField(ref _Underline, value); }
   private Underline? _Underline;
 
   /// <summary>
@@ -142,7 +142,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Strike))]
   [MultiCategory("Fonts and attributes")]
-  public bool? Strike { get => GetElement<bool?, DXW.Strike>(ref _Strike, GetBackstageElement()); set => UpdateField(ref _Strike, value, nameof(Strike)); }
+  public bool? Strike { get => GetElement<bool?, DXW.Strike>(ref _Strike, GetBackstageElement()); set => UpdateField(ref _Strike, value); }
   private bool? _Strike;
 
   /// <summary>
@@ -151,7 +151,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.DoubleStrike))]
   [MultiCategory("Fonts and attributes")]
-  public bool? DoubleStrike { get => GetElement<bool?, DXW.DoubleStrike>(ref _DoubleStrike, GetBackstageElement()); set => UpdateField(ref _DoubleStrike, value, nameof(DoubleStrike)); }
+  public bool? DoubleStrike { get => GetElement<bool?, DXW.DoubleStrike>(ref _DoubleStrike, GetBackstageElement()); set => UpdateField(ref _DoubleStrike, value); }
   private bool? _DoubleStrike;
 
   /// <summary>
@@ -160,7 +160,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Color))]
   [MultiCategory("Fonts and attributes")]
-  public DMW.WordColor? Color { get => GetElement<DMW.WordColor?, DXW.Color>(ref _Color, GetBackstageElement()); set => UpdateField(ref _Color, value, nameof(Color)); }
+  public DMW.WordColor? Color { get => GetElement<DMW.WordColor?, DXW.Color>(ref _Color, GetBackstageElement()); set => UpdateField(ref _Color, value); }
   private DMW.WordColor? _Color;
 
   /// <summary>
@@ -169,7 +169,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Spacing))]
   [MultiCategory("Scaling and spacing")]
-  public Twips? Spacing { get => GetElement<Twips?, DXW.Spacing>(ref _Spacing, GetBackstageElement()); set => UpdateField(ref _Spacing, value, nameof(Spacing)); }
+  public Twips? Spacing { get => GetElement<Twips?, DXW.Spacing>(ref _Spacing, GetBackstageElement()); set => UpdateField(ref _Spacing, value); }
   private Twips? _Spacing;
 
   /// <summary>
@@ -178,7 +178,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.CharacterScale))]
   [MultiCategory("Scaling and spacing")]
-  public BytePercent? CharacterScale { get => GetElement<BytePercent?, DXW.CharacterScale>(ref _CharacterScale, GetBackstageElement()); set => UpdateField(ref _CharacterScale, value, nameof(CharacterScale)); }
+  public BytePercent? CharacterScale { get => GetElement<BytePercent?, DXW.CharacterScale>(ref _CharacterScale, GetBackstageElement()); set => UpdateField(ref _CharacterScale, value); }
   private BytePercent? _CharacterScale;
 
   /// <summary>
@@ -187,7 +187,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Kern))]
   [MultiCategory("Positioning and alignment")]
-  public HPS? Kern { get => GetElement<HPS?, DXW.Kern>(ref _Kern, GetBackstageElement()); set => UpdateField(ref _Kern, value, nameof(Kern)); }
+  public HPS? Kern { get => GetElement<HPS?, DXW.Kern>(ref _Kern, GetBackstageElement()); set => UpdateField(ref _Kern, value); }
   private HPS? _Kern;
 
   /// <summary>
@@ -196,7 +196,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.SnapToGrid))]
   [MultiCategory("Positioning and alignment")]
-  public bool? SnapToGrid { get => GetElement<bool?, DXW.SnapToGrid>(ref _SnapToGrid, GetBackstageElement()); set => UpdateField(ref _SnapToGrid, value, nameof(SnapToGrid)); }
+  public bool? SnapToGrid { get => GetElement<bool?, DXW.SnapToGrid>(ref _SnapToGrid, GetBackstageElement()); set => UpdateField(ref _SnapToGrid, value); }
   private bool? _SnapToGrid;
 
   /// <summary>
@@ -205,7 +205,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.VerticalTextAlignment))]
   [MultiCategory("Positioning and alignment")]
-  public VerticalPosition? VerticalTextAlignment { get => GetElement<VerticalPosition?, DXW.VerticalTextAlignment>(ref _VerticalTextAlignment, GetBackstageElement()); set => UpdateField(ref _VerticalTextAlignment, value, nameof(VerticalTextAlignment)); }
+  public VerticalPosition? VerticalTextAlignment { get => GetElement<VerticalPosition?, DXW.VerticalTextAlignment>(ref _VerticalTextAlignment, GetBackstageElement()); set => UpdateField(ref _VerticalTextAlignment, value); }
   private VerticalPosition? _VerticalTextAlignment;
 
   /// <summary>
@@ -254,7 +254,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Position))]
   [MultiCategory("Positioning and alignment")]
-  public Twips? Position { get => GetElement<Twips?, DXW.Position>(ref _Position, GetBackstageElement()); set => UpdateField(ref _Position, value, nameof(Position)); }
+  public Twips? Position { get => GetElement<Twips?, DXW.Position>(ref _Position, GetBackstageElement()); set => UpdateField(ref _Position, value); }
   private Twips? _Position;
 
   /// <summary>
@@ -263,7 +263,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Outline))]
   [MultiCategory("Effects and Border")]
-  public bool? Outline { get => GetElement<bool?, DXW.Outline>(ref _Outline, GetBackstageElement()); set => UpdateField(ref _Outline, value, nameof(Outline)); }
+  public bool? Outline { get => GetElement<bool?, DXW.Outline>(ref _Outline, GetBackstageElement()); set => UpdateField(ref _Outline, value); }
   private bool? _Outline;
 
   /// <summary>
@@ -272,7 +272,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Emboss))]
   [MultiCategory("Effects and Border")]
-  public bool? Emboss { get => GetElement<bool?, DXW.Emboss>(ref _Emboss, GetBackstageElement()); set => UpdateField(ref _Emboss, value, nameof(Emboss)); }
+  public bool? Emboss { get => GetElement<bool?, DXW.Emboss>(ref _Emboss, GetBackstageElement()); set => UpdateField(ref _Emboss, value); }
   private bool? _Emboss;
 
   /// <summary>
@@ -281,7 +281,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Imprint))]
   [MultiCategory("Effects and Border")]
-  public bool? Imprint { get => GetElement<bool?, DXW.Imprint>(ref _Imprint, GetBackstageElement()); set => UpdateField(ref _Imprint, value, nameof(Imprint)); }
+  public bool? Imprint { get => GetElement<bool?, DXW.Imprint>(ref _Imprint, GetBackstageElement()); set => UpdateField(ref _Imprint, value); }
   private bool? _Imprint;
 
   /// <summary>
@@ -290,7 +290,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Shadow))]
   [MultiCategory("Effects and Border")]
-  public bool? HasShadow { get => GetElement<bool?, DXW.Shadow>(ref _HasShadow, GetBackstageElement()); set => UpdateField(ref _HasShadow, value, nameof(HasShadow)); }
+  public bool? HasShadow { get => GetElement<bool?, DXW.Shadow>(ref _HasShadow, GetBackstageElement()); set => UpdateField(ref _HasShadow, value); }
   private bool? _HasShadow;
 
   /// <summary>
@@ -301,7 +301,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   public Languages? Languages
   {
     get => GetElement<Languages?, DXW.Languages>(ref _Languages, GetBackstageElement());
-    set => UpdateField(ref _Languages, value, nameof(Languages));
+    set => UpdateField(ref _Languages, value);
   }
   private Languages? _Languages;
 
@@ -353,7 +353,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.NoProof))]
   [MultiCategory("Languages and proofing")]
-  public bool? NoProof { get => GetElement<bool?, DXW.NoProof>(ref _NoProof, GetBackstageElement()); set => UpdateField(ref _NoProof, value, nameof(NoProof)); }
+  public bool? NoProof { get => GetElement<bool?, DXW.NoProof>(ref _NoProof, GetBackstageElement()); set => UpdateField(ref _NoProof, value); }
   private bool? _NoProof;
 
   /// <summary>
@@ -362,7 +362,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Shading))]
   [MultiCategory("Effects and Border")]
-  public Shading? Shading { get => GetElement<Shading?, DXW.Shading>(ref _Shading, GetBackstageElement()); set => UpdateField(ref _Shading, value, nameof(Shading)); }
+  public Shading? Shading { get => GetElement<Shading?, DXW.Shading>(ref _Shading, GetBackstageElement()); set => UpdateField(ref _Shading, value); }
   private Shading? _Shading;
 
   /// <summary>
@@ -371,7 +371,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Border))]
   [MultiCategory("Effects and Border")]
-  public Border? Border { get => GetElement<Border?, DXW.Border>(ref _Border, GetBackstageElement()); set => UpdateField(ref _Border, value, nameof(Border)); }
+  public Border? Border { get => GetElement<Border?, DXW.Border>(ref _Border, GetBackstageElement()); set => UpdateField(ref _Border, value); }
   private Border? _Border;
 
   /// <summary>
@@ -380,7 +380,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.TextEffect))]
   [MultiCategory("Effects and Border")]
-  public TextEffect? TextEffect { get => GetElement<TextEffect?, DXW.TextEffect>(ref _TextEffect, GetBackstageElement()); set => UpdateField(ref _TextEffect, value, nameof(TextEffect)); }
+  public TextEffect? TextEffect { get => GetElement<TextEffect?, DXW.TextEffect>(ref _TextEffect, GetBackstageElement()); set => UpdateField(ref _TextEffect, value); }
   private TextEffect? _TextEffect;
 
   /// <summary>
@@ -389,7 +389,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.FitText))]
   [MultiCategory("Scaling and spacing")]
-  public FitText? FitText { get => GetElement<FitText?, DXW.FitText>(ref _FitText, GetBackstageElement()); set => UpdateField(ref _FitText, value, nameof(FitText)); }
+  public FitText? FitText { get => GetElement<FitText?, DXW.FitText>(ref _FitText, GetBackstageElement()); set => UpdateField(ref _FitText, value); }
   private FitText? _FitText;
 
   /// <summary>
@@ -397,7 +397,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Emphasis))]
-  public EmphasisMark? Emphasis { get => GetElement<EmphasisMark?, DXW.Emphasis>(ref _Emphasis, GetBackstageElement()); set => UpdateField(ref _Emphasis, value, nameof(Emphasis)); }
+  public EmphasisMark? Emphasis { get => GetElement<EmphasisMark?, DXW.Emphasis>(ref _Emphasis, GetBackstageElement()); set => UpdateField(ref _Emphasis, value); }
   private EmphasisMark? _Emphasis;
 
   /// <summary>
@@ -405,7 +405,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.EastAsianLayout))]
-  public EastAsianLayout? EastAsianLayout { get => GetElement<EastAsianLayout?, DXW.EastAsianLayout>(ref _EastAsianLayout, GetBackstageElement()); set => UpdateField(ref _EastAsianLayout, value, nameof(EastAsianLayout)); }
+  public EastAsianLayout? EastAsianLayout { get => GetElement<EastAsianLayout?, DXW.EastAsianLayout>(ref _EastAsianLayout, GetBackstageElement()); set => UpdateField(ref _EastAsianLayout, value); }
   private EastAsianLayout? _EastAsianLayout;
 
   /// <summary>
@@ -413,7 +413,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Vanish))]
-  public bool? Hidden { get => GetElement<bool?, DXW.Vanish>(ref _hidden, GetBackstageElement()); set => UpdateField(ref _hidden, value, nameof(Hidden)); }
+  public bool? Hidden { get => GetElement<bool?, DXW.Vanish>(ref _hidden, GetBackstageElement()); set => UpdateField(ref _hidden, value); }
   private bool? _hidden;
 
   /// <summary>
@@ -421,7 +421,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.SpecVanish))]
-  public bool? HiddenAlways { get => GetElement<bool?, DXW.SpecVanish>(ref _hiddenAlways, GetBackstageElement()); set => UpdateField(ref _hiddenAlways, value, nameof(HiddenAlways)); }
+  public bool? HiddenAlways { get => GetElement<bool?, DXW.SpecVanish>(ref _hiddenAlways, GetBackstageElement()); set => UpdateField(ref _hiddenAlways, value); }
   private bool? _hiddenAlways;
 
   /// <summary>
@@ -429,7 +429,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.WebHidden))]
-  public bool? HiddenInWeb { get => GetElement<bool?, DXW.WebHidden>(ref _hiddenInWeb, GetBackstageElement()); set => UpdateField(ref _hiddenInWeb, value, nameof(HiddenInWeb)); }
+  public bool? HiddenInWeb { get => GetElement<bool?, DXW.WebHidden>(ref _hiddenInWeb, GetBackstageElement()); set => UpdateField(ref _hiddenInWeb, value); }
   private bool? _hiddenInWeb;
   #endregion
   ///// <summary>
@@ -438,7 +438,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   //public DrawingProperties? DrawingProperties
   //{
   //  get => _DrawingProperties;
-  //  set => UpdateField(ref _DrawingProperties, value, nameof(DrawingProperties));
+  //  set => UpdateField(ref _DrawingProperties, value);
   //}
   //private DrawingProperties? _DrawingProperties;
 }

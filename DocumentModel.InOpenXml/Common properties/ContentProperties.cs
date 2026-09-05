@@ -101,7 +101,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Template
   {
     get => _Template ??= GetStringProperty(OpenXmlProperties?.Template);
-    set => UpdateStringField(ref _Template, value, nameof(Template));
+    set => UpdateStringField(ref _Template, value);
   }
   private string? _Template;
 
@@ -115,7 +115,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Manager
   {
     get => _Manager ??= GetStringProperty(OpenXmlProperties?.Manager);
-    set => UpdateStringField(ref _Manager, value, nameof(Manager));
+    set => UpdateStringField(ref _Manager, value);
   }
   private string? _Manager;
 
@@ -129,7 +129,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Company
   {
     get => _Company ??= GetStringProperty(OpenXmlProperties?.Company);
-    set => UpdateStringField(ref _Company, value, nameof(Company));
+    set => UpdateStringField(ref _Company, value);
   }
   private string? _Company;
 
@@ -144,7 +144,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? PresentationFormat
   {
     get => _PresentationFormat ??= GetStringProperty(OpenXmlProperties?.PresentationFormat);
-    set => UpdateStringField(ref _PresentationFormat, value, nameof(PresentationFormat));
+    set => UpdateStringField(ref _PresentationFormat, value);
   }
   private string? _PresentationFormat;
 
@@ -160,7 +160,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? ScaleCrop
   {
     get => _ScaleCrop ??= GetValueProperty<bool>(OpenXmlProperties?.ScaleCrop);
-    set => UpdateField(ref _ScaleCrop, value, nameof(ScaleCrop));
+    set => UpdateField(ref _ScaleCrop, value);
   }
   private bool? _ScaleCrop;
 
@@ -175,7 +175,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public HeadingPairs? HeadingPairs
   {
     get => GetProperty<HeadingPairs>(ref _HeadingPairs, OpenXmlProperties?.HeadingPairs);
-    set => UpdateField(ref _HeadingPairs, value, nameof(HeadingPairs));
+    set => UpdateField(ref _HeadingPairs, value);
   }
   private HeadingPairs? _HeadingPairs;
 
@@ -190,7 +190,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public TitlesOfParts? TitlesOfParts
   {
     get => GetProperty<TitlesOfParts>(ref _TitlesOfParts, OpenXmlProperties?.TitlesOfParts);
-    set => UpdateField(ref _TitlesOfParts, value, nameof(TitlesOfParts));
+    set => UpdateField(ref _TitlesOfParts, value);
   }
   private TitlesOfParts? _TitlesOfParts;
 
@@ -205,7 +205,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? LinksUpToDate
   {
     get => _LinksUpToDate ??= GetValueProperty<bool>(OpenXmlProperties?.LinksUpToDate);
-    set => UpdateField(ref _LinksUpToDate, value, nameof(LinksUpToDate));
+    set => UpdateField(ref _LinksUpToDate, value);
   }
   private bool? _LinksUpToDate;
 
@@ -220,7 +220,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? SharedDocument
   {
     get => _SharedDocument ??= GetValueProperty<bool>(OpenXmlProperties?.SharedDocument);
-    set => UpdateField(ref _SharedDocument, value, nameof(SharedDocument));
+    set => UpdateField(ref _SharedDocument, value);
   }
   private bool? _SharedDocument;
 
@@ -235,7 +235,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? HyperlinkBase
   {
     get => _HyperlinkBase ??= GetStringProperty(OpenXmlProperties?.HyperlinkBase);
-    set => UpdateStringField(ref _HyperlinkBase, value, nameof(HyperlinkBase));
+    set => UpdateStringField(ref _HyperlinkBase, value);
   }
   private string? _HyperlinkBase;
 
@@ -249,7 +249,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public HyperlinkList? HyperlinkList
   {
     get => GetProperty<HyperlinkList>(ref _HyperlinkList, OpenXmlProperties?.HyperlinkList);
-    set => UpdateField(ref _HyperlinkList, value, nameof(HyperlinkList));
+    set => UpdateField(ref _HyperlinkList, value);
   }
   private HyperlinkList? _HyperlinkList;
 
@@ -264,7 +264,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? HyperlinksChanged
   {
     get => _HyperlinksChanged ??= GetValueProperty<bool>(OpenXmlProperties?.HyperlinksChanged);
-    set => UpdateField(ref _HyperlinksChanged, value, nameof(HyperlinksChanged));
+    set => UpdateField(ref _HyperlinksChanged, value);
   }
   private bool? _HyperlinksChanged;
 
@@ -284,7 +284,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public DocumentSecurity? DocumentSecurity
   {
     get => _DocumentSecurity ??= GetValueProperty<DocumentSecurity>(OpenXmlProperties?.DocumentSecurity);
-    set => UpdateField(ref _DocumentSecurity, value, nameof(DocumentSecurity));
+    set => UpdateField(ref _DocumentSecurity, value);
   }
   private DocumentSecurity? _DocumentSecurity;
 
@@ -301,7 +301,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public DigitalSignature? DigitalSignature
   {
     get => GetProperty<DigitalSignature>(ref _DigitalSignature, OpenXmlProperties?.DigitalSignature);
-    set => UpdateField(ref _DigitalSignature, value, nameof(DigitalSignature));
+    set => UpdateField(ref _DigitalSignature, value);
   }
   private DigitalSignature? _DigitalSignature;
 
@@ -317,7 +317,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Application
   {
     get => _Application ??= GetStringProperty(OpenXmlProperties?.Application);
-    set => UpdateStringField(ref _Application, value, nameof(Application));
+    set => UpdateStringField(ref _Application, value);
   }
   private string? _Application;
 
@@ -333,7 +333,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? ApplicationVersion
   {
     get => _ApplicationVersion ??= GetStringProperty(OpenXmlProperties?.ApplicationVersion);
-    set => UpdateStringField(ref _ApplicationVersion, value, nameof(ApplicationVersion));
+    set => UpdateStringField(ref _ApplicationVersion, value);
   }
   private string? _ApplicationVersion;
 }

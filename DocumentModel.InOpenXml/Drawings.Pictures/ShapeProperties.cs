@@ -17,7 +17,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -30,7 +30,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
+    set => UpdateField(ref _Transform2D, value);
   }
 
   private Transform2D? _Transform2D;
@@ -41,7 +41,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public CustomGeometry? CustomGeometry
   {
     get => _CustomGeometry;
-    set => UpdateField(ref _CustomGeometry, value, nameof(CustomGeometry));
+    set => UpdateField(ref _CustomGeometry, value);
   }
 
   private CustomGeometry? _CustomGeometry;
@@ -52,7 +52,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public PresetGeometry? PresetGeometry
   {
     get => _PresetGeometry;
-    set => UpdateField(ref _PresetGeometry, value, nameof(PresetGeometry));
+    set => UpdateField(ref _PresetGeometry, value);
   }
 
   private PresetGeometry? _PresetGeometry;
@@ -60,14 +60,14 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Indicates that the shape has no fill applied.
   /// </summary>
-  public bool? NoFill { get => _NoFill; set => UpdateField(ref _NoFill, value, nameof(NoFill)); }
+  public bool? NoFill { get => _NoFill; set => UpdateField(ref _NoFill, value); }
 
   private bool? _NoFill;
 
   /// <summary>
   ///   Solid fill formatting for the shape, specifying a single color fill.
   /// </summary>
-  public SolidFill? SolidFill { get => _SolidFill; set => UpdateField(ref _SolidFill, value, nameof(SolidFill)); }
+  public SolidFill? SolidFill { get => _SolidFill; set => UpdateField(ref _SolidFill, value); }
 
   private SolidFill? _SolidFill;
 
@@ -77,7 +77,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public GradientFill? GradientFill
   {
     get => _GradientFill;
-    set => UpdateField(ref _GradientFill, value, nameof(GradientFill));
+    set => UpdateField(ref _GradientFill, value);
   }
 
   private GradientFill? _GradientFill;
@@ -85,7 +85,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Blip fill formatting for the shape, specifying an image or texture fill.
   /// </summary>
-  public Drawings.BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value, nameof(BlipFill)); }
+  public Drawings.BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value); }
 
   private Drawings.BlipFill? _BlipFill;
 
@@ -95,7 +95,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public PatternFill? PatternFill
   {
     get => _PatternFill;
-    set => UpdateField(ref _PatternFill, value, nameof(PatternFill));
+    set => UpdateField(ref _PatternFill, value);
   }
 
   private PatternFill? _PatternFill;
@@ -103,28 +103,28 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Indicates that the shape uses the group fill from its parent group shape.
   /// </summary>
-  public bool? GroupFill { get => _GroupFill; set => UpdateField(ref _GroupFill, value, nameof(GroupFill)); }
+  public bool? GroupFill { get => _GroupFill; set => UpdateField(ref _GroupFill, value); }
 
   private bool? _GroupFill;
 
   /// <summary>
   ///   Outline (stroke) formatting for the shape, specifying line color, width, and style.
   /// </summary>
-  public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value, nameof(Outline)); }
+  public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
 
   private LineProperties? _Outline;
 
   /// <summary>
   ///   List of visual effects applied to the shape, such as shadows, glows, and reflections.
   /// </summary>
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value, nameof(EffectList)); }
+  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
 
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering.
   /// </summary>
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value, nameof(EffectDag)); }
+  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
 
@@ -134,7 +134,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -145,7 +145,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public Shape3DType? Shape3DType
   {
     get => _Shape3DType;
-    set => UpdateField(ref _Shape3DType, value, nameof(Shape3DType));
+    set => UpdateField(ref _Shape3DType, value);
   }
 
   private Shape3DType? _Shape3DType;
@@ -156,7 +156,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
     get => _ShapePropertiesExtensionList;
-    set => UpdateField(ref _ShapePropertiesExtensionList, value, nameof(ShapePropertiesExtensionList));
+    set => UpdateField(ref _ShapePropertiesExtensionList, value);
   }
 
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;

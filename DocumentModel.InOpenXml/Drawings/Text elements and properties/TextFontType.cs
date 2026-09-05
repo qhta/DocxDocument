@@ -17,7 +17,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   public string? Typeface
   {
     get => _typeface ??= GetStringProperty(GetBackstageElement()?.Typeface);
-    set => UpdateStringField(ref _typeface, value, nameof(Typeface));
+    set => UpdateStringField(ref _typeface, value);
   }
 
   private string? _typeface;
@@ -30,7 +30,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   public HexBinary? Panose
   {
     get => GetProperty<HexBinary>(ref _Panose, GetBackstageElement()?.Panose);
-    set => UpdateField(ref _Panose, value, nameof(Panose));
+    set => UpdateField(ref _Panose, value);
   }
 
   private HexBinary? _Panose;
@@ -43,7 +43,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   public HexByte? Pitch
   {
     get => _pitch ??= GetValueProperty<HexByte>(GetBackstageElement()?.PitchFamily);
-    set => UpdateField(ref _pitch, value, nameof(Pitch));
+    set => UpdateField(ref _pitch, value);
   }
 
   private HexByte? _pitch;
@@ -56,7 +56,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   public HexByte? Charset
   {
     get => _charset ??= GetValueProperty<HexByte>(GetBackstageElement()?.CharacterSet);
-    set => UpdateField(ref _charset, value, nameof(Charset));
+    set => UpdateField(ref _charset, value);
   }
 
   private HexByte? _charset;

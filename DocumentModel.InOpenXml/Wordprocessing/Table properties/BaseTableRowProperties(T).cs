@@ -17,7 +17,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableRowHeight))]
-  public HeightMeasure? RowHeight { get => _RowHeight; set => UpdateField(ref _RowHeight, value, nameof(RowHeight)); }
+  public HeightMeasure? RowHeight { get => _RowHeight; set => UpdateField(ref _RowHeight, value); }
   private HeightMeasure? _RowHeight;
 
   /// <summary>
@@ -25,7 +25,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.CantSplit))]
-  public bool? CantSplit { get => _CantSplit; set => UpdateField(ref _CantSplit, value, nameof(CantSplit)); }
+  public bool? CantSplit { get => _CantSplit; set => UpdateField(ref _CantSplit, value); }
   private bool? _CantSplit;
 
   /// <summary>
@@ -33,7 +33,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableHeader))]
-  public bool? IsHeader { get => _IsHeader; set => UpdateField(ref _IsHeader, value, nameof(IsHeader)); }
+  public bool? IsHeader { get => _IsHeader; set => UpdateField(ref _IsHeader, value); }
   private bool? _IsHeader;
 
   /// <summary>
@@ -41,7 +41,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Hidden))]
-  public TableRowAlignment? RowAlignment { get => _RowAlignment; set => UpdateField(ref _RowAlignment, value, nameof(RowAlignment)); }
+  public TableRowAlignment? RowAlignment { get => _RowAlignment; set => UpdateField(ref _RowAlignment, value); }
   private TableRowAlignment? _RowAlignment;
 
   /// <summary>
@@ -49,7 +49,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellSpacing))]
-  public TableMeasure? CellSpacing { get => _CellSpacing; set => UpdateField(ref _CellSpacing, value, nameof(CellSpacing)); }
+  public TableMeasure? CellSpacing { get => _CellSpacing; set => UpdateField(ref _CellSpacing, value); }
   private TableMeasure? _CellSpacing;
 
   /// <summary>
@@ -57,7 +57,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Hidden))]
-  public bool? GlyphHidden { get => _GlyphHidden; set => UpdateField(ref _GlyphHidden, value, nameof(GlyphHidden)); }
+  public bool? GlyphHidden { get => _GlyphHidden; set => UpdateField(ref _GlyphHidden, value); }
   private bool? _GlyphHidden;
 
   /// <summary>
@@ -65,7 +65,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.GridBefore))]
-  public Int32? GridBefore { get => _GridBefore; set => UpdateField(ref _GridBefore, value, nameof(GridBefore)); }
+  public Int32? GridBefore { get => _GridBefore; set => UpdateField(ref _GridBefore, value); }
   private Int32? _GridBefore;
 
   /// <summary>
@@ -73,7 +73,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.GridAfter))]
-  public Int32? GridAfter { get => _GridAfter; set => UpdateField(ref _GridAfter, value, nameof(GridAfter)); }
+  public Int32? GridAfter { get => _GridAfter; set => UpdateField(ref _GridAfter, value); }
   private Int32? _GridAfter;
 
   /// <summary>
@@ -81,7 +81,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.WidthBeforeTableRow))]
-  public TableMeasure? WidthBefore { get => _WidthBefore; set => UpdateField(ref _WidthBefore, value, nameof(WidthBefore)); }
+  public TableMeasure? WidthBefore { get => _WidthBefore; set => UpdateField(ref _WidthBefore, value); }
   private TableMeasure? _WidthBefore;
 
   /// <summary>
@@ -89,7 +89,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.WidthAfterTableRow))]
-  public TableMeasure? WidthAfter { get => _WidthAfter; set => UpdateField(ref _WidthAfter, value, nameof(WidthAfter)); }
+  public TableMeasure? WidthAfter { get => _WidthAfter; set => UpdateField(ref _WidthAfter, value); }
   private TableMeasure? _WidthAfter;
 
   /// <summary>
@@ -97,7 +97,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.DivId))]
-  public string? DivId { get => _DivId; set => UpdateStringField(ref _DivId, value, nameof(DivId)); }
+  public string? DivId { get => _DivId; set => UpdateStringField(ref _DivId, value); }
   private string? _DivId;
 
   /// <summary>
@@ -105,7 +105,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.ConditionalFormatStyle))]
-  public ConditionalFormatFlags? ConditionalFormatStyle { get => _ConditionalFormatStyle; set => UpdateField(ref _ConditionalFormatStyle, value, nameof(ConditionalFormatStyle)); }
+  public ConditionalFormatFlags? ConditionalFormatStyle { get => _ConditionalFormatStyle; set => UpdateField(ref _ConditionalFormatStyle, value); }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 }
 

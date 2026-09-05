@@ -17,7 +17,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   public bool? UseActualPages
   {
     get => _UseActualPages ??= GetValueProperty<bool>(GetBackstageElement()?.UseActualPages);
-    set => UpdateField(ref _UseActualPages, value, nameof(UseActualPages));
+    set => UpdateField(ref _UseActualPages, value);
   }
 
   private bool? _UseActualPages;
@@ -30,7 +30,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   public PixelsMeasure? Width
   {
     get => GetProperty<PixelsMeasure>(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value, nameof(Width));
+    set => UpdateField(ref _Width, value);
   }
 
   private PixelsMeasure? _Width;
@@ -43,7 +43,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   public PixelsMeasure? Height
   {
     get => GetProperty<PixelsMeasure>(ref _Height, GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value, nameof(Height));
+    set => UpdateField(ref _Height, value);
   }
 
   private PixelsMeasure? _Height;
@@ -56,7 +56,7 @@ public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
   public Percentage? FontSize
   {
     get => _FontSize ??= GetValueProperty<Percentage>(GetBackstageElement()?.FontSize);
-    set => UpdateField(ref _FontSize, value, nameof(FontSize));
+    set => UpdateField(ref _FontSize, value);
   }
 
   private Percentage? _FontSize;

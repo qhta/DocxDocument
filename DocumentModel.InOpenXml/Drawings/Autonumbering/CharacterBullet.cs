@@ -16,7 +16,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   public string? Char
   {
     get => _Char ??= GetStringProperty(GetBackstageElement()?.Char);
-    set => UpdateStringField(ref _Char, value, nameof(Char));
+    set => UpdateStringField(ref _Char, value);
   }
 
   private string? _Char;
@@ -27,7 +27,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

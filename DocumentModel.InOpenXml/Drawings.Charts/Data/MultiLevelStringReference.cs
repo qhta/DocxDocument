@@ -16,7 +16,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   public string? Formula
   {
     get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
-    set => UpdateStringField(ref _Formula, value, nameof(Formula));
+    set => UpdateStringField(ref _Formula, value);
   }
 
   private string? _Formula;
@@ -29,7 +29,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   public MultiLevelStringCache? MultiLevelStringCache
   {
     get => GetProperty<MultiLevelStringCache>(ref _MultiLevelStringCache, GetBackstageElement()?.MultiLevelStringCache);
-    set => UpdateField(ref _MultiLevelStringCache, value, nameof(MultiLevelStringCache));
+    set => UpdateField(ref _MultiLevelStringCache, value);
   }
 
   private MultiLevelStringCache? _MultiLevelStringCache;
@@ -42,7 +42,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   public MultiLvlStrRefExtensionList? MultiLvlStrRefExtensionList
   {
     get => GetProperty<MultiLvlStrRefExtensionList>(ref _MultiLvlStrRefExtensionList, GetBackstageElement()?.MultiLvlStrRefExtensionList);
-    set => UpdateField(ref _MultiLvlStrRefExtensionList, value, nameof(MultiLvlStrRefExtensionList));
+    set => UpdateField(ref _MultiLvlStrRefExtensionList, value);
   }
 
   private MultiLvlStrRefExtensionList? _MultiLvlStrRefExtensionList;

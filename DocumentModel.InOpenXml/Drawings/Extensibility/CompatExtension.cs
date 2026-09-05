@@ -17,7 +17,7 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   public string? ShapeId
   {
     get => _ShapeId ??= GetStringProperty(GetBackstageElement()?.ShapeId);
-    set => UpdateStringField(ref _ShapeId, value, nameof(ShapeId));
+    set => UpdateStringField(ref _ShapeId, value);
   }
 
   private string? _ShapeId;
@@ -25,7 +25,7 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   /// <summary>
   ///   URI string associated with the compatibility extension, identifying the extension type or schema for compatibility purposes.
   /// </summary>
-  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
+  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
 
   private UriString? _Uri;
 }

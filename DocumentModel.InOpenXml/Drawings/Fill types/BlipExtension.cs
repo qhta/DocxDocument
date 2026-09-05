@@ -18,7 +18,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   public ImageProperties? ImageProperties
   {
     get => _ImageProperties;
-    set => UpdateField(ref _ImageProperties, value, nameof(ImageProperties));
+    set => UpdateField(ref _ImageProperties, value);
   }
 
   private ImageProperties? _ImageProperties;
@@ -26,7 +26,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets a value indicating whether to use the local DPI (dots per inch) setting for image rendering.
   /// </summary>
-  public bool? UseLocalDpi { get => _UseLocalDpi; set => UpdateField(ref _UseLocalDpi, value, nameof(UseLocalDpi)); }
+  public bool? UseLocalDpi { get => _UseLocalDpi; set => UpdateField(ref _UseLocalDpi, value); }
 
   private bool? _UseLocalDpi;
 
@@ -36,7 +36,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   public WebVideoProperty? WebVideoProperty
   {
     get => _WebVideoProperty;
-    set => UpdateField(ref _WebVideoProperty, value, nameof(WebVideoProperty));
+    set => UpdateField(ref _WebVideoProperty, value);
   }
 
   private WebVideoProperty? _WebVideoProperty;
@@ -44,7 +44,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the SVG blip, which contains SVG image data for the extension.
   /// </summary>
-  public SVGBlip? SVGBlip { get => _SVGBlip; set => UpdateField(ref _SVGBlip, value, nameof(SVGBlip)); }
+  public SVGBlip? SVGBlip { get => _SVGBlip; set => UpdateField(ref _SVGBlip, value); }
 
   private SVGBlip? _SVGBlip;
 
@@ -54,7 +54,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   public PictureAttributionSourceURL? PictureAttributionSourceURL
   {
     get => _PictureAttributionSourceURL;
-    set => UpdateField(ref _PictureAttributionSourceURL, value, nameof(PictureAttributionSourceURL));
+    set => UpdateField(ref _PictureAttributionSourceURL, value);
   }
 
   private PictureAttributionSourceURL? _PictureAttributionSourceURL;
@@ -62,7 +62,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the OEmbed data, which provides embedded content information using the OEmbed standard.
   /// </summary>
-  public OEmbed? OEmbed { get => _OEmbed; set => UpdateField(ref _OEmbed, value, nameof(OEmbed)); }
+  public OEmbed? OEmbed { get => _OEmbed; set => UpdateField(ref _OEmbed, value); }
 
   private OEmbed? _OEmbed;
 
@@ -72,7 +72,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   public OEmbedShared? OEmbedShared
   {
     get => _OEmbedShared;
-    set => UpdateField(ref _OEmbedShared, value, nameof(OEmbedShared));
+    set => UpdateField(ref _OEmbedShared, value);
   }
 
   private OEmbedShared? _OEmbedShared;
@@ -85,7 +85,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   public UriString? Uri
   {
     get => _Uri ??= GetValueProperty<UriString>(GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value, nameof(Uri));
+    set => UpdateField(ref _Uri, value);
   }
 
   private UriString? _Uri;

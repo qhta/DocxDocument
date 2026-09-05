@@ -37,13 +37,13 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// </remarks>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.SchemeColor.Val))]
-  public DMD.SchemeColors? Index { get => _index; set => UpdateField(ref _index, value, nameof(Index)); }
+  public DMD.SchemeColors? Index { get => _index; set => UpdateField(ref _index, value); }
   private DMD.SchemeColors? _index;
 
   /// <summary>
   /// Gets or sets the last known RGB color value for the scheme color.
   /// </summary>
-  public HexColor? LastColor { get => _LastColor; set => UpdateField(ref _LastColor, value, nameof(LastColor)); }
+  public HexColor? LastColor { get => _LastColor; set => UpdateField(ref _LastColor, value); }
   private HexColor? _LastColor;
 
   /// <summary>
@@ -66,7 +66,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// </remarks>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.Tint))]
-  public override Percentage? Tint { get => _Tint; set => UpdateField(ref _Tint, value, nameof(Tint)); }
+  public override Percentage? Tint { get => _Tint; set => UpdateField(ref _Tint, value); }
   private Percentage? _Tint;
 
   /// <summary>
@@ -88,7 +88,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// </remarks>
   [DataMember]
   [OpenXmlElement(typeof(DXO10W.Shade))]
-  public override Percentage? Shade { get => _Shade; set => UpdateField(ref _Shade, value, nameof(Shade)); }
+  public override Percentage? Shade { get => _Shade; set => UpdateField(ref _Shade, value); }
   private Percentage? _Shade;
 
 }

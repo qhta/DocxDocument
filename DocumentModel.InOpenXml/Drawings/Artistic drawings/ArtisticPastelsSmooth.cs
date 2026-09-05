@@ -14,7 +14,7 @@ public partial class ArtisticPastelsSmooth: ModelElement<DXO10D.ArtisticPastelsS
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticPastelsSmooth: ModelElement<DXO10D.ArtisticPastelsS
   public Int32? BrushSize
   {
     get => _BrushSize ??= GetValueProperty<int>(GetBackstageElement()?.BrushSize);
-    set => UpdateField(ref _BrushSize, value, nameof(BrushSize));
+    set => UpdateField(ref _BrushSize, value);
   }
 
   private Int32? _BrushSize;

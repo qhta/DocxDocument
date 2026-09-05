@@ -32,7 +32,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public BlackWhiteMode? BlackWhiteMode
   {
     get => _BlackWhiteMode ??= GetValueProperty<BlackWhiteMode>(GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value, nameof(BlackWhiteMode));
+    set => UpdateField(ref _BlackWhiteMode, value);
   }
 
   private BlackWhiteMode? _BlackWhiteMode;
@@ -45,7 +45,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public TransformGroup? TransformGroup
   {
     get => GetProperty<TransformGroup>(ref _TransformGroup, GetBackstageElement()?.TransformGroup);
-    set => UpdateField(ref _TransformGroup, value, nameof(TransformGroup));
+    set => UpdateField(ref _TransformGroup, value);
   }
 
   private TransformGroup? _TransformGroup;
@@ -58,7 +58,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public Fill? Fill
   {
     get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value, nameof(Fill));
+    set => UpdateField(ref _Fill, value);
   }
 
   private Fill? _Fill;
@@ -71,7 +71,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value, nameof(EffectList));
+    set => UpdateField(ref _EffectList, value);
   }
 
   private EffectList? _EffectList;
@@ -84,7 +84,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value, nameof(EffectDag));
+    set => UpdateField(ref _EffectDag, value);
   }
 
   private EffectDag? _EffectDag;
@@ -97,7 +97,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public Scene3DType? Scene3DType
   {
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
-    set => UpdateField(ref _Scene3DType, value, nameof(Scene3DType));
+    set => UpdateField(ref _Scene3DType, value);
   }
 
   private Scene3DType? _Scene3DType;
@@ -110,7 +110,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

@@ -17,7 +17,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public RubyAlign? RubyAlign
   {
     get => _RubyAlign ??= GetValueProperty<RubyAlign>(GetBackstageElement()?.RubyAlign);
-    set => UpdateField(ref _RubyAlign, value, nameof(RubyAlign));
+    set => UpdateField(ref _RubyAlign, value);
   }
 
   private RubyAlign? _RubyAlign;
@@ -30,7 +30,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public HPS? PhoneticGuideTextFontSize
   {
     get => GetProperty<HPS>(ref _PhoneticGuideTextFontSize, GetBackstageElement()?.PhoneticGuideTextFontSize);
-    set => UpdateField(ref _PhoneticGuideTextFontSize, value, nameof(PhoneticGuideTextFontSize));
+    set => UpdateField(ref _PhoneticGuideTextFontSize, value);
   }
 
   private HPS? _PhoneticGuideTextFontSize;
@@ -43,7 +43,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public Int16? PhoneticGuideRaise
   {
     get => _PhoneticGuideRaise ??= GetValueProperty<Int16>(GetBackstageElement()?.PhoneticGuideRaise);
-    set => UpdateField(ref _PhoneticGuideRaise, value, nameof(PhoneticGuideRaise));
+    set => UpdateField(ref _PhoneticGuideRaise, value);
   }
 
   private Int16? _PhoneticGuideRaise;
@@ -56,7 +56,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public HPS? PhoneticGuideBaseTextSize
   {
     get => GetProperty<HPS>(ref _PhoneticGuideBaseTextSize, GetBackstageElement()?.PhoneticGuideBaseTextSize);
-    set => UpdateField(ref _PhoneticGuideBaseTextSize, value, nameof(PhoneticGuideBaseTextSize));
+    set => UpdateField(ref _PhoneticGuideBaseTextSize, value);
   }
 
   private HPS? _PhoneticGuideBaseTextSize;
@@ -69,7 +69,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public string? LanguageId
   {
     get => _LanguageId ??= GetStringProperty(GetBackstageElement()?.LanguageId);
-    set => UpdateStringField(ref _LanguageId, value, nameof(LanguageId));
+    set => UpdateStringField(ref _LanguageId, value);
   }
 
   private string? _LanguageId;
@@ -82,7 +82,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public bool? Dirty
   {
     get => _Dirty ??= GetValueProperty<bool>(GetBackstageElement()?.Dirty);
-    set => UpdateField(ref _Dirty, value, nameof(Dirty));
+    set => UpdateField(ref _Dirty, value);
   }
 
   private bool? _Dirty;

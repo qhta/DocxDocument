@@ -42,7 +42,7 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   public AlternateContentChoiceCollection? Choices
   {
     get => _Choices ??= new AlternateContentChoiceCollection(this);
-    set => UpdateField(ref _Choices, value, nameof(Choices));
+    set => UpdateField(ref _Choices, value);
   }
   private AlternateContentChoiceCollection? _Choices;
 
@@ -62,6 +62,6 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   ///   it to be properly rendered when the document is subsequently opened in an application that supports the
   ///   advanced features.
   /// </remarks>
-  public AlternateContentFallback? Fallback { get => _Fallback; set => UpdateField(ref _Fallback, value, nameof(Fallback)); }
+  public AlternateContentFallback? Fallback { get => _Fallback; set => UpdateField(ref _Fallback, value); }
   private AlternateContentFallback? _Fallback;
 }

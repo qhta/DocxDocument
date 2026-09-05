@@ -16,7 +16,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -29,7 +29,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
+    set => UpdateField(ref _BodyProperties, value);
   }
 
   private BodyProperties? _BodyProperties;
@@ -42,7 +42,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
+    set => UpdateField(ref _ListStyle, value);
   }
 
   private ListStyle? _ListStyle;
@@ -55,7 +55,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   public ShapeStyle? ShapeStyle
   {
     get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
-    set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle));
+    set => UpdateField(ref _ShapeStyle, value);
   }
 
   private ShapeStyle? _ShapeStyle;
@@ -68,7 +68,7 @@ public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>, IExtendableEl
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

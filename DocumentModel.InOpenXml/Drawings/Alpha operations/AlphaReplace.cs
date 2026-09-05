@@ -16,7 +16,7 @@ public partial class AlphaReplace : ModelElement<DXD.AlphaReplace>
   public Int32? Alpha
   {
     get => _Alpha ??= GetValueProperty<int>(GetBackstageElement()?.Alpha);
-    set => UpdateField(ref _Alpha, value, nameof(Alpha));
+    set => UpdateField(ref _Alpha, value);
   }
 
   private Int32? _Alpha;

@@ -16,7 +16,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   public string? FormatCode
   {
     get => _FormatCode ??= GetStringProperty(GetBackstageElement()?.FormatCode);
-    set => UpdateStringField(ref _FormatCode, value, nameof(FormatCode));
+    set => UpdateStringField(ref _FormatCode, value);
   }
 
   private string? _FormatCode;
@@ -29,7 +29,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   public UInt32? PointCount
   {
     get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
-    set => UpdateField(ref _PointCount, value, nameof(PointCount));
+    set => UpdateField(ref _PointCount, value);
   }
 
   private UInt32? _PointCount;
@@ -42,7 +42,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   public NumericPoints? NumericPoints
   {
     get => GetElement<NumericPoints, DXDC.NumericPoint>(ref _NumericPoints, GetBackstageElement());
-    set => UpdateField(ref _NumericPoints, value, nameof(NumericPoints));
+    set => UpdateField(ref _NumericPoints, value);
   }
 
   private NumericPoints? _NumericPoints;
@@ -55,7 +55,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

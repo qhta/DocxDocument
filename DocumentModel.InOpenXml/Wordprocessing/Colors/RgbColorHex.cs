@@ -19,7 +19,7 @@ public partial class RgbColorHex : WordDrawingsColorBase<DXO10W.RgbColorModelHex
   /// </remarks>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.RgbColorModelHex.Val))]
-  public HexColor? Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
+  public HexColor? Value { get => _value; set => UpdateField(ref _value, value); }
   private HexColor? _value;
 
 }

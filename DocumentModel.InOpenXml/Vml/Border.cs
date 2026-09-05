@@ -12,14 +12,14 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// <summary>
   /// Border style, specifying the type of border (e.g., single, double, dashed).
   /// </summary>
-  public BorderType? Type { get => _Type; set => UpdateField(ref _Type, value, nameof(Type)); }
+  public BorderType? Type { get => _Type; set => UpdateField(ref _Type, value); }
 
   private BorderType? _Type;
 
   /// <summary>
   /// Border width, specified as a 64-bit integer value.
   /// </summary>
-  public Int64? Width { get => _Width; set => UpdateField(ref _Width, value, nameof(Width)); }
+  public Int64? Width { get => _Width; set => UpdateField(ref _Width, value); }
 
   private Int64? _Width;
 
@@ -31,7 +31,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   public bool? Shadow
   {
     get => _Shadow ??= GetValueProperty<bool>(GetBackstageElement()?.Shadow);
-    set => UpdateField(ref _Shadow, value, nameof(Shadow));
+    set => UpdateField(ref _Shadow, value);
   }
 
   private bool? _Shadow;

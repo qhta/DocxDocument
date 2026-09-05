@@ -9,6 +9,6 @@ public abstract partial class BidirectionalElement<T> : ModelElement<T>, //IElem
   /// <summary>
   /// Specifies the text direction (left-to-right or right-to-left) for the bidirectional element.
   /// </summary>
-  public Direction? Type { get => _Type; set => UpdateField(ref _Type, value, nameof(Type)); }
+  public Direction? Type { get => _Type; set => UpdateField(ref _Type, value); }
   private Direction? _Type;
 }

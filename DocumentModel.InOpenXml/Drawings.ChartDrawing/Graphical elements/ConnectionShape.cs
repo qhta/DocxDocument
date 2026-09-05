@@ -24,7 +24,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   public string? Macro
   {
     get => _Macro ??= GetStringProperty(GetBackstageElement()?.Macro);
-    set => UpdateStringField(ref _Macro, value, nameof(Macro));
+    set => UpdateStringField(ref _Macro, value);
   }
 
   private string? _Macro;
@@ -37,7 +37,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   public bool? Published
   {
     get => _Published ??= GetValueProperty<bool>(GetBackstageElement()?.Published);
-    set => UpdateField(ref _Published, value, nameof(Published));
+    set => UpdateField(ref _Published, value);
   }
 
   private bool? _Published;
@@ -51,8 +51,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   {
     get => GetElement<NonVisualConnectorShapeDrawingProperties, DXDCD.NonVisualConnectorShapeDrawingProperties>(
       ref _NonVisualConnectorShapeDrawingProperties, GetBackstageElement());
-    set => UpdateField(ref _NonVisualConnectorShapeDrawingProperties, value,
-      nameof(NonVisualConnectorShapeDrawingProperties));
+    set => UpdateField(ref _NonVisualConnectorShapeDrawingProperties, value);
   }
 
   private NonVisualConnectorShapeDrawingProperties? _NonVisualConnectorShapeDrawingProperties;
@@ -65,7 +64,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -78,7 +77,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   public Style? Style
   {
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
-    set => UpdateField(ref _Style, value, nameof(Style));
+    set => UpdateField(ref _Style, value);
   }
 
   private Style? _Style;

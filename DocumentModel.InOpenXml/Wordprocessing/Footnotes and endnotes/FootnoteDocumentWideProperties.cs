@@ -17,7 +17,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   public FootnotePosition? FootnotePosition
   {
     get => _FootnotePosition ??= GetValueProperty<FootnotePosition>(GetBackstageElement()?.FootnotePosition);
-    set => UpdateField(ref _FootnotePosition, value, nameof(FootnotePosition));
+    set => UpdateField(ref _FootnotePosition, value);
   }
 
   private FootnotePosition? _FootnotePosition;
@@ -30,7 +30,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   public NumberingFormat? NumberingFormat
   {
     get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageElement()?.NumberingFormat);
-    set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
+    set => UpdateField(ref _NumberingFormat, value);
   }
 
   private NumberingFormat? _NumberingFormat;
@@ -43,7 +43,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   public UInt16? NumberingStart
   {
     get => _NumberingStart ??= GetValueProperty<UInt16>(GetBackstageElement()?.NumberingStart);
-    set => UpdateField(ref _NumberingStart, value, nameof(NumberingStart));
+    set => UpdateField(ref _NumberingStart, value);
   }
 
   private UInt16? _NumberingStart;
@@ -56,7 +56,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   public RestartNumber? NumberingRestart
   {
     get => _NumberingRestart ??= GetValueProperty<RestartNumber>(GetBackstageElement()?.NumberingRestart);
-    set => UpdateField(ref _NumberingRestart, value, nameof(NumberingRestart));
+    set => UpdateField(ref _NumberingRestart, value);
   }
 
   private RestartNumber? _NumberingRestart;
@@ -69,7 +69,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   public FootnoteSeparators FootnoteSeparators
   {
     get => _FootnoteSeparators ??= new FootnoteSeparators(this);
-    set => UpdateField(ref _FootnoteSeparators, value, nameof(FootnoteSeparators));
+    set => UpdateField(ref _FootnoteSeparators, value);
   }
 
   private FootnoteSeparators? _FootnoteSeparators;

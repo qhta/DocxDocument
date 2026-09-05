@@ -213,7 +213,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Title 
   { 
     get => _Title ??= GetStringProperty(nameof(Title));
-    set => UpdateStringField(ref _Title, value, nameof(Title));
+    set => UpdateStringField(ref _Title, value);
   }
   private string? _Title;
 
@@ -227,7 +227,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Subject
   {
     get => _Subject ??= GetStringProperty(nameof(Subject));
-    set => UpdateStringField(ref _Subject, value, nameof(Subject));
+    set => UpdateStringField(ref _Subject, value);
   }
   private string? _Subject;
 
@@ -241,7 +241,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Creator
   {
     get => _Creator ??= GetStringProperty(nameof(Creator));
-    set => UpdateStringField(ref _Creator, value, nameof(Creator));
+    set => UpdateStringField(ref _Creator, value);
   }
   private string? _Creator;
 
@@ -255,7 +255,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Keywords
   {
     get => _Keywords ??= GetStringProperty(nameof(Keywords));
-    set => UpdateStringField(ref _Keywords, value, nameof(Keywords));
+    set => UpdateStringField(ref _Keywords, value);
   }
   private string? _Keywords;
 
@@ -269,7 +269,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Description
   {
     get => _Description ??= GetStringProperty(nameof(Description));
-    set => UpdateStringField(ref _Description, value, nameof(Description));
+    set => UpdateStringField(ref _Description, value);
   }
   private string? _Description;
 
@@ -283,7 +283,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? LastModifiedBy
   {
     get => _LastModifiedBy ??= GetStringProperty(nameof(LastModifiedBy));
-    set => UpdateStringField(ref _LastModifiedBy, value, nameof(LastModifiedBy));
+    set => UpdateStringField(ref _LastModifiedBy, value);
   }
   private string? _LastModifiedBy;
 
@@ -295,7 +295,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public int? Revision
   {
     get => _Revision ??= GetValueProperty<int>(nameof(Revision));
-    set => UpdateField(ref _Revision, value, nameof(Revision));
+    set => UpdateField(ref _Revision, value);
   }
   private int? _Revision;
 
@@ -309,7 +309,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public DateTime? LastPrinted
   {
     get => _LastPrinted ??= GetValueProperty<DateTime>(nameof(LastPrinted));
-    set => UpdateField(ref _LastPrinted, value, nameof(LastPrinted));
+    set => UpdateField(ref _LastPrinted, value);
   }
   private DateTime? _LastPrinted;
 
@@ -323,7 +323,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public DateTime? Created
   {
     get => _Created ??= GetValueProperty<DateTime>(nameof(Created));
-    set => UpdateField(ref _Created, value, nameof(Created));
+    set => UpdateField(ref _Created, value);
   }
   private DateTime? _Created;
 
@@ -337,7 +337,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public DateTime? Modified
   {
     get => _Modified ??= GetValueProperty<DateTime>(nameof(Modified));
-    set => UpdateField(ref _Modified, value, nameof(Modified));
+    set => UpdateField(ref _Modified, value);
   }
   private DateTime? _Modified;
 
@@ -351,7 +351,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Category
   {
     get => _Category ??= GetStringProperty(nameof(Category));
-    set => UpdateStringField(ref _Category, value, nameof(Category));
+    set => UpdateStringField(ref _Category, value);
   }
   private string? _Category;
 
@@ -365,7 +365,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Identifier
   {
     get => _Identifier ??= GetStringProperty(nameof(Identifier));
-    set => UpdateStringField(ref _Identifier, value, nameof(Identifier));
+    set => UpdateStringField(ref _Identifier, value);
   }
   private string? _Identifier;
 
@@ -379,7 +379,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? ContentType
   {
     get => _ContentType ??= GetStringProperty(nameof(ContentType));
-    set => UpdateStringField(ref _ContentType, value, nameof(ContentType));
+    set => UpdateStringField(ref _ContentType, value);
   }
   private string? _ContentType;
 
@@ -393,7 +393,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Language
   {
     get => _Language ??= GetStringProperty(nameof(Language));
-    set => UpdateStringField(ref _Language, value, nameof(Language));
+    set => UpdateStringField(ref _Language, value);
   }
   private string? _Language;
 
@@ -407,7 +407,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? Version
   {
     get => _Version ??= GetStringProperty(nameof(Version));
-    set => UpdateStringField(ref _Version, value, nameof(Version));
+    set => UpdateStringField(ref _Version, value);
   }
   private string? _Version;
 
@@ -421,7 +421,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   public string? ContentStatus
   {
     get => _ContentStatus ??= GetStringProperty(nameof(ContentStatus));
-    set => UpdateStringField(ref _ContentStatus, value, nameof(ContentStatus));
+    set => UpdateStringField(ref _ContentStatus, value);
   }
   private string? _ContentStatus;
 }

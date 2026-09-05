@@ -16,7 +16,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   public string? Formula
   {
     get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
-    set => UpdateStringField(ref _Formula, value, nameof(Formula));
+    set => UpdateStringField(ref _Formula, value);
   }
 
   private string? _Formula;
@@ -29,7 +29,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   public NumberingCache? NumberingCache
   {
     get => GetProperty<NumberingCache>(ref _NumberingCache, GetBackstageElement()?.NumberingCache);
-    set => UpdateField(ref _NumberingCache, value, nameof(NumberingCache));
+    set => UpdateField(ref _NumberingCache, value);
   }
 
   private NumberingCache? _NumberingCache;
@@ -42,7 +42,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   public NumRefExtension? NumRefExtension
   {
     get => GetElement<NumRefExtension, DXDC.NumRefExtensionList>(ref _NumRefExtension, GetBackstageElement());
-    set => UpdateField(ref _NumRefExtension, value, nameof(NumRefExtension));
+    set => UpdateField(ref _NumRefExtension, value);
   }
 
   private NumRefExtension? _NumRefExtension;

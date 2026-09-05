@@ -16,7 +16,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public LineProperties? Outline
   {
     get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
-    set => UpdateField(ref _Outline, value, nameof(Outline));
+    set => UpdateField(ref _Outline, value);
   }
 
   private LineProperties? _Outline;
@@ -24,28 +24,28 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Fill properties for the text run.
   /// </summary>
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value, nameof(Fill)); }
+  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
 
   /// <summary>
   ///   List of effects applied to the text run.
   /// </summary>
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value, nameof(EffectList)); }
+  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
 
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect composition.
   /// </summary>
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value, nameof(EffectDag)); }
+  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
 
   /// <summary>
   ///   Highlight effect for the text run.
   /// </summary>
-  public Highlight? Highlight { get => _Highlight; set => UpdateField(ref _Highlight, value, nameof(Highlight)); }
+  public Highlight? Highlight { get => _Highlight; set => UpdateField(ref _Highlight, value); }
 
   private Highlight? _Highlight;
 
@@ -55,7 +55,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public bool? UnderlineFollowsText
   {
     get => _UnderlineFollowsText;
-    set => UpdateField(ref _UnderlineFollowsText, value, nameof(UnderlineFollowsText));
+    set => UpdateField(ref _UnderlineFollowsText, value);
   }
 
   private bool? _UnderlineFollowsText;
@@ -68,7 +68,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public LineProperties? Underline
   {
     get => GetProperty<LineProperties>(ref _Underline, GetBackstageElement()?.Underline);
-    set => UpdateField(ref _Underline, value, nameof(Underline));
+    set => UpdateField(ref _Underline, value);
   }
 
   private LineProperties? _Underline;
@@ -79,7 +79,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public bool? UnderlineFillText
   {
     get => _UnderlineFillText;
-    set => UpdateField(ref _UnderlineFillText, value, nameof(UnderlineFillText));
+    set => UpdateField(ref _UnderlineFillText, value);
   }
 
   private bool? _UnderlineFillText;
@@ -90,7 +90,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public Fill? UnderlineFill
   {
     get => _UnderlineFill;
-    set => UpdateField(ref _UnderlineFill, value, nameof(UnderlineFill));
+    set => UpdateField(ref _UnderlineFill, value);
   }
 
   private Fill? _UnderlineFill;
@@ -98,7 +98,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   TextFormat settings for Latin text.
   /// </summary>
-  public TextFontType? LatinFont { get => _LatinFont; set => UpdateField(ref _LatinFont, value, nameof(LatinFont)); }
+  public TextFontType? LatinFont { get => _LatinFont; set => UpdateField(ref _LatinFont, value); }
 
   private TextFontType? _LatinFont;
 
@@ -108,7 +108,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? EastAsianFont
   {
     get => _EastAsianFont;
-    set => UpdateField(ref _EastAsianFont, value, nameof(EastAsianFont));
+    set => UpdateField(ref _EastAsianFont, value);
   }
 
   private TextFontType? _EastAsianFont;
@@ -119,7 +119,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? ComplexScriptFont
   {
     get => _ComplexScriptFont;
-    set => UpdateField(ref _ComplexScriptFont, value, nameof(ComplexScriptFont));
+    set => UpdateField(ref _ComplexScriptFont, value);
   }
 
   private TextFontType? _ComplexScriptFont;
@@ -130,7 +130,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? SymbolFont
   {
     get => _SymbolFont;
-    set => UpdateField(ref _SymbolFont, value, nameof(SymbolFont));
+    set => UpdateField(ref _SymbolFont, value);
   }
 
   private TextFontType? _SymbolFont;
@@ -141,7 +141,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => _HyperlinkOnClick;
-    set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick));
+    set => UpdateField(ref _HyperlinkOnClick, value);
   }
 
   private HyperlinkOnClick? _HyperlinkOnClick;
@@ -152,7 +152,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
     get => _HyperlinkOnMouseOver;
-    set => UpdateField(ref _HyperlinkOnMouseOver, value, nameof(HyperlinkOnMouseOver));
+    set => UpdateField(ref _HyperlinkOnMouseOver, value);
   }
 
   private HyperlinkOnMouseOver? _HyperlinkOnMouseOver;
@@ -160,7 +160,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Indicates whether the text direction is right-to-left.
   /// </summary>
-  public bool? RightToLeft { get => _RightToLeft; set => UpdateField(ref _RightToLeft, value, nameof(RightToLeft)); }
+  public bool? RightToLeft { get => _RightToLeft; set => UpdateField(ref _RightToLeft, value); }
 
   private bool? _RightToLeft;
 
@@ -170,7 +170,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

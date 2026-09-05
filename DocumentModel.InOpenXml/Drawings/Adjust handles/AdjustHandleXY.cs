@@ -16,7 +16,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? XAdjustmentGuide
   {
     get => _XAdjustmentGuide ??= GetStringProperty(GetBackstageElement()?.XAdjustmentGuide);
-    set => UpdateStringField(ref _XAdjustmentGuide, value, nameof(XAdjustmentGuide));
+    set => UpdateStringField(ref _XAdjustmentGuide, value);
   }
   private string? _XAdjustmentGuide;
 
@@ -28,7 +28,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? MinX
   {
     get => _MinX ??= GetStringProperty(GetBackstageElement()?.MinX);
-    set => UpdateStringField(ref _MinX, value, nameof(MinX));
+    set => UpdateStringField(ref _MinX, value);
   }
   private string? _MinX;
 
@@ -40,7 +40,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? MaxX
   {
     get => _MaxX ??= GetStringProperty(GetBackstageElement()?.MaxX);
-    set => UpdateStringField(ref _MaxX, value, nameof(MaxX));
+    set => UpdateStringField(ref _MaxX, value);
   }
   private string? _MaxX;
 
@@ -52,7 +52,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? YAdjustmentGuide
   {
     get => _YAdjustmentGuide ??= GetStringProperty(GetBackstageElement()?.YAdjustmentGuide);
-    set => UpdateStringField(ref _YAdjustmentGuide, value, nameof(YAdjustmentGuide));
+    set => UpdateStringField(ref _YAdjustmentGuide, value);
   }
   private string? _YAdjustmentGuide;
 
@@ -64,7 +64,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? MinY
   {
     get => _MinY ??= GetStringProperty(GetBackstageElement()?.MinY);
-    set => UpdateStringField(ref _MinY, value, nameof(MinY));
+    set => UpdateStringField(ref _MinY, value);
   }
   private string? _MinY;
 
@@ -76,7 +76,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public string? MaxY
   {
     get => _MaxY ??= GetStringProperty(GetBackstageElement()?.MaxY);
-    set => UpdateStringField(ref _MaxY, value, nameof(MaxY));
+    set => UpdateStringField(ref _MaxY, value);
   }
   private string? _MaxY;
 
@@ -88,7 +88,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   public AdjustPoint2DType? Position
   {
     get => GetProperty<AdjustPoint2DType>(ref _Position, GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    set => UpdateField(ref _Position, value);
   }
   private AdjustPoint2DType? _Position;
 }

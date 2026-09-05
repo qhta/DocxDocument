@@ -55,7 +55,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public ActiveWritingStyles ActiveWritingStyles
   {
     get => _ActiveWritingStyles ??= new ActiveWritingStyles(this, GetBackstageElement());
-    set => UpdateField(ref _ActiveWritingStyles, value, nameof(ActiveWritingStyles));
+    set => UpdateField(ref _ActiveWritingStyles, value);
   }
   private ActiveWritingStyles? _ActiveWritingStyles;
 
@@ -71,7 +71,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? AlignBorderAndEdges
   {
     get => GetElement<bool?, DXW.AlignBorderAndEdges>(ref _AlignBorderAndEdges, GetBackstageElement());
-    set => UpdateField(ref _AlignBorderAndEdges, value, nameof(AlignBorderAndEdges));
+    set => UpdateField(ref _AlignBorderAndEdges, value);
   }
   private bool? _AlignBorderAndEdges;
 
@@ -87,7 +87,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? AlwaysMergeEmptyNamespace
   {
     get => GetElement<bool?, DXW.AlwaysMergeEmptyNamespace>(ref _AlwaysMergeEmptyNamespace, GetBackstageElement());
-    set => UpdateField(ref _AlwaysMergeEmptyNamespace, value, nameof(AlwaysMergeEmptyNamespace));
+    set => UpdateField(ref _AlwaysMergeEmptyNamespace, value);
   }
   private bool? _AlwaysMergeEmptyNamespace;
 
@@ -103,7 +103,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? AlwaysShowPlaceholderText
   {
     get => GetElement<bool?, DXW.AlwaysShowPlaceholderText>(ref _AlwaysShowPlaceholderText, GetBackstageElement());
-    set => UpdateField(ref _AlwaysShowPlaceholderText, value, nameof(AlwaysShowPlaceholderText));
+    set => UpdateField(ref _AlwaysShowPlaceholderText, value);
   }
   private bool? _AlwaysShowPlaceholderText;
 
@@ -120,7 +120,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public AttachedSchemas? AttachedSchemas
   {
     get => _AttachedSchemas ??= new AttachedSchemas(this, GetBackstageElement());
-    set => UpdateField(ref _AttachedSchemas, value, nameof(AttachedSchemas));
+    set => UpdateField(ref _AttachedSchemas, value);
   }
   private AttachedSchemas? _AttachedSchemas;
 
@@ -136,7 +136,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public AttachedTemplate? AttachedTemplate
   {
     get => GetElement<AttachedTemplate?, DXW.AttachedTemplate>(ref _AttachedTemplate, GetBackstageElement());
-    set => UpdateField(ref _AttachedTemplate, value, nameof(AttachedTemplate));
+    set => UpdateField(ref _AttachedTemplate, value);
   }
   private AttachedTemplate? _AttachedTemplate;
 
@@ -152,7 +152,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? AutoFormatOverride
   {
     get => GetElement<bool?, DXW.AutoFormatOverride>(ref _AutoFormatOverride, GetBackstageElement());
-    set => UpdateField(ref _AutoFormatOverride, value, nameof(AutoFormatOverride));
+    set => UpdateField(ref _AutoFormatOverride, value);
   }
   private bool? _AutoFormatOverride;
 
@@ -168,7 +168,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? AutoHyphenation
   {
     get => GetElement<bool?, DXW.AutoHyphenation>(ref _AutoHyphenation, GetBackstageElement());
-    set => UpdateField(ref _AutoHyphenation, value, nameof(AutoHyphenation));
+    set => UpdateField(ref _AutoHyphenation, value);
   }
   private bool? _AutoHyphenation;
 
@@ -184,7 +184,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? BookFoldPrinting
   {
     get => GetElement<bool?, DXW.BookFoldPrinting>(ref _BookFoldPrinting, GetBackstageElement());
-    set => UpdateField(ref _BookFoldPrinting, value, nameof(BookFoldPrinting));
+    set => UpdateField(ref _BookFoldPrinting, value);
   }
   private bool? _BookFoldPrinting;
 
@@ -200,7 +200,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public short? BookFoldPrintingSheets
   {
     get => GetElement<short?, DXW.BookFoldPrintingSheets>(ref _BookFoldPrintingSheets, GetBackstageElement());
-    set => UpdateField(ref _BookFoldPrintingSheets, value, nameof(BookFoldPrintingSheets));
+    set => UpdateField(ref _BookFoldPrintingSheets, value);
   }
   private short? _BookFoldPrintingSheets;
 
@@ -216,7 +216,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? BookFoldReversePrinting
   {
     get => GetElement<bool?, DXW.BookFoldReversePrinting>(ref _BookFoldReversePrinting, GetBackstageElement());
-    set => UpdateField(ref _BookFoldReversePrinting, value, nameof(BookFoldReversePrinting));
+    set => UpdateField(ref _BookFoldReversePrinting, value);
   }
   private bool? _BookFoldReversePrinting;
 
@@ -232,7 +232,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? BordersDoNotSurroundFooter
   {
     get => GetElement<bool?, DXW.BordersDoNotSurroundFooter>(ref _BordersDoNotSurroundFooter, GetBackstageElement());
-    set => UpdateField(ref _BordersDoNotSurroundFooter, value, nameof(BordersDoNotSurroundFooter));
+    set => UpdateField(ref _BordersDoNotSurroundFooter, value);
   }
   private bool? _BordersDoNotSurroundFooter;
 
@@ -248,7 +248,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? BordersDoNotSurroundHeader
   {
     get => GetElement<bool?, DXW.BordersDoNotSurroundHeader>(ref _BordersDoNotSurroundHeader, GetBackstageElement());
-    set => UpdateField(ref _BordersDoNotSurroundHeader, value, nameof(BordersDoNotSurroundHeader));
+    set => UpdateField(ref _BordersDoNotSurroundHeader, value);
   }
   private bool? _BordersDoNotSurroundHeader;
 
@@ -264,7 +264,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Captions? Captions
   {
     get => GetElement<Captions?, DXW.Captions>(ref _Captions, GetBackstageElement());
-    set => UpdateField(ref _Captions, value, nameof(Captions));
+    set => UpdateField(ref _Captions, value);
   }
   private Captions? _Captions;
 
@@ -280,7 +280,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public CharacterSpacing? CharacterSpacingControl
   {
     get => GetElement<CharacterSpacing?, DXW.CharacterSpacingControl>(ref _CharacterSpacingControl, GetBackstageElement());
-    set => UpdateField(ref _CharacterSpacingControl, value, nameof(CharacterSpacingControl));
+    set => UpdateField(ref _CharacterSpacingControl, value);
   }
   private CharacterSpacing? _CharacterSpacingControl;
 
@@ -296,7 +296,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? ClickAndTypeStyle
   {
     get => GetElement<string?, DXW.ClickAndTypeStyle>(ref _ClickAndTypeStyle, GetBackstageElement());
-    set => UpdateStringField(ref _ClickAndTypeStyle, value, nameof(ClickAndTypeStyle));
+    set => UpdateStringField(ref _ClickAndTypeStyle, value);
   }
   private string? _ClickAndTypeStyle;
 
@@ -312,7 +312,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public ColorSchemeMapping? ColorSchemeMapping
   {
     get => GetElement<ColorSchemeMapping?, DXW.ColorSchemeMapping>(ref _ColorSchemeMapping, GetBackstageElement());
-    set => UpdateField(ref _ColorSchemeMapping, value, nameof(ColorSchemeMapping));
+    set => UpdateField(ref _ColorSchemeMapping, value);
   }
   private ColorSchemeMapping? _ColorSchemeMapping;
 
@@ -328,7 +328,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public ushort? ConsecutiveHyphenLimit
   {
     get => GetElement<ushort?, DXW.ConsecutiveHyphenLimit>(ref _ConsecutiveHyphenLimit, GetBackstageElement());
-    set => UpdateField(ref _ConsecutiveHyphenLimit, value, nameof(ConsecutiveHyphenLimit));
+    set => UpdateField(ref _ConsecutiveHyphenLimit, value);
   }
   private ushort? _ConsecutiveHyphenLimit;
 
@@ -344,7 +344,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? DecimalSymbol
   {
     get => GetElement<string?, DXW.DecimalSymbol>(ref _DecimalSymbol, GetBackstageElement());
-    set => UpdateStringField(ref _DecimalSymbol, value, nameof(DecimalSymbol));
+    set => UpdateStringField(ref _DecimalSymbol, value);
   }
   private string? _DecimalSymbol;
 
@@ -360,7 +360,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? DefaultTableStyle
   {
     get => GetElement<string?, DXW.DefaultTableStyle>(ref _DefaultTableStyle, GetBackstageElement());
-    set => UpdateStringField(ref _DefaultTableStyle, value, nameof(DefaultTableStyle));
+    set => UpdateStringField(ref _DefaultTableStyle, value);
   }
   private string? _DefaultTableStyle;
 
@@ -377,7 +377,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? DefaultTabStop
   {
     get => GetElement<Twips?, DXW.DefaultTabStop>(ref _DefaultTabStop, GetBackstageElement());
-    set => UpdateField(ref _DefaultTabStop, value, nameof(DefaultTabStop));
+    set => UpdateField(ref _DefaultTabStop, value);
   }
   private Twips? _DefaultTabStop;
 
@@ -394,7 +394,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DisplayBackgroundShape
   {
     get => GetElement<bool?, DXW.DisplayBackgroundShape>(ref _DisplayBackgroundShape, GetBackstageElement());
-    set => UpdateField(ref _DisplayBackgroundShape, value, nameof(DisplayBackgroundShape));
+    set => UpdateField(ref _DisplayBackgroundShape, value);
   }
   private bool? _DisplayBackgroundShape;
 
@@ -410,7 +410,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public int? DisplayHorizontalDrawingGrid
   {
     get => GetElement<int?, DXW.DisplayHorizontalDrawingGrid>(ref _DisplayHorizontalDrawingGrid, GetBackstageElement());
-    set => UpdateField(ref _DisplayHorizontalDrawingGrid, value, nameof(DisplayHorizontalDrawingGrid));
+    set => UpdateField(ref _DisplayHorizontalDrawingGrid, value);
   }
   private int? _DisplayHorizontalDrawingGrid;
 
@@ -426,7 +426,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public int? DisplayVerticalDrawingGrid
   {
     get => GetElement<int?, DXW.DisplayVerticalDrawingGrid>(ref _DisplayVerticalDrawingGrid, GetBackstageElement());
-    set => UpdateField(ref _DisplayVerticalDrawingGrid, value, nameof(DisplayVerticalDrawingGrid));
+    set => UpdateField(ref _DisplayVerticalDrawingGrid, value);
   }
   private int? _DisplayVerticalDrawingGrid;
 
@@ -442,7 +442,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DocumentProtection? DocumentProtection
   {
     get => GetElement<DocumentProtection?, DXW.DocumentProtection>(ref _DocumentProtection, GetBackstageElement());
-    set => UpdateField(ref _DocumentProtection, value, nameof(DocumentProtection));
+    set => UpdateField(ref _DocumentProtection, value);
   }
   private DocumentProtection? _DocumentProtection;
 
@@ -458,7 +458,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DocumentType? DocumentType
   {
     get => GetElement<DocumentType?, DXW.DocumentType>(ref _DocumentType, GetBackstageElement());
-    set => UpdateField(ref _DocumentType, value, nameof(DocumentType));
+    set => UpdateField(ref _DocumentType, value);
   }
   private DocumentType? _DocumentType;
 
@@ -474,7 +474,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotAutoCompressPictures
   {
     get => GetElement<bool?, DXW.DoNotAutoCompressPictures>(ref _DoNotAutoCompressPictures, GetBackstageElement());
-    set => UpdateField(ref _DoNotAutoCompressPictures, value, nameof(DoNotAutoCompressPictures));
+    set => UpdateField(ref _DoNotAutoCompressPictures, value);
   }
   private bool? _DoNotAutoCompressPictures;
 
@@ -490,7 +490,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotDemarcateInvalidXml
   {
     get => GetElement<bool?, DXW.DoNotDemarcateInvalidXml>(ref _DoNotDemarcateInvalidXml, GetBackstageElement());
-    set => UpdateField(ref _DoNotDemarcateInvalidXml, value, nameof(DoNotDemarcateInvalidXml));
+    set => UpdateField(ref _DoNotDemarcateInvalidXml, value);
   }
   private bool? _DoNotDemarcateInvalidXml;
 
@@ -506,7 +506,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotDisplayPageBoundaries
   {
     get => GetElement<bool?, DXW.DoNotDisplayPageBoundaries>(ref _DoNotDisplayPageBoundaries, GetBackstageElement());
-    set => UpdateField(ref _DoNotDisplayPageBoundaries, value, nameof(DoNotDisplayPageBoundaries));
+    set => UpdateField(ref _DoNotDisplayPageBoundaries, value);
   }
   private bool? _DoNotDisplayPageBoundaries;
 
@@ -522,7 +522,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotHyphenateCaps
   {
     get => GetElement<bool?, DXW.DoNotHyphenateCaps>(ref _DoNotHyphenateCaps, GetBackstageElement());
-    set => UpdateField(ref _DoNotHyphenateCaps, value, nameof(DoNotHyphenateCaps));
+    set => UpdateField(ref _DoNotHyphenateCaps, value);
   }
   private bool? _DoNotHyphenateCaps;
 
@@ -538,7 +538,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotIncludeSubdocsInStats
   {
     get => GetElement<bool?, DXW.DoNotIncludeSubdocsInStats>(ref _DoNotIncludeSubdocsInStats, GetBackstageElement());
-    set => UpdateField(ref _DoNotIncludeSubdocsInStats, value, nameof(DoNotIncludeSubdocsInStats));
+    set => UpdateField(ref _DoNotIncludeSubdocsInStats, value);
   }
   private bool? _DoNotIncludeSubdocsInStats;
 
@@ -554,7 +554,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotShadeFormData
   {
     get => GetElement<bool?, DXW.DoNotShadeFormData>(ref _DoNotShadeFormData, GetBackstageElement());
-    set => UpdateField(ref _DoNotShadeFormData, value, nameof(DoNotShadeFormData));
+    set => UpdateField(ref _DoNotShadeFormData, value);
   }
   private bool? _DoNotShadeFormData;
 
@@ -570,7 +570,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotTrackFormatting
   {
     get => GetElement<bool?, DXW.DoNotTrackFormatting>(ref _DoNotTrackFormatting, GetBackstageElement());
-    set => UpdateField(ref _DoNotTrackFormatting, value, nameof(DoNotTrackFormatting));
+    set => UpdateField(ref _DoNotTrackFormatting, value);
   }
   private bool? _DoNotTrackFormatting;
 
@@ -586,7 +586,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotTrackMoves
   {
     get => GetElement<bool?, DXW.DoNotTrackMoves>(ref _DoNotTrackMoves, GetBackstageElement());
-    set => UpdateField(ref _DoNotTrackMoves, value, nameof(DoNotTrackMoves));
+    set => UpdateField(ref _DoNotTrackMoves, value);
   }
   private bool? _DoNotTrackMoves;
 
@@ -602,7 +602,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotUseMarginsForDrawingGridOrigin
   {
     get => GetElement<bool?, DXW.DoNotUseMarginsForDrawingGridOrigin>(ref _DoNotUseMarginsForDrawingGridOrigin, GetBackstageElement());
-    set => UpdateField(ref _DoNotUseMarginsForDrawingGridOrigin, value, nameof(DoNotUseMarginsForDrawingGridOrigin));
+    set => UpdateField(ref _DoNotUseMarginsForDrawingGridOrigin, value);
   }
   private bool? _DoNotUseMarginsForDrawingGridOrigin;
 
@@ -618,7 +618,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DoNotValidateAgainstSchema
   {
     get => GetElement<bool?, DXW.DoNotValidateAgainstSchema>(ref _DoNotValidateAgainstSchema, GetBackstageElement());
-    set => UpdateField(ref _DoNotValidateAgainstSchema, value, nameof(DoNotValidateAgainstSchema));
+    set => UpdateField(ref _DoNotValidateAgainstSchema, value);
   }
   private bool? _DoNotValidateAgainstSchema;
 
@@ -634,7 +634,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? DrawingGridHorizontalOrigin
   {
     get => GetElement<Twips?, DXW.DrawingGridHorizontalOrigin>(ref _DrawingGridHorizontalOrigin, GetBackstageElement());
-    set => UpdateField(ref _DrawingGridHorizontalOrigin, value, nameof(DrawingGridHorizontalOrigin));
+    set => UpdateField(ref _DrawingGridHorizontalOrigin, value);
   }
   private Twips? _DrawingGridHorizontalOrigin;
 
@@ -650,7 +650,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? DrawingGridHorizontalSpacing
   {
     get => GetElement<Twips?, DXW.DrawingGridHorizontalSpacing>(ref _DrawingGridHorizontalSpacing, GetBackstageElement());
-    set => UpdateField(ref _DrawingGridHorizontalSpacing, value, nameof(DrawingGridHorizontalSpacing));
+    set => UpdateField(ref _DrawingGridHorizontalSpacing, value);
   }
   private Twips? _DrawingGridHorizontalSpacing;
 
@@ -666,7 +666,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? DrawingGridVerticalOrigin
   {
     get => GetElement<Twips?, DXW.DrawingGridVerticalOrigin>(ref _DrawingGridVerticalOrigin, GetBackstageElement());
-    set => UpdateField(ref _DrawingGridVerticalOrigin, value, nameof(DrawingGridVerticalOrigin));
+    set => UpdateField(ref _DrawingGridVerticalOrigin, value);
   }
   private Twips? _DrawingGridVerticalOrigin;
 
@@ -682,7 +682,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? DrawingGridVerticalSpacing
   {
     get => GetElement<Twips?, DXW.DrawingGridVerticalSpacing>(ref _DrawingGridVerticalSpacing, GetBackstageElement());
-    set => UpdateField(ref _DrawingGridVerticalSpacing, value, nameof(DrawingGridVerticalSpacing));
+    set => UpdateField(ref _DrawingGridVerticalSpacing, value);
   }
   private Twips? _DrawingGridVerticalSpacing;
 
@@ -698,7 +698,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? EmbedSystemFonts
   {
     get => GetElement<bool?, DXW.EmbedSystemFonts>(ref _EmbedSystemFonts, GetBackstageElement());
-    set => UpdateField(ref _EmbedSystemFonts, value, nameof(EmbedSystemFonts));
+    set => UpdateField(ref _EmbedSystemFonts, value);
   }
   private bool? _EmbedSystemFonts;
 
@@ -714,7 +714,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? EmbedTrueTypeFonts
   {
     get => GetElement<bool?, DXW.EmbedTrueTypeFonts>(ref _EmbedTrueTypeFonts, GetBackstageElement());
-    set => UpdateField(ref _EmbedTrueTypeFonts, value, nameof(EmbedTrueTypeFonts));
+    set => UpdateField(ref _EmbedTrueTypeFonts, value);
   }
   private bool? _EmbedTrueTypeFonts;
 
@@ -727,7 +727,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public EndnoteDocumentWideProperties? EndnoteDocumentWideProperties
   {
     get => GetElement<EndnoteDocumentWideProperties?, DXW.EndnoteDocumentWideProperties>(ref _EndnoteDocumentWideProperties, GetBackstageElement());
-    set => UpdateField(ref _EndnoteDocumentWideProperties, value, nameof(EndnoteDocumentWideProperties));
+    set => UpdateField(ref _EndnoteDocumentWideProperties, value);
   }
   private EndnoteDocumentWideProperties? _EndnoteDocumentWideProperties;
 
@@ -743,7 +743,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? EvenAndOddHeaders
   {
     get => GetElement<bool?, DXW.EvenAndOddHeaders>(ref _EvenAndOddHeaders, GetBackstageElement());
-    set => UpdateField(ref _EvenAndOddHeaders, value, nameof(EvenAndOddHeaders));
+    set => UpdateField(ref _EvenAndOddHeaders, value);
   }
   private bool? _EvenAndOddHeaders;
 
@@ -755,7 +755,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public FootnoteDocumentWideProperties? FootnoteDocumentWideProperties
   {
     get => GetElement<FootnoteDocumentWideProperties?, DXW.FootnoteDocumentWideProperties>(ref _FootnoteDocumentWideProperties, GetBackstageElement());
-    set => UpdateField(ref _FootnoteDocumentWideProperties, value, nameof(FootnoteDocumentWideProperties));
+    set => UpdateField(ref _FootnoteDocumentWideProperties, value);
   }
   private FootnoteDocumentWideProperties? _FootnoteDocumentWideProperties;
 
@@ -771,7 +771,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? ForceUpgrade
   {
     get => _ForceUpgrade ??= GetElement<bool?, DXW.ForceUpgrade>(ref _ForceUpgrade, GetBackstageElement()) ?? false;
-    set => UpdateField(ref _ForceUpgrade, value, nameof(ForceUpgrade));
+    set => UpdateField(ref _ForceUpgrade, value);
   }
   private bool? _ForceUpgrade;
 
@@ -787,7 +787,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? FormsDesign
   {
     get => GetElement<bool?, DXW.FormsDesign>(ref _FormsDesign, GetBackstageElement());
-    set => UpdateField(ref _FormsDesign, value, nameof(FormsDesign));
+    set => UpdateField(ref _FormsDesign, value);
   }
   private bool? _FormsDesign;
 
@@ -803,7 +803,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? GutterAtTop
   {
     get => GetElement<bool?, DXW.GutterAtTop>(ref _GutterAtTop, GetBackstageElement());
-    set => UpdateField(ref _GutterAtTop, value, nameof(GutterAtTop));
+    set => UpdateField(ref _GutterAtTop, value);
   }
   private bool? _GutterAtTop;
 
@@ -819,7 +819,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? HideGrammaticalErrors
   {
     get => GetElement<bool?, DXW.HideGrammaticalErrors>(ref _HideGrammaticalErrors, GetBackstageElement());
-    set => UpdateField(ref _HideGrammaticalErrors, value, nameof(HideGrammaticalErrors));
+    set => UpdateField(ref _HideGrammaticalErrors, value);
   }
   private bool? _HideGrammaticalErrors;
 
@@ -835,7 +835,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? HideSpellingErrors
   {
     get => GetElement<bool?, DXW.HideSpellingErrors>(ref _HideSpellingErrors, GetBackstageElement());
-    set => UpdateField(ref _HideSpellingErrors, value, nameof(HideSpellingErrors));
+    set => UpdateField(ref _HideSpellingErrors, value);
   }
   private bool? _HideSpellingErrors;
 
@@ -851,7 +851,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Twips? HyphenationZone
   {
     get => GetElement<Twips?, DXW.HyphenationZone>(ref _HyphenationZone, GetBackstageElement());
-    set => UpdateField(ref _HyphenationZone, value, nameof(HyphenationZone));
+    set => UpdateField(ref _HyphenationZone, value);
   }
   private Twips? _HyphenationZone;
 
@@ -867,7 +867,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? IgnoreMixedContent
   {
     get => GetElement<bool?, DXW.IgnoreMixedContent>(ref _IgnoreMixedContent, GetBackstageElement());
-    set => UpdateField(ref _IgnoreMixedContent, value, nameof(IgnoreMixedContent));
+    set => UpdateField(ref _IgnoreMixedContent, value);
   }
   private bool? _IgnoreMixedContent;
 
@@ -883,7 +883,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? LinkStyles
   {
     get => GetElement<bool?, DXW.LinkStyles>(ref _LinkStyles, GetBackstageElement());
-    set => UpdateField(ref _LinkStyles, value, nameof(LinkStyles));
+    set => UpdateField(ref _LinkStyles, value);
   }
   private bool? _LinkStyles;
 
@@ -899,7 +899,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? ListSeparator
   {
     get => GetElement<string?, DXW.ListSeparator>(ref _ListSeparator, GetBackstageElement());
-    set => UpdateStringField(ref _ListSeparator, value, nameof(ListSeparator));
+    set => UpdateStringField(ref _ListSeparator, value);
   }
   private string? _ListSeparator;
 
@@ -915,7 +915,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? MirrorMargins
   {
     get => GetElement<bool?, DXW.MirrorMargins>(ref _MirrorMargins, GetBackstageElement());
-    set => UpdateField(ref _MirrorMargins, value, nameof(MirrorMargins));
+    set => UpdateField(ref _MirrorMargins, value);
   }
   private bool? _MirrorMargins;
 
@@ -928,7 +928,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public NoLineBreaksAfterKinsoku? NoLineBreaksAfterKinsoku
   {
     get => GetElement<NoLineBreaksAfterKinsoku?, DXW.NoLineBreaksAfterKinsoku>(ref _NoLineBreaksAfterKinsoku, GetBackstageElement());
-    set => UpdateField(ref _NoLineBreaksAfterKinsoku, value, nameof(NoLineBreaksAfterKinsoku));
+    set => UpdateField(ref _NoLineBreaksAfterKinsoku, value);
   }
   private NoLineBreaksAfterKinsoku? _NoLineBreaksAfterKinsoku;
 
@@ -941,7 +941,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public NoLineBreaksBeforeKinsoku? NoLineBreaksBeforeKinsoku
   {
     get => GetElement<NoLineBreaksBeforeKinsoku?, DXW.NoLineBreaksBeforeKinsoku>(ref _NoLineBreaksBeforeKinsoku, GetBackstageElement());
-    set => UpdateField(ref _NoLineBreaksBeforeKinsoku, value, nameof(NoLineBreaksBeforeKinsoku));
+    set => UpdateField(ref _NoLineBreaksBeforeKinsoku, value);
   }
   private NoLineBreaksBeforeKinsoku? _NoLineBreaksBeforeKinsoku;
 
@@ -957,7 +957,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? NoPunctuationKerning
   {
     get => GetElement<bool?, DXW.NoPunctuationKerning>(ref _NoPunctuationKerning, GetBackstageElement());
-    set => UpdateField(ref _NoPunctuationKerning, value, nameof(NoPunctuationKerning));
+    set => UpdateField(ref _NoPunctuationKerning, value);
   }
   private bool? _NoPunctuationKerning;
 
@@ -973,7 +973,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? PrintFormsData
   {
     get => GetElement<bool?, DXW.PrintFormsData>(ref _PrintFormsData, GetBackstageElement());
-    set => UpdateField(ref _PrintFormsData, value, nameof(PrintFormsData));
+    set => UpdateField(ref _PrintFormsData, value);
   }
   private bool? _PrintFormsData;
 
@@ -989,7 +989,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? PrintFractionalCharacterWidth
   {
     get => GetElement<bool?, DXW.PrintFractionalCharacterWidth>(ref _PrintFractionalCharacterWidth, GetBackstageElement());
-    set => UpdateField(ref _PrintFractionalCharacterWidth, value, nameof(PrintFractionalCharacterWidth));
+    set => UpdateField(ref _PrintFractionalCharacterWidth, value);
   }
   private bool? _PrintFractionalCharacterWidth;
 
@@ -1005,7 +1005,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? PrintPostScriptOverText
   {
     get => GetElement<bool?, DXW.PrintPostScriptOverText>(ref _PrintPostScriptOverText, GetBackstageElement());
-    set => UpdateField(ref _PrintPostScriptOverText, value, nameof(PrintPostScriptOverText));
+    set => UpdateField(ref _PrintPostScriptOverText, value);
   }
   private bool? _PrintPostScriptOverText;
 
@@ -1021,7 +1021,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? PrintTwoOnOne
   {
     get => GetElement<bool?, DXW.PrintTwoOnOne>(ref _PrintTwoOnOne, GetBackstageElement());
-    set => UpdateField(ref _PrintTwoOnOne, value, nameof(PrintTwoOnOne));
+    set => UpdateField(ref _PrintTwoOnOne, value);
   }
   private bool? _PrintTwoOnOne;
 
@@ -1037,7 +1037,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public ProofState? ProofState
   {
     get => GetElement<ProofState?, DXW.ProofState>(ref _ProofState, GetBackstageElement());
-    set => UpdateField(ref _ProofState, value, nameof(ProofState));
+    set => UpdateField(ref _ProofState, value);
   }
   private ProofState? _ProofState;
 
@@ -1050,7 +1050,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DMWD.ReadModeInkLockDown? ReadModeInkLockDown
   {
     get => GetElement<DMWD.ReadModeInkLockDown?, DXW.ReadModeInkLockDown>(ref _ReadModeInkLockDown, GetBackstageElement());
-    set => UpdateField(ref _ReadModeInkLockDown, value, nameof(ReadModeInkLockDown));
+    set => UpdateField(ref _ReadModeInkLockDown, value);
   }
   private DMWD.ReadModeInkLockDown? _ReadModeInkLockDown;
 
@@ -1066,7 +1066,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? RemoveDateAndTime
   {
     get => GetElement<bool?, DXW.RemoveDateAndTime>(ref _RemoveDateAndTime, GetBackstageElement());
-    set => UpdateField(ref _RemoveDateAndTime, value, nameof(RemoveDateAndTime));
+    set => UpdateField(ref _RemoveDateAndTime, value);
   }
   private bool? _RemoveDateAndTime;
 
@@ -1082,7 +1082,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? RemovePersonalInformation
   {
     get => GetElement<bool?, DXW.RemovePersonalInformation>(ref _RemovePersonalInformation, GetBackstageElement());
-    set => UpdateField(ref _RemovePersonalInformation, value, nameof(RemovePersonalInformation));
+    set => UpdateField(ref _RemovePersonalInformation, value);
   }
   private bool? _RemovePersonalInformation;
 
@@ -1098,7 +1098,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public RevisionView? RevisionView
   {
     get => GetElement<RevisionView?, DXW.RevisionView>(ref _RevisionView, GetBackstageElement());
-    set => UpdateField(ref _RevisionView, value, nameof(RevisionView));
+    set => UpdateField(ref _RevisionView, value);
   }
   private RevisionView? _RevisionView;
 
@@ -1114,7 +1114,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? SaveFormsData
   {
     get => GetElement<bool?, DXW.SaveFormsData>(ref _SaveFormsData, GetBackstageElement());
-    set => UpdateField(ref _SaveFormsData, value, nameof(SaveFormsData));
+    set => UpdateField(ref _SaveFormsData, value);
   }
   private bool? _SaveFormsData;
 
@@ -1130,7 +1130,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? SaveInvalidXml
   {
     get => GetElement<bool?, DXW.SaveInvalidXml>(ref _SaveInvalidXml, GetBackstageElement());
-    set => UpdateField(ref _SaveInvalidXml, value, nameof(SaveInvalidXml));
+    set => UpdateField(ref _SaveInvalidXml, value);
   }
   private bool? _SaveInvalidXml;
 
@@ -1146,7 +1146,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? SavePreviewPicture
   {
     get => GetElement<bool?, DXW.SavePreviewPicture>(ref _SavePreviewPicture, GetBackstageElement());
-    set => UpdateField(ref _SavePreviewPicture, value, nameof(SavePreviewPicture));
+    set => UpdateField(ref _SavePreviewPicture, value);
   }
   private bool? _SavePreviewPicture;
 
@@ -1162,7 +1162,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? SaveSubsetFonts
   {
     get => GetElement<bool?, DXW.SaveSubsetFonts>(ref _SaveSubsetFonts, GetBackstageElement());
-    set => UpdateField(ref _SaveSubsetFonts, value, nameof(SaveSubsetFonts));
+    set => UpdateField(ref _SaveSubsetFonts, value);
   }
   private bool? _SaveSubsetFonts;
 
@@ -1175,7 +1175,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public SaveThroughXslt? SaveThroughXslt
   {
     get => GetElement<SaveThroughXslt?, DXW.SaveThroughXslt>(ref _SaveThroughXslt, GetBackstageElement());
-    set => UpdateField(ref _SaveThroughXslt, value, nameof(SaveThroughXslt));
+    set => UpdateField(ref _SaveThroughXslt, value);
   }
   private SaveThroughXslt? _SaveThroughXslt;
 
@@ -1188,7 +1188,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? SaveXmlDataOnly
   {
     get => GetElement<bool?, DXW.SaveXmlDataOnly>(ref _SaveXmlDataOnly, GetBackstageElement());
-    set => UpdateField(ref _SaveXmlDataOnly, value, nameof(SaveXmlDataOnly));
+    set => UpdateField(ref _SaveXmlDataOnly, value);
   }
   private bool? _SaveXmlDataOnly;
 
@@ -1204,7 +1204,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? ShowEnvelope
   {
     get => GetElement<bool?, DXW.ShowEnvelope>(ref _ShowEnvelope, GetBackstageElement());
-    set => UpdateField(ref _ShowEnvelope, value, nameof(ShowEnvelope));
+    set => UpdateField(ref _ShowEnvelope, value);
   }
   private bool? _ShowEnvelope;
 
@@ -1220,7 +1220,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? ShowXmlTags
   {
     get => GetElement<bool?, DXW.ShowXmlTags>(ref _ShowXmlTags, GetBackstageElement());
-    set => UpdateField(ref _ShowXmlTags, value, nameof(ShowXmlTags));
+    set => UpdateField(ref _ShowXmlTags, value);
   }
   private bool? _ShowXmlTags;
 
@@ -1236,7 +1236,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? StrictFirstAndLastChars
   {
     get => GetElement<bool?, DXW.StrictFirstAndLastChars>(ref _StrictFirstAndLastChars, GetBackstageElement());
-    set => UpdateField(ref _StrictFirstAndLastChars, value, nameof(StrictFirstAndLastChars));
+    set => UpdateField(ref _StrictFirstAndLastChars, value);
   }
   private bool? _StrictFirstAndLastChars;
 
@@ -1249,7 +1249,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public StylePaneFormatFilter? StylePaneFormatFilter
   {
     get => GetElement<StylePaneFormatFilter?, DXW.StylePaneFormatFilter>(ref _StylePaneFormatFilter, GetBackstageElement());
-    set => UpdateField(ref _StylePaneFormatFilter, value, nameof(StylePaneFormatFilter));
+    set => UpdateField(ref _StylePaneFormatFilter, value);
   }
   private StylePaneFormatFilter? _StylePaneFormatFilter;
 
@@ -1265,7 +1265,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public StylePaneSortMethods? StylePaneSortMethods
   {
     get => GetElement<StylePaneSortMethods?, DXW.StylePaneSortMethods>(ref _StylePaneSortMethods, GetBackstageElement());
-    set => UpdateField(ref _StylePaneSortMethods, value, nameof(StylePaneSortMethods));
+    set => UpdateField(ref _StylePaneSortMethods, value);
   }
   private StylePaneSortMethods? _StylePaneSortMethods;
 
@@ -1286,7 +1286,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Percentage? SummaryLength
   {
     get => GetElement<Percentage?, DXW.SummaryLength>(ref _SummaryLength, GetBackstageElement());
-    set => UpdateField(ref _SummaryLength, value, nameof(SummaryLength));
+    set => UpdateField(ref _SummaryLength, value);
   }
   private Percentage? _SummaryLength;
 
@@ -1299,7 +1299,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Languages? ThemeFontLanguages
   {
     get => GetElement<Languages?, DXW.ThemeFontLanguages>(ref _ThemeFontLanguages, GetBackstageElement());
-    set => UpdateField(ref _ThemeFontLanguages, value, nameof(ThemeFontLanguages));
+    set => UpdateField(ref _ThemeFontLanguages, value);
   }
   private Languages? _ThemeFontLanguages;
 
@@ -1315,7 +1315,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? TrackRevisions
   {
     get => GetElement<bool?, DXW.TrackRevisions>(ref _TrackRevisions, GetBackstageElement());
-    set => UpdateField(ref _TrackRevisions, value, nameof(TrackRevisions));
+    set => UpdateField(ref _TrackRevisions, value);
   }
   private bool? _TrackRevisions;
 
@@ -1331,7 +1331,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? UICompatibleWith97To2003
   {
     get => GetElement<bool?, DXW.UICompatibleWith97To2003>(ref _UICompatibleWith97To2003, GetBackstageElement());
-    set => UpdateField(ref _UICompatibleWith97To2003, value, nameof(UICompatibleWith97To2003));
+    set => UpdateField(ref _UICompatibleWith97To2003, value);
   }
   private bool? _UICompatibleWith97To2003;
 
@@ -1347,7 +1347,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? UpdateFieldsOnOpen
   {
     get => GetElement<bool?, DXW.UpdateFieldsOnOpen>(ref _UpdateFieldsOnOpen, GetBackstageElement());
-    set => UpdateField(ref _UpdateFieldsOnOpen, value, nameof(UpdateFieldsOnOpen));
+    set => UpdateField(ref _UpdateFieldsOnOpen, value);
   }
   private bool? _UpdateFieldsOnOpen;
 
@@ -1363,7 +1363,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? UseXsltWhenSaving
   {
     get => GetElement<bool?, DXW.UseXsltWhenSaving>(ref _UseXsltWhenSaving, GetBackstageElement());
-    set => UpdateField(ref _UseXsltWhenSaving, value, nameof(UseXsltWhenSaving));
+    set => UpdateField(ref _UseXsltWhenSaving, value);
   }
   private bool? _UseXsltWhenSaving;
 
@@ -1379,7 +1379,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public ViewType? View
   {
     get => GetElement<ViewType?, DXW.View>(ref _View, GetBackstageElement());
-    set => UpdateField(ref _View, value, nameof(View));
+    set => UpdateField(ref _View, value);
   }
   private ViewType? _View;
 
@@ -1395,7 +1395,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public WriteProtection? WriteProtection
   {
     get => GetElement<WriteProtection?, DXW.WriteProtection>(ref _WriteProtection, GetBackstageElement());
-    set => UpdateField(ref _WriteProtection, value, nameof(WriteProtection));
+    set => UpdateField(ref _WriteProtection, value);
   }
   private WriteProtection? _WriteProtection;
 
@@ -1411,7 +1411,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Zoom? Zoom
   {
     get => GetElement<Zoom?, DXW.Zoom>(ref _Zoom, GetBackstageElement());
-    set => UpdateField(ref _Zoom, value, nameof(Zoom));
+    set => UpdateField(ref _Zoom, value);
   }
   private Zoom? _Zoom;
 
@@ -1424,7 +1424,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public MailMerge? MailMerge
   {
     get => GetElement<MailMerge?, DXW.MailMerge>(ref _MailMerge, GetBackstageElement());
-    set => UpdateField(ref _MailMerge, value, nameof(MailMerge));
+    set => UpdateField(ref _MailMerge, value);
   }
   private MailMerge? _MailMerge;
 
@@ -1437,7 +1437,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DMWV.HeaderShapeDefaults? HeaderShapeDefaults
   {
     get => GetElement<DMWV.HeaderShapeDefaults?, DXW.HeaderShapeDefaults>(ref _HeaderShapeDefaults, GetBackstageElement());
-    set => UpdateField(ref _HeaderShapeDefaults, value, nameof(HeaderShapeDefaults));
+    set => UpdateField(ref _HeaderShapeDefaults, value);
   }
   private DMWV.HeaderShapeDefaults? _HeaderShapeDefaults;
 
@@ -1450,7 +1450,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DMM.MathProperties? MathProperties
   {
     get => GetElement<DMM.MathProperties?, DXM.MathProperties>(ref _MathProperties, GetBackstageElement());
-    set => UpdateField(ref _MathProperties, value, nameof(MathProperties));
+    set => UpdateField(ref _MathProperties, value);
   }
   private DMM.MathProperties? _MathProperties;
 
@@ -1463,7 +1463,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DMCX.SchemaLibrary? SchemaLibrary
   {
     get => GetElement<DMCX.SchemaLibrary?, DXCXSR.SchemaLibrary>(ref _SchemaLibrary, GetBackstageElement());
-    set => UpdateField(ref _SchemaLibrary, value, nameof(SchemaLibrary));
+    set => UpdateField(ref _SchemaLibrary, value);
   }
   private DMCX.SchemaLibrary? _SchemaLibrary;
 
@@ -1480,7 +1480,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? ConflictMode
   {
     get => GetElement<bool?, DXO10W.ConflictMode>(ref _ConflictMode, GetBackstageElement());
-    set => UpdateField(ref _ConflictMode, value, nameof(ConflictMode));
+    set => UpdateField(ref _ConflictMode, value);
   }
   private bool? _ConflictMode;
 
@@ -1497,7 +1497,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public int? DefaultImageDpi
   {
     get => GetElement<int?, DXO10W.DefaultImageDpi>(ref _DefaultImageDpi, GetBackstageElement());
-    set => UpdateField(ref _DefaultImageDpi, value, nameof(DefaultImageDpi));
+    set => UpdateField(ref _DefaultImageDpi, value);
   }
   private int? _DefaultImageDpi;
 
@@ -1514,7 +1514,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? DiscardImageEditingData
   {
     get => GetElement<bool?, DXO10W.DiscardImageEditingData>(ref _DiscardImageEditingData, GetBackstageElement());
-    set => UpdateField(ref _DiscardImageEditingData, value, nameof(DiscardImageEditingData));
+    set => UpdateField(ref _DiscardImageEditingData, value);
   }
   private bool? _DiscardImageEditingData;
 
@@ -1531,7 +1531,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public HexInt? DocumentId
   {
     get => GetElement<HexInt?, DXO10W.DocumentId>(ref _DocumentId, GetBackstageElement());
-    set => UpdateField(ref _DocumentId, value, nameof(DocumentId));
+    set => UpdateField(ref _DocumentId, value);
   }
   private HexInt? _DocumentId;
 
@@ -1548,7 +1548,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public bool? ChartTrackingRefBased
   {
     get => GetElement<bool?, DXO13W.ChartTrackingRefBased>(ref _ChartTrackingRefBased, GetBackstageElement());
-    set => UpdateField(ref _ChartTrackingRefBased, value, nameof(ChartTrackingRefBased));
+    set => UpdateField(ref _ChartTrackingRefBased, value);
   }
   private bool? _ChartTrackingRefBased;
 
@@ -1564,7 +1564,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public Guid? PersistentDocumentId
   {
     get => GetElement<Guid?, DXO13W.PersistentDocumentId>(ref _PersistentDocumentId, GetBackstageElement());
-    set => UpdateField(ref _PersistentDocumentId, value, nameof(PersistentDocumentId));
+    set => UpdateField(ref _PersistentDocumentId, value);
   }
   private Guid? _PersistentDocumentId;
 
@@ -1578,7 +1578,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public DMWD.ShapeDefaults? ShapeDefaults
   {
     get => GetElement<DMWD.ShapeDefaults?, DXW.ShapeDefaults>(ref _ShapeDefaults, GetBackstageElement());
-    set => UpdateField(ref _ShapeDefaults, value, nameof(ShapeDefaults));
+    set => UpdateField(ref _ShapeDefaults, value);
   }
   private DMWD.ShapeDefaults? _ShapeDefaults;
 
@@ -1594,7 +1594,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public CompatibilitySettings? Compatibility
   {
     get => GetElement<CompatibilitySettings?, DXW.Compatibility>(ref _Compatibility, GetBackstageElement());
-    set => UpdateField(ref _Compatibility, value, nameof(Compatibility));
+    set => UpdateField(ref _Compatibility, value);
   }
   private CompatibilitySettings? _Compatibility;
 

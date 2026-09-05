@@ -16,7 +16,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoGrouping
   {
     get => _NoGrouping ??= GetValueProperty<bool>(GetBackstageElement()?.NoGrouping);
-    set => UpdateField(ref _NoGrouping, value, nameof(NoGrouping));
+    set => UpdateField(ref _NoGrouping, value);
   }
 
   private bool? _NoGrouping;
@@ -29,7 +29,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoUngrouping
   {
     get => _NoUngrouping ??= GetValueProperty<bool>(GetBackstageElement()?.NoUngrouping);
-    set => UpdateField(ref _NoUngrouping, value, nameof(NoUngrouping));
+    set => UpdateField(ref _NoUngrouping, value);
   }
 
   private bool? _NoUngrouping;
@@ -42,7 +42,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoSelection
   {
     get => _NoSelection ??= GetValueProperty<bool>(GetBackstageElement()?.NoSelection);
-    set => UpdateField(ref _NoSelection, value, nameof(NoSelection));
+    set => UpdateField(ref _NoSelection, value);
   }
 
   private bool? _NoSelection;
@@ -55,7 +55,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoRotation
   {
     get => _NoRotation ??= GetValueProperty<bool>(GetBackstageElement()?.NoRotation);
-    set => UpdateField(ref _NoRotation, value, nameof(NoRotation));
+    set => UpdateField(ref _NoRotation, value);
   }
 
   private bool? _NoRotation;
@@ -68,7 +68,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoChangeAspect
   {
     get => _NoChangeAspect ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeAspect);
-    set => UpdateField(ref _NoChangeAspect, value, nameof(NoChangeAspect));
+    set => UpdateField(ref _NoChangeAspect, value);
   }
 
   private bool? _NoChangeAspect;
@@ -81,7 +81,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoMove
   {
     get => _NoMove ??= GetValueProperty<bool>(GetBackstageElement()?.NoMove);
-    set => UpdateField(ref _NoMove, value, nameof(NoMove));
+    set => UpdateField(ref _NoMove, value);
   }
 
   private bool? _NoMove;
@@ -94,7 +94,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public bool? NoResize
   {
     get => _NoResize ??= GetValueProperty<bool>(GetBackstageElement()?.NoResize);
-    set => UpdateField(ref _NoResize, value, nameof(NoResize));
+    set => UpdateField(ref _NoResize, value);
   }
 
   private bool? _NoResize;
@@ -107,7 +107,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

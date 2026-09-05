@@ -17,7 +17,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   public UInt16? Id
   {
     get => _Id ??= GetValueProperty<UInt16>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
 
   private UInt16? _Id;
@@ -30,7 +30,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   public TextBoxContent? TextBoxContent
   {
     get => GetProperty<TextBoxContent>(ref _TextBoxContent, GetBackstageElement()?.TextBoxContent);
-    set => UpdateField(ref _TextBoxContent, value, nameof(TextBoxContent));
+    set => UpdateField(ref _TextBoxContent, value);
   }
 
   private TextBoxContent? _TextBoxContent;
@@ -43,7 +43,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

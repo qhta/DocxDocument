@@ -16,7 +16,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Int32? LeftMargin
   {
     get => _LeftMargin ??= GetValueProperty<int>(GetBackstageElement()?.LeftMargin);
-    set => UpdateField(ref _LeftMargin, value, nameof(LeftMargin));
+    set => UpdateField(ref _LeftMargin, value);
   }
 
   private Int32? _LeftMargin;
@@ -29,7 +29,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Int32? RightMargin
   {
     get => _RightMargin ??= GetValueProperty<int>(GetBackstageElement()?.RightMargin);
-    set => UpdateField(ref _RightMargin, value, nameof(RightMargin));
+    set => UpdateField(ref _RightMargin, value);
   }
 
   private Int32? _RightMargin;
@@ -42,7 +42,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Int32? Level
   {
     get => _Level ??= GetValueProperty<int>(GetBackstageElement()?.Level);
-    set => UpdateField(ref _Level, value, nameof(Level));
+    set => UpdateField(ref _Level, value);
   }
 
   private Int32? _Level;
@@ -55,7 +55,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Int32? Indent
   {
     get => _Indent ??= GetValueProperty<int>(GetBackstageElement()?.Indent);
-    set => UpdateField(ref _Indent, value, nameof(Indent));
+    set => UpdateField(ref _Indent, value);
   }
 
   private Int32? _Indent;
@@ -68,7 +68,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public TextAlignment? Alignment
   {
     get => _Alignment ??= GetValueProperty<TextAlignment>(GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value, nameof(Alignment));
+    set => UpdateField(ref _Alignment, value);
   }
 
   private TextAlignment? _Alignment;
@@ -81,7 +81,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Int32? DefaultTabSize
   {
     get => _DefaultTabSize ??= GetValueProperty<int>(GetBackstageElement()?.DefaultTabSize);
-    set => UpdateField(ref _DefaultTabSize, value, nameof(DefaultTabSize));
+    set => UpdateField(ref _DefaultTabSize, value);
   }
 
   private Int32? _DefaultTabSize;
@@ -94,7 +94,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public bool? RightToLeft
   {
     get => _RightToLeft ??= GetValueProperty<bool>(GetBackstageElement()?.RightToLeft);
-    set => UpdateField(ref _RightToLeft, value, nameof(RightToLeft));
+    set => UpdateField(ref _RightToLeft, value);
   }
 
   private bool? _RightToLeft;
@@ -107,7 +107,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public bool? EastAsianLineBreak
   {
     get => _EastAsianLineBreak ??= GetValueProperty<bool>(GetBackstageElement()?.EastAsianLineBreak);
-    set => UpdateField(ref _EastAsianLineBreak, value, nameof(EastAsianLineBreak));
+    set => UpdateField(ref _EastAsianLineBreak, value);
   }
 
   private bool? _EastAsianLineBreak;
@@ -120,7 +120,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public TextFontAlignment? FontAlignment
   {
     get => _FontAlignment ??= GetValueProperty<TextFontAlignment>(GetBackstageElement()?.FontAlignment);
-    set => UpdateField(ref _FontAlignment, value, nameof(FontAlignment));
+    set => UpdateField(ref _FontAlignment, value);
   }
 
   private TextFontAlignment? _FontAlignment;
@@ -133,7 +133,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public bool? LatinLineBreak
   {
     get => _LatinLineBreak ??= GetValueProperty<bool>(GetBackstageElement()?.LatinLineBreak);
-    set => UpdateField(ref _LatinLineBreak, value, nameof(LatinLineBreak));
+    set => UpdateField(ref _LatinLineBreak, value);
   }
 
   private bool? _LatinLineBreak;
@@ -146,7 +146,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public bool? Height
   {
     get => _Height ??= GetValueProperty<bool>(GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value, nameof(Height));
+    set => UpdateField(ref _Height, value);
   }
 
   private bool? _Height;
@@ -159,7 +159,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public LineSpacing? LineSpacing
   {
     get => GetProperty<LineSpacing>(ref _LineSpacing, GetBackstageElement()?.LineSpacing);
-    set => UpdateField(ref _LineSpacing, value, nameof(LineSpacing));
+    set => UpdateField(ref _LineSpacing, value);
   }
 
   private LineSpacing? _LineSpacing;
@@ -172,7 +172,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public SpaceBefore? SpaceBefore
   {
     get => GetProperty<SpaceBefore>(ref _SpaceBefore, GetBackstageElement()?.SpaceBefore);
-    set => UpdateField(ref _SpaceBefore, value, nameof(SpaceBefore));
+    set => UpdateField(ref _SpaceBefore, value);
   }
 
   private SpaceBefore? _SpaceBefore;
@@ -185,7 +185,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public SpaceAfter? SpaceAfter
   {
     get => GetProperty<SpaceAfter>(ref _SpaceAfter, GetBackstageElement()?.SpaceAfter);
-    set => UpdateField(ref _SpaceAfter, value, nameof(SpaceAfter));
+    set => UpdateField(ref _SpaceAfter, value);
   }
 
   private SpaceAfter? _SpaceAfter;
@@ -198,7 +198,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Boolean? AutoNumberedBullet
   {
     get => GetElement<Boolean?, DXD.AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageElement());
-    set => UpdateField(ref _AutoNumberedBullet, value, nameof(AutoNumberedBullet));
+    set => UpdateField(ref _AutoNumberedBullet, value);
   }
 
   private Boolean? _AutoNumberedBullet;
@@ -211,7 +211,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public ColorType? BulletColor
   {
     get => GetElement<ColorType, DXD.BulletColor>(ref _BulletColor, GetBackstageElement());
-    set => UpdateField(ref _BulletColor, value, nameof(BulletColor));
+    set => UpdateField(ref _BulletColor, value);
   }
 
   private ColorType? _BulletColor;
@@ -224,7 +224,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Boolean? BulletColorText
   {
     get => GetElement<Boolean?, DXD.BulletColorText>(ref _BulletColorText, GetBackstageElement());
-    set => UpdateField(ref _BulletColorText, value, nameof(BulletColorText));
+    set => UpdateField(ref _BulletColorText, value);
   }
 
   private Boolean? _BulletColorText;
@@ -237,7 +237,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public string? BulletFont
   {
     get => GetElement<string, DXD.BulletFont>(ref _BulletFont, GetBackstageElement());
-    set => UpdateStringField(ref _BulletFont, value, nameof(BulletFont));
+    set => UpdateStringField(ref _BulletFont, value);
   }
 
   private string? _BulletFont;
@@ -250,7 +250,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Boolean? BulletFontText
   {
     get => GetElement<Boolean?, DXD.BulletFontText>(ref _BulletFontText, GetBackstageElement());
-    set => UpdateField(ref _BulletFontText, value, nameof(BulletFontText));
+    set => UpdateField(ref _BulletFontText, value);
   }
 
   private Boolean? _BulletFontText;
@@ -263,7 +263,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public Percentage? BulletSizePercentage
   {
     get => GetElement<Percentage?, DXD.BulletSizePercentage>(ref _BulletSizePercentage, GetBackstageElement());
-    set => UpdateField(ref _BulletSizePercentage, value, nameof(BulletSizePercentage));
+    set => UpdateField(ref _BulletSizePercentage, value);
   }
 
   private Percentage? _BulletSizePercentage;
@@ -276,7 +276,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public CPS? BulletSizePoints
   {
     get => GetElement<CPS, DXD.BulletSizePoints>(ref _BulletSizePoints, GetBackstageElement());
-    set => UpdateField(ref _BulletSizePoints, value, nameof(BulletSizePoints));
+    set => UpdateField(ref _BulletSizePoints, value);
   }
 
   private CPS? _BulletSizePoints;

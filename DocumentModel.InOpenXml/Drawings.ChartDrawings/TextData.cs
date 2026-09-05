@@ -10,13 +10,13 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// <summary>
   /// Specifies the formula.
   /// </summary>
-  public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value, nameof(Formula)); }
+  public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
 
   private OpenXmlFormulaElement? _Formula;
   /// <summary>
   /// Specifies the v xsd string.
   /// </summary>
-  public string? VXsdString { get => _VXsdString; set => UpdateStringField(ref _VXsdString, value, nameof(VXsdString)); }
+  public string? VXsdString { get => _VXsdString; set => UpdateStringField(ref _VXsdString, value); }
 
   private string? _VXsdString;
 }

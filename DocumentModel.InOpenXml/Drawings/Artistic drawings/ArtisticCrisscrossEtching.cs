@@ -14,7 +14,7 @@ public partial class ArtisticCrisscrossEtching: ModelElement<DXO10D.ArtisticCris
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticCrisscrossEtching: ModelElement<DXO10D.ArtisticCris
   public Int32? Pressure
   {
     get => _Pressure ??= GetValueProperty<int>(GetBackstageElement()?.Pressure);
-    set => UpdateField(ref _Pressure, value, nameof(Pressure));
+    set => UpdateField(ref _Pressure, value);
   }
 
   private Int32? _Pressure;

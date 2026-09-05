@@ -19,7 +19,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   public ShapeDefaults? ShapeDefaults
   {
     get => GetElement<ShapeDefaults?, DXVO.ShapeDefaults>(ref _ShapeDefaults, GetBackstageElement());
-    set => UpdateField(ref _ShapeDefaults, value, nameof(ShapeDefaults));
+    set => UpdateField(ref _ShapeDefaults, value);
   }
   private ShapeDefaults? _ShapeDefaults;
 
@@ -31,7 +31,7 @@ public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
   public ShapeLayout? ShapeLayout
   {
     get => GetElement<ShapeLayout?, DXVO.ShapeLayout>(ref _ShapeLayout, GetBackstageElement());
-    set => UpdateField(ref _ShapeLayout, value, nameof(ShapeLayout));
+    set => UpdateField(ref _ShapeLayout, value);
   }
   private ShapeLayout? _ShapeLayout;
 }

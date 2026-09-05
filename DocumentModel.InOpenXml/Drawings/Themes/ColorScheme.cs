@@ -18,7 +18,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public string? Name 
   { 
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name); 
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
   private string? _Name;
 
@@ -35,7 +35,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Dark1Color
   {
     get => GetProperty<SchemeColorDef>(ref _Dark1Color, GetBackstageElement()?.Dark1Color);
-    set => UpdateField(ref _Dark1Color, value, nameof(Dark1Color));
+    set => UpdateField(ref _Dark1Color, value);
   }
   private SchemeColorDef? _Dark1Color;
 
@@ -52,7 +52,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Light1Color
   {
     get => GetProperty<SchemeColorDef>(ref _Light1Color, GetBackstageElement()?.Light1Color);
-    set => UpdateField(ref _Light1Color, value, nameof(Light1Color));
+    set => UpdateField(ref _Light1Color, value);
   }
   private SchemeColorDef? _Light1Color;
 
@@ -69,7 +69,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Dark2Color
   {
     get => GetProperty<SchemeColorDef>(ref _Dark2Color, GetBackstageElement()?.Dark2Color);
-    set => UpdateField(ref _Dark2Color, value, nameof(Dark2Color));
+    set => UpdateField(ref _Dark2Color, value);
   }
   private SchemeColorDef? _Dark2Color;
 
@@ -86,7 +86,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Light2Color
   {
     get => GetProperty<SchemeColorDef>(ref _Light2Color, GetBackstageElement()?.Light2Color);
-    set => UpdateField(ref _Light2Color, value, nameof(Light2Color));
+    set => UpdateField(ref _Light2Color, value);
   }
   private SchemeColorDef? _Light2Color;
 
@@ -103,7 +103,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent1Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent1Color, GetBackstageElement()?.Accent1Color);
-    set => UpdateField(ref _Accent1Color, value, nameof(Accent1Color));
+    set => UpdateField(ref _Accent1Color, value);
   }
   private SchemeColorDef? _Accent1Color;
 
@@ -120,7 +120,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent2Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent2Color, GetBackstageElement()?.Accent2Color);
-    set => UpdateField(ref _Accent2Color, value, nameof(Accent2Color));
+    set => UpdateField(ref _Accent2Color, value);
   }
   private SchemeColorDef? _Accent2Color;
 
@@ -137,7 +137,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent3Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent3Color, GetBackstageElement()?.Accent3Color);
-    set => UpdateField(ref _Accent3Color, value, nameof(Accent3Color));
+    set => UpdateField(ref _Accent3Color, value);
   }
   private SchemeColorDef? _Accent3Color;
 
@@ -154,7 +154,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent4Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent4Color, GetBackstageElement()?.Accent4Color);
-    set => UpdateField(ref _Accent4Color, value, nameof(Accent4Color));
+    set => UpdateField(ref _Accent4Color, value);
   }
   private SchemeColorDef? _Accent4Color;
 
@@ -171,7 +171,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent5Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent5Color, GetBackstageElement()?.Accent5Color);
-    set => UpdateField(ref _Accent5Color, value, nameof(Accent5Color));
+    set => UpdateField(ref _Accent5Color, value);
   }
   private SchemeColorDef? _Accent5Color;
 
@@ -188,7 +188,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Accent6Color
   {
     get => GetProperty<SchemeColorDef>(ref _Accent6Color, GetBackstageElement()?.Accent6Color);
-    set => UpdateField(ref _Accent6Color, value, nameof(Accent6Color));
+    set => UpdateField(ref _Accent6Color, value);
   }
   private SchemeColorDef? _Accent6Color;
 
@@ -205,7 +205,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? Hyperlink
   {
     get => GetProperty<SchemeColorDef>(ref _Hyperlink, GetBackstageElement()?.Hyperlink);
-    set => UpdateField(ref _Hyperlink, value, nameof(Hyperlink));
+    set => UpdateField(ref _Hyperlink, value);
   }
   private SchemeColorDef? _Hyperlink;
 
@@ -222,7 +222,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   public SchemeColorDef? FollowedHyperlink
   {
     get => GetProperty<SchemeColorDef>(ref _followedHyperlink, GetBackstageElement()?.FollowedHyperlinkColor);
-    set => UpdateField(ref _followedHyperlink, value, nameof(FollowedHyperlink));
+    set => UpdateField(ref _followedHyperlink, value);
   }
   private SchemeColorDef? _followedHyperlink;
 
@@ -231,7 +231,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.ExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.ExtensionList); set => UpdateField(ref _OfficeArtExtensionList, value, nameof(ExtensionList)); }
+  public OfficeArtExtensionList? OfficeArtExtensionList { get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.ExtensionList); set => UpdateField(ref _OfficeArtExtensionList, value); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 
   /// <summary>

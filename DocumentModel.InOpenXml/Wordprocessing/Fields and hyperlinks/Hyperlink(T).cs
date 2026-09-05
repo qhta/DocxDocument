@@ -10,36 +10,36 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Target frame for the hyperlink, specifying where the linked content should open.
   /// </summary>
-  public string? TargetFrame { get => _TargetFrame; set => UpdateStringField(ref _TargetFrame, value, nameof(TargetFrame)); }
+  public string? TargetFrame { get => _TargetFrame; set => UpdateStringField(ref _TargetFrame, value); }
   private string? _TargetFrame;
 
   /// <summary>
   /// Tooltip text associated with the hyperlink, providing additional information to users.
   /// </summary>
-  public string? Tooltip { get => _Tooltip; set => UpdateStringField(ref _Tooltip, value, nameof(Tooltip)); }
+  public string? Tooltip { get => _Tooltip; set => UpdateStringField(ref _Tooltip, value); }
   private string? _Tooltip;
 
   /// <summary>
   /// Location in the target document to which the hyperlink points.
   /// </summary>
-  public string? DocLocation { get => _DocLocation; set => UpdateStringField(ref _DocLocation, value, nameof(DocLocation)); }
+  public string? DocLocation { get => _DocLocation; set => UpdateStringField(ref _DocLocation, value); }
   private string? _DocLocation;
 
   /// <summary>
   /// Indicates whether the hyperlink should be added to the list of viewed hyperlinks (history).
   /// </summary>
-  public bool? History { get => _History; set => UpdateField(ref _History, value, nameof(History)); }
+  public bool? History { get => _History; set => UpdateField(ref _History, value); }
   private bool? _History;
 
   /// <summary>
   /// Anchor within the target document for the hyperlink.
   /// </summary>
-  public string? Anchor { get => _Anchor; set => UpdateStringField(ref _Anchor, value, nameof(Anchor)); }
+  public string? Anchor { get => _Anchor; set => UpdateStringField(ref _Anchor, value); }
   private string? _Anchor;
 
   /// <summary>
   /// Target identifier for the hyperlink, referencing the external or internal resource.
   /// </summary>
-  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value, nameof(Id)); }
+  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value); }
   private string? _Id;
 }

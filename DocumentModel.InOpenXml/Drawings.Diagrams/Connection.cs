@@ -16,7 +16,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? ModelId
   {
     get => _ModelId ??= GetStringProperty(GetBackstageElement()?.ModelId);
-    set => UpdateStringField(ref _ModelId, value, nameof(ModelId));
+    set => UpdateStringField(ref _ModelId, value);
   }
 
   private string? _ModelId;
@@ -29,7 +29,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public ConnectionType? Type
   {
     get => _Type ??= GetValueProperty<ConnectionType>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
 
   private ConnectionType? _Type;
@@ -42,7 +42,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? SourceId
   {
     get => _SourceId ??= GetStringProperty(GetBackstageElement()?.SourceId);
-    set => UpdateStringField(ref _SourceId, value, nameof(SourceId));
+    set => UpdateStringField(ref _SourceId, value);
   }
 
   private string? _SourceId;
@@ -55,7 +55,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? DestinationId
   {
     get => _DestinationId ??= GetStringProperty(GetBackstageElement()?.DestinationId);
-    set => UpdateStringField(ref _DestinationId, value, nameof(DestinationId));
+    set => UpdateStringField(ref _DestinationId, value);
   }
 
   private string? _DestinationId;
@@ -68,7 +68,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public UInt32? SourcePosition
   {
     get => _SourcePosition ??= GetValueProperty<uint>(GetBackstageElement()?.SourcePosition);
-    set => UpdateField(ref _SourcePosition, value, nameof(SourcePosition));
+    set => UpdateField(ref _SourcePosition, value);
   }
 
   private UInt32? _SourcePosition;
@@ -81,7 +81,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public UInt32? DestinationPosition
   {
     get => _DestinationPosition ??= GetValueProperty<uint>(GetBackstageElement()?.DestinationPosition);
-    set => UpdateField(ref _DestinationPosition, value, nameof(DestinationPosition));
+    set => UpdateField(ref _DestinationPosition, value);
   }
 
   private UInt32? _DestinationPosition;
@@ -94,7 +94,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? ParentTransitionId
   {
     get => _ParentTransitionId ??= GetStringProperty(GetBackstageElement()?.ParentTransitionId);
-    set => UpdateStringField(ref _ParentTransitionId, value, nameof(ParentTransitionId));
+    set => UpdateStringField(ref _ParentTransitionId, value);
   }
 
   private string? _ParentTransitionId;
@@ -107,7 +107,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? SiblingTransitionId
   {
     get => _SiblingTransitionId ??= GetStringProperty(GetBackstageElement()?.SiblingTransitionId);
-    set => UpdateStringField(ref _SiblingTransitionId, value, nameof(SiblingTransitionId));
+    set => UpdateStringField(ref _SiblingTransitionId, value);
   }
 
   private string? _SiblingTransitionId;
@@ -120,7 +120,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? PresentationId
   {
     get => _PresentationId ??= GetStringProperty(GetBackstageElement()?.PresentationId);
-    set => UpdateStringField(ref _PresentationId, value, nameof(PresentationId));
+    set => UpdateStringField(ref _PresentationId, value);
   }
 
   private string? _PresentationId;
@@ -133,7 +133,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

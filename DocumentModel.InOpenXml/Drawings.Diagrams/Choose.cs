@@ -16,7 +16,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -29,7 +29,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   public DiagramChooseIf? DiagramChooseIf
   {
     get => GetElement<DiagramChooseIf, DXDD.DiagramChooseIf>(ref _DiagramChooseIf, GetBackstageElement());
-    set => UpdateField(ref _DiagramChooseIf, value, nameof(DiagramChooseIf));
+    set => UpdateField(ref _DiagramChooseIf, value);
   }
 
   private DiagramChooseIf? _DiagramChooseIf;
@@ -42,7 +42,7 @@ public partial class Choose: ModelElement<DXDD.Choose>
   public DiagramChooseElse? DiagramChooseElse
   {
     get => GetElement<DiagramChooseElse, DXDD.DiagramChooseElse>(ref _DiagramChooseElse, GetBackstageElement());
-    set => UpdateField(ref _DiagramChooseElse, value, nameof(DiagramChooseElse));
+    set => UpdateField(ref _DiagramChooseElse, value);
   }
 
   private DiagramChooseElse? _DiagramChooseElse;

@@ -10,24 +10,24 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Indicates whether the "None" sketch style is present.
   /// </summary>
-  public bool? LineSketchNoneEmpty { get => _LineSketchNoneEmpty; set => UpdateField(ref _LineSketchNoneEmpty, value, nameof(LineSketchNoneEmpty)); }
+  public bool? LineSketchNoneEmpty { get => _LineSketchNoneEmpty; set => UpdateField(ref _LineSketchNoneEmpty, value); }
   private bool? _LineSketchNoneEmpty;
 
   /// <summary>
   ///   Indicates whether the "Curved" sketch style is present.
   /// </summary>
-  public bool? LineSketchCurvedEmpty { get => _LineSketchCurvedEmpty; set => UpdateField(ref _LineSketchCurvedEmpty, value, nameof(LineSketchCurvedEmpty)); }
+  public bool? LineSketchCurvedEmpty { get => _LineSketchCurvedEmpty; set => UpdateField(ref _LineSketchCurvedEmpty, value); }
   private bool? _LineSketchCurvedEmpty;
 
   /// <summary>
   ///   Indicates whether the "Freehand" sketch style is present.
   /// </summary>
-  public bool? LineSketchFreehandEmpty { get => _LineSketchFreehandEmpty; set => UpdateField(ref _LineSketchFreehandEmpty, value, nameof(LineSketchFreehandEmpty)); }
+  public bool? LineSketchFreehandEmpty { get => _LineSketchFreehandEmpty; set => UpdateField(ref _LineSketchFreehandEmpty, value); }
   private bool? _LineSketchFreehandEmpty;
 
   /// <summary>
   ///   Indicates whether the "Scribble" sketch style is present.
   /// </summary>
-  public bool? LineSketchScribbleEmpty { get => _LineSketchScribbleEmpty; set => UpdateField(ref _LineSketchScribbleEmpty, value, nameof(LineSketchScribbleEmpty)); }
+  public bool? LineSketchScribbleEmpty { get => _LineSketchScribbleEmpty; set => UpdateField(ref _LineSketchScribbleEmpty, value); }
   private bool? _LineSketchScribbleEmpty;
 }

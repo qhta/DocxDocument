@@ -16,7 +16,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -28,7 +28,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -40,7 +40,7 @@ public abstract partial class BackstageItemType : ModelElement<DXO10CUI.Backstag
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 }

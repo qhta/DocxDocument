@@ -18,7 +18,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -31,7 +31,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public bool? InvertIfNegative
   {
     get => _InvertIfNegative ??= GetValueProperty<bool>(GetBackstageElement()?.InvertIfNegative);
-    set => UpdateField(ref _InvertIfNegative, value, nameof(InvertIfNegative));
+    set => UpdateField(ref _InvertIfNegative, value);
   }
 
   private bool? _InvertIfNegative;
@@ -44,7 +44,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public Marker? Marker
   {
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
-    set => UpdateField(ref _Marker, value, nameof(Marker));
+    set => UpdateField(ref _Marker, value);
   }
 
   private Marker? _Marker;
@@ -57,7 +57,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public bool? Bubble3D
   {
     get => _Bubble3D ??= GetValueProperty<bool>(GetBackstageElement()?.Bubble3D);
-    set => UpdateField(ref _Bubble3D, value, nameof(Bubble3D));
+    set => UpdateField(ref _Bubble3D, value);
   }
 
   private bool? _Bubble3D;
@@ -70,7 +70,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public UInt32? Explosion
   {
     get => _Explosion ??= GetValueProperty<uint>(GetBackstageElement()?.Explosion);
-    set => UpdateField(ref _Explosion, value, nameof(Explosion));
+    set => UpdateField(ref _Explosion, value);
   }
 
   private UInt32? _Explosion;
@@ -83,7 +83,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -96,7 +96,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public PictureOptions? PictureOptions
   {
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
-    set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
+    set => UpdateField(ref _PictureOptions, value);
   }
 
   private PictureOptions? _PictureOptions;
@@ -109,7 +109,7 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

@@ -16,7 +16,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   public Int32? Bright
   {
     get => _Bright ??= GetValueProperty<int>(GetBackstageElement()?.Bright);
-    set => UpdateField(ref _Bright, value, nameof(Bright));
+    set => UpdateField(ref _Bright, value);
   }
 
   private Int32? _Bright;
@@ -29,7 +29,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   public Int32? Contrast
   {
     get => _Contrast ??= GetValueProperty<int>(GetBackstageElement()?.Contrast);
-    set => UpdateField(ref _Contrast, value, nameof(Contrast));
+    set => UpdateField(ref _Contrast, value);
   }
 
   private Int32? _Contrast;
@@ -40,7 +40,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

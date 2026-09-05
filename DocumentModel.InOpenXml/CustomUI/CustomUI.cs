@@ -27,7 +27,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public String? OnLoad
   {
     get => _OnLoad ??= GetStringProperty(GetBackstageElement()?.OnLoad);
-    set => UpdateStringField(ref _OnLoad, value, nameof(OnLoad));
+    set => UpdateStringField(ref _OnLoad, value);
   }
   private String? _OnLoad;
 
@@ -39,7 +39,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public String? LoadImage
   {
     get => _LoadImage ??= GetStringProperty(GetBackstageElement()?.LoadImage);
-    set => UpdateStringField(ref _LoadImage, value, nameof(LoadImage));
+    set => UpdateStringField(ref _LoadImage, value);
   }
   private String? _LoadImage;
 
@@ -51,7 +51,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public Commands? Commands
   {
     get => GetProperty<Commands>(ref _Commands, GetBackstageElement()?.Commands);
-    set => UpdateField(ref _Commands, value, nameof(Commands));
+    set => UpdateField(ref _Commands, value);
   }
   private Commands? _Commands;
 
@@ -63,7 +63,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public Ribbon? Ribbon
   {
     get => GetProperty<Ribbon>(ref _Ribbon, GetBackstageElement()?.Ribbon);
-    set => UpdateField(ref _Ribbon, value, nameof(Ribbon));
+    set => UpdateField(ref _Ribbon, value);
   }
   private Ribbon? _Ribbon;
 
@@ -75,7 +75,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public Backstage? Backstage
   {
     get => GetProperty<Backstage>(ref _Backstage, GetBackstageElement()?.Backstage);
-    set => UpdateField(ref _Backstage, value, nameof(Backstage));
+    set => UpdateField(ref _Backstage, value);
   }
   private Backstage? _Backstage;
 
@@ -87,7 +87,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public ContextMenus? ContextMenus
   {
     get => GetProperty<ContextMenus>(ref _ContextMenus, GetBackstageElement()?.ContextMenus);
-    set => UpdateField(ref _ContextMenus, value, nameof(ContextMenus));
+    set => UpdateField(ref _ContextMenus, value);
   }
   private ContextMenus? _ContextMenus;
 
@@ -99,7 +99,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public DXPP.RibbonAndBackstageCustomizationsPart? RibbonAndBackstageCustomizationsPart
   {
     get => GetProperty<DXPP.RibbonAndBackstageCustomizationsPart>(ref _RibbonAndBackstageCustomizationsPart, GetBackstageElement()?.RibbonAndBackstageCustomizationsPart);
-    set => UpdateField(ref _RibbonAndBackstageCustomizationsPart, value, nameof(RibbonAndBackstageCustomizationsPart));
+    set => UpdateField(ref _RibbonAndBackstageCustomizationsPart, value);
   }
   private DXPP.RibbonAndBackstageCustomizationsPart? _RibbonAndBackstageCustomizationsPart;
 }

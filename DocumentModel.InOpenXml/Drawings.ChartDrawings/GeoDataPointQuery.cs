@@ -38,7 +38,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   public EntityTypeEnum? EntityType
   {
     get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
-    set => UpdateField(ref _EntityType, value, nameof(EntityType));
+    set => UpdateField(ref _EntityType, value);
   }
 
   private EntityTypeEnum? _EntityType;
@@ -51,7 +51,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   public Double? Latitude
   {
     get => _Latitude ??= GetValueProperty<Double>(GetBackstageElement()?.Latitude);
-    set => UpdateField(ref _Latitude, value, nameof(Latitude));
+    set => UpdateField(ref _Latitude, value);
   }
 
   private Double? _Latitude;
@@ -64,7 +64,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   public Double? Longitude
   {
     get => _Longitude ??= GetValueProperty<Double>(GetBackstageElement()?.Longitude);
-    set => UpdateField(ref _Longitude, value, nameof(Longitude));
+    set => UpdateField(ref _Longitude, value);
   }
 
   private Double? _Longitude;

@@ -26,7 +26,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
 
   private Boolean? _Enabled;
@@ -39,7 +39,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
 
   private String? _GetEnabled;
@@ -52,7 +52,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private String? _Id;
@@ -65,7 +65,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
 
   private String? _QualifiedId;
@@ -78,7 +78,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
 
   private String? _Tag;
@@ -91,7 +91,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? IdMso
   {
     get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
+    set => UpdateStringField(ref _IdMso, value);
   }
 
   private String? _IdMso;
@@ -104,7 +104,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertAfterMso
   {
     get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
+    set => UpdateStringField(ref _InsertAfterMso, value);
   }
 
   private String? _InsertAfterMso;
@@ -117,7 +117,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertBeforeMso
   {
     get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
+    set => UpdateStringField(ref _InsertBeforeMso, value);
   }
 
   private String? _InsertBeforeMso;
@@ -130,7 +130,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertAfterQualifiedId
   {
     get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
+    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
   }
 
   private String? _InsertAfterQualifiedId;
@@ -143,7 +143,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertBeforeQualifiedId
   {
     get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
+    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
   }
 
   private String? _InsertBeforeQualifiedId;
@@ -156,7 +156,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
 
   private Boolean? _Visible;
@@ -169,7 +169,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
 
   private String? _GetVisible;
@@ -182,7 +182,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Keytip
   {
     get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value, nameof(Keytip));
+    set => UpdateStringField(ref _Keytip, value);
   }
 
   private String? _Keytip;
@@ -195,7 +195,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetKeytip
   {
     get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value, nameof(GetKeytip));
+    set => UpdateStringField(ref _GetKeytip, value);
   }
 
   private String? _GetKeytip;
@@ -208,7 +208,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public Boolean? ShowLabel
   {
     get => _ShowLabel ??= GetValueProperty<bool>(GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value, nameof(ShowLabel));
+    set => UpdateField(ref _ShowLabel, value);
   }
 
   private Boolean? _ShowLabel;
@@ -221,7 +221,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetShowLabel
   {
     get => _GetShowLabel ??= GetStringProperty(GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value, nameof(GetShowLabel));
+    set => UpdateStringField(ref _GetShowLabel, value);
   }
 
   private String? _GetShowLabel;

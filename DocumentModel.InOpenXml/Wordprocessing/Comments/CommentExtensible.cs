@@ -17,7 +17,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   public HexInt? DurableId
   {
     get => _DurableId ??= GetValueProperty<HexInt>(GetBackstageElement()?.DurableId);
-    set => UpdateField(ref _DurableId, value, nameof(DurableId));
+    set => UpdateField(ref _DurableId, value);
   }
 
   private HexInt? _DurableId;
@@ -30,7 +30,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   public DateTime? DateUtc
   {
     get => _DateUtc ??= GetValueProperty<DateTime>(GetBackstageElement()?.DateUtc);
-    set => UpdateField(ref _DateUtc, value, nameof(DateUtc));
+    set => UpdateField(ref _DateUtc, value);
   }
 
   private DateTime? _DateUtc;
@@ -43,7 +43,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   public bool? IntelligentPlaceholder
   {
     get => _IntelligentPlaceholder ??= GetValueProperty<bool>(GetBackstageElement()?.IntelligentPlaceholder);
-    set => UpdateField(ref _IntelligentPlaceholder, value, nameof(IntelligentPlaceholder));
+    set => UpdateField(ref _IntelligentPlaceholder, value);
   }
 
   private bool? _IntelligentPlaceholder;
@@ -56,7 +56,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

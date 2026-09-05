@@ -16,7 +16,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   public bool? UseAlpha
   {
     get => _UseAlpha ??= GetValueProperty<bool>(GetBackstageElement()?.UseAlpha);
-    set => UpdateField(ref _UseAlpha, value, nameof(UseAlpha));
+    set => UpdateField(ref _UseAlpha, value);
   }
 
   private bool? _UseAlpha;
@@ -29,7 +29,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   public AnyColor? ColorFrom
   {
     get => GetProperty<AnyColor>(ref _ColorFrom, GetBackstageElement()?.ColorFrom);
-    set => UpdateField(ref _ColorFrom, value, nameof(ColorFrom));
+    set => UpdateField(ref _ColorFrom, value);
   }
 
   private AnyColor? _ColorFrom;
@@ -42,7 +42,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   public AnyColor? ColorTo
   {
     get => GetProperty<AnyColor>(ref _ColorTo, GetBackstageElement()?.ColorTo);
-    set => UpdateField(ref _ColorTo, value, nameof(ColorTo));
+    set => UpdateField(ref _ColorTo, value);
   }
 
   private AnyColor? _ColorTo;

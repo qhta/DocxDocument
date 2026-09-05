@@ -12,7 +12,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.StyleColor.Val))]
-  public string? Val { get => _Val; set => UpdateStringField(ref _Val, value, nameof(Val)); }
+  public string? Val { get => _Val; set => UpdateStringField(ref _Val, value); }
   private string? _Val;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Tint))]
-  public Int32? Tint { get => _Tint; set => UpdateField(ref _Tint, value, nameof(Tint)); }
+  public Int32? Tint { get => _Tint; set => UpdateField(ref _Tint, value); }
   private Int32? _Tint;
 
   /// <summary>
@@ -28,7 +28,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Shade))]
-  public Int32? Shade { get => _Shade; set => UpdateField(ref _Shade, value, nameof(Shade)); }
+  public Int32? Shade { get => _Shade; set => UpdateField(ref _Shade, value); }
   private Int32? _Shade;
 
   /// <summary>
@@ -36,7 +36,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Complement))]
-  public Boolean? Complement { get => _Complement; set => UpdateField(ref _Complement, value, nameof(Complement)); }
+  public Boolean? Complement { get => _Complement; set => UpdateField(ref _Complement, value); }
   private Boolean? _Complement;
 
   /// <summary>
@@ -44,7 +44,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Inverse))]
-  public Boolean? Inverse { get => _Inverse; set => UpdateField(ref _Inverse, value, nameof(Inverse)); }
+  public Boolean? Inverse { get => _Inverse; set => UpdateField(ref _Inverse, value); }
   private Boolean? _Inverse;
 
   /// <summary>
@@ -52,7 +52,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Gray))]
-  public Boolean? Gray { get => _Gray; set => UpdateField(ref _Gray, value, nameof(Gray)); }
+  public Boolean? Gray { get => _Gray; set => UpdateField(ref _Gray, value); }
   private Boolean? _Gray;
 
   /// <summary>
@@ -60,7 +60,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Alpha))]
-  public Int32? Alpha { get => _Alpha; set => UpdateField(ref _Alpha, value, nameof(Alpha)); }
+  public Int32? Alpha { get => _Alpha; set => UpdateField(ref _Alpha, value); }
   private Int32? _Alpha;
 
   /// <summary>
@@ -68,7 +68,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.AlphaOffset))]
-  public Int32? AlphaOffset { get => _AlphaOffset; set => UpdateField(ref _AlphaOffset, value, nameof(AlphaOffset)); }
+  public Int32? AlphaOffset { get => _AlphaOffset; set => UpdateField(ref _AlphaOffset, value); }
   private Int32? _AlphaOffset;
 
   /// <summary>
@@ -76,7 +76,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.AlphaModulation))]
-  public Int32? AlphaModulation { get => _AlphaModulation; set => UpdateField(ref _AlphaModulation, value, nameof(AlphaModulation)); }
+  public Int32? AlphaModulation { get => _AlphaModulation; set => UpdateField(ref _AlphaModulation, value); }
   private Int32? _AlphaModulation;
 
   /// <summary>
@@ -84,7 +84,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Hue))]
-  public Int32? Hue { get => _Hue; set => UpdateField(ref _Hue, value, nameof(Hue)); }
+  public Int32? Hue { get => _Hue; set => UpdateField(ref _Hue, value); }
   private Int32? _Hue;
 
   /// <summary>
@@ -92,7 +92,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.HueOffset))]
-  public Int32? HueOffset { get => _HueOffset; set => UpdateField(ref _HueOffset, value, nameof(HueOffset)); }
+  public Int32? HueOffset { get => _HueOffset; set => UpdateField(ref _HueOffset, value); }
   private Int32? _HueOffset;
 
   /// <summary>
@@ -100,7 +100,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.HueModulation))]
-  public Int32? HueModulation { get => _HueModulation; set => UpdateField(ref _HueModulation, value, nameof(HueModulation)); }
+  public Int32? HueModulation { get => _HueModulation; set => UpdateField(ref _HueModulation, value); }
   private Int32? _HueModulation;
 
   /// <summary>
@@ -108,7 +108,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Saturation))]
-  public Int32? Saturation { get => _Saturation; set => UpdateField(ref _Saturation, value, nameof(Saturation)); }
+  public Int32? Saturation { get => _Saturation; set => UpdateField(ref _Saturation, value); }
   private Int32? _Saturation;
 
   /// <summary>
@@ -116,7 +116,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.SaturationOffset))]
-  public Int32? SaturationOffset { get => _SaturationOffset; set => UpdateField(ref _SaturationOffset, value, nameof(SaturationOffset)); }
+  public Int32? SaturationOffset { get => _SaturationOffset; set => UpdateField(ref _SaturationOffset, value); }
   private Int32? _SaturationOffset;
 
   /// <summary>
@@ -124,7 +124,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.SaturationModulation))]
-  public Int32? SaturationModulation { get => _SaturationModulation; set => UpdateField(ref _SaturationModulation, value, nameof(SaturationModulation)); }
+  public Int32? SaturationModulation { get => _SaturationModulation; set => UpdateField(ref _SaturationModulation, value); }
   private Int32? _SaturationModulation;
 
   /// <summary>
@@ -132,7 +132,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Luminance))]
-  public Int32? Luminance { get => _Luminance; set => UpdateField(ref _Luminance, value, nameof(Luminance)); }
+  public Int32? Luminance { get => _Luminance; set => UpdateField(ref _Luminance, value); }
   private Int32? _Luminance;
 
   /// <summary>
@@ -140,7 +140,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.LuminanceOffset))]
-  public Int32? LuminanceOffset { get => _LuminanceOffset; set => UpdateField(ref _LuminanceOffset, value, nameof(LuminanceOffset)); }
+  public Int32? LuminanceOffset { get => _LuminanceOffset; set => UpdateField(ref _LuminanceOffset, value); }
   private Int32? _LuminanceOffset;
 
   /// <summary>
@@ -148,7 +148,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.LuminanceModulation))]
-  public Int32? LuminanceModulation { get => _LuminanceModulation; set => UpdateField(ref _LuminanceModulation, value, nameof(LuminanceModulation)); }
+  public Int32? LuminanceModulation { get => _LuminanceModulation; set => UpdateField(ref _LuminanceModulation, value); }
   private Int32? _LuminanceModulation;
 
   /// <summary>
@@ -156,7 +156,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Red))]
-  public Int32? Red { get => _Red; set => UpdateField(ref _Red, value, nameof(Red)); }
+  public Int32? Red { get => _Red; set => UpdateField(ref _Red, value); }
   private Int32? _Red;
 
   /// <summary>
@@ -164,7 +164,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.RedOffset))]
-  public Int32? RedOffset { get => _RedOffset; set => UpdateField(ref _RedOffset, value, nameof(RedOffset)); }
+  public Int32? RedOffset { get => _RedOffset; set => UpdateField(ref _RedOffset, value); }
   private Int32? _RedOffset;
 
   /// <summary>
@@ -172,7 +172,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.RedModulation))]
-  public Int32? RedModulation { get => _RedModulation; set => UpdateField(ref _RedModulation, value, nameof(RedModulation)); }
+  public Int32? RedModulation { get => _RedModulation; set => UpdateField(ref _RedModulation, value); }
   private Int32? _RedModulation;
 
   /// <summary>
@@ -180,7 +180,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Green))]
-  public Int32? Green { get => _Green; set => UpdateField(ref _Green, value, nameof(Green)); }
+  public Int32? Green { get => _Green; set => UpdateField(ref _Green, value); }
   private Int32? _Green;
 
   /// <summary>
@@ -188,7 +188,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GreenOffset))]
-  public Int32? GreenOffset { get => _GreenOffset; set => UpdateField(ref _GreenOffset, value, nameof(GreenOffset)); }
+  public Int32? GreenOffset { get => _GreenOffset; set => UpdateField(ref _GreenOffset, value); }
   private Int32? _GreenOffset;
 
   /// <summary>
@@ -196,7 +196,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GreenModulation))]
-  public Int32? GreenModulation { get => _GreenModulation; set => UpdateField(ref _GreenModulation, value, nameof(GreenModulation)); }
+  public Int32? GreenModulation { get => _GreenModulation; set => UpdateField(ref _GreenModulation, value); }
   private Int32? _GreenModulation;
 
   /// <summary>
@@ -204,7 +204,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Blue))]
-  public Int32? Blue { get => _Blue; set => UpdateField(ref _Blue, value, nameof(Blue)); }
+  public Int32? Blue { get => _Blue; set => UpdateField(ref _Blue, value); }
   private Int32? _Blue;
 
   /// <summary>
@@ -212,7 +212,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.BlueOffset))]
-  public Int32? BlueOffset { get => _BlueOffset; set => UpdateField(ref _BlueOffset, value, nameof(BlueOffset)); }
+  public Int32? BlueOffset { get => _BlueOffset; set => UpdateField(ref _BlueOffset, value); }
   private Int32? _BlueOffset;
 
   /// <summary>
@@ -220,7 +220,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.BlueModulation))]
-  public Int32? BlueModulation { get => _BlueModulation; set => UpdateField(ref _BlueModulation, value, nameof(BlueModulation)); }
+  public Int32? BlueModulation { get => _BlueModulation; set => UpdateField(ref _BlueModulation, value); }
   private Int32? _BlueModulation;
 
   /// <summary>
@@ -228,7 +228,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Gamma))]
-  public Boolean? Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value, nameof(Gamma)); }
+  public Boolean? Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value); }
   private Boolean? _Gamma;
 
   /// <summary>
@@ -236,6 +236,6 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.InverseGamma))]
-  public Boolean? InverseGamma { get => _InverseGamma; set => UpdateField(ref _InverseGamma, value, nameof(InverseGamma)); }
+  public Boolean? InverseGamma { get => _InverseGamma; set => UpdateField(ref _InverseGamma, value); }
   private Boolean? _InverseGamma;
 }

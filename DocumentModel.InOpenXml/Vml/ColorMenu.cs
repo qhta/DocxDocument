@@ -16,7 +16,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   public VmlColor? StrokeColor
   {
     get => GetProperty<VmlColor>(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
-    set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
+    set => UpdateField(ref _StrokeColor, value);
   }
 
   private VmlColor? _StrokeColor;
@@ -42,7 +42,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   public VmlColor? FillColor
   {
     get => GetProperty<VmlColor>(ref _FillColor, GetBackstageElement()?.FillColor);
-    set => UpdateField(ref _FillColor, value, nameof(FillColor));
+    set => UpdateField(ref _FillColor, value);
   }
 
   private VmlColor? _FillColor;
@@ -55,7 +55,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   public VmlColor? ShadowColor
   {
     get => GetProperty<VmlColor>(ref _ShadowColor, GetBackstageElement()?.ShadowColor);
-    set => UpdateField(ref _ShadowColor, value, nameof(ShadowColor));
+    set => UpdateField(ref _ShadowColor, value);
   }
 
   private VmlColor? _ShadowColor;
@@ -68,7 +68,7 @@ public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
   public VmlColor? ExtrusionColor
   {
     get => GetProperty<VmlColor>(ref _ExtrusionColor, GetBackstageElement()?.ExtrusionColor);
-    set => UpdateField(ref _ExtrusionColor, value, nameof(ExtrusionColor));
+    set => UpdateField(ref _ExtrusionColor, value);
   }
 
   private VmlColor? _ExtrusionColor;

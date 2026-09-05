@@ -32,7 +32,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public string? ParagraphStyleId
   {
     get => _ParagraphStyleId ??= GetStringProperty(GetBackstageElement()?.ParagraphStyleId);
-    set => UpdateStringField(ref _ParagraphStyleId, value, nameof(ParagraphStyleId));
+    set => UpdateStringField(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;
 
@@ -44,7 +44,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public string? DivId
   {
     get => _DivId ??= GetStringProperty(GetBackstageElement()?.DivId);
-    set => UpdateStringField(ref _DivId, value, nameof(DivId));
+    set => UpdateStringField(ref _DivId, value);
   }
   private string? _DivId;
 
@@ -57,7 +57,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   {
     get => _ConditionalFormatStyle ??=
       GetValueProperty<ConditionalFormatFlags>(GetBackstageElement()?.ConditionalFormatStyle);
-    set => UpdateField(ref _ConditionalFormatStyle, value, nameof(ConditionalFormatStyle));
+    set => UpdateField(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 
@@ -70,7 +70,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   {
     get => GetProperty<ParagraphMarkRunProperties>(ref _ParagraphMarkRunProperties, GetBackstageElement()
         ?.ParagraphMarkRunProperties);
-    set => UpdateField(ref _ParagraphMarkRunProperties, value, nameof(ParagraphMarkRunProperties));
+    set => UpdateField(ref _ParagraphMarkRunProperties, value);
   }
   private ParagraphMarkRunProperties? _ParagraphMarkRunProperties;
 
@@ -82,7 +82,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public SectionProperties? SectionProperties
   {
     get => GetProperty<SectionProperties>(ref _SectionProperties, GetBackstageElement()?.SectionProperties);
-    set => UpdateField(ref _SectionProperties, value, nameof(SectionProperties));
+    set => UpdateField(ref _SectionProperties, value);
   }
   private SectionProperties? _SectionProperties;
 
@@ -95,7 +95,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   {
     get => GetProperty<ParagraphPropertiesChange>(ref _ParagraphPropertiesChange, GetBackstageElement()
         ?.ParagraphPropertiesChange);
-    set => UpdateField(ref _ParagraphPropertiesChange, value, nameof(ParagraphPropertiesChange));
+    set => UpdateField(ref _ParagraphPropertiesChange, value);
   }
   private ParagraphPropertiesChange? _ParagraphPropertiesChange;
 }

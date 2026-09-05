@@ -17,7 +17,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   public AbsolutePositionTabAlignment? Alignment
   {
     get => _Alignment ??= GetValueProperty<AbsolutePositionTabAlignment>(GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value, nameof(Alignment));
+    set => UpdateField(ref _Alignment, value);
   }
 
   private AbsolutePositionTabAlignment? _Alignment;
@@ -30,7 +30,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   public AbsolutePositionTabPositioningBase? RelativeTo
   {
     get => _RelativeTo ??= GetValueProperty<AbsolutePositionTabPositioningBase>(GetBackstageElement()?.RelativeTo);
-    set => UpdateField(ref _RelativeTo, value, nameof(RelativeTo));
+    set => UpdateField(ref _RelativeTo, value);
   }
 
   private AbsolutePositionTabPositioningBase? _RelativeTo;
@@ -43,7 +43,7 @@ public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
   public AbsolutePositionTabLeaderChar? Leader
   {
     get => _Leader ??= GetValueProperty<AbsolutePositionTabLeaderChar>(GetBackstageElement()?.Leader);
-    set => UpdateField(ref _Leader, value, nameof(Leader));
+    set => UpdateField(ref _Leader, value);
   }
 
   private AbsolutePositionTabLeaderChar? _Leader;

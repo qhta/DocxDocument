@@ -16,7 +16,7 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
   public Int32? ColorTemperatureValue
   {
     get => _ColorTemperatureValue ??= GetValueProperty<int>(GetBackstageElement()?.ColorTemperatureValue);
-    set => UpdateField(ref _ColorTemperatureValue, value, nameof(ColorTemperatureValue));
+    set => UpdateField(ref _ColorTemperatureValue, value);
   }
 
   private Int32? _ColorTemperatureValue;
@@ -27,7 +27,7 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private ExtensionList? _ExtensionList;

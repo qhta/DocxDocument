@@ -16,7 +16,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   public bool? ConnectorLines
   {
     get => _ConnectorLines ??= GetValueProperty<bool>(GetBackstageElement()?.ConnectorLines);
-    set => UpdateField(ref _ConnectorLines, value, nameof(ConnectorLines));
+    set => UpdateField(ref _ConnectorLines, value);
   }
 
   private bool? _ConnectorLines;
@@ -29,7 +29,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   public bool? MeanLine
   {
     get => _MeanLine ??= GetValueProperty<bool>(GetBackstageElement()?.MeanLine);
-    set => UpdateField(ref _MeanLine, value, nameof(MeanLine));
+    set => UpdateField(ref _MeanLine, value);
   }
 
   private bool? _MeanLine;
@@ -42,7 +42,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   public bool? MeanMarker
   {
     get => _MeanMarker ??= GetValueProperty<bool>(GetBackstageElement()?.MeanMarker);
-    set => UpdateField(ref _MeanMarker, value, nameof(MeanMarker));
+    set => UpdateField(ref _MeanMarker, value);
   }
 
   private bool? _MeanMarker;
@@ -55,7 +55,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   public bool? Nonoutliers
   {
     get => _Nonoutliers ??= GetValueProperty<bool>(GetBackstageElement()?.Nonoutliers);
-    set => UpdateField(ref _Nonoutliers, value, nameof(Nonoutliers));
+    set => UpdateField(ref _Nonoutliers, value);
   }
 
   private bool? _Nonoutliers;
@@ -68,7 +68,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   public bool? Outliers
   {
     get => _Outliers ??= GetValueProperty<bool>(GetBackstageElement()?.Outliers);
-    set => UpdateField(ref _Outliers, value, nameof(Outliers));
+    set => UpdateField(ref _Outliers, value);
   }
 
   private bool? _Outliers;

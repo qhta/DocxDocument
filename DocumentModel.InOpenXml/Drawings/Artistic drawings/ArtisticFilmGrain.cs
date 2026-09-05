@@ -14,7 +14,7 @@ public partial class ArtisticFilmGrain: ModelElement<DXO10D.ArtisticFilmGrain>
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticFilmGrain: ModelElement<DXO10D.ArtisticFilmGrain>
   public Int32? GrainSize
   {
     get => _GrainSize ??= GetValueProperty<int>(GetBackstageElement()?.GrainSize);
-    set => UpdateField(ref _GrainSize, value, nameof(GrainSize));
+    set => UpdateField(ref _GrainSize, value);
   }
 
   private Int32? _GrainSize;

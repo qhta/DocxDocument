@@ -16,7 +16,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Position
   {
     get => _Position ??= GetValueProperty<bool>(GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    set => UpdateField(ref _Position, value);
   }
 
   private bool? _Position;
@@ -42,7 +42,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Selection
   {
     get => _Selection ??= GetValueProperty<bool>(GetBackstageElement()?.Selection);
-    set => UpdateField(ref _Selection, value, nameof(Selection));
+    set => UpdateField(ref _Selection, value);
   }
 
   private bool? _Selection;
@@ -55,7 +55,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Grouping
   {
     get => _Grouping ??= GetValueProperty<bool>(GetBackstageElement()?.Grouping);
-    set => UpdateField(ref _Grouping, value, nameof(Grouping));
+    set => UpdateField(ref _Grouping, value);
   }
 
   private bool? _Grouping;
@@ -68,7 +68,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Ungrouping
   {
     get => _Ungrouping ??= GetValueProperty<bool>(GetBackstageElement()?.Ungrouping);
-    set => UpdateField(ref _Ungrouping, value, nameof(Ungrouping));
+    set => UpdateField(ref _Ungrouping, value);
   }
 
   private bool? _Ungrouping;
@@ -81,7 +81,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Rotation
   {
     get => _Rotation ??= GetValueProperty<bool>(GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value, nameof(Rotation));
+    set => UpdateField(ref _Rotation, value);
   }
 
   private bool? _Rotation;
@@ -94,7 +94,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Cropping
   {
     get => _Cropping ??= GetValueProperty<bool>(GetBackstageElement()?.Cropping);
-    set => UpdateField(ref _Cropping, value, nameof(Cropping));
+    set => UpdateField(ref _Cropping, value);
   }
 
   private bool? _Cropping;
@@ -107,7 +107,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? Verticies
   {
     get => _Verticies ??= GetValueProperty<bool>(GetBackstageElement()?.Verticies);
-    set => UpdateField(ref _Verticies, value, nameof(Verticies));
+    set => UpdateField(ref _Verticies, value);
   }
 
   private bool? _Verticies;
@@ -120,7 +120,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? AdjustHandles
   {
     get => _AdjustHandles ??= GetValueProperty<bool>(GetBackstageElement()?.AdjustHandles);
-    set => UpdateField(ref _AdjustHandles, value, nameof(AdjustHandles));
+    set => UpdateField(ref _AdjustHandles, value);
   }
 
   private bool? _AdjustHandles;
@@ -133,7 +133,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? TextLock
   {
     get => _TextLock ??= GetValueProperty<bool>(GetBackstageElement()?.TextLock);
-    set => UpdateField(ref _TextLock, value, nameof(TextLock));
+    set => UpdateField(ref _TextLock, value);
   }
 
   private bool? _TextLock;
@@ -146,7 +146,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? AspectRatio
   {
     get => _AspectRatio ??= GetValueProperty<bool>(GetBackstageElement()?.AspectRatio);
-    set => UpdateField(ref _AspectRatio, value, nameof(AspectRatio));
+    set => UpdateField(ref _AspectRatio, value);
   }
 
   private bool? _AspectRatio;
@@ -159,7 +159,7 @@ public partial class Lock: ModelElement<DXVO.Lock>
   public bool? ShapeType
   {
     get => _ShapeType ??= GetValueProperty<bool>(GetBackstageElement()?.ShapeType);
-    set => UpdateField(ref _ShapeType, value, nameof(ShapeType));
+    set => UpdateField(ref _ShapeType, value);
   }
 
   private bool? _ShapeType;

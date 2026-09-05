@@ -32,7 +32,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public MailMergeDocument? MainDocumentType
   {
     get => _MainDocumentType ??= GetValueProperty<MailMergeDocument>(GetBackstageElement()?.MainDocumentType);
-    set => UpdateField(ref _MainDocumentType, value, nameof(MainDocumentType));
+    set => UpdateField(ref _MainDocumentType, value);
   }
 
   private MailMergeDocument? _MainDocumentType;
@@ -45,7 +45,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public bool? LinkToQuery
   {
     get => _LinkToQuery ??= GetValueProperty<bool>(GetBackstageElement()?.LinkToQuery);
-    set => UpdateField(ref _LinkToQuery, value, nameof(LinkToQuery));
+    set => UpdateField(ref _LinkToQuery, value);
   }
 
   private bool? _LinkToQuery;
@@ -58,7 +58,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public MailMergeData? DataType
   {
     get => _DataType ??= GetValueProperty<MailMergeData>(GetBackstageElement()?.DataType);
-    set => UpdateField(ref _DataType, value, nameof(DataType));
+    set => UpdateField(ref _DataType, value);
   }
 
   private MailMergeData? _DataType;
@@ -71,7 +71,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? ConnectString
   {
     get => _ConnectString ??= GetStringProperty(GetBackstageElement()?.ConnectString);
-    set => UpdateStringField(ref _ConnectString, value, nameof(ConnectString));
+    set => UpdateStringField(ref _ConnectString, value);
   }
 
   private string? _ConnectString;
@@ -84,7 +84,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? Query
   {
     get => _Query ??= GetStringProperty(GetBackstageElement()?.Query);
-    set => UpdateStringField(ref _Query, value, nameof(Query));
+    set => UpdateStringField(ref _Query, value);
   }
 
   private string? _Query;
@@ -97,7 +97,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public DataSourceReference? DataSourceReference
   {
     get => GetProperty<DataSourceReference>(ref _DataSourceReference, GetBackstageElement()?.DataSourceReference);
-    set => UpdateField(ref _DataSourceReference, value, nameof(DataSourceReference));
+    set => UpdateField(ref _DataSourceReference, value);
   }
 
   private DataSourceReference? _DataSourceReference;
@@ -110,7 +110,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public HeaderSource? HeaderSource
   {
     get => GetProperty<HeaderSource>(ref _HeaderSource, GetBackstageElement()?.HeaderSource);
-    set => UpdateField(ref _HeaderSource, value, nameof(HeaderSource));
+    set => UpdateField(ref _HeaderSource, value);
   }
 
   private HeaderSource? _HeaderSource;
@@ -123,7 +123,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public bool? DoNotSuppressBlankLines
   {
     get => _DoNotSuppressBlankLines ??= GetValueProperty<bool>(GetBackstageElement()?.DoNotSuppressBlankLines);
-    set => UpdateField(ref _DoNotSuppressBlankLines, value, nameof(DoNotSuppressBlankLines));
+    set => UpdateField(ref _DoNotSuppressBlankLines, value);
   }
 
   private bool? _DoNotSuppressBlankLines;
@@ -136,7 +136,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public MailMergeDestination? Destination
   {
     get => _Destination ??= GetValueProperty<MailMergeDestination>(GetBackstageElement()?.Destination);
-    set => UpdateField(ref _Destination, value, nameof(Destination));
+    set => UpdateField(ref _Destination, value);
   }
 
   private MailMergeDestination? _Destination;
@@ -149,7 +149,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? AddressFieldName
   {
     get => _AddressFieldName ??= GetStringProperty(GetBackstageElement()?.AddressFieldName);
-    set => UpdateStringField(ref _AddressFieldName, value, nameof(AddressFieldName));
+    set => UpdateStringField(ref _AddressFieldName, value);
   }
 
   private string? _AddressFieldName;
@@ -162,7 +162,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? MailSubject
   {
     get => _MailSubject ??= GetStringProperty(GetBackstageElement()?.MailSubject);
-    set => UpdateStringField(ref _MailSubject, value, nameof(MailSubject));
+    set => UpdateStringField(ref _MailSubject, value);
   }
 
   private string? _MailSubject;
@@ -175,7 +175,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public bool? MailAsAttachment
   {
     get => _MailAsAttachment ??= GetValueProperty<bool>(GetBackstageElement()?.MailAsAttachment);
-    set => UpdateField(ref _MailAsAttachment, value, nameof(MailAsAttachment));
+    set => UpdateField(ref _MailAsAttachment, value);
   }
 
   private bool? _MailAsAttachment;
@@ -188,7 +188,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public bool? ViewMergedData
   {
     get => _ViewMergedData ??= GetValueProperty<bool>(GetBackstageElement()?.ViewMergedData);
-    set => UpdateField(ref _ViewMergedData, value, nameof(ViewMergedData));
+    set => UpdateField(ref _ViewMergedData, value);
   }
 
   private bool? _ViewMergedData;
@@ -201,7 +201,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public Int32? ActiveRecord
   {
     get => _ActiveRecord ??= GetValueProperty<int>(GetBackstageElement()?.ActiveRecord);
-    set => UpdateField(ref _ActiveRecord, value, nameof(ActiveRecord));
+    set => UpdateField(ref _ActiveRecord, value);
   }
 
   private Int32? _ActiveRecord;
@@ -214,7 +214,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public Int32? CheckErrors
   {
     get => _CheckErrors ??= GetValueProperty<int>(GetBackstageElement()?.CheckErrors);
-    set => UpdateField(ref _CheckErrors, value, nameof(CheckErrors));
+    set => UpdateField(ref _CheckErrors, value);
   }
 
   private Int32? _CheckErrors;
@@ -227,7 +227,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public DataSourceObject? DataSourceObject
   {
     get => GetProperty<DataSourceObject>(ref _DataSourceObject, GetBackstageElement()?.DataSourceObject);
-    set => UpdateField(ref _DataSourceObject, value, nameof(DataSourceObject));
+    set => UpdateField(ref _DataSourceObject, value);
   }
 
   private DataSourceObject? _DataSourceObject;

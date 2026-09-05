@@ -16,7 +16,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? SourceId
   {
     get => _SourceId ??= GetStringProperty(GetBackstageElement()?.SourceId);
-    set => UpdateStringField(ref _SourceId, value, nameof(SourceId));
+    set => UpdateStringField(ref _SourceId, value);
   }
 
   private string? _SourceId;
@@ -42,7 +42,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? DestinationId
   {
     get => _DestinationId ??= GetStringProperty(GetBackstageElement()?.DestinationId);
-    set => UpdateStringField(ref _DestinationId, value, nameof(DestinationId));
+    set => UpdateStringField(ref _DestinationId, value);
   }
 
   private string? _DestinationId;
@@ -55,7 +55,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? CenterShapeId
   {
     get => _CenterShapeId ??= GetStringProperty(GetBackstageElement()?.CenterShapeId);
-    set => UpdateStringField(ref _CenterShapeId, value, nameof(CenterShapeId));
+    set => UpdateStringField(ref _CenterShapeId, value);
   }
 
   private string? _CenterShapeId;

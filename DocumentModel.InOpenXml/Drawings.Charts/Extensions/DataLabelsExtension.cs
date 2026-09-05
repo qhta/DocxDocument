@@ -13,7 +13,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.Layout))]
-  public ChartText? ChartText { get => _ChartText; set => UpdateField(ref _ChartText, value, nameof(ChartText)); }
+  public ChartText? ChartText { get => _ChartText; set => UpdateField(ref _ChartText, value); }
   private ChartText? _ChartText;
 
   /// <summary>
@@ -21,7 +21,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelFieldTable))]
-  public DataLabelFieldTable? DataLabelFieldTable { get => _DataLabelFieldTable; set => UpdateField(ref _DataLabelFieldTable, value, nameof(DataLabelFieldTable)); }
+  public DataLabelFieldTable? DataLabelFieldTable { get => _DataLabelFieldTable; set => UpdateField(ref _DataLabelFieldTable, value); }
   private DataLabelFieldTable? _DataLabelFieldTable;
 
   /// <summary>
@@ -29,7 +29,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShowDataLabelsRange))]
-  public bool? ShowDataLabelsRange { get => _ShowDataLabelsRange; set => UpdateField(ref _ShowDataLabelsRange, value, nameof(ShowDataLabelsRange)); }
+  public bool? ShowDataLabelsRange { get => _ShowDataLabelsRange; set => UpdateField(ref _ShowDataLabelsRange, value); }
   private bool? _ShowDataLabelsRange;
 
   /// <summary>
@@ -38,14 +38,14 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
   [OpenXmlType(typeof(DXO13DC.ShapeProperties))]
-  public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties)); }
+  public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
   ///   Layout configuration for the data labels extension.
   /// </summary>
   [OpenXmlType(typeof(DXO13DC.Layout))]
-  public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value, nameof(Layout)); }
+  public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value); }
   private Layout? _Layout;
 
   /// <summary>
@@ -53,13 +53,13 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
-  public bool? ShowLeaderLines { get => _ShowLeaderLines; set => UpdateField(ref _ShowLeaderLines, value, nameof(ShowLeaderLines)); }
+  public bool? ShowLeaderLines { get => _ShowLeaderLines; set => UpdateField(ref _ShowLeaderLines, value); }
   private bool? _ShowLeaderLines;
 
   /// <summary>
   ///   Leader lines configuration for the data labels.
   /// </summary>
   [OpenXmlIndirectElement(typeof(DXO13DC.LeaderLines), typeof(DXDC.ChartShapeProperties))]
-  public ChartShapeProperties? LeaderLines { get => _LeaderLines; set => UpdateField(ref _LeaderLines, value, nameof(LeaderLines)); }
+  public ChartShapeProperties? LeaderLines { get => _LeaderLines; set => UpdateField(ref _LeaderLines, value); }
   private ChartShapeProperties? _LeaderLines;
 }

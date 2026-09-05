@@ -16,7 +16,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public UInt32? Id
   {
     get => _Id ??= GetValueProperty<uint>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    set => UpdateField(ref _Id, value);
   }
 
   private UInt32? _Id;
@@ -29,7 +29,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Name
   {
     get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value);
   }
 
   private string? _Name;
@@ -42,7 +42,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Description
   {
     get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
-    set => UpdateStringField(ref _Description, value, nameof(Description));
+    set => UpdateStringField(ref _Description, value);
   }
 
   private string? _Description;
@@ -55,7 +55,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public bool? Hidden
   {
     get => _Hidden ??= GetValueProperty<bool>(GetBackstageElement()?.Hidden);
-    set => UpdateField(ref _Hidden, value, nameof(Hidden));
+    set => UpdateField(ref _Hidden, value);
   }
 
   private bool? _Hidden;
@@ -68,7 +68,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Title
   {
     get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value, nameof(Title));
+    set => UpdateStringField(ref _Title, value);
   }
 
   private string? _Title;
@@ -81,7 +81,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => GetProperty<HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement()?.HyperlinkOnClick);
-    set => UpdateField(ref _HyperlinkOnClick, value, nameof(HyperlinkOnClick));
+    set => UpdateField(ref _HyperlinkOnClick, value);
   }
 
   private HyperlinkOnClick? _HyperlinkOnClick;
@@ -94,7 +94,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public HyperlinkOnHover? HyperlinkOnHover
   {
     get => GetProperty<HyperlinkOnHover>(ref _HyperlinkOnHover, GetBackstageElement()?.HyperlinkOnHover);
-    set => UpdateField(ref _HyperlinkOnHover, value, nameof(HyperlinkOnHover));
+    set => UpdateField(ref _HyperlinkOnHover, value);
   }
 
   private HyperlinkOnHover? _HyperlinkOnHover;
@@ -108,8 +108,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   {
     get => GetProperty<NonVisualDrawingPropertiesExtensionList>(ref _NonVisualDrawingPropertiesExtensionList, GetBackstageElement()
         ?.NonVisualDrawingPropertiesExtensionList);
-    set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value,
-      nameof(NonVisualDrawingPropertiesExtensionList));
+    set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value);
   }
 
   private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;

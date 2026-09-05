@@ -14,7 +14,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.Delete))]
-  public bool? Delete { get => _Delete; set => UpdateField(ref _Delete, value, nameof(Delete)); }
+  public bool? Delete { get => _Delete; set => UpdateField(ref _Delete, value); }
   private bool? _Delete;
 
   /// <summary>
@@ -22,7 +22,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.NumberingFormat))]
-  public NumberingFormat? NumberingFormat { get => _NumberingFormat; set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat)); }
+  public NumberingFormat? NumberingFormat { get => _NumberingFormat; set => UpdateField(ref _NumberingFormat, value); }
   private NumberingFormat? _NumberingFormat;
 
   /// <summary>
@@ -30,7 +30,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
-  public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties)); }
+  public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value); }
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -38,7 +38,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.TextProperties))]
-  public TextProperties? TextProperties { get => _TextProperties; set => UpdateField(ref _TextProperties, value, nameof(TextProperties)); }
+  public TextProperties? TextProperties { get => _TextProperties; set => UpdateField(ref _TextProperties, value); }
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -46,7 +46,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.DataLabelPosition))]
-  public XlDataLabelPosition? DataLabelPosition { get => _DataLabelPosition; set => UpdateField(ref _DataLabelPosition, value, nameof(DataLabelPosition)); }
+  public XlDataLabelPosition? DataLabelPosition { get => _DataLabelPosition; set => UpdateField(ref _DataLabelPosition, value); }
   private XlDataLabelPosition? _DataLabelPosition;
 
   /// <summary>
@@ -54,7 +54,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowLegendKey))]
-  public bool? ShowLegendKey { get => _ShowLegendKey; set => UpdateField(ref _ShowLegendKey, value, nameof(ShowLegendKey)); }
+  public bool? ShowLegendKey { get => _ShowLegendKey; set => UpdateField(ref _ShowLegendKey, value); }
   private bool? _ShowLegendKey;
 
   /// <summary>
@@ -62,7 +62,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowValue))]
-  public bool? ShowValue { get => _ShowValue; set => UpdateField(ref _ShowValue, value, nameof(ShowValue)); }
+  public bool? ShowValue { get => _ShowValue; set => UpdateField(ref _ShowValue, value); }
   private bool? _ShowValue;
 
   /// <summary>
@@ -70,7 +70,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowCategoryName))]
-  public bool? ShowCategoryName { get => _ShowCategoryName; set => UpdateField(ref _ShowCategoryName, value, nameof(ShowCategoryName)); }
+  public bool? ShowCategoryName { get => _ShowCategoryName; set => UpdateField(ref _ShowCategoryName, value); }
   private bool? _ShowCategoryName;
 
   /// <summary>
@@ -78,7 +78,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowSeriesName))]
-  public bool? ShowSeriesName { get => _ShowSeriesName; set => UpdateField(ref _ShowSeriesName, value, nameof(ShowSeriesName)); }
+  public bool? ShowSeriesName { get => _ShowSeriesName; set => UpdateField(ref _ShowSeriesName, value); }
   private bool? _ShowSeriesName;
 
   /// <summary>
@@ -86,7 +86,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowPercent))]
-  public bool? ShowPercent { get => _ShowPercent; set => UpdateField(ref _ShowPercent, value, nameof(ShowPercent)); }
+  public bool? ShowPercent { get => _ShowPercent; set => UpdateField(ref _ShowPercent, value); }
   private bool? _ShowPercent;
 
   /// <summary>
@@ -94,7 +94,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowBubbleSize))]
-  public bool? ShowBubbleSize { get => _ShowBubbleSize; set => UpdateField(ref _ShowBubbleSize, value, nameof(ShowBubbleSize)); }
+  public bool? ShowBubbleSize { get => _ShowBubbleSize; set => UpdateField(ref _ShowBubbleSize, value); }
   private bool? _ShowBubbleSize;
 
   /// <summary>
@@ -102,7 +102,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.Separator))]
-  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value, nameof(Separator)); }
+  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value); }
   private string? _Separator;
 
   /// <summary>
@@ -110,7 +110,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.ShowLeaderLines))]
-  public bool? ShowLeaderLines { get => _ShowLeaderLines; set => UpdateField(ref _ShowLeaderLines, value, nameof(ShowLeaderLines)); }
+  public bool? ShowLeaderLines { get => _ShowLeaderLines; set => UpdateField(ref _ShowLeaderLines, value); }
   private bool? _ShowLeaderLines;
 
   /// <summary>
@@ -118,7 +118,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.LeaderLines))]
-  public LeaderLines? LeaderLines { get => _LeaderLines; set => UpdateField(ref _LeaderLines, value, nameof(LeaderLines)); }
+  public LeaderLines? LeaderLines { get => _LeaderLines; set => UpdateField(ref _LeaderLines, value); }
   private LeaderLines? _LeaderLines;
 
   /// <summary>
@@ -126,6 +126,6 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.DLblsExtensionList))]
-  public DLblsExtensionList? DLblsExtensionList { get => _DLblsExtensionList; set => UpdateField(ref _DLblsExtensionList, value, nameof(DLblsExtensionList)); }
+  public DLblsExtensionList? DLblsExtensionList { get => _DLblsExtensionList; set => UpdateField(ref _DLblsExtensionList, value); }
   private DLblsExtensionList? _DLblsExtensionList;
 }

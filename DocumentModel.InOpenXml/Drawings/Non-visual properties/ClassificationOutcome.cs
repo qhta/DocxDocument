@@ -17,7 +17,7 @@ public partial class ClassificationOutcome: ModelElement<DXO21DDC.Classification
   {
     get => _ClassificationOutcomeType ??=
       GetValueProperty<ClassificationOutcomeType>(GetBackstageElement()?.ClassificationOutcomeType);
-    set => UpdateField(ref _ClassificationOutcomeType, value, nameof(ClassificationOutcomeType));
+    set => UpdateField(ref _ClassificationOutcomeType, value);
   }
   private ClassificationOutcomeType? _ClassificationOutcomeType;
 
@@ -27,7 +27,7 @@ public partial class ClassificationOutcome: ModelElement<DXO21DDC.Classification
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

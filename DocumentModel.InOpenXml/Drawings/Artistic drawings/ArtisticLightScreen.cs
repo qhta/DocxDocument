@@ -14,7 +14,7 @@ public partial class ArtisticLightScreen: ModelElement<DXO10D.ArtisticLightScree
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticLightScreen: ModelElement<DXO10D.ArtisticLightScree
   public Int32? GridSize
   {
     get => _GridSize ??= GetValueProperty<int>(GetBackstageElement()?.GridSize);
-    set => UpdateField(ref _GridSize, value, nameof(GridSize));
+    set => UpdateField(ref _GridSize, value);
   }
 
   private Int32? _GridSize;

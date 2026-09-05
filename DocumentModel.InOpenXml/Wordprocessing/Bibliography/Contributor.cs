@@ -10,31 +10,31 @@ public partial class Contributor : ModelElement<DXB.Person>
  /// <summary>
  ///   Gets or sets the first name.
  /// </summary>
- public string? First { get => _First; set => UpdateStringField(ref _First, value, nameof(First)); }
+ public string? First { get => _First; set => UpdateStringField(ref _First, value); }
  private string? _First;
 
  /// <summary>
  ///   Gets or sets the middle name or initial.
  /// </summary>
- public string? Middle { get => _Middle; set => UpdateStringField(ref _Middle, value, nameof(Middle)); }
+ public string? Middle { get => _Middle; set => UpdateStringField(ref _Middle, value); }
  private string? _Middle;
 
  /// <summary>
  ///   Gets or sets the last name (surname).
  /// </summary>
- public string? Last { get => _Last; set => UpdateStringField(ref _Last, value, nameof(Last)); }
+ public string? Last { get => _Last; set => UpdateStringField(ref _Last, value); }
  private string? _Last;
 
  /// <summary>
  ///   Gets or sets the name suffix (Jr., Sr., III, etc.).
  /// </summary>
- public string? Suffix { get => _Suffix; set => UpdateStringField(ref _Suffix, value, nameof(Suffix)); }
+ public string? Suffix { get => _Suffix; set => UpdateStringField(ref _Suffix, value); }
  private string? _Suffix;
 
  /// <summary>
  ///   Gets or sets the corporate or organizational name.
  /// </summary>
- public string? Corporate { get => _Corporate; set => UpdateStringField(ref _Corporate, value, nameof(Corporate)); }
+ public string? Corporate { get => _Corporate; set => UpdateStringField(ref _Corporate, value); }
  private string? _Corporate;
 
  /// <summary>

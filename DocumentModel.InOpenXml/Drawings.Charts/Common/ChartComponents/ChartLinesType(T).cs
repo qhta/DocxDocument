@@ -10,7 +10,7 @@ public partial class ChartLinesType<T> : ModelElement<T> where T : DXDC.ChartLin
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDC.ChartLinesType.ChartShapeProperties))]
-  public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties)); }
+  public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value); }
   private ChartShapeProperties? _ChartShapeProperties;
 }
 

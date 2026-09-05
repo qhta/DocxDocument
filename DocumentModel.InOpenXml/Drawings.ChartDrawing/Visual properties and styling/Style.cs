@@ -16,7 +16,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   public LineReference? LineReference
   {
     get => GetProperty<LineReference>(ref _LineReference, GetBackstageElement()?.LineReference);
-    set => UpdateField(ref _LineReference, value, nameof(LineReference));
+    set => UpdateField(ref _LineReference, value);
   }
 
   private LineReference? _LineReference;
@@ -29,7 +29,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   public FillReference? FillReference
   {
     get => GetProperty<FillReference>(ref _FillReference, GetBackstageElement()?.FillReference);
-    set => UpdateField(ref _FillReference, value, nameof(FillReference));
+    set => UpdateField(ref _FillReference, value);
   }
 
   private FillReference? _FillReference;
@@ -42,7 +42,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   public EffectReference? EffectReference
   {
     get => GetProperty<EffectReference>(ref _EffectReference, GetBackstageElement()?.EffectReference);
-    set => UpdateField(ref _EffectReference, value, nameof(EffectReference));
+    set => UpdateField(ref _EffectReference, value);
   }
 
   private EffectReference? _EffectReference;
@@ -55,7 +55,7 @@ public partial class Style: ModelElement<DXDCD.Style>
   public FontReference? FontReference
   {
     get => GetProperty<FontReference>(ref _FontReference, GetBackstageElement()?.FontReference);
-    set => UpdateField(ref _FontReference, value, nameof(FontReference));
+    set => UpdateField(ref _FontReference, value);
   }
 
   private FontReference? _FontReference;

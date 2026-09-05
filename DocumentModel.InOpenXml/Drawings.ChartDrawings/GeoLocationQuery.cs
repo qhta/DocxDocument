@@ -40,7 +40,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   public string? CountryRegion
   {
     get => _CountryRegion ??= GetStringProperty(GetBackstageElement()?.CountryRegion);
-    set => UpdateStringField(ref _CountryRegion, value, nameof(CountryRegion));
+    set => UpdateStringField(ref _CountryRegion, value);
   }
 
   private string? _CountryRegion;
@@ -53,7 +53,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   public string? AdminDistrict1
   {
     get => _AdminDistrict1 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict1);
-    set => UpdateStringField(ref _AdminDistrict1, value, nameof(AdminDistrict1));
+    set => UpdateStringField(ref _AdminDistrict1, value);
   }
 
   private string? _AdminDistrict1;
@@ -66,7 +66,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   public string? AdminDistrict2
   {
     get => _AdminDistrict2 ??= GetStringProperty(GetBackstageElement()?.AdminDistrict2);
-    set => UpdateStringField(ref _AdminDistrict2, value, nameof(AdminDistrict2));
+    set => UpdateStringField(ref _AdminDistrict2, value);
   }
 
   private string? _AdminDistrict2;
@@ -79,7 +79,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   public string? PostalCode
   {
     get => _PostalCode ??= GetStringProperty(GetBackstageElement()?.PostalCode);
-    set => UpdateStringField(ref _PostalCode, value, nameof(PostalCode));
+    set => UpdateStringField(ref _PostalCode, value);
   }
 
   private string? _PostalCode;
@@ -92,7 +92,7 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
   public EntityTypeEnum? EntityType
   {
     get => _EntityType ??= GetValueProperty<EntityTypeEnum>(GetBackstageElement()?.EntityType);
-    set => UpdateField(ref _EntityType, value, nameof(EntityType));
+    set => UpdateField(ref _EntityType, value);
   }
 
   private EntityTypeEnum? _EntityType;

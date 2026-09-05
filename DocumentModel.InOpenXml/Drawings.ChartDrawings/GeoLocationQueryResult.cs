@@ -37,7 +37,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   public GeoLocationQuery? GeoLocationQuery
   {
     get => GetProperty<GeoLocationQuery>(ref _GeoLocationQuery, GetBackstageElement()?.GeoLocationQuery);
-    set => UpdateField(ref _GeoLocationQuery, value, nameof(GeoLocationQuery));
+    set => UpdateField(ref _GeoLocationQuery, value);
   }
 
   private GeoLocationQuery? _GeoLocationQuery;
@@ -50,7 +50,7 @@ public partial class GeoLocationQueryResult: ModelElement<DXO16DCD.GeoLocationQu
   public GeoLocations? GeoLocations
   {
     get => GetProperty<GeoLocations>(ref _GeoLocations, GetBackstageElement()?.GeoLocations);
-    set => UpdateField(ref _GeoLocations, value, nameof(GeoLocations));
+    set => UpdateField(ref _GeoLocations, value);
   }
 
   private GeoLocations? _GeoLocations;

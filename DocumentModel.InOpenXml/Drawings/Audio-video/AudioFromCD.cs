@@ -16,7 +16,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   public AudioCDTimeType? StartTime
   {
     get => GetProperty<AudioCDTimeType>(ref _StartTime, GetBackstageElement()?.StartTime);
-    set => UpdateField(ref _StartTime, value, nameof(StartTime));
+    set => UpdateField(ref _StartTime, value);
   }
 
   private AudioCDTimeType? _StartTime;
@@ -29,7 +29,7 @@ public partial class AudioFromCD: ModelElement<DXD.AudioFromCD>
   public AudioCDTimeType? EndTime
   {
     get => GetProperty<AudioCDTimeType>(ref _EndTime, GetBackstageElement()?.EndTime);
-    set => UpdateField(ref _EndTime, value, nameof(EndTime));
+    set => UpdateField(ref _EndTime, value);
   }
 
   private AudioCDTimeType? _EndTime;

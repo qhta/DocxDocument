@@ -21,7 +21,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ShowPhantom
   {
     get => _ShowPhantom ??= GetValueProperty<bool>(GetBackstageElement()?.ShowPhantom);
-    set => UpdateField(ref _ShowPhantom, value, nameof(ShowPhantom));
+    set => UpdateField(ref _ShowPhantom, value);
   }
 
   private bool? _ShowPhantom;
@@ -39,7 +39,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroWidth
   {
     get => _ZeroWidth ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroWidth);
-    set => UpdateField(ref _ZeroWidth, value, nameof(ZeroWidth));
+    set => UpdateField(ref _ZeroWidth, value);
   }
 
   private bool? _ZeroWidth;
@@ -57,7 +57,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroAscent
   {
     get => _ZeroAscent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroAscent);
-    set => UpdateField(ref _ZeroAscent, value, nameof(ZeroAscent));
+    set => UpdateField(ref _ZeroAscent, value);
   }
 
   private bool? _ZeroAscent;
@@ -75,7 +75,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroDescent
   {
     get => _ZeroDescent ??= GetValueProperty<bool>(GetBackstageElement()?.ZeroDescent);
-    set => UpdateField(ref _ZeroDescent, value, nameof(ZeroDescent));
+    set => UpdateField(ref _ZeroDescent, value);
   }
 
   private bool? _ZeroDescent;
@@ -96,7 +96,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? Transparent
   {
     get => _Transparent ??= GetValueProperty<bool>(GetBackstageElement()?.Transparent);
-    set => UpdateField(ref _Transparent, value, nameof(Transparent));
+    set => UpdateField(ref _Transparent, value);
   }
 
   private bool? _Transparent;
@@ -109,7 +109,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
+    set => UpdateField(ref _ControlProperties, value);
   }
 
   private ControlProperties? _ControlProperties;

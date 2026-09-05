@@ -11,7 +11,7 @@ public partial class FillReference : ModelElement<DXD.FillReference>
   /// <summary>
   ///   Fill color specified using the RGB color model with percentage values for each channel.
   /// </summary>
-  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }
+  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private ColorType? _Color;
 
 }

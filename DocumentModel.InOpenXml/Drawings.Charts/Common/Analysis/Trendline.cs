@@ -18,7 +18,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public string? TrendlineName
   {
     get => GetElement<string, DXDC.TrendlineName>(ref _TrendlineName, GetBackstageElement());
-    set => UpdateStringField(ref _TrendlineName, value, nameof(TrendlineName));
+    set => UpdateStringField(ref _TrendlineName, value);
   }
 
   private string? _TrendlineName;
@@ -31,7 +31,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -44,7 +44,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public TrendlineType? TrendlineType
   {
     get => GetElement<TrendlineType?, DXDC.TrendlineType>(ref _TrendlineType, GetBackstageElement());
-    set => UpdateField(ref _TrendlineType, value, nameof(TrendlineType));
+    set => UpdateField(ref _TrendlineType, value);
   }
 
   private TrendlineType? _TrendlineType;
@@ -57,7 +57,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public Byte? PolynomialOrder
   {
     get => GetElement<Byte?, DXDC.PolynomialOrder>(ref _PolynomialOrder, GetBackstageElement());
-    set => UpdateField(ref _PolynomialOrder, value, nameof(PolynomialOrder));
+    set => UpdateField(ref _PolynomialOrder, value);
   }
 
   private Byte? _PolynomialOrder;
@@ -70,7 +70,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public UInt32? Period
   {
     get => GetElement<UInt32?, DXDC.Period>(ref _Period, GetBackstageElement());
-    set => UpdateField(ref _Period, value, nameof(Period));
+    set => UpdateField(ref _Period, value);
   }
 
   private UInt32? _Period;
@@ -83,7 +83,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public Double? Forward
   {
     get => GetElement<Double?, DXDC.Forward>(ref _Forward, GetBackstageElement());
-    set => UpdateField(ref _Forward, value, nameof(Forward));
+    set => UpdateField(ref _Forward, value);
   }
 
   private Double? _Forward;
@@ -96,7 +96,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public Double? Backward
   {
     get => GetElement<Double?, DXDC.Backward>(ref _Backward, GetBackstageElement());
-    set => UpdateField(ref _Backward, value, nameof(Backward));
+    set => UpdateField(ref _Backward, value);
   }
 
   private Double? _Backward;
@@ -109,7 +109,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public Double? Intercept
   {
     get => GetElement<Double?, DXDC.Intercept>(ref _Intercept, GetBackstageElement());
-    set => UpdateField(ref _Intercept, value, nameof(Intercept));
+    set => UpdateField(ref _Intercept, value);
   }
 
   private Double? _Intercept;
@@ -122,7 +122,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public bool? DisplayRSquaredValue
   {
     get => GetElement<bool?, DXDC.DisplayRSquaredValue>(ref _DisplayRSquaredValue, GetBackstageElement());
-    set => UpdateField(ref _DisplayRSquaredValue, value, nameof(DisplayRSquaredValue));
+    set => UpdateField(ref _DisplayRSquaredValue, value);
   }
 
   private bool? _DisplayRSquaredValue;
@@ -135,7 +135,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public bool? DisplayEquation
   {
     get => GetElement<bool?, DXDC.DisplayEquation>(ref _DisplayEquation, GetBackstageElement());
-    set => UpdateField(ref _DisplayEquation, value, nameof(DisplayEquation));
+    set => UpdateField(ref _DisplayEquation, value);
   }
 
   private bool? _DisplayEquation;
@@ -148,7 +148,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public TrendlineLabel? TrendlineLabel
   {
     get => GetElement<TrendlineLabel, DXDC.TrendlineLabel>(ref _TrendlineLabel, GetBackstageElement());
-    set => UpdateField(ref _TrendlineLabel, value, nameof(TrendlineLabel));
+    set => UpdateField(ref _TrendlineLabel, value);
   }
 
   private TrendlineLabel? _TrendlineLabel;
@@ -161,7 +161,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

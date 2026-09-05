@@ -14,7 +14,7 @@ public partial class ArtisticPlasticWrap: ModelElement<DXO10D.ArtisticPlasticWra
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticPlasticWrap: ModelElement<DXO10D.ArtisticPlasticWra
   public Int32? Smoothness
   {
     get => _Smoothness ??= GetValueProperty<int>(GetBackstageElement()?.Smoothness);
-    set => UpdateField(ref _Smoothness, value, nameof(Smoothness));
+    set => UpdateField(ref _Smoothness, value);
   }
 
   private Int32? _Smoothness;

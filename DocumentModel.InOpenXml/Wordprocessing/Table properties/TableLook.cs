@@ -17,7 +17,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public HexChar? Val
   {
     get => _Val ??= GetValueProperty<HexChar>(GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value, nameof(Val));
+    set => UpdateField(ref _Val, value);
   }
 
   private HexChar? _Val;
@@ -30,7 +30,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? FirstRow
   {
     get => _FirstRow ??= GetValueProperty<bool>(GetBackstageElement()?.FirstRow);
-    set => UpdateField(ref _FirstRow, value, nameof(FirstRow));
+    set => UpdateField(ref _FirstRow, value);
   }
 
   private bool? _FirstRow;
@@ -43,7 +43,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? LastRow
   {
     get => _LastRow ??= GetValueProperty<bool>(GetBackstageElement()?.LastRow);
-    set => UpdateField(ref _LastRow, value, nameof(LastRow));
+    set => UpdateField(ref _LastRow, value);
   }
 
   private bool? _LastRow;
@@ -56,7 +56,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? FirstColumn
   {
     get => _FirstColumn ??= GetValueProperty<bool>(GetBackstageElement()?.FirstColumn);
-    set => UpdateField(ref _FirstColumn, value, nameof(FirstColumn));
+    set => UpdateField(ref _FirstColumn, value);
   }
 
   private bool? _FirstColumn;
@@ -69,7 +69,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? LastColumn
   {
     get => _LastColumn ??= GetValueProperty<bool>(GetBackstageElement()?.LastColumn);
-    set => UpdateField(ref _LastColumn, value, nameof(LastColumn));
+    set => UpdateField(ref _LastColumn, value);
   }
 
   private bool? _LastColumn;
@@ -82,7 +82,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? NoHorizontalBand
   {
     get => _NoHorizontalBand ??= GetValueProperty<bool>(GetBackstageElement()?.NoHorizontalBand);
-    set => UpdateField(ref _NoHorizontalBand, value, nameof(NoHorizontalBand));
+    set => UpdateField(ref _NoHorizontalBand, value);
   }
 
   private bool? _NoHorizontalBand;
@@ -95,7 +95,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? NoVerticalBand
   {
     get => _NoVerticalBand ??= GetValueProperty<bool>(GetBackstageElement()?.NoVerticalBand);
-    set => UpdateField(ref _NoVerticalBand, value, nameof(NoVerticalBand));
+    set => UpdateField(ref _NoVerticalBand, value);
   }
 
   private bool? _NoVerticalBand;

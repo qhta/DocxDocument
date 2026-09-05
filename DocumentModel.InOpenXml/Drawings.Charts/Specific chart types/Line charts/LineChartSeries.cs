@@ -16,7 +16,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -29,7 +29,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public UInt32? Order
   {
     get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
-    set => UpdateField(ref _Order, value, nameof(Order));
+    set => UpdateField(ref _Order, value);
   }
 
   private UInt32? _Order;
@@ -42,7 +42,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public SeriesText? SeriesText
   {
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
-    set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
+    set => UpdateField(ref _SeriesText, value);
   }
 
   private SeriesText? _SeriesText;
@@ -55,7 +55,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -68,7 +68,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public Marker? Marker
   {
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
-    set => UpdateField(ref _Marker, value, nameof(Marker));
+    set => UpdateField(ref _Marker, value);
   }
 
   private Marker? _Marker;
@@ -81,7 +81,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public PictureOptions? PictureOptions
   {
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
-    set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
+    set => UpdateField(ref _PictureOptions, value);
   }
 
   private PictureOptions? _PictureOptions;
@@ -94,7 +94,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public DataPoints? DataPoints
   {
     get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
-    set => UpdateField(ref _DataPoints, value, nameof(DataPoints));
+    set => UpdateField(ref _DataPoints, value);
   }
 
   private DataPoints? _DataPoints;
@@ -107,7 +107,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -120,7 +120,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public Trendline? Trendline
   {
     get => GetElement<Trendline, DXDC.Trendline>(ref _Trendline, GetBackstageElement());
-    set => UpdateField(ref _Trendline, value, nameof(Trendline));
+    set => UpdateField(ref _Trendline, value);
   }
 
   private Trendline? _Trendline;
@@ -133,7 +133,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public ErrorBars? ErrorBars
   {
     get => GetElement<ErrorBars, DXDC.ErrorBars>(ref _ErrorBars, GetBackstageElement());
-    set => UpdateField(ref _ErrorBars, value, nameof(ErrorBars));
+    set => UpdateField(ref _ErrorBars, value);
   }
 
   private ErrorBars? _ErrorBars;
@@ -146,7 +146,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public CategoryAxisData? CategoryAxisData
   {
     get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement());
-    set => UpdateField(ref _CategoryAxisData, value, nameof(CategoryAxisData));
+    set => UpdateField(ref _CategoryAxisData, value);
   }
 
   private CategoryAxisData? _CategoryAxisData;
@@ -159,7 +159,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public Values? Values
   {
     get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageElement());
-    set => UpdateField(ref _Values, value, nameof(Values));
+    set => UpdateField(ref _Values, value);
   }
 
   private Values? _Values;
@@ -172,7 +172,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public bool? Smooth
   {
     get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
-    set => UpdateField(ref _Smooth, value, nameof(Smooth));
+    set => UpdateField(ref _Smooth, value);
   }
 
   private bool? _Smooth;
@@ -185,7 +185,7 @@ public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
   public LineSerExtensionList? LineSerExtensionList
   {
     get => GetElement<LineSerExtensionList, DXDC.LineSerExtensionList>(ref _LineSerExtensionList, GetBackstageElement());
-    set => UpdateField(ref _LineSerExtensionList, value, nameof(LineSerExtensionList));
+    set => UpdateField(ref _LineSerExtensionList, value);
   }
 
   private LineSerExtensionList? _LineSerExtensionList;

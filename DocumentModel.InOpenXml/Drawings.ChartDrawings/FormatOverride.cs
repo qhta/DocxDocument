@@ -34,7 +34,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   public UInt32? Idx
   {
     get => _Idx ??= GetValueProperty<uint>(GetBackstageElement()?.Idx);
-    set => UpdateField(ref _Idx, value, nameof(Idx));
+    set => UpdateField(ref _Idx, value);
   }
 
   private UInt32? _Idx;
@@ -47,7 +47,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -60,7 +60,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

@@ -18,7 +18,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public string? RunStyle
   {
     get => GetElement<string?, DXW.RunStyle>(ref _RunStyle, GetBackstageElement());
-    set => UpdateStringField(ref _RunStyle, value, nameof(RunStyle));
+    set => UpdateStringField(ref _RunStyle, value);
   }
 
   private string? _RunStyle;
@@ -31,7 +31,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public HighlightColors? Highlight
   {
     get => GetElement<HighlightColors?, DXW.Highlight>(ref _Highlight, GetBackstageElement());
-    set => UpdateField(ref _Highlight, value, nameof(Highlight));
+    set => UpdateField(ref _Highlight, value);
   }
 
   private HighlightColors? _Highlight;
@@ -44,7 +44,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public bool? RightToLeftText
   {
     get => GetElement<bool?, DXW.RightToLeftText>(ref _RightToLeftText, GetBackstageElement());
-    set => UpdateField(ref _RightToLeftText, value, nameof(RightToLeftText));
+    set => UpdateField(ref _RightToLeftText, value);
   }
 
   private bool? _RightToLeftText;
@@ -57,7 +57,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public bool? ComplexScript
   {
     get => GetElement<bool?, DXW.ComplexScript>(ref _ComplexScript, GetBackstageElement());
-    set => UpdateField(ref _ComplexScript, value, nameof(ComplexScript));
+    set => UpdateField(ref _ComplexScript, value);
   }
 
   private bool? _ComplexScript;
@@ -70,7 +70,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.Glow? Glow
   {
     get => GetElement<DMWD.Glow?, DXO10W.Glow>(ref _Glow, GetBackstageElement());
-    set => UpdateField(ref _Glow, value, nameof(Glow));
+    set => UpdateField(ref _Glow, value);
   }
 
   private DMWD.Glow? _Glow;
@@ -83,7 +83,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.Shadow? Shadow
   {
     get => GetElement<DMWD.Shadow?, DXW.Shadow>(ref _Shadow, GetBackstageElement());
-    set => UpdateField(ref _Shadow, value, nameof(Shadow));
+    set => UpdateField(ref _Shadow, value);
   }
 
   private DMWD.Shadow? _Shadow;
@@ -96,7 +96,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.Reflection? Reflection
   {
     get => GetElement<DMWD.Reflection?, DXO10W.Reflection>(ref _Reflection, GetBackstageElement());
-    set => UpdateField(ref _Reflection, value, nameof(Reflection));
+    set => UpdateField(ref _Reflection, value);
   }
 
   private DMWD.Reflection? _Reflection;
@@ -109,7 +109,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.TextOutlineEffect? TextOutlineEffect
   {
     get => GetElement<DMWD.TextOutlineEffect?, DXO10W.TextOutlineEffect>(ref _TextOutlineEffect, GetBackstageElement());
-    set => UpdateField(ref _TextOutlineEffect, value, nameof(TextOutlineEffect));
+    set => UpdateField(ref _TextOutlineEffect, value);
   }
 
   private DMWD.TextOutlineEffect? _TextOutlineEffect;
@@ -122,7 +122,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.FillTextEffect? FillTextEffect
   {
     get => GetElement<DMWD.FillTextEffect?, DXO10W.FillTextEffect>(ref _FillTextEffect, GetBackstageElement());
-    set => UpdateField(ref _FillTextEffect, value, nameof(FillTextEffect));
+    set => UpdateField(ref _FillTextEffect, value);
   }
 
   private DMWD.FillTextEffect? _FillTextEffect;
@@ -135,7 +135,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.Scene3D? Scene3D
   {
     get => GetElement<DMWD.Scene3D?, DXO10W.Scene3D>(ref _Scene3D, GetBackstageElement());
-    set => UpdateField(ref _Scene3D, value, nameof(Scene3D));
+    set => UpdateField(ref _Scene3D, value);
   }
 
   private DMWD.Scene3D? _Scene3D;
@@ -148,7 +148,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public DMWD.Properties3D? Properties3D
   {
     get => GetElement<DMWD.Properties3D?, DXO10W.Properties3D>(ref _Properties3D, GetBackstageElement());
-    set => UpdateField(ref _Properties3D, value, nameof(Properties3D));
+    set => UpdateField(ref _Properties3D, value);
   }
 
   private DMWD.Properties3D? _Properties3D;
@@ -161,7 +161,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public Ligatures? Ligatures
   {
     get => GetElement<Ligatures?, DXO10W.Ligatures>(ref _Ligatures, GetBackstageElement());
-    set => UpdateField(ref _Ligatures, value, nameof(Ligatures));
+    set => UpdateField(ref _Ligatures, value);
   }
 
   private Ligatures? _Ligatures;
@@ -174,7 +174,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public NumberForm? NumberingFormat
   {
     get => GetElement<NumberForm?, DXO10W.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
-    set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
+    set => UpdateField(ref _NumberingFormat, value);
   }
 
   private NumberForm? _NumberingFormat;
@@ -187,7 +187,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public NumberSpacing? NumberSpacing
   {
     get => GetElement<NumberSpacing?, DXO10W.NumberSpacing>(ref _NumberSpacing, GetBackstageElement());
-    set => UpdateField(ref _NumberSpacing, value, nameof(NumberSpacing));
+    set => UpdateField(ref _NumberSpacing, value);
   }
 
   private NumberSpacing? _NumberSpacing;
@@ -200,7 +200,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public StylisticSets? StylisticSets
   {
     get => GetElement<StylisticSets?, DXO10W.StylisticSets>(ref _StylisticSets, GetBackstageElement());
-    set => UpdateField(ref _StylisticSets, value, nameof(StylisticSets));
+    set => UpdateField(ref _StylisticSets, value);
   }
 
   private StylisticSets? _StylisticSets;
@@ -213,7 +213,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public Boolean? ContextualAlternatives
   {
     get => GetElement<Boolean?, DXO10W.ContextualAlternatives>(ref _ContextualAlternatives, GetBackstageElement());
-    set => UpdateField(ref _ContextualAlternatives, value, nameof(ContextualAlternatives));
+    set => UpdateField(ref _ContextualAlternatives, value);
   }
 
   private Boolean? _ContextualAlternatives;
@@ -226,7 +226,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public RunPropertiesChange? RunPropertiesChange
   {
     get => GetElement<RunPropertiesChange?, DXW.RunPropertiesChange>(ref _RunPropertiesChange, GetBackstageElement());
-    set => UpdateField(ref _RunPropertiesChange, value, nameof(RunPropertiesChange));
+    set => UpdateField(ref _RunPropertiesChange, value);
   }
 
   private RunPropertiesChange? _RunPropertiesChange;

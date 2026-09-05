@@ -16,7 +16,7 @@ public partial class NonVisualPictureProperties: ModelElement<DXDCD.NonVisualPic
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
-    set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
+    set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
 
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -29,7 +29,7 @@ public partial class NonVisualPictureProperties: ModelElement<DXDCD.NonVisualPic
   public NonVisualPictureDrawingProperties? NonVisualPictureDrawingProperties
   {
     get => GetProperty<NonVisualPictureDrawingProperties>(ref _NonVisualPictureDrawingProperties, GetBackstageElement()?.NonVisualPictureDrawingProperties);
-    set => UpdateField(ref _NonVisualPictureDrawingProperties, value, nameof(NonVisualPictureDrawingProperties));
+    set => UpdateField(ref _NonVisualPictureDrawingProperties, value);
   }
 
   private NonVisualPictureDrawingProperties? _NonVisualPictureDrawingProperties;

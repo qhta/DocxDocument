@@ -16,7 +16,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public bool? VaryColors
   {
     get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
+    set => UpdateField(ref _VaryColors, value);
   }
 
   private bool? _VaryColors;
@@ -29,7 +29,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public PieChartSeriesList? PieChartSeries
   {
     get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
-    set => UpdateField(ref _PieChartSeries, value, nameof(PieChartSeries));
+    set => UpdateField(ref _PieChartSeries, value);
   }
 
   private PieChartSeriesList? _PieChartSeries;
@@ -42,7 +42,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -55,7 +55,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public UInt16? FirstSliceAngle
   {
     get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement());
-    set => UpdateField(ref _FirstSliceAngle, value, nameof(FirstSliceAngle));
+    set => UpdateField(ref _FirstSliceAngle, value);
   }
 
   private UInt16? _FirstSliceAngle;
@@ -68,7 +68,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   public PieChartExtensionList? PieChartExtensionList
   {
     get => GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(ref _PieChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _PieChartExtensionList, value, nameof(PieChartExtensionList));
+    set => UpdateField(ref _PieChartExtensionList, value);
   }
 
   private PieChartExtensionList? _PieChartExtensionList;

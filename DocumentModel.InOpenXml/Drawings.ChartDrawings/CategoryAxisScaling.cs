@@ -27,7 +27,7 @@ public partial class CategoryAxisScaling: ModelElement<DXO16DCD.CategoryAxisScal
   public string? GapWidth
   {
     get => _GapWidth ??= GetStringProperty(GetBackstageElement()?.GapWidth);
-    set => UpdateStringField(ref _GapWidth, value, nameof(GapWidth));
+    set => UpdateStringField(ref _GapWidth, value);
   }
 
   private string? _GapWidth;

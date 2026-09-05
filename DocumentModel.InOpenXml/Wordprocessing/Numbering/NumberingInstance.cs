@@ -20,7 +20,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   public Int32? NumberID
   {
     get => _NumberID ??= GetValueProperty<int>(GetBackstageElement()?.NumberID);
-    set => UpdateField(ref _NumberID, value, nameof(NumberID));
+    set => UpdateField(ref _NumberID, value);
   }
 
   private Int32? _NumberID;
@@ -33,7 +33,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   public Int32? DurableId
   {
     get => _DurableId ??= GetValueProperty<int>(GetBackstageElement()?.DurableId);
-    set => UpdateField(ref _DurableId, value, nameof(DurableId));
+    set => UpdateField(ref _DurableId, value);
   }
 
   private Int32? _DurableId;
@@ -47,7 +47,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   public Int32? AbstractNumId
   {
     get => _AbstractNumId ??= GetValueProperty<int>(GetBackstageElement()?.AbstractNumId);
-    set => UpdateField(ref _AbstractNumId, value, nameof(AbstractNumId));
+    set => UpdateField(ref _AbstractNumId, value);
   }
 
   private Int32? _AbstractNumId;
@@ -67,7 +67,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
         _NumberingLevelOverrides = new NumberingLevelOverrides(this);
       return _NumberingLevelOverrides;
     }
-    set => UpdateField(ref _NumberingLevelOverrides, value, nameof(LevelOverrides));
+    set => UpdateField(ref _NumberingLevelOverrides, value);
   }
 
   private NumberingLevelOverrides? _NumberingLevelOverrides;

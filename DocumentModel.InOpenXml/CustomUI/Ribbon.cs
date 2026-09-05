@@ -26,7 +26,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   public Boolean? StartFromScratch
   {
     get => _StartFromScratch ??= GetValueProperty<bool>(GetBackstageElement()?.StartFromScratch);
-    set => UpdateField(ref _StartFromScratch, value, nameof(StartFromScratch));
+    set => UpdateField(ref _StartFromScratch, value);
   }
   private Boolean? _StartFromScratch;
 
@@ -38,7 +38,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   public QuickAccessToolbar? QuickAccessToolbar
   {
     get => GetProperty<QuickAccessToolbar>(ref _QuickAccessToolbar, GetBackstageElement()?.QuickAccessToolbar);
-    set => UpdateField(ref _QuickAccessToolbar, value, nameof(QuickAccessToolbar));
+    set => UpdateField(ref _QuickAccessToolbar, value);
   }
   private QuickAccessToolbar? _QuickAccessToolbar;
 
@@ -50,7 +50,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   public Tabs? Tabs
   {
     get => GetProperty<Tabs>(ref _Tabs, GetBackstageElement()?.Tabs);
-    set => UpdateField(ref _Tabs, value, nameof(Tabs));
+    set => UpdateField(ref _Tabs, value);
   }
   private Tabs? _Tabs;
 
@@ -62,7 +62,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   public ContextualTabs? ContextualTabs
   {
     get => GetProperty<ContextualTabs>(ref _ContextualTabs, GetBackstageElement()?.ContextualTabs);
-    set => UpdateField(ref _ContextualTabs, value, nameof(ContextualTabs));
+    set => UpdateField(ref _ContextualTabs, value);
   }
   private ContextualTabs? _ContextualTabs;
 }

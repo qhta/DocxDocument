@@ -14,7 +14,7 @@ public partial class ArtisticLineDrawing: ModelElement<DXO10D.ArtisticLineDrawin
   public Int32? Transparency
   {
     get => _Transparency;
-    set => UpdateField(ref _Transparency, value, nameof(Transparency));
+    set => UpdateField(ref _Transparency, value);
   }
 
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticLineDrawing: ModelElement<DXO10D.ArtisticLineDrawin
   public Int32? PencilSize
   {
     get => _PencilSize ??= GetValueProperty<int>(GetBackstageElement()?.PencilSize);
-    set => UpdateField(ref _PencilSize, value, nameof(PencilSize));
+    set => UpdateField(ref _PencilSize, value);
   }
 
   private Int32? _PencilSize;

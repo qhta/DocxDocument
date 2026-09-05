@@ -17,7 +17,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public ShapeStyle? ShapeStyle
   {
     get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
-    set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle));
+    set => UpdateField(ref _ShapeStyle, value);
   }
 
   private ShapeStyle? _ShapeStyle;
@@ -28,7 +28,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public TextBoxInfo2? TextBoxInfo2
   {
     get => _TextBoxInfo2;
-    set => UpdateField(ref _TextBoxInfo2, value, nameof(TextBoxInfo2));
+    set => UpdateField(ref _TextBoxInfo2, value);
   }
 
   private TextBoxInfo2? _TextBoxInfo2;
@@ -39,7 +39,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public LinkedTextBox? LinkedTextBox
   {
     get => _LinkedTextBox;
-    set => UpdateField(ref _LinkedTextBox, value, nameof(LinkedTextBox));
+    set => UpdateField(ref _LinkedTextBox, value);
   }
 
   private LinkedTextBox? _LinkedTextBox;
@@ -50,7 +50,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public bool? NormalEastAsianFlow
   {
     get => _NormalEastAsianFlow;
-    set => UpdateField(ref _NormalEastAsianFlow, value, nameof(NormalEastAsianFlow));
+    set => UpdateField(ref _NormalEastAsianFlow, value);
   }
 
   private bool? _NormalEastAsianFlow;
@@ -63,7 +63,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
+    set => UpdateField(ref _ShapeProperties, value);
   }
 
   private ShapeProperties? _ShapeProperties;
@@ -74,7 +74,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public TextBodyProperties? TextBodyProperties
   {
     get => _TextBodyProperties;
-    set => UpdateField(ref _TextBodyProperties, value, nameof(TextBodyProperties));
+    set => UpdateField(ref _TextBodyProperties, value);
   }
 
   private TextBodyProperties? _TextBodyProperties;
@@ -85,7 +85,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties;
-    set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
+    set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
 
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -96,7 +96,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {
     get => _NonVisualDrawingShapeProperties;
-    set => UpdateField(ref _NonVisualDrawingShapeProperties, value, nameof(NonVisualDrawingShapeProperties));
+    set => UpdateField(ref _NonVisualDrawingShapeProperties, value);
   }
 
   private NonVisualDrawingShapeProperties? _NonVisualDrawingShapeProperties;
@@ -107,7 +107,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public NonVisualConnectorProperties? NonVisualConnectorProperties
   {
     get => _NonVisualConnectorProperties;
-    set => UpdateField(ref _NonVisualConnectorProperties, value, nameof(NonVisualConnectorProperties));
+    set => UpdateField(ref _NonVisualConnectorProperties, value);
   }
 
   private NonVisualConnectorProperties? _NonVisualConnectorProperties;
@@ -118,7 +118,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList;
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

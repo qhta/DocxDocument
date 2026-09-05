@@ -18,7 +18,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -31,7 +31,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? Delete
   {
     get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
-    set => UpdateField(ref _Delete, value, nameof(Delete));
+    set => UpdateField(ref _Delete, value);
   }
 
   private bool? _Delete;
@@ -44,7 +44,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public Layout? Layout
   {
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
-    set => UpdateField(ref _Layout, value, nameof(Layout));
+    set => UpdateField(ref _Layout, value);
   }
 
   private Layout? _Layout;
@@ -57,7 +57,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public ChartText? ChartText
   {
     get => GetElement<ChartText, DXDC.ChartText>(ref _ChartText, GetBackstageElement());
-    set => UpdateField(ref _ChartText, value, nameof(ChartText));
+    set => UpdateField(ref _ChartText, value);
   }
 
   private ChartText? _ChartText;
@@ -70,7 +70,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public NumberingFormat? NumberingFormat
   {
     get => GetElement<NumberingFormat, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
-    set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
+    set => UpdateField(ref _NumberingFormat, value);
   }
 
   private NumberingFormat? _NumberingFormat;
@@ -83,7 +83,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -96,7 +96,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public TextProperties? TextProperties
   {
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
-    set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
+    set => UpdateField(ref _TextProperties, value);
   }
 
   private TextProperties? _TextProperties;
@@ -109,7 +109,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public XlDataLabelPosition? DataLabelPosition
   {
     get => GetElement<XlDataLabelPosition?, DXDC.DataLabelPosition>(ref _DataLabelPosition, GetBackstageElement());
-    set => UpdateField(ref _DataLabelPosition, value, nameof(DataLabelPosition));
+    set => UpdateField(ref _DataLabelPosition, value);
   }
 
   private XlDataLabelPosition? _DataLabelPosition;
@@ -122,7 +122,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowLegendKey
   {
     get => GetElement<bool?, DXDC.ShowLegendKey>(ref _ShowLegendKey, GetBackstageElement());
-    set => UpdateField(ref _ShowLegendKey, value, nameof(ShowLegendKey));
+    set => UpdateField(ref _ShowLegendKey, value);
   }
 
   private bool? _ShowLegendKey;
@@ -135,7 +135,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowValue
   {
     get => GetElement<bool?, DXDC.ShowValue>(ref _ShowValue, GetBackstageElement());
-    set => UpdateField(ref _ShowValue, value, nameof(ShowValue));
+    set => UpdateField(ref _ShowValue, value);
   }
 
   private bool? _ShowValue;
@@ -148,7 +148,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowCategoryName
   {
     get => GetElement<bool?, DXDC.ShowCategoryName>(ref _ShowCategoryName, GetBackstageElement());
-    set => UpdateField(ref _ShowCategoryName, value, nameof(ShowCategoryName));
+    set => UpdateField(ref _ShowCategoryName, value);
   }
 
   private bool? _ShowCategoryName;
@@ -161,7 +161,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowSeriesName
   {
     get => GetElement<bool?, DXDC.ShowSeriesName>(ref _ShowSeriesName, GetBackstageElement());
-    set => UpdateField(ref _ShowSeriesName, value, nameof(ShowSeriesName));
+    set => UpdateField(ref _ShowSeriesName, value);
   }
 
   private bool? _ShowSeriesName;
@@ -174,7 +174,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowPercent
   {
     get => GetElement<bool?, DXDC.ShowPercent>(ref _ShowPercent, GetBackstageElement());
-    set => UpdateField(ref _ShowPercent, value, nameof(ShowPercent));
+    set => UpdateField(ref _ShowPercent, value);
   }
 
   private bool? _ShowPercent;
@@ -187,7 +187,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public bool? ShowBubbleSize
   {
     get => GetElement<bool?, DXDC.ShowBubbleSize>(ref _ShowBubbleSize, GetBackstageElement());
-    set => UpdateField(ref _ShowBubbleSize, value, nameof(ShowBubbleSize));
+    set => UpdateField(ref _ShowBubbleSize, value);
   }
 
   private bool? _ShowBubbleSize;
@@ -200,7 +200,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public string? Separator
   {
     get => GetElement<string, DXDC.Separator>(ref _Separator, GetBackstageElement());
-    set => UpdateStringField(ref _Separator, value, nameof(Separator));
+    set => UpdateStringField(ref _Separator, value);
   }
 
   private string? _Separator;
@@ -213,7 +213,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public DLblExtensionList? DLblExtensionList
   {
     get => GetElement<DLblExtensionList, DXDC.DLblExtensionList>(ref _DLblExtensionList, GetBackstageElement());
-    set => UpdateField(ref _DLblExtensionList, value, nameof(DLblExtensionList));
+    set => UpdateField(ref _DLblExtensionList, value);
   }
 
   private DLblExtensionList? _DLblExtensionList;

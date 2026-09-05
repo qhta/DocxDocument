@@ -16,7 +16,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   public string? FormatCode
   {
     get => _FormatCode ??= GetStringProperty(GetBackstageElement()?.FormatCode);
-    set => UpdateStringField(ref _FormatCode, value, nameof(FormatCode));
+    set => UpdateStringField(ref _FormatCode, value);
   }
 
   private string? _FormatCode;
@@ -29,7 +29,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   public UInt32? PointCount
   {
     get => _PointCount ??= GetValueProperty<uint>(GetBackstageElement()?.PointCount);
-    set => UpdateField(ref _PointCount, value, nameof(PointCount));
+    set => UpdateField(ref _PointCount, value);
   }
 
   private UInt32? _PointCount;

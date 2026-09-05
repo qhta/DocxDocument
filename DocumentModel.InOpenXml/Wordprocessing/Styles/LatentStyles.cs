@@ -38,7 +38,7 @@ public partial class LatentStyles:
   public bool? DefaultLockedState
   {
     get => _DefaultLockedState;
-    set => UpdateField(ref _DefaultLockedState, value, nameof(DefaultLockedState));
+    set => UpdateField(ref _DefaultLockedState, value);
   }
   private bool? _DefaultLockedState;
 
@@ -48,7 +48,7 @@ public partial class LatentStyles:
   public Int32? DefaultUiPriority
   {
     get => _DefaultUiPriority;
-    set => UpdateField(ref _DefaultUiPriority, value, nameof(DefaultUiPriority));
+    set => UpdateField(ref _DefaultUiPriority, value);
   }
   private Int32? _DefaultUiPriority;
 
@@ -58,7 +58,7 @@ public partial class LatentStyles:
   public bool? DefaultSemiHidden
   {
     get => _DefaultSemiHidden;
-    set => UpdateField(ref _DefaultSemiHidden, value, nameof(DefaultSemiHidden));
+    set => UpdateField(ref _DefaultSemiHidden, value);
   }
   private bool? _DefaultSemiHidden;
 
@@ -68,7 +68,7 @@ public partial class LatentStyles:
   public bool? DefaultUnhideWhenUsed
   {
     get => _DefaultUnhideWhenUsed;
-    set => UpdateField(ref _DefaultUnhideWhenUsed, value, nameof(DefaultUnhideWhenUsed));
+    set => UpdateField(ref _DefaultUnhideWhenUsed, value);
   }
   private bool? _DefaultUnhideWhenUsed;
 
@@ -78,7 +78,7 @@ public partial class LatentStyles:
   public bool? DefaultPrimaryStyle
   {
     get => _DefaultPrimaryStyle;
-    set => UpdateField(ref _DefaultPrimaryStyle, value, nameof(DefaultPrimaryStyle));
+    set => UpdateField(ref _DefaultPrimaryStyle, value);
   }
   private bool? _DefaultPrimaryStyle;
 }

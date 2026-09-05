@@ -17,7 +17,7 @@ public partial class FilteredScatterSeries: ModelElement<DXO13DC.FilteredScatter
   public ScatterChartSeries? ScatterChartSeries
   {
     get => GetElement<ScatterChartSeries, DXO13DC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageElement());
-    set => UpdateField(ref _ScatterChartSeries, value, nameof(ScatterChartSeries));
+    set => UpdateField(ref _ScatterChartSeries, value);
   }
 
   private ScatterChartSeries? _ScatterChartSeries;

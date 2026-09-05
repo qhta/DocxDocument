@@ -36,7 +36,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public string? EntityName
   {
     get => _EntityName ??= GetStringProperty(GetBackstageElement()?.EntityName);
-    set => UpdateStringField(ref _EntityName, value, nameof(EntityName));
+    set => UpdateStringField(ref _EntityName, value);
   }
 
   private string? _EntityName;
@@ -49,7 +49,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public string? EntityId
   {
     get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
-    set => UpdateStringField(ref _EntityId, value, nameof(EntityId));
+    set => UpdateStringField(ref _EntityId, value);
   }
 
   private string? _EntityId;
@@ -62,7 +62,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public Double? East
   {
     get => _East ??= GetValueProperty<Double>(GetBackstageElement()?.East);
-    set => UpdateField(ref _East, value, nameof(East));
+    set => UpdateField(ref _East, value);
   }
 
   private Double? _East;
@@ -75,7 +75,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public Double? West
   {
     get => _West ??= GetValueProperty<Double>(GetBackstageElement()?.West);
-    set => UpdateField(ref _West, value, nameof(West));
+    set => UpdateField(ref _West, value);
   }
 
   private Double? _West;
@@ -88,7 +88,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public Double? North
   {
     get => _North ??= GetValueProperty<Double>(GetBackstageElement()?.North);
-    set => UpdateField(ref _North, value, nameof(North));
+    set => UpdateField(ref _North, value);
   }
 
   private Double? _North;
@@ -101,7 +101,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public Double? South
   {
     get => _South ??= GetValueProperty<Double>(GetBackstageElement()?.South);
-    set => UpdateField(ref _South, value, nameof(South));
+    set => UpdateField(ref _South, value);
   }
 
   private Double? _South;
@@ -114,7 +114,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public GeoPolygons? GeoPolygons
   {
     get => GetProperty<GeoPolygons>(ref _GeoPolygons, GetBackstageElement()?.GeoPolygons);
-    set => UpdateField(ref _GeoPolygons, value, nameof(GeoPolygons));
+    set => UpdateField(ref _GeoPolygons, value);
   }
 
   private GeoPolygons? _GeoPolygons;
@@ -127,7 +127,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public Copyrights? Copyrights
   {
     get => GetProperty<Copyrights>(ref _Copyrights, GetBackstageElement()?.Copyrights);
-    set => UpdateField(ref _Copyrights, value, nameof(Copyrights));
+    set => UpdateField(ref _Copyrights, value);
   }
 
   private Copyrights? _Copyrights;

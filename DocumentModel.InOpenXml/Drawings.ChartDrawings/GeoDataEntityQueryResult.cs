@@ -37,7 +37,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   public GeoDataEntityQuery? GeoDataEntityQuery
   {
     get => GetProperty<GeoDataEntityQuery>(ref _GeoDataEntityQuery, GetBackstageElement()?.GeoDataEntityQuery);
-    set => UpdateField(ref _GeoDataEntityQuery, value, nameof(GeoDataEntityQuery));
+    set => UpdateField(ref _GeoDataEntityQuery, value);
   }
 
   private GeoDataEntityQuery? _GeoDataEntityQuery;
@@ -50,7 +50,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   public GeoData? GeoData
   {
     get => GetProperty<GeoData>(ref _GeoData, GetBackstageElement()?.GeoData);
-    set => UpdateField(ref _GeoData, value, nameof(GeoData));
+    set => UpdateField(ref _GeoData, value);
   }
 
   private GeoData? _GeoData;

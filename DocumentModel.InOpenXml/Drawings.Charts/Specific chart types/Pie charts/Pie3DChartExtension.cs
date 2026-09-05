@@ -12,6 +12,6 @@ public partial class Pie3DChartExtension : Extension<DXDC.Pie3DChartExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredPieSeries))]
-  public FilteredPieSeries? FilteredPieSeries { get => _FilteredPieSeries; set => UpdateField(ref _FilteredPieSeries, value, nameof(FilteredPieSeries)); }
+  public FilteredPieSeries? FilteredPieSeries { get => _FilteredPieSeries; set => UpdateField(ref _FilteredPieSeries, value); }
   private FilteredPieSeries? _FilteredPieSeries;
 }

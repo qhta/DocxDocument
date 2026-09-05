@@ -10,12 +10,12 @@ public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFi
   /// <summary>
   ///   RgbColorModelHex.
   /// </summary>
-  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value, nameof(RgbColor)); }
+  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
   private RgbColorHex? _RgbColor;
 
   /// <summary>
   ///   SchemeColor.
   /// </summary>
-  public SchemeColor? SchemeColor { get => _SchemeColor; set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor)); }
+  public SchemeColor? SchemeColor { get => _SchemeColor; set => UpdateField(ref _SchemeColor, value); }
   private SchemeColor? _SchemeColor;
 }

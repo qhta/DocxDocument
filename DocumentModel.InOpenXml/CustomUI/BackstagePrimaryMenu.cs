@@ -24,7 +24,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Screentip
   {
     get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value, nameof(Screentip));
+    set => UpdateStringField(ref _Screentip, value);
   }
   private String? _Screentip;
 
@@ -36,7 +36,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetScreentip
   {
     get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
-    set => UpdateStringField(ref _GetScreentip, value, nameof(GetScreentip));
+    set => UpdateStringField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
 
@@ -48,7 +48,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Supertip
   {
     get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value, nameof(Supertip));
+    set => UpdateStringField(ref _Supertip, value);
   }
   private String? _Supertip;
 
@@ -60,7 +60,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetSupertip
   {
     get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
-    set => UpdateStringField(ref _GetSupertip, value, nameof(GetSupertip));
+    set => UpdateStringField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
 
@@ -72,7 +72,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -84,7 +84,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -96,7 +96,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -108,7 +108,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public Boolean? Enabled
   {
     get => _Enabled ??= GetValueProperty<bool>(GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value, nameof(Enabled));
+    set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -120,7 +120,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetEnabled
   {
     get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
+    set => UpdateStringField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -132,7 +132,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Label
   {
     get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value, nameof(Label));
+    set => UpdateStringField(ref _Label, value);
   }
   private String? _Label;
 
@@ -144,7 +144,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetLabel
   {
     get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
+    set => UpdateStringField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -156,7 +156,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public Boolean? Visible
   {
     get => _Visible ??= GetValueProperty<bool>(GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value, nameof(Visible));
+    set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -168,7 +168,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetVisible
   {
     get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
+    set => UpdateStringField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -180,7 +180,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Image
   {
     get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value, nameof(Image));
+    set => UpdateStringField(ref _Image, value);
   }
   private String? _Image;
 
@@ -192,7 +192,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? ImageMso
   {
     get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value, nameof(ImageMso));
+    set => UpdateStringField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -204,7 +204,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetImage
   {
     get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
-    set => UpdateStringField(ref _GetImage, value, nameof(GetImage));
+    set => UpdateStringField(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -216,7 +216,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? Keytip
   {
     get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value, nameof(Keytip));
+    set => UpdateStringField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -228,7 +228,7 @@ public partial class BackstagePrimaryMenu: ModelElement<DXO10CUI.BackstagePrimar
   public String? GetKeytip
   {
     get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value, nameof(GetKeytip));
+    set => UpdateStringField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 }

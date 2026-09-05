@@ -17,7 +17,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   public string? SectionTitle
   {
     get => _SectionTitle ??= GetStringProperty(GetBackstageElement()?.SectionTitle);
-    set => UpdateStringField(ref _SectionTitle, value, nameof(SectionTitle));
+    set => UpdateStringField(ref _SectionTitle, value);
   }
 
   private string? _SectionTitle;
@@ -30,7 +30,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   public bool? DoNotAllowInsertDeleteSection
   {
     get => _DoNotAllowInsertDeleteSection ??= GetValueProperty<bool>(GetBackstageElement()?.DoNotAllowInsertDeleteSection);
-    set => UpdateField(ref _DoNotAllowInsertDeleteSection, value, nameof(DoNotAllowInsertDeleteSection));
+    set => UpdateField(ref _DoNotAllowInsertDeleteSection, value);
   }
 
   private bool? _DoNotAllowInsertDeleteSection;

@@ -17,7 +17,7 @@ public partial class TableLayout: ModelElement<DXW.TableLayout>
   public TableLayoutType? Type
   {
     get => _Type ??= GetValueProperty<TableLayoutType>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
 
   private TableLayoutType? _Type;

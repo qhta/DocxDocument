@@ -10,7 +10,7 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IP
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(HeaderReference.Type))]
-  public HeaderFooterType? Type { get => _Type; set => UpdateField(ref _Type, value, nameof(Type)); }
+  public HeaderFooterType? Type { get => _Type; set => UpdateField(ref _Type, value); }
   private HeaderFooterType? _Type;
 
   /// <summary>
@@ -18,6 +18,6 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IP
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(HeaderReference.Id))]
-  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value, nameof(Id)); }
+  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value); }
   private string? _Id;
 }

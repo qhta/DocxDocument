@@ -16,7 +16,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public string? Embed
   {
     get => _Embed ??= GetStringProperty(GetBackstageElement()?.Embed);
-    set => UpdateStringField(ref _Embed, value, nameof(Embed));
+    set => UpdateStringField(ref _Embed, value);
   }
 
   private string? _Embed;
@@ -29,7 +29,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public string? Link
   {
     get => _Link ??= GetStringProperty(GetBackstageElement()?.Link);
-    set => UpdateStringField(ref _Link, value, nameof(Link));
+    set => UpdateStringField(ref _Link, value);
   }
 
   private string? _Link;
@@ -42,7 +42,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.BlipCompression? CompressionState
   {
     get => _CompressionState ??= GetValueProperty<DMD.BlipCompression>(GetBackstageElement()?.CompressionState);
-    set => UpdateField(ref _CompressionState, value, nameof(CompressionState));
+    set => UpdateField(ref _CompressionState, value);
   }
 
   private DMD.BlipCompression? _CompressionState;
@@ -53,7 +53,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.AlphaBiLevel? AlphaBiLevel
   {
     get => _AlphaBiLevel;
-    set => UpdateField(ref _AlphaBiLevel, value, nameof(AlphaBiLevel));
+    set => UpdateField(ref _AlphaBiLevel, value);
   }
 
   private DMD.AlphaBiLevel? _AlphaBiLevel;
@@ -64,7 +64,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public bool? AlphaCeiling
   {
     get => _AlphaCeiling;
-    set => UpdateField(ref _AlphaCeiling, value, nameof(AlphaCeiling));
+    set => UpdateField(ref _AlphaCeiling, value);
   }
 
   private bool? _AlphaCeiling;
@@ -72,7 +72,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies whether alpha values are clipped at the lower bound.
   /// </summary>
-  public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value, nameof(AlphaFloor)); }
+  public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value); }
 
   private bool? _AlphaFloor;
 
@@ -82,7 +82,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.AlphaInverse? AlphaInverse
   {
     get => _AlphaInverse;
-    set => UpdateField(ref _AlphaInverse, value, nameof(AlphaInverse));
+    set => UpdateField(ref _AlphaInverse, value);
   }
 
   private DMD.AlphaInverse? _AlphaInverse;
@@ -93,7 +93,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.AlphaModulationEffect? AlphaModulationEffect
   {
     get => _AlphaModulationEffect;
-    set => UpdateField(ref _AlphaModulationEffect, value, nameof(AlphaModulationEffect));
+    set => UpdateField(ref _AlphaModulationEffect, value);
   }
 
   private DMD.AlphaModulationEffect? _AlphaModulationEffect;
@@ -104,7 +104,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.AlphaModulationFixed? AlphaModulationFixed
   {
     get => _AlphaModulationFixed;
-    set => UpdateField(ref _AlphaModulationFixed, value, nameof(AlphaModulationFixed));
+    set => UpdateField(ref _AlphaModulationFixed, value);
   }
 
   private DMD.AlphaModulationFixed? _AlphaModulationFixed;
@@ -115,7 +115,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.AlphaReplace? AlphaReplace
   {
     get => _AlphaReplace;
-    set => UpdateField(ref _AlphaReplace, value, nameof(AlphaReplace));
+    set => UpdateField(ref _AlphaReplace, value);
   }
 
   private DMD.AlphaReplace? _AlphaReplace;
@@ -123,14 +123,14 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the bi-level effect.
   /// </summary>
-  public DMD.BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value, nameof(BiLevel)); }
+  public DMD.BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value); }
 
   private DMD.BiLevel? _BiLevel;
 
   /// <summary>
   /// Specifies the blur effect.
   /// </summary>
-  public DMD.Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value, nameof(Blur)); }
+  public DMD.Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
 
   private DMD.Blur? _Blur;
 
@@ -140,7 +140,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.ColorChange? ColorChange
   {
     get => _ColorChange;
-    set => UpdateField(ref _ColorChange, value, nameof(ColorChange));
+    set => UpdateField(ref _ColorChange, value);
   }
 
   private DMD.ColorChange? _ColorChange;
@@ -151,7 +151,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.ColorReplacement? ColorReplacement
   {
     get => _ColorReplacement;
-    set => UpdateField(ref _ColorReplacement, value, nameof(ColorReplacement));
+    set => UpdateField(ref _ColorReplacement, value);
   }
 
   private DMD.ColorReplacement? _ColorReplacement;
@@ -159,7 +159,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the duotone effect.
   /// </summary>
-  public DMD.Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value, nameof(Duotone)); }
+  public DMD.Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value); }
 
   private DMD.Duotone? _Duotone;
 
@@ -169,7 +169,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.FillOverlay? FillOverlay
   {
     get => _FillOverlay;
-    set => UpdateField(ref _FillOverlay, value, nameof(FillOverlay));
+    set => UpdateField(ref _FillOverlay, value);
   }
 
   private DMD.FillOverlay? _FillOverlay;
@@ -177,14 +177,14 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies whether grayscale rendering is applied.
   /// </summary>
-  public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value, nameof(Grayscale)); }
+  public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value); }
 
   private Boolean? _Grayscale;
 
   /// <summary>
   /// Specifies the hue-saturation-luminance effect.
   /// </summary>
-  public DMD.Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value, nameof(Hsl)); }
+  public DMD.Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value); }
 
   private DMD.Hsl? _Hsl;
 
@@ -194,7 +194,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.LuminanceEffect? LuminanceEffect
   {
     get => _LuminanceEffect;
-    set => UpdateField(ref _LuminanceEffect, value, nameof(LuminanceEffect));
+    set => UpdateField(ref _LuminanceEffect, value);
   }
 
   private DMD.LuminanceEffect? _LuminanceEffect;
@@ -205,7 +205,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.TintEffect? TintEffect
   {
     get => _TintEffect;
-    set => UpdateField(ref _TintEffect, value, nameof(TintEffect));
+    set => UpdateField(ref _TintEffect, value);
   }
 
   private DMD.TintEffect? _TintEffect;
@@ -216,7 +216,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public DMD.BlipExtensionList? BlipExtensionList
   {
     get => _BlipExtensionList;
-    set => UpdateField(ref _BlipExtensionList, value, nameof(BlipExtensionList));
+    set => UpdateField(ref _BlipExtensionList, value);
   }
 
   private DMD.BlipExtensionList? _BlipExtensionList;

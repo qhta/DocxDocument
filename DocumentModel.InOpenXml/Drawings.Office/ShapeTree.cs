@@ -17,7 +17,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
     get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
-    set => UpdateField(ref _GroupShapeNonVisualProperties, value, nameof(GroupShapeNonVisualProperties));
+    set => UpdateField(ref _GroupShapeNonVisualProperties, value);
   }
 
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -30,7 +30,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
-    set => UpdateField(ref _GroupShapeProperties, value, nameof(GroupShapeProperties));
+    set => UpdateField(ref _GroupShapeProperties, value);
   }
 
   private GroupShapeProperties? _GroupShapeProperties;
@@ -38,14 +38,14 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   A single shape contained within the shape tree, representing an individual graphical element.
   /// </summary>
-  public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value, nameof(Shape)); }
+  public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
 
   private Shape? _Shape;
 
   /// <summary>
   ///   A nested group shape contained within the shape tree, enabling hierarchical grouping of shapes.
   /// </summary>
-  public GroupShape? GroupShape { get => _GroupShape; set => UpdateField(ref _GroupShape, value, nameof(GroupShape)); }
+  public GroupShape? GroupShape { get => _GroupShape; set => UpdateField(ref _GroupShape, value); }
 
   private GroupShape? _GroupShape;
 
@@ -55,7 +55,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList;
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

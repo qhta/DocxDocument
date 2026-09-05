@@ -16,7 +16,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public UInt32? Index
   {
     get => _Index ??= GetValueProperty<uint>(GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value, nameof(Index));
+    set => UpdateField(ref _Index, value);
   }
 
   private UInt32? _Index;
@@ -29,7 +29,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public UInt32? Order
   {
     get => _Order ??= GetValueProperty<uint>(GetBackstageElement()?.Order);
-    set => UpdateField(ref _Order, value, nameof(Order));
+    set => UpdateField(ref _Order, value);
   }
 
   private UInt32? _Order;
@@ -42,7 +42,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public SeriesText? SeriesText
   {
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
-    set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
+    set => UpdateField(ref _SeriesText, value);
   }
 
   private SeriesText? _SeriesText;
@@ -55,7 +55,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
+    set => UpdateField(ref _ChartShapeProperties, value);
   }
 
   private ChartShapeProperties? _ChartShapeProperties;
@@ -68,7 +68,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public Marker? Marker
   {
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
-    set => UpdateField(ref _Marker, value, nameof(Marker));
+    set => UpdateField(ref _Marker, value);
   }
 
   private Marker? _Marker;
@@ -81,7 +81,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public DataPoints? DataPoints
   {
     get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
-    set => UpdateField(ref _DataPoints, value, nameof(DataPoints));
+    set => UpdateField(ref _DataPoints, value);
   }
 
   private DataPoints? _DataPoints;
@@ -94,7 +94,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -107,7 +107,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public Trendline? Trendline
   {
     get => GetElement<Trendline, DXDC.Trendline>(ref _Trendline, GetBackstageElement());
-    set => UpdateField(ref _Trendline, value, nameof(Trendline));
+    set => UpdateField(ref _Trendline, value);
   }
 
   private Trendline? _Trendline;
@@ -120,7 +120,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public ErrorBars? ErrorBars
   {
     get => GetElement<ErrorBars, DXDC.ErrorBars>(ref _ErrorBars, GetBackstageElement());
-    set => UpdateField(ref _ErrorBars, value, nameof(ErrorBars));
+    set => UpdateField(ref _ErrorBars, value);
   }
 
   private ErrorBars? _ErrorBars;
@@ -133,7 +133,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public XValues? XValues
   {
     get => GetElement<XValues, DXDC.XValues>(ref _XValues, GetBackstageElement());
-    set => UpdateField(ref _XValues, value, nameof(XValues));
+    set => UpdateField(ref _XValues, value);
   }
 
   private XValues? _XValues;
@@ -146,7 +146,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public YValues? YValues
   {
     get => GetElement<YValues, DXDC.YValues>(ref _YValues, GetBackstageElement());
-    set => UpdateField(ref _YValues, value, nameof(YValues));
+    set => UpdateField(ref _YValues, value);
   }
 
   private YValues? _YValues;
@@ -159,7 +159,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public bool? Smooth
   {
     get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
-    set => UpdateField(ref _Smooth, value, nameof(Smooth));
+    set => UpdateField(ref _Smooth, value);
   }
 
   private bool? _Smooth;
@@ -172,7 +172,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   public ScatterSerExtensionList? ScatterSerExtensionList
   {
     get => GetElement<ScatterSerExtensionList, DXDC.ScatterSerExtensionList>(ref _ScatterSerExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ScatterSerExtensionList, value, nameof(ScatterSerExtensionList));
+    set => UpdateField(ref _ScatterSerExtensionList, value);
   }
 
   private ScatterSerExtensionList? _ScatterSerExtensionList;

@@ -27,7 +27,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   public AxisUnit? Unit
   {
     get => _Unit ??= GetValueProperty<AxisUnit>(GetBackstageElement()?.Unit);
-    set => UpdateField(ref _Unit, value, nameof(Unit));
+    set => UpdateField(ref _Unit, value);
   }
 
   private AxisUnit? _Unit;
@@ -40,7 +40,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   public AxisUnitsLabel? AxisUnitsLabel
   {
     get => GetProperty<AxisUnitsLabel>(ref _AxisUnitsLabel, GetBackstageElement()?.AxisUnitsLabel);
-    set => UpdateField(ref _AxisUnitsLabel, value, nameof(AxisUnitsLabel));
+    set => UpdateField(ref _AxisUnitsLabel, value);
   }
 
   private AxisUnitsLabel? _AxisUnitsLabel;
@@ -53,7 +53,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;

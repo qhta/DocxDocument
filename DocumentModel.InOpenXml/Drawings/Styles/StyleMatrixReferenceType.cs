@@ -10,13 +10,13 @@ public partial class StyleMatrixReferenceType : ModelElement<DXD.StyleMatrixRefe
   /// <summary>
   ///   Index into the style matrix.
   /// </summary>
-  public UInt32? Index { get => _Index; set => UpdateField(ref _Index, value, nameof(Index)); }
+  public UInt32? Index { get => _Index; set => UpdateField(ref _Index, value); }
   private UInt32? _Index;
 
   /// <summary>
   ///   Color specified using the RGB color model with percentage values.
   /// </summary>
-  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value, nameof(Color)); }
+  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private ColorType? _Color;
 
 }

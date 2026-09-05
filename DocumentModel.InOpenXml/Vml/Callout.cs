@@ -16,7 +16,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public ExtensionHandlingBehavior? Extension
   {
     get => _Extension ??= GetValueProperty<ExtensionHandlingBehavior>(GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value, nameof(Extension));
+    set => UpdateField(ref _Extension, value);
   }
 
   private ExtensionHandlingBehavior? _Extension;
@@ -29,7 +29,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? On
   {
     get => _On ??= GetValueProperty<bool>(GetBackstageElement()?.On);
-    set => UpdateField(ref _On, value, nameof(On));
+    set => UpdateField(ref _On, value);
   }
 
   private bool? _On;
@@ -42,7 +42,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Type
   {
     get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value, nameof(Type));
+    set => UpdateStringField(ref _Type, value);
   }
 
   private string? _Type;
@@ -55,7 +55,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Gap
   {
     get => _Gap ??= GetStringProperty(GetBackstageElement()?.Gap);
-    set => UpdateStringField(ref _Gap, value, nameof(Gap));
+    set => UpdateStringField(ref _Gap, value);
   }
 
   private string? _Gap;
@@ -68,7 +68,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public Angle? Angle
   {
     get => _Angle ??= GetValueProperty<Angle>(GetBackstageElement()?.Angle);
-    set => UpdateField(ref _Angle, value, nameof(Angle));
+    set => UpdateField(ref _Angle, value);
   }
 
   private Angle? _Angle;
@@ -81,7 +81,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? DropAuto
   {
     get => _DropAuto ??= GetValueProperty<bool>(GetBackstageElement()?.DropAuto);
-    set => UpdateField(ref _DropAuto, value, nameof(DropAuto));
+    set => UpdateField(ref _DropAuto, value);
   }
 
   private bool? _DropAuto;
@@ -94,7 +94,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Drop
   {
     get => _Drop ??= GetStringProperty(GetBackstageElement()?.Drop);
-    set => UpdateStringField(ref _Drop, value, nameof(Drop));
+    set => UpdateStringField(ref _Drop, value);
   }
 
   private string? _Drop;
@@ -107,7 +107,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Distance
   {
     get => _Distance ??= GetStringProperty(GetBackstageElement()?.Distance);
-    set => UpdateStringField(ref _Distance, value, nameof(Distance));
+    set => UpdateStringField(ref _Distance, value);
   }
 
   private string? _Distance;
@@ -120,7 +120,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? LengthSpecified
   {
     get => _lengthSpecified ??= GetValueProperty<bool>(GetBackstageElement()?.LengthSpecified);
-    set => UpdateField(ref _lengthSpecified, value, nameof(LengthSpecified));
+    set => UpdateField(ref _lengthSpecified, value);
   }
 
   private bool? _lengthSpecified;
@@ -133,7 +133,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Length
   {
     get => _Length ??= GetStringProperty(GetBackstageElement()?.Length);
-    set => UpdateStringField(ref _Length, value, nameof(Length));
+    set => UpdateStringField(ref _Length, value);
   }
 
   private string? _Length;
@@ -146,7 +146,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? AccentBar
   {
     get => _AccentBar ??= GetValueProperty<bool>(GetBackstageElement()?.AccentBar);
-    set => UpdateField(ref _AccentBar, value, nameof(AccentBar));
+    set => UpdateField(ref _AccentBar, value);
   }
 
   private bool? _AccentBar;
@@ -159,7 +159,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? TextBorder
   {
     get => _TextBorder ??= GetValueProperty<bool>(GetBackstageElement()?.TextBorder);
-    set => UpdateField(ref _TextBorder, value, nameof(TextBorder));
+    set => UpdateField(ref _TextBorder, value);
   }
 
   private bool? _TextBorder;
@@ -172,7 +172,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? MinusX
   {
     get => _MinusX ??= GetValueProperty<bool>(GetBackstageElement()?.MinusX);
-    set => UpdateField(ref _MinusX, value, nameof(MinusX));
+    set => UpdateField(ref _MinusX, value);
   }
 
   private bool? _MinusX;
@@ -185,7 +185,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public bool? MinusY
   {
     get => _MinusY ??= GetValueProperty<bool>(GetBackstageElement()?.MinusY);
-    set => UpdateField(ref _MinusY, value, nameof(MinusY));
+    set => UpdateField(ref _MinusY, value);
   }
 
   private bool? _MinusY;

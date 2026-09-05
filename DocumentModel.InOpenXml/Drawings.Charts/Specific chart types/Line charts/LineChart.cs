@@ -16,7 +16,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public Grouping? Grouping
   {
     get => _Grouping ??= GetValueProperty<Grouping>(GetBackstageElement()?.Grouping);
-    set => UpdateField(ref _Grouping, value, nameof(Grouping));
+    set => UpdateField(ref _Grouping, value);
   }
 
   private Grouping? _Grouping;
@@ -29,7 +29,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public bool? VaryColors
   {
     get => _VaryColors ??= GetValueProperty<bool>(GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value, nameof(VaryColors));
+    set => UpdateField(ref _VaryColors, value);
   }
 
   private bool? _VaryColors;
@@ -42,7 +42,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public LineChartSeriesList? LineChartSeries
   {
     get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageElement());
-    set => UpdateField(ref _LineChartSeries, value, nameof(LineChartSeries));
+    set => UpdateField(ref _LineChartSeries, value);
   }
 
   private LineChartSeriesList? _LineChartSeries;
@@ -55,7 +55,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value, nameof(DataLabels));
+    set => UpdateField(ref _DataLabels, value);
   }
 
   private DataLabels? _DataLabels;
@@ -68,7 +68,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public DropLines? DropLines
   {
     get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
-    set => UpdateField(ref _DropLines, value, nameof(DropLines));
+    set => UpdateField(ref _DropLines, value);
   }
 
   private DropLines? _DropLines;
@@ -81,7 +81,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public HighLowLines? HighLowLines
   {
     get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageElement());
-    set => UpdateField(ref _HighLowLines, value, nameof(HighLowLines));
+    set => UpdateField(ref _HighLowLines, value);
   }
 
   private HighLowLines? _HighLowLines;
@@ -94,7 +94,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public UpDownBars? UpDownBars
   {
     get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageElement());
-    set => UpdateField(ref _UpDownBars, value, nameof(UpDownBars));
+    set => UpdateField(ref _UpDownBars, value);
   }
 
   private UpDownBars? _UpDownBars;
@@ -107,7 +107,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public bool? ShowMarker
   {
     get => GetElement<bool?, DXDC.ShowMarker>(ref _ShowMarker, GetBackstageElement());
-    set => UpdateField(ref _ShowMarker, value, nameof(ShowMarker));
+    set => UpdateField(ref _ShowMarker, value);
   }
 
   private bool? _ShowMarker;
@@ -120,7 +120,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public bool? Smooth
   {
     get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
-    set => UpdateField(ref _Smooth, value, nameof(Smooth));
+    set => UpdateField(ref _Smooth, value);
   }
 
   private bool? _Smooth;
@@ -133,7 +133,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value, nameof(AxisIds));
+    set => UpdateField(ref _AxisIds, value);
   }
 
   private AxisIds? _AxisIds;
@@ -146,7 +146,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   public LineChartExtensionList? LineChartExtensionList
   {
     get => GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(ref _LineChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _LineChartExtensionList, value, nameof(LineChartExtensionList));
+    set => UpdateField(ref _LineChartExtensionList, value);
   }
 
   private LineChartExtensionList? _LineChartExtensionList;

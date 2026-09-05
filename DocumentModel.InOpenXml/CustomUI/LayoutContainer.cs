@@ -34,7 +34,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
   private String? _Id;
 
@@ -46,7 +46,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? QualifiedId
   {
     get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
+    set => UpdateStringField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -58,7 +58,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? Tag
   {
     get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value, nameof(Tag));
+    set => UpdateStringField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -70,7 +70,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public Expand? Align
   {
     get => _Align ??= GetValueProperty<Expand>(GetBackstageElement()?.Align);
-    set => UpdateField(ref _Align, value, nameof(Align));
+    set => UpdateField(ref _Align, value);
   }
   private Expand? _Align;
 
@@ -82,7 +82,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public Expand? Expand
   {
     get => _Expand ??= GetValueProperty<Expand>(GetBackstageElement()?.Expand);
-    set => UpdateField(ref _Expand, value, nameof(Expand));
+    set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
 
@@ -94,7 +94,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public LayoutChildren? LayoutChildren
   {
     get => _LayoutChildren ??= GetValueProperty<LayoutChildren>(GetBackstageElement()?.LayoutChildren);
-    set => UpdateField(ref _LayoutChildren, value, nameof(LayoutChildren));
+    set => UpdateField(ref _LayoutChildren, value);
   }
   private LayoutChildren? _LayoutChildren;
 }

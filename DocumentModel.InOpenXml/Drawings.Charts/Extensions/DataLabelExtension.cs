@@ -13,7 +13,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelFieldTable))]
- public DataLabelFieldTable? DataLabelFieldTable { get => _DataLabelFieldTable; set => UpdateField(ref _DataLabelFieldTable, value, nameof(DataLabelFieldTable)); }
+ public DataLabelFieldTable? DataLabelFieldTable { get => _DataLabelFieldTable; set => UpdateField(ref _DataLabelFieldTable, value); }
  private DataLabelFieldTable? _DataLabelFieldTable;
 
  /// <summary>
@@ -21,7 +21,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ExceptionForSave))]
- public bool? ExceptionForSave { get => _ExceptionForSave; set => UpdateField(ref _ExceptionForSave, value, nameof(ExceptionForSave)); }
+ public bool? ExceptionForSave { get => _ExceptionForSave; set => UpdateField(ref _ExceptionForSave, value); }
  private bool? _ExceptionForSave;
 
  /// <summary>
@@ -29,7 +29,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShowDataLabelsRange))]
- public bool? ShowDataLabelsRange { get => _ShowDataLabelsRange; set => UpdateField(ref _ShowDataLabelsRange, value, nameof(ShowDataLabelsRange)); }
+ public bool? ShowDataLabelsRange { get => _ShowDataLabelsRange; set => UpdateField(ref _ShowDataLabelsRange, value); }
  private bool? _ShowDataLabelsRange;
 
  /// <summary>
@@ -37,7 +37,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
- public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties)); }
+ public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
  private ShapeProperties? _ShapeProperties;
 
  /// <summary>
@@ -46,6 +46,6 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.Layout))]
  [OpenXmlType(typeof(DXO13DC.Layout))]
- public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value, nameof(Layout)); }
+ public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value); }
  private Layout? _Layout;
 }

@@ -16,7 +16,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   public AlgorithmType? Type
   {
     get => _Type ??= GetValueProperty<AlgorithmType>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
   private AlgorithmType? _Type;
 
@@ -28,7 +28,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   public UInt32? Revision
   {
     get => _Revision ??= GetValueProperty<uint>(GetBackstageElement()?.Revision);
-    set => UpdateField(ref _Revision, value, nameof(Revision));
+    set => UpdateField(ref _Revision, value);
   }
   private UInt32? _Revision;
 
@@ -40,7 +40,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   public Parameters? Parameters
   {
     get => GetElement<Parameters, DXDD.Parameter>(ref _Parameters, GetBackstageElement());
-    set => UpdateField(ref _Parameters, value, nameof(Parameters));
+    set => UpdateField(ref _Parameters, value);
   }
   private Parameters? _Parameters;
 
@@ -52,7 +52,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

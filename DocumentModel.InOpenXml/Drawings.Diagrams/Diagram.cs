@@ -16,7 +16,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   public string? Id
   {
     get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value, nameof(Id));
+    set => UpdateStringField(ref _Id, value);
   }
 
   private string? _Id;
@@ -29,7 +29,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   public DiagramBuildStep? BuildStep
   {
     get => _BuildStep ??= GetValueProperty<DiagramBuildStep>(GetBackstageElement()?.BuildStep);
-    set => UpdateField(ref _BuildStep, value, nameof(BuildStep));
+    set => UpdateField(ref _BuildStep, value);
   }
 
   private DiagramBuildStep? _BuildStep;

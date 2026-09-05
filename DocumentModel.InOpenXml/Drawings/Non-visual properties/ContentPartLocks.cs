@@ -17,7 +17,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoGrouping
   {
     get => _NoGrouping ??= GetValueProperty<bool>(GetBackstageElement()?.NoGrouping);
-    set => UpdateField(ref _NoGrouping, value, nameof(NoGrouping));
+    set => UpdateField(ref _NoGrouping, value);
   }
 
   private bool? _NoGrouping;
@@ -30,7 +30,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoSelection
   {
     get => _NoSelection ??= GetValueProperty<bool>(GetBackstageElement()?.NoSelection);
-    set => UpdateField(ref _NoSelection, value, nameof(NoSelection));
+    set => UpdateField(ref _NoSelection, value);
   }
 
   private bool? _NoSelection;
@@ -43,7 +43,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoRotation
   {
     get => _NoRotation ??= GetValueProperty<bool>(GetBackstageElement()?.NoRotation);
-    set => UpdateField(ref _NoRotation, value, nameof(NoRotation));
+    set => UpdateField(ref _NoRotation, value);
   }
 
   private bool? _NoRotation;
@@ -56,7 +56,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeAspect
   {
     get => _NoChangeAspect ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeAspect);
-    set => UpdateField(ref _NoChangeAspect, value, nameof(NoChangeAspect));
+    set => UpdateField(ref _NoChangeAspect, value);
   }
 
   private bool? _NoChangeAspect;
@@ -69,7 +69,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoMove
   {
     get => _NoMove ??= GetValueProperty<bool>(GetBackstageElement()?.NoMove);
-    set => UpdateField(ref _NoMove, value, nameof(NoMove));
+    set => UpdateField(ref _NoMove, value);
   }
 
   private bool? _NoMove;
@@ -82,7 +82,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoResize
   {
     get => _NoResize ??= GetValueProperty<bool>(GetBackstageElement()?.NoResize);
-    set => UpdateField(ref _NoResize, value, nameof(NoResize));
+    set => UpdateField(ref _NoResize, value);
   }
 
   private bool? _NoResize;
@@ -95,7 +95,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoEditPoints
   {
     get => _NoEditPoints ??= GetValueProperty<bool>(GetBackstageElement()?.NoEditPoints);
-    set => UpdateField(ref _NoEditPoints, value, nameof(NoEditPoints));
+    set => UpdateField(ref _NoEditPoints, value);
   }
 
   private bool? _NoEditPoints;
@@ -108,7 +108,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoAdjustHandles
   {
     get => _NoAdjustHandles ??= GetValueProperty<bool>(GetBackstageElement()?.NoAdjustHandles);
-    set => UpdateField(ref _NoAdjustHandles, value, nameof(NoAdjustHandles));
+    set => UpdateField(ref _NoAdjustHandles, value);
   }
 
   private bool? _NoAdjustHandles;
@@ -121,7 +121,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeArrowheads
   {
     get => _NoChangeArrowheads ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeArrowheads);
-    set => UpdateField(ref _NoChangeArrowheads, value, nameof(NoChangeArrowheads));
+    set => UpdateField(ref _NoChangeArrowheads, value);
   }
 
   private bool? _NoChangeArrowheads;
@@ -134,7 +134,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeShapeType
   {
     get => _NoChangeShapeType ??= GetValueProperty<bool>(GetBackstageElement()?.NoChangeShapeType);
-    set => UpdateField(ref _NoChangeShapeType, value, nameof(NoChangeShapeType));
+    set => UpdateField(ref _NoChangeShapeType, value);
   }
 
   private bool? _NoChangeShapeType;
@@ -147,7 +147,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
+    set => UpdateField(ref _OfficeArtExtensionList, value);
   }
 
   private OfficeArtExtensionList? _OfficeArtExtensionList;

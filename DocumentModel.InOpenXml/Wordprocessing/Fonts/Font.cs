@@ -19,7 +19,7 @@ public partial class Font: ModelElement<DXW.Font>
   public string? Typeface
   {
     get => _typeface ??= GetStringProperty(GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _typeface, value, nameof(Typeface));
+    set => UpdateStringField(ref _typeface, value);
   }
   private string? _typeface;
 
@@ -31,7 +31,7 @@ public partial class Font: ModelElement<DXW.Font>
   public StringList? Aliases
   {
     get => GetProperty<StringList>(ref _Aliases, GetBackstageElement()?.AltName);
-    set => UpdateField(ref _Aliases, value, nameof(Aliases));
+    set => UpdateField(ref _Aliases, value);
   }
   private StringList? _Aliases;
 
@@ -43,7 +43,7 @@ public partial class Font: ModelElement<DXW.Font>
   public HexBinary? Panose
   {
     get => GetProperty<HexBinary>(ref _panose, GetBackstageElement()?.Panose1Number);
-    set => UpdateField(ref _panose, value, nameof(Panose));
+    set => UpdateField(ref _panose, value);
   }
   private HexBinary? _panose;
 
@@ -55,7 +55,7 @@ public partial class Font: ModelElement<DXW.Font>
   public HexByte? Charset
   {
     get => _charset ??= GetValueProperty<HexByte>(GetBackstageElement()?.FontCharSet);
-    set => UpdateField(ref _charset, value, nameof(Charset));
+    set => UpdateField(ref _charset, value);
   }
   private HexByte? _charset;
 
@@ -67,7 +67,7 @@ public partial class Font: ModelElement<DXW.Font>
   public FontFamily? FontFamily
   {
     get => _fontFamily ??= GetValueProperty<FontFamily>(GetBackstageElement()?.FontFamily);
-    set => UpdateField(ref _fontFamily, value, nameof(FontFamily));
+    set => UpdateField(ref _fontFamily, value);
   }
   private FontFamily? _fontFamily;
 
@@ -79,7 +79,7 @@ public partial class Font: ModelElement<DXW.Font>
   public FontPitch? Pitch
   {
     get => _Pitch ??= GetValueProperty<FontPitch>(GetBackstageElement()?.Pitch);
-    set => UpdateField(ref _Pitch, value, nameof(Pitch));
+    set => UpdateField(ref _Pitch, value);
   }
   private FontPitch? _Pitch;
 
@@ -91,7 +91,7 @@ public partial class Font: ModelElement<DXW.Font>
   public HexBinary? FontSignature
   {
     get => GetProperty<HexBinary>(ref _FontSignature, GetBackstageElement()?.FontSignature);
-    set => UpdateField(ref _FontSignature, value, nameof(FontSignature));
+    set => UpdateField(ref _FontSignature, value);
   }
   private HexBinary? _FontSignature;
 
@@ -103,7 +103,7 @@ public partial class Font: ModelElement<DXW.Font>
   public bool? NotTrueType
   {
     get => _NotTrueType ??= GetValueProperty<bool>(GetBackstageElement()?.NotTrueType);
-    set => UpdateField(ref _NotTrueType, value, nameof(NotTrueType));
+    set => UpdateField(ref _NotTrueType, value);
   }
   private bool? _NotTrueType;
 
@@ -116,7 +116,7 @@ public partial class Font: ModelElement<DXW.Font>
   public EmbedFont? EmbedRegularFont
   {
     get => GetProperty<EmbedFont>(ref _EmbedRegularFont, GetBackstageElement()?.EmbedRegularFont);
-    set => UpdateField(ref _EmbedRegularFont, value, nameof(EmbedRegularFont));
+    set => UpdateField(ref _EmbedRegularFont, value);
   }
   private EmbedFont? _EmbedRegularFont;
 
@@ -129,7 +129,7 @@ public partial class Font: ModelElement<DXW.Font>
   public EmbedFont? EmbedBoldFont
   {
     get => GetProperty<EmbedFont>(ref _EmbedBoldFont, GetBackstageElement()?.EmbedBoldFont);
-    set => UpdateField(ref _EmbedBoldFont, value, nameof(EmbedBoldFont));
+    set => UpdateField(ref _EmbedBoldFont, value);
   }
   private EmbedFont? _EmbedBoldFont;
 
@@ -142,7 +142,7 @@ public partial class Font: ModelElement<DXW.Font>
   public EmbedFont? EmbedItalicFont
   {
     get => GetProperty<EmbedFont>(ref _EmbedItalicFont, GetBackstageElement()?.EmbedItalicFont);
-    set => UpdateField(ref _EmbedItalicFont, value, nameof(EmbedItalicFont));
+    set => UpdateField(ref _EmbedItalicFont, value);
   }
   private EmbedFont? _EmbedItalicFont;
 
@@ -155,7 +155,7 @@ public partial class Font: ModelElement<DXW.Font>
   public EmbedFont? EmbedBoldItalicFont
   {
     get => GetProperty<EmbedFont>(ref _EmbedBoldItalicFont, GetBackstageElement()?.EmbedBoldItalicFont);
-    set => UpdateField(ref _EmbedBoldItalicFont, value, nameof(EmbedBoldItalicFont));
+    set => UpdateField(ref _EmbedBoldItalicFont, value);
   }
   private EmbedFont? _EmbedBoldItalicFont;
 

@@ -16,7 +16,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public Constraint? Type
   {
     get => GetProperty<Constraint>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    set => UpdateField(ref _Type, value);
   }
 
   private Constraint? _Type;
@@ -29,7 +29,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public ConstraintRelationship? For
   {
     get => _For ??= GetValueProperty<ConstraintRelationship>(GetBackstageElement()?.For);
-    set => UpdateField(ref _For, value, nameof(For));
+    set => UpdateField(ref _For, value);
   }
 
   private ConstraintRelationship? _For;
@@ -42,7 +42,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public string? ForName
   {
     get => _ForName ??= GetStringProperty(GetBackstageElement()?.ForName);
-    set => UpdateStringField(ref _ForName, value, nameof(ForName));
+    set => UpdateStringField(ref _ForName, value);
   }
 
   private string? _ForName;
@@ -55,7 +55,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public ElementType? PointType
   {
     get => _PointType ??= GetValueProperty<ElementType>(GetBackstageElement()?.PointType);
-    set => UpdateField(ref _PointType, value, nameof(PointType));
+    set => UpdateField(ref _PointType, value);
   }
 
   private ElementType? _PointType;
@@ -68,7 +68,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public Double? Val
   {
     get => _Val ??= GetValueProperty<Double>(GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value, nameof(Val));
+    set => UpdateField(ref _Val, value);
   }
 
   private Double? _Val;
@@ -81,7 +81,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public Double? Fact
   {
     get => _Fact ??= GetValueProperty<Double>(GetBackstageElement()?.Fact);
-    set => UpdateField(ref _Fact, value, nameof(Fact));
+    set => UpdateField(ref _Fact, value);
   }
 
   private Double? _Fact;
@@ -94,7 +94,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public Double? Max
   {
     get => _Max ??= GetValueProperty<Double>(GetBackstageElement()?.Max);
-    set => UpdateField(ref _Max, value, nameof(Max));
+    set => UpdateField(ref _Max, value);
   }
 
   private Double? _Max;
@@ -107,7 +107,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
+    set => UpdateField(ref _ExtensionList, value);
   }
 
   private IExtensionList? _ExtensionList;
