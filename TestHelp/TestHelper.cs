@@ -156,7 +156,7 @@ public static class TestHelper
       if (equalsMethod == null)
         throw new InvalidOperationException(
           $"Type {comparedType.Name} implements IEquatable<{comparedType.Name}> but does not have an Equals method.");
-      result = (bool)equalsMethod.Invoke(obj1, [obj2])!;
+      result = (bool)equalsMethod.Invoke(obj1, BindingFlags.DoNotWrapExceptions, null, [obj2], null)!;
       if (!result)
         message = $"Values of type {comparedType.Name} differ -> {firstName}={obj1} vs {secondName}={obj2}";
       return result;
@@ -199,7 +199,7 @@ public static class TestHelper
         if (equatableType.IsInstanceOfType(obj1Value))
         {
           var equalsMethod = equatableType.GetMethod("Equals", [property.PropertyType]);
-          result = (bool)equalsMethod!.Invoke(obj1Value, [obj2Value])!;
+          result = (bool)equalsMethod!.Invoke(obj1Value, BindingFlags.DoNotWrapExceptions, null, [obj2Value], null)!;
           if (result)
             continue;
         }

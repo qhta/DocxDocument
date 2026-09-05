@@ -54,7 +54,7 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
   [OpenXmlProperty(nameof(DXD.PresetShadow.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => _Color ??= GetProperty<ColorType>(GetBackstageElement()?.RgbColorModelPercentage);
+    get => GetProperty<ColorType>(ref _Color, GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 

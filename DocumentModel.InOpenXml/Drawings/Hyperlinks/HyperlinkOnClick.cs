@@ -16,7 +16,7 @@ public partial class HyperlinkOnClick: ModelElement<DXD.HyperlinkOnClick>, IExte
   [OpenXmlProperty(nameof(DXD.HyperlinkOnClick.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType>(GetBackstageElement()?.HyperlinkSound);
+    get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value, nameof(HyperlinkSound));
   }
 
@@ -29,8 +29,7 @@ public partial class HyperlinkOnClick: ModelElement<DXD.HyperlinkOnClick>, IExte
   [OpenXmlProperty(nameof(DXD.HyperlinkOnClick.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
-    get => _HyperlinkExtensionList ??=
-      GetProperty<HyperlinkExtensionList>(GetBackstageElement()?.HyperlinkExtensionList);
+    get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value, nameof(HyperlinkExtensionList));
   }
 

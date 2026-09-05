@@ -197,32 +197,36 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// <returns>A Color object populated with the provided OpenXml color properties. If no color properties are provided, returns null.</returns>
   public static DMW.WordColor? FromOpenXml(DX.StringValue? val = null, DX.EnumValue<DXW.ThemeColorValues>? themeColor = null, DX.StringValue? themeTint = null, DX.StringValue? themeShade = null)
   {
-    DMW.WordColor? color = null;
+    bool ok = false;
+    DMW.WordColor? color = new DMW.WordColor();
+    color.SetIsLoading(true);
     if (val?.Value != null)
     {
-      color ??= new DMW.WordColor();
       color.Value = HexColorConverter.ConvertFrom(val);
+      ok = true;
     }
 
     if (themeColor?.Value != null)
     {
-      color ??= new DMW.WordColor();
+
       color.ThemeColor = (DMD.SchemeColors)EnumTypeConverter.ConvertFrom(themeColor, typeof(DMD.SchemeColors))!;
+      ok = true;
     }
 
     if (themeTint?.Value != null)
     {
-      color ??= new DMW.WordColor();
       color.Tint = HexPercentConverter.ConvertFrom(themeTint)!;
+      ok = true;
     }
 
     if (themeShade?.Value != null)
     {
-      color ??= new DMW.WordColor();
       color.Shade = HexPercentConverter.ConvertFrom(themeShade)!;
+      ok = true;
     }
 
-    return color;
+    color.SetIsLoading(false);
+    return ok ? color : null;
   }
 
   /// <summary>

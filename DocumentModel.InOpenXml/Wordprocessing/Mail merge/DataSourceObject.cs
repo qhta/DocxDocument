@@ -16,8 +16,8 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.UdlConnectionString))]
   public string? UdlConnectionString
   {
-    get => _UdlConnectionString ??= GetProperty<string>(GetBackstageElement()?.UdlConnectionString);
-    set => UpdateField(ref _UdlConnectionString, value, nameof(UdlConnectionString));
+    get => _UdlConnectionString ??= GetStringProperty(GetBackstageElement()?.UdlConnectionString);
+    set => UpdateStringField(ref _UdlConnectionString, value, nameof(UdlConnectionString));
   }
 
   private string? _UdlConnectionString;
@@ -29,8 +29,8 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.DataSourceTableName))]
   public string? DataSourceTableName
   {
-    get => _DataSourceTableName ??= GetProperty<string>(GetBackstageElement()?.DataSourceTableName);
-    set => UpdateField(ref _DataSourceTableName, value, nameof(DataSourceTableName));
+    get => _DataSourceTableName ??= GetStringProperty(GetBackstageElement()?.DataSourceTableName);
+    set => UpdateStringField(ref _DataSourceTableName, value, nameof(DataSourceTableName));
   }
 
   private string? _DataSourceTableName;
@@ -42,7 +42,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.SourceReference))]
   public SourceReference? SourceReference
   {
-    get => _SourceReference ??= GetProperty<SourceReference>(GetBackstageElement()?.SourceReference);
+    get => GetProperty<SourceReference>(ref _SourceReference, GetBackstageElement()?.SourceReference);
     set => UpdateField(ref _SourceReference, value, nameof(SourceReference));
   }
 

@@ -43,7 +43,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.DiagramAutoBullet))]
   public DiagramAutoBullet? DiagramAutoBullet
   {
-    get => _DiagramAutoBullet ??= GetProperty<DiagramAutoBullet>(GetBackstageElement()?.DiagramAutoBullet);
+    get => GetProperty<DiagramAutoBullet>(ref _DiagramAutoBullet, GetBackstageElement()?.DiagramAutoBullet);
     set => UpdateField(ref _DiagramAutoBullet, value, nameof(DiagramAutoBullet));
   }
 

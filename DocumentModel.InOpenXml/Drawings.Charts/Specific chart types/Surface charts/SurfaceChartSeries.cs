@@ -41,7 +41,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => _SeriesText ??= GetProperty<SeriesText>(GetBackstageElement()?.SeriesText);
+    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value, nameof(SeriesText));
   }
 
@@ -54,7 +54,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -67,7 +67,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => _PictureOptions ??= GetProperty<PictureOptions>(GetBackstageElement()?.PictureOptions);
+    get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value, nameof(PictureOptions));
   }
 
@@ -80,7 +80,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => _CategoryAxisData ??= GetProperty<CategoryAxisData>(GetBackstageElement()?.CategoryAxisData);
+    get => GetProperty<CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement()?.CategoryAxisData);
     set => UpdateField(ref _CategoryAxisData, value, nameof(CategoryAxisData));
   }
 
@@ -93,7 +93,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Values))]
   public Values? Values
   {
-    get => _Values ??= GetProperty<Values>(GetBackstageElement()?.Values);
+    get => GetProperty<Values>(ref _Values, GetBackstageElement()?.Values);
     set => UpdateField(ref _Values, value, nameof(Values));
   }
 
@@ -119,8 +119,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SurfaceSerExtensionList))]
   public SurfaceSerExtensionList? SurfaceSerExtensionList
   {
-    get => _SurfaceSerExtensionList ??=
-      GetProperty<SurfaceSerExtensionList>(GetBackstageElement()?.SurfaceSerExtensionList);
+    get => GetProperty<SurfaceSerExtensionList>(ref _SurfaceSerExtensionList, GetBackstageElement()?.SurfaceSerExtensionList);
     set => UpdateField(ref _SurfaceSerExtensionList, value, nameof(SurfaceSerExtensionList));
   }
 

@@ -15,8 +15,8 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value, nameof(Name));
+    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    set => UpdateStringField(ref _Name, value, nameof(Name));
   }
 
   private string? _Name;
@@ -119,8 +119,8 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Argument))]
   public string? Argument
   {
-    get => _Argument ??= GetProperty<string>(GetBackstageElement()?.Argument);
-    set => UpdateField(ref _Argument, value, nameof(Argument));
+    get => _Argument ??= GetStringProperty(GetBackstageElement()?.Argument);
+    set => UpdateStringField(ref _Argument, value, nameof(Argument));
   }
 
   private string? _Argument;
@@ -145,8 +145,8 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Val))]
   public string? Val
   {
-    get => _Val ??= GetProperty<string>(GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value, nameof(Val));
+    get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
+    set => UpdateStringField(ref _Val, value, nameof(Val));
   }
 
   private string? _Val;

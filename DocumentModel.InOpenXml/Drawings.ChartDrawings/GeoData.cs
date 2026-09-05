@@ -35,8 +35,8 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityName))]
   public string? EntityName
   {
-    get => _EntityName ??= GetProperty<string>(GetBackstageElement()?.EntityName);
-    set => UpdateField(ref _EntityName, value, nameof(EntityName));
+    get => _EntityName ??= GetStringProperty(GetBackstageElement()?.EntityName);
+    set => UpdateStringField(ref _EntityName, value, nameof(EntityName));
   }
 
   private string? _EntityName;
@@ -48,8 +48,8 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= GetProperty<string>(GetBackstageElement()?.EntityId);
-    set => UpdateField(ref _EntityId, value, nameof(EntityId));
+    get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
+    set => UpdateStringField(ref _EntityId, value, nameof(EntityId));
   }
 
   private string? _EntityId;
@@ -113,7 +113,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.GeoPolygons))]
   public GeoPolygons? GeoPolygons
   {
-    get => _GeoPolygons ??= GetProperty<GeoPolygons>(GetBackstageElement()?.GeoPolygons);
+    get => GetProperty<GeoPolygons>(ref _GeoPolygons, GetBackstageElement()?.GeoPolygons);
     set => UpdateField(ref _GeoPolygons, value, nameof(GeoPolygons));
   }
 
@@ -126,7 +126,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.Copyrights))]
   public Copyrights? Copyrights
   {
-    get => _Copyrights ??= GetProperty<Copyrights>(GetBackstageElement()?.Copyrights);
+    get => GetProperty<Copyrights>(ref _Copyrights, GetBackstageElement()?.Copyrights);
     set => UpdateField(ref _Copyrights, value, nameof(Copyrights));
   }
 

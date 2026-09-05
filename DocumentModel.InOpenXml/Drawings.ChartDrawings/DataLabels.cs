@@ -55,7 +55,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the separator.
   /// </summary>
-  public string? Separator { get => _Separator; set => UpdateField(ref _Separator, value, nameof(Separator)); }
+  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value, nameof(Separator)); }
 
   private string? _Separator;
   /// <summary>

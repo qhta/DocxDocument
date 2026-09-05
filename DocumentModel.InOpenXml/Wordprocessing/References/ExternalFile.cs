@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 ///   This abstract base class supports loading and updating relationship data for external resources such as templates, images, or other linked files.
 /// </summary>
 [OpenXmlType(typeof(DXW.RelationshipType))]
-//[OpenXmlUpdateData(nameof(ModelElement.UpdateData))]
+//[OpenXmlUpdateData(nameof(ModelElement.TryUpdateModelProperty))]
 public abstract partial class ExternalFile<T> : RelationshipType<DXW.RelationshipType>
 {
   /// <summary>
@@ -83,7 +83,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   /// </summary>
   [OpenXmlLoadData(nameof(LoadUriFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateUriInOpenXml))]
-  public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
+  public string? Uri { get => _Uri; set => UpdateStringField(ref _Uri, value, nameof(Uri)); }
   private string? _Uri;
 
   /// <summary>

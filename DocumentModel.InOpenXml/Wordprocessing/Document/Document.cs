@@ -252,7 +252,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   ///   Returns the updatable Open XML element associated with this document (the underlying <see cref = "DXPP.WordprocessingDocument"/>).
   /// </summary>
   /// <returns>The updatable Open XML element for this document.</returns>
-  public override object? GetBackstageObject(object? context) => WordprocessingDocument; 
+  public override object? GetBackstageObject([CallerMemberName] string context = "") => WordprocessingDocument; 
 
   /// <summary>
   ///   Core document properties such as title, author, and subject.

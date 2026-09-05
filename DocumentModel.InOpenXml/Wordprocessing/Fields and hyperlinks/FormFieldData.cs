@@ -17,7 +17,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   public string? FormFieldName
   {
     get => _FormFieldName ??= GetElement<string?, DXW.FormFieldName>(GetBackstageElement());
-    set => UpdateField(ref _FormFieldName, value, nameof(FormFieldName));
+    set => UpdateStringField(ref _FormFieldName, value, nameof(FormFieldName));
   }
   private string? _FormFieldName;
 
@@ -53,7 +53,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   public string? EntryMacro
   {
     get => _EntryMacro ??= GetElement<string?, DXW.EntryMacro>(GetBackstageElement());
-    set => UpdateField(ref _EntryMacro, value, nameof(EntryMacro));
+    set => UpdateStringField(ref _EntryMacro, value, nameof(EntryMacro));
   }
   private string? _EntryMacro;
 
@@ -65,7 +65,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   public string? ExitMacro
   {
     get => _ExitMacro ??= GetElement<string?, DXW.ExitMacro>(GetBackstageElement());
-    set => UpdateField(ref _ExitMacro, value, nameof(ExitMacro));
+    set => UpdateStringField(ref _ExitMacro, value, nameof(ExitMacro));
   }
   private string? _ExitMacro;
 

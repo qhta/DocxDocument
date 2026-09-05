@@ -26,7 +26,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadBorderType))]
   [OpenXmlUpdateData(nameof(UpdateBorderType))]
-  public string? ArtStyle { get => _ArtStyle; set => UpdateField(ref _ArtStyle, value, nameof(ArtStyle)); }
+  public string? ArtStyle { get => _ArtStyle; set => UpdateStringField(ref _ArtStyle, value, nameof(ArtStyle)); }
 
   private string? _ArtStyle;
 
@@ -47,7 +47,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Size))]
   public Twips? Width
   {
-    get => _Width ??= GetProperty<Twips>(GetBackstageElement()?.Size);
+    get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Size);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -60,7 +60,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Space))]
   public Twips? Space
   {
-    get => _Space ??= GetProperty<Twips>(GetBackstageElement()?.Space);
+    get => GetProperty<Twips>(ref _Space, GetBackstageElement()?.Space);
     set => UpdateField(ref _Space, value, nameof(Space));
   }
 

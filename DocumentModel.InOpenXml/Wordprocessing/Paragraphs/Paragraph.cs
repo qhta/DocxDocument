@@ -18,7 +18,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   /// </summary>
   /// <param name="context">An optional context object for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject(context)!, context);
+  public override bool LoadBackstageData(object? context) => LoadData(GetBackstageObject()!, context);
 
   /// <summary>
   /// If this object has direct access to the underlying OpenXml element,
@@ -163,7 +163,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   [OpenXmlProperty(nameof(DXW.Paragraph.ParagraphProperties))]
   public ParagraphProperties? ParagraphProperties
   {
-    get => _ParagraphProperties ??= GetProperty<ParagraphProperties>(_openXmlParagraph?.ParagraphProperties);
+    get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, _openXmlParagraph?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value, nameof(ParagraphProperties));
   }
 

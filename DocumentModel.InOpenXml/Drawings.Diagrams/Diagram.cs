@@ -15,8 +15,8 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   [OpenXmlProperty(nameof(DXD.Diagram.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;

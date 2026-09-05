@@ -12,7 +12,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.StyleColor.Val))]
-  public string? Val { get => _Val; set => UpdateField(ref _Val, value, nameof(Val)); }
+  public string? Val { get => _Val; set => UpdateStringField(ref _Val, value, nameof(Val)); }
   private string? _Val;
 
   /// <summary>
@@ -228,14 +228,14 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Gamma))]
-  public Boolean Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value, nameof(Gamma)); }
-  private Boolean _Gamma;
+  public Boolean? Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value, nameof(Gamma)); }
+  private Boolean? _Gamma;
 
   /// <summary>
   /// Indicates if inverse gamma correction is applied to the color.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.InverseGamma))]
-  public Boolean InverseGamma { get => _InverseGamma; set => UpdateField(ref _InverseGamma, value, nameof(InverseGamma)); }
-  private Boolean _InverseGamma;
+  public Boolean? InverseGamma { get => _InverseGamma; set => UpdateField(ref _InverseGamma, value, nameof(InverseGamma)); }
+  private Boolean? _InverseGamma;
 }

@@ -10,7 +10,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.XPosition))]
-  public string? XPosition { get => _XPosition; set => UpdateField(ref _XPosition, value, nameof(XPosition)); }
+  public string? XPosition { get => _XPosition; set => UpdateStringField(ref _XPosition, value, nameof(XPosition)); }
 
   private string? _XPosition;
   /// <summary>
@@ -18,7 +18,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.YPosition))]
-  public string? YPosition { get => _YPosition; set => UpdateField(ref _YPosition, value, nameof(YPosition)); }
+  public string? YPosition { get => _YPosition; set => UpdateStringField(ref _YPosition, value, nameof(YPosition)); }
 
   private string? _YPosition;
 }

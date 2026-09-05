@@ -106,7 +106,7 @@ public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>, IExtend
   [OpenXmlProperty(nameof(DXD.GroupShapeLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -102,7 +102,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
 
     modelElement.SetParent(Parent);
     if (modelItem is IUpdatableElement updatableModelItem)
-      updatableModelItem.SetBackstageObject(openXmlChildElement, null);
+      updatableModelItem.SetBackstageObject(openXmlChildElement);
 
     return (ItemType)modelItem!;
   }
@@ -128,7 +128,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       if (constructor != null)
       {
         Debug.WriteLine($"Invoking constructor with parameters for type {modelItemType.FullName}.");
-        modelObject = (ModelElement)constructor.Invoke([this, openXmlElement]);
+        modelObject = (ModelElement)constructor.Invoke(BindingFlags.DoNotWrapExceptions, null, [this, openXmlElement], null);
       }
       else
       {
@@ -151,7 +151,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <param name="context">An optional context object for the update operation.</param>
   protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
-    SetBackstageObject(openXmlCompositeElement, context);
+    SetBackstageObject(openXmlCompositeElement);
 
     foreach (var modelItem in this)
     {
@@ -189,11 +189,11 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   {
     if (modelItem is DMW.BookmarkStart)
       Debug.Assert(true);
-    var backstageElement = GetBackstageObject(null);
+    var backstageElement = GetBackstageObject();
     if (backstageElement is not DX.OpenXmlCompositeElement openXmlCompositeElement)
       throw new ApplicationException("Backstage element of content modelItem collection must be a OpenXmlCompositeElement");
 
-    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject(null) as DX.OpenXmlElement;
+    var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject() as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
       openXmlElement = modelItem.GetBackstageElement();

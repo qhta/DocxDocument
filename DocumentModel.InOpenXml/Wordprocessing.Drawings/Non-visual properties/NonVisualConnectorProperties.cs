@@ -19,7 +19,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
-    get => _ConnectionShapeLocks ??= GetProperty<ConnectionShapeLocks>(GetBackstageElement()?.ConnectionShapeLocks);
+    get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageElement()?.ConnectionShapeLocks);
     set => UpdateField(ref _ConnectionShapeLocks, value, nameof(ConnectionShapeLocks));
   }
 
@@ -32,7 +32,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
-    get => _StartConnection ??= GetProperty<ConnectionType>(GetBackstageElement()?.StartConnection);
+    get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageElement()?.StartConnection);
     set => UpdateField(ref _StartConnection, value, nameof(StartConnection));
   }
 
@@ -45,7 +45,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.EndConnection))]
   public ConnectionType? EndConnection
   {
-    get => _EndConnection ??= GetProperty<ConnectionType>(GetBackstageElement()?.EndConnection);
+    get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageElement()?.EndConnection);
     set => UpdateField(ref _EndConnection, value, nameof(EndConnection));
   }
 
@@ -58,7 +58,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

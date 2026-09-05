@@ -93,7 +93,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   [OpenXmlProperty(nameof(DXDD.PresentationOf.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

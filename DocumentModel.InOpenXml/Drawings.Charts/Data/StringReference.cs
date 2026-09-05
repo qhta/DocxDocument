@@ -16,8 +16,8 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetProperty<string>(GetBackstageElement()?.Formula);
-    set => UpdateField(ref _Formula, value, nameof(Formula));
+    get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
+    set => UpdateStringField(ref _Formula, value, nameof(Formula));
   }
 
   private string? _Formula;
@@ -29,7 +29,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]
   public StringCache? StringCache
   {
-    get => _StringCache ??= GetProperty<StringCache>(GetBackstageElement()?.StringCache);
+    get => GetProperty<StringCache>(ref _StringCache, GetBackstageElement()?.StringCache);
     set => UpdateField(ref _StringCache, value, nameof(StringCache));
   }
 

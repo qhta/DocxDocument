@@ -43,7 +43,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   [OpenXmlProperty(nameof(DXW.LevelOverride.Level))]
   public NumberingLevel? Level
   {
-    get => _Level ??= GetProperty<NumberingLevel>(GetBackstageElement()?.Level);
+    get => GetProperty<NumberingLevel>(ref _Level, GetBackstageElement()?.Level);
     set => UpdateField(ref _Level, value, nameof(Level));
   }
 

@@ -27,8 +27,8 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
-    get => _Style ??= GetProperty<string>(GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value, nameof(Style));
+    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    set => UpdateStringField(ref _Style, value, nameof(Style));
   }
   private string? _Style;
 
@@ -51,7 +51,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.FillColor))]
   public DMV.VmlColor? FillColor
   {
-    get => _FillColor ??= GetProperty<DMV.VmlColor>(GetBackstageElement()?.FillColor);
+    get => GetProperty<DMV.VmlColor>(ref _FillColor, GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value, nameof(FillColor));
   }
   private DMV.VmlColor? _FillColor;
@@ -75,7 +75,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.StrokeColor))]
   public DMV.VmlColor? StrokeColor
   {
-    get => _StrokeColor ??= GetProperty<DMV.VmlColor>(GetBackstageElement()?.StrokeColor);
+    get => GetProperty<DMV.VmlColor>(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
   }
   private DMV.VmlColor? _StrokeColor;
@@ -124,7 +124,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Fill))]
   public Fill? Fill
   {
-    get => _Fill ??= GetProperty<Fill>(GetBackstageElement()?.Fill);
+    get => GetProperty<Fill>(ref _Fill, GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value, nameof(Fill));
   }
   private Fill? _Fill;
@@ -136,7 +136,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ImageData))]
   public ImageData? ImageData
   {
-    get => _ImageData ??= GetProperty<ImageData>(GetBackstageElement()?.ImageData);
+    get => GetProperty<ImageData>(ref _ImageData, GetBackstageElement()?.ImageData);
     set => UpdateField(ref _ImageData, value, nameof(ImageData));
   }
   private ImageData? _ImageData;
@@ -148,7 +148,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Stroke))]
   public Stroke? Stroke
   {
-    get => _Stroke ??= GetProperty<Stroke>(GetBackstageElement()?.Stroke);
+    get => GetProperty<Stroke>(ref _Stroke, GetBackstageElement()?.Stroke);
     set => UpdateField(ref _Stroke, value, nameof(Stroke));
   }
   private Stroke? _Stroke;
@@ -160,7 +160,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.TextBox))]
   public TextBox? TextBox
   {
-    get => _TextBox ??= GetProperty<TextBox>(GetBackstageElement()?.TextBox);
+    get => GetProperty<TextBox>(ref _TextBox, GetBackstageElement()?.TextBox);
     set => UpdateField(ref _TextBox, value, nameof(TextBox));
   }
   private TextBox? _TextBox;
@@ -172,7 +172,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Shadow))]
   public Shadow? Shadow
   {
-    get => _Shadow ??= GetProperty<Shadow>(GetBackstageElement()?.Shadow);
+    get => GetProperty<Shadow>(ref _Shadow, GetBackstageElement()?.Shadow);
     set => UpdateField(ref _Shadow, value, nameof(Shadow));
   }
   private Shadow? _Shadow;
@@ -184,7 +184,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Skew))]
   public Skew? Skew
   {
-    get => _Skew ??= GetProperty<Skew>(GetBackstageElement()?.Skew);
+    get => GetProperty<Skew>(ref _Skew, GetBackstageElement()?.Skew);
     set => UpdateField(ref _Skew, value, nameof(Skew));
   }
   private Skew? _Skew;
@@ -196,7 +196,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extrusion))]
   public Extrusion? Extrusion
   {
-    get => _Extrusion ??= GetProperty<Extrusion>(GetBackstageElement()?.Extrusion);
+    get => GetProperty<Extrusion>(ref _Extrusion, GetBackstageElement()?.Extrusion);
     set => UpdateField(ref _Extrusion, value, nameof(Extrusion));
   }
   private Extrusion? _Extrusion;
@@ -208,7 +208,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Callout))]
   public Callout? Callout
   {
-    get => _Callout ??= GetProperty<Callout>(GetBackstageElement()?.Callout);
+    get => GetProperty<Callout>(ref _Callout, GetBackstageElement()?.Callout);
     set => UpdateField(ref _Callout, value, nameof(Callout));
   }
   private Callout? _Callout;
@@ -220,7 +220,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Lock))]
   public Lock? Lock
   {
-    get => _Lock ??= GetProperty<Lock>(GetBackstageElement()?.Lock);
+    get => GetProperty<Lock>(ref _Lock, GetBackstageElement()?.Lock);
     set => UpdateField(ref _Lock, value, nameof(Lock));
   }
   private Lock? _Lock;
@@ -232,7 +232,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMostRecentlyUsed))]
   public ColorMostRecentlyUsed? ColorMostRecentlyUsed
   {
-    get => _ColorMostRecentlyUsed ??= GetProperty<ColorMostRecentlyUsed>(GetBackstageElement()?.ColorMostRecentlyUsed);
+    get => GetProperty<ColorMostRecentlyUsed>(ref _ColorMostRecentlyUsed, GetBackstageElement()?.ColorMostRecentlyUsed);
     set => UpdateField(ref _ColorMostRecentlyUsed, value, nameof(ColorMostRecentlyUsed));
   }
   private ColorMostRecentlyUsed? _ColorMostRecentlyUsed;
@@ -244,7 +244,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMenu))]
   public ColorMenu? ColorMenu
   {
-    get => _ColorMenu ??= GetProperty<ColorMenu>(GetBackstageElement()?.ColorMenu);
+    get => GetProperty<ColorMenu>(ref _ColorMenu, GetBackstageElement()?.ColorMenu);
     set => UpdateField(ref _ColorMenu, value, nameof(ColorMenu));
   }
   private ColorMenu? _ColorMenu;

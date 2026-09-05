@@ -28,8 +28,8 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   [OpenXmlProperty(nameof(DXDC.StringPoint.NumericValue))]
   public string? NumericValue
   {
-    get => _NumericValue ??= GetProperty<string>(GetBackstageElement()?.NumericValue);
-    set => UpdateField(ref _NumericValue, value, nameof(NumericValue));
+    get => _NumericValue ??= GetStringProperty(GetBackstageElement()?.NumericValue);
+    set => UpdateStringField(ref _NumericValue, value, nameof(NumericValue));
   }
 
   private string? _NumericValue;

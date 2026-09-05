@@ -16,8 +16,8 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.BeginChar))]
   public string? BeginChar
   {
-    get => _BeginChar ??= GetProperty<string>(GetBackstageElement()?.BeginChar);
-    set => UpdateField(ref _BeginChar, value, nameof(BeginChar));
+    get => _BeginChar ??= GetStringProperty(GetBackstageElement()?.BeginChar);
+    set => UpdateStringField(ref _BeginChar, value, nameof(BeginChar));
   }
 
   private string? _BeginChar;
@@ -29,8 +29,8 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.SeparatorChar))]
   public string? SeparatorChar
   {
-    get => _SeparatorChar ??= GetProperty<string>(GetBackstageElement()?.SeparatorChar);
-    set => UpdateField(ref _SeparatorChar, value, nameof(SeparatorChar));
+    get => _SeparatorChar ??= GetStringProperty(GetBackstageElement()?.SeparatorChar);
+    set => UpdateStringField(ref _SeparatorChar, value, nameof(SeparatorChar));
   }
 
   private string? _SeparatorChar;
@@ -42,8 +42,8 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.EndChar))]
   public string? EndChar
   {
-    get => _EndChar ??= GetProperty<string>(GetBackstageElement()?.EndChar);
-    set => UpdateField(ref _EndChar, value, nameof(EndChar));
+    get => _EndChar ??= GetStringProperty(GetBackstageElement()?.EndChar);
+    set => UpdateStringField(ref _EndChar, value, nameof(EndChar));
   }
 
   private string? _EndChar;
@@ -82,7 +82,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => _ControlProperties ??= GetProperty<ControlProperties>(GetBackstageElement()?.ControlProperties);
+    get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value, nameof(ControlProperties));
   }
 

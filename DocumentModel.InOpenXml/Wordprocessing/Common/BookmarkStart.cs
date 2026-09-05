@@ -15,8 +15,8 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [DataMember]
   public string? Name
   {
-    get => _Name ??= GetProperty<string>(GetBackstageElement(), "Name");
-    set => UpdateField(ref _Name, value, nameof(Name));
+    get => GetStringProperty(ref _Name,GetBackstageElement(), "Name");
+    set => UpdateStringField(ref _Name, value, nameof(Name));
   }
   private string? _Name;
 

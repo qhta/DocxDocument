@@ -28,8 +28,8 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.EditingLanguage))]
   public string? EditingLanguage
   {
-    get => _EditingLanguage ??= GetProperty<string>(GetBackstageElement()?.EditingLanguage);
-    set => UpdateField(ref _EditingLanguage, value, nameof(EditingLanguage));
+    get => _EditingLanguage ??= GetStringProperty(GetBackstageElement()?.EditingLanguage);
+    set => UpdateStringField(ref _EditingLanguage, value, nameof(EditingLanguage));
   }
 
   private string? _EditingLanguage;

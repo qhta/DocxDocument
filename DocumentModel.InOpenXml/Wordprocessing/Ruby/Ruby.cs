@@ -16,7 +16,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyProperties))]
   public RubyProperties? RubyProperties
   {
-    get => _RubyProperties ??= GetProperty<RubyProperties>(GetBackstageElement()?.RubyProperties);
+    get => GetProperty<RubyProperties>(ref _RubyProperties, GetBackstageElement()?.RubyProperties);
     set => UpdateField(ref _RubyProperties, value, nameof(RubyProperties));
   }
 
@@ -29,7 +29,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyContent))]
   public IRubyContent? RubyContent
   {
-    get => _RubyContent ??= GetProperty<IRubyContent>(GetBackstageElement()?.RubyContent);
+    get => GetProperty<IRubyContent>(ref _RubyContent, GetBackstageElement()?.RubyContent);
     set => UpdateField(ref _RubyContent, value, nameof(RubyContent));
   }
 
@@ -42,7 +42,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyBase))]
   public RubyBase? RubyBase
   {
-    get => _RubyBase ??= GetProperty<RubyBase>(GetBackstageElement()?.RubyBase);
+    get => GetProperty<RubyBase>(ref _RubyBase, GetBackstageElement()?.RubyBase);
     set => UpdateField(ref _RubyBase, value, nameof(RubyBase));
   }
 

@@ -28,8 +28,8 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   [OpenXmlProperty(nameof(DXVO.ShapeIdMap.Data))]
   public string? Data
   {
-    get => _Data ??= GetProperty<string>(GetBackstageElement()?.Data);
-    set => UpdateField(ref _Data, value, nameof(Data));
+    get => _Data ??= GetStringProperty(GetBackstageElement()?.Data);
+    set => UpdateStringField(ref _Data, value, nameof(Data));
   }
 
   private string? _Data;

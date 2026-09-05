@@ -48,7 +48,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlProperty(nameof(DXDC.ChartShapeProperties.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => _Transform2D ??= GetProperty<Transform2D>(GetBackstageElement()?.Transform2D);
+    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
   }
 

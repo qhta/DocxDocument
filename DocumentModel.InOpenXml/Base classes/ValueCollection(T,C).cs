@@ -148,7 +148,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   }
 
   /// <summary>
-  /// Override of UpdateData that updates the attached OpenXmlCollection with current data. Returns false if the OpenXmlCollection is not attached.
+  /// Override of TryUpdateModelProperty that updates the attached OpenXmlCollection with current data. Returns false if the OpenXmlCollection is not attached.
   /// </summary>
   public override bool UpdateBackstageObject(object? context)
   {
@@ -165,7 +165,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   ///   Returns the wrapped OpenXml collection element instance, or null if not set.
   /// </summary>
   /// <returns>The OpenXml collection element instance, or null if not set.</returns>
-  public override object? GetBackstageObject(object? context)
+  public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
     return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetBackstageObject(context) as OpenXmlCollectionType;
   }

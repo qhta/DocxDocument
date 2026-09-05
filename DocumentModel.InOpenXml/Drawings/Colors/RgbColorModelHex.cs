@@ -20,6 +20,6 @@ public partial class RgbColorModelHex : DrawingsColorBase<DXD.RgbColorModelHex>,
   /// </remarks>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RgbColorModelHex.Val))]
-  public HexColor Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
-  private HexColor _value;
+  public HexColor? Value { get => _value; set => UpdateField(ref _value, value, nameof(Value)); }
+  private HexColor? _value;
 }

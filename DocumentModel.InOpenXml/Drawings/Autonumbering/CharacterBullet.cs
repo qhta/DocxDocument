@@ -15,8 +15,8 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   [OpenXmlProperty(nameof(DXD.CharacterBullet.Char))]
   public string? Char
   {
-    get => _Char ??= GetProperty<string>(GetBackstageElement()?.Char);
-    set => UpdateField(ref _Char, value, nameof(Char));
+    get => _Char ??= GetStringProperty(GetBackstageElement()?.Char);
+    set => UpdateStringField(ref _Char, value, nameof(Char));
   }
 
   private string? _Char;

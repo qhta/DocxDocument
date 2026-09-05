@@ -124,8 +124,8 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a flag indicating whether the object is rendered in grayscale.
  /// </summary>
- public Boolean Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value, nameof(Grayscale)); }
- private Boolean _Grayscale;
+ public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value, nameof(Grayscale)); }
+ private Boolean? _Grayscale;
 
  /// <summary>
  ///   Gets or sets an HSL (Hue, Saturation, Luminance) color effect.

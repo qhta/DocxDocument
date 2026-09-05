@@ -17,7 +17,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= GetProperty<LineProperties>(GetBackstageElement()?.Outline);
+    get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
 
@@ -69,7 +69,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Underline))]
   public LineProperties? Underline
   {
-    get => _Underline ??= GetProperty<LineProperties>(GetBackstageElement()?.Underline);
+    get => GetProperty<LineProperties>(ref _Underline, GetBackstageElement()?.Underline);
     set => UpdateField(ref _Underline, value, nameof(Underline));
   }
 

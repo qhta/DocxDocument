@@ -15,8 +15,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -41,8 +41,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SetDate))]
   public string? SetDate
   {
-    get => _SetDate ??= GetProperty<string>(GetBackstageElement()?.SetDate);
-    set => UpdateField(ref _SetDate, value, nameof(SetDate));
+    get => _SetDate ??= GetStringProperty(GetBackstageElement()?.SetDate);
+    set => UpdateStringField(ref _SetDate, value, nameof(SetDate));
   }
 
   private string? _SetDate;
@@ -54,8 +54,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Method))]
   public string? Method
   {
-    get => _Method ??= GetProperty<string>(GetBackstageElement()?.Method);
-    set => UpdateField(ref _Method, value, nameof(Method));
+    get => _Method ??= GetStringProperty(GetBackstageElement()?.Method);
+    set => UpdateStringField(ref _Method, value, nameof(Method));
   }
 
   private string? _Method;
@@ -67,8 +67,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value, nameof(Name));
+    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    set => UpdateStringField(ref _Name, value, nameof(Name));
   }
 
   private string? _Name;
@@ -80,8 +80,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SiteId))]
   public string? SiteId
   {
-    get => _SiteId ??= GetProperty<string>(GetBackstageElement()?.SiteId);
-    set => UpdateField(ref _SiteId, value, nameof(SiteId));
+    get => _SiteId ??= GetStringProperty(GetBackstageElement()?.SiteId);
+    set => UpdateStringField(ref _SiteId, value, nameof(SiteId));
   }
 
   private string? _SiteId;
@@ -93,8 +93,8 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ActionId))]
   public string? ActionId
   {
-    get => _ActionId ??= GetProperty<string>(GetBackstageElement()?.ActionId);
-    set => UpdateField(ref _ActionId, value, nameof(ActionId));
+    get => _ActionId ??= GetStringProperty(GetBackstageElement()?.ActionId);
+    set => UpdateStringField(ref _ActionId, value, nameof(ActionId));
   }
 
   private string? _ActionId;

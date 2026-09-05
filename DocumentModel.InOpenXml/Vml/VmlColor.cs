@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Vml;
+namespace DocumentModel.Vml;
 
 /// <summary>
 /// Represents a color value that can be specified as a hexadecimal RGB value or as a named theme color, and provides
@@ -54,7 +54,7 @@ public partial class VmlColor : ModelElement
   /// Name of the color, which can be used to specify a color by name, such as "Red", "Black", etc.
   /// If the color is not found in the PresetColors enumeration, an exception is raised.
   /// </summary>
-  public string? Name { get => _Name; set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name; set => UpdateStringField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>

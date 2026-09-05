@@ -41,8 +41,8 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Type))]
   public string? Type
   {
-    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
+    set => UpdateStringField(ref _Type, value, nameof(Type));
   }
 
   private string? _Type;
@@ -54,8 +54,8 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Gap))]
   public string? Gap
   {
-    get => _Gap ??= GetProperty<string>(GetBackstageElement()?.Gap);
-    set => UpdateField(ref _Gap, value, nameof(Gap));
+    get => _Gap ??= GetStringProperty(GetBackstageElement()?.Gap);
+    set => UpdateStringField(ref _Gap, value, nameof(Gap));
   }
 
   private string? _Gap;
@@ -93,8 +93,8 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Drop))]
   public string? Drop
   {
-    get => _Drop ??= GetProperty<string>(GetBackstageElement()?.Drop);
-    set => UpdateField(ref _Drop, value, nameof(Drop));
+    get => _Drop ??= GetStringProperty(GetBackstageElement()?.Drop);
+    set => UpdateStringField(ref _Drop, value, nameof(Drop));
   }
 
   private string? _Drop;
@@ -106,8 +106,8 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Distance))]
   public string? Distance
   {
-    get => _Distance ??= GetProperty<string>(GetBackstageElement()?.Distance);
-    set => UpdateField(ref _Distance, value, nameof(Distance));
+    get => _Distance ??= GetStringProperty(GetBackstageElement()?.Distance);
+    set => UpdateStringField(ref _Distance, value, nameof(Distance));
   }
 
   private string? _Distance;
@@ -132,8 +132,8 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Length))]
   public string? Length
   {
-    get => _Length ??= GetProperty<string>(GetBackstageElement()?.Length);
-    set => UpdateField(ref _Length, value, nameof(Length));
+    get => _Length ??= GetStringProperty(GetBackstageElement()?.Length);
+    set => UpdateStringField(ref _Length, value, nameof(Length));
   }
 
   private string? _Length;

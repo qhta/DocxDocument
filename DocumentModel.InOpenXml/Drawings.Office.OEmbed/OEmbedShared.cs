@@ -15,8 +15,8 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.SrcUrl))]
   public string? SrcUrl
   {
-    get => _SrcUrl ??= GetProperty<string>(GetBackstageElement()?.SrcUrl);
-    set => UpdateField(ref _SrcUrl, value, nameof(SrcUrl));
+    get => _SrcUrl ??= GetStringProperty(GetBackstageElement()?.SrcUrl);
+    set => UpdateStringField(ref _SrcUrl, value, nameof(SrcUrl));
   }
 
   private string? _SrcUrl;
@@ -28,8 +28,8 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.Type))]
   public string? Type
   {
-    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
+    set => UpdateStringField(ref _Type, value, nameof(Type));
   }
 
   private string? _Type;
@@ -41,8 +41,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList ??=
-      GetProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
 

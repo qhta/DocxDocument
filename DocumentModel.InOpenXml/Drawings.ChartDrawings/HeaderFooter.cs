@@ -53,7 +53,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddHeaderXsdstring))]
-  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= GetProperty<string>(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateField(ref _OddHeaderXsdString, value, nameof(OddHeaderXsdString)); }
+  public string? OddHeaderXsdString { get => _OddHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.OddHeaderXsdstring); set => UpdateStringField(ref _OddHeaderXsdString, value, nameof(OddHeaderXsdString)); }
 
   private string? _OddHeaderXsdString;
   /// <summary>
@@ -61,7 +61,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.OddFooterXsdstring))]
-  public string? OddFooterXsdString { get => _OddFooterXsdString ??= GetProperty<string>(GetBackstageElement()?.OddFooterXsdstring); set => UpdateField(ref _OddFooterXsdString, value, nameof(OddFooterXsdString)); }
+  public string? OddFooterXsdString { get => _OddFooterXsdString ??= GetStringProperty(GetBackstageElement()?.OddFooterXsdstring); set => UpdateStringField(ref _OddFooterXsdString, value, nameof(OddFooterXsdString)); }
 
   private string? _OddFooterXsdString;
   /// <summary>
@@ -69,7 +69,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenHeaderXsdstring))]
-  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= GetProperty<string>(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateField(ref _EvenHeaderXsdString, value, nameof(EvenHeaderXsdString)); }
+  public string? EvenHeaderXsdString { get => _EvenHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.EvenHeaderXsdstring); set => UpdateStringField(ref _EvenHeaderXsdString, value, nameof(EvenHeaderXsdString)); }
 
   private string? _EvenHeaderXsdString;
   /// <summary>
@@ -77,7 +77,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.EvenFooterXsdstring))]
-  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= GetProperty<string>(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateField(ref _EvenFooterXsdString, value, nameof(EvenFooterXsdString)); }
+  public string? EvenFooterXsdString { get => _EvenFooterXsdString ??= GetStringProperty(GetBackstageElement()?.EvenFooterXsdstring); set => UpdateStringField(ref _EvenFooterXsdString, value, nameof(EvenFooterXsdString)); }
 
   private string? _EvenFooterXsdString;
   /// <summary>
@@ -85,7 +85,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstHeaderXsdstring))]
-  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= GetProperty<string>(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateField(ref _FirstHeaderXsdString, value, nameof(FirstHeaderXsdString)); }
+  public string? FirstHeaderXsdString { get => _FirstHeaderXsdString ??= GetStringProperty(GetBackstageElement()?.FirstHeaderXsdstring); set => UpdateStringField(ref _FirstHeaderXsdString, value, nameof(FirstHeaderXsdString)); }
 
   private string? _FirstHeaderXsdString;
   /// <summary>
@@ -93,7 +93,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.FirstFooterXsdstring))]
-  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= GetProperty<string>(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateField(ref _FirstFooterXsdString, value, nameof(FirstFooterXsdString)); }
+  public string? FirstFooterXsdString { get => _FirstFooterXsdString ??= GetStringProperty(GetBackstageElement()?.FirstFooterXsdstring); set => UpdateStringField(ref _FirstFooterXsdString, value, nameof(FirstFooterXsdString)); }
 
   private string? _FirstFooterXsdString;
 }

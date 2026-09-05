@@ -24,8 +24,8 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Macro))]
   public string? Macro
   {
-    get => _Macro ??= GetProperty<string>(GetBackstageElement()?.Macro);
-    set => UpdateField(ref _Macro, value, nameof(Macro));
+    get => _Macro ??= GetStringProperty(GetBackstageElement()?.Macro);
+    set => UpdateStringField(ref _Macro, value, nameof(Macro));
   }
 
   private string? _Macro;
@@ -37,8 +37,8 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.TextLink))]
   public string? TextLink
   {
-    get => _TextLink ??= GetProperty<string>(GetBackstageElement()?.TextLink);
-    set => UpdateField(ref _TextLink, value, nameof(TextLink));
+    get => _TextLink ??= GetStringProperty(GetBackstageElement()?.TextLink);
+    set => UpdateStringField(ref _TextLink, value, nameof(TextLink));
   }
 
   private string? _TextLink;

@@ -15,8 +15,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -41,8 +41,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Weight))]
   public string? Weight
   {
-    get => _Weight ??= GetProperty<string>(GetBackstageElement()?.Weight);
-    set => UpdateField(ref _Weight, value, nameof(Weight));
+    get => _Weight ??= GetStringProperty(GetBackstageElement()?.Weight);
+    set => UpdateStringField(ref _Weight, value, nameof(Weight));
   }
 
   private string? _Weight;
@@ -54,7 +54,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Color))]
   public VmlColor? Color
   {
-    get => _Color ??= GetProperty<VmlColor>(GetBackstageElement()?.Color);
+    get => GetProperty<VmlColor>(ref _Color, GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 
@@ -67,8 +67,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Opacity))]
   public string? Opacity
   {
-    get => _Opacity ??= GetProperty<string>(GetBackstageElement()?.Opacity);
-    set => UpdateField(ref _Opacity, value, nameof(Opacity));
+    get => _Opacity ??= GetStringProperty(GetBackstageElement()?.Opacity);
+    set => UpdateStringField(ref _Opacity, value, nameof(Opacity));
   }
 
   private string? _Opacity;
@@ -93,8 +93,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Miterlimit))]
   public string? MiterLimit
   {
-    get => _MiterLimit ??= GetProperty<string>(GetBackstageElement()?.Miterlimit);
-    set => UpdateField(ref _MiterLimit, value, nameof(MiterLimit));
+    get => _MiterLimit ??= GetStringProperty(GetBackstageElement()?.Miterlimit);
+    set => UpdateStringField(ref _MiterLimit, value, nameof(MiterLimit));
   }
 
   private string? _MiterLimit;
@@ -132,8 +132,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.DashStyle))]
   public string? DashStyle
   {
-    get => _DashStyle ??= GetProperty<string>(GetBackstageElement()?.DashStyle);
-    set => UpdateField(ref _DashStyle, value, nameof(DashStyle));
+    get => _DashStyle ??= GetStringProperty(GetBackstageElement()?.DashStyle);
+    set => UpdateStringField(ref _DashStyle, value, nameof(DashStyle));
   }
 
   private string? _DashStyle;
@@ -158,8 +158,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Source))]
   public string? Source
   {
-    get => _Source ??= GetProperty<string>(GetBackstageElement()?.Source);
-    set => UpdateField(ref _Source, value, nameof(Source));
+    get => _Source ??= GetStringProperty(GetBackstageElement()?.Source);
+    set => UpdateStringField(ref _Source, value, nameof(Source));
   }
 
   private string? _Source;
@@ -184,8 +184,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.ImageSize))]
   public string? ImageSize
   {
-    get => _ImageSize ??= GetProperty<string>(GetBackstageElement()?.ImageSize);
-    set => UpdateField(ref _ImageSize, value, nameof(ImageSize));
+    get => _ImageSize ??= GetStringProperty(GetBackstageElement()?.ImageSize);
+    set => UpdateStringField(ref _ImageSize, value, nameof(ImageSize));
   }
 
   private string? _ImageSize;
@@ -210,7 +210,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Color2))]
   public VmlColor? Color2
   {
-    get => _Color2 ??= GetProperty<VmlColor>(GetBackstageElement()?.Color2);
+    get => GetProperty<VmlColor>(ref _Color2, GetBackstageElement()?.Color2);
     set => UpdateField(ref _Color2, value, nameof(Color2));
   }
 
@@ -301,8 +301,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Href))]
   public string? Href
   {
-    get => _Href ??= GetProperty<string>(GetBackstageElement()?.Href);
-    set => UpdateField(ref _Href, value, nameof(Href));
+    get => _Href ??= GetStringProperty(GetBackstageElement()?.Href);
+    set => UpdateStringField(ref _Href, value, nameof(Href));
   }
 
   private string? _Href;
@@ -314,8 +314,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.AlternateImageReference))]
   public string? AlternateImageReference
   {
-    get => _AlternateImageReference ??= GetProperty<string>(GetBackstageElement()?.AlternateImageReference);
-    set => UpdateField(ref _AlternateImageReference, value, nameof(AlternateImageReference));
+    get => _AlternateImageReference ??= GetStringProperty(GetBackstageElement()?.AlternateImageReference);
+    set => UpdateStringField(ref _AlternateImageReference, value, nameof(AlternateImageReference));
   }
 
   private string? _AlternateImageReference;
@@ -327,8 +327,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.Title))]
   public string? Title
   {
-    get => _Title ??= GetProperty<string>(GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value, nameof(Title));
+    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    set => UpdateStringField(ref _Title, value, nameof(Title));
   }
 
   private string? _Title;
@@ -353,8 +353,8 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.RelationshipId))]
   public string? RelationshipId
   {
-    get => _RelationshipId ??= GetProperty<string>(GetBackstageElement()?.RelationshipId);
-    set => UpdateField(ref _RelationshipId, value, nameof(RelationshipId));
+    get => _RelationshipId ??= GetStringProperty(GetBackstageElement()?.RelationshipId);
+    set => UpdateStringField(ref _RelationshipId, value, nameof(RelationshipId));
   }
 
   private string? _RelationshipId;
@@ -379,7 +379,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.LeftStroke))]
   public StrokeChildType? LeftStroke
   {
-    get => _LeftStroke ??= GetProperty<StrokeChildType>(GetBackstageElement()?.LeftStroke);
+    get => GetProperty<StrokeChildType>(ref _LeftStroke, GetBackstageElement()?.LeftStroke);
     set => UpdateField(ref _LeftStroke, value, nameof(LeftStroke));
   }
 
@@ -392,7 +392,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.TopStroke))]
   public StrokeChildType? TopStroke
   {
-    get => _TopStroke ??= GetProperty<StrokeChildType>(GetBackstageElement()?.TopStroke);
+    get => GetProperty<StrokeChildType>(ref _TopStroke, GetBackstageElement()?.TopStroke);
     set => UpdateField(ref _TopStroke, value, nameof(TopStroke));
   }
 
@@ -405,7 +405,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.RightStroke))]
   public StrokeChildType? RightStroke
   {
-    get => _RightStroke ??= GetProperty<StrokeChildType>(GetBackstageElement()?.RightStroke);
+    get => GetProperty<StrokeChildType>(ref _RightStroke, GetBackstageElement()?.RightStroke);
     set => UpdateField(ref _RightStroke, value, nameof(RightStroke));
   }
 
@@ -418,7 +418,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.BottomStroke))]
   public StrokeChildType? BottomStroke
   {
-    get => _BottomStroke ??= GetProperty<StrokeChildType>(GetBackstageElement()?.BottomStroke);
+    get => GetProperty<StrokeChildType>(ref _BottomStroke, GetBackstageElement()?.BottomStroke);
     set => UpdateField(ref _BottomStroke, value, nameof(BottomStroke));
   }
 
@@ -431,7 +431,7 @@ public partial class Stroke: ModelElement<DXV.Stroke>
   [OpenXmlProperty(nameof(DXV.Stroke.ColumnStroke))]
   public StrokeChildType? ColumnStroke
   {
-    get => _ColumnStroke ??= GetProperty<StrokeChildType>(GetBackstageElement()?.ColumnStroke);
+    get => GetProperty<StrokeChildType>(ref _ColumnStroke, GetBackstageElement()?.ColumnStroke);
     set => UpdateField(ref _ColumnStroke, value, nameof(ColumnStroke));
   }
 

@@ -1,9 +1,6 @@
-using DocumentFormat.OpenXml.Features;
-using DocumentFormat.OpenXml.Spreadsheet;
-
 using DocumentModel.BaseConverters;
 
-using Qhta.OpenXmlTools;
+using StringConverter = DocumentModel.OpenXml.StringConverter;
 
 #pragma warning disable CS0659
 namespace DocumentModel;
@@ -89,7 +86,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
     }
 
-    var updatableElement = ((IUpdatableElement)this).GetBackstageObject(null);
+    var updatableElement = ((IUpdatableElement)this).GetBackstageObject();
     if (updatableElement != null)
       UpdateData(updatableElement, "Copy");
   }
@@ -261,10 +258,76 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (modelValue is ModelElement modelElement)
       modelElement.Parent = this;
     if (modelValue is IUpdatableElement updatable)
-      updatable.SetBackstageObject(openXmlElement, null);
+      updatable.SetBackstageObject(openXmlElement);
     return modelValue;
   }
 
+
+
+  /// <summary>
+  /// Convert an object of the OpenXmlElement property to ModelType.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+    if (valProperty != null)
+    {
+      var valValue = valProperty.GetValue(openXmlElement);
+      if (valValue != null)
+        return GetProperty<ModelType>(ref field, valValue);
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Convert an object of the OpenXmlElement property to ModelType.
+  /// </summary>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected string? GetStringProperty(ref String? field, DX.OpenXmlElement? openXmlElement, string propertyName)
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+    if (valProperty != null)
+    {
+      var valValue = valProperty.GetValue(openXmlElement);
+      if (valValue != null)
+        return GetProperty(ref field, valValue);
+    }
+    return null;
+  }
+  /// <summary>
+  /// Convert a value of the OpenXml value to ModelType.
+  /// </summary>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="openXmlValue">The OpenXml value to convert.</param>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: class
+  {
+    if (openXmlValue == null)
+      return null;
+
+    var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
+    if (modelValue is ModelElement modelElement)
+      modelElement.Parent = this;
+    if (modelValue is IUpdatableElement updatable)
+      updatable.SetBackstageObject(openXmlValue);
+    field = (ModelType?)modelValue;
+    return (ModelType?)modelValue;
+  }
   /// <summary>
   /// Convert a value of the OpenXmlElement property to ModelType.
   /// </summary>
@@ -288,47 +351,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   }
 
   /// <summary>
-  /// Convert an object of the OpenXmlElement property to ModelType.
-  /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
-  /// <param name="propertyName">The name of the property associated with the value.</param>
-  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
-  {
-    if (openXmlElement == null)
-      return null;
-
-    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
-    if (valProperty != null)
-    {
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
-        return GetProperty<ModelType>(valValue);
-    }
-    return null;
-  }
-
-  /// <summary>
-  /// Convert a value of the OpenXml value to ModelType.
-  /// </summary>
-  /// <param name="openXmlValue">The OpenXml value to convert.</param>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(object? openXmlValue) where ModelType: class
-  {
-    if (openXmlValue == null)
-      return null;
-
-    var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
-    if (modelValue is ModelElement modelElement)
-      modelElement.Parent = this;
-    if (modelValue is IUpdatableElement updatable)
-      updatable.SetBackstageObject(openXmlValue, null);
-    return (ModelType?)modelValue;
-  }
-
-  /// <summary>
   /// Convert a value of the OpenXml value to ModelType.
   /// </summary>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
@@ -339,12 +361,22 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (openXmlValue == null)
       return null;
 
-    var modelValue = OpenXmlModelConverter.ConvertFrom(openXmlValue, typeof(ModelType));
-    if (modelValue is ModelElement modelElement)
-      modelElement.Parent = this;
-    if (modelValue is IUpdatableElement updatable)
-      updatable.SetBackstageObject(openXmlValue, null);
+    var modelValue = SimpleValueConverter.ConvertFrom(openXmlValue, typeof(ModelType));
     return (ModelType?)modelValue;
+  }
+
+  /// <summary>
+  /// Convert a value of the OpenXml value to ModelType.
+  /// </summary>
+  /// <param name="openXmlValue">The OpenXml value to convert.</param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected string? GetStringProperty(object? openXmlValue)
+  {
+    if (openXmlValue == null)
+      return null;
+
+    var modelValue = StringConverter.ConvertFrom(openXmlValue);
+    return (String?)modelValue;
   }
 
   /// <summary>
@@ -352,23 +384,24 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <remarks>This method is typically used in property setters to implement the INotifyPropertyChanged
   /// pattern. The property change notification is only raised if the field value actually changes.</remarks>
-  /// <param name = "fieldValue">A reference to the field to be updated. The field will be set to <paramref name = "newValue"/> if its current value
-  /// is not equal to <paramref name = "newValue"/>.</param>
-  /// <param name = "newValue">The new value to assign to the field. If the value differs from the current field value, the field is updated and
+  /// <param name = "field">A reference to the field to be updated. The field will be set to <paramref name = "value"/> if its current value
+  /// is not equal to <paramref name = "value"/>.</param>
+  /// <param name = "value">The new value to assign to the field. If the value differs from the current field value, the field is updated and
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateField<FieldType>(ref FieldType? fieldValue, FieldType? newValue, string propertyName)
+  protected void UpdateField<FieldType>(ref FieldType? field, FieldType? value, string propertyName) 
   {
+    object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
-      newValue = default;
-    if (!Equals(fieldValue, newValue))
+      newValue = (string?)null;
+    if (!Equals(field, newValue))
     {
-      var oldValue = fieldValue;
-      if (fieldValue is IChildItem oldChild && oldChild.Parent == this)
+      var oldValue = field;
+      if (field is IChildItem oldChild && oldChild.Parent == this)
         oldChild.SetParent(null);
       DXPP.WordprocessingDocument? oldWordprocessingDocument = null;
-      if (fieldValue is IWordprocessingDocumentAware oldWDAValue && oldWDAValue.WordprocessingDocument != null)
+      if (field is IWordprocessingDocumentAware oldWDAValue && oldWDAValue.WordprocessingDocument != null)
       {
         oldWordprocessingDocument = oldWDAValue.WordprocessingDocument;
         oldWDAValue.Detach();
@@ -376,8 +409,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       else
         oldWordprocessingDocument = (this as IWordprocessingDocumentAware)?.WordprocessingDocument;
 
-      fieldValue = newValue;
-      if (fieldValue is IChildItem newChild && newChild.Parent == null)
+      field = (FieldType?)newValue;
+      if (field is IChildItem newChild && newChild.Parent == null)
         newChild.SetParent(this);
       if (!IsLoading && newValue is IWordprocessingDocumentAware newWDAValue && oldWordprocessingDocument != null)
         newWDAValue.AttachAndUpdate(oldWordprocessingDocument);
@@ -392,27 +425,54 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
 
       if (!IsLoading)
       {
-        bool updated = false;
         if (this is IWordprocessingDocumentAware wordprocessingDocumentAware)
         {
           var wordprocessingDocument = wordprocessingDocumentAware.WordprocessingDocument;
           if (wordprocessingDocument != null)
           {
             wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
-            updated = true;
           }
         }
-        if (!updated)
+        var backstageObject = GetBackstageObject("UpdateField");
+        if (backstageObject != null)
         {
-          var backstageObject = ((IUpdatableElement)this).GetBackstageObject("UpdateField");
-          if (backstageObject != null)
-            UpdateData(backstageObject, "UpdateField");
+          var propertyInfo = this.GetType().GetProperty(propertyName);
+          if (propertyInfo != null)
+          {
+            DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
+            if (propertyName == "ParagraphProperties")
+              Debug.Assert(true);
+            OpenXmlModelConverter.TryUpdateModelProperty(this, propertyInfo, backstageObject,
+              backstageObject.GetType(), newValue);
+          }
         }
       }
     }
-
   }
+  /// <summary>
+  /// Updates the specified field with a new value and raises a property change notification if the value has changed.
+  /// </summary>
+  /// <remarks>This method is typically used in property setters to implement the INotifyPropertyChanged
+  /// pattern. The property change notification is only raised if the field value actually changes.</remarks>
+  /// <param name = "fieldValue">A reference to the field to be updated. The field will be set to <paramref name = "newValue"/> if its current value
+  /// is not equal to <paramref name = "newValue"/>.</param>
+  /// <param name = "newValue">The new value to assign to the field. If the value differs from the current field value, the field is updated and
+  /// a property change notification is triggered.</param>
+  /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
+  /// notification.</param>
+  protected void UpdateStringField(ref string? fieldValue, string? newValue, string propertyName)
+  {
+    if (newValue is string stringValue && stringValue.Length == 0)
+      newValue = null;
+    if (!Equals(fieldValue, newValue))
+    {
+      var oldValue = fieldValue;
 
+      fieldValue = newValue;
+      if (IsNotificationEnabled)
+        NotifyPropertyChanged(propertyName, oldValue, newValue);
+    }
+  }
   #region INotificationSource implementation
 
   /// <summary>
@@ -568,7 +628,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <exception cref="NotImplementedException"></exception>
   public virtual bool LoadBackstageData(object? context)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(context);
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject();
     if (updatedObject != null)
     {
       return LoadData(updatedObject, context);
@@ -610,7 +670,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (IsLoaded)
       return false;
     SetIsLoading(true);
-    SetBackstageObject(openXmlObject, context);
+    SetBackstageObject(openXmlObject);
     OpenXmlModelConverter.LoadData(this, openXmlObject);
     SetIsLoading(false);
     SetIsLoaded(true);
@@ -624,7 +684,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <returns>True if the data was successfully updated; otherwise, false.</returns>
   public virtual bool UpdateBackstageObject(object? context)
   {
-    var updatedObject = ((IUpdatableElement)this).GetBackstageObject(context);
+    var updatedObject = ((IUpdatableElement)this).GetBackstageObject();
     if (updatedObject != null)
     {
       UpdateData(updatedObject, context);
@@ -647,7 +707,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     var openXmlType = openXmlObject.GetType();
     var result = OpenXmlModelConverter.UpdateData(this, openXmlObject, openXmlType);
-    DiagnosticTools.CountDirectCall(typeof(ModelElement), "UpdateData", $"Updating {openXmlType.Name}");
+    DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {openXmlType.Name}");
     return result;
   }
 
@@ -660,7 +720,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <param name="context">An optional context object that can be used to pass additional information for the update operation.</param>
   public virtual void UpdatePropertyData(string propertyName, object? context)
   {
-    var updatableObject = ((IUpdatableElement)this).GetBackstageObject(context);
+    var updatableObject = ((IUpdatableElement)this).GetBackstageObject();
     if (updatableObject == null)
       return;
 
@@ -673,7 +733,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     if (openXmlProperty == null)
       return;
 
-    OpenXmlModelConverter.UpdateOpenXmlProperty(this, modelProperty, updatableObject, openXmlProperty);
+    OpenXmlModelConverter.TryUpdateOpenXmlProperty(this, modelProperty, updatableObject, openXmlProperty);
   }
 
   ///// <summary>
@@ -686,15 +746,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="element">The Open XML element or other object to associate with this model element. Can be null to clear the current association.</param>
   /// <param name="context">The context in which to set the updatable element.</param>
-  public void SetBackstageObject(object? element, object? context)
+  public void SetBackstageObject(object? element, [CallerMemberName] string context = "")
   {
-    //if (element is DX.OpenXmlElement openXmlElement)
-    //{
-    //  if (!TypeFeatures.ContainsKey(openXmlElement.GetType()))
-    //  {
-    //    TypeFeatures.Add(openXmlElement.GetType(), openXmlElement.Features);
-    //  }
-    //}
     _BackstageObject = element;
   }
 
@@ -718,7 +771,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns></returns>
-  public virtual DX.OpenXmlElement? GetBackstageElement(object? context = null) => null;
+  public virtual DX.OpenXmlElement? GetBackstageElement([CallerMemberName] string context = "") => null;
 
   /// <summary>
   /// Gets the underlying Open XML element in the specified context.
@@ -729,7 +782,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// </summary>
   /// <param name="context">The context in which to retrieve the updatable element.</param>
   /// <returns>The underlying Open XML element or other object that represents the data source for this model, or null if no updatable element is associated.</returns>
-  public virtual object? GetBackstageObject(object? context) =>  _BackstageObject;
+  public virtual object? GetBackstageObject([CallerMemberName] string context = "") =>  _BackstageObject;
 
   /// <summary>
   /// Parent object that contains this item.

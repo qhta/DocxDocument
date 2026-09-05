@@ -39,8 +39,8 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Underflow))]
   public string? Underflow
   {
-    get => _Underflow ??= GetProperty<string>(GetBackstageElement()?.Underflow);
-    set => UpdateField(ref _Underflow, value, nameof(Underflow));
+    get => _Underflow ??= GetStringProperty(GetBackstageElement()?.Underflow);
+    set => UpdateStringField(ref _Underflow, value, nameof(Underflow));
   }
 
   private string? _Underflow;
@@ -52,8 +52,8 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Overflow))]
   public string? Overflow
   {
-    get => _Overflow ??= GetProperty<string>(GetBackstageElement()?.Overflow);
-    set => UpdateField(ref _Overflow, value, nameof(Overflow));
+    get => _Overflow ??= GetStringProperty(GetBackstageElement()?.Overflow);
+    set => UpdateStringField(ref _Overflow, value, nameof(Overflow));
   }
 
   private string? _Overflow;
@@ -65,8 +65,8 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.Xsddouble))]
   public string? Xsddouble
   {
-    get => _Xsddouble ??= GetProperty<string>(GetBackstageElement()?.Xsddouble);
-    set => UpdateField(ref _Xsddouble, value, nameof(Xsddouble));
+    get => _Xsddouble ??= GetStringProperty(GetBackstageElement()?.Xsddouble);
+    set => UpdateStringField(ref _Xsddouble, value, nameof(Xsddouble));
   }
 
   private string? _Xsddouble;
@@ -78,8 +78,8 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   [OpenXmlProperty(nameof(DXO16DCD.Binning.BinCountXsdunsignedInt))]
   public string? BinCountXsdunsignedInt
   {
-    get => _BinCountXsdunsignedInt ??= GetProperty<string>(GetBackstageElement()?.BinCountXsdunsignedInt);
-    set => UpdateField(ref _BinCountXsdunsignedInt, value, nameof(BinCountXsdunsignedInt));
+    get => _BinCountXsdunsignedInt ??= GetStringProperty(GetBackstageElement()?.BinCountXsdunsignedInt);
+    set => UpdateStringField(ref _BinCountXsdunsignedInt, value, nameof(BinCountXsdunsignedInt));
   }
 
   private string? _BinCountXsdunsignedInt;

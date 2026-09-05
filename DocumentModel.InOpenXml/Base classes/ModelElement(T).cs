@@ -16,14 +16,10 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   protected ModelElement()
   {
-    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
-    if (_HasDirectAccess)
+    if (!typeof(OpenXmlType).IsAbstract)
     {
-      if (!typeof(OpenXmlType).IsAbstract)
-      {
-        var openXmlElement = Activator.CreateInstance<OpenXmlType>();
-        SetBackstageObject(openXmlElement, null);
-      }
+      var openXmlElement = Activator.CreateInstance<OpenXmlType>();
+      SetBackstageObject(openXmlElement);
     }
   }
 
@@ -33,7 +29,11 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if the element has no parent.</param>
   protected ModelElement(ModelElement parent) : base(parent)
   {
-    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
+    if (!typeof(OpenXmlType).IsAbstract)
+    {
+      var openXmlElement = Activator.CreateInstance<OpenXmlType>();
+      SetBackstageObject(openXmlElement);
+    }
   }
 
   /// <summary>
@@ -43,8 +43,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
   protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
-    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
-    SetBackstageObject((OpenXmlType?)openXmlElement, null);
+    SetBackstageObject((OpenXmlType?)openXmlElement);
   }
 
 
@@ -54,8 +53,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name = "openXmlElement">The OpenXml element to wrap and synchronize with. It can't be null</param>
   protected ModelElement(DX.OpenXmlElement openXmlElement)
   {
-    _HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
-    SetBackstageObject((OpenXmlType)openXmlElement, null);
+    SetBackstageObject((OpenXmlType)openXmlElement);
   }
 
   /// <summary>
@@ -67,7 +65,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   ///  Sets the underlying Open XML element as a DataSource.
   /// </summary>
   /// <param name="dataSource">The data source to set.</param>
-  public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource, "DataSource");
+  public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource);
 
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
@@ -90,7 +88,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public override OpenXmlType? GetBackstageElement(object? context = null)
+  public override OpenXmlType? GetBackstageElement([CallerMemberName] string context = "")
   {
     var openXmlElement = base.GetBackstageObject(context) as OpenXmlType;
     if (openXmlElement == null)
@@ -103,7 +101,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
       if (openXmlItemType.IsAbstract)
         return null;
       openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlType;
-      base.SetBackstageObject(openXmlElement, context);
+      base.SetBackstageObject(openXmlElement);
     }
     return openXmlElement;
   }
@@ -113,7 +111,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {
-    var updatableObject = GetBackstageObject(context);
+    var updatableObject = GetBackstageObject();
     if (updatableObject != null)
     {
       LoadData(updatableObject, context);
@@ -134,7 +132,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     // throw new ApplicationException("The provided object is not of the expected OpenXmlType.");
     if (HasDirectAccess)
     {
-      SetBackstageObject(openXmlElement, "TryLoadData");
+      SetBackstageObject(openXmlElement);
       return true;
     }
     return base.LoadData(openXmlElement, context);
@@ -145,7 +143,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   public override bool UpdateBackstageObject(object? context)
   {
-    var updatableObject = GetBackstageObject(context);
+    var updatableObject = GetBackstageObject();
     if (updatableObject != null)
     {
       UpdateData(updatableObject, context);
@@ -159,18 +157,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
-  public bool HasDirectAccess => _HasDirectAccess;
-
-  /// <summary>
-  /// Indicates whether the model element has direct access to its underlying OpenXml element, allowing for direct manipulation of the OpenXml data without going through the model's data binding and synchronization mechanisms.
-  /// </summary>
-  protected bool _HasDirectAccess;
-
-  ///// <summary>
-  ///// Sets the HasDirectAccess property to the specified value, indicating whether the model element has direct access to its underlying OpenXml element.
-  ///// </summary>
-  ///// <param name="value"></param>
-  //public void SetHasDirectAccess(bool value) => _HasDirectAccess = value;
+  public bool HasDirectAccess  => ModelTypeMapping.HasDirectAccess(this.GetType());
 
   /// <summary>
   /// Gets the next ModelElement in the collection or sequence, based on the current element's position within its parent collection or OpenXml structure. Returns null if there is no next element.

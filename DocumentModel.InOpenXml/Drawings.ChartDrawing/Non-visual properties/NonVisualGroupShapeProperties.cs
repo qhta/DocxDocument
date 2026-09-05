@@ -15,8 +15,7 @@ public partial class NonVisualGroupShapeProperties: ModelElement<DXDCD.NonVisual
   [OpenXmlProperty(nameof(DXDCD.NonVisualGroupShapeProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => _NonVisualDrawingProperties ??=
-      GetProperty<NonVisualDrawingProperties>(GetBackstageElement()?.NonVisualDrawingProperties);
+    get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
   }
 
@@ -29,8 +28,7 @@ public partial class NonVisualGroupShapeProperties: ModelElement<DXDCD.NonVisual
   [OpenXmlProperty(nameof(DXDCD.NonVisualGroupShapeProperties.NonVisualGroupShapeDrawingProperties))]
   public NonVisualGroupShapeDrawingProperties? NonVisualGroupShapeDrawingProperties
   {
-    get => _NonVisualGroupShapeDrawingProperties ??=
-      GetProperty<NonVisualGroupShapeDrawingProperties>(GetBackstageElement()?.NonVisualGroupShapeDrawingProperties);
+    get => GetProperty<NonVisualGroupShapeDrawingProperties>(ref _NonVisualGroupShapeDrawingProperties, GetBackstageElement()?.NonVisualGroupShapeDrawingProperties);
     set => UpdateField(ref _NonVisualGroupShapeDrawingProperties, value, nameof(NonVisualGroupShapeDrawingProperties));
   }
 

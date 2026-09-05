@@ -8,8 +8,15 @@ using Microsoft.CodeAnalysis.CSharp.Syntax;
 namespace DocumentModel.InOpenXml.Generators;
 
 [Generator]
+/// <summary>
+/// Generates model type metadata used to populate the runtime model type registry.
+/// </summary>
 public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 {
+  /// <summary>
+  /// Configures the incremental source generation pipeline.
+  /// </summary>
+  /// <param name="context">The source generator initialization context.</param>
   public void Initialize(IncrementalGeneratorInitializationContext context)
   {
     var classSymbols = context.SyntaxProvider.CreateSyntaxProvider(
@@ -21,6 +28,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       Emit(sourceContext, symbols));
   }
 
+  /// <summary>
+  /// Emits the generated registrar source file for all discovered model types.
+  /// </summary>
+  /// <param name="context">The source production context used to add generated sources.</param>
+  /// <param name="symbols">The collected candidate type symbols.</param>
   private static void Emit(SourceProductionContext context, IReadOnlyList<INamedTypeSymbol?> symbols)
   {
     var uniqueSymbols = new HashSet<INamedTypeSymbol>(SymbolEqualityComparer.Default);
@@ -160,6 +172,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     context.AddSource("GeneratedModelTypeInfoRegistrar.g.cs", source.ToString());
   }
 
+  /// <summary>
+  /// Creates generated property metadata entries for a model type.
+  /// </summary>
+  /// <param name="typeSymbol">The model type symbol to inspect.</param>
+  /// <returns>A sequence of generated property metadata entries.</returns>
   private static IEnumerable<GeneratedModelPropertyInfo> GetModelPropertyInfos(INamedTypeSymbol typeSymbol)
   {
     var contentPropertyName = GetContentPropertyName(typeSymbol);
@@ -168,7 +185,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     {
       if (property.IsStatic)
         continue;
-
+      if (property.IsIndexer)
+        continue;
       var generated = new GeneratedModelPropertyInfo
       {
         Name = property.Name
@@ -228,6 +246,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     }
   }
 
+  /// <summary>
+  /// Enumerates public instance properties declared on a type and its base types.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>A sequence of unique public instance properties.</returns>
   private static IEnumerable<IPropertySymbol> GetPublicInstanceProperties(INamedTypeSymbol typeSymbol)
   {
     var seenNames = new HashSet<string>(System.StringComparer.Ordinal);
@@ -250,6 +273,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     }
   }
 
+  /// <summary>
+  /// Determines whether source can be generated for a type symbol.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to evaluate.</param>
+  /// <returns><see langword="true"/> when generation is allowed; otherwise, <see langword="false"/>.</returns>
   private static bool CanGenerateFor(INamedTypeSymbol typeSymbol)
   {
     if (typeSymbol.TypeKind != TypeKind.Class)
@@ -275,6 +303,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return true;
   }
 
+  /// <summary>
+  /// Determines whether a type and all containing types are accessible for generation.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to evaluate.</param>
+  /// <returns><see langword="true"/> when the type is public or internal in its full containment chain; otherwise, <see langword="false"/>.</returns>
   private static bool IsTypeAccessible(INamedTypeSymbol typeSymbol)
   {
     bool IsAllowed(Accessibility a)
@@ -294,6 +327,13 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return true;
   }
 
+  /// <summary>
+  /// Determines whether a property should be treated as serializable model content.
+  /// </summary>
+  /// <param name="property">The property to evaluate.</param>
+  /// <param name="hasXmlIgnore">Whether the property has an XML ignore attribute.</param>
+  /// <param name="hasDataMember">Whether the property has a data member attribute.</param>
+  /// <returns><see langword="true"/> when the property is serializable; otherwise, <see langword="false"/>.</returns>
   private static bool IsSerializableProperty(IPropertySymbol property, bool hasXmlIgnore, bool hasDataMember)
   {
     var canRead = property.GetMethod is not null;
@@ -304,6 +344,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return canRead && (canWrite || isEnumerable) && !isIndexer && !hasXmlIgnore && hasDataMember;
   }
 
+  /// <summary>
+  /// Determines whether a type can be represented as a simple XML value.
+  /// </summary>
+  /// <param name="type">The type to evaluate.</param>
+  /// <returns><see langword="true"/> when the type is simple; otherwise, <see langword="false"/>.</returns>
   private static bool IsSimpleType(ITypeSymbol type)
   {
     if (type.IsValueType || type.SpecialType == SpecialType.System_String)
@@ -318,6 +363,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return false;
   }
 
+  /// <summary>
+  /// Gets the configured measure unit value from a property attribute.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The configured measure unit value, or <see langword="null"/> when not specified.</returns>
   private static int? GetMeasureUnitValue(IPropertySymbol property)
   {
     var measureUnitAttribute = property.GetAttributes()
@@ -333,6 +383,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return System.Convert.ToInt32(value);
   }
 
+  /// <summary>
+  /// Gets the update method name configured on a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The configured update method name, or <see langword="null"/> when not configured.</returns>
   private static string? GetUpdateMethodName(IPropertySymbol property)
   {
     var updateMethodAttribute = property.GetAttributes()
@@ -344,6 +399,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return updateMethodAttribute.ConstructorArguments[0].Value as string;
   }
 
+  /// <summary>
+  /// Gets the load method name configured on a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The configured load method name, or <see langword="null"/> when not configured.</returns>
   private static string? GetLoadMethodName(IPropertySymbol property)
   {
     if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlLoadDataAttribute", out var loadMethodAttribute) ||
@@ -353,6 +413,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return loadMethodAttribute.ConstructorArguments[0].Value as string;
   }
 
+  /// <summary>
+  /// Determines whether a type is enumerable, excluding strings.
+  /// </summary>
+  /// <param name="type">The type to inspect.</param>
+  /// <returns><see langword="true"/> when the type is enumerable; otherwise, <see langword="false"/>.</returns>
   private static bool IsEnumerable(ITypeSymbol type)
   {
     if (type.SpecialType == SpecialType.System_String)
@@ -370,6 +435,12 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return false;
   }
 
+  /// <summary>
+  /// Determines whether a symbol has an attribute matching the specified metadata name.
+  /// </summary>
+  /// <param name="symbol">The symbol to inspect.</param>
+  /// <param name="attributeMetadataName">The attribute metadata name to match.</param>
+  /// <returns><see langword="true"/> when a matching attribute is found; otherwise, <see langword="false"/>.</returns>
   private static bool HasAttribute(ISymbol symbol, string attributeMetadataName)
   {
     foreach (var attribute in symbol.GetAttributes())
@@ -381,9 +452,22 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return false;
   }
 
+  /// <summary>
+  /// Determines whether a property has an attribute matching the specified metadata name.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="attributeMetadataName">The attribute metadata name to match.</param>
+  /// <returns><see langword="true"/> when a matching attribute is found; otherwise, <see langword="false"/>.</returns>
   private static bool HasPropertyAttribute(IPropertySymbol property, string attributeMetadataName)
     => TryFindPropertyAttribute(property, attributeMetadataName, out _);
 
+  /// <summary>
+  /// Tries to find an attribute on a property or its original generic definition.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="attributeMetadataName">The attribute metadata name to match.</param>
+  /// <param name="attribute">When this method returns, contains the matching attribute if found; otherwise, <see langword="null"/>.</param>
+  /// <returns><see langword="true"/> when a matching attribute is found; otherwise, <see langword="false"/>.</returns>
   private static bool TryFindPropertyAttribute(IPropertySymbol property, string attributeMetadataName, out AttributeData? attribute)
   {
     foreach (var item in property.GetAttributes())
@@ -412,6 +496,12 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return false;
   }
 
+  /// <summary>
+  /// Determines whether an attribute instance matches a metadata name.
+  /// </summary>
+  /// <param name="attribute">The attribute to compare.</param>
+  /// <param name="attributeMetadataName">The expected attribute metadata name.</param>
+  /// <returns><see langword="true"/> when the attribute matches; otherwise, <see langword="false"/>.</returns>
   private static bool IsAttributeMatch(AttributeData attribute, string attributeMetadataName)
   {
     var attributeClass = attribute.AttributeClass;
@@ -432,12 +522,29 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
            attributeClass.ContainingNamespace?.ToDisplayString() == expectedNamespace;
   }
 
+  /// <summary>
+  /// Tries to get the XML attribute name configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="xmlName">When this method returns, contains the configured XML attribute name if available.</param>
+  /// <returns><see langword="true"/> when the attribute exists; otherwise, <see langword="false"/>.</returns>
   private static bool TryGetXmlAttributeName(IPropertySymbol property, out string? xmlName)
     => TryGetXmlName(property, "System.Xml.Serialization.XmlAttributeAttribute", "AttributeName", out xmlName);
 
+  /// <summary>
+  /// Tries to get the XML element name configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="xmlName">When this method returns, contains the configured XML element name if available.</param>
+  /// <returns><see langword="true"/> when the attribute exists; otherwise, <see langword="false"/>.</returns>
   private static bool TryGetXmlElementName(IPropertySymbol property, out string? xmlName)
     => TryGetXmlName(property, "System.Xml.Serialization.XmlElementAttribute", "ElementName", out xmlName);
 
+  /// <summary>
+  /// Gets the Open XML element type name configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The fully qualified Open XML element type name, or <see langword="null"/> when not configured.</returns>
   private static string? GetOpenXmlElementTypeName(IPropertySymbol property)
   {
     if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlElementAttribute", out var attribute) ||
@@ -450,6 +557,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return null;
   }
 
+  /// <summary>
+  /// Gets XML root element metadata for a type, including inherited declarations.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>A tuple containing the XML root element name and namespace.</returns>
   private static (string? ElementName, string? Namespace) GetTypeXmlRootInfo(INamedTypeSymbol typeSymbol)
   {
     var current = typeSymbol;
@@ -489,6 +601,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return (null, null);
   }
 
+  /// <summary>
+  /// Gets the Open XML load method name configured on a type or its base types.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>The configured method name, or <see langword="null"/> when not configured.</returns>
   private static string? GetTypeLoadMethodName(INamedTypeSymbol typeSymbol)
   {
     var current = typeSymbol;
@@ -516,6 +633,12 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return null;
   }
 
+  /// <summary>
+  /// Gets the effective enabled state for a boolean marker attribute on a type hierarchy.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <param name="attributeMetadataName">The attribute metadata name to match.</param>
+  /// <returns><see langword="true"/> when the attribute is enabled; otherwise, <see langword="false"/>.</returns>
   private static bool GetTypeAttributeEnabled(INamedTypeSymbol typeSymbol, string attributeMetadataName)
   {
     var current = typeSymbol;
@@ -544,6 +667,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return false;
   }
 
+  /// <summary>
+  /// Gets the Open XML element collection type name configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The fully qualified collection element type name, or <see langword="null"/> when not configured.</returns>
   private static string? GetOpenXmlElementCollectionTypeName(IPropertySymbol property)
   {
     if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlElementCollectionAttribute", out var attribute) ||
@@ -556,6 +684,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return null;
   }
 
+  /// <summary>
+  /// Gets the Open XML item type name inferred from the property's declared type.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>The fully qualified item type name, or <see langword="null"/> when unavailable.</returns>
   private static string? GetOpenXmlItemTypeName(IPropertySymbol property)
   {
     var propertyType = property.Type as INamedTypeSymbol;
@@ -566,6 +699,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return typeName;
   }
 
+  /// <summary>
+  /// Gets Open XML property mapping information from a property attribute.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <returns>A tuple containing the mapped Open XML property name and direct-access flag.</returns>
   private static (string? PropertyName, bool DirectAccess) GetOpenXmlPropertyInfo(IPropertySymbol property)
   {
     if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlPropertyAttribute", out var attribute) ||
@@ -591,6 +729,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return (propertyName, directAccess);
   }
 
+  /// <summary>
+  /// Gets Open XML item attribute summary information for a type.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>A tuple containing the number of item attributes and the first item type name.</returns>
   private static (int Count, string? OpenXmlItemTypeName) GetTypeOpenXmlItemInfo(INamedTypeSymbol typeSymbol)
   {
     var attrs = typeSymbol.GetAttributes()
@@ -607,9 +750,23 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return (attrs.Length, typeName);
   }
 
+  /// <summary>
+  /// Tries to get the XML array element name configured for a property.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="xmlName">When this method returns, contains the configured XML array name if available.</param>
+  /// <returns><see langword="true"/> when the attribute exists; otherwise, <see langword="false"/>.</returns>
   private static bool TryGetXmlArrayName(IPropertySymbol property, out string? xmlName)
     => TryGetXmlName(property, "System.Xml.Serialization.XmlArrayAttribute", "ElementName", out xmlName);
 
+  /// <summary>
+  /// Tries to get an XML name value from a specified XML serialization attribute.
+  /// </summary>
+  /// <param name="property">The property to inspect.</param>
+  /// <param name="attributeMetadataName">The attribute metadata name to match.</param>
+  /// <param name="xmlNamePropertyName">The named argument that carries the XML name value.</param>
+  /// <param name="xmlName">When this method returns, contains the resolved XML name if available.</param>
+  /// <returns><see langword="true"/> when the attribute exists; otherwise, <see langword="false"/>.</returns>
   private static bool TryGetXmlName(IPropertySymbol property, string attributeMetadataName, string xmlNamePropertyName, out string? xmlName)
   {
     xmlName = null;
@@ -637,6 +794,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return true;
   }
 
+  /// <summary>
+  /// Gets the content property name configured on a type or its base types.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>The configured content property name, or <see langword="null"/> when not configured.</returns>
   private static string? GetContentPropertyName(INamedTypeSymbol typeSymbol)
   {
     var current = typeSymbol;
@@ -664,6 +826,11 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return null;
   }
 
+  /// <summary>
+  /// Gets the Open XML update method name configured on a type or its base types.
+  /// </summary>
+  /// <param name="typeSymbol">The type symbol to inspect.</param>
+  /// <returns>The configured method name, or <see langword="null"/> when not configured.</returns>
   private static string? GetTypeUpdateMethodName(INamedTypeSymbol typeSymbol)
   {
     var current = typeSymbol;
@@ -691,40 +858,122 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     return null;
   }
 
+  /// <summary>
+  /// Converts a string to a nullable C# literal representation.
+  /// </summary>
+  /// <param name="value">The input string value.</param>
+  /// <returns>A C# string literal or <c>null</c> token text.</returns>
   private static string ToNullableStringLiteral(string? value)
     => value is null ? "null" : $"\"{Escape(value)}\"";
 
+  /// <summary>
+  /// Converts a nullable integer to a C# literal representation.
+  /// </summary>
+  /// <param name="value">The nullable integer value.</param>
+  /// <returns>An integer literal or <c>null</c> token text.</returns>
   private static string ToNullableIntLiteral(int? value)
     => value.HasValue ? value.Value.ToString() : "null";
 
+  /// <summary>
+  /// Converts a type name to a C# <c>typeof</c> expression literal.
+  /// </summary>
+  /// <param name="typeName">The fully qualified type name.</param>
+  /// <returns>A <c>typeof</c> expression string or <c>null</c> token text.</returns>
   private static string ToTypeOfLiteral(string? typeName)
     => string.IsNullOrEmpty(typeName) ? "null" : $"typeof({typeName})";
 
+  /// <summary>
+  /// Escapes special characters for embedding text in generated string literals.
+  /// </summary>
+  /// <param name="value">The raw text value.</param>
+  /// <returns>The escaped string value.</returns>
   private static string Escape(string value)
     => value.Replace("\\", "\\\\").Replace("\"", "\\\"");
 
+  /// <summary>
+  /// Converts a boolean value to its lowercase invariant text representation.
+  /// </summary>
+  /// <param name="value">The boolean value.</param>
+  /// <returns><c>true</c> or <c>false</c>.</returns>
   private static string ToLowerInvariant(bool value)
     => value ? "true" : "false";
 
+  /// <summary>
+  /// Stores generated metadata flags and values for a model property.
+  /// </summary>
   private sealed class GeneratedModelPropertyInfo
   {
+    /// <summary>
+    /// Gets or sets the property name.
+    /// </summary>
     public string Name { get; set; } = string.Empty;
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is serializable.
+    /// </summary>
     public bool IsSerializable { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property has a data member attribute.
+    /// </summary>
     public bool IsDataMember { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is serialized as an XML attribute.
+    /// </summary>
     public bool IsXmlAttribute { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is serialized as an XML element.
+    /// </summary>
     public bool IsXmlElement { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is ignored for XML serialization.
+    /// </summary>
     public bool IsXmlIgnore { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is serialized as an XML array.
+    /// </summary>
     public bool IsXmlArray { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is the content property.
+    /// </summary>
     public bool IsContentProperty { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether the property is marked as not mapped.
+    /// </summary>
     public bool IsNotMapped { get; set; }
+    /// <summary>
+    /// Gets or sets the mapped Open XML property name.
+    /// </summary>
     public string? OpenXmlPropertyName { get; set; }
+    /// <summary>
+    /// Gets or sets a value indicating whether direct Open XML property access is enabled.
+    /// </summary>
     public bool OpenXmlPropertyDirectAccess { get; set; }
+    /// <summary>
+    /// Gets or sets the Open XML element type name.
+    /// </summary>
     public string? OpenXmlElementTypeName { get; set; }
+    /// <summary>
+    /// Gets or sets the Open XML collection element type name.
+    /// </summary>
     public string? OpenXmlElementCollectionTypeName { get; set; }
+    /// <summary>
+    /// Gets or sets the Open XML item type name.
+    /// </summary>
     public string? OpenXmlItemTypeName { get; set; }
+    /// <summary>
+    /// Gets or sets the XML name override.
+    /// </summary>
     public string? XmlName { get; set; }
+    /// <summary>
+    /// Gets or sets the numeric measure unit value.
+    /// </summary>
     public int? MeasureUnitValue { get; set; }
+    /// <summary>
+    /// Gets or sets the load method name.
+    /// </summary>
     public string? LoadMethodName { get; set; }
+    /// <summary>
+    /// Gets or sets the update method name.
+    /// </summary>
     public string? UpdateMethodName { get; set; }
   }
 }

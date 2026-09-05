@@ -16,8 +16,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
-    get => _GroupShapeNonVisualProperties ??=
-      GetProperty<GroupShapeNonVisualProperties>(GetBackstageElement()?.GroupShapeNonVisualProperties);
+    get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
     set => UpdateField(ref _GroupShapeNonVisualProperties, value, nameof(GroupShapeNonVisualProperties));
   }
 
@@ -30,7 +29,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlProperty(nameof(DXOD.ShapeTree.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => _GroupShapeProperties ??= GetProperty<GroupShapeProperties>(GetBackstageElement()?.GroupShapeProperties);
+    get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
     set => UpdateField(ref _GroupShapeProperties, value, nameof(GroupShapeProperties));
   }
 

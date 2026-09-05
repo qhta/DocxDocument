@@ -42,14 +42,14 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   /// <summary>
   /// Represents the underlying Open XML element associated with this instance, or null if no element is present.
   /// </summary>
-  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetBackstageObject(null);
+  private DXEP.Properties? OpenXmlProperties => (DXEP.Properties?)base.GetBackstageObject();
 
   /// <summary>
   /// Retrieves the Open XML element that represents the updatable statistic properties for the current instance.
   /// </summary>
   /// <returns>An object representing the updatable Open XML statistic properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetBackstageObject(object? context)
+  public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
     if (WordprocessingDocument != null)
       return WordprocessingDocument.GetExtendedFileProperties(true);
@@ -67,7 +67,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
     var properties = wordprocessingDocument.GetExtendedFileProperties(true);
     if (properties != null)
     {
-      SetBackstageObject(properties, null);
+      SetBackstageObject(properties);
       LoadBackstageData("AttachAndLoad");
     }
   }
@@ -84,7 +84,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
       modelProperty.SetValue(this, value);
     }
 
-    var backstageObject = GetBackstageObject(null);
+    var backstageObject = GetBackstageObject();
     if (backstageObject != null)
       UpdateData(backstageObject, "Copy");
   }

@@ -13,7 +13,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartName))]
-  public DocPartName? DocPartName { get => _DocPartName ??= GetProperty<DocPartName>(GetBackstageElement()?.DocPartName); set => UpdateField(ref _DocPartName, value, nameof(DocPartName)); }
+  public DocPartName? DocPartName { get => GetProperty<DocPartName>(ref _DocPartName, GetBackstageElement()?.DocPartName); set => UpdateField(ref _DocPartName, value, nameof(DocPartName)); }
   private DocPartName? _DocPartName;
 
   /// <summary>
@@ -21,7 +21,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.StyleId))]
-  public string? StyleId { get => _StyleId ??= GetProperty<string>(GetBackstageElement()?.StyleId); set => UpdateField(ref _StyleId, value, nameof(StyleId)); }
+  public string? StyleId { get => _StyleId ??= GetStringProperty(GetBackstageElement()?.StyleId); set => UpdateStringField(ref _StyleId, value, nameof(StyleId)); }
   private string? _StyleId;
 
   /// <summary>
@@ -29,7 +29,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Category))]
-  public Category? Category { get => _Category ??= GetProperty<Category>(GetBackstageElement()?.Category); set => UpdateField(ref _Category, value, nameof(Category)); }
+  public Category? Category { get => GetProperty<Category>(ref _Category, GetBackstageElement()?.Category); set => UpdateField(ref _Category, value, nameof(Category)); }
   private Category? _Category;
 
   /// <summary>
@@ -37,7 +37,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartTypes))]
-  public DocPartTypes? DocPartTypes { get => _DocPartTypes ??= GetProperty<DocPartTypes>(GetBackstageElement()?.DocPartTypes); set => UpdateField(ref _DocPartTypes, value, nameof(DocPartTypes)); }
+  public DocPartTypes? DocPartTypes { get => GetProperty<DocPartTypes>(ref _DocPartTypes, GetBackstageElement()?.DocPartTypes); set => UpdateField(ref _DocPartTypes, value, nameof(DocPartTypes)); }
   private DocPartTypes? _DocPartTypes;
 
   /// <summary>
@@ -45,7 +45,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Behaviors))]
-  public Behaviors? Behaviors { get => _Behaviors ??= GetProperty<Behaviors>(GetBackstageElement()?.Behaviors); set => UpdateField(ref _Behaviors, value, nameof(Behaviors)); }
+  public Behaviors? Behaviors { get => GetProperty<Behaviors>(ref _Behaviors, GetBackstageElement()?.Behaviors); set => UpdateField(ref _Behaviors, value, nameof(Behaviors)); }
   private Behaviors? _Behaviors;
 
   /// <summary>
@@ -53,7 +53,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Description))]
-  public string? Description { get => _Description ??= GetProperty<string>(GetBackstageElement()?.Description); set => UpdateField(ref _Description, value, nameof(Description)); }
+  public string? Description { get => _Description ??= GetStringProperty(GetBackstageElement()?.Description); set => UpdateStringField(ref _Description, value, nameof(Description)); }
   private string? _Description;
 
   /// <summary>
@@ -61,6 +61,6 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartId))]
-  public string? DocPartId { get => _DocPartId ??= GetProperty<string>(GetBackstageElement()?.DocPartId); set => UpdateField(ref _DocPartId, value, nameof(DocPartId)); }
+  public string? DocPartId { get => _DocPartId ??= GetStringProperty(GetBackstageElement()?.DocPartId); set => UpdateStringField(ref _DocPartId, value, nameof(DocPartId)); }
   private string? _DocPartId;
 }

@@ -49,8 +49,8 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQuery.EntityId))]
   public string? EntityId
   {
-    get => _EntityId ??= GetProperty<string>(GetBackstageElement()?.EntityId);
-    set => UpdateField(ref _EntityId, value, nameof(EntityId));
+    get => _EntityId ??= GetStringProperty(GetBackstageElement()?.EntityId);
+    set => UpdateStringField(ref _EntityId, value, nameof(EntityId));
   }
 
   private string? _EntityId;

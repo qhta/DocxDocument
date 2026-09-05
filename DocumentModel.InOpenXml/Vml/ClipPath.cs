@@ -15,8 +15,8 @@ public partial class ClipPath: ModelElement<DXVO.ClipPath>
   [OpenXmlProperty(nameof(DXVO.ClipPath.Value))]
   public string? Value
   {
-    get => _Value ??= GetProperty<string>(GetBackstageElement()?.Value);
-    set => UpdateField(ref _Value, value, nameof(Value));
+    get => _Value ??= GetStringProperty(GetBackstageElement()?.Value);
+    set => UpdateStringField(ref _Value, value, nameof(Value));
   }
 
   private string? _Value;

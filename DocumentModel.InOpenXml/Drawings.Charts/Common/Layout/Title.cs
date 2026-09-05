@@ -15,7 +15,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartText))]
   public ChartText? ChartText
   {
-    get => _ChartText ??= GetProperty<ChartText>(GetBackstageElement()?.ChartText);
+    get => GetProperty<ChartText>(ref _ChartText, GetBackstageElement()?.ChartText);
     set => UpdateField(ref _ChartText, value, nameof(ChartText));
   }
 
@@ -28,7 +28,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.Layout))]
   public Layout? Layout
   {
-    get => _Layout ??= GetProperty<Layout>(GetBackstageElement()?.Layout);
+    get => GetProperty<Layout>(ref _Layout, GetBackstageElement()?.Layout);
     set => UpdateField(ref _Layout, value, nameof(Layout));
   }
 
@@ -54,7 +54,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => _ChartShapeProperties ??= GetProperty<ChartShapeProperties>(GetBackstageElement()?.ChartShapeProperties);
+    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value, nameof(ChartShapeProperties));
   }
 
@@ -67,7 +67,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => _TextProperties ??= GetProperty<TextProperties>(GetBackstageElement()?.TextProperties);
+    get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value, nameof(TextProperties));
   }
 
@@ -80,7 +80,7 @@ public partial class Title: ModelElement<DXDC.Title>
   [OpenXmlProperty(nameof(DXDC.Title.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

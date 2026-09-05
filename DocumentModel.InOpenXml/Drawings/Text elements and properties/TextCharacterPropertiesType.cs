@@ -28,8 +28,8 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Language))]
   public string? Language
   {
-    get => _Language ??= GetProperty<string>(GetBackstageElement()?.Language);
-    set => UpdateField(ref _Language, value, nameof(Language));
+    get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
+    set => UpdateStringField(ref _Language, value, nameof(Language));
   }
   private string? _Language;
 
@@ -40,8 +40,8 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
-    get => _AlternativeLanguage ??= GetProperty<string>(GetBackstageElement()?.AlternativeLanguage);
-    set => UpdateField(ref _AlternativeLanguage, value, nameof(AlternativeLanguage));
+    get => _AlternativeLanguage ??= GetStringProperty(GetBackstageElement()?.AlternativeLanguage);
+    set => UpdateStringField(ref _AlternativeLanguage, value, nameof(AlternativeLanguage));
   }
   private string? _AlternativeLanguage;
 
@@ -232,8 +232,8 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
-    get => _Bookmark ??= GetProperty<string>(GetBackstageElement()?.Bookmark);
-    set => UpdateField(ref _Bookmark, value, nameof(Bookmark));
+    get => _Bookmark ??= GetStringProperty(GetBackstageElement()?.Bookmark);
+    set => UpdateStringField(ref _Bookmark, value, nameof(Bookmark));
   }
   private string? _Bookmark;
 
@@ -244,7 +244,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Outline))]
   public LineProperties? Outline
   {
-    get => _Outline ??= GetProperty<LineProperties>(GetBackstageElement()?.Outline);
+    get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
     set => UpdateField(ref _Outline, value, nameof(Outline));
   }
   private LineProperties? _Outline;

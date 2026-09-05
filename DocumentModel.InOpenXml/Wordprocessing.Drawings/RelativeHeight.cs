@@ -17,6 +17,6 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
  /// <summary>
  /// The percentage value specifying the height of the drawing element relative to the reference point.
  /// </summary>
- public string? PercentageHeight { get => _PercentageHeight; set => UpdateField(ref _PercentageHeight, value, nameof(PercentageHeight)); }
+ public string? PercentageHeight { get => _PercentageHeight; set => UpdateStringField(ref _PercentageHeight, value, nameof(PercentageHeight)); }
  private string? _PercentageHeight;
 }

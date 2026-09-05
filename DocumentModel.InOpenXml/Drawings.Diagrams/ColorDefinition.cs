@@ -15,8 +15,8 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= GetProperty<string>(GetBackstageElement()?.UniqueId);
-    set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
+    get => _UniqueId ??= GetStringProperty(GetBackstageElement()?.UniqueId);
+    set => UpdateStringField(ref _UniqueId, value, nameof(UniqueId));
   }
 
   private string? _UniqueId;
@@ -28,8 +28,8 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => _MinVersion ??= GetProperty<string>(GetBackstageElement()?.MinVersion);
-    set => UpdateField(ref _MinVersion, value, nameof(MinVersion));
+    get => _MinVersion ??= GetStringProperty(GetBackstageElement()?.MinVersion);
+    set => UpdateStringField(ref _MinVersion, value, nameof(MinVersion));
   }
 
   private string? _MinVersion;

@@ -15,8 +15,8 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
   private string? _Id;
 
@@ -27,8 +27,8 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Type))]
   public string? Type
   {
-    get => _Type ??= GetProperty<string>(GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value, nameof(Type));
+    get => _Type ??= GetStringProperty(GetBackstageElement()?.Type);
+    set => UpdateStringField(ref _Type, value, nameof(Type));
   }
   private string? _Type;
 
@@ -39,8 +39,8 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.AppReference))]
   public string? AppReference
   {
-    get => _AppReference ??= GetProperty<string>(GetBackstageElement()?.AppReference);
-    set => UpdateField(ref _AppReference, value, nameof(AppReference));
+    get => _AppReference ??= GetStringProperty(GetBackstageElement()?.AppReference);
+    set => UpdateStringField(ref _AppReference, value, nameof(AppReference));
   }
   private string? _AppReference;
 
@@ -51,8 +51,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList ??=
-      GetProperty<OfficeArtExtensionList>(GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value, nameof(OfficeArtExtensionList));
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

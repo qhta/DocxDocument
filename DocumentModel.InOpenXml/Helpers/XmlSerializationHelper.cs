@@ -369,7 +369,7 @@ public static class XmlSerializationHelper
   private static XmlRootAttribute? GetXmlRootAttribute(Type type)
   {
     var (xmlRootName, xmlRootNamespace) = ModelTypeMapping.GetXmlRoot(type);
-    if (!string.IsNullOrEmpty(xmlRootName) || !string.IsNullOrEmpty(xmlRootNamespace))
+    if (!string.IsNullOrEmpty(xmlRootName))
     {
       if (!string.IsNullOrEmpty(xmlRootNamespace))
         return null;

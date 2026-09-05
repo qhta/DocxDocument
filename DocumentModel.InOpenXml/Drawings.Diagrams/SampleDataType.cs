@@ -28,7 +28,7 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
   [OpenXmlProperty(nameof(DXDD.SampleDataType.DataModel))]
   public DataModel? DataModel
   {
-    get => _DataModel ??= GetProperty<DataModel>(GetBackstageElement()?.DataModel);
+    get => GetProperty<DataModel>(ref _DataModel, GetBackstageElement()?.DataModel);
     set => UpdateField(ref _DataModel, value, nameof(DataModel));
   }
 

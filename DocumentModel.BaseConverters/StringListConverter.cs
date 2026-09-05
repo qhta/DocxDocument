@@ -52,7 +52,6 @@ public static class StringListConverter
 
   #endregion
 
-
   #region StringValue conversion methods
 
   /// <summary>

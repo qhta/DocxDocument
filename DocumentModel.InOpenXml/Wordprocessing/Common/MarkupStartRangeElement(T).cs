@@ -43,8 +43,8 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [DataMember]
   public string? Author
   {
-    get => _Author ??= GetProperty<string>(GetBackstageElement(), "Author"); 
-    set => UpdateField(ref _Author, value, nameof(Author));
+    get => GetStringProperty(ref _Author,GetBackstageElement(), "Author"); 
+    set => UpdateStringField(ref _Author, value, nameof(Author));
   }
   private string? _Author;
 

@@ -55,7 +55,7 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
   [OpenXmlProperty(nameof(DXO21WCE.CommentExtensible.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

@@ -41,8 +41,8 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.ShapeReference))]
   public string? ShapeReference
   {
-    get => _ShapeReference ??= GetProperty<string>(GetBackstageElement()?.ShapeReference);
-    set => UpdateField(ref _ShapeReference, value, nameof(ShapeReference));
+    get => _ShapeReference ??= GetStringProperty(GetBackstageElement()?.ShapeReference);
+    set => UpdateStringField(ref _ShapeReference, value, nameof(ShapeReference));
   }
 
   private string? _ShapeReference;

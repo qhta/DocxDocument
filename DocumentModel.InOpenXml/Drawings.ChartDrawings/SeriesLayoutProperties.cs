@@ -17,7 +17,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.ParentLabelLayout))]
   public ParentLabelLayout? ParentLabelLayout
   {
-    get => _ParentLabelLayout ??= GetProperty<ParentLabelLayout>(GetBackstageElement()?.ParentLabelLayout);
+    get => GetProperty<ParentLabelLayout>(ref _ParentLabelLayout, GetBackstageElement()?.ParentLabelLayout);
     set => UpdateField(ref _ParentLabelLayout, value, nameof(ParentLabelLayout));
   }
 
@@ -43,8 +43,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.SeriesElementVisibilities))]
   public SeriesElementVisibilities? SeriesElementVisibilities
   {
-    get => _SeriesElementVisibilities ??=
-      GetProperty<SeriesElementVisibilities>(GetBackstageElement()?.SeriesElementVisibilities);
+    get => GetProperty<SeriesElementVisibilities>(ref _SeriesElementVisibilities, GetBackstageElement()?.SeriesElementVisibilities);
     set => UpdateField(ref _SeriesElementVisibilities, value, nameof(SeriesElementVisibilities));
   }
 

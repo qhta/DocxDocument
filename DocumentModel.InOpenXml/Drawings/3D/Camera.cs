@@ -51,7 +51,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   [OpenXmlProperty(nameof(DXD.Camera.Rotation))]
   public Rotation? Rotation
   {
-    get => _Rotation ??= GetProperty<Rotation>(GetBackstageElement()?.Rotation);
+    get => GetProperty<Rotation>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value, nameof(Rotation));
   }
   private Rotation? _Rotation;

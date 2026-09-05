@@ -12,7 +12,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   /// <summary>
   /// Contact information for the person, available for backwards compatibility.
   /// </summary>
-  public string? Contact { get => _Contact; set => UpdateField(ref _Contact, value, nameof(Contact)); }
+  public string? Contact { get => _Contact; set => UpdateStringField(ref _Contact, value, nameof(Contact)); }
 
   private string? _Contact;
 
@@ -23,8 +23,8 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   [OpenXmlProperty(nameof(DXO13W.Person.Author))]
   public string? Author
   {
-    get => _Author ??= GetProperty<string>(GetBackstageElement()?.Author);
-    set => UpdateField(ref _Author, value, nameof(Author));
+    get => _Author ??= GetStringProperty(GetBackstageElement()?.Author);
+    set => UpdateStringField(ref _Author, value, nameof(Author));
   }
 
   private string? _Author;
@@ -36,7 +36,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   [OpenXmlProperty(nameof(DXO13W.Person.PresenceInfo))]
   public PresenceInfo? PresenceInfo
   {
-    get => _PresenceInfo ??= GetProperty<PresenceInfo>(GetBackstageElement()?.PresenceInfo);
+    get => GetProperty<PresenceInfo>(ref _PresenceInfo, GetBackstageElement()?.PresenceInfo);
     set => UpdateField(ref _PresenceInfo, value, nameof(PresenceInfo));
   }
 

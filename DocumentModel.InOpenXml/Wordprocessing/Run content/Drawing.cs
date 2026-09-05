@@ -1,4 +1,4 @@
-﻿namespace DocumentModel.Wordprocessing;
+namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a drawing object in a WordprocessingML document, such as an image, chart, or diagram, that can be
@@ -20,7 +20,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   [OpenXmlProperty(nameof(DXW.Drawing.Anchor))]
   public DMWD.Anchor? Anchor
   {
-    get => _Anchor ??= GetProperty<DMWD.Anchor>(GetBackstageElement()?.Anchor);
+    get => GetProperty<DMWD.Anchor>(ref _Anchor, GetBackstageElement()?.Anchor);
     set => UpdateField(ref _Anchor, value, nameof(Anchor));
   }
 
@@ -33,7 +33,7 @@ public class Drawing : ModelElement<DXW.Drawing>
   [OpenXmlProperty(nameof(DXW.Drawing.Inline))]
   public DMWD.Inline? Inline
   {
-    get => _Inline ??= GetProperty<DMWD.Inline>(GetBackstageElement()?.Inline);
+    get => GetProperty<DMWD.Inline>(ref _Inline, GetBackstageElement()?.Inline);
     set => UpdateField(ref _Inline, value, nameof(Inline));
   }
   private DMWD.Inline? _Inline;

@@ -12,7 +12,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Embed))]
-  public string? Embed { get => _Embed ??= GetProperty<string>(GetBackstageElement()?.Embed); set => UpdateField(ref _Embed, value, nameof(Embed)); }
+  public string? Embed { get => _Embed ??= GetStringProperty(GetBackstageElement()?.Embed); set => UpdateStringField(ref _Embed, value, nameof(Embed)); }
   private string? _Embed;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.Link))]
-  public string? Link { get => _Link ??= GetProperty<string>(GetBackstageElement()?.Link); set => UpdateField(ref _Link, value, nameof(Link)); }
+  public string? Link { get => _Link ??= GetStringProperty(GetBackstageElement()?.Link); set => UpdateStringField(ref _Link, value, nameof(Link)); }
   private string? _Link;
 
   /// <summary>
@@ -112,8 +112,8 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// <summary>
   /// Gets or sets a value indicating whether the image is rendered in grayscale.
   /// </summary>
-  public Boolean Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value, nameof(Grayscale)); }
-  private Boolean _Grayscale;
+  public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value, nameof(Grayscale)); }
+  private Boolean? _Grayscale;
 
   /// <summary>
   /// Gets or sets the HSL (Hue, Saturation, Lightness) effect applied to the image.

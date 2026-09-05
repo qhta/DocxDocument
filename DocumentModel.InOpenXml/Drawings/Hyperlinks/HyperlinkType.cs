@@ -16,8 +16,8 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -29,8 +29,8 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.InvalidUrl))]
   public string? InvalidUrl
   {
-    get => _InvalidUrl ??= GetProperty<string>(GetBackstageElement()?.InvalidUrl);
-    set => UpdateField(ref _InvalidUrl, value, nameof(InvalidUrl));
+    get => _InvalidUrl ??= GetStringProperty(GetBackstageElement()?.InvalidUrl);
+    set => UpdateStringField(ref _InvalidUrl, value, nameof(InvalidUrl));
   }
 
   private string? _InvalidUrl;
@@ -42,8 +42,8 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Action))]
   public string? Action
   {
-    get => _Action ??= GetProperty<string>(GetBackstageElement()?.Action);
-    set => UpdateField(ref _Action, value, nameof(Action));
+    get => _Action ??= GetStringProperty(GetBackstageElement()?.Action);
+    set => UpdateStringField(ref _Action, value, nameof(Action));
   }
 
   private string? _Action;
@@ -55,8 +55,8 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.TargetFrame))]
   public string? TargetFrame
   {
-    get => _TargetFrame ??= GetProperty<string>(GetBackstageElement()?.TargetFrame);
-    set => UpdateField(ref _TargetFrame, value, nameof(TargetFrame));
+    get => _TargetFrame ??= GetStringProperty(GetBackstageElement()?.TargetFrame);
+    set => UpdateStringField(ref _TargetFrame, value, nameof(TargetFrame));
   }
 
   private string? _TargetFrame;
@@ -68,8 +68,8 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.Tooltip))]
   public string? Tooltip
   {
-    get => _Tooltip ??= GetProperty<string>(GetBackstageElement()?.Tooltip);
-    set => UpdateField(ref _Tooltip, value, nameof(Tooltip));
+    get => _Tooltip ??= GetStringProperty(GetBackstageElement()?.Tooltip);
+    set => UpdateStringField(ref _Tooltip, value, nameof(Tooltip));
   }
 
   private string? _Tooltip;
@@ -120,7 +120,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => _HyperlinkSound ??= GetProperty<EmbeddedWavAudioFileType>(GetBackstageElement()?.HyperlinkSound);
+    get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value, nameof(HyperlinkSound));
   }
 
@@ -133,8 +133,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
-    get => _HyperlinkExtensionList ??=
-      GetProperty<HyperlinkExtensionList>(GetBackstageElement()?.HyperlinkExtensionList);
+    get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value, nameof(HyperlinkExtensionList));
   }
 

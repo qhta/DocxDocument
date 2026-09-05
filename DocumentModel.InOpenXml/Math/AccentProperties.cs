@@ -16,8 +16,8 @@ public partial class AccentProperties : MathElementProperties<DXM.AccentProperti
   [OpenXmlProperty(nameof(DXM.AccentProperties.AccentChar))]
   public string? AccentChar
   {
-    get => _AccentChar ??= GetProperty<string>(GetBackstageElement()?.AccentChar);
-    set => UpdateField(ref _AccentChar, value, nameof(AccentChar));
+    get => _AccentChar ??= GetStringProperty(GetBackstageElement()?.AccentChar);
+    set => UpdateStringField(ref _AccentChar, value, nameof(AccentChar));
   }
   private string? _AccentChar;
 

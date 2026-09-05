@@ -158,7 +158,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LineSpacing))]
   public LineSpacing? LineSpacing
   {
-    get => _LineSpacing ??= GetProperty<LineSpacing>(GetBackstageElement()?.LineSpacing);
+    get => GetProperty<LineSpacing>(ref _LineSpacing, GetBackstageElement()?.LineSpacing);
     set => UpdateField(ref _LineSpacing, value, nameof(LineSpacing));
   }
 
@@ -171,7 +171,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceBefore))]
   public SpaceBefore? SpaceBefore
   {
-    get => _SpaceBefore ??= GetProperty<SpaceBefore>(GetBackstageElement()?.SpaceBefore);
+    get => GetProperty<SpaceBefore>(ref _SpaceBefore, GetBackstageElement()?.SpaceBefore);
     set => UpdateField(ref _SpaceBefore, value, nameof(SpaceBefore));
   }
 
@@ -184,7 +184,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceAfter))]
   public SpaceAfter? SpaceAfter
   {
-    get => _SpaceAfter ??= GetProperty<SpaceAfter>(GetBackstageElement()?.SpaceAfter);
+    get => GetProperty<SpaceAfter>(ref _SpaceAfter, GetBackstageElement()?.SpaceAfter);
     set => UpdateField(ref _SpaceAfter, value, nameof(SpaceAfter));
   }
 
@@ -237,7 +237,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public string? BulletFont
   {
     get => _BulletFont ??= GetElement<string, DXD.BulletFont>(GetBackstageElement());
-    set => UpdateField(ref _BulletFont, value, nameof(BulletFont));
+    set => UpdateStringField(ref _BulletFont, value, nameof(BulletFont));
   }
 
   private string? _BulletFont;

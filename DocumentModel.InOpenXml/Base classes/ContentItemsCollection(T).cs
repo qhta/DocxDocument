@@ -76,7 +76,7 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
       if (constructor != null)
       {
         //Debug.WriteLine($"Invoking constructor with parameters for type {modelItemType.FullName}.");
-        modelObject = (ItemType)constructor.Invoke([this, openXmlElement]);
+        modelObject = (ItemType)constructor.Invoke(BindingFlags.DoNotWrapExceptions, null, [this, openXmlElement], null);
       }
       else
       {
@@ -99,7 +99,7 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
   /// <param name="context">An optional context object for the update operation.</param>
   protected override bool UpdateDataCollection(DX.OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
-    SetBackstageObject(openXmlCompositeElement, null);
+    SetBackstageObject(openXmlCompositeElement);
 
     foreach (var modelItem in this)
     {

@@ -121,10 +121,11 @@ public static class ConverterBase
             {
               var parameters = fromMethod.GetParameters();
               if (parameters.Length == 1)
-                return fromMethod.Invoke(null, [value])!;
-
+              {
+                return fromMethod.InvokeDiag(null, [value])!;
+              }
               Debug.Assert(parameters.Length == 2);
-              return fromMethod.Invoke(null, [value, targetType])!;
+              return fromMethod.InvokeDiag(null, [value, targetType])!;
             };
           }
           if (toMethod != null)
@@ -133,10 +134,11 @@ public static class ConverterBase
             {
               var parameters = toMethod.GetParameters();
               if (parameters.Length == 1)
-                return toMethod.Invoke(null, [value])!;
-
+              {
+                return toMethod.InvokeDiag(null, [value])!;
+              }
               Debug.Assert(parameters.Length == 2);
-              return toMethod.Invoke(null, [value, targetType])!;
+              return toMethod.InvokeDiag(null, [value, targetType])!;
             };
           }
         }
@@ -387,7 +389,7 @@ public static class ConverterBase
     });
     if (op != null)
     {
-      result = op.Invoke(null, [source]);
+      result = op.InvokeDiag(null, [source]);
       return true;
     }
     return false;
@@ -421,7 +423,7 @@ public static class ConverterBase
     });
     if (op != null)
     {
-      result = op.Invoke(null, [source]);
+      result = op.InvokeDiag(null, [source]);
       return true;
     }
     return false;

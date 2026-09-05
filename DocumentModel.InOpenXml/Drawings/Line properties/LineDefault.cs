@@ -15,7 +15,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.LineDefault.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.LineDefault.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => _BodyProperties ??= GetProperty<BodyProperties>(GetBackstageElement()?.BodyProperties);
+    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value, nameof(BodyProperties));
   }
 
@@ -41,7 +41,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.LineDefault.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => _ListStyle ??= GetProperty<ListStyle>(GetBackstageElement()?.ListStyle);
+    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value, nameof(ListStyle));
   }
 
@@ -54,7 +54,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.LineDefault.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => _ShapeStyle ??= GetProperty<ShapeStyle>(GetBackstageElement()?.ShapeStyle);
+    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
     set => UpdateField(ref _ShapeStyle, value, nameof(ShapeStyle));
   }
 
@@ -67,7 +67,7 @@ public partial class LineDefault: ModelElement<DXD.LineDefault>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.LineDefault.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

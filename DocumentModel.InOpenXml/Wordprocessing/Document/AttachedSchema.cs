@@ -14,7 +14,7 @@ public partial class AttachedSchema : ModelElement<DXW.AttachedSchema>
  /// </summary>
  [OpenXmlLoadData(nameof(LoadUriFromOpenXml))]
  [OpenXmlUpdateData(nameof(UpdateUriInOpenXml))]
- public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
+ public string? Uri { get => _Uri; set => UpdateStringField(ref _Uri, value, nameof(Uri)); }
  private string? _Uri;
 
  /// <summary>

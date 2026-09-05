@@ -32,7 +32,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   public string? Typeface
   {
     get => _typeface ??= GetElement<string, DXM.MathFont>(GetBackstageElement());
-    set => UpdateField(ref _typeface, value, nameof(Typeface));
+    set => UpdateStringField(ref _typeface, value, nameof(Typeface));
   }
   private string? _typeface;
 

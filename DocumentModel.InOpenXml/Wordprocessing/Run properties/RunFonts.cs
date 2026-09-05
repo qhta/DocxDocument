@@ -28,8 +28,8 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.Ascii))]
   public String? Ascii
   {
-    get => _Ascii ??= GetProperty<String>(GetBackstageElement()?.Ascii);
-    set => UpdateField(ref _Ascii, value, nameof(Ascii));
+    get => _Ascii ??= GetStringProperty(GetBackstageElement()?.Ascii);
+    set => UpdateStringField(ref _Ascii, value, nameof(Ascii));
   }
   private String? _Ascii;
 
@@ -40,8 +40,8 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsi))]
   public String? HighAnsi
   {
-    get => _highAnsi ??= GetProperty<String>(GetBackstageElement()?.HighAnsi);
-    set => UpdateField(ref _highAnsi, value, nameof(HighAnsi));
+    get => _highAnsi ??= GetStringProperty(GetBackstageElement()?.HighAnsi);
+    set => UpdateStringField(ref _highAnsi, value, nameof(HighAnsi));
   }
   private String? _highAnsi;
 
@@ -52,8 +52,8 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsia))]
   public String? EastAsia
   {
-    get => _EastAsia ??= GetProperty<String>(GetBackstageElement()?.EastAsia);
-    set => UpdateField(ref _EastAsia, value, nameof(EastAsia));
+    get => _EastAsia ??= GetStringProperty(GetBackstageElement()?.EastAsia);
+    set => UpdateStringField(ref _EastAsia, value, nameof(EastAsia));
   }
   private String? _EastAsia;
 
@@ -64,8 +64,8 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScript))]
   public String? ComplexScript
   {
-    get => _ComplexScript ??= GetProperty<String>(GetBackstageElement()?.ComplexScript);
-    set => UpdateField(ref _ComplexScript, value, nameof(ComplexScript));
+    get => _ComplexScript ??= GetStringProperty(GetBackstageElement()?.ComplexScript);
+    set => UpdateStringField(ref _ComplexScript, value, nameof(ComplexScript));
   }
   private String? _ComplexScript;
 

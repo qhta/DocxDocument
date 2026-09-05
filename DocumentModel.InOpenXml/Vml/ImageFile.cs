@@ -15,7 +15,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Id))]
-  public string? Id { get => _Id; set => UpdateField(ref _Id, value, nameof(Id)); }
+  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value, nameof(Id)); }
   private string? _Id;
 
   /// <summary>
@@ -23,7 +23,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Style))]
-  public string? Style { get => _Style; set => UpdateField(ref _Style, value, nameof(Style)); }
+  public string? Style { get => _Style; set => UpdateStringField(ref _Style, value, nameof(Style)); }
   private string? _Style;
 
   /// <summary>
@@ -31,7 +31,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Href))]
-  public string? Href { get => _Href; set => UpdateField(ref _Href, value, nameof(Href)); }
+  public string? Href { get => _Href; set => UpdateStringField(ref _Href, value, nameof(Href)); }
   private string? _Href;
 
   /// <summary>
@@ -39,7 +39,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Target))]
-  public string? Target { get => _Target; set => UpdateField(ref _Target, value, nameof(Target)); }
+  public string? Target { get => _Target; set => UpdateStringField(ref _Target, value, nameof(Target)); }
   private string? _Target;
 
   /// <summary>
@@ -47,7 +47,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Class))]
-  public string? Class { get => _Class; set => UpdateField(ref _Class, value, nameof(Class)); }
+  public string? Class { get => _Class; set => UpdateStringField(ref _Class, value, nameof(Class)); }
   private string? _Class;
 
   /// <summary>
@@ -55,7 +55,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Title))]
-  public string? Title { get => _Title; set => UpdateField(ref _Title, value, nameof(Title)); }
+  public string? Title { get => _Title; set => UpdateStringField(ref _Title, value, nameof(Title)); }
   private string? _Title;
 
   /// <summary>
@@ -63,7 +63,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Alternate))]
-  public string? Alternate { get => _Alternate; set => UpdateField(ref _Alternate, value, nameof(Alternate)); }
+  public string? Alternate { get => _Alternate; set => UpdateStringField(ref _Alternate, value, nameof(Alternate)); }
   private string? _Alternate;
 
   /// <summary>
@@ -71,7 +71,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.CoordinateSize))]
-  public string? CoordinateSize { get => _CoordinateSize; set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize)); }
+  public string? CoordinateSize { get => _CoordinateSize; set => UpdateStringField(ref _CoordinateSize, value, nameof(CoordinateSize)); }
   private string? _CoordinateSize;
 
   /// <summary>
@@ -79,7 +79,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.WrapCoordinates))]
-  public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates)); }
+  public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateStringField(ref _WrapCoordinates, value, nameof(WrapCoordinates)); }
   private string? _WrapCoordinates;
 
   /// <summary>
@@ -95,7 +95,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.OptionalString))]
-  public string? OptionalString { get => _OptionalString; set => UpdateField(ref _OptionalString, value, nameof(OptionalString)); }
+  public string? OptionalString { get => _OptionalString; set => UpdateStringField(ref _OptionalString, value, nameof(OptionalString)); }
   private string? _OptionalString;
 
   /// <summary>
@@ -311,7 +311,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.StrokeWeight))]
-  public string? StrokeWeight { get => _StrokeWeight; set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight)); }
+  public string? StrokeWeight { get => _StrokeWeight; set => UpdateStringField(ref _StrokeWeight, value, nameof(StrokeWeight)); }
   private string? _StrokeWeight;
 
   /// <summary>
@@ -415,7 +415,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Source))]
-  public string? Source { get => _Source; set => UpdateField(ref _Source, value, nameof(Source)); }
+  public string? Source { get => _Source; set => UpdateStringField(ref _Source, value, nameof(Source)); }
   private string? _Source;
 
   /// <summary>
@@ -423,7 +423,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.CropLeft))]
-  public string? CropLeft { get => _CropLeft; set => UpdateField(ref _CropLeft, value, nameof(CropLeft)); }
+  public string? CropLeft { get => _CropLeft; set => UpdateStringField(ref _CropLeft, value, nameof(CropLeft)); }
   private string? _CropLeft;
 
   /// <summary>
@@ -431,7 +431,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.CropTop))]
-  public string? CropTop { get => _CropTop; set => UpdateField(ref _CropTop, value, nameof(CropTop)); }
+  public string? CropTop { get => _CropTop; set => UpdateStringField(ref _CropTop, value, nameof(CropTop)); }
   private string? _CropTop;
 
   /// <summary>
@@ -439,7 +439,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.CropRight))]
-  public string? CropRight { get => _CropRight; set => UpdateField(ref _CropRight, value, nameof(CropRight)); }
+  public string? CropRight { get => _CropRight; set => UpdateStringField(ref _CropRight, value, nameof(CropRight)); }
   private string? _CropRight;
 
   /// <summary>
@@ -447,7 +447,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.CropBottom))]
-  public string? CropBottom { get => _CropBottom; set => UpdateField(ref _CropBottom, value, nameof(CropBottom)); }
+  public string? CropBottom { get => _CropBottom; set => UpdateStringField(ref _CropBottom, value, nameof(CropBottom)); }
   private string? _CropBottom;
 
   /// <summary>
@@ -455,7 +455,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Gain))]
-  public string? Gain { get => _Gain; set => UpdateField(ref _Gain, value, nameof(Gain)); }
+  public string? Gain { get => _Gain; set => UpdateStringField(ref _Gain, value, nameof(Gain)); }
   private string? _Gain;
 
   /// <summary>
@@ -463,7 +463,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.BlackLevel))]
-  public string? BlackLevel { get => _BlackLevel; set => UpdateField(ref _BlackLevel, value, nameof(BlackLevel)); }
+  public string? BlackLevel { get => _BlackLevel; set => UpdateStringField(ref _BlackLevel, value, nameof(BlackLevel)); }
   private string? _BlackLevel;
 
   /// <summary>
@@ -471,7 +471,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.Gamma))]
-  public string? Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value, nameof(Gamma)); }
+  public string? Gamma { get => _Gamma; set => UpdateStringField(ref _Gamma, value, nameof(Gamma)); }
   private string? _Gamma;
 
   /// <summary>
@@ -479,8 +479,8 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageFile.GrayScale))]
-  public Boolean GrayScale { get => _GrayScale; set => UpdateField(ref _GrayScale, value, nameof(GrayScale)); }
-  private Boolean _GrayScale;
+  public Boolean? GrayScale { get => _GrayScale; set => UpdateField(ref _GrayScale, value, nameof(GrayScale)); }
+  private Boolean? _GrayScale;
 
   /// <summary>
   ///   Indicates whether the image is displayed in bilevel (black and white) mode.

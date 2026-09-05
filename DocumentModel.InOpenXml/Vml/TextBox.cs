@@ -15,8 +15,8 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -28,8 +28,8 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Style))]
   public string? Style
   {
-    get => _Style ??= GetProperty<string>(GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value, nameof(Style));
+    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    set => UpdateStringField(ref _Style, value, nameof(Style));
   }
 
   private string? _Style;
@@ -41,8 +41,8 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Inset))]
   public string? Inset
   {
-    get => _Inset ??= GetProperty<string>(GetBackstageElement()?.Inset);
-    set => UpdateField(ref _Inset, value, nameof(Inset));
+    get => _Inset ??= GetStringProperty(GetBackstageElement()?.Inset);
+    set => UpdateStringField(ref _Inset, value, nameof(Inset));
   }
 
   private string? _Inset;

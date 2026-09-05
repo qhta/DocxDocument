@@ -29,7 +29,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => _NumberingFormat ??= GetProperty<NumberingFormat>(GetBackstageElement()?.NumberingFormat);
+    get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value, nameof(NumberingFormat));
   }
 

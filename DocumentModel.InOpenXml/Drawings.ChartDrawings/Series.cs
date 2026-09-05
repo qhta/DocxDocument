@@ -56,8 +56,8 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.UniqueId))]
   public string? UniqueId
   {
-    get => _UniqueId ??= GetProperty<string>(GetBackstageElement()?.UniqueId);
-    set => UpdateField(ref _UniqueId, value, nameof(UniqueId));
+    get => _UniqueId ??= GetStringProperty(GetBackstageElement()?.UniqueId);
+    set => UpdateStringField(ref _UniqueId, value, nameof(UniqueId));
   }
 
   private string? _UniqueId;
@@ -82,7 +82,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.Text))]
   public Text? Text
   {
-    get => _Text ??= GetProperty<Text>(GetBackstageElement()?.Text);
+    get => GetProperty<Text>(ref _Text, GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value, nameof(Text));
   }
 
@@ -95,7 +95,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -108,7 +108,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColors))]
   public ValueColors? ValueColors
   {
-    get => _ValueColors ??= GetProperty<ValueColors>(GetBackstageElement()?.ValueColors);
+    get => GetProperty<ValueColors>(ref _ValueColors, GetBackstageElement()?.ValueColors);
     set => UpdateField(ref _ValueColors, value, nameof(ValueColors));
   }
 
@@ -121,7 +121,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.ValueColorPositions))]
   public ValueColorPositions? ValueColorPositions
   {
-    get => _ValueColorPositions ??= GetProperty<ValueColorPositions>(GetBackstageElement()?.ValueColorPositions);
+    get => GetProperty<ValueColorPositions>(ref _ValueColorPositions, GetBackstageElement()?.ValueColorPositions);
     set => UpdateField(ref _ValueColorPositions, value, nameof(ValueColorPositions));
   }
 

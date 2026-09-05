@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-
 using DocumentModel;
 
 namespace DocumentModel;

@@ -20,7 +20,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MinValueColorEndPosition))]
-  public MinValueColorEndPosition? MinValueColorEndPosition { get => _MinValueColorEndPosition ??= GetProperty<MinValueColorEndPosition>(GetBackstageElement()?.MinValueColorEndPosition); set => UpdateField(ref _MinValueColorEndPosition, value, nameof(MinValueColorEndPosition)); }
+  public MinValueColorEndPosition? MinValueColorEndPosition { get => GetProperty<MinValueColorEndPosition>(ref _MinValueColorEndPosition, GetBackstageElement()?.MinValueColorEndPosition); set => UpdateField(ref _MinValueColorEndPosition, value, nameof(MinValueColorEndPosition)); }
 
   private MinValueColorEndPosition? _MinValueColorEndPosition;
   /// <summary>
@@ -28,7 +28,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.ValueColorMiddlePosition))]
-  public ValueColorMiddlePosition? ValueColorMiddlePosition { get => _ValueColorMiddlePosition ??= GetProperty<ValueColorMiddlePosition>(GetBackstageElement()?.ValueColorMiddlePosition); set => UpdateField(ref _ValueColorMiddlePosition, value, nameof(ValueColorMiddlePosition)); }
+  public ValueColorMiddlePosition? ValueColorMiddlePosition { get => GetProperty<ValueColorMiddlePosition>(ref _ValueColorMiddlePosition, GetBackstageElement()?.ValueColorMiddlePosition); set => UpdateField(ref _ValueColorMiddlePosition, value, nameof(ValueColorMiddlePosition)); }
 
   private ValueColorMiddlePosition? _ValueColorMiddlePosition;
   /// <summary>
@@ -36,7 +36,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MaxValueColorEndPosition))]
-  public MaxValueColorEndPosition? MaxValueColorEndPosition { get => _MaxValueColorEndPosition ??= GetProperty<MaxValueColorEndPosition>(GetBackstageElement()?.MaxValueColorEndPosition); set => UpdateField(ref _MaxValueColorEndPosition, value, nameof(MaxValueColorEndPosition)); }
+  public MaxValueColorEndPosition? MaxValueColorEndPosition { get => GetProperty<MaxValueColorEndPosition>(ref _MaxValueColorEndPosition, GetBackstageElement()?.MaxValueColorEndPosition); set => UpdateField(ref _MaxValueColorEndPosition, value, nameof(MaxValueColorEndPosition)); }
 
   private MaxValueColorEndPosition? _MaxValueColorEndPosition;
 }

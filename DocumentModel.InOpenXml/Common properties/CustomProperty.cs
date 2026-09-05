@@ -1,5 +1,3 @@
-using System.Runtime.CompilerServices;
-
 using Qhta.OpenXmlTools;
 
 namespace DocumentModel;

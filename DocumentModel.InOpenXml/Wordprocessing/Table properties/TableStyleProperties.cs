@@ -29,8 +29,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.StyleParagraphProperties))]
   public StyleParagraphProperties? StyleParagraphProperties
   {
-    get => _StyleParagraphProperties ??=
-      GetProperty<StyleParagraphProperties>(GetBackstageElement()?.StyleParagraphProperties);
+    get => GetProperty<StyleParagraphProperties>(ref _StyleParagraphProperties,GetBackstageElement()?.StyleParagraphProperties);
     set => UpdateField(ref _StyleParagraphProperties, value, nameof(StyleParagraphProperties));
   }
 

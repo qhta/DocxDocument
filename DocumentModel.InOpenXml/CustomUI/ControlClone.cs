@@ -29,8 +29,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetSize))]
   public String? GetSize
   {
-    get => _GetSize ??= GetProperty<string>(GetBackstageElement()?.GetSize);
-    set => UpdateField(ref _GetSize, value, nameof(GetSize));
+    get => _GetSize ??= GetStringProperty(GetBackstageElement()?.GetSize);
+    set => UpdateStringField(ref _GetSize, value, nameof(GetSize));
   }
   private String? _GetSize;
 
@@ -53,8 +53,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetEnabled))]
   public String? GetEnabled
   {
-    get => _GetEnabled ??= GetProperty<string>(GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value, nameof(GetEnabled));
+    get => _GetEnabled ??= GetStringProperty(GetBackstageElement()?.GetEnabled);
+    set => UpdateStringField(ref _GetEnabled, value, nameof(GetEnabled));
   }
   private String? _GetEnabled;
 
@@ -65,8 +65,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Description))]
   public String? Description
   {
-    get => _Description ??= GetProperty<string>(GetBackstageElement()?.Description);
-    set => UpdateField(ref _Description, value, nameof(Description));
+    get => _Description ??= GetStringProperty(GetBackstageElement()?.Description);
+    set => UpdateStringField(ref _Description, value, nameof(Description));
   }
   private String? _Description;
 
@@ -77,8 +77,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetDescription))]
   public String? GetDescription
   {
-    get => _GetDescription ??= GetProperty<string>(GetBackstageElement()?.GetDescription);
-    set => UpdateField(ref _GetDescription, value, nameof(GetDescription));
+    get => _GetDescription ??= GetStringProperty(GetBackstageElement()?.GetDescription);
+    set => UpdateStringField(ref _GetDescription, value, nameof(GetDescription));
   }
   private String? _GetDescription;
 
@@ -89,8 +89,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Image))]
   public String? Image
   {
-    get => _Image ??= GetProperty<string>(GetBackstageElement()?.Image);
-    set => UpdateField(ref _Image, value, nameof(Image));
+    get => _Image ??= GetStringProperty(GetBackstageElement()?.Image);
+    set => UpdateStringField(ref _Image, value, nameof(Image));
   }
   private String? _Image;
 
@@ -101,8 +101,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.ImageMso))]
   public String? ImageMso
   {
-    get => _ImageMso ??= GetProperty<string>(GetBackstageElement()?.ImageMso);
-    set => UpdateField(ref _ImageMso, value, nameof(ImageMso));
+    get => _ImageMso ??= GetStringProperty(GetBackstageElement()?.ImageMso);
+    set => UpdateStringField(ref _ImageMso, value, nameof(ImageMso));
   }
   private String? _ImageMso;
 
@@ -113,8 +113,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetImage))]
   public String? GetImage
   {
-    get => _GetImage ??= GetProperty<string>(GetBackstageElement()?.GetImage);
-    set => UpdateField(ref _GetImage, value, nameof(GetImage));
+    get => _GetImage ??= GetStringProperty(GetBackstageElement()?.GetImage);
+    set => UpdateStringField(ref _GetImage, value, nameof(GetImage));
   }
   private String? _GetImage;
 
@@ -125,8 +125,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
+    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
 
@@ -137,8 +137,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value, nameof(Tag));
+    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    set => UpdateStringField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
 
@@ -149,8 +149,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetProperty<string>(GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value, nameof(IdMso));
+    get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
+    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
   }
   private String? _IdMso;
 
@@ -161,8 +161,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Screentip))]
   public String? Screentip
   {
-    get => _Screentip ??= GetProperty<string>(GetBackstageElement()?.Screentip);
-    set => UpdateField(ref _Screentip, value, nameof(Screentip));
+    get => _Screentip ??= GetStringProperty(GetBackstageElement()?.Screentip);
+    set => UpdateStringField(ref _Screentip, value, nameof(Screentip));
   }
   private String? _Screentip;
 
@@ -173,8 +173,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetScreentip))]
   public String? GetScreentip
   {
-    get => _GetScreentip ??= GetProperty<string>(GetBackstageElement()?.GetScreentip);
-    set => UpdateField(ref _GetScreentip, value, nameof(GetScreentip));
+    get => _GetScreentip ??= GetStringProperty(GetBackstageElement()?.GetScreentip);
+    set => UpdateStringField(ref _GetScreentip, value, nameof(GetScreentip));
   }
   private String? _GetScreentip;
 
@@ -185,8 +185,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Supertip))]
   public String? Supertip
   {
-    get => _Supertip ??= GetProperty<string>(GetBackstageElement()?.Supertip);
-    set => UpdateField(ref _Supertip, value, nameof(Supertip));
+    get => _Supertip ??= GetStringProperty(GetBackstageElement()?.Supertip);
+    set => UpdateStringField(ref _Supertip, value, nameof(Supertip));
   }
   private String? _Supertip;
 
@@ -197,8 +197,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetSupertip))]
   public String? GetSupertip
   {
-    get => _GetSupertip ??= GetProperty<string>(GetBackstageElement()?.GetSupertip);
-    set => UpdateField(ref _GetSupertip, value, nameof(GetSupertip));
+    get => _GetSupertip ??= GetStringProperty(GetBackstageElement()?.GetSupertip);
+    set => UpdateStringField(ref _GetSupertip, value, nameof(GetSupertip));
   }
   private String? _GetSupertip;
 
@@ -209,8 +209,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Label))]
   public String? Label
   {
-    get => _Label ??= GetProperty<string>(GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value, nameof(Label));
+    get => _Label ??= GetStringProperty(GetBackstageElement()?.Label);
+    set => UpdateStringField(ref _Label, value, nameof(Label));
   }
   private String? _Label;
 
@@ -221,8 +221,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetLabel))]
   public String? GetLabel
   {
-    get => _GetLabel ??= GetProperty<string>(GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value, nameof(GetLabel));
+    get => _GetLabel ??= GetStringProperty(GetBackstageElement()?.GetLabel);
+    set => UpdateStringField(ref _GetLabel, value, nameof(GetLabel));
   }
   private String? _GetLabel;
 
@@ -233,8 +233,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetProperty<string>(GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
+    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    set => UpdateStringField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
   }
   private String? _InsertAfterMso;
 
@@ -245,8 +245,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
+    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    set => UpdateStringField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
   }
   private String? _InsertBeforeMso;
 
@@ -257,8 +257,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
+    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    set => UpdateStringField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
   }
   private String? _InsertAfterQualifiedId;
 
@@ -269,8 +269,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
+    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    set => UpdateStringField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -293,8 +293,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetProperty<string>(GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
+    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
 
@@ -305,8 +305,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Keytip))]
   public String? Keytip
   {
-    get => _Keytip ??= GetProperty<string>(GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value, nameof(Keytip));
+    get => _Keytip ??= GetStringProperty(GetBackstageElement()?.Keytip);
+    set => UpdateStringField(ref _Keytip, value, nameof(Keytip));
   }
   private String? _Keytip;
 
@@ -317,8 +317,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetKeytip))]
   public String? GetKeytip
   {
-    get => _GetKeytip ??= GetProperty<string>(GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value, nameof(GetKeytip));
+    get => _GetKeytip ??= GetStringProperty(GetBackstageElement()?.GetKeytip);
+    set => UpdateStringField(ref _GetKeytip, value, nameof(GetKeytip));
   }
   private String? _GetKeytip;
 
@@ -341,8 +341,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => _GetShowLabel ??= GetProperty<string>(GetBackstageElement()?.GetShowLabel);
-    set => UpdateField(ref _GetShowLabel, value, nameof(GetShowLabel));
+    get => _GetShowLabel ??= GetStringProperty(GetBackstageElement()?.GetShowLabel);
+    set => UpdateStringField(ref _GetShowLabel, value, nameof(GetShowLabel));
   }
   private String? _GetShowLabel;
 
@@ -365,8 +365,8 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.GetShowImage))]
   public String? GetShowImage
   {
-    get => _GetShowImage ??= GetProperty<string>(GetBackstageElement()?.GetShowImage);
-    set => UpdateField(ref _GetShowImage, value, nameof(GetShowImage));
+    get => _GetShowImage ??= GetStringProperty(GetBackstageElement()?.GetShowImage);
+    set => UpdateStringField(ref _GetShowImage, value, nameof(GetShowImage));
   }
   private String? _GetShowImage;
 }

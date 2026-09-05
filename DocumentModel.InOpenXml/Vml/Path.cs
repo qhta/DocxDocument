@@ -15,8 +15,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -28,8 +28,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Value))]
   public string? Value
   {
-    get => _Value ??= GetProperty<string>(GetBackstageElement()?.Value);
-    set => UpdateField(ref _Value, value, nameof(Value));
+    get => _Value ??= GetStringProperty(GetBackstageElement()?.Value);
+    set => UpdateStringField(ref _Value, value, nameof(Value));
   }
 
   private string? _Value;
@@ -41,8 +41,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Limo))]
   public string? Limo
   {
-    get => _Limo ??= GetProperty<string>(GetBackstageElement()?.Limo);
-    set => UpdateField(ref _Limo, value, nameof(Limo));
+    get => _Limo ??= GetStringProperty(GetBackstageElement()?.Limo);
+    set => UpdateStringField(ref _Limo, value, nameof(Limo));
   }
 
   private string? _Limo;
@@ -54,8 +54,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.TextboxRectangle))]
   public string? TextboxRectangle
   {
-    get => _TextboxRectangle ??= GetProperty<string>(GetBackstageElement()?.TextboxRectangle);
-    set => UpdateField(ref _TextboxRectangle, value, nameof(TextboxRectangle));
+    get => _TextboxRectangle ??= GetStringProperty(GetBackstageElement()?.TextboxRectangle);
+    set => UpdateStringField(ref _TextboxRectangle, value, nameof(TextboxRectangle));
   }
 
   private string? _TextboxRectangle;
@@ -171,8 +171,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPoints))]
   public string? ConnectionPoints
   {
-    get => _ConnectionPoints ??= GetProperty<string>(GetBackstageElement()?.ConnectionPoints);
-    set => UpdateField(ref _ConnectionPoints, value, nameof(ConnectionPoints));
+    get => _ConnectionPoints ??= GetStringProperty(GetBackstageElement()?.ConnectionPoints);
+    set => UpdateStringField(ref _ConnectionPoints, value, nameof(ConnectionPoints));
   }
 
   private string? _ConnectionPoints;
@@ -184,8 +184,8 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectAngles))]
   public string? ConnectAngles
   {
-    get => _ConnectAngles ??= GetProperty<string>(GetBackstageElement()?.ConnectAngles);
-    set => UpdateField(ref _ConnectAngles, value, nameof(ConnectAngles));
+    get => _ConnectAngles ??= GetStringProperty(GetBackstageElement()?.ConnectAngles);
+    set => UpdateStringField(ref _ConnectAngles, value, nameof(ConnectAngles));
   }
 
   private string? _ConnectAngles;

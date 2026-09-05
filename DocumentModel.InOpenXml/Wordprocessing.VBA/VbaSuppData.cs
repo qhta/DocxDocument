@@ -16,7 +16,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   [OpenXmlProperty(nameof(DXOW.VbaSuppData.DocEvents))]
   public DocEvents? DocEvents
   {
-    get => _DocEvents ??= GetProperty<DocEvents>(GetBackstageElement()?.DocEvents);
+    get => GetProperty<DocEvents>(ref _DocEvents, GetBackstageElement()?.DocEvents);
     set => UpdateField(ref _DocEvents, value, nameof(DocEvents));
   }
 
@@ -29,7 +29,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   [OpenXmlProperty(nameof(DXOW.VbaSuppData.Mcds))]
   public Mcds? Mcds
   {
-    get => _Mcds ??= GetProperty<Mcds>(GetBackstageElement()?.Mcds);
+    get => GetProperty<Mcds>(ref _Mcds, GetBackstageElement()?.Mcds);
     set => UpdateField(ref _Mcds, value, nameof(Mcds));
   }
 

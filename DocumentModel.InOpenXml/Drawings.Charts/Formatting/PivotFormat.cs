@@ -28,7 +28,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -41,7 +41,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Marker))]
   public Marker? Marker
   {
-    get => _Marker ??= GetProperty<Marker>(GetBackstageElement()?.Marker);
+    get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value, nameof(Marker));
   }
 
@@ -54,7 +54,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.DataLabel))]
   public DataLabel? DataLabel
   {
-    get => _DataLabel ??= GetProperty<DataLabel>(GetBackstageElement()?.DataLabel);
+    get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
     set => UpdateField(ref _DataLabel, value, nameof(DataLabel));
   }
 
@@ -67,7 +67,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

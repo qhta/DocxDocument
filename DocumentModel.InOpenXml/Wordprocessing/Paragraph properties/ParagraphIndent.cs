@@ -19,14 +19,14 @@ public class ParagraphIndent: ModelElement
   }
 
   /// <summary>
-  /// intent specified in twentieths of a point.
+  /// Intent specified in twentieths of a point.
   /// </summary>
   [DataMember]
   public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value, nameof(Distance)); }
   private Twips? _distance;
 
   /// <summary>
-  /// intent between lines, specified in line units.
+  /// Intent between lines, specified in line units.
   /// </summary>
   [DataMember]
   public Int32? Chars { get => _chars; set => UpdateField(ref _chars, value, nameof(Chars)); }

@@ -16,8 +16,8 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   [OpenXmlProperty(nameof(DXO13DC.DataLabelsRange.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetProperty<string>(GetBackstageElement()?.Formula);
-    set => UpdateField(ref _Formula, value, nameof(Formula));
+    get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
+    set => UpdateStringField(ref _Formula, value, nameof(Formula));
   }
 
   private string? _Formula;

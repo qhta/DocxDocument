@@ -29,8 +29,8 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
-    get => _FrameName ??= GetProperty<string>(GetBackstageElement()?.FrameName);
-    set => UpdateField(ref _FrameName, value, nameof(FrameName));
+    get => _FrameName ??= GetStringProperty(GetBackstageElement()?.FrameName);
+    set => UpdateStringField(ref _FrameName, value, nameof(FrameName));
   }
 
   private string? _FrameName;
@@ -42,7 +42,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.SourceFileReference))]
   public SourceReference? SourceFileReference
   {
-    get => _SourceFileReference ??= GetProperty<SourceReference>(GetBackstageElement()?.SourceFileReference);
+    get => GetProperty<SourceReference>(ref _SourceFileReference, GetBackstageElement()?.SourceFileReference);
     set => UpdateField(ref _SourceFileReference, value, nameof(SourceFileReference));
   }
 

@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Diagnostics;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Defines a delegate to convert an object from OpenXml to a model type.
@@ -65,6 +67,8 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(propertyName))
       return null;
 
+    if (propertyName=="Item")
+      Debug.Assert(true);
     var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
 
     if (modelTypeInfo.ModelPropertiesInfo == null)

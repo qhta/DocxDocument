@@ -64,7 +64,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
       if (constructor != null)
       {
         //Debug.WriteLine($"Invoking constructor with parameters (ModelElement<{typeof(OpenXmlItemType).Name}>, {typeof(OpenXmlItemType).Name}) for type {typeof(ItemType).FullName}.");
-        modelObject = (ItemType)constructor.Invoke([this, openXmlElement]);
+        modelObject = (ItemType)constructor.Invoke(BindingFlags.DoNotWrapExceptions, null, [this, openXmlElement], null);
       }
       else
       {
@@ -87,7 +87,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
   /// <param name="context">An optional context object for the update operation.</param>
   protected override bool UpdateDataCollection(OpenXmlCompositeElement openXmlCompositeElement, object? context)
   {
-    SetBackstageObject(openXmlCompositeElement, context);
+    SetBackstageObject(openXmlCompositeElement);
 
     if (context is NotifyCollectionChangedEventArgs args)
     {
@@ -96,10 +96,10 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         var itemsAdded = 0;
         foreach (var item in args.NewItems!.Cast<ItemType>())
         {
-          var itemBackstage = item.GetBackstageObject(context);
+          var itemBackstage = item.GetBackstageObject();
           if (itemBackstage == null)
           {
-            itemBackstage = item.GetBackstageElement(context);
+            itemBackstage = item.GetBackstageElement();
             if (itemBackstage != null)
               item.UpdateData(itemBackstage, context);
           }
@@ -118,7 +118,7 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
         var itemsRemoved = 0;
         foreach (var item in args.OldItems!.Cast<ItemType>())
         {
-          var itemBackstage = item.GetBackstageObject(context);
+          var itemBackstage = item.GetBackstageObject();
           if (itemBackstage is DX.OpenXmlElement openXmlElement)
           {
             openXmlElement.Remove();

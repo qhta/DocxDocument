@@ -128,8 +128,8 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public string? CryptographicProvider
   {
-    get => _CryptographicProvider ??= GetProperty<string>(GetBackstageElement()?.CryptographicProvider);
-    set => UpdateField(ref _CryptographicProvider, value, nameof(CryptographicProvider));
+    get => _CryptographicProvider ??= GetStringProperty(GetBackstageElement()?.CryptographicProvider);
+    set => UpdateStringField(ref _CryptographicProvider, value, nameof(CryptographicProvider));
   }
 
   private string? _CryptographicProvider;
@@ -157,8 +157,8 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? AlgorithmIdExtensibilitySource
   {
     get => _AlgorithmIdExtensibilitySource ??=
-      GetProperty<string>(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
-    set => UpdateField(ref _AlgorithmIdExtensibilitySource, value, nameof(AlgorithmIdExtensibilitySource));
+      GetStringProperty(GetBackstageElement()?.AlgorithmIdExtensibilitySource);
+    set => UpdateStringField(ref _AlgorithmIdExtensibilitySource, value, nameof(AlgorithmIdExtensibilitySource));
   }
 
   private string? _AlgorithmIdExtensibilitySource;
@@ -188,8 +188,8 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? CryptographicProviderTypeExtSource
   {
     get => _CryptographicProviderTypeExtSource ??=
-      GetProperty<string>(GetBackstageElement()?.CryptographicProviderTypeExtSource);
-    set => UpdateField(ref _CryptographicProviderTypeExtSource, value, nameof(CryptographicProviderTypeExtSource));
+      GetStringProperty(GetBackstageElement()?.CryptographicProviderTypeExtSource);
+    set => UpdateStringField(ref _CryptographicProviderTypeExtSource, value, nameof(CryptographicProviderTypeExtSource));
   }
 
   private string? _CryptographicProviderTypeExtSource;
@@ -202,7 +202,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public Base64Binary? Hash
   {
-    get => _Hash ??= GetProperty<Base64Binary>(GetBackstageElement()?.Hash);
+    get => GetProperty<Base64Binary>(ref _Hash, GetBackstageElement()?.Hash);
     set => UpdateField(ref _Hash, value, nameof(Hash));
   }
 
@@ -216,7 +216,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [Obsolete]
   public Base64Binary? Salt
   {
-    get => _Salt ??= GetProperty<Base64Binary>(GetBackstageElement()?.Salt);
+    get => GetProperty<Base64Binary>(ref _Salt, GetBackstageElement()?.Salt);
     set => UpdateField(ref _Salt, value, nameof(Salt));
   }
 
@@ -229,8 +229,8 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.AlgorithmName))]
   public string? AlgorithmName
   {
-    get => _AlgorithmName ??= GetProperty<string>(GetBackstageElement()?.AlgorithmName);
-    set => UpdateField(ref _AlgorithmName, value, nameof(AlgorithmName));
+    get => _AlgorithmName ??= GetStringProperty(GetBackstageElement()?.AlgorithmName);
+    set => UpdateStringField(ref _AlgorithmName, value, nameof(AlgorithmName));
   }
 
   private string? _AlgorithmName;
@@ -242,7 +242,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.HashValue))]
   public Base64Binary? HashValue
   {
-    get => _HashValue ??= GetProperty<Base64Binary>(GetBackstageElement()?.HashValue);
+    get => GetProperty<Base64Binary>(ref _HashValue, GetBackstageElement()?.HashValue);
     set => UpdateField(ref _HashValue, value, nameof(HashValue));
   }
 
@@ -255,7 +255,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   [OpenXmlProperty(nameof(DXW.DocumentProtection.SaltValue))]
   public Base64Binary? SaltValue
   {
-    get => _SaltValue ??= GetProperty<Base64Binary>(GetBackstageElement()?.SaltValue);
+    get => GetProperty<Base64Binary>(ref _SaltValue, GetBackstageElement()?.SaltValue);
     set => UpdateField(ref _SaltValue, value, nameof(SaltValue));
   }
 

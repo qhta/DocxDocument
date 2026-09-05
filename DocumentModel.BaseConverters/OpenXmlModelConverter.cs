@@ -213,7 +213,7 @@ public static partial class OpenXmlModelConverter
     bool updated = false;
     foreach (var modelProperty in modelType.GetModelProperties())
     {
-      if (UpdateData(modelObject, modelProperty, openXmlObject, openXmlType)) updated = true;
+      if (TryUpdateModelProperty(modelObject, modelProperty, openXmlObject, openXmlType)) updated = true;
     }
     return updated;
   }
@@ -250,12 +250,12 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property on the model object whose value will be read and applied to the Open XML element. Cannot be null.</param>
   /// <param name="openXmlObject">The Open XML element or other object whose property will be updated. Cannot be null.</param>
   /// <param name="openXmlProperty">The property on the Open XML element to update. Cannot be null.</param>
-  /// <returns>true if the <paramref name="openXmlProperty"/> of the <paramref name="openXmlObject"/> was successfully updated; otherwise, false.</returns>
-  public static bool UpdateOpenXmlProperty
+  /// <returns>True if the <paramref name="openXmlProperty"/> of the <paramref name="openXmlObject"/> was successfully updated; otherwise, false.</returns>
+  public static bool TryUpdateOpenXmlProperty
     (object modelObject, PropertyInfo modelProperty, object openXmlObject, PropertyInfo openXmlProperty)
   {
     var openXmlType = openXmlObject.GetType();
-    return UpdateData(modelObject, modelProperty, openXmlObject, openXmlType);
+    return TryUpdateModelProperty(modelObject, modelProperty, openXmlObject, openXmlType);
   }
 
   /// <summary>
@@ -265,16 +265,32 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property from the model object.</param>
   /// <param name="openXmlObject">The target Open XML element or other object.</param>
   /// <param name="openXmlType">The type of the Open XML element.</param>
-  public static bool UpdateData(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+  /// <returns>True if the property was successfully updated; otherwise, false.</returns>
+  public static bool TryUpdateModelProperty(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
   {
     var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
     if (modelPropertyInfo?.IsNotMapped == true)
       return false;
-    if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
-    if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
-    if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
-    if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
-    if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType)) return true;
+    var modelValue = modelProperty.GetValueDiag(modelObject);
+    return TryUpdateModelProperty(modelObject, modelProperty, openXmlObject, openXmlType, modelValue);
+  }
+
+  /// <summary>
+  /// Updates an Open XML element's property with the modelValue from a model object's property.
+  /// </summary>
+  /// <param name="modelObject">The source model object.</param>
+  /// <param name="modelProperty">The property from the model object.</param>
+  /// <param name="openXmlObject">The target Open XML element or other object.</param>
+  /// <param name="openXmlType">The type of the Open XML element.</param>
+  /// <param name="modelValue">The modelValue to be used for the update.</param>
+  /// <returns>True if the property was successfully updated; otherwise, false.</returns>
+  public static bool TryUpdateModelProperty(object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
+  {
+    if (TryUpdateUsingPropertyUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingTypeUpdateDataMethod(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
 
     return false;
   }
@@ -292,17 +308,18 @@ public static partial class OpenXmlModelConverter
   /// of the model object.</param>
   /// <param name="openXmlObject">The target Open XML object to be updated with the mapped property value. Cannot be null.</param>
   /// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate property mapping.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
   /// <returns>true if the Open XML object was successfully updated with the mapped property value; otherwise, false.</returns>
   public static bool TryUpdateUsingPropertyMapping
-    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     var openXmlProperty = OpenXmlPropertyMap.GetOpenXmlProperty(modelProperty, openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
       if (modelObject is IUpdatableElement updatableElement)
-        updatableElement.SetBackstageObject(openXmlObject, null);
-      
-      var modelValue = modelProperty.GetValue(modelObject);
+        updatableElement.SetBackstageObject(openXmlObject);
+
+
       object? openXmlValue = null;
       if (modelValue != null && !openXmlProperty.PropertyType.IsInstanceOfType(modelValue))
       {
@@ -311,7 +328,7 @@ public static partial class OpenXmlModelConverter
       openXmlProperty.SetValue(openXmlObject, openXmlValue);
       if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
       {
-        updatable.SetBackstageObject(openXmlValue, null);
+        updatable.SetBackstageObject(openXmlValue);
         updatable.UpdateData(openXmlValue, null);
       }
       return true;
@@ -330,14 +347,15 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property information for the model property that may be updated.</param>
   /// <param name="openXmlObject">The OpenXmlElement representing the current state of the Open XML object.</param>
   /// <param name="openXmlType">The type of the Open XML object being processed.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
   /// <returns>true if the property was updated using the OpenXmlElementCollectionAttribute; otherwise, false.</returns>
   public static bool TryUpdateUsingElementCollectionAttribute
-    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
     if (modelPropertyInfo?.OpenXmlElementCollectionType != null)
     {
-      UpdateChildElementCollection(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType);
+      UpdateChildElementCollection(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType, modelValue);
       return true;
     }
     return false;
@@ -353,15 +371,16 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementType not null to be processed.</param>
   /// <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
   /// <param name="openXmlType">The type of the OpenXml element being processed.</param>
+  /// <param name="modelValue"></param>
   /// <returns>true if the property was updated using the OpenXml element; otherwise, false.</returns>
   public static bool TryUpdateUsingElementAttribute
-    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     var modelPropertyInfo = modelObject.GetType().GetModelPropertyInfo(modelProperty.Name);
     if (modelPropertyInfo?.OpenXmlElementType != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
-        modelPropertyInfo.OpenXmlElementType);
+        modelPropertyInfo.OpenXmlElementType, modelValue);
       return true;
     }
     return false;
@@ -377,10 +396,11 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property of the model object to update. Must be a valid PropertyInfo representing a writable property.</param>
   /// <param name="openXmlObject">The Open XML object containing the data to use for the update operation.</param>
   /// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate update method.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
   /// <returns>true if the property was successfully updated using the corresponding update method; otherwise, false.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the update method for the specified property does not accept exactly one parameter.</exception>
   public static bool TryUpdateUsingTypeUpdateDataMethod
-    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     var updateTypeMethod = ModelTypeMapping.GetUpdateDataMethod(modelProperty.PropertyType);
     if (updateTypeMethod != null)
@@ -389,7 +409,7 @@ public static partial class OpenXmlModelConverter
       if (targetParameters.Length == 1)
       {
         var propertyValue = modelProperty.GetValue(modelObject);
-        updateTypeMethod.Invoke(propertyValue, [openXmlObject]);
+        updateTypeMethod.InvokeDiag(propertyValue, [openXmlObject]);
         return true;
       }
       throw new InvalidOperationException(
@@ -408,15 +428,16 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property information of the model object that is to be updated.</param>
   /// <param name="openXmlObject">The Open XML object that contains the data to update the model property.</param>
   /// <param name="openXmlType">The type of the Open XML object, used to determine the appropriate update method.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
   /// <returns>true if the property was successfully updated; otherwise, false.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the update method has an invalid number of parameters.</exception>
   public static bool TryUpdateUsingPropertyUpdateDataMethod
-    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
     var updatePropertyMethod = OpenXmlPropertyMap.GetUpdateDataMethod(modelProperty, openXmlType);
     if (updatePropertyMethod != null)
     {
-      updatePropertyMethod.Invoke(modelObject, new[] { openXmlObject });
+      updatePropertyMethod.InvokeDiag(modelObject, [openXmlObject]);
     }
     return false;
   }
@@ -430,13 +451,14 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelObject">The source model object.</param>
   /// <param name="modelProperty">The property from the model object.</param>
   /// <param name="openXmlElement">The target Open XML element.</param>
-  /// <param name="openXmlType">The type of the Open XML element.</param>
+  /// <param name="openXmlType">The type of the Open XML` element.</param>
   /// <param name="openXmlChildType">The type of the Open XML child element.</param>
+  /// <param name="modelValue"></param>
   /// <exception cref="InvalidOperationException">Thrown if the update fails.</exception>
   /// <returns>true if the <paramref name="openXmlChildType"/> of the <paramref name="openXmlElement"/> was successfully updated; otherwise, false.</returns>
   public static bool UpdateChildElement
   (object modelObject, PropertyInfo modelProperty, DX.OpenXmlElement openXmlElement, Type openXmlType,
-    Type? openXmlChildType)
+    Type? openXmlChildType, object? modelValue)
   {
     if (openXmlChildType == null)
     {
@@ -448,10 +470,6 @@ public static partial class OpenXmlModelConverter
         throw new InvalidOperationException($"No Open XML type mapping found " +
                                             $"for model property {modelProperty.Name} of type {modelPropertyType}");
     }
-
-
-    var modelValue = modelProperty.GetValue(modelObject);
-
 
     DX.OpenXmlElement openXmlChildElement;
     if (openXmlChildType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)))
@@ -509,12 +527,12 @@ public static partial class OpenXmlModelConverter
   /// <param name="modelProperty">The property from the model object.</param>
   /// <param name="openXmlElement">The target Open XML element.</param>
   /// <param name="openXmlType">The type of the Open XML element.</param>
+  /// <param name="modelValue">The value of the model property to be used for the update.</param>
   /// <returns>true if the child elements were successfully updated; otherwise, false.</returns>
   /// <exception cref="InvalidOperationException">Thrown if the update fails.</exception>
   public static bool UpdateChildElementCollection
-    (object modelObject, PropertyInfo modelProperty, DX.OpenXmlElement openXmlElement, Type openXmlType)
+    (object modelObject, PropertyInfo modelProperty, DX.OpenXmlElement openXmlElement, Type openXmlType, object? modelValue)
   {
-    var modelValue = modelProperty.GetValue(modelObject);
     if (modelValue == null)
       return true;
 
@@ -629,7 +647,7 @@ public static partial class OpenXmlModelConverter
     {
       Debug.Assert(loadTypeMethod.GetParameters().Length == 1,
         $"Load method {loadTypeMethod} should have exactly one parameter");
-      loadTypeMethod.Invoke(modelObject, [openXmlObject]);
+      loadTypeMethod.InvokeDiag(modelObject, [openXmlObject]);
       return true;
     }
     return false;
@@ -731,7 +749,7 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = OpenXmlPropertyMap.GetOpenXmlProperty(modelProperty, openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanRead)
     {
-      if (modelProperty.Name=="HeadingPairs")
+      if (modelProperty.Name == "HeadingPairs")
         Debug.Assert(true);
       var openXmlValue = openXmlProperty.GetValue(openXmlObject);
       if (openXmlValue != null)
@@ -832,7 +850,7 @@ public static partial class OpenXmlModelConverter
       if (propertyValue == null)
       {
         propertyValue = Activator.CreateInstance(modelProperty.PropertyType!)!;
-        loadTypeMethod.Invoke(propertyValue, [openXmlObject]);
+        loadTypeMethod.InvokeDiag(propertyValue, [openXmlObject]);
         modelProperty.SetValue(modelObject, propertyValue);
         return true;
       }
@@ -857,7 +875,7 @@ public static partial class OpenXmlModelConverter
 
       if (loadPropertyMethod.GetParameters().Length == 1)
       {
-        var propertyValue = loadPropertyMethod.Invoke(modelObject, [openXmlObject]);
+        var propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [openXmlObject]);
         if (loadPropertyMethod.ReturnType != typeof(void) && propertyValue != null)
           modelProperty.SetValue(modelObject, propertyValue);
         return true;
@@ -865,7 +883,7 @@ public static partial class OpenXmlModelConverter
       else
         if (loadPropertyMethod.GetParameters().Length == 2)
         {
-          var propertyValue = loadPropertyMethod.Invoke(modelObject, [modelProperty, openXmlObject]);
+          var propertyValue = loadPropertyMethod.InvokeDiag(modelObject, [modelProperty, openXmlObject]);
           modelProperty.SetValue(modelObject, propertyValue);
           return true;
         }
@@ -962,7 +980,7 @@ public static partial class OpenXmlModelConverter
     if (modelClearMethod == null)
       throw new InvalidOperationException($"No Clear method found in collection type {collectionType}");
 
-    modelClearMethod.Invoke(modelCollection, []);
+    modelClearMethod.InvokeDiag(modelCollection, []);
 
     var children = GetResolvedChildElements(openXmlElement, openXmlChildType);
     foreach (var openXmlChildElement in children)
@@ -975,8 +993,7 @@ public static partial class OpenXmlModelConverter
       var modelItem = ConvertFrom(openXmlChildElement, modelItemType);
       if (modelItem != null && !modelItemType.IsInstanceOfType(modelItem))
         throw new InvalidOperationException($"Converted model Item is not compatible to {modelItemType}");
-
-      modelAddMethod.Invoke(modelCollection, [modelItem]);
+      modelAddMethod.InvokeDiag(modelCollection, [modelItem]);
     }
     return true;
   }
@@ -1065,9 +1082,9 @@ public static partial class OpenXmlModelConverter
         .GetProperty("OuterXml", BindingFlags.Public | BindingFlags.Instance)?.GetSetMethod(true);
       if (outerXmlSetter != null)
       {
-        outerXmlSetter.Invoke(prototype, [childElement.OuterXml]);
+        outerXmlSetter.InvokeDiag(prototype, [childElement.OuterXml]);
         var parseMethod = openXmlChildType.GetMethod("ParseXml", BindingFlags.NonPublic | BindingFlags.Instance);
-        parseMethod?.Invoke(prototype, []);
+        parseMethod?.InvokeDiag(prototype, []);
       }
       return prototype;
     }
@@ -1127,6 +1144,7 @@ public static partial class OpenXmlModelConverter
     public PropertyInfo[] GetModelProperties(bool sorted = false)
     {
       var result = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance).Where(prop =>
+        prop.GetIndexParameters().Length == 0 &&
         prop.GetCustomAttributes(typeof(NotMappedAttribute), true).Length == 0).ToArray();
       if (sorted)
       {

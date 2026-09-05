@@ -29,8 +29,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
-    get => _NonVisualGraphicFrameProperties ??=
-      GetProperty<NonVisualGraphicFrameProperties>(GetBackstageElement()?.NonVisualGraphicFrameProperties);
+    get => GetProperty<NonVisualGraphicFrameProperties>(ref _NonVisualGraphicFrameProperties, GetBackstageElement()?.NonVisualGraphicFrameProperties);
     set => UpdateField(ref _NonVisualGraphicFrameProperties, value, nameof(NonVisualGraphicFrameProperties));
   }
 
@@ -43,7 +42,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => _Transform2D ??= GetProperty<Transform2D>(GetBackstageElement()?.Transform2D);
+    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value, nameof(Transform2D));
   }
 
@@ -56,7 +55,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlProperty(nameof(DXD.GraphicFrame.Graphic))]
   public Graphic? Graphic
   {
-    get => _Graphic ??= GetProperty<Graphic>(GetBackstageElement()?.Graphic);
+    get => GetProperty<Graphic>(ref _Graphic, GetBackstageElement()?.Graphic);
     set => UpdateField(ref _Graphic, value, nameof(Graphic));
   }
 

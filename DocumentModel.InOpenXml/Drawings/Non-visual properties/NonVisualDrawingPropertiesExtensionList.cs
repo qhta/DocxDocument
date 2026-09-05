@@ -56,6 +56,6 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingPropertiesExtension.Uri))]
-  public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value, nameof(Uri)); }
+  public string? Uri { get => _Uri; set => UpdateStringField(ref _Uri, value, nameof(Uri)); }
   private string? _Uri;
 }

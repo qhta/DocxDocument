@@ -116,9 +116,9 @@ public static class OpenXmlCompositeElementUtils
       var _element = openXmlElement.Elements<ElementType>().FirstOrDefault();
       if (_element != null)
       {
-        var constructor = typeof(ObjectType).GetConstructor(new Type[] { typeof(DX.OpenXmlElement) });
+        var constructor = typeof(ObjectType).GetConstructor([typeof(DX.OpenXmlElement)]);
         Debug.Assert(constructor != null, $"Type {typeof(ObjectType)} must have constructor with OpenXmlElement parameter");
-        return (ObjectType)constructor!.Invoke([_element]);
+        return (ObjectType)constructor!.InvokeDiag([_element]);
       }
     }
     return null;

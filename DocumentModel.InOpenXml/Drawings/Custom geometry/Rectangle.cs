@@ -21,8 +21,8 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   [OpenXmlProperty(nameof(DXD.Rectangle.Left))]
   public string? Left
   {
-    get => _Left ??= GetProperty<string>(GetBackstageElement()?.Left);
-    set => UpdateField(ref _Left, value, nameof(Left));
+    get => _Left ??= GetStringProperty(GetBackstageElement()?.Left);
+    set => UpdateStringField(ref _Left, value, nameof(Left));
   }
 
   private string? _Left;
@@ -34,8 +34,8 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   [OpenXmlProperty(nameof(DXD.Rectangle.Top))]
   public string? Top
   {
-    get => _Top ??= GetProperty<string>(GetBackstageElement()?.Top);
-    set => UpdateField(ref _Top, value, nameof(Top));
+    get => _Top ??= GetStringProperty(GetBackstageElement()?.Top);
+    set => UpdateStringField(ref _Top, value, nameof(Top));
   }
 
   private string? _Top;
@@ -47,8 +47,8 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   [OpenXmlProperty(nameof(DXD.Rectangle.Right))]
   public string? Right
   {
-    get => _Right ??= GetProperty<string>(GetBackstageElement()?.Right);
-    set => UpdateField(ref _Right, value, nameof(Right));
+    get => _Right ??= GetStringProperty(GetBackstageElement()?.Right);
+    set => UpdateStringField(ref _Right, value, nameof(Right));
   }
 
   private string? _Right;
@@ -60,8 +60,8 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
   [OpenXmlProperty(nameof(DXD.Rectangle.Bottom))]
   public string? Bottom
   {
-    get => _Bottom ??= GetProperty<string>(GetBackstageElement()?.Bottom);
-    set => UpdateField(ref _Bottom, value, nameof(Bottom));
+    get => _Bottom ??= GetStringProperty(GetBackstageElement()?.Bottom);
+    set => UpdateStringField(ref _Bottom, value, nameof(Bottom));
   }
 
   private string? _Bottom;

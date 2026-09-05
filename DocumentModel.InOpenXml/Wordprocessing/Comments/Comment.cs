@@ -16,8 +16,8 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -29,8 +29,8 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Author))]
   public string? Author
   {
-    get => _Author ??= GetProperty<string>(GetBackstageElement()?.Author);
-    set => UpdateField(ref _Author, value, nameof(Author));
+    get => _Author ??= GetStringProperty(GetBackstageElement()?.Author);
+    set => UpdateStringField(ref _Author, value, nameof(Author));
   }
 
   private string? _Author;
@@ -42,8 +42,8 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Initials))]
   public string? Initials
   {
-    get => _Initials ??= GetProperty<string>(GetBackstageElement()?.Initials);
-    set => UpdateField(ref _Initials, value, nameof(Initials));
+    get => _Initials ??= GetStringProperty(GetBackstageElement()?.Initials);
+    set => UpdateStringField(ref _Initials, value, nameof(Initials));
   }
 
   private string? _Initials;

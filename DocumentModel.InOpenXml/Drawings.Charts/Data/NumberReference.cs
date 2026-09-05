@@ -15,8 +15,8 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlProperty(nameof(DXDC.NumberReference.Formula))]
   public string? Formula
   {
-    get => _Formula ??= GetProperty<string>(GetBackstageElement()?.Formula);
-    set => UpdateField(ref _Formula, value, nameof(Formula));
+    get => _Formula ??= GetStringProperty(GetBackstageElement()?.Formula);
+    set => UpdateStringField(ref _Formula, value, nameof(Formula));
   }
 
   private string? _Formula;
@@ -28,7 +28,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlProperty(nameof(DXDC.NumberReference.NumberingCache))]
   public NumberingCache? NumberingCache
   {
-    get => _NumberingCache ??= GetProperty<NumberingCache>(GetBackstageElement()?.NumberingCache);
+    get => GetProperty<NumberingCache>(ref _NumberingCache, GetBackstageElement()?.NumberingCache);
     set => UpdateField(ref _NumberingCache, value, nameof(NumberingCache));
   }
 

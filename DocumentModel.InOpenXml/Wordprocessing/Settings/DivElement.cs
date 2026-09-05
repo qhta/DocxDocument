@@ -58,7 +58,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.DivBorder))]
-  public DivBorders? DivBorder { get => _DivBorder ??= GetProperty<DivBorders>(GetBackstageElement()?.DivBorder); set => UpdateField(ref _DivBorder, value, nameof(DivBorder)); }
+  public DivBorders? DivBorder { get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageElement()?.DivBorder); set => UpdateField(ref _DivBorder, value, nameof(DivBorder)); }
   private DivBorders? _DivBorder;
 
   /// <summary>

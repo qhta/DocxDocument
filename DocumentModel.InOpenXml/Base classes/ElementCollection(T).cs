@@ -132,7 +132,7 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
 
     if (!IsLoading)
     {
-      var openXmlElement = GetBackstageObject(args);
+      var openXmlElement = GetBackstageObject();
       if (openXmlElement != null)
         UpdateData(openXmlElement, args);
     }

@@ -16,7 +16,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Width))]
   public Twips? Width
   {
-    get => _Width ??= GetProperty<Twips>(GetBackstageElement()?.Width);
+    get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value, nameof(Width));
   }
 
@@ -29,7 +29,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Height))]
   public Twips? Height
   {
-    get => _Height ??= GetProperty<Twips>(GetBackstageElement()?.Height);
+    get => GetProperty<Twips>(ref _Height, GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value, nameof(Height));
   }
 

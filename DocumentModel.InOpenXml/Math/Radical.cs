@@ -15,7 +15,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Radical.RadicalProperties))]
   public RadicalProperties? RadicalProperties
   {
-    get => _RadicalProperties ??= GetProperty<RadicalProperties>(GetBackstageElement()?.RadicalProperties);
+    get => GetProperty<RadicalProperties>(ref _RadicalProperties, GetBackstageElement()?.RadicalProperties);
     set => UpdateField(ref _RadicalProperties, value, nameof(RadicalProperties));
   }
 
@@ -28,7 +28,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Radical.Degree))]
   public Degree? Degree
   {
-    get => _Degree ??= GetProperty<Degree>(GetBackstageElement()?.Degree);
+    get => GetProperty<Degree>(ref _Degree, GetBackstageElement()?.Degree);
     set => UpdateField(ref _Degree, value, nameof(Degree));
   }
 
@@ -41,7 +41,7 @@ public partial class Radical: ModelElement<DXM.Radical>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Radical.Base))]
   public Base? Base
   {
-    get => _Base ??= GetProperty<Base>(GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 

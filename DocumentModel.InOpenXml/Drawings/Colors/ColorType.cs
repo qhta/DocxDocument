@@ -137,7 +137,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
 
     if (color is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetBackstageObject(null) as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject() as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (color is RgbColorModelPercentage)
@@ -222,7 +222,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new RgbColorModelPercentage();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(rgbPercentage, null);
+        ((IUpdatableElement)color).SetBackstageObject(rgbPercentage);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -230,7 +230,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new RgbColorModelHex();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(rgbHex, null);
+        ((IUpdatableElement)color).SetBackstageObject(rgbHex);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -238,7 +238,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new HslColor();
             color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(hslColor, null);
+        ((IUpdatableElement)color).SetBackstageObject(hslColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -246,7 +246,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new SystemColor();
           color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(systemColor, null);
+        ((IUpdatableElement)color).SetBackstageObject(systemColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -254,7 +254,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new PresetColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(presetColor, null);
+        ((IUpdatableElement)color).SetBackstageObject(presetColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -262,7 +262,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       {
         var color = new SchemeColor();
         color.SetParent(this);
-        ((IUpdatableElement)color).SetBackstageObject(schemeColor, null);
+        ((IUpdatableElement)color).SetBackstageObject(schemeColor);
         color.LoadBackstageData("LoadColorFromOpenXml");
         InternalColor = color;
       }
@@ -294,7 +294,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
 
     if (InternalColor is IUpdatableElement updatableColor)
     {
-      var updatableElement = updatableColor.GetBackstageObject(null) as DX.OpenXmlElement;
+      var updatableElement = updatableColor.GetBackstageObject() as DX.OpenXmlElement;
       if (updatableElement == null)
       {
         if (InternalColor is RgbColorModelPercentage)
@@ -312,7 +312,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
         else
           throw new ApplicationException("Unsupported color model.");
         openXmlElement.Append(updatableElement!);
-        updatableColor.SetBackstageObject(updatableElement, null);
+        updatableColor.SetBackstageObject(updatableElement);
         updatableColor.UpdateData(null);
       }
       else

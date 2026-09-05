@@ -158,7 +158,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

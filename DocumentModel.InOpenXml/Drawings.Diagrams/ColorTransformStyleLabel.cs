@@ -15,8 +15,8 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
-    get => _Name ??= GetProperty<string>(GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value, nameof(Name));
+    get => _Name ??= GetStringProperty(GetBackstageElement()?.Name);
+    set => UpdateStringField(ref _Name, value, nameof(Name));
   }
 
   private string? _Name;
@@ -28,7 +28,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.FillColorList))]
   public FillColor? FillColorList
   {
-    get => _FillColorList ??= GetProperty<FillColor>(GetBackstageElement()?.FillColorList);
+    get => GetProperty<FillColor>(ref _FillColorList, GetBackstageElement()?.FillColorList);
     set => UpdateField(ref _FillColorList, value, nameof(FillColorList));
   }
 
@@ -41,7 +41,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
   public LineColorList? LineColorList
   {
-    get => _LineColorList ??= GetProperty<LineColorList>(GetBackstageElement()?.LineColorList);
+    get => GetProperty<LineColorList>(ref _LineColorList, GetBackstageElement()?.LineColorList);
     set => UpdateField(ref _LineColorList, value, nameof(LineColorList));
   }
 
@@ -54,7 +54,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.EffectColorList))]
   public EffectColorList? EffectColorList
   {
-    get => _EffectColorList ??= GetProperty<EffectColorList>(GetBackstageElement()?.EffectColorList);
+    get => GetProperty<EffectColorList>(ref _EffectColorList, GetBackstageElement()?.EffectColorList);
     set => UpdateField(ref _EffectColorList, value, nameof(EffectColorList));
   }
 
@@ -67,7 +67,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]
   public TextLineColorList? TextLineColorList
   {
-    get => _TextLineColorList ??= GetProperty<TextLineColorList>(GetBackstageElement()?.TextLineColorList);
+    get => GetProperty<TextLineColorList>(ref _TextLineColorList, GetBackstageElement()?.TextLineColorList);
     set => UpdateField(ref _TextLineColorList, value, nameof(TextLineColorList));
   }
 
@@ -80,7 +80,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextFillColorList))]
   public TextFillColorList? TextFillColorList
   {
-    get => _TextFillColorList ??= GetProperty<TextFillColorList>(GetBackstageElement()?.TextFillColorList);
+    get => GetProperty<TextFillColorList>(ref _TextFillColorList, GetBackstageElement()?.TextFillColorList);
     set => UpdateField(ref _TextFillColorList, value, nameof(TextFillColorList));
   }
 
@@ -93,7 +93,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextEffectColorList))]
   public TextEffectColorList? TextEffectColorList
   {
-    get => _TextEffectColorList ??= GetProperty<TextEffectColorList>(GetBackstageElement()?.TextEffectColorList);
+    get => GetProperty<TextEffectColorList>(ref _TextEffectColorList, GetBackstageElement()?.TextEffectColorList);
     set => UpdateField(ref _TextEffectColorList, value, nameof(TextEffectColorList));
   }
 
@@ -106,7 +106,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<IExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

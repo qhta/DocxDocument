@@ -37,7 +37,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.QuickAccessToolbar))]
   public QuickAccessToolbar? QuickAccessToolbar
   {
-    get => _QuickAccessToolbar ??= GetProperty<QuickAccessToolbar>(GetBackstageElement()?.QuickAccessToolbar);
+    get => GetProperty<QuickAccessToolbar>(ref _QuickAccessToolbar, GetBackstageElement()?.QuickAccessToolbar);
     set => UpdateField(ref _QuickAccessToolbar, value, nameof(QuickAccessToolbar));
   }
   private QuickAccessToolbar? _QuickAccessToolbar;
@@ -49,7 +49,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.Tabs))]
   public Tabs? Tabs
   {
-    get => _Tabs ??= GetProperty<Tabs>(GetBackstageElement()?.Tabs);
+    get => GetProperty<Tabs>(ref _Tabs, GetBackstageElement()?.Tabs);
     set => UpdateField(ref _Tabs, value, nameof(Tabs));
   }
   private Tabs? _Tabs;
@@ -61,7 +61,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.ContextualTabs))]
   public ContextualTabs? ContextualTabs
   {
-    get => _ContextualTabs ??= GetProperty<ContextualTabs>(GetBackstageElement()?.ContextualTabs);
+    get => GetProperty<ContextualTabs>(ref _ContextualTabs, GetBackstageElement()?.ContextualTabs);
     set => UpdateField(ref _ContextualTabs, value, nameof(ContextualTabs));
   }
   private ContextualTabs? _ContextualTabs;

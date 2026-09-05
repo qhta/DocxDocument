@@ -15,8 +15,8 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   [OpenXmlProperty(nameof(DXDD.StyleLabelDescription.Language))]
   public string? Language
   {
-    get => _Language ??= GetProperty<string>(GetBackstageElement()?.Language);
-    set => UpdateField(ref _Language, value, nameof(Language));
+    get => _Language ??= GetStringProperty(GetBackstageElement()?.Language);
+    set => UpdateStringField(ref _Language, value, nameof(Language));
   }
 
   private string? _Language;
@@ -28,8 +28,8 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   [OpenXmlProperty(nameof(DXDD.StyleLabelDescription.Val))]
   public string? Val
   {
-    get => _Val ??= GetProperty<string>(GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value, nameof(Val));
+    get => _Val ??= GetStringProperty(GetBackstageElement()?.Val);
+    set => UpdateStringField(ref _Val, value, nameof(Val));
   }
 
   private string? _Val;

@@ -56,7 +56,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties ??= GetProperty<ShapeProperties>(GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value, nameof(ShapeProperties));
   }
 
@@ -69,7 +69,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => _TxPrTextBody ??= GetProperty<TxPrTextBody>(GetBackstageElement()?.TxPrTextBody);
+    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value, nameof(TxPrTextBody));
   }
 

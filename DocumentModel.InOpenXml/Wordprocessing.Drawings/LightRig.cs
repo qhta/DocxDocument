@@ -42,7 +42,7 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
   [OpenXmlProperty(nameof(DXO10W.LightRig.SphereCoordinates))]
   public SphereCoordinates? SphereCoordinates
   {
-    get => _SphereCoordinates ??= GetProperty<SphereCoordinates>(GetBackstageElement()?.SphereCoordinates);
+    get => GetProperty<SphereCoordinates>(ref _SphereCoordinates, GetBackstageElement()?.SphereCoordinates);
     set => UpdateField(ref _SphereCoordinates, value, nameof(SphereCoordinates));
   }
 

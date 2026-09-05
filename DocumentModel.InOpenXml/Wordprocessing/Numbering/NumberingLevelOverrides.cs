@@ -36,7 +36,7 @@ public class NumberingLevelOverrides : ModelElementCollection<NumberingLevelOver
   /// which is the <see cref = "DXW.NumberingInstance"/> element that contains the individual <see cref = "DXW.NumberingLevelOverride"/> elements.
   /// </summary>
   /// <returns></returns>
-  public override object? GetBackstageObject(object? context = null)
+  public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
     return Numbering?.GetBackstageObject(context) as DXW.NumberingInstance;
   }

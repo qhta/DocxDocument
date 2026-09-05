@@ -11,8 +11,8 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   /// <summary>
   ///   Use Legacy Numbering Properties
   /// </summary>
-  public Boolean Use { get => _Use; set => UpdateField(ref _Use, value, nameof(Use)); }
-  private Boolean _Use;
+  public Boolean? Use { get => _Use; set => UpdateField(ref _Use, value, nameof(Use)); }
+  private Boolean? _Use;
 
   /// <summary>
   ///   Legacy Spacing

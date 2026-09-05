@@ -1,4 +1,6 @@
-﻿namespace DocumentModel.OpenXml;
+﻿using System.Runtime.CompilerServices;
+
+namespace DocumentModel.OpenXml;
 
 /// <summary>
 /// Interface for types that can provide an Open XML element for updating purposes.
@@ -12,14 +14,14 @@ public interface IUpdatableElement
   /// The returned object may be null if there is no relevant object to provide.
   /// </summary>
   /// <param name="context">The context in which to retrieve the backstage object.</param>
-  public object? GetBackstageObject(object? context);
+  public object? GetBackstageObject([CallerMemberName] string context = "");
 
   /// <summary>
   /// Sets a backstage object that can be used for updating the state of the implementing object.
   /// </summary>
   /// <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
   /// <param name="context">The context in which to set the backstage object.</param>
-  public void SetBackstageObject(object? element, object? context);
+  public void SetBackstageObject(object? element, [CallerMemberName] string context = "");
 
   /// <summary>
   /// Updates the specified backstage object with new data or changes.
@@ -42,7 +44,7 @@ public static class UpdatableExtensions
   /// <param name="context">The context in which to perform the update.</param>
   public static void UpdateData(this IUpdatableElement updatable, object? context)
   {
-    var updatableObject = updatable.GetBackstageObject(context);
+    var updatableObject = updatable.GetBackstageObject();
     if (updatableObject != null)
       updatable.UpdateData(updatableObject, context);
   }

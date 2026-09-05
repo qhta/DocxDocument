@@ -18,7 +18,7 @@ public partial class Trendline: ModelElement<DXDC.Trendline>
   public string? TrendlineName
   {
     get => _TrendlineName ??= GetElement<string, DXDC.TrendlineName>(GetBackstageElement());
-    set => UpdateField(ref _TrendlineName, value, nameof(TrendlineName));
+    set => UpdateStringField(ref _TrendlineName, value, nameof(TrendlineName));
   }
 
   private string? _TrendlineName;

@@ -17,7 +17,7 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   /// <summary>
   ///   The name or label of the heading group (e.g., "Chapter", "Section").
   /// </summary>
-  public string? Name { get => _Name; set => UpdateField(ref _Name, value, nameof(Name)); }
+  public string? Name { get => _Name; set => UpdateStringField(ref _Name, value, nameof(Name)); }
   private string? _Name;
 
   /// <summary>

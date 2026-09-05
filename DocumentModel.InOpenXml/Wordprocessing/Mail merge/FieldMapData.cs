@@ -30,7 +30,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? Name
   {
     get => _Name ??= GetElement<string, DXW.Name>(GetBackstageElement());
-    set => UpdateField(ref _Name, value, nameof(Name));
+    set => UpdateStringField(ref _Name, value, nameof(Name));
   }
 
   private string? _Name;
@@ -43,7 +43,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? MappedName
   {
     get => _MappedName ??= GetElement<string, DXW.MappedName>(GetBackstageElement());
-    set => UpdateField(ref _MappedName, value, nameof(MappedName));
+    set => UpdateStringField(ref _MappedName, value, nameof(MappedName));
   }
 
   private string? _MappedName;
@@ -69,7 +69,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   public string? LanguageId
   {
     get => _LanguageId ??= GetElement<string, DXW.LanguageId>(GetBackstageElement());
-    set => UpdateField(ref _LanguageId, value, nameof(LanguageId));
+    set => UpdateStringField(ref _LanguageId, value, nameof(LanguageId));
   }
 
   private string? _LanguageId;

@@ -51,7 +51,7 @@ public partial class Bibliography : ModelElement
   ///   Common styles include APA, MLA, Chicago, Turabian, IEEE, etc.
   ///   The style determines how citations appear in-text and how the bibliography is formatted.
   /// </remarks>
-  public string? BibliographyStyle { get => _BibliographyStyle; set => UpdateField(ref _BibliographyStyle, value, nameof(BibliographyStyle)); }
+  public string? BibliographyStyle { get => _BibliographyStyle; set => UpdateStringField(ref _BibliographyStyle, value, nameof(BibliographyStyle)); }
   private string? _BibliographyStyle;
 
   /// <summary>
@@ -71,7 +71,7 @@ public partial class Bibliography : ModelElement
   ///   When true, displays all sources in the current list.
   ///   When false, displays only sources that are actually cited in the document.
   /// </remarks>
-  public bool ShowAllSources { get => _ShowAllSources; set => UpdateField(ref _ShowAllSources, value, nameof(ShowAllSources)); }
-  private bool _ShowAllSources;
+  public bool? ShowAllSources { get => _ShowAllSources; set => UpdateField(ref _ShowAllSources, value, nameof(ShowAllSources)); }
+  private bool? _ShowAllSources;
   #endregion
 }

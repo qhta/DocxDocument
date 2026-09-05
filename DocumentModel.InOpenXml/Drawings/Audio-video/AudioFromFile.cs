@@ -16,8 +16,8 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.AudioFromFile.Link))]
   public string? Link
   {
-    get => _Link ??= GetProperty<string>(GetBackstageElement()?.Link);
-    set => UpdateField(ref _Link, value, nameof(Link));
+    get => _Link ??= GetStringProperty(GetBackstageElement()?.Link);
+    set => UpdateStringField(ref _Link, value, nameof(Link));
   }
 
   private string? _Link;
@@ -29,7 +29,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.AudioFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
 

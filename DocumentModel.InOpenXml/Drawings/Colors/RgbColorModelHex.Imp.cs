@@ -8,6 +8,6 @@ public partial class RgbColorModelHex : IColor
   [NotMapped]
   [XmlIgnore]
   [JsonIgnore]
-  public override UInt32 ARGB { get => (UInt32)this.Value ^ 0xFF000000; set => this.Value = (value ^ 0xFF000000); }
+  public override UInt32 ARGB { get => (UInt32)(this.Value ?? 0) ^ 0xFF000000; set => this.Value = (value ^ 0xFF000000); }
 
 }

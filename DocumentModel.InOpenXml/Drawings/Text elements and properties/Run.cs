@@ -15,7 +15,7 @@ public partial class Run: ModelElement<DXD.Run>
   [OpenXmlProperty(nameof(DXD.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => _RunProperties ??= GetProperty<RunProperties>(GetBackstageElement()?.RunProperties);
+    get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value, nameof(RunProperties));
   }
 
@@ -28,8 +28,8 @@ public partial class Run: ModelElement<DXD.Run>
   [OpenXmlProperty(nameof(DXD.Run.Text))]
   public string? Text
   {
-    get => _Text ??= GetProperty<string>(GetBackstageElement()?.Text);
-    set => UpdateField(ref _Text, value, nameof(Text));
+    get => _Text ??= GetStringProperty(GetBackstageElement()?.Text);
+    set => UpdateStringField(ref _Text, value, nameof(Text));
   }
 
   private string? _Text;

@@ -28,7 +28,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorFrom))]
   public AnyColor? ColorFrom
   {
-    get => _ColorFrom ??= GetProperty<AnyColor>(GetBackstageElement()?.ColorFrom);
+    get => GetProperty<AnyColor>(ref _ColorFrom, GetBackstageElement()?.ColorFrom);
     set => UpdateField(ref _ColorFrom, value, nameof(ColorFrom));
   }
 
@@ -41,7 +41,7 @@ public partial class ColorChange: ModelElement<DXD.ColorChange>
   [OpenXmlProperty(nameof(DXD.ColorChange.ColorTo))]
   public AnyColor? ColorTo
   {
-    get => _ColorTo ??= GetProperty<AnyColor>(GetBackstageElement()?.ColorTo);
+    get => GetProperty<AnyColor>(ref _ColorTo, GetBackstageElement()?.ColorTo);
     set => UpdateField(ref _ColorTo, value, nameof(ColorTo));
   }
 

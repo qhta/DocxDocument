@@ -15,8 +15,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Position))]
   public string? Position
   {
-    get => _Position ??= GetProperty<string>(GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value, nameof(Position));
+    get => _Position ??= GetStringProperty(GetBackstageElement()?.Position);
+    set => UpdateStringField(ref _Position, value, nameof(Position));
   }
 
   private string? _Position;
@@ -28,8 +28,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Polar))]
   public string? Polar
   {
-    get => _Polar ??= GetProperty<string>(GetBackstageElement()?.Polar);
-    set => UpdateField(ref _Polar, value, nameof(Polar));
+    get => _Polar ??= GetStringProperty(GetBackstageElement()?.Polar);
+    set => UpdateStringField(ref _Polar, value, nameof(Polar));
   }
 
   private string? _Polar;
@@ -41,8 +41,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Map))]
   public string? Map
   {
-    get => _Map ??= GetProperty<string>(GetBackstageElement()?.Map);
-    set => UpdateField(ref _Map, value, nameof(Map));
+    get => _Map ??= GetStringProperty(GetBackstageElement()?.Map);
+    set => UpdateStringField(ref _Map, value, nameof(Map));
   }
 
   private string? _Map;
@@ -93,8 +93,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.XRange))]
   public string? XRange
   {
-    get => _XRange ??= GetProperty<string>(GetBackstageElement()?.XRange);
-    set => UpdateField(ref _XRange, value, nameof(XRange));
+    get => _XRange ??= GetStringProperty(GetBackstageElement()?.XRange);
+    set => UpdateStringField(ref _XRange, value, nameof(XRange));
   }
 
   private string? _XRange;
@@ -106,8 +106,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.YRange))]
   public string? YRange
   {
-    get => _YRange ??= GetProperty<string>(GetBackstageElement()?.YRange);
-    set => UpdateField(ref _YRange, value, nameof(YRange));
+    get => _YRange ??= GetStringProperty(GetBackstageElement()?.YRange);
+    set => UpdateStringField(ref _YRange, value, nameof(YRange));
   }
 
   private string? _YRange;
@@ -119,8 +119,8 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.RadiusRange))]
   public string? RadiusRange
   {
-    get => _RadiusRange ??= GetProperty<string>(GetBackstageElement()?.RadiusRange);
-    set => UpdateField(ref _RadiusRange, value, nameof(RadiusRange));
+    get => _RadiusRange ??= GetStringProperty(GetBackstageElement()?.RadiusRange);
+    set => UpdateStringField(ref _RadiusRange, value, nameof(RadiusRange));
   }
 
   private string? _RadiusRange;

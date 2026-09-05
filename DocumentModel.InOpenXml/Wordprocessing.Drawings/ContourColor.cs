@@ -23,7 +23,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   [OpenXmlProperty(nameof(DXO10W.ContourColor.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => _SchemeColor ??= GetProperty<SchemeColor>(GetBackstageElement()?.SchemeColor);
+    get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value, nameof(SchemeColor));
   }
 

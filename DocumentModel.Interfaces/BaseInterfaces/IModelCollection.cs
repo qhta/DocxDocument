@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.ComponentModel.DataAnnotations.Schema;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Represents a collection of items that supports indexed and keyed access, designed for interoperability scenarios.
@@ -17,6 +19,7 @@ public interface IModelCollection<ItemType> : IEnumerable<ItemType>
   /// </summary>
   /// <param name="Index">The zero-based index of the item to get.</param>
   /// <returns>The item at the specified index.</returns>
+  [NotMapped]
   public ItemType this[object Index] { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 
 }

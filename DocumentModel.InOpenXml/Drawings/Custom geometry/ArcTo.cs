@@ -49,8 +49,8 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.WidthRadius))]
   public string? WidthRadius
   {
-    get => _WidthRadius ??= GetProperty<string>(GetBackstageElement()?.WidthRadius);
-    set => UpdateField(ref _WidthRadius, value, nameof(WidthRadius));
+    get => _WidthRadius ??= GetStringProperty(GetBackstageElement()?.WidthRadius);
+    set => UpdateStringField(ref _WidthRadius, value, nameof(WidthRadius));
   }
 
   private string? _WidthRadius;
@@ -80,8 +80,8 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.HeightRadius))]
   public string? HeightRadius
   {
-    get => _HeightRadius ??= GetProperty<string>(GetBackstageElement()?.HeightRadius);
-    set => UpdateField(ref _HeightRadius, value, nameof(HeightRadius));
+    get => _HeightRadius ??= GetStringProperty(GetBackstageElement()?.HeightRadius);
+    set => UpdateStringField(ref _HeightRadius, value, nameof(HeightRadius));
   }
 
   private string? _HeightRadius;
@@ -119,8 +119,8 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.StartAngle))]
   public string? StartAngle
   {
-    get => _StartAngle ??= GetProperty<string>(GetBackstageElement()?.StartAngle);
-    set => UpdateField(ref _StartAngle, value, nameof(StartAngle));
+    get => _StartAngle ??= GetStringProperty(GetBackstageElement()?.StartAngle);
+    set => UpdateStringField(ref _StartAngle, value, nameof(StartAngle));
   }
 
   private string? _StartAngle;
@@ -159,8 +159,8 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   [OpenXmlProperty(nameof(DXD.ArcTo.SwingAngle))]
   public string? SwingAngle
   {
-    get => _SwingAngle ??= GetProperty<string>(GetBackstageElement()?.SwingAngle);
-    set => UpdateField(ref _SwingAngle, value, nameof(SwingAngle));
+    get => _SwingAngle ??= GetStringProperty(GetBackstageElement()?.SwingAngle);
+    set => UpdateStringField(ref _SwingAngle, value, nameof(SwingAngle));
   }
 
   private string? _SwingAngle;

@@ -15,7 +15,7 @@ public partial class MoveTo: ModelElement<DXD.MoveTo>
   [OpenXmlProperty(nameof(DXD.MoveTo.Point))]
   public AdjustPoint2DType? Point
   {
-    get => _Point ??= GetProperty<AdjustPoint2DType>(GetBackstageElement()?.Point);
+    get => GetProperty<AdjustPoint2DType>(ref _Point, GetBackstageElement()?.Point);
     set => UpdateField(ref _Point, value, nameof(Point));
   }
 

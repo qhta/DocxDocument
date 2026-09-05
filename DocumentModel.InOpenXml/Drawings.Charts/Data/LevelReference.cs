@@ -15,8 +15,8 @@ public partial class LevelReference: ModelElement<DXO13DC.LevelReference>
   [OpenXmlProperty(nameof(DXO13DC.LevelReference.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => _SequenceOfReferences ??= GetProperty<string>(GetBackstageElement()?.SequenceOfReferences);
-    set => UpdateField(ref _SequenceOfReferences, value, nameof(SequenceOfReferences));
+    get => _SequenceOfReferences ??= GetStringProperty(GetBackstageElement()?.SequenceOfReferences);
+    set => UpdateStringField(ref _SequenceOfReferences, value, nameof(SequenceOfReferences));
   }
 
   private string? _SequenceOfReferences;

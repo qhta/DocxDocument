@@ -44,7 +44,7 @@ public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.Abstra
   ///langword="null"/> results.</remarks>
   /// <returns>An instance of <see cref = "DXW.AbstractNum"/> representing the updatable abstract numbering element, or <see 
   ///langword="null"/> if no such element exists.</returns>
-  public override DX.OpenXmlElement? GetBackstageObject(object? context)
+  public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
   {
     return Numbering?.GetBackstageObject(context) as DXW.AbstractNum;
   }

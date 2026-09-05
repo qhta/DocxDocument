@@ -15,7 +15,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.HeaderFooter))]
   public HeaderFooter? HeaderFooter
   {
-    get => _HeaderFooter ??= GetProperty<HeaderFooter>(GetBackstageElement()?.HeaderFooter);
+    get => GetProperty<HeaderFooter>(ref _HeaderFooter, GetBackstageElement()?.HeaderFooter);
     set => UpdateField(ref _HeaderFooter, value, nameof(HeaderFooter));
   }
 
@@ -28,7 +28,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.PageMargins))]
   public PageMargins? PageMargins
   {
-    get => _PageMargins ??= GetProperty<PageMargins>(GetBackstageElement()?.PageMargins);
+    get => GetProperty<PageMargins>(ref _PageMargins, GetBackstageElement()?.PageMargins);
     set => UpdateField(ref _PageMargins, value, nameof(PageMargins));
   }
 
@@ -41,7 +41,7 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
   [OpenXmlProperty(nameof(DXO16DCD.PrintSettings.PageSetup))]
   public PageSetup? PageSetup
   {
-    get => _PageSetup ??= GetProperty<PageSetup>(GetBackstageElement()?.PageSetup);
+    get => GetProperty<PageSetup>(ref _PageSetup, GetBackstageElement()?.PageSetup);
     set => UpdateField(ref _PageSetup, value, nameof(PageSetup));
   }
 

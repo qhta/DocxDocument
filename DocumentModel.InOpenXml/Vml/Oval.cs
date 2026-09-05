@@ -18,8 +18,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Id))]
   public string? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
 
   private string? _Id;
@@ -31,8 +31,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Style))]
   public string? Style
   {
-    get => _Style ??= GetProperty<string>(GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value, nameof(Style));
+    get => _Style ??= GetStringProperty(GetBackstageElement()?.Style);
+    set => UpdateStringField(ref _Style, value, nameof(Style));
   }
 
   private string? _Style;
@@ -44,8 +44,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Href))]
   public string? Href
   {
-    get => _Href ??= GetProperty<string>(GetBackstageElement()?.Href);
-    set => UpdateField(ref _Href, value, nameof(Href));
+    get => _Href ??= GetStringProperty(GetBackstageElement()?.Href);
+    set => UpdateStringField(ref _Href, value, nameof(Href));
   }
 
   private string? _Href;
@@ -57,8 +57,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Target))]
   public string? Target
   {
-    get => _Target ??= GetProperty<string>(GetBackstageElement()?.Target);
-    set => UpdateField(ref _Target, value, nameof(Target));
+    get => _Target ??= GetStringProperty(GetBackstageElement()?.Target);
+    set => UpdateStringField(ref _Target, value, nameof(Target));
   }
 
   private string? _Target;
@@ -70,8 +70,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Class))]
   public string? Class
   {
-    get => _Class ??= GetProperty<string>(GetBackstageElement()?.Class);
-    set => UpdateField(ref _Class, value, nameof(Class));
+    get => _Class ??= GetStringProperty(GetBackstageElement()?.Class);
+    set => UpdateStringField(ref _Class, value, nameof(Class));
   }
 
   private string? _Class;
@@ -83,8 +83,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Title))]
   public string? Title
   {
-    get => _Title ??= GetProperty<string>(GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value, nameof(Title));
+    get => _Title ??= GetStringProperty(GetBackstageElement()?.Title);
+    set => UpdateStringField(ref _Title, value, nameof(Title));
   }
 
   private string? _Title;
@@ -96,8 +96,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Alternate))]
   public string? Alternate
   {
-    get => _Alternate ??= GetProperty<string>(GetBackstageElement()?.Alternate);
-    set => UpdateField(ref _Alternate, value, nameof(Alternate));
+    get => _Alternate ??= GetStringProperty(GetBackstageElement()?.Alternate);
+    set => UpdateStringField(ref _Alternate, value, nameof(Alternate));
   }
 
   private string? _Alternate;
@@ -109,8 +109,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => _CoordinateSize ??= GetProperty<string>(GetBackstageElement()?.CoordinateSize);
-    set => UpdateField(ref _CoordinateSize, value, nameof(CoordinateSize));
+    get => _CoordinateSize ??= GetStringProperty(GetBackstageElement()?.CoordinateSize);
+    set => UpdateStringField(ref _CoordinateSize, value, nameof(CoordinateSize));
   }
 
   private string? _CoordinateSize;
@@ -122,8 +122,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => _CoordinateOrigin ??= GetProperty<string>(GetBackstageElement()?.CoordinateOrigin);
-    set => UpdateField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin));
+    get => _CoordinateOrigin ??= GetStringProperty(GetBackstageElement()?.CoordinateOrigin);
+    set => UpdateStringField(ref _CoordinateOrigin, value, nameof(CoordinateOrigin));
   }
 
   private string? _CoordinateOrigin;
@@ -135,8 +135,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => _WrapCoordinates ??= GetProperty<string>(GetBackstageElement()?.WrapCoordinates);
-    set => UpdateField(ref _WrapCoordinates, value, nameof(WrapCoordinates));
+    get => _WrapCoordinates ??= GetStringProperty(GetBackstageElement()?.WrapCoordinates);
+    set => UpdateStringField(ref _WrapCoordinates, value, nameof(WrapCoordinates));
   }
 
   private string? _WrapCoordinates;
@@ -161,8 +161,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.OptionalString))]
   public string? OptionalString
   {
-    get => _OptionalString ??= GetProperty<string>(GetBackstageElement()?.OptionalString);
-    set => UpdateField(ref _OptionalString, value, nameof(OptionalString));
+    get => _OptionalString ??= GetStringProperty(GetBackstageElement()?.OptionalString);
+    set => UpdateStringField(ref _OptionalString, value, nameof(OptionalString));
   }
 
   private string? _OptionalString;
@@ -356,7 +356,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => _BorderTopColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderTopColor);
+    get => GetProperty<VmlColor>(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value, nameof(BorderTopColor));
   }
 
@@ -369,7 +369,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => _BorderLeftColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderLeftColor);
+    get => GetProperty<VmlColor>(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value, nameof(BorderLeftColor));
   }
 
@@ -382,7 +382,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => _BorderBottomColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderBottomColor);
+    get => GetProperty<VmlColor>(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value, nameof(BorderBottomColor));
   }
 
@@ -395,7 +395,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => _BorderRightColor ??= GetProperty<VmlColor>(GetBackstageElement()?.BorderRightColor);
+    get => GetProperty<VmlColor>(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value, nameof(BorderRightColor));
   }
 
@@ -473,8 +473,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.FillColor))]
   public string? FillColor
   {
-    get => _FillColor ??= GetProperty<string>(GetBackstageElement()?.FillColor);
-    set => UpdateField(ref _FillColor, value, nameof(FillColor));
+    get => _FillColor ??= GetStringProperty(GetBackstageElement()?.FillColor);
+    set => UpdateStringField(ref _FillColor, value, nameof(FillColor));
   }
 
   private string? _FillColor;
@@ -499,8 +499,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.StrokeColor))]
   public string? StrokeColor
   {
-    get => _StrokeColor ??= GetProperty<string>(GetBackstageElement()?.StrokeColor);
-    set => UpdateField(ref _StrokeColor, value, nameof(StrokeColor));
+    get => _StrokeColor ??= GetStringProperty(GetBackstageElement()?.StrokeColor);
+    set => UpdateStringField(ref _StrokeColor, value, nameof(StrokeColor));
   }
 
   private string? _StrokeColor;
@@ -512,8 +512,8 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => _StrokeWeight ??= GetProperty<string>(GetBackstageElement()?.StrokeWeight);
-    set => UpdateField(ref _StrokeWeight, value, nameof(StrokeWeight));
+    get => _StrokeWeight ??= GetStringProperty(GetBackstageElement()?.StrokeWeight);
+    set => UpdateStringField(ref _StrokeWeight, value, nameof(StrokeWeight));
   }
 
   private string? _StrokeWeight;
@@ -681,7 +681,7 @@ public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Oval.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => _GfxData ??= GetProperty<Base64Binary>(GetBackstageElement()?.Gfxdata);
+    get => GetProperty<Base64Binary>(ref _GfxData, GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value, nameof(GfxData));
   }
 

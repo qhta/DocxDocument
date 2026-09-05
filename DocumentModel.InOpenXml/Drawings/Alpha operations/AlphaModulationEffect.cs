@@ -15,7 +15,7 @@ public partial class AlphaModulationEffect : ModelElement<DXD.AlphaModulationEff
   [OpenXmlProperty(nameof(DXD.AlphaModulationEffect.EffectContainer))]
   public EffectContainer? EffectContainer
   {
-    get => _EffectContainer ??= GetProperty<EffectContainer>(GetBackstageElement()?.EffectContainer);
+    get => GetProperty<EffectContainer>(ref _EffectContainer, GetBackstageElement()?.EffectContainer);
     set => UpdateField(ref _EffectContainer, value, nameof(EffectContainer));
   }
   private EffectContainer? _EffectContainer;

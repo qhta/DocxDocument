@@ -16,7 +16,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// <summary>
   /// Specifies the v xsd string.
   /// </summary>
-  public string? VXsdString { get => _VXsdString; set => UpdateField(ref _VXsdString, value, nameof(VXsdString)); }
+  public string? VXsdString { get => _VXsdString; set => UpdateStringField(ref _VXsdString, value, nameof(VXsdString)); }
 
   private string? _VXsdString;
 }

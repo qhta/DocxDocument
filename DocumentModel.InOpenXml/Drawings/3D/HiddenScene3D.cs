@@ -15,7 +15,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.Camera))]
   public Camera? Camera
   {
-    get => _Camera ??= GetProperty<Camera>(GetBackstageElement()?.Camera);
+    get => GetProperty<Camera>(ref _Camera, GetBackstageElement()?.Camera);
     set => UpdateField(ref _Camera, value, nameof(Camera));
   }
   private Camera? _Camera;
@@ -27,7 +27,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.LightRig))]
   public LightRig? LightRig
   {
-    get => _LightRig ??= GetProperty<LightRig>(GetBackstageElement()?.LightRig);
+    get => GetProperty<LightRig>(ref _LightRig, GetBackstageElement()?.LightRig);
     set => UpdateField(ref _LightRig, value, nameof(LightRig));
   }
   private LightRig? _LightRig;
@@ -39,7 +39,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.Backdrop))]
   public Backdrop? Backdrop
   {
-    get => _Backdrop ??= GetProperty<Backdrop>(GetBackstageElement()?.Backdrop);
+    get => GetProperty<Backdrop>(ref _Backdrop, GetBackstageElement()?.Backdrop);
     set => UpdateField(ref _Backdrop, value, nameof(Backdrop));
   }
   private Backdrop? _Backdrop;
@@ -51,7 +51,7 @@ public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenScene3D.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList ??= GetProperty<ExtensionList>(GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value, nameof(ExtensionList));
   }
   private ExtensionList? _ExtensionList;

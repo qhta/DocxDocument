@@ -12,7 +12,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumberFormat.FormatCode))]
-  public string? FormatCode { get => _FormatCode ??= GetProperty<string>(GetBackstageElement()?.FormatCode); set => UpdateField(ref _FormatCode, value, nameof(FormatCode)); }
+  public string? FormatCode { get => _FormatCode ??= GetStringProperty(GetBackstageElement()?.FormatCode); set => UpdateStringField(ref _FormatCode, value, nameof(FormatCode)); }
 
   private string? _FormatCode;
   /// <summary>

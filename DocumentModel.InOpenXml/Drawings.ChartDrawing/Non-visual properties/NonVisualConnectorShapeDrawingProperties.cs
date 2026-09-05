@@ -16,8 +16,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectorShapeDrawingProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => _NonVisualDrawingProperties ??=
-      GetProperty<NonVisualDrawingProperties>(GetBackstageElement()?.NonVisualDrawingProperties);
+    get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value, nameof(NonVisualDrawingProperties));
   }
 
@@ -30,8 +29,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectorShapeDrawingProperties.NonVisualConnectionShapeProperties))]
   public NonVisualConnectionShapeProperties? NonVisualConnectionShapeProperties
   {
-    get => _NonVisualConnectionShapeProperties ??=
-      GetProperty<NonVisualConnectionShapeProperties>(GetBackstageElement()?.NonVisualConnectionShapeProperties);
+    get => GetProperty<NonVisualConnectionShapeProperties>(ref _NonVisualConnectionShapeProperties, GetBackstageElement()?.NonVisualConnectionShapeProperties);
     set => UpdateField(ref _NonVisualConnectionShapeProperties, value, nameof(NonVisualConnectionShapeProperties));
   }
 

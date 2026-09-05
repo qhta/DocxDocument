@@ -16,7 +16,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Frameset))]
   public Frameset? Frameset
   {
-    get => _Frameset ??= GetProperty<Frameset>(GetBackstageElement()?.Frameset);
+    get => GetProperty<Frameset>(ref _Frameset, GetBackstageElement()?.Frameset);
     set => UpdateField(ref _Frameset, value, nameof(Frameset));
   }
   private Frameset? _Frameset;
@@ -28,7 +28,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.Divs))]
   public DivElements? Divs
   {
-    get => _Divs ??= GetProperty<DivElements>(GetBackstageElement()?.Divs);
+    get => GetProperty<DivElements>(ref _Divs, GetBackstageElement()?.Divs);
     set => UpdateField(ref _Divs, value, nameof(Divs));
   }
   private DivElements? _Divs;
@@ -40,8 +40,8 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.WebPageEncoding))]
   public string? WebPageEncoding
   {
-    get => _WebPageEncoding ??= GetProperty<string>(GetBackstageElement()?.WebPageEncoding);
-    set => UpdateField(ref _WebPageEncoding, value, nameof(WebPageEncoding));
+    get => _WebPageEncoding ??= GetStringProperty(GetBackstageElement()?.WebPageEncoding);
+    set => UpdateStringField(ref _WebPageEncoding, value, nameof(WebPageEncoding));
   }
   private string? _WebPageEncoding;
 

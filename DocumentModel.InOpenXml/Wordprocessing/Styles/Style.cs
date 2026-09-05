@@ -24,7 +24,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
-  public string? StyleId { get => _StyleId; set => UpdateField(ref _StyleId, value, nameof(StyleId)); }
+  public string? StyleId { get => _StyleId; set => UpdateStringField(ref _StyleId, value, nameof(StyleId)); }
   private string? _StyleId;
 
   /// <summary>
@@ -32,7 +32,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
-  public string? StyleName { get => _StyleName; set => UpdateField(ref _StyleName, value, nameof(StyleName)); }
+  public string? StyleName { get => _StyleName; set => UpdateStringField(ref _StyleName, value, nameof(StyleName)); }
   private string? _StyleName;
 
   /// <summary>
@@ -56,7 +56,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
-  public string? BasedOn { get => _BasedOn; set => UpdateField(ref _BasedOn, value, nameof(BasedOn)); }
+  public string? BasedOn { get => _BasedOn; set => UpdateStringField(ref _BasedOn, value, nameof(BasedOn)); }
   private string? _BasedOn;
 
   /// <summary>
@@ -64,7 +64,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
-  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateField(ref _NextParagraphStyle, value, nameof(NextParagraphStyle)); }
+  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateStringField(ref _NextParagraphStyle, value, nameof(NextParagraphStyle)); }
   private string? _NextParagraphStyle;
 
   /// <summary>
@@ -72,7 +72,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
-  public string? LinkedStyle { get => _LinkedStyle; set => UpdateField(ref _LinkedStyle, value, nameof(LinkedStyle)); }
+  public string? LinkedStyle { get => _LinkedStyle; set => UpdateStringField(ref _LinkedStyle, value, nameof(LinkedStyle)); }
   private string? _LinkedStyle;
 
   /// <summary>
@@ -161,8 +161,8 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PrimaryStyle))]
   [DefaultValue(false)]
-  public Boolean IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value, nameof(IsPrimary)); }
-  private Boolean _IsPrimary;
+  public Boolean? IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value, nameof(IsPrimary)); }
+  private Boolean? _IsPrimary;
 
   /// <summary>
   /// Indicates whether the style cannot be applied.
@@ -170,18 +170,18 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Locked))]
   [DefaultValue(false)]
-  public Boolean IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value, nameof(IsLocked)); }
-  private Boolean _IsLocked;
+  public Boolean? IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value, nameof(IsLocked)); }
+  private Boolean? _IsLocked;
 
   /// <summary>
   /// Indicates whether the style is used for e-mail message text.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Personal))]
-  public Boolean IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value, nameof(IsPersonal)); }
+  public Boolean? IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value, nameof(IsPersonal)); }
 
   [DefaultValue(false)]
-  private Boolean _IsPersonal;
+  private Boolean? _IsPersonal;
 
   /// <summary>
   /// Indicates whether the style is used for e-mail message composition.
@@ -189,8 +189,8 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalCompose))]
   [DefaultValue(false)]
-  public Boolean IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value, nameof(IsPersonalCompose)); }
-  private Boolean _IsPersonalCompose;
+  public Boolean? IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value, nameof(IsPersonalCompose)); }
+  private Boolean? _IsPersonalCompose;
 
   /// <summary>
   /// Indicates whether the style is used for e-mail message replies.
@@ -198,8 +198,8 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalReply))]
   [DefaultValue(false)]
-  public Boolean IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value, nameof(IsPersonalReply)); }
-  private Boolean _IsPersonalReply;
+  public Boolean? IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value, nameof(IsPersonalReply)); }
+  private Boolean? _IsPersonalReply;
 
   /// <summary>
   /// Revision identifier for the style definition, used for change tracking.

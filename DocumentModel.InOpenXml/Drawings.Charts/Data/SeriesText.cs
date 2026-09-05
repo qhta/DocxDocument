@@ -16,7 +16,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   [OpenXmlProperty(nameof(DXDC.SeriesText.StringReference))]
   public StringReference? StringReference
   {
-    get => _StringReference ??= GetProperty<StringReference>(GetBackstageElement()?.StringReference);
+    get => GetProperty<StringReference>(ref _StringReference, GetBackstageElement()?.StringReference);
     set => UpdateField(ref _StringReference, value, nameof(StringReference));
   }
 
@@ -29,8 +29,8 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   [OpenXmlProperty(nameof(DXDC.SeriesText.NumericValue))]
   public string? NumericValue
   {
-    get => _NumericValue ??= GetProperty<string>(GetBackstageElement()?.NumericValue);
-    set => UpdateField(ref _NumericValue, value, nameof(NumericValue));
+    get => _NumericValue ??= GetStringProperty(GetBackstageElement()?.NumericValue);
+    set => UpdateStringField(ref _NumericValue, value, nameof(NumericValue));
   }
 
   private string? _NumericValue;

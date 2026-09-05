@@ -12,8 +12,8 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public string? Instruction
   {
-    get => _Instruction ??= GetProperty<string>(GetBackstageElement(), "Instruction");
-    set => UpdateField(ref _Instruction, value, nameof(Instruction));
+    get => GetStringProperty(ref _Instruction,GetBackstageElement(), "Instruction");
+    set => UpdateStringField(ref _Instruction, value, nameof(Instruction));
   }
   private string? _Instruction;
 
@@ -45,8 +45,8 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public string? FieldData
   {
-    get => _FieldData ??= GetProperty<string>(GetBackstageElement(), "FieldData");
-    set => UpdateField(ref _FieldData, value, nameof(FieldData));
+    get => GetStringProperty(ref _FieldData,GetBackstageElement(), "FieldData");
+    set => UpdateStringField(ref _FieldData, value, nameof(FieldData));
   }
   private string? _FieldData;
 }

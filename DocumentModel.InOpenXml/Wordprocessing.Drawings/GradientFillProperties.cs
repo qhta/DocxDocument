@@ -16,7 +16,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   [OpenXmlProperty(nameof(DXO10W.GradientFillProperties.GradientStopList))]
   public GradientStopList? GradientStopList
   {
-    get => _GradientStopList ??= GetProperty<GradientStopList>(GetBackstageElement()?.GradientStopList);
+    get => GetProperty<GradientStopList>(ref _GradientStopList, GetBackstageElement()?.GradientStopList);
     set => UpdateField(ref _GradientStopList, value, nameof(GradientStopList));
   }
 

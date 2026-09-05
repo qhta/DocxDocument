@@ -132,7 +132,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   {
     if (!CanWrite)
       throw new InvalidOperationException($"Property {Name} is read-only and cannot be set.");
-    PropertyInfo.SetValue(modelInstance, value);
+    PropertyInfo.SetValueDiag(modelInstance, value);
   }
 
   /// <inheritdoc />

@@ -31,8 +31,8 @@ public partial class ContextMenu: ModelElement<DXO10CUI.ContextMenu>
   [OpenXmlProperty(nameof(DXO10CUI.ContextMenu.IdMso))]
   public String? IdMso
   {
-    get => _IdMso ??= GetProperty<string>(GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value, nameof(IdMso));
+    get => _IdMso ??= GetStringProperty(GetBackstageElement()?.IdMso);
+    set => UpdateStringField(ref _IdMso, value, nameof(IdMso));
   }
 
   private String? _IdMso;

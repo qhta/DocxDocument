@@ -14,7 +14,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   /// <summary>
   /// Author of the change.
   /// </summary>
-  public string? Author { get => _Author; set => UpdateField(ref _Author, value, nameof(Author)); }
+  public string? Author { get => _Author; set => UpdateStringField(ref _Author, value, nameof(Author)); }
   private string? _Author;
 
   /// <summary>

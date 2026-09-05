@@ -14,7 +14,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// <summary>
   ///   Specifies n-ary Operator Character.
   /// </summary>
-  public string? Operator { get => _Operator; set => UpdateField(ref _Operator, value, nameof(Operator)); }
+  public string? Operator { get => _Operator; set => UpdateStringField(ref _Operator, value, nameof(Operator)); }
   private string? _Operator;
 
   /// <summary>

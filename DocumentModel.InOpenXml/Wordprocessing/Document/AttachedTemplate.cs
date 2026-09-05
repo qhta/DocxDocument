@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.AttachedTemplate))]
 [DataContract]
 [XmlRoot("AttachedTemplate", Namespace = "DocumentModel.Wordprocessing")]
-//[OpenXmlUpdateData(nameof(UpdateData))]
+//[OpenXmlUpdateData(nameof(TryUpdateModelProperty))]
 public class AttachedTemplate : ExternalFile<DXW.AttachedTemplate>
 {
   /// <summary>

@@ -164,7 +164,7 @@ public partial class ModelElement : IXmlSerializableObject
         {
           try
           {
-            addMethod.Invoke(this, [item]);
+            addMethod.Invoke(this, BindingFlags.DoNotWrapExceptions, null, [item], null);
           }
           catch (Exception e)
           {

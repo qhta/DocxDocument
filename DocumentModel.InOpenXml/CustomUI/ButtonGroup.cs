@@ -30,8 +30,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Id))]
   public String? Id
   {
-    get => _Id ??= GetProperty<string>(GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value, nameof(Id));
+    get => _Id ??= GetStringProperty(GetBackstageElement()?.Id);
+    set => UpdateStringField(ref _Id, value, nameof(Id));
   }
   private String? _Id;
 
@@ -42,8 +42,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => _QualifiedId ??= GetProperty<string>(GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value, nameof(QualifiedId));
+    get => _QualifiedId ??= GetStringProperty(GetBackstageElement()?.QualifiedId);
+    set => UpdateStringField(ref _QualifiedId, value, nameof(QualifiedId));
   }
   private String? _QualifiedId;
 
@@ -54,8 +54,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Tag))]
   public String? Tag
   {
-    get => _Tag ??= GetProperty<string>(GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value, nameof(Tag));
+    get => _Tag ??= GetStringProperty(GetBackstageElement()?.Tag);
+    set => UpdateStringField(ref _Tag, value, nameof(Tag));
   }
   private String? _Tag;
 
@@ -78,8 +78,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.GetVisible))]
   public String? GetVisible
   {
-    get => _GetVisible ??= GetProperty<string>(GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value, nameof(GetVisible));
+    get => _GetVisible ??= GetStringProperty(GetBackstageElement()?.GetVisible);
+    set => UpdateStringField(ref _GetVisible, value, nameof(GetVisible));
   }
   private String? _GetVisible;
 
@@ -90,8 +90,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => _InsertAfterMso ??= GetProperty<string>(GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
+    get => _InsertAfterMso ??= GetStringProperty(GetBackstageElement()?.InsertAfterMso);
+    set => UpdateStringField(ref _InsertAfterMso, value, nameof(InsertAfterMso));
   }
   private String? _InsertAfterMso;
 
@@ -102,8 +102,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => _InsertBeforeMso ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
+    get => _InsertBeforeMso ??= GetStringProperty(GetBackstageElement()?.InsertBeforeMso);
+    set => UpdateStringField(ref _InsertBeforeMso, value, nameof(InsertBeforeMso));
   }
   private String? _InsertBeforeMso;
 
@@ -114,8 +114,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => _InsertAfterQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
+    get => _InsertAfterQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertAfterQulifiedId);
+    set => UpdateStringField(ref _InsertAfterQualifiedId, value, nameof(InsertAfterQualifiedId));
   }
   private String? _InsertAfterQualifiedId;
 
@@ -126,8 +126,8 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => _InsertBeforeQualifiedId ??= GetProperty<string>(GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
+    get => _InsertBeforeQualifiedId ??= GetStringProperty(GetBackstageElement()?.InsertBeforeQulifiedId);
+    set => UpdateStringField(ref _InsertBeforeQualifiedId, value, nameof(InsertBeforeQualifiedId));
   }
   private String? _InsertBeforeQualifiedId;
 }

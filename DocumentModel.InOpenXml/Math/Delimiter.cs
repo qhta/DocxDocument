@@ -17,7 +17,7 @@ public partial class Delimiter: ModelElement<DXM.Delimiter> //, IElementCollecti
   [OpenXmlProperty(nameof(DXM.Delimiter.DelimiterProperties))]
   public DelimiterProperties? DelimiterProperties
   {
-    get => _DelimiterProperties ??= GetProperty<DelimiterProperties>(GetBackstageElement()?.DelimiterProperties);
+    get => GetProperty<DelimiterProperties>(ref _DelimiterProperties, GetBackstageElement()?.DelimiterProperties);
     set => UpdateField(ref _DelimiterProperties, value, nameof(DelimiterProperties));
   }
 

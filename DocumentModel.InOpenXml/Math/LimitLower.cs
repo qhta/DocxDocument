@@ -16,7 +16,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.LimitLower.LimitLowerProperties))]
   public LimitLowerProperties? LimitLowerProperties
   {
-    get => _LimitLowerProperties ??= GetProperty<LimitLowerProperties>(GetBackstageElement()?.LimitLowerProperties);
+    get => GetProperty<LimitLowerProperties>(ref _LimitLowerProperties, GetBackstageElement()?.LimitLowerProperties);
     set => UpdateField(ref _LimitLowerProperties, value, nameof(LimitLowerProperties));
   }
 
@@ -29,7 +29,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.LimitLower.Base))]
   public Base? Base
   {
-    get => _Base ??= GetProperty<Base>(GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value, nameof(Base));
   }
 
@@ -42,7 +42,7 @@ public partial class LimitLower: ModelElement<DXM.LimitLower>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.LimitLower.Limit))]
   public Limit? Limit
   {
-    get => _Limit ??= GetProperty<Limit>(GetBackstageElement()?.Limit);
+    get => GetProperty<Limit>(ref _Limit, GetBackstageElement()?.Limit);
     set => UpdateField(ref _Limit, value, nameof(Limit));
   }
 

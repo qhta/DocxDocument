@@ -181,7 +181,7 @@ public static partial class EnumTypeConverter
       {
         var constructor = typeof(ElementType).GetConstructor(Type.EmptyTypes);
         Debug.Assert(constructor != null, $"Type {typeof(ElementType)} must have constructor with no parameters");
-        _element = (ElementType)constructor!.Invoke(Array.Empty<object>());
+        _element = (ElementType)constructor!.InvokeDiag(Array.Empty<object>());
         openXmlElement.AppendChild(_element);
       }
       var valProperty = typeof(ElementType).GetProperty("Val");

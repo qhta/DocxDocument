@@ -58,7 +58,7 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType, OpenXmlIt
       ItemType modelObject;
       if (constructor != null)
       {
-        modelObject = (ItemType)constructor.Invoke([this, openXmlElement]);
+        modelObject = (ItemType)constructor.Invoke(BindingFlags.DoNotWrapExceptions, null, [this, openXmlElement], null);
       }
       else
       {

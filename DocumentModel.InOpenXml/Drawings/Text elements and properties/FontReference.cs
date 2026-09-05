@@ -28,7 +28,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   [OpenXmlProperty(nameof(DXD.FontReference.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => _Color ??= GetProperty<ColorType>(GetBackstageElement()?.RgbColorModelPercentage);
+    get => GetProperty<ColorType>(ref _Color, GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value, nameof(Color));
   }
 
