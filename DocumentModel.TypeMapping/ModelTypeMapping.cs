@@ -77,7 +77,7 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(propertyName))
       return null;
 
-    if (propertyName == "Item")
+    if (propertyName == "Items")
       Debug.Assert(true);
     var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
 

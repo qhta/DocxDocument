@@ -963,7 +963,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     foreach (var modelPropertyInfo in this.GetType().GetModelPropertiesInfo().Properties)
     {
-      if (modelPropertyInfo.IsDataMember)
+      if (modelPropertyInfo.IsDataMember || modelPropertyInfo.IsContentProperty)
       {
         var prop = modelPropertyInfo.PropertyInfo;
         var value = prop.GetValue(this);
