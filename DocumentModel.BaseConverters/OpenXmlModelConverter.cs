@@ -1,5 +1,7 @@
 ﻿using System.Runtime.Serialization;
 
+using DocumentFormat.OpenXml.Office2013.PowerPoint;
+
 namespace DocumentModel.OpenXml;
 
 /// <summary>
@@ -121,7 +123,7 @@ public static partial class OpenXmlModelConverter
     }
     else
     {
-      var modelObject = Activator.CreateInstance(modelType)!;
+      object? modelObject = Activator.CreateInstance(modelType)!;
       if (modelObject is ILoadable loadable)
         loadable.LoadData(openXmlObject, null);
       return modelObject;
@@ -148,7 +150,7 @@ public static partial class OpenXmlModelConverter
     if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementType>(openXmlObject, out var result))
       return result;
 
-    var modelObject = Activator.CreateInstance(modelType)!;
+    object? modelObject = Activator.CreateInstance(modelType)!;
     if (openXmlType.Name == "ControlProperties" && openXmlObject != null)
       Debug.Assert(true);
     if (openXmlObject != null)
@@ -176,7 +178,8 @@ public static partial class OpenXmlModelConverter
     //if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementType>(openXmlObject, out var result))
     //  return result;
 
-    var modelObject = Activator.CreateInstance(modelType)!;
+    object? modelObject = Activator.CreateInstance(modelType)!;
+
     if (openXmlType.Name == "FooterReferences" && openXmlObject != null)
       Debug.Assert(true);
     if (openXmlObject != null)
@@ -644,6 +647,7 @@ public static partial class OpenXmlModelConverter
   /// <param name="openXmlObject">The Open XML object containing the data to be loaded into the model object.</param>
   public static bool LoadData(object modelObject, object openXmlObject)
   {
+    (modelObject as ILoadable)?.SetBackstageObject(openXmlObject);
     (modelObject as ILoadable)?.SetIsLoading(true);
     var modelType = modelObject.GetType();
     var openXmlType = openXmlObject.GetType();

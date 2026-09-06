@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Runtime.CompilerServices;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Interface for types that can be loaded, allowing clients to check if the object has been Loaded and to set its Loaded state.
@@ -19,6 +21,13 @@ public interface ILoadable
   public void SetIsLoading(bool isLoading);
 
   /// <summary>
+  /// Sets the backstage object associated with this loadable component.
+  /// </summary>
+  /// <param name="element">The backstage object to associate with this loadable component.</param>
+  /// <param name="context">The name of the calling member.</param>
+  public void SetBackstageObject(object? element, [CallerMemberName] string context = "");
+
+  /// <summary>
   /// Loads backstage data into the current object, updating its state accordingly.
   /// </summary>
   /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
@@ -32,15 +41,5 @@ public interface ILoadable
   /// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
   /// <returns>True if the data was successfully loaded; otherwise, false.</returns>
   public bool LoadData(object openXmlElement, object? context);
-
-  ///// <summary>
-  ///// Loads data from the specified Open XML element (or value) into the current object, updating its state accordingly.
-  ///// If the data cannot be loaded in current context, the method returns false and can load data later.
-  ///// </summary>
-  ///// <param name="openXmlElement">The Open XML element (or value) to load data from.</param>
-  ///// <param name="context">An optional context object that can be used to pass additional information for the load operation.</param>
-  ///// <returns>True if the data was successfully loaded; otherwise, false.</returns>
-  //public bool LoadData(object openXmlElement, object? context);
-
 
 }

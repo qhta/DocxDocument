@@ -13,8 +13,13 @@ public abstract class MathElementProperties<OpenXmlType> : ModelElement<OpenXmlT
   [DataMember]
   public ControlProperties? ControlProperties
   {
-    get => GetElement<ControlProperties, DXM.ControlProperties>(ref _ControlProperties, GetBackstageElement());
+    get
+    {
+      var result = GetElement<ControlProperties, DXM.ControlProperties>(ref _ControlProperties, GetBackstageElement());
+      return result;
+    }
     set => UpdateField(ref _ControlProperties, value);
   }
+
   private ControlProperties? _ControlProperties;
 }

@@ -20,7 +20,11 @@ public partial class ControlProperties : ModelElement<DXM.ControlProperties>
   [OpenXmlElement(typeof(DXW.RunProperties))]
   public DMW.RunProperties? RunProperties
   {
-    get => GetElement<DMW.RunProperties, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
+    get
+    {
+      var result = GetElement<DMW.RunProperties, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
+      return result;
+    }
     set => UpdateField(ref _RunProperties, value);
   }
   private DMW.RunProperties? _RunProperties;

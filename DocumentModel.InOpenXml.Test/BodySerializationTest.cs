@@ -39,7 +39,7 @@ public class BodySerializationTest : _AbstractTestClass
       return false;
     }
     var outputFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "BodySerializationTestOutput.xml");
-    using var outputFile = File.CreateText(outputFileName);
+    using var outputFile = CreateTextWithRetry(outputFileName);
 
     var t0 = DateTime.Now;
     using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(SampleFilePath, false);
@@ -108,6 +108,28 @@ public class BodySerializationTest : _AbstractTestClass
     //}
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
+  }
+
+  private static StreamWriter CreateTextWithRetry(string filePath, int maxAttempts = 5, int initialDelayMs = 100)
+  {
+    int delayMs = initialDelayMs;
+    IOException? lastIOException = null;
+
+    for (int attempt = 1; attempt <= maxAttempts; attempt++)
+    {
+      try
+      {
+        return File.CreateText(filePath);
+      }
+      catch (IOException ex) when (attempt < maxAttempts)
+      {
+        lastIOException = ex;
+        System.Threading.Thread.Sleep(delayMs);
+        delayMs *= 2;
+      }
+    }
+
+    throw lastIOException ?? new IOException($"Could not create file: {filePath}");
   }
 
   /// <summary>

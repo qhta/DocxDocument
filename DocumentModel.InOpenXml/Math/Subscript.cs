@@ -6,7 +6,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.Subscript))]
 [DataContract]
 [XmlRoot("Subscript", Namespace = "DocumentModel.Math")]
-public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
+public partial class Subscript : ModelElement<DXM.Subscript>, ICommonMathContent
 {
   /// <summary>
   ///   Subscript Properties.
@@ -15,7 +15,11 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Subscript.SubscriptProperties))]
   public SubscriptProperties? SubscriptProperties
   {
-    get => GetProperty<SubscriptProperties>(ref _SubscriptProperties, GetBackstageElement()?.SubscriptProperties);
+    get
+    {
+      var result = GetProperty<SubscriptProperties>(ref _SubscriptProperties, GetBackstageElement()?.SubscriptProperties);
+      return result;
+    }
     set => UpdateField(ref _SubscriptProperties, value);
   }
 
@@ -28,7 +32,11 @@ public partial class Subscript: ModelElement<DXM.Subscript>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Subscript.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get
+    {
+      var result = GetProperty<Base>(ref _Base, GetBackstageElement()?.Base); 
+      return result;
+    }
     set => UpdateField(ref _Base, value);
   }
 

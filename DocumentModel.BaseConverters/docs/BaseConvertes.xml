@@ -7916,6 +7916,13 @@
             </summary>
             <param name="isLoading">true to indicate that the component is loading; otherwise, false.</param>
         </member>
+        <member name="M:DocumentModel.ILoadable.SetBackstageObject(System.Object,System.String)">
+            <summary>
+            Sets the backstage object associated with this loadable component.
+            </summary>
+            <param name="element">The backstage object to associate with this loadable component.</param>
+            <param name="context">The name of the calling member.</param>
+        </member>
         <member name="M:DocumentModel.ILoadable.LoadBackstageData(System.Object)">
             <summary>
             Loads backstage data into the current object, updating its state accordingly.
