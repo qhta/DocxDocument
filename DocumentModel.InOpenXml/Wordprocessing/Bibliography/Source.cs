@@ -74,6 +74,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets additional contributors (translators, compilers, etc.).
   /// </summary>
+  [OpenXmlElement(typeof(DMW.Contributor))]
   public Contributors? Contributors
   {
     get => _Contributors;
@@ -228,6 +229,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the URL for electronic sources.
   /// </summary>
+  [OpenXmlProperty(nameof(DXB.Source.UrlString))]
   public string? Url { get => _Url; set => UpdateField(ref _Url, value); }
 
   private string? _Url;
@@ -235,6 +237,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the DOI (Digital Object Identifier).
   /// </summary>
+  [OpenXmlNotMapped]
   public string? DOI { get => _DOI; set => UpdateField(ref _DOI, value); }
 
   private string? _DOI;
@@ -242,6 +245,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the ISBN (International Standard Book Number).
   /// </summary>
+  [OpenXmlNotMapped]
   public string? ISBN { get => _ISBN; set => UpdateField(ref _ISBN, value); }
 
   private string? _ISBN;
@@ -249,6 +253,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the ISSN (International Standard Serial Number).
   /// </summary>
+  [OpenXmlNotMapped]
   public string? ISSN { get => _ISSN; set => UpdateField(ref _ISSN, value); }
 
   private string? _ISSN;
@@ -256,6 +261,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the abstract or summary.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Abstract { get => _Abstract; set => UpdateField(ref _Abstract, value); }
 
   private string? _Abstract;
@@ -276,6 +282,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets keywords or tags associated with the source.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Keywords { get => _Keywords; set => UpdateField(ref _Keywords, value); }
 
   private string? _Keywords;
@@ -283,6 +290,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the language of the source.
   /// </summary>
+  [OpenXmlProperty(nameof(DXB.Source.LcId))]
   public string? Language { get => _Language; set => UpdateField(ref _Language, value); }
 
   private string? _Language;
@@ -290,6 +298,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets whether this source is a corporate author.
   /// </summary>
+  [OpenXmlNotMapped]
   public bool? IsCorporateAuthor
   {
     get => _IsCorporateAuthor;
@@ -301,6 +310,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the XML representation of the source.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Xml { get => _Xml; set => UpdateField(ref _Xml, value); }
 
   private string? _Xml;

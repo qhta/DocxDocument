@@ -26,4 +26,5 @@ public class OpenXmlTypeAttribute: Attribute
   /// The OpenXml type associated with the decorated member.
   /// </summary>
   public Type Type { [DebuggerStepThrough] get; }
+
 }

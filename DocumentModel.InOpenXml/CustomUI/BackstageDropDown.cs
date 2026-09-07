@@ -6,7 +6,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.BackstageDropDown))]
 [DataContract]
 [XmlRoot("BackstageDropDown", Namespace = "DocumentModel.CustomUI")]
-public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown>
+public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.BackstageDropDown>
 {
   /// <summary>
   /// Specifies the unique identifier of the control.
@@ -284,13 +284,4 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   }
   private string? _GetItemID;
 
-  /// <summary>
-  /// Specifies the collection of static dropdown items.
-  /// </summary>
-  public Collection<BackstageItemType>? ItemBackstageItems
-  {
-    get => _ItemBackstageItems;
-    set => UpdateField(ref _ItemBackstageItems, value);
-  }
-  private Collection<BackstageItemType>? _ItemBackstageItems;
 }

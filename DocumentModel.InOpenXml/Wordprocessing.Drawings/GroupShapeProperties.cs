@@ -40,6 +40,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// Fill settings for the group shape, specifying color, gradient, or pattern fills.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -47,6 +48,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// List of visual effects applied to the group shape, such as shadows, glows, and reflections.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
@@ -54,6 +56,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering on the group shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
@@ -61,6 +64,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// 3D scene settings for the group shape, defining camera, lighting, and perspective.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
@@ -72,6 +76,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   /// List of extensions for the group shape, allowing for additional properties and behaviors to be defined.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;

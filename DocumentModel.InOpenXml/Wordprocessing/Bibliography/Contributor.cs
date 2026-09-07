@@ -7,33 +7,38 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("Contributor", Namespace = "DocumentModel.Wordprocessing")]
 public partial class Contributor : ModelElement<DXB.Person>
 {
- /// <summary>
- ///   Gets or sets the first name.
- /// </summary>
+  /// <summary>
+  ///   Gets or sets the first name.
+  /// </summary>
+  [OpenXmlElement(typeof(DXB.First))]
  public string? First { get => _First; set => UpdateField(ref _First, value); }
  private string? _First;
 
- /// <summary>
- ///   Gets or sets the middle name or initial.
- /// </summary>
+  /// <summary>
+  ///   Gets or sets the middle name or initial.
+  /// </summary>
+  [OpenXmlElement(typeof(DXB.Middle))]
  public string? Middle { get => _Middle; set => UpdateField(ref _Middle, value); }
  private string? _Middle;
 
- /// <summary>
- ///   Gets or sets the last name (surname).
- /// </summary>
+  /// <summary>
+  ///   Gets or sets the last name (surname).
+  /// </summary>
+  [OpenXmlElement(typeof(DXB.Last))]
  public string? Last { get => _Last; set => UpdateField(ref _Last, value); }
  private string? _Last;
 
- /// <summary>
- ///   Gets or sets the name suffix (Jr., Sr., III, etc.).
- /// </summary>
+  /// <summary>
+  ///   Gets or sets the name suffix (Jr., Sr., III, etc.).
+  /// </summary>
+  [OpenXmlNotMapped]
  public string? Suffix { get => _Suffix; set => UpdateField(ref _Suffix, value); }
  private string? _Suffix;
 
- /// <summary>
- ///   Gets or sets the corporate or organizational name.
- /// </summary>
+  /// <summary>
+  ///   Gets or sets the corporate or organizational name.
+  /// </summary>
+  [OpenXmlNotMapped]
  public string? Corporate { get => _Corporate; set => UpdateField(ref _Corporate, value); }
  private string? _Corporate;
 

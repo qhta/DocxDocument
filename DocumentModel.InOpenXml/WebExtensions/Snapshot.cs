@@ -50,6 +50,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the alpha bi-level effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
   public DMD.AlphaBiLevel? AlphaBiLevel
   {
     get => _AlphaBiLevel;
@@ -61,6 +62,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies whether alpha values are clipped at the upper bound.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaCeiling))]
   public bool? AlphaCeiling
   {
     get => _AlphaCeiling;
@@ -80,6 +82,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the alpha inversion effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaInverse))]
   public DMD.AlphaInverse? AlphaInverse
   {
     get => _AlphaInverse;
@@ -91,6 +94,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the alpha modulation effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
   public DMD.AlphaModulationEffect? AlphaModulationEffect
   {
     get => _AlphaModulationEffect;
@@ -102,6 +106,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the fixed alpha modulation effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
   public DMD.AlphaModulationFixed? AlphaModulationFixed
   {
     get => _AlphaModulationFixed;
@@ -113,6 +118,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the alpha replacement effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaReplace))]
   public DMD.AlphaReplace? AlphaReplace
   {
     get => _AlphaReplace;
@@ -140,6 +146,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the color change effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ColorChange))]
   public DMD.ColorChange? ColorChange
   {
     get => _ColorChange;
@@ -151,6 +158,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the color replacement effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ColorReplacement))]
   public DMD.ColorReplacement? ColorReplacement
   {
     get => _ColorReplacement;
@@ -170,6 +178,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the fill overlay effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.FillOverlay))]
   public DMD.FillOverlay? FillOverlay
   {
     get => _FillOverlay;
@@ -197,6 +206,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the luminance effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LuminanceEffect))]
   public DMD.LuminanceEffect? LuminanceEffect
   {
     get => _LuminanceEffect;
@@ -208,6 +218,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the tint effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TintEffect))]
   public DMD.TintEffect? TintEffect
   {
     get => _TintEffect;
@@ -219,6 +230,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the list of blip extensions.
   /// </summary>
+  [OpenXmlElement(typeof(DMD.BlipExtensionList))]
   public DMD.BlipExtensionList? BlipExtensionList
   {
     get => _BlipExtensionList;

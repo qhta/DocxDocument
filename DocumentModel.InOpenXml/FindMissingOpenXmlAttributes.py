@@ -38,7 +38,7 @@ PROPERTY_WITH_ATTRS_RE = re.compile(
 )
 
 OPENXML_ATTR_RE = re.compile(
-		r"\[\s*(?:[A-Za-z_]\w*\.)*(OpenXmlProperty|OpenXmlElement|OpenXmlElementCollection|OpenXmlNotMapped)(?:Attribute)?\b",
+		r"\[\s*(?:[A-Za-z_]\w*\.)*(OpenXmlProperty|OpenXmlElement|OpenXmlElementCollection|OpenXmlNotMapped|OpenXmlUpdateData|OpenXmlLoadData)(?:Attribute)?\b",
 		re.IGNORECASE,
 )
 

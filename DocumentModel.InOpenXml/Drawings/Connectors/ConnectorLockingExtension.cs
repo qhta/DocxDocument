@@ -11,6 +11,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   /// <summary>
   /// Graphic element associated with the connector locking extension.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic { get => _Graphic; set => UpdateField(ref _Graphic, value); }
 
   private Graphic? _Graphic;

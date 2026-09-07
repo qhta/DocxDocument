@@ -11,6 +11,7 @@ public partial class LinePropertiesExtension: ModelElement<DXD.LinePropertiesExt
   /// <summary>
   ///   Sketch style properties for the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXO21DSS.LineSketchStyleProperties))]
   public LineSketchStyleProperties? LineSketchStyleProperties
   {
     get => _LineSketchStyleProperties;

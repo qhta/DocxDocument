@@ -24,6 +24,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Fill properties for the text run.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -31,6 +32,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   List of effects applied to the text run.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
@@ -38,6 +40,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect composition.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;
@@ -45,6 +48,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Highlight effect for the text run.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Highlight))]
   public Highlight? Highlight { get => _Highlight; set => UpdateField(ref _Highlight, value); }
 
   private Highlight? _Highlight;
@@ -52,6 +56,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Indicates whether underline follows the text color.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.UnderlineFollowsText))]
   public bool? UnderlineFollowsText
   {
     get => _UnderlineFollowsText;
@@ -76,6 +81,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Indicates whether underline uses the text fill.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.UnderlineFillText))]
   public bool? UnderlineFillText
   {
     get => _UnderlineFillText;
@@ -87,6 +93,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Fill properties for the underline.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? UnderlineFill
   {
     get => _UnderlineFill;
@@ -98,6 +105,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   TextFormat settings for Latin text.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? LatinFont { get => _LatinFont; set => UpdateField(ref _LatinFont, value); }
 
   private TextFontType? _LatinFont;
@@ -105,6 +113,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   TextFormat settings for East Asian text.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? EastAsianFont
   {
     get => _EastAsianFont;
@@ -116,6 +125,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   TextFormat settings for complex script text.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? ComplexScriptFont
   {
     get => _ComplexScriptFont;
@@ -127,6 +137,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   TextFormat settings for symbol text.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? SymbolFont
   {
     get => _SymbolFont;
@@ -138,6 +149,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Hyperlink action triggered on click.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => _HyperlinkOnClick;
@@ -149,6 +161,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Hyperlink action triggered on mouse over.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
     get => _HyperlinkOnMouseOver;
@@ -160,6 +173,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Indicates whether the text direction is right-to-left.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.RightToLeft))]
   public bool? RightToLeft { get => _RightToLeft; set => UpdateField(ref _RightToLeft, value); }
 
   private bool? _RightToLeft;
@@ -167,6 +181,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Collected drawing properties for a text run.
   /// </summary>
+  [OpenXmlNotMapped]
   public DrawingProperties? DrawingProperties
   {
     get => _DrawingProperties;
@@ -178,6 +193,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   /// List of extension properties for the run properties, used for extensibility scenarios.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;

@@ -12,6 +12,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   ///   Unique identifier for the markup range, used to associate start and end elements and track changes.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty("Id")]
   public int? Id
   {
     get => GetValueProperty<int>(ref _Id, GetBackstageElement(), "Id");
@@ -22,6 +23,10 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   /// <summary>
   /// Gets the element that forms the matching pair for this markup range element, if one exists.
   /// </summary>
+  [OpenXmlNotMapped]
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public MarkupStartRangeElement<T1, T2>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value); }
   private MarkupStartRangeElement<T1, T2>? _PairedElement;
 }

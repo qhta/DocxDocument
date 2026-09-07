@@ -12,6 +12,7 @@ public partial class Interline : ModelElement
   /// Spacing between lines in the paragraph, specified in twentieths of a point or as a multiple of line height.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
   private Twips? _distance;
 
@@ -19,6 +20,7 @@ public partial class Interline : ModelElement
   /// Type of spacing rule applied between lines (e.g., auto, exact, at least, multiple).
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public LineSpacingRule? Rule { get => _rule; set => UpdateField(ref _rule, value); }
   private LineSpacingRule? _rule;
 

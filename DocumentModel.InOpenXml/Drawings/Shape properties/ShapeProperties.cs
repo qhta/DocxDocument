@@ -37,6 +37,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Custom geometry definition for the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
     get => _CustomGeometry;
@@ -48,6 +49,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Preset geometry definition for the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
     get => _PresetGeometry;
@@ -91,6 +93,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   3D scene properties for the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
@@ -102,6 +105,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   3D shape properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
     get => _Shape3DType;
@@ -113,6 +117,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Extension list for additional shape properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
     get => _ShapePropertiesExtensionList;

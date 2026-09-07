@@ -12,6 +12,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   /// <summary>
   /// Contact information for the person, available for backwards compatibility.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Contact { get => _Contact; set => UpdateField(ref _Contact, value); }
 
   private string? _Contact;

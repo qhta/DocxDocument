@@ -7,15 +7,17 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("SdtListItem", Namespace = "DocumentModel.Wordprocessing")]
 public partial class SdtListItem : ModelElement
 {
- /// <summary>
- /// List entry display text, specifying the text shown to users in the combo box.
- /// </summary>
+  /// <summary>
+  /// List entry display text, specifying the text shown to users in the combo box.
+  /// </summary>
+  [OpenXmlProperty("DisplayText")]
  public string? DisplayText { get => _DisplayText; set => UpdateField(ref _DisplayText, value); }
  private string? _DisplayText;
 
- /// <summary>
- /// List entry value, specifying the underlying value associated with the display text.
- /// </summary>
+  /// <summary>
+  /// List entry value, specifying the underlying value associated with the display text.
+  /// </summary>
+  [OpenXmlProperty("Val")]
  public string? Value { get => _Value; set => UpdateField(ref _Value, value); }
  private string? _Value;
 }

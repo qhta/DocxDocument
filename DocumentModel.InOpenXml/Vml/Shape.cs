@@ -742,6 +742,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines the geometric path instructions.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path { get => _Path; set => UpdateField(ref _Path, value); }
 
   private Path? _Path;
@@ -749,6 +750,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Lists formula definitions used by the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas { get => _Formulas; set => UpdateField(ref _Formulas, value); }
 
   private Formulas? _Formulas;
@@ -756,6 +758,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies available handles for interactive editing.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
     get => _ShapeHandles;
@@ -767,6 +770,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Provides drawing fill settings for the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -774,6 +778,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Describes stroke settings for the outline.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke { get => _Stroke; set => UpdateField(ref _Stroke, value); }
 
   private Stroke? _Stroke;
@@ -781,6 +786,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Contains drop shadow properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow { get => _Shadow; set => UpdateField(ref _Shadow, value); }
 
   private Shadow? _Shadow;
@@ -788,6 +794,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Holds text box content and formatting.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox { get => _TextBox; set => UpdateField(ref _TextBox, value); }
 
   private TextBox? _TextBox;
@@ -795,6 +802,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines decorative text path rendering.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath { get => _TextPath; set => UpdateField(ref _TextPath, value); }
 
   private TextPath? _TextPath;
@@ -802,6 +810,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   References embedded image data.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData { get => _ImageData; set => UpdateField(ref _ImageData, value); }
 
   private ImageData? _ImageData;
@@ -809,6 +818,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies skew transformation settings.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew { get => _Skew; set => UpdateField(ref _Skew, value); }
 
   private Skew? _Skew;
@@ -816,6 +826,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Configures extrusion and 3D depth properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion { get => _Extrusion; set => UpdateField(ref _Extrusion, value); }
 
   private Extrusion? _Extrusion;
@@ -823,6 +834,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Describes callout appearance and behavior.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout { get => _Callout; set => UpdateField(ref _Callout, value); }
 
   private Callout? _Callout;
@@ -830,6 +842,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Contains locking flags that restrict editing.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
 
   private Lock? _Lock;
@@ -837,6 +850,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Stores clipping path geometry.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
 
   private ClipPath? _ClipPath;
@@ -844,6 +858,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Represents signature line metadata.
   /// </summary>
+  [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
     get => _SignatureLine;
@@ -855,6 +870,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines text wrapping behavior.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
 
   private TextWrap? _TextWrap;
@@ -862,6 +878,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the shape anchor is locked.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
 
   private bool? _AnchorLock;
@@ -869,6 +886,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the top border definition.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? TopBorder { get => _TopBorder; set => UpdateField(ref _TopBorder, value); }
 
   private Border? _TopBorder;
@@ -876,6 +894,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the bottom border definition.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? BottomBorder
   {
     get => _BottomBorder;
@@ -887,6 +906,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the left border definition.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? LeftBorder { get => _LeftBorder; set => UpdateField(ref _LeftBorder, value); }
 
   private Border? _LeftBorder;
@@ -894,6 +914,7 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the right border definition.
   /// </summary>
+  [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? RightBorder { get => _RightBorder; set => UpdateField(ref _RightBorder, value); }
 
   private Border? _RightBorder;
@@ -901,18 +922,9 @@ public partial class Shape: ModelElement<DXV.Shape>, IEmbeddedObjectContent
   /// <summary>
   ///   Contains ink drawing data.
   /// </summary>
+  [OpenXmlElement(typeof(DXVO.Ink))]
   public Ink? Ink { get => _Ink; set => UpdateField(ref _Ink, value); }
 
   private Ink? _Ink;
 
-  /// <summary>
-  ///   Flags presence of ink annotations.
-  /// </summary>
-  public bool? InkAnnotationFlag
-  {
-    get => _InkAnnotationFlag;
-    set => UpdateField(ref _InkAnnotationFlag, value);
-  }
-
-  private bool? _InkAnnotationFlag;
 }

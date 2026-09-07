@@ -13,6 +13,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Camera tool settings associated with the picture, enabling advanced camera and perspective effects.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.CameraTool))]
   public CameraTool? CameraTool { get => _CameraTool; set => UpdateField(ref _CameraTool, value); }
 
   private CameraTool? _CameraTool;
@@ -20,6 +21,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Signature line information for the picture, supporting digital signatures and approval workflows.
   /// </summary>
+  [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
     get => _SignatureLine;
@@ -31,6 +33,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Object properties for the picture, providing additional metadata and configuration for embedded or linked objects.
   /// </summary>
+  [OpenXmlElement(typeof(DXO13D.ObjectProperties))]
   public ObjectProperties? ObjectProperties
   {
     get => _ObjectProperties;
@@ -42,6 +45,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Live feed properties for the picture, enabling integration with live video or dynamic content sources.
   /// </summary>
+  [OpenXmlElement(typeof(DXO21DL.LiveFeedProperties))]
   public LiveFeedProperties? LiveFeedProperties
   {
     get => _LiveFeedProperties;

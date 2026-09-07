@@ -24,6 +24,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;

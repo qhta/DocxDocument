@@ -25,6 +25,8 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   /// <summary>
   ///   URI string associated with the compatibility extension, identifying the extension type or schema for compatibility purposes.
   /// </summary>
+  [DataMember]
+  [OpenXmlNotMapped]
   public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
 
   private UriString? _Uri;

@@ -22,6 +22,7 @@ public class ParagraphIndent: ModelElement
   /// Intent specified in twentieths of a point.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
   private Twips? _distance;
 
@@ -29,6 +30,7 @@ public class ParagraphIndent: ModelElement
   /// Intent between lines, specified in line units.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public Int32? Chars { get => _chars; set => UpdateField(ref _chars, value); }
   private Int32? _chars;
 

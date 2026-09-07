@@ -18,6 +18,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  /// <summary>
  /// The percentage value specifying the width of the drawing element relative to the reference object.
  /// </summary>
+ [OpenXmlProperty(nameof(DXO10WD.RelativeWidth.PercentageWidth))]
  public string? PercentageWidth { get => _PercentageWidth; set => UpdateField(ref _PercentageWidth, value); }
  private string? _PercentageWidth;
 }

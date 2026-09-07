@@ -38,6 +38,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting run properties, specifying formatting for text runs within the table.
   /// </summary>
+  [OpenXmlElement(typeof(DXW.RunProperties))]
   public TableStyleRunProperties? TableStyleRunProperties
   {
     get => _TableStyleRunProperties;
@@ -49,6 +50,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting table properties, specifying formatting for the table as a whole.
   /// </summary>
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableProperties))]
   public TableStyleConditionalTableProperties? TableStyleConditionalTableProperties
   {
     get => _TableStyleConditionalTableProperties;
@@ -60,6 +62,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting table row properties, specifying formatting for individual rows.
   /// </summary>
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableRowProperties))]
   public TableStyleConditionalRowProperties? TableStyleConditionalRowProperties
   {
     get => _TableStyleConditionalRowProperties;
@@ -71,6 +74,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   /// <summary>
   /// Table style conditional formatting table cell properties, specifying formatting for individual cells.
   /// </summary>
+  [OpenXmlElement(typeof(DXW.TableStyleConditionalFormattingTableCellProperties))]
   public TableStyleConditionalCellProperties? TableStyleConditionalCellProperties
   {
     get => _TableStyleConditionalCellProperties;

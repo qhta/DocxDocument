@@ -21,6 +21,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// Spacing specified in twentieths of a point.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
   private Twips? _distance;
 
@@ -28,6 +29,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// Spacing between lines, specified in line units.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public Int32? Lines { get => _Lines; set => UpdateField(ref _Lines, value); }
   private Int32? _Lines;
 
@@ -35,6 +37,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// Indicates whether spacing is determined automatically.
   /// </summary>
   [DataMember]
+  [OpenXmlNotMapped]
   public bool? AutoSpacing { get => _AutoSpacing; set => UpdateField(ref _AutoSpacing, value); }
   private bool? _AutoSpacing;
 

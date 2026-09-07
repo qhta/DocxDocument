@@ -11,6 +11,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Hidden fill formatting properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? HiddenFillProperties
   {
     get => _HiddenFillProperties;
@@ -22,6 +23,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Hidden line formatting properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.HiddenLineProperties))]
   public HiddenLineProperties? HiddenLineProperties
   {
     get => _HiddenLineProperties;
@@ -33,6 +35,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Hidden effects formatting properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.HiddenEffectsProperties))]
   public HiddenEffectsProperties? HiddenEffectsProperties
   {
     get => _HiddenEffectsProperties;
@@ -44,6 +47,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Hidden 3D scene properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.HiddenScene3D))]
   public HiddenScene3D? HiddenScene3D
   {
     get => _HiddenScene3D;
@@ -55,6 +59,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Hidden 3D shape properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.HiddenShape3D))]
   public HiddenShape3D? HiddenShape3D
   {
     get => _HiddenShape3D;
@@ -66,6 +71,7 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   /// <summary>
   ///   Indicates whether the shadow is obscured.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.ShadowObscured))]
   public bool? ShadowObscured
   {
     get => _ShadowObscured;

@@ -10,11 +10,12 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Extension))]
 [DataContract]
 [XmlRoot("BlipExtension", Namespace = "DocumentModel.Drawings")]
-public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
+public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
 {
   /// <summary>
   /// Gets or sets the image properties associated with the blip extension.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.ImageProperties))]
   public ImageProperties? ImageProperties
   {
     get => _ImageProperties;
@@ -26,6 +27,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets a value indicating whether to use the local DPI (dots per inch) setting for image rendering.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10D.UseLocalDpi))]
   public bool? UseLocalDpi { get => _UseLocalDpi; set => UpdateField(ref _UseLocalDpi, value); }
 
   private bool? _UseLocalDpi;
@@ -33,6 +35,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the web video property, which provides metadata for embedded web videos.
   /// </summary>
+  [OpenXmlElement(typeof(DXO13WD.WebVideoProperty))]
   public WebVideoProperty? WebVideoProperty
   {
     get => _WebVideoProperty;
@@ -44,6 +47,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the SVG blip, which contains SVG image data for the extension.
   /// </summary>
+  [OpenXmlElement(typeof(DXO19DS.SVGBlip))]
   public SVGBlip? SVGBlip { get => _SVGBlip; set => UpdateField(ref _SVGBlip, value); }
 
   private SVGBlip? _SVGBlip;
@@ -51,6 +55,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the picture attribution source URL, which provides attribution information for the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXO19D.PictureAttributionSourceURL))]
   public PictureAttributionSourceURL? PictureAttributionSourceURL
   {
     get => _PictureAttributionSourceURL;
@@ -62,6 +67,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the OEmbed data, which provides embedded content information using the OEmbed standard.
   /// </summary>
+  [OpenXmlElement(typeof(DXOWY20OE.OEmbed))]
   public OEmbed? OEmbed { get => _OEmbed; set => UpdateField(ref _OEmbed, value); }
 
   private OEmbed? _OEmbed;
@@ -69,6 +75,7 @@ public partial class BlipExtension: ModelElement<DXD.Extension>, IExtension
   /// <summary>
   /// Gets or sets the shared OEmbed data, which provides shared embedded content information.
   /// </summary>
+  [OpenXmlElement(typeof(DXODY21OE.OEmbedShared))]
   public OEmbedShared? OEmbedShared
   {
     get => _OEmbedShared;

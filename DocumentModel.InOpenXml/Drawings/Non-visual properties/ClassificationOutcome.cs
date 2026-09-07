@@ -23,6 +23,7 @@ public partial class ClassificationOutcome: ModelElement<DXO21DDC.Classification
   /// <summary>
   /// List of extensions for additional data.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;

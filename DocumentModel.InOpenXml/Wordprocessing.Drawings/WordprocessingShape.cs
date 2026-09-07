@@ -4,19 +4,19 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// Represents a shape element within a Wordprocessing document.
 /// This class provides access to visual and non-visual properties, styling, text box information, and linking for shapes embedded in the document.
 /// </summary>
-[OpenXmlType(typeof(DXD.Shape))]
+[OpenXmlType(typeof(DXO10WDS.WordprocessingShape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableElement
+public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingShape>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>
   /// GroupStyle information for the shape, including line, fill, and effect styles.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.Shape.ShapeStyle))]
+  [OpenXmlElement(typeof(DXO10WDS.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
+    get => _ShapeStyle;
     set => UpdateField(ref _ShapeStyle, value);
   }
 
@@ -25,6 +25,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Additional text box information, such as advanced text formatting and layout options.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.TextBoxInfo2))]
   public TextBoxInfo2? TextBoxInfo2
   {
     get => _TextBoxInfo2;
@@ -36,6 +37,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Linked text box information, enabling chaining of text across multiple shapes.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.LinkedTextBox))]
   public LinkedTextBox? LinkedTextBox
   {
     get => _LinkedTextBox;
@@ -47,6 +49,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Indicates whether normal East Asian text flow is applied to the shape's content.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10WDS.WordprocessingShape.NormalEastAsianFlow))]
   public bool? NormalEastAsianFlow
   {
     get => _NormalEastAsianFlow;
@@ -59,10 +62,10 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// Visual properties of the shape, such as geometry, fill, and effects.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.Shape.ShapeProperties))]
+  [OpenXmlElement(typeof(DXO10WDS.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => _ShapeProperties;
     set => UpdateField(ref _ShapeProperties, value);
   }
 
@@ -71,6 +74,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Properties for the text body within the shape, including text layout and formatting.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.TextBodyProperties))]
   public TextBodyProperties? TextBodyProperties
   {
     get => _TextBodyProperties;
@@ -82,6 +86,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Non-visual properties for the drawing element, including identifiers, names, and descriptive information.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => _NonVisualDrawingProperties;
@@ -93,6 +98,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Non-visual properties specific to drawing shapes, such as text box configuration and shape locks.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingShapeProperties))]
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {
     get => _NonVisualDrawingShapeProperties;
@@ -104,6 +110,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// Non-visual properties for connector shapes, including connection locks and connection points.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.NonVisualConnectorProperties))]
   public NonVisualConnectorProperties? NonVisualConnectorProperties
   {
     get => _NonVisualConnectorProperties;
@@ -115,6 +122,7 @@ public partial class Shape: ModelElement<DXD.Shape>, DMD.IOfficeArtExtendableEle
   /// <summary>
   /// List of OfficeArt extensions associated with the shape, allowing for additional properties and behaviors to be defined.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDS.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => _OfficeArtExtensionList;

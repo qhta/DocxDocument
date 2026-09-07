@@ -17,12 +17,14 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   /// <summary>
   ///   The name or label of the heading group (e.g., "Chapter", "Section").
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
   private string? _Name;
 
   /// <summary>
   ///   The number of parts or sections associated with the heading group.
   /// </summary>
+  [OpenXmlNotMapped]
   public int? Number { get => _Number; set => UpdateField(ref _Number, value); }
   private int? _Number;
 

@@ -26,8 +26,8 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// A shape element contained within the canvas, representing an individual graphical object.
   /// </summary>
   [OpenXmlElement(typeof(DXD.Shape))]
-  public Shape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
-  private Shape? _WordprocessingShape;
+  public WordprocessingShape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
+  private WordprocessingShape? _WordprocessingShape;
 
   /// <summary>
   /// A picture element contained within the canvas, representing an embedded image.

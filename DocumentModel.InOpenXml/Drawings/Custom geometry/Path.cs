@@ -76,6 +76,8 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Indicates whether the path should be closed.
   /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.CloseShapePath))]
   public bool? CloseShapePath
   {
     get => _CloseShapePath;
@@ -111,6 +113,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Quadratic Bďż˝zier curve-to command for the path.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.QuadraticBezierCurveTo))]
   public QuadraticBezierCurveTo? QuadraticBezierCurveTo
   {
     get => _QuadraticBezierCurveTo;
@@ -122,6 +125,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Cubic Bďż˝zier curve-to command for the path.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.CubicBezierCurveTo))]
   public CubicBezierCurveTo? CubicBezierCurveTo
   {
     get => _CubicBezierCurveTo;

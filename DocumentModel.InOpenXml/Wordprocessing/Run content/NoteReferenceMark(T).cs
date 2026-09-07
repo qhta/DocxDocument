@@ -11,6 +11,7 @@ public abstract partial class NoteReferenceMark<T> : ModelElement<T>, IRunConten
   /// <summary>
   /// Specifies that the element refers to: endnote / footnote or annotation.
   /// </summary>
+  [OpenXmlProperty("Type")]
   public ReferenceType? Type { get => _Type; set => UpdateField(ref _Type, value); }
   private ReferenceType? _Type;
 }

@@ -99,6 +99,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// </summary>
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
+  [OpenXmlElement(typeof(DXD.ColorType))]
   public new ColorType? Color { get => _color; set => UpdateField(ref _color, value); }
 
   private ColorType? _color;

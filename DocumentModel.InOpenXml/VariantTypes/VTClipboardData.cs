@@ -8,15 +8,17 @@ namespace DocumentModel.VariantTypes;
 [XmlRoot("VTClipboardData", Namespace = "DocumentModel.VariantTypes")]
 public partial class VTClipboardData : ModelElement
 {
- /// <summary>
- ///   Format Attribute
- /// </summary>
+  /// <summary>
+  ///   Format Attribute
+  /// </summary>
+  [OpenXmlNotMapped]
  public Int32? Format { get => _Format; set => UpdateField(ref _Format, value); }
  private Int32? _Format;
 
  /// <summary>
- ///   size
- /// </summary>
- public UInt32? Size { get => _Size; set => UpdateField(ref _Size, value); }
- private UInt32? _Size;
+  ///   size
+  /// </summary>
+  [OpenXmlNotMapped]
+  public UInt32? Size { get => _Size; set => UpdateField(ref _Size, value); }
+  private UInt32? _Size;
 }

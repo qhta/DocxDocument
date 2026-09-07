@@ -10,6 +10,8 @@ public partial class GraphicData : ModelElement<DXD.GraphicData>
   /// <summary>
   ///   Uniform Resource Identifier for the graphic object.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.GraphicData.Uri))]
   public string? UriString { get => _UriString; set => UpdateField(ref _UriString, value); }
   private string? _UriString;
 }

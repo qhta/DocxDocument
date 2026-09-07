@@ -12,6 +12,8 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
   /// <summary>
   /// Annotation identifier for the table grid change, used to uniquely identify the revision.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.TableGridChange.Id))]
   public string? AnnotationId
   {
     get => _AnnotationId;

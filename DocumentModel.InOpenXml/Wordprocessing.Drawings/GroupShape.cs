@@ -12,8 +12,8 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// A shape element contained within the group, representing an individual graphical object.
   /// </summary>
   [OpenXmlElement(typeof(DXD.Shape))]
-  public Shape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
-  private Shape? _WordprocessingShape;
+  public WordprocessingShape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
+  private WordprocessingShape? _WordprocessingShape;
 
   /// <summary>
   /// A child group shape element, enabling nested grouping of shapes for hierarchical organization.

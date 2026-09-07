@@ -107,11 +107,11 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public IExtensionList? ExtensionList
+  public ExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
 
-  private IExtensionList? _ExtensionList;
+  private ExtensionList? _ExtensionList;
 }

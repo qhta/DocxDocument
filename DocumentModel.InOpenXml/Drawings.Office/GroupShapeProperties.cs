@@ -61,6 +61,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the 3D scene properties for the group shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
@@ -72,11 +73,12 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the extension list for the group shape.
   /// </summary>
-  public IExtensionList? ExtensionList
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
+  public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
     set => UpdateField(ref _ExtensionList, value);
   }
 
-  private IExtensionList? _ExtensionList;
+  private ExtensionList? _ExtensionList;
 }

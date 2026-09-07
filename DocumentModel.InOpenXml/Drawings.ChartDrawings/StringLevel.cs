@@ -37,11 +37,12 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   /// <summary>
   /// Specifies the chart string values.
   /// </summary>
-  public List<UInt32>? ChartStringValues
+  [OpenXmlElementCollection(typeof(DXO16DCD.ChartStringValue))]
+  public ChartStringValues? ChartStringValues
   {
     get => _ChartStringValues;
     set => UpdateField(ref _ChartStringValues, value);
   }
 
-  private List<UInt32>? _ChartStringValues;
+  private ChartStringValues? _ChartStringValues;
 }

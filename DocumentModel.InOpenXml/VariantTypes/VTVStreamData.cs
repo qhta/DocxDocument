@@ -11,6 +11,7 @@ public partial class VTVStreamData : ModelElement
   /// <summary>
   ///   VSTREAM Version Attribute
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Version { get => _Version; set => UpdateField(ref _Version, value); }
   private string? _Version;
 }

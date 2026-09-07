@@ -22,6 +22,10 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   /// <summary>
   ///   The element that forms the matching pair for this markup range start element, if one exists (e.g., the corresponding range end element).
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
+  [OpenXmlNotMapped]
   public MarkupEndRangeElement<T2, T1>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value); }
   private MarkupEndRangeElement<T2, T1>? _PairedElement;
 
@@ -29,6 +33,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   ///   Unique identifier for the markup range, used to associate start and end elements and track changes.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty("Id")]
   public int? Id
   {
     get => GetValueProperty<int>(ref _Id, GetBackstageElement(), "Id"); 
@@ -40,6 +45,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   ///   Name of the author or user who created or modified the markup range annotation.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty("Author")]
   public string? Author
   {
     get => GetStringProperty(ref _Author,GetBackstageElement(), "Author"); 
@@ -51,6 +57,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   ///   Date and time when the markup range annotation was created or last modified.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty("Date")]
   public DateTime? Date
   {
     get => GetValueProperty<DateTime>(ref _Date, GetBackstageElement(), "Date"); 

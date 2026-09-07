@@ -63,6 +63,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the fill formatting for the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -70,6 +71,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the preset dash style for the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.PresetDash))]
   public PresetLineDash? PresetDash
   {
     get => _PresetDash;
@@ -81,6 +83,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the custom dash pattern for the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.CustomDash))]
   public CustomDash? CustomDash { get => _CustomDash; set => UpdateField(ref _CustomDash, value); }
 
   private CustomDash? _CustomDash;
@@ -88,6 +91,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Indicates that a round line join is used.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Round))]
   public bool? Round { get => _Round; set => UpdateField(ref _Round, value); }
 
   private bool? _Round;
@@ -95,6 +99,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Indicates that an angle (bevel) joint is used to connect lines.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LineJoinBevel))]
   public bool? LineJoinBevel
   {
     get => _LineJoinBevel;
@@ -106,6 +111,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies that a line join shall be mitered.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Miter))]
   public Miter? Miter { get => _Miter; set => UpdateField(ref _Miter, value); }
 
   private Miter? _Miter;
@@ -113,6 +119,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies properties for the head end of the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LineEndPropertiesType))]
   public LineEndPropertiesType? HeadEnd { get => _HeadEnd; set => UpdateField(ref _HeadEnd, value); }
 
   private LineEndPropertiesType? _HeadEnd;
@@ -120,6 +127,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies properties for the tail end of the line.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LineEndPropertiesType))]
   public LineEndPropertiesType? TailEnd { get => _TailEnd; set => UpdateField(ref _TailEnd, value); }
 
   private LineEndPropertiesType? _TailEnd;
@@ -127,6 +135,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the extension list for additional line properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LinePropertiesExtensionList))]
   public LinePropertiesExtensionList? LinePropertiesExtensionList
   {
     get => _LinePropertiesExtensionList;

@@ -12,6 +12,8 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   /// <summary>
   /// UriString of the custom XML attribute, specifying the namespace or schema context.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Uri))]
   public string? UriString { get => _UriString; set => UpdateField(ref _UriString, value); }
 
   private string? _UriString;

@@ -15,7 +15,7 @@ import argparse
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import List, Optional, Tuple
+from typing import Dict, List, Optional, Set, Tuple
 
 
 @dataclass
@@ -32,6 +32,8 @@ CLASS_DECL_RE = re.compile(r"\bclass\s+([A-Za-z_]\w*(?:<[^>]+>)?)\b")
 OPENXML_TYPE_RE = re.compile(r"\[OpenXmlType\s*\(\s*typeof\s*\(\s*([^)]+?)\s*\)\s*\)\s*\]")
 HAS_OPENXML_PROP_RE = re.compile(r"\[\s*OpenXmlProperty\b")
 HAS_OPENXML_ELEM_RE = re.compile(r"\[\s*OpenXmlElement\b")
+HAS_OPENXML_ELEM_COLLECTION_RE = re.compile(r"\[\s*OpenXmlElementCollection\b")
+HAS_OPENXML_NOT_MAPPED_RE = re.compile(r"\[\s*OpenXmlNotMapped\b")
 
 # Known OpenXml SDK property-name typos/differences.
 # Key: model property name from report, Value: OpenXml property name used in nameof(...)
@@ -56,8 +58,13 @@ def get_property_lookup_candidates(property_name: str) -> List[str]:
 						candidates.append(src)
 		return candidates
 
-# Simple property-declaration matcher (line-based)
-PROP_DECL_RE_TEMPLATE = r"^\s*public\s+.*?\b{prop}\b\s*\{{"
+# Property-declaration matchers (line-based, including multiline declaration headers)
+PROP_DECL_SAME_LINE_TEMPLATE = r"^\s*public\s+.*?\b{prop}\b\s*\{{"
+PROP_DECL_HEADER_TEMPLATE = r"^\s*public\s+.*?\b{prop}\b\s*$"
+
+OPENXML_TYPE_NAMEOF_RE = re.compile(r"\[\s*OpenXmlProperty\s*\(\s*nameof\s*\(\s*([A-Za-z_][\w\.]*)\s*\.\s*([A-Za-z_]\w*)\s*\)\s*\)\s*\]")
+OPENXML_TYPE_ATTR_RE = re.compile(r"\[\s*OpenXmlType\s*\(\s*typeof\s*\(\s*([A-Za-z_][\w\.]*)\s*\)\s*\)\s*\]")
+CLASS_DECL_LINE_RE = re.compile(r"^\s*public\s+(?:abstract\s+|sealed\s+)?(?:partial\s+)?class\s+([A-Za-z_]\w*(?:<[^>]+>)?)")
 
 
 def normalize_class_name(name: str) -> str:
@@ -98,7 +105,7 @@ def parse_report(report_path: Path) -> List[ReportEntry]:
 		return entries
 
 
-def find_class_range(lines: List[str], class_name: str) -> Optional[Tuple[int, int, str]]:
+def find_class_range(lines: List[str], class_name: str) -> Optional[Tuple[int, int, Optional[str]]]:
 		"""
 		Returns: (class_decl_line_idx, class_end_line_idx, openxml_type_expr)
 		class_end_line_idx is inclusive.
@@ -125,9 +132,6 @@ def find_class_range(lines: List[str], class_name: str) -> Optional[Tuple[int, i
 				if mm:
 						openxml_type_expr = mm.group(1).strip()
 
-		if not openxml_type_expr:
-				return None  # not possible per requirement
-
 		# Find class body range by brace balancing from first '{' after decl
 		start = class_decl_idx
 		while start < len(lines) and "{" not in lines[start]:
@@ -151,12 +155,39 @@ def find_class_range(lines: List[str], class_name: str) -> Optional[Tuple[int, i
 
 
 def find_property_line(lines: List[str], start: int, end: int, prop_names: List[str]) -> Optional[Tuple[int, str]]:
-		regexes = [(name, re.compile(PROP_DECL_RE_TEMPLATE.format(prop=re.escape(name)))) for name in prop_names]
+		regexes = [
+				(
+						name,
+						re.compile(PROP_DECL_SAME_LINE_TEMPLATE.format(prop=re.escape(name))),
+						re.compile(PROP_DECL_HEADER_TEMPLATE.format(prop=re.escape(name))),
+				)
+				for name in prop_names
+		]
 		for i in range(start, end + 1):
-				for name, rx in regexes:
-						if rx.search(lines[i]):
+				for name, rx_same, rx_header in regexes:
+						line = lines[i]
+						if rx_same.search(line):
 								return i, name
+						if rx_header.search(line):
+								# Support multiline property declaration where '{' is on next line.
+								for j in range(i + 1, min(i + 6, end + 1)):
+									next_line = lines[j].strip()
+									if not next_line:
+											continue
+									if next_line.startswith("{"):
+											return i, name
+									break
 		return None
+
+
+def get_property_declared_type(line: str, property_name: str) -> Optional[str]:
+		m = re.search(rf"^\s*public\s+(?P<type>.+?)\s+{re.escape(property_name)}\s*(?:\{{|$)", line)
+		if not m:
+				return None
+		type_name = m.group("type").strip()
+		for token in ["virtual", "override", "abstract", "sealed", "new", "required"]:
+			type_name = re.sub(rf"\b{token}\b", "", type_name).strip()
+		return re.sub(r"\s+", " ", type_name)
 
 
 def attribute_block_start(lines: List[str], prop_line_idx: int) -> int:
@@ -169,7 +200,7 @@ def attribute_block_start(lines: List[str], prop_line_idx: int) -> int:
 def has_openxml_attr(lines: List[str], attr_start: int, prop_line_idx: int) -> bool:
 		for i in range(attr_start, prop_line_idx):
 				s = lines[i]
-				if HAS_OPENXML_PROP_RE.search(s) or HAS_OPENXML_ELEM_RE.search(s):
+				if HAS_OPENXML_PROP_RE.search(s) or HAS_OPENXML_ELEM_RE.search(s) or HAS_OPENXML_ELEM_COLLECTION_RE.search(s) or HAS_OPENXML_NOT_MAPPED_RE.search(s):
 						return True
 		return False
 
@@ -191,7 +222,125 @@ def resolve_openxml_property_name(property_name: str) -> str:
 		return mapped
 
 
-def process_entry(root: Path, entry: ReportEntry) -> Tuple[int, int, int]:
+def normalize_type_name(type_name: Optional[str]) -> str:
+		if not type_name:
+				return ""
+		t = type_name.strip()
+		t = t.replace("global::", "")
+		t = re.sub(r"\?", "", t)
+		t = re.sub(r"\[\]", "", t)
+		t = re.sub(r"\s+", "", t)
+		return t
+
+
+def owner_has_openxml_property(owner_openxml_type: Optional[str], property_name: str, openxml_property_map: Dict[str, Set[str]]) -> bool:
+		if not owner_openxml_type:
+				return False
+
+		owner_props = openxml_property_map.get(owner_openxml_type, set())
+		if property_name in owner_props:
+				return True
+
+		owner_simple = get_simple_type_name(owner_openxml_type)
+		if not owner_simple:
+				return False
+
+		# Heuristic fallback: infer availability from similar OpenXml type names
+		# (e.g. DXD.BodyProperties vs DXO10WDS.TextBodyProperties).
+		for typ, props in openxml_property_map.items():
+				if property_name not in props:
+						continue
+				typ_simple = get_simple_type_name(typ)
+				if not typ_simple:
+						continue
+				if typ_simple == owner_simple or typ_simple.endswith(owner_simple) or owner_simple.endswith(typ_simple):
+						print(f"    [INFER] Treating {owner_openxml_type}.{property_name} as available based on {typ}.{property_name}")
+						return True
+
+		return False
+
+
+def get_simple_type_name(type_name: Optional[str]) -> str:
+		t = normalize_type_name(type_name)
+		if not t:
+				return ""
+		t = t.split("<", 1)[0]
+		if "." in t:
+			t = t.split(".")[-1]
+		return t
+
+
+def build_openxml_indexes(root: Path) -> tuple[Dict[str, Set[str]], Dict[str, List[str]], Set[str]]:
+		property_map: Dict[str, Set[str]] = {}
+		model_to_openxml: Dict[str, List[str]] = {}
+		openxml_types: Set[str] = set()
+
+		cs_files = sorted(root.rglob("*.cs"))
+		print(f"[index] Building OpenXml indexes from {len(cs_files)} files...")
+
+		for idx, cs in enumerate(cs_files, start=1):
+				try:
+						text = cs.read_text(encoding="utf-8", errors="ignore")
+				except Exception as ex:
+						print(f"[index {idx}/{len(cs_files)}] SKIP {cs.name}: {ex}")
+						continue
+
+				for m in OPENXML_TYPE_NAMEOF_RE.finditer(text):
+						typ = m.group(1).strip()
+						prop = m.group(2).strip()
+						property_map.setdefault(typ, set()).add(prop)
+						openxml_types.add(typ)
+
+				lines = text.splitlines()
+				for i, line in enumerate(lines):
+						class_m = CLASS_DECL_LINE_RE.search(line)
+						if not class_m:
+								continue
+						class_name = class_m.group(1).split("<", 1)[0]
+						openxml_type = None
+						for j in range(max(0, i - 40), i + 1):
+								om = OPENXML_TYPE_ATTR_RE.search(lines[j])
+								if om:
+										openxml_type = om.group(1).strip()
+						if openxml_type:
+								model_to_openxml.setdefault(class_name, []).append(openxml_type)
+								openxml_types.add(openxml_type)
+
+				if idx % 200 == 0 or idx == len(cs_files):
+						print(f"[index {idx}/{len(cs_files)}] processed")
+
+		for k, v in list(model_to_openxml.items()):
+				model_to_openxml[k] = sorted(set(v))
+
+		print(f"[index] OpenXml types known: {len(openxml_types)}")
+		print(f"[index] OpenXml property maps: {len(property_map)}")
+		print(f"[index] Model->OpenXml mappings: {len(model_to_openxml)}")
+		return property_map, model_to_openxml, openxml_types
+
+
+def find_openxml_element_type_for_property(property_declared_type: Optional[str], owner_openxml_type: Optional[str], model_to_openxml: Dict[str, List[str]], openxml_types: Set[str]) -> Optional[str]:
+		simple_name = get_simple_type_name(property_declared_type)
+		if not simple_name:
+				return None
+
+		candidates = model_to_openxml.get(simple_name, [])
+		if not candidates:
+				return None
+
+		if owner_openxml_type:
+				owner_ns = owner_openxml_type.rsplit(".", 1)[0] if "." in owner_openxml_type else owner_openxml_type
+				for cand in candidates:
+						if cand in openxml_types and cand.startswith(owner_ns + "."):
+								return cand
+
+		for cand in candidates:
+				if cand in openxml_types:
+						return cand
+
+		return None
+
+
+def process_entry(root: Path, entry: ReportEntry, openxml_property_map: Dict[str, Set[str]], model_to_openxml: Dict[str, List[str]], openxml_types: Set[str]) -> Tuple[int, int, int]:
 		"""
 		Returns tuple: (added_count, skipped_count, failed_count)
 		"""
@@ -205,7 +354,7 @@ def process_entry(root: Path, entry: ReportEntry) -> Tuple[int, int, int]:
 
 		class_info = find_class_range(plain, entry.class_name)
 		if not class_info:
-				print(f"  [WARN] Class/OpenXmlType not resolvable: {entry.class_name} ({entry.rel_path})")
+				print(f"  [WARN] Class not resolvable: {entry.class_name} ({entry.rel_path})")
 				return 0, 0, len(entry.properties)
 
 		class_decl_idx, class_end_idx, openxml_type_expr = class_info
@@ -236,19 +385,31 @@ def process_entry(root: Path, entry: ReportEntry) -> Tuple[int, int, int]:
 						skipped += 1
 						continue
 
+				declared_type = get_property_declared_type(plain[prop_line], matched_property_name)
 				indent = infer_indent(plain, prop_line, attr_start)
+
 				openxml_prop = resolve_openxml_property_name(prop)
 				if openxml_prop == prop and matched_property_name in OPENXML_PROPERTY_NAME_ALIASES.values():
-						# Keep OpenXml name unchanged when matched property already uses SDK spelling.
 						openxml_prop = matched_property_name
-				attr_line = f"{indent}[OpenXmlProperty(nameof({openxml_type_expr}.{openxml_prop}))]\n"
+
+				if owner_has_openxml_property(openxml_type_expr, openxml_prop, openxml_property_map):
+						attr_line = f"{indent}[OpenXmlProperty(nameof({openxml_type_expr}.{openxml_prop}))]\n"
+						print(f"    [ADD] {prop} -> OpenXmlProperty nameof({openxml_type_expr}.{openxml_prop})")
+				else:
+						element_type = find_openxml_element_type_for_property(declared_type, openxml_type_expr, model_to_openxml, openxml_types)
+						if element_type:
+								attr_line = f"{indent}[OpenXmlElement(typeof({element_type}))]\n"
+								print(f"    [ADD] {prop} -> OpenXmlElement typeof({element_type})")
+						else:
+								print(f"    [SKIP] No OpenXml member/type match for {prop} (owner={openxml_type_expr}, declaredType={declared_type})")
+								skipped += 1
+								continue
 
 				# Insert directly above property declaration (after existing non-OpenXml attrs if present)
 				lines.insert(prop_line, attr_line)
 				plain.insert(prop_line, attr_line.rstrip("\r\n"))
 				shift += 1
 				added += 1
-				print(f"    [ADD] {prop} -> nameof({openxml_type_expr}.{openxml_prop})")
 
 		if added > 0:
 				file_path.write_text("".join(lines), encoding="utf-8")
@@ -281,6 +442,8 @@ def main() -> None:
 		print(f"[START] Root: {root}")
 		print(f"[START] Report: {report}")
 
+		openxml_property_map, model_to_openxml, openxml_types = build_openxml_indexes(root)
+
 		entries = parse_report(report)
 		if not entries:
 				raise SystemExit("No entries parsed from report.")
@@ -294,7 +457,7 @@ def main() -> None:
 
 		for idx, entry in enumerate(entries, start=1):
 				print(f"[{idx}/{len(entries)}] {entry.class_name} ({entry.rel_path})")
-				added, skipped, failed = process_entry(root, entry)
+				added, skipped, failed = process_entry(root, entry, openxml_property_map, model_to_openxml, openxml_types)
 				total_added += added
 				total_skipped += skipped
 				total_failed += failed

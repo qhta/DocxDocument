@@ -15,9 +15,10 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
  public RelativeVerticalSize? RelativeFrom { get => _RelativeFrom; set => UpdateField(ref _RelativeFrom, value); }
  private RelativeVerticalSize? _RelativeFrom;
 
- /// <summary>
- /// The percentage value specifying the height of the drawing element relative to the reference point.
- /// </summary>
+  /// <summary>
+  /// The percentage value specifying the height of the drawing element relative to the reference point.
+  /// </summary>
+  [OpenXmlElement(typeof(DXO10WD.PercentageHeight))]
  public string? PercentageHeight { get => _PercentageHeight; set => UpdateField(ref _PercentageHeight, value); }
  private string? _PercentageHeight;
 }

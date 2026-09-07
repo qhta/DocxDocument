@@ -7,11 +7,6 @@ namespace DocumentModel.Drawings.Pictures;
 [XmlRoot("NonVisualPictureDrawingProperties", Namespace = "DocumentModel.Drawings.Pictures")]
 public partial class NonVisualPictureDrawingProperties : ModelElement<DXDP.NonVisualDrawingProperties>
 {
-  /// <summary>
-  ///   preferRelativeResize
-  /// </summary>
-  public bool? PreferRelativeResize { get => _PreferRelativeResize; set => UpdateField(ref _PreferRelativeResize, value); }
-  private bool? _PreferRelativeResize;
 
   /// <summary>
   ///   PictureLocks.

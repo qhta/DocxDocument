@@ -154,6 +154,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the series layout properties.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.SeriesLayoutProperties))]
   public SeriesLayoutProperties? SeriesLayoutProperties
   {
     get => _SeriesLayoutProperties;
@@ -173,11 +174,12 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
-  public IExtensionList? ExtensionList
+  [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
+  public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
     set => UpdateField(ref _ExtensionList, value);
   }
 
-  private IExtensionList? _ExtensionList;
+  private ExtensionList? _ExtensionList;
 }

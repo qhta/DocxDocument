@@ -1,0 +1,2 @@
+﻿BodyProperties (Drawings\Text elements and properties\BodyProperties.cs)
+  - Anchor, AnchorCenter, BottomInset, ColumnCount, ColumnSpacing, CompatibleLineSpacing, ExtensionList, FlatText, ForceAntiAlias, FromWordArt, HorizontalOverflow, LeftInset, NoAutoFit, NormalAutoFit, PresetTextWrap, RightInset, RightToLeftColumns, Rotation, Scene3DType, Shape3DType, ShapeAutoFit, TopInset, UpRight, UseParagraphSpacing, Vertical, VerticalOverflow, Wrap

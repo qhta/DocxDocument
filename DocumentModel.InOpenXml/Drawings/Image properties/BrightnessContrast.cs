@@ -37,6 +37,7 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
   /// <summary>
   /// List of extensions for additional brightness and contrast settings.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;

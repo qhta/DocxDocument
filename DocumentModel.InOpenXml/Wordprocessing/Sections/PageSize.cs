@@ -51,7 +51,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   /// <summary>
   /// Printer paper size, mapped from the printer paper code.
   /// </summary>
-  [NotMapped]
+  [OpenXmlNotMapped]
   public PaperSize? PaperSize { get => _PaperSize; set => UpdateField(ref _PaperSize, value); }
 
   private PaperSize? _PaperSize;

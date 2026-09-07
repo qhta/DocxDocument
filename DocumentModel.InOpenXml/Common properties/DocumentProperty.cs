@@ -16,6 +16,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// Represents the name of the model element.
   /// Setting this property will raise the NameChanged event if the name changes.
   /// </summary>
+  [OpenXmlNotMapped]
   public string? Name
   {
     get => _name;
@@ -32,6 +33,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
+  [OpenXmlNotMapped]
   public virtual int? PropertyId { get => _propertyId; set => UpdateField(ref _propertyId, value); }
   /// <summary>
   /// Backing field for the PropertyId property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -43,6 +45,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
+  [OpenXmlNotMapped]
   public virtual Object? Value
   {
     [DebuggerStepThrough]
@@ -60,7 +63,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// This property is declared to provide conformance to Word's custom document properties,
   /// which only support these five types of values.
   /// </summary>
-
+  [OpenXmlNotMapped]
   public virtual DMPr.DocumentPropertyType ExpectedType
   {
     [DebuggerStepThrough]
@@ -78,6 +81,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
+  [OpenXmlNotMapped]
   public virtual Type? ValueType
   {
     [DebuggerStepThrough]
@@ -108,6 +112,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// </remarks>
   [XmlIgnore]
   [JsonIgnore]
+  [OpenXmlNotMapped]
   public virtual string? LinkTarget { get => _linkTarget; set => UpdateField(ref _linkTarget, value); }
   /// <summary>
   /// Backing field for the LinkTarget property. It must be protected to allow CustomProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.

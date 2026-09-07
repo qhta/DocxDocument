@@ -12,12 +12,6 @@ namespace DocumentModel.Math;
 public partial class NaryProperties : ModelElement<DXM.NaryProperties>
 {
   /// <summary>
-  ///   Specifies n-ary Operator Character.
-  /// </summary>
-  public string? Operator { get => _Operator; set => UpdateField(ref _Operator, value); }
-  private string? _Operator;
-
-  /// <summary>
   ///   Specifies the location of limits in n-ary operators. 
   ///   Limits can be either centered above and below the n-ary operator
   ///   or positioned just to the right of the operator.

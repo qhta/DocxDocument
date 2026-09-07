@@ -38,6 +38,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Custom geometry definition for the shape, allowing for user-defined shapes and paths.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
     get => _CustomGeometry;
@@ -49,6 +50,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Preset geometry definition for the shape, selecting from predefined shapes and line types.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
     get => _PresetGeometry;
@@ -76,6 +78,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Gradient fill formatting for the shape, specifying a color gradient fill.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.GradientFill))]
   public GradientFill? GradientFill
   {
     get => _GradientFill;
@@ -95,6 +98,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Pattern fill formatting for the shape, specifying a repeating pattern fill.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.PatternFill))]
   public PatternFill? PatternFill
   {
     get => _PatternFill;
@@ -138,6 +142,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   3D scene formatting for the shape, specifying camera, lighting, and perspective settings.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
     get => _Scene3DType;
@@ -149,6 +154,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   3D shape formatting for the shape, specifying extrusion, bevel, and contour settings.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
     get => _Shape3DType;
@@ -160,6 +166,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   List of extension elements for the shape properties, supporting extensibility and application-specific data.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
     get => _ShapePropertiesExtensionList;

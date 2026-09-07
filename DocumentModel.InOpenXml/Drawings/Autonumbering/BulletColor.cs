@@ -9,9 +9,10 @@ namespace DocumentModel.Drawings;
 [XmlRoot("BulletColor", Namespace = "DocumentModel.Drawings")]
 public partial class BulletColor : ColorHolder<DXD.BulletColor>, IExtendableElement
 {
- /// <summary>
- /// List of extensions for the bullet color.
- /// </summary>
- public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
- private ExtensionList? _ExtensionList;
+  /// <summary>
+  /// List of extensions for the bullet color.
+  /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
+  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+  private ExtensionList? _ExtensionList;
 }

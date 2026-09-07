@@ -25,6 +25,8 @@ public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting
   /// <summary>
   /// UriString associated with the compatibility setting, identifying the namespace or context for the setting.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.CompatibilitySetting.Uri))]
   public string? UriString { get => _UriString; set => UpdateField(ref _UriString, value); }
 
   private string? _UriString;

@@ -34,108 +34,126 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// <summary>
   /// Gets or sets the alpha bi-level effect, which applies a threshold to the alpha channel.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
   public AlphaBiLevel? AlphaBiLevel { get => _AlphaBiLevel; set => UpdateField(ref _AlphaBiLevel, value); }
   private AlphaBiLevel? _AlphaBiLevel;
 
   /// <summary>
   /// Gets or sets a value indicating whether the alpha ceiling effect is applied.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaCeiling))]
   public bool? AlphaCeiling { get => _AlphaCeiling; set => UpdateField(ref _AlphaCeiling, value); }
   private bool? _AlphaCeiling;
 
   /// <summary>
   /// Gets or sets a value indicating whether the alpha floor effect is applied.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaFloor))]
   public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value); }
   private bool? _AlphaFloor;
 
   /// <summary>
   /// Gets or sets the alpha inverse effect, which inverts the alpha channel.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaInverse))]
   public AlphaInverse? AlphaInverse { get => _AlphaInverse; set => UpdateField(ref _AlphaInverse, value); }
   private AlphaInverse? _AlphaInverse;
 
   /// <summary>
   /// Gets or sets the alpha modulation effect, which modulates the alpha channel using an effect container.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
   public AlphaModulationEffect? AlphaModulationEffect { get => _AlphaModulationEffect; set => UpdateField(ref _AlphaModulationEffect, value); }
   private AlphaModulationEffect? _AlphaModulationEffect;
 
   /// <summary>
   /// Gets or sets the alpha modulation fixed effect, which modulates the alpha channel by a fixed amount.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
   public AlphaModulationFixed? AlphaModulationFixed { get => _AlphaModulationFixed; set => UpdateField(ref _AlphaModulationFixed, value); }
   private AlphaModulationFixed? _AlphaModulationFixed;
 
   /// <summary>
   /// Gets or sets the alpha replace effect, which replaces the alpha channel with a specified value.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaReplace))]
   public AlphaReplace? AlphaReplace { get => _AlphaReplace; set => UpdateField(ref _AlphaReplace, value); }
   private AlphaReplace? _AlphaReplace;
 
   /// <summary>
   /// Gets or sets the bi-level effect, which applies a threshold to the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.BiLevel))]
   public BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value); }
   private BiLevel? _BiLevel;
 
   /// <summary>
   /// Gets or sets the blur effect, which applies a blur to the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Blur))]
   public Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
   private Blur? _Blur;
 
   /// <summary>
   /// Gets or sets the color change effect, which modifies the colors in the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ColorChange))]
   public ColorChange? ColorChange { get => _ColorChange; set => UpdateField(ref _ColorChange, value); }
   private ColorChange? _ColorChange;
 
   /// <summary>
   /// Gets or sets the color replacement effect, which replaces specific colors in the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ColorReplacement))]
   public ColorReplacement? ColorReplacement { get => _ColorReplacement; set => UpdateField(ref _ColorReplacement, value); }
   private ColorReplacement? _ColorReplacement;
 
   /// <summary>
   /// Gets or sets the duotone effect, which applies a two-tone color effect to the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Duotone))]
   public Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value); }
   private Duotone? _Duotone;
 
   /// <summary>
   /// Gets or sets the fill overlay effect, which overlays a fill on the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.FillOverlay))]
   public FillOverlay? FillOverlay { get => _FillOverlay; set => UpdateField(ref _FillOverlay, value); }
   private FillOverlay? _FillOverlay;
 
   /// <summary>
   /// Gets or sets a value indicating whether the image is rendered in grayscale.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Grayscale))]
   public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value); }
   private Boolean? _Grayscale;
 
   /// <summary>
   /// Gets or sets the HSL (Hue, Saturation, Lightness) effect applied to the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Hsl))]
   public Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value); }
   private Hsl? _Hsl;
 
   /// <summary>
   /// Gets or sets the luminance effect, which adjusts the brightness and contrast of the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LuminanceEffect))]
   public LuminanceEffect? LuminanceEffect { get => _LuminanceEffect; set => UpdateField(ref _LuminanceEffect, value); }
   private LuminanceEffect? _LuminanceEffect;
 
   /// <summary>
   /// Gets or sets the tint effect, which applies a tint to the image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.TintEffect))]
   public TintEffect? TintEffect { get => _TintEffect; set => UpdateField(ref _TintEffect, value); }
   private TintEffect? _TintEffect;
 
   /// <summary>
   /// List of extensions for the blip.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
   private ExtensionList? _ExtensionList;
 }

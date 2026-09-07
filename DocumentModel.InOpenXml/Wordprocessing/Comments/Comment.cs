@@ -61,19 +61,4 @@ public partial class Comment: ModelElement<DXW.Comment>
 
   private DateTime? _Date;
 
-  /// <summary>
-  /// Hexadecimal identifier of the first paragraph in the comment content, used for tracking paragraph-level changes and synchronization.
-  /// </summary>
-  //[OpenXmlProperty(nameof(DXW.Comment.ParaId))]
-  public HexInt? ParaId { get => _ParaId; set => UpdateField(ref _ParaId, value); }
-
-  private HexInt? _ParaId;
-
-  /// <summary>
-  /// Durable identifier that persists across document versions and platforms, supporting consistent comment tracking and synchronization.
-  /// </summary>
-  //[OpenXmlProperty(nameof(DXW.Comment.DurableId))]
-  public HexInt? DurableId { get => _DurableId; set => UpdateField(ref _DurableId, value); }
-
-  private HexInt? _DurableId;
 }

@@ -9,6 +9,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   /// <summary>
   /// Gets the type of the relationship represented by this instance.
   /// </summary>
+  [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.RelationshipType))]
   public string? RelationshipType { get => _RelationshipType; set => UpdateField(ref _RelationshipType, value); }
   private string? _RelationshipType;
 
@@ -20,6 +21,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   private bool? _IsExternal;
 
   /// <summary>Gets the relationship ID.</summary>
+  [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Id))]
   public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private string? _Id;
 

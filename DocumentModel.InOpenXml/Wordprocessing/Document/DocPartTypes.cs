@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocPartTypes))]
 [DataContract]
 [XmlRoot("DocPartTypes", Namespace = "DocumentModel.Wordprocessing")]
-public partial class DocPartTypes: ModelElement<DXW.DocPartTypes>
+public partial class DocPartTypes: ValueCollection<DocPartType, DXW.DocPartTypes, DXW.DocPartType>
 {
   /// <summary>
   /// Indicates whether the entry is of all types.
@@ -16,20 +16,10 @@ public partial class DocPartTypes: ModelElement<DXW.DocPartTypes>
   [OpenXmlProperty(nameof(DXW.DocPartTypes.All))]
   public bool? All
   {
-    get => GetValueProperty<bool>(ref _All, GetBackstageElement()?.All);
+    get => GetValueProperty<bool>(ref _All, GetBackstageElement(), "All");
     set => UpdateField(ref _All, value);
   }
 
   private bool? _All;
 
-  /// <summary>
-  /// Specific document part type associated with the entry.
-  /// </summary>
-  public DocPartType? DocPartType
-  {
-    get => _DocPartType;
-    set => UpdateField(ref _DocPartType, value);
-  }
-
-  private DocPartType? _DocPartType;
 }
