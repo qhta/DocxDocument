@@ -36,6 +36,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadColor))]
   [OpenXmlUpdateData(nameof(UpdateColor))]
+  [OpenXmlProperty(nameof(DXW.BorderType.Color))]
   public DMW.WordColor? Color { get => _Color; set => UpdateField(ref _Color, value); }
 
   private DMW.WordColor? _Color;

@@ -10,6 +10,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// <summary>
   /// Specifies the formula.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Formula))]
   public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
 
   private OpenXmlFormulaElement? _Formula;

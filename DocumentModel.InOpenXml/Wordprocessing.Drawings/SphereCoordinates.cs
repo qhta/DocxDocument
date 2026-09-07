@@ -11,18 +11,21 @@ public partial class SphereCoordinates : ModelElement<DXO10W.SphereCoordinates>
   /// <summary>
   /// The latitude value, specifying the north-south position in the spherical coordinate system.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Lattitude))]
   public Int32? Latitude { get => _Latitude; set => UpdateField(ref _Latitude, value); }
   private Int32? _Latitude;
 
   /// <summary>
   /// The longitude value, specifying the east-west position in the spherical coordinate system.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Longitude))]
   public Int32? Longitude { get => _Longitude; set => UpdateField(ref _Longitude, value); }
   private Int32? _Longitude;
 
   /// <summary>
   /// The revolution value, specifying the rotation around the sphere's axis.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Revolution))]
   public Int32? Revolution { get => _Revolution; set => UpdateField(ref _Revolution, value); }
   private Int32? _Revolution;
 }

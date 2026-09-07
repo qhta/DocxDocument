@@ -1,0 +1,803 @@
+AdjustHandleList (Drawings\Adjust handles\AdjustHandleList.cs)
+  - AdjustHandlePolar, AdjustHandleXY
+
+AlternateContent (Wordprocessing\Common\AlternateContent.cs)
+  - Fallback
+
+Area3DChartExtension (Drawings.Charts\Specific chart types\Area charts\Area3DChartExtension.cs)
+  - FilteredAreaSeries
+
+AreaChartExtension (Drawings.Charts\Specific chart types\Area charts\AreaChartExtension.cs)
+  - FilteredAreaSeries
+
+AreaSerExtension (Drawings.Charts\Specific chart types\Area charts\AreaSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle
+
+ArtisticChalkSketch (Drawings\Artistic drawings\ArtisticChalkSketch.cs)
+  - Transparency
+
+ArtisticCrisscrossEtching (Drawings\Artistic drawings\ArtisticCrisscrossEtching.cs)
+  - Transparency
+
+ArtisticCutout (Drawings\Artistic drawings\ArtisticCutout.cs)
+  - Transparency
+
+ArtisticFilmGrain (Drawings\Artistic drawings\ArtisticFilmGrain.cs)
+  - Transparency
+
+ArtisticGlass (Drawings\Artistic drawings\ArtisticGlass.cs)
+  - Transparency
+
+ArtisticGlowDiffused (Drawings\Artistic drawings\ArtisticGlowDiffused.cs)
+  - Transparency
+
+ArtisticGlowEdges (Drawings\Artistic drawings\ArtisticGlowEdges.cs)
+  - Transparency
+
+ArtisticLightScreen (Drawings\Artistic drawings\ArtisticLightScreen.cs)
+  - Transparency
+
+ArtisticLineDrawing (Drawings\Artistic drawings\ArtisticLineDrawing.cs)
+  - Transparency
+
+ArtisticMarker (Drawings\Artistic drawings\ArtisticMarker.cs)
+  - Transparency
+
+ArtisticMosaicBubbles (Drawings\Artistic drawings\ArtisticMosaicBubbles.cs)
+  - Transparency
+
+ArtisticPaintBrush (Drawings\Artistic drawings\ArtisticPaintBrush.cs)
+  - Transparency
+
+ArtisticPaintStrokes (Drawings\Artistic drawings\ArtisticPaintStrokes.cs)
+  - Transparency
+
+ArtisticPastelsSmooth (Drawings\Artistic drawings\ArtisticPastelsSmooth.cs)
+  - Transparency
+
+ArtisticPencilGrayscale (Drawings\Artistic drawings\ArtisticPencilGrayscale.cs)
+  - Transparency
+
+ArtisticPencilSketch (Drawings\Artistic drawings\ArtisticPencilSketch.cs)
+  - Transparency
+
+ArtisticPhotocopy (Drawings\Artistic drawings\ArtisticPhotocopy.cs)
+  - Transparency
+
+ArtisticPlasticWrap (Drawings\Artistic drawings\ArtisticPlasticWrap.cs)
+  - Transparency
+
+ArtisticTexturizer (Drawings\Artistic drawings\ArtisticTexturizer.cs)
+  - Transparency
+
+ArtisticWatercolorSponge (Drawings\Artistic drawings\ArtisticWatercolorSponge.cs)
+  - Transparency
+
+Axis (Drawings.ChartDrawings\Axis.cs)
+  - AxisTitle, AxisUnits, CategoryAxisScaling, ExtensionList, MajorGridlinesGridlines, MajorTickMarksTickMarks, MinorGridlinesGridlines, MinorTickMarksTickMarks, NumberFormat, ShapeProperties, TickLabels, TxPrTextBody, ValueAxisScaling
+
+AxisExtension<T> (Drawings.Charts\Extensions\AxisExtension(T).cs)
+  - NumberingFormat
+
+BackgroundFormatting (Wordprocessing.Drawings\BackgroundFormatting.cs)
+  - EffectDag, EffectList, Fill
+
+BackgroundRemoval (Drawings\Background properties\BackgroundRemoval.cs)
+  - BackgroundMarks, ForegroundMarks
+
+BackstageDropDown (CustomUI\BackstageDropDown.cs)
+  - ItemBackstageItems
+
+Bar3DChartExtension (Drawings.Charts\Specific chart types\Bar charts\Bar3DChartExtension.cs)
+  - FilteredBarSeries
+
+BarChartExtension (Drawings.Charts\Specific chart types\Bar charts\BarChartExtension.cs)
+  - FilteredBarSeries
+
+BarSerExtension (Drawings.Charts\Specific chart types\Bar charts\BarSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle, InvertSolidFillFormat
+
+BaseTableCellProperties<T> (Wordprocessing\Table properties\BaseTableCellProperties(T).cs)
+  - NoWrap, Shading, TableCellMargin, TableCellVerticalAlignment
+
+BaseTableProperties<T> (Wordprocessing\Table properties\BaseTableProperties(T).cs)
+  - DefaultTableCellMargin, Shading, TableBorders, TableCellSpacing, TableIndentation, TableJustification
+
+BaseTableRowProperties<T> (Wordprocessing\Table properties\BaseTableRowProperties(T).cs)
+  - CantSplit, CellSpacing, ConditionalFormatStyle, GlyphHidden, GridAfter, GridBefore, IsHeader, RowAlignment, RowHeight, WidthAfter, WidthBefore
+
+Behaviors (Wordprocessing\Document\Behaviors.cs)
+  - Behavior
+
+Bibliography (Wordprocessing\Bibliography\Bibliography.cs)
+  - ModelElement
+
+BidirectionalElement<T> (Wordprocessing\Common\BidirectionalElement(T).cs)
+  - Type
+
+BlipExtension (Drawings\Fill types\BlipExtension.cs)
+  - IExtension
+
+BlipFill (Drawings.Pictures\BlipFill.cs)
+  - Stretch, Tile
+
+BodyProperties (Drawings\Text elements and properties\BodyProperties.cs)
+  - IExtendableElement
+
+Border (Vml\Border.cs)
+  - Type, Width
+
+Border (Wordprocessing\Common\Border.cs)
+  - Color, Type
+
+Break (Drawings\Text elements and properties\Break.cs)
+  - RunProperties
+
+Break (Math\Break.cs)
+  - AlignAt
+
+BubbleSerExtension (Drawings.Charts\Specific chart types\Bubble charts\BubbleSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, InvertSolidFillFormat
+
+BubbleSize (Drawings.Charts\Specific chart types\Bubble charts\BubbleSize.cs)
+  - NumberLiteral, NumberReference
+
+BulletColor (Drawings\Autonumbering\BulletColor.cs)
+  - IExtendableElement
+
+Captions (Wordprocessing\Settings\Captions.cs)
+  - AutoCaptions, CaptionDefinitions
+
+CharacterBullet (Drawings\Autonumbering\CharacterBullet.cs)
+  - IExtendableElement
+
+ChartData (Drawings.ChartDrawings\ChartData.cs)
+  - Data, ExtensionList
+
+ChartLinesType<T> (Drawings.Charts\Common\ChartComponents\ChartLinesType(T).cs)
+  - ChartShapeProperties
+
+ChartSpaceExtension (Drawings.Charts\Base\ChartSpaceExtension.cs)
+  - PivotOptions, PivotSource, SketchOptions
+
+ColorMap<T> (Drawings\Colors\ColorMap(T).cs)
+  - Accent1, Accent2, Accent3, Accent4, Accent5, Accent6, Background1, Background2, FollowedHyperlink, Hyperlink, Text1, Text2
+
+ColorReplacement (Drawings\Colors\ColorReplacement.cs)
+  - IExtendableElement
+
+ColorType (Drawings.Diagrams\ColorType.cs)
+  - HueDirection, Method
+
+Comment (Wordprocessing\Comments\Comment.cs)
+  - DurableId, ParaId
+
+CompatExtension (Drawings\Extensibility\CompatExtension.cs)
+  - IExtension
+
+ConnectorLockingExtension (Drawings\Connectors\ConnectorLockingExtension.cs)
+  - IExtension
+
+ContourColor (Wordprocessing.Drawings\ContourColor.cs)
+  - RgbColor
+
+CubicBezierCurveTo (Drawings\Custom geometry\CubicBezierCurveTo.cs)
+  - Points
+
+CurrentTableCellProperties<T> (Wordprocessing\Table properties\CurrentTableCellProperties(T).cs)
+  - CellDeletion, CellInsertion, CellMerge, ConditionalFormatStyle, GridSpan, HideMark, HorizontalMerge, TableCellBorders, TableCellFitText, TableCellWidth, TextDirection, VerticalMerge
+
+CustomColor (Drawings\Themes\CustomColor.cs)
+  - Color
+
+Data (Drawings.ChartDrawings\Data.cs)
+  - ExtensionList, NumericDimension, StringDimension
+
+DataLabelExtension (Drawings.Charts\Extensions\DataLabelExtension.cs)
+  - DataLabelFieldTable, ExceptionForSave, Layout, ShapeProperties, ShowDataLabelsRange
+
+DataLabels (Drawings.ChartDrawings\DataLabels.cs)
+  - DataLabelVisibilities, ExtensionList, HiddenDataLabels, NumberFormat, Pos, ShapeProperties, TxPrTextBody
+
+DataLabels (Drawings.Charts\Data\DataLabels.cs)
+  - ChartShapeProperties, DLblsExtensionList, DataLabelPosition, Delete, LeaderLines, NumberingFormat, ShowBubbleSize, ShowCategoryName, ShowLeaderLines, ShowLegendKey, ShowPercent, ShowSeriesName, ShowValue, TextProperties
+
+DataLabelsExtension (Drawings.Charts\Extensions\DataLabelsExtension.cs)
+  - ChartText, DataLabelFieldTable, Layout, LeaderLines, ShapeProperties, ShowDataLabelsRange, ShowLeaderLines
+
+DataModelExtension (Drawings.Diagrams\DataModelExtension.cs)
+  - DataModelExtensionBlock, RecolorImages
+
+DateAxis (Drawings.Charts\Specific axis types\Date axis\DateAxis.cs)
+  - AutoLabeled, BaseTimeUnit, DateAxExtensionList, LabelOffset, MajorTimeUnit, MajorUnit, MinorTimeUnit, MinorUnit
+
+DiagramDefinitionExtension (Drawings.Diagrams\DiagramDefinitionExtension.cs)
+  - NumberDiagramInfoList, TextListStyleType
+
+DisplayUnits (Drawings.Charts\Common\Axis\DisplayUnits.cs)
+  - BuiltInUnit, CustomDisplayUnit, DisplayUnitsLabel, ExtensionList
+
+DisplayUnitsLabel (Drawings.Charts\Common\Axis\DisplayUnitsLabel.cs)
+  - ChartShapeProperties, ChartText, Layout, TextProperties
+
+DivElement (Wordprocessing\Settings\DivElement.cs)
+  - BottomMargin, Children, IsBlockQuote, IsBody, LeftMargin, RightMargin, TopMargin
+
+DocComments (Wordprocessing\Comments\DocComments.cs)
+  - ModelElement
+
+DocDefaults (Wordprocessing\Document\DocDefaults.cs)
+  - DefaultParagraphProperties, DefaultRunProperties
+
+DocPartTypes (Wordprocessing\Document\DocPartTypes.cs)
+  - DocPartType
+
+EffectContainer (Drawings\Effects\EffectContainer.cs)
+  - AlphaBiLevel, AlphaCeiling, AlphaFloor, AlphaInverse, AlphaModulationEffect, AlphaModulationFixed, AlphaOutset, AlphaReplace, BiLevel, Blend, Blur, ChildEffectContainer, ColorChange, ColorReplacement, Duotone, Effect, Fill, FillOverlay, Glow, Grayscale, Hsl, InnerShadow, LuminanceEffect, OuterShadow, PresetShadow, Reflection, RelativeOffset, SoftEdge, TintEffect, TransformEffect
+
+EffectDag (Drawings\Effects\EffectDag.cs)
+  - AlphaBiLevel, AlphaCeiling, AlphaFloor, AlphaInverse, AlphaModulationEffect, AlphaModulationFixed, AlphaOutset, AlphaReplace, BiLevel, Blend, Blur, ColorChange, ColorReplacement, Duotone, Effect, EffectContainer, Fill, FillOverlay, Glow, Grayscale, Hsl, InnerShadow, LuminanceEffect, OuterShadow, PresetShadow, Reflection, RelativeOffset, SoftEdge, TintEffect, TransformEffect
+
+EffectList (Drawings\Effects\EffectList.cs)
+  - Blur, FillOverlay, Glow, InnerShadow, OuterShadow, PresetShadow, Reflection, SoftEdge
+
+EffectReference (Drawings.ChartsStyle\Common\EffectReference.cs)
+  - StyleColor
+
+EffectStyle (Drawings\Effects\EffectStyle.cs)
+  - IExtendableElement
+
+ErrorBars (Drawings.Charts\Common\Analysis\ErrorBars.cs)
+  - ChartShapeProperties, ErrorBarType, ErrorBarValue, ErrorBarValueType, ErrorDirection, ExtensionList, Minus, NoEndCap, Plus
+
+ExtrusionColor (Wordprocessing.Drawings\ExtrusionColor.cs)
+  - RgbColor
+
+FillOverlay (Drawings\Fill types\FillOverlay.cs)
+  - Fill
+
+FillReference (Drawings.ChartsStyle\Common\FillReference.cs)
+  - StyleColor
+
+FillReference (Drawings\Fill types\FillReference.cs)
+  - Color
+
+FilteredAreaSeries (Drawings.Charts\Specific chart types\Area charts\FilteredAreaSeries.cs)
+  - AreaChartSeries
+
+FilteredBubbleSeries (Drawings.Charts\Specific chart types\Bubble charts\FilteredBubbleSeries.cs)
+  - BubbleChartSeries
+
+FilteredCategoryTitle (Drawings.Charts\Common\Filtering\FilteredCategoryTitle.cs)
+  - AxisDataSourceType
+
+FilteredLineSeriesExtension (Drawings.Charts\Specific chart types\Line charts\FilteredLineSeriesExtension.cs)
+  - LineChartSeries
+
+FilteredSeriesTitle (Drawings.Charts\Common\Filtering\FilteredSeriesTitle.cs)
+  - ChartText
+
+FilteredSurfaceSeries (Drawings.Charts\Specific chart types\Surface charts\FilteredSurfaceSeries.cs)
+  - SurfaceChartSeries
+
+FontReference (Drawings.ChartsStyle\Common\FontReference.cs)
+  - StyleColor
+
+FootnoteEndnoteSeparatorReferenceType<T> (Wordprocessing\Footnotes and endnotes\FootnoteEndnoteSeparatorReferenceType.cs)
+  - Id
+
+GeoCache (Drawings.ChartDrawings\GeoCache.cs)
+  - Clear
+
+GradientFillProperties (Drawings\Wordprocessing\GradientFillProperties.cs)
+  - LinearShadeProperties, PathShadeProperties
+
+GradientFillProperties (Wordprocessing.Drawings\GradientFillProperties.cs)
+  - LinearShadeProperties, PathShadeProperties
+
+GradientStop (Wordprocessing.Drawings\GradientStop.cs)
+  - RgbColor
+
+GraphicFrame (Wordprocessing.Drawings\GraphicFrame.cs)
+  - IOfficeArtExtendableElement
+
+GroupShape (Drawings.Office\GroupShape.cs)
+  - ChildGroupShape, OfficeArtExtensionList, Shape
+
+GroupShape (Wordprocessing.Drawings\GroupShape.cs)
+  - ChildGroupShape, GraphicFrame, OfficeArtExtensionList, WordprocessingShape
+
+GroupShapeProperties (Drawings.Office\GroupShapeProperties.cs)
+  - EffectDag, EffectList, ExtensionList, Fill, Scene3DType
+
+HeaderFooterReferenceType<T> (Wordprocessing\Headers and footers\HeaderFooterReferenceType(T).cs)
+  - Type
+
+Highlight (Drawings\Effects\Highlight.cs)
+  - Color
+
+Hyperlink<T> (Wordprocessing\Fields and hyperlinks\Hyperlink(T).cs)
+  - History
+
+HyperlinkExtension (Drawings\Hyperlinks\HyperlinkExtension.cs)
+  - HyperlinkColor
+
+IdentifiedChange<T> (Wordprocessing\Revisions\IdentifiedChange(T).cs)
+  - Date, Id
+
+ImageData (Vml\ImageData.cs)
+  - BiLevel, DetectMouseClick, EmbossColor, Grayscale, RecolorTarget
+
+InnerShadow (Drawings\Effects\InnerShadow.cs)
+  - BlurRadius, Color, Direction, Distance
+
+Interline (Wordprocessing\Paragraph properties\Interline.cs)
+  - Distance, Rule
+
+LatentStyles (Wordprocessing\Styles\LatentStyles.cs)
+  - DefaultLockedState, DefaultPrimaryStyle, DefaultSemiHidden, DefaultUiPriority, DefaultUnhideWhenUsed
+
+LayoutVariablePropertySetType<T> (Drawings.Diagrams\LayoutVariablePropertySetType(T).cs)
+  - AnimateOneByOne, AnimationLevel, BulletEnabled, Direction, HierarchyBranch, MaxNumberOfChildren, OrganizationChart, PreferredNumberOfChildren, ResizeHandles
+
+LegacyNumbering (Wordprocessing\Numbering\LegacyNumbering.cs)
+  - Indent, Space, Use
+
+Line3DChartExtension (Drawings.Charts\Specific chart types\Line charts\Line3DChartExtension.cs)
+  - FilteredLineSeriesExtension
+
+LineChartExtension (Drawings.Charts\Specific chart types\Line charts\LineChartExtension.cs)
+  - FilteredLineSeriesExtension
+
+LineEndPropertiesType (Drawings\Line properties\LineEndPropertiesType.cs)
+  - Length, Type, Width
+
+LineJoinMiterProperties (Drawings\Wordprocessing\LineJoinMiterProperties.cs)
+  - Limit
+
+LineJoinMiterProperties (Wordprocessing.Drawings\LineJoinMiterProperties.cs)
+  - Limit
+
+LinePropertiesExtension (Drawings\Line properties\LinePropertiesExtension.cs)
+  - IExtension
+
+LineReference (Drawings.ChartsStyle\Common\LineReference.cs)
+  - StyleColor
+
+LineReference (Drawings\Line properties\LineReference.cs)
+  - Color, StyleMatrixIndex
+
+LineSerExtension (Drawings.Charts\Specific chart types\Line charts\LineSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle
+
+LineSketchTypeProperties (Drawings\Line properties\LineSketchTypeProperties.cs)
+  - LineSketchCurvedEmpty, LineSketchFreehandEmpty, LineSketchNoneEmpty, LineSketchScribbleEmpty
+
+LineSpacing (Drawings\Text elements and properties\LineSpacing.cs)
+  - SpacingPercent, SpacingPoints
+
+LinearShadeProperties (Drawings\Wordprocessing\LinearShadeProperties.cs)
+  - Angle, Scaled
+
+LinearShadeProperties (Wordprocessing.Drawings\LinearShadeProperties.cs)
+  - Angle, Scaled
+
+ListStyle (Drawings\Text elements and properties\ListStyle.cs)
+  - IExtendableElement
+
+LiveFeedBackgroundProperties (Drawings\Non-visual properties\LiveFeedBackgroundProperties.cs)
+  - BackgroundBlurProperties, BackgroundCustomProperties, BackgroundNormalProperties, BackgroundRemovedProperties, OfficeArtExtensionList
+
+LuminanceEffect (Drawings\Effects\LuminanceEffect.cs)
+  - Brightness, Contrast
+
+MarkupEndRangeElement<T1, T2> (Wordprocessing\Common\MarkupEndRangeElement(T).cs)
+  - PairedElement
+
+MarkupStartRangeElement<T1, T2> (Wordprocessing\Common\MarkupStartRangeElement(T).cs)
+  - PairedElement
+
+MatrixColumnProperties (Math\MatrixColumnProperties.cs)
+  - MatrixColumnCount, MatrixColumnJustification
+
+MatrixProperties (Math\MatrixProperties.cs)
+  - BaseJustification, ColumnGap, ColumnGapRule, ColumnSpacing, ControlProperties, HidePlaceholder, MatrixColumns, RowSpacing
+
+Miter (Drawings\Line properties\Miter.cs)
+  - Limit
+
+MoveFromMathControl (Wordprocessing\Revisions\MoveFromMathControl.cs)
+  - DeletedMathControl, InsertedMathControl, RunProperties
+
+MoveToMathControl (Wordprocessing\Revisions\MoveToMathControl.cs)
+  - DeletedMathControl, InsertedMathControl, RunProperties
+
+MultiLevelStrRefExtension (Drawings.Charts\Extensions\MultiLevelStrRefExtension.cs)
+  - FormulaReference, FullReference, LevelReference
+
+NaryProperties (Math\NaryProperties.cs)
+  - ControlProperties, GrowOperators, HideSubArgument, HideSuperArgument, LimitLocation
+
+NonVisualDrawingProperties<T> (Drawings\Non-visual properties\NonVisualDrawingProperties(T).cs)
+  - Hidden, HyperlinkOnClick, HyperlinkOnHover, Id, NonVisualDrawingPropertiesExtensionList
+
+NonVisualDrawingPropertiesExtension (Drawings.Office\Non-visual properties\NonVisualDrawingPropertiesExtension.cs)
+  - IExtension
+
+NonVisualDrawingPropertiesExtension<T> (Drawings\Non-visual properties\NonVisualDrawingPropertiesExtension(T).cs)
+  - BackgroundProperties, ClassificationOutcome, CompatExtension, CreationId, Decorative, PredecessorDrawingElementReference, ScriptLink, Uri
+
+NonVisualDrawingPropertiesExtensionList (Drawings\Non-visual properties\NonVisualDrawingPropertiesExtensionList.cs)
+  - BackgroundProperties, ClassificationOutcome, CompatExtension, CreationId, Decorative, PredecessorDrawingElementReference, ScriptLink
+
+NonVisualDrawingShapeProperties<T> (Drawings\Non-visual properties\NonVisualDrawingShapeProperties(T).cs)
+  - ExtensionList, ShapeLocks, TextBox
+
+NonVisualGraphicFrameProperties<T> (Drawings\Non-visual properties\NonVisualGraphicFrameProperties(T).cs)
+  - ExtensionList, GraphicFrameLocks
+
+NonVisualGroupDrawingShapeProperties<T> (Drawings\Non-visual properties\NonVisualGroupDrawingShapeProperties(T).cs)
+  - GroupShapeLocks, NonVisualGroupDrawingShapePropsExtensionList
+
+NonVisualGroupDrawingShapePropsExtension (Drawings\Non-visual properties\NonVisualGroupDrawingShapePropsExtension.cs)
+  - NonVisualGroupProperties
+
+NonVisualInkContentPartProperties (Wordprocessing.Drawings\Non-visual properties\NonVisualInkContentPartProperties.cs)
+  - ContentPartLocks, IsComment, OfficeArtExtensionList
+
+NonVisualPictureDrawingProperties (Drawings.Pictures\NonVisualPictureDrawingProperties.cs)
+  - NonVisualPicturePropertiesExtensionList, PictureLocks, PreferRelativeResize
+
+NonVisualPictureProperties (Drawings.Pictures\NonVisualPictureProperties.cs)
+  - NonVisualDrawingProperties, NonVisualPictureDrawingProperties
+
+NonVisualPicturePropertiesExtension (Drawings\Non-visual properties\NonVisualPicturePropertiesExtension.cs)
+  - IExtension
+
+NoteReference<T> (Wordprocessing\Run content\NoteReference(T).cs)
+  - CustomMarkFollows, Id, Type
+
+NoteReferenceMark<T> (Wordprocessing\Run content\NoteReferenceMark(T).cs)
+  - Type
+
+NumRefExtension (Drawings.Charts\Extensions\NumRefExtension.cs)
+  - FormulaReference, FullReference, LevelReference
+
+NumberingLevelText (Wordprocessing\Numbering\NumberingLevelText.cs)
+  - IsNull
+
+NumericDimension (Drawings.ChartDrawings\NumericDimension.cs)
+  - Formula, NfFormula, NumericLevel, Type
+
+OEmbed (Wordprocessing.OEmbed\OEmbed.cs)
+  - PicLocksAutoForOEmbed
+
+OfficeStyleSheetExtension (Drawings\Themes\OfficeStyleSheetExtension.cs)
+  - IExtension
+
+OpenXmlSolidColorFillPropertiesElement (Drawings.ChartDrawings\OpenXmlSolidColorFillPropertiesElement.cs)
+  - Color
+
+OuterShadow (Drawings\Effects\OuterShadow.cs)
+  - Alignment, BlurRadius, Color, Direction, Distance, HorizontalRatio, HorizontalSkew, RotateWithShape, VerticalRatio, VerticalSkew
+
+Paragraph (Drawings\Text elements and properties\Paragraph.cs)
+  - Break, EndParagraphRunProperties, Field, Run, TextMath
+
+ParagraphIndent (Wordprocessing\Paragraph properties\ParagraphIndent.cs)
+  - Chars, Distance
+
+ParagraphSpacing (Wordprocessing\Paragraph properties\ParagraphSpacing.cs)
+  - AutoSpacing, Distance, Lines
+
+Path (Drawings\Custom geometry\Path.cs)
+  - ArcTo, CloseShapePath, CubicBezierCurveTo, LineTo, MoveTo, QuadraticBezierCurveTo
+
+Picture (Drawings.Pictures\Picture.cs)
+  - BlipFill, NonVisualPictureProperties, OfficeArtExtensionList, ShapeProperties, ShapeStyle
+
+PictureBulletBase (Wordprocessing.Vml\PictureBulletBase.cs)
+  - Group, ImageFile, Line, Oval, PolyLine, Rectangle, RoundRectangle, Shape, ShapeType
+
+Pie3DChartExtension (Drawings.Charts\Specific chart types\Pie charts\Pie3DChartExtension.cs)
+  - FilteredPieSeries
+
+PieChartExtension (Drawings.Charts\Specific chart types\Pie charts\PieChartExtension.cs)
+  - FilteredPieSeries
+
+PieSerExtension (Drawings.Charts\Specific chart types\Pie charts\PieSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle
+
+PlotArea (Drawings.ChartDrawings\PlotArea.cs)
+  - Axes, ExtensionList, ShapeProperties
+
+PlotAreaRegion (Drawings.ChartDrawings\PlotAreaRegion.cs)
+  - ExtensionList, Series
+
+PlusMinus<T> (Drawings.Charts\Common\Analysis\PlusMinus(T).cs)
+  - NumberLiteral, NumberReference
+
+PreSubSuperProperties (Math\PreSubSuperProperties.cs)
+  - ControlProperties
+
+PresetColor (Drawings\Colors\PresetColor.cs)
+  - IDrawingColor
+
+PresetTextWrap (Drawings\Text elements and properties\PresetTextWrap.cs)
+  - AdjustValueList, Preset
+
+PtExtension (Drawings.Diagrams\PtExtension.cs)
+  - NonVisualDrawingProperties
+
+QuadraticBezierCurveTo (Drawings\Custom geometry\QuadraticBezierCurveTo.cs)
+  - Points
+
+RadarChartExtension (Drawings.Charts\Specific chart types\Radar charts\RadarChartExtension.cs)
+  - FilteredRadarSeries
+
+RadarSerExtension (Drawings.Charts\Specific chart types\Radar charts\RadarSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle
+
+RadicalProperties (Math\RadicalProperties.cs)
+  - ControlProperties, HideDegree
+
+ReferenceRelationship<T> (Packaging\ReferenceRelationship(T).cs)
+  - IsExternal
+
+RegroupTable (Vml\RegroupTable.cs)
+  - Entries
+
+RelationTable (Vml\RelationTable.cs)
+  - Relations
+
+RelativeHeight (Wordprocessing.Drawings\RelativeHeight.cs)
+  - RelativeFrom
+
+RelativeOffset (Drawings\Effects\RelativeOffset.cs)
+  - OffsetX, OffsetY
+
+RelativeRectangleType (Drawings\Fill types\RelativeRectangleType.cs)
+  - Bottom, Left, Right, Top
+
+RelativeWidth (Wordprocessing.Drawings\RelativeWidth.cs)
+  - ObjectId
+
+RgbColorHex (Wordprocessing\Colors\RgbColorHex.cs)
+  - Value
+
+RgbColorModelHex (Drawings\Colors\RgbColorModelHex.cs)
+  - IDrawingColor
+
+Rotation (Drawings\Effects\Rotation.cs)
+  - Latitude, Longitude, Revolution
+
+RubyElement (Wordprocessing\Abstract interfaces\RubyElement.cs)
+  - Ruby
+
+Rule (Vml\Rule.cs)
+  - Proxies
+
+RunProperties (Math\RunProperties.cs)
+  - Alignment, Break, NormalText, Script, Style
+
+ScatterChartExtension (Drawings.Charts\Specific chart types\Scatter charts\ScatterChartExtension.cs)
+  - FilteredScatterSeries
+
+ScatterSerExtension (Drawings.Charts\Specific chart types\Scatter charts\ScatterSerExtension.cs)
+  - CategoryFilterExceptions, DataLabelsRange, FilteredCategoryTitle, FilteredSeriesTitle
+
+Scene3D (Drawings\3D\Scene3D.cs)
+  - IExtendableElement
+
+SchemeColor (Drawings\Colors\SchemeColor.cs)
+  - IDrawingColor
+
+SchemeColor (Wordprocessing\Colors\SchemeColor.cs)
+  - Index, LastColor, Shade, Tint
+
+SectionProperties (Wordprocessing\Sections\SectionProperties.cs)
+  - HeaderReferences, SectionPropertiesChange
+
+SeparatorMark (Wordprocessing\Run content\SeparatorMark.cs)
+  - IRunContent
+
+Series (Drawings.ChartDrawings\Series.cs)
+  - AxisIds, DataId, DataLabels, DataPoints, ExtensionList, SeriesLayoutProperties
+
+SeriesLayoutProperties (Drawings.ChartDrawings\SeriesLayoutProperties.cs)
+  - Aggregation, Binning, ExtensionList, Geography, Statistics, Subtotals
+
+Shading (Wordprocessing\Common\Shading.cs)
+  - BackgroundColor, ForegroundColor
+
+Shadow (Wordprocessing.Drawings\Shadow.cs)
+  - Alignment, BlurRadius, DirectionAngle, DistanceFromText, HorizontalScalingFactor, HorizontalSkewAngle, RgbColor, SchemeColor, VerticalScalingFactor, VerticalSkewAngle
+
+Shape (Wordprocessing.Drawings\Shape.cs)
+  - LinkedTextBox, NonVisualConnectorProperties, NonVisualDrawingProperties, NonVisualDrawingShapeProperties, NormalEastAsianFlow, OfficeArtExtensionList, TextBodyProperties, TextBoxInfo2
+
+ShapeProperties (Drawings.ChartDrawings\ShapeProperties.cs)
+  - CustomGeometry, EffectDag, EffectList, Fill, Outline, PresetGeometry, Scene3DType, Shape3DType, ShapePropertiesExtensionList
+
+ShapeProperties (Drawings.Charts\Formatting\ShapeProperties.cs)
+  - BlackWhiteMode, Transform2D
+
+ShapeProperties (Drawings.Office\ShapeProperties.cs)
+  - CustomGeometry, EffectDag, EffectList, Fill, Outline, PresetGeometry, Scene3DType, Shape3DType, ShapePropertiesExtensionList
+
+ShapeProperties (Drawings.Pictures\ShapeProperties.cs)
+  - BlipFill, CustomGeometry, EffectDag, EffectList, GradientFill, GroupFill, NoFill, Outline, PatternFill, PresetGeometry, Scene3DType, Shape3DType, ShapePropertiesExtensionList, SolidFill
+
+ShapeProperties (Drawings\Shape properties\ShapeProperties.cs)
+  - CustomGeometry, EffectDag, EffectList, Fill, Outline, PresetGeometry, Scene3DType, Shape3DType, ShapePropertiesExtensionList
+
+ShapePropertiesExtension (Drawings\Shape properties\ShapePropertiesExtension.cs)
+  - IExtension
+
+ShapeStyle<T> (Drawings\Shape properties\ShapeStyle(T).cs)
+  - EffectReference, FillReference, FontReference, LineReference
+
+ShapeTree (Drawings.Office\ShapeTree.cs)
+  - GroupShape, OfficeArtExtensionList, Shape
+
+Snapshot (WebExtensions\Snapshot.cs)
+  - AlphaBiLevel, AlphaCeiling, AlphaFloor, AlphaInverse, AlphaModulationEffect, AlphaModulationFixed, AlphaReplace, BiLevel, BlipExtensionList, Blur, ColorChange, ColorReplacement, Duotone, FillOverlay, Grayscale, Hsl, LuminanceEffect, TintEffect
+
+SoftEdge (Drawings\Effects\SoftEdge.cs)
+  - Radius
+
+SolidColorFillProperties (Drawings.ChartDrawings\SolidColorFillProperties.cs)
+  - Color
+
+SolidColorFillProperties (Wordprocessing.Drawings\SolidColorFillProperties.cs)
+  - RgbColor, SchemeColor
+
+SolidFill (Drawings\Fill types\SolidFill.cs)
+  - Color
+
+Source (Wordprocessing\Bibliography\Source.cs)
+  - AccessDate, Authors, Contributors, Editors, IsCorporateAuthor
+
+SpaceAfter (Drawings\Text elements and properties\SpaceAfter.cs)
+  - SpacingPercent, SpacingPoints
+
+SpaceBefore (Drawings\Text elements and properties\SpaceBefore.cs)
+  - SpacingPercent, SpacingPoints
+
+SphereCoordinates (Wordprocessing.Drawings\SphereCoordinates.cs)
+  - Latitude, Longitude, Revolution
+
+StockChartExtension (Drawings.Charts\Specific chart types\Line charts\StockChartExtension.cs)
+  - FilteredLineSeriesExtension
+
+StrDataExtension (Drawings.Charts\Extensions\StrDataExtension.cs)
+  - AutoGeneratedCategories
+
+StrRefExtension (Drawings.Charts\Extensions\StrRefExtension.cs)
+  - FormulaReference, FullReference, LevelReference
+
+Stretch (Drawings\Effects\Stretch.cs)
+  - FillRectangle
+
+StringDimension (Drawings.ChartDrawings\StringDimension.cs)
+  - Formula, NfFormula, StringLevel, Type
+
+StringLevel (Drawings.ChartDrawings\StringLevel.cs)
+  - ChartStringValues
+
+Style (Wordprocessing\Styles\Style.cs)
+  - IsAutoRedefined, IsCustom, IsDefault, IsHidden, IsLocked, IsPersonal, IsPersonalCompose, IsPersonalReply, IsPrimary, Rsid, Type, UIPriority
+
+StyleColor (Drawings.ChartsStyle\Common\StyleColor.cs)
+  - Alpha, AlphaModulation, AlphaOffset, Blue, BlueModulation, BlueOffset, Complement, Gamma, Gray, Green, GreenModulation, GreenOffset, Hue, HueModulation, HueOffset, Inverse, InverseGamma, Luminance, LuminanceModulation, LuminanceOffset, Red, RedModulation, RedOffset, Saturation, SaturationModulation, SaturationOffset, Shade, Tint
+
+StyleMatrixReferenceType (Drawings\Styles\StyleMatrixReferenceType.cs)
+  - Color, Index
+
+SubSuperscriptProperties (Math\SubSuperscriptProperties.cs)
+  - AlignScripts, ControlProperties
+
+SuperscriptProperties (Math\SuperscriptProperties.cs)
+  - ControlProperties
+
+Surface3DChartExtension (Drawings.Charts\Specific chart types\Surface charts\Surface3DChartExtension.cs)
+  - FilteredSurfaceSeries
+
+Surface3DChartExtensionList (Drawings.Charts\Specific chart types\Surface charts\Surface3DChartExtensionList.cs)
+  - Surface3DChartExtensions
+
+SurfaceChartExtension (Drawings.Charts\Specific chart types\Surface charts\SurfaceChartExtension.cs)
+  - FilteredSurfaceSeries
+
+SurfaceSerExtension (Drawings.Charts\Specific chart types\Surface charts\SurfaceSerExtension.cs)
+  - CategoryFilterExceptions, FilteredCategoryTitle, FilteredSeriesTitle
+
+SystemColor (Drawings\Colors\SystemColor.cs)
+  - IDrawingColor
+
+TableRowHeight (Wordprocessing\Table properties\TableRowHeight.cs)
+  - Type, Value
+
+TableStyleConditionalCellProperties (Wordprocessing\Table properties\TableStyleConditionalCellProperties.cs)
+  - NoWrap, Shading, TableCellBorders, TableCellMargin, TableCellVerticalAlignment
+
+TableStyleConditionalRowProperties (Wordprocessing\Table properties\TableStyleConditionalRowProperties.cs)
+  - CantSplit, Hidden, TableCellSpacing, TableHeader, TableJustification
+
+TableStyleProperties (Wordprocessing\Table properties\TableStyleProperties.cs)
+  - TableStyleConditionalCellProperties, TableStyleConditionalRowProperties, TableStyleConditionalTableProperties, TableStyleRunProperties
+
+TextBody (Drawings.Office\TextBody.cs)
+  - Paragraph
+
+TextBodyProperties (Wordprocessing.Drawings\TextBodyProperties.cs)
+  - Anchor, AnchorCenter, BottomInset, ColumnCount, ColumnSpacing, CompatibleLineSpacing, ExtensionList, FlatText, ForceAntiAlias, FromWordArt, HorizontalOverflow, LeftInset, NoAutoFit, NormalAutoFit, PresetTextWrap, RightInset, RightToLeftColumns, Rotation, Scene3DType, Shape3DType, ShapeAutoFit, TopInset, UpRight, UseParagraphSpacing, Vertical, VerticalOverflow, Wrap
+
+TextBox (Vml\TextBox.cs)
+  - TextBoxContent
+
+TextData (Drawings.ChartDrawings\TextData.cs)
+  - Formula
+
+TextSpacingType (Drawings\Text elements and properties\TextSpacingType.cs)
+  - SpacingPercent, SpacingPoints
+
+TextWrap (Wordprocessing.Vml\TextWrap.cs)
+  - AnchorX, AnchorY, Side, Type
+
+TextualElement<T> (Wordprocessing\Run content\TextualElement(T).cs)
+  - IsDeleted
+
+Theme (Drawings\Themes\Theme.cs)
+  - IOfficeStyleSheetExtendableElement
+
+Tile (Drawings\Fill types\Tile.cs)
+  - Alignment, Flip, HorizontalOffset, HorizontalRatio, VerticalOffset, VerticalRatio
+
+TintEffect (Drawings\Effects\TintEffect.cs)
+  - Amount, Hue
+
+Transform2D<T> (Drawings\Shape properties\Transform2D(T).cs)
+  - Extents, HorizontalFlip, Offset, Rotation, VerticalFlip
+
+TransformEffect (Drawings\Effects\TransformEffect.cs)
+  - HorizontalRatio, HorizontalShift, HorizontalSkew, VerticalRatio, VerticalShift, VerticalSkew
+
+TxPrTextBody (Drawings.ChartDrawings\TxPrTextBody.cs)
+  - Paragraph
+
+Underline (Wordprocessing\Run properties\Underline.cs)
+  - Color
+
+VTClipboardData (VariantTypes\VTClipboardData.cs)
+  - ModelElement
+
+ValueAxis (Drawings.Charts\Specific axis types\Value axis\ValueAxis.cs)
+  - CrossBetween, DisplayUnits, MajorUnit, MinorUnit, ValAxExtensionList
+
+VmlColor (Vml\VmlColor.cs)
+  - Value
+
+WebExtension (WebExtensions\WebExtension.cs)
+  - Frozen, OfficeArtExtensionList, Snapshot, WebExtensionBindingList, WebExtensionPropertyBag, WebExtensionReferenceList, WebExtensionStoreReference
+
+WebVideoProperty (Drawings\Fill types\WebVideoProperty.cs)
+  - Height, Width
+
+WholeFormatting (Wordprocessing.Drawings\WholeFormatting.cs)
+  - EffectDag, EffectList, Outline
+
+WordColor (Wordprocessing\Colors\WordColor.cs)
+  - ThemeColor, ThemeShade, ThemeTint, Value
+
+WordNonVisualContentPartShapeProperties (Wordprocessing.Drawings\WordNonVisualContentPartShapeProperties.cs)
+  - NonVisualDrawingProperties, NonVisualInkContentPartProperties
+
+WordprocessingCanvas (Wordprocessing.Drawings\WordprocessingCanvas.cs)
+  - BackgroundFormatting, GraphicFrameType, OfficeArtExtensionList, Picture, WholeFormatting, WordprocessingGroup, WordprocessingShape
+
+WordprocessingGroup (Wordprocessing.Drawings\WordprocessingGroup.cs)
+  - GraphicFrame, GroupShape, OfficeArtExtensionList, Picture, WordprocessingShape
+
+WordprocessingGroupType<T> (Wordprocessing.Drawings\WordprocessingGroupType(T).cs)
+  - GroupShapeProperties, NonVisualDrawingProperties, NonVisualGroupDrawingShapeProperties

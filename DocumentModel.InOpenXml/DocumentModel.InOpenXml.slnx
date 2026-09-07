@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
+    <File Path="FindUpdateFields.py" />
   </Folder>
   <Project Path="../../MyLib/Qhta.DiagnosticTools/Qhta.DiagnosticTools.csproj" Id="806f2443-9414-486e-9e38-7ad7fd87ae41" />
   <Project Path="../../MyLib/Qhta.OpenXMLTools/Qhta.OpenXmlTools.csproj" />

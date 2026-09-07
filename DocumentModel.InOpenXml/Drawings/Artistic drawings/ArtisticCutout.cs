@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticCutout))]
 [DataContract]
 [XmlRoot("ArtisticCutout", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticCutout: ModelElement<DXO10D.ArtisticCutout>
+public partial class ArtisticCutout: ArtisticEEffectWithTransparency<DXO10D.ArtisticCutout>
 {
-  /// <summary>
-  /// Transparency level of the cutout effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Number of shades used in the cutout effect, influencing the visual depth and contrast.

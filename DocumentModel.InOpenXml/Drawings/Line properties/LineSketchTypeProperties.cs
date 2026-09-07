@@ -10,24 +10,28 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Indicates whether the "None" sketch style is present.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO21DSS.LineSketchTypeProperties.LineSketchNoneEmpty))]
   public bool? LineSketchNoneEmpty { get => _LineSketchNoneEmpty; set => UpdateField(ref _LineSketchNoneEmpty, value); }
   private bool? _LineSketchNoneEmpty;
 
   /// <summary>
   ///   Indicates whether the "Curved" sketch style is present.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO21DSS.LineSketchTypeProperties.LineSketchCurvedEmpty))]
   public bool? LineSketchCurvedEmpty { get => _LineSketchCurvedEmpty; set => UpdateField(ref _LineSketchCurvedEmpty, value); }
   private bool? _LineSketchCurvedEmpty;
 
   /// <summary>
   ///   Indicates whether the "Freehand" sketch style is present.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO21DSS.LineSketchTypeProperties.LineSketchFreehandEmpty))]
   public bool? LineSketchFreehandEmpty { get => _LineSketchFreehandEmpty; set => UpdateField(ref _LineSketchFreehandEmpty, value); }
   private bool? _LineSketchFreehandEmpty;
 
   /// <summary>
   ///   Indicates whether the "Scribble" sketch style is present.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO21DSS.LineSketchTypeProperties.LineSketchScribbleEmpty))]
   public bool? LineSketchScribbleEmpty { get => _LineSketchScribbleEmpty; set => UpdateField(ref _LineSketchScribbleEmpty, value); }
   private bool? _LineSketchScribbleEmpty;
 }

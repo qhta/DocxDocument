@@ -10,6 +10,7 @@ public partial class SoftEdge : ModelElement<DXD.SoftEdge>
  /// <summary>
  ///   Radius of the soft edge effect.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.SoftEdge.Radius))]
  public Int64? Radius { get => _Radius; set => UpdateField(ref _Radius, value); }
  private Int64? _Radius;
 }

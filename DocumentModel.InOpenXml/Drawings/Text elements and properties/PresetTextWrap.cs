@@ -4,18 +4,20 @@ namespace DocumentModel.Drawings;
 /// </summary>
 [OpenXmlType(typeof(DXD.PresetTextWarp))]
 [DataContract]
-[XmlRoot("PresetTextWrap", Namespace = "DocumentModel.Drawings")]
-public partial class PresetTextWrap : ModelElement<DXD.PresetTextWarp>
+[XmlRoot("PresetTextWarp", Namespace = "DocumentModel.Drawings")]
+public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
 {
   /// <summary>
   ///   Preset wrap shape for the text wrap.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.PresetTextWarp.Preset))]
   public TextShape? Preset { get => _Preset; set => UpdateField(ref _Preset, value); }
   private TextShape? _Preset;
 
   /// <summary>
   ///   List of adjustment values for the preset text wrap.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.PresetTextWarp.AdjustValueList))]
   public AdjustValueList? AdjustValueList { get => _AdjustValueList; set => UpdateField(ref _AdjustValueList, value); }
   private AdjustValueList? _AdjustValueList;
 }

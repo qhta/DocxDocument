@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticMosaicBubbles))]
 [DataContract]
 [XmlRoot("ArtisticMosaicBubbles", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticMosaicBubbles: ModelElement<DXO10D.ArtisticMosaicBubbles>
+public partial class ArtisticMosaicBubbles: ArtisticEEffectWithTransparency<DXO10D.ArtisticMosaicBubbles>
 {
-  /// <summary>
-  /// Transparency level of the mosaic bubbles effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Pressure applied in the mosaic bubbles effect, influencing the intensity and appearance of the bubbles.

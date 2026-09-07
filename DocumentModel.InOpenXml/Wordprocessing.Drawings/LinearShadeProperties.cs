@@ -11,12 +11,14 @@ public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProp
   /// <summary>
   /// The angle of the linear gradient, specified in degrees, determining the direction of the gradient fill.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.LinearShadeProperties.Angle))]
   public Int32? Angle { get => _Angle; set => UpdateField(ref _Angle, value); }
   private Int32? _Angle;
 
   /// <summary>
   /// Indicates whether the gradient is scaled to fit the shape, affecting how the gradient is rendered within the element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.LinearShadeProperties.Scaled))]
   public Boolean? Scaled { get => _Scaled; set => UpdateField(ref _Scaled, value); }
   private Boolean? _Scaled;
 }

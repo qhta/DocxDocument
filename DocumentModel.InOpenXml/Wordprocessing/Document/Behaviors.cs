@@ -6,11 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Behaviors))]
 [DataContract]
 [XmlRoot("Behaviors", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Behaviors : ModelElement<DXW.Behaviors>
+public partial class Behaviors : ValueCollection<DocPartBehavior, DXW.Behaviors, DXW.Behavior>
 {
-  /// <summary>
-  /// Entry insertion behavior type, specifying how the document part behaves during insertion.
-  /// </summary>
-  public DocPartBehavior? Behavior { get => _Behavior; set => UpdateField(ref _Behavior, value); }
-  private DocPartBehavior? _Behavior;
 }

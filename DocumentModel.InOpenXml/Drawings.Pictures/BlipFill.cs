@@ -64,6 +64,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Tiling configuration for the picture fill, specifying how the image is repeated to fill the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Tile))]
   public Tile? Tile { get => _Tile; set => UpdateField(ref _Tile, value); }
 
   private Tile? _Tile;
@@ -71,6 +72,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// <summary>
   ///   Stretch configuration for the picture fill, specifying how the image is stretched to fit the shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Stretch))]
   public Stretch? Stretch { get => _Stretch; set => UpdateField(ref _Stretch, value); }
 
   private Stretch? _Stretch;

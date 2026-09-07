@@ -38,6 +38,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   A single shape contained within the shape tree, representing an individual graphical element.
   /// </summary>
+  [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
 
   private Shape? _Shape;
@@ -45,6 +46,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   A nested group shape contained within the shape tree, enabling hierarchical grouping of shapes.
   /// </summary>
+  [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? GroupShape { get => _GroupShape; set => UpdateField(ref _GroupShape, value); }
 
   private GroupShape? _GroupShape;

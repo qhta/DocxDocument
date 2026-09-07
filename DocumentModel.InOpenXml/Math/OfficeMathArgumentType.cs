@@ -6,8 +6,5 @@ namespace DocumentModel.Math;
 public class OfficeMathArgumentType<OpenXmlType> : ModelElementWithItems<OpenXmlType>
  where OpenXmlType : DXM.OfficeMathArgumentType
 {
-  public override bool IsEmpty()
-  {
-    return base.IsEmpty();
-  }
+
 }

@@ -10,6 +10,7 @@ public partial class Miter : ModelElement<DXD.Miter>
  /// <summary>
  ///   Miter join limit value.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.Miter.Limit))]
  public Int32? Limit { get => _Limit; set => UpdateField(ref _Limit, value); }
  private Int32? _Limit;
 }

@@ -11,6 +11,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  /// <summary>
  /// The reference object used to determine the relative horizontal sizing, such as margin, page, or paragraph.
  /// </summary>
+ [OpenXmlProperty(nameof(DXO10WD.RelativeWidth.ObjectId))]
  public RelativeHorizontalSize? ObjectId { get => _ObjectId; set => UpdateField(ref _ObjectId, value); }
  private RelativeHorizontalSize? _ObjectId;
 

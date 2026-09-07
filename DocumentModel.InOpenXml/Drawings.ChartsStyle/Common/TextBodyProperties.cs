@@ -260,13 +260,13 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.PresetTextWarp))]
-  public PresetTextWrap? PresetTextWrap
+  public PresetTextWarp? PresetTextWrap
   {
-    get => GetElement<PresetTextWrap, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
+    get => GetElement<PresetTextWarp, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
     set => UpdateField(ref _PresetTextWrap, value);
   }
 
-  private PresetTextWrap? _PresetTextWrap;
+  private PresetTextWarp? _PresetTextWrap;
 
   /// <summary>
   /// Indicates if auto-fit is disabled for the text body.

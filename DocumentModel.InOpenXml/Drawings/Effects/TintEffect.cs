@@ -10,12 +10,14 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  /// <summary>
  ///   Hue adjustment value for the tint effect.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.TintEffect.Hue))]
  public Int32? Hue { get => _Hue; set => UpdateField(ref _Hue, value); }
  private Int32? _Hue;
 
  /// <summary>
  ///   Amount of tint to apply.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.TintEffect.Amount))]
  public Int32? Amount { get => _Amount; set => UpdateField(ref _Amount, value); }
  private Int32? _Amount;
 }

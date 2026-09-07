@@ -12,6 +12,7 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   /// <summary>
   /// The RGB color value used for the extrusion, allowing precise color specification.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
 
   private RgbColorHex? _RgbColor;
@@ -20,7 +21,7 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   /// The scheme color used for the extrusion, enabling the use of document-defined color schemes.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXO10W.ExtrusionColor.SchemeColor))]
+  [OpenXmlElement(typeof(DXD.SchemeColor))]
   public SchemeColor? SchemeColor
   {
     get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);

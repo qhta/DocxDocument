@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPhotocopy))]
 [DataContract]
 [XmlRoot("ArtisticPhotocopy", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticPhotocopy: ModelElement<DXO10D.ArtisticPhotocopy>
+public partial class ArtisticPhotocopy: ArtisticEEffectWithTransparency<DXO10D.ArtisticPhotocopy>
 {
-  /// <summary>
-  /// Transparency level of the photocopy effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Detail level of the photocopy effect, influencing the sharpness and clarity of the simulated photocopy.

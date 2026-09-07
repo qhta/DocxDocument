@@ -11,6 +11,7 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
  /// <summary>
  /// The reference point used to determine the relative vertical sizing, such as margin, page, or paragraph.
  /// </summary>
+ [OpenXmlProperty(nameof(DXO10WD.RelativeHeight.RelativeFrom))]
  public RelativeVerticalSize? RelativeFrom { get => _RelativeFrom; set => UpdateField(ref _RelativeFrom, value); }
  private RelativeVerticalSize? _RelativeFrom;
 

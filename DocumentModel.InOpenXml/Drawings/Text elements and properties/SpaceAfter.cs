@@ -10,12 +10,14 @@ public partial class SpaceAfter : ModelElement<DXD.SpaceAfter>
   /// <summary>
   ///   Space after the paragraph specified as a percentage.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.SpaceAfter.SpacingPercent))]
   public Int32? SpacingPercent { get => _SpacingPercent; set => UpdateField(ref _SpacingPercent, value); }
   private Int32? _SpacingPercent;
 
   /// <summary>
   ///   Space after the paragraph specified in points.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.SpaceAfter.SpacingPoints))]
   public Int32? SpacingPoints { get => _SpacingPoints; set => UpdateField(ref _SpacingPoints, value); }
   private Int32? _SpacingPoints;
 }

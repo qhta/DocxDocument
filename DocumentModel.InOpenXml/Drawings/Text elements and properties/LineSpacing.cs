@@ -10,12 +10,14 @@ public partial class LineSpacing : ModelElement<DXD.LineSpacing>
  /// <summary>
  ///   Distance spacing value specified as a percentage.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.LineSpacing.SpacingPercent))]
  public Int32? SpacingPercent { get => _SpacingPercent; set => UpdateField(ref _SpacingPercent, value); }
  private Int32? _SpacingPercent;
 
  /// <summary>
  ///   Distance spacing value specified in points.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.LineSpacing.SpacingPoints))]
  public Int32? SpacingPoints { get => _SpacingPoints; set => UpdateField(ref _SpacingPoints, value); }
  private Int32? _SpacingPoints;
 }

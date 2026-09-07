@@ -130,6 +130,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the data points.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXO16DCD.DataPoint))]
   public DataPoints? DataPoints { get => _DataPoints; set => UpdateField(ref _DataPoints, value); }
 
   private DataPoints? _DataPoints;
@@ -137,6 +138,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the data labels.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.DataLabels))]
   public DataLabels? DataLabels { get => _DataLabels; set => UpdateField(ref _DataLabels, value); }
 
   private DataLabels? _DataLabels;
@@ -144,6 +146,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the data id.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.DataId))]
   public UInt32? DataId { get => _DataId; set => UpdateField(ref _DataId, value); }
 
   private UInt32? _DataId;
@@ -162,6 +165,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the axis ids.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXO16DCD.AxisId))]
   public StringList? AxisIds { get => _AxisIds; set => UpdateField(ref _AxisIds, value); }
 
   private StringList? _AxisIds;

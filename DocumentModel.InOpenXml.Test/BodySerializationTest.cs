@@ -1,3 +1,4 @@
+using System.Text;
 using System.Xml.Linq;
 
 namespace DocumentModel.InOpenXml.Test;
@@ -60,8 +61,9 @@ public class BodySerializationTest : _AbstractTestClass
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
     int itemIndex = 0;
-    outputFile.WriteLine("<?xml version=\"1.0\" encoding=\"utf-8\"?>");
-    outputFile.WriteLine("<Body>");
+    var rootStartElementString = XmlSerializationHelper.GetRootStartElementString(modelBody);
+    outputFile.WriteLine(rootStartElementString);
+
     foreach (var item in modelBody.Items)
     {
       if (verbose)
@@ -84,7 +86,7 @@ public class BodySerializationTest : _AbstractTestClass
       }
       itemIndex++;
     }
-    outputFile.WriteLine("</Body>");
+    outputFile.WriteLine(XmlSerializationHelper.GetRootEndElementString(modelBody));
     Console.WriteLine($"\nEnumerated: {itemIndex} items");
     totalItemsCount = itemIndex;
     var t4 = DateTime.Now;
@@ -132,6 +134,11 @@ public class BodySerializationTest : _AbstractTestClass
     throw lastIOException ?? new IOException($"Could not create file: {filePath}");
   }
 
+  private sealed class Utf8StringWriter : StringWriter
+  {
+    public override Encoding Encoding => Encoding.UTF8;
+  }
+
   /// <summary>
   /// Tests body items deserialization. Xml input is read from a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
   /// A temporary copy of the sample file is created with the deserialized body items.
@@ -169,7 +176,7 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine("-------------------------------------------------");
     var xDocument = XDocument.Load(inputFileName);
     var root = xDocument.Root;
-    if (root == null || root.Name != "Body")
+    if (root == null || root.Name.LocalName != "Body")
     {
       Console.WriteLine($"✗ Invalid root element. It should be 'Body', but was '{root?.Name}'");
       return false;

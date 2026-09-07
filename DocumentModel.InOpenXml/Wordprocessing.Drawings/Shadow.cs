@@ -11,60 +11,70 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// <summary>
   ///   Blur radius for the shadow effect, specified in EMUs. Larger values create a softer shadow edge.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.BlurRadius))]
   public long? BlurRadius { get => _BlurRadius; set => UpdateField(ref _BlurRadius, value); }
   private long? _BlurRadius;
 
   /// <summary>
   ///   Distance of the shadow from the text, specified in EMUs. Creates the perception of depth or elevation.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.DistanceFromText))]
   public long? DistanceFromText { get => _DistanceFromText; set => UpdateField(ref _DistanceFromText, value); }
   private long? _DistanceFromText;
 
   /// <summary>
   ///   Direction angle of the shadow, measured in 60,000ths of a degree. Determines the direction from the text to the shadow.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.DirectionAngle))]
   public int? DirectionAngle { get => _DirectionAngle; set => UpdateField(ref _DirectionAngle, value); }
   private int? _DirectionAngle;
 
   /// <summary>
   ///   Horizontal scaling factor for the shadow, as a percentage in thousands. Affects the shadow's width relative to the text.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.HorizontalScalingFactor))]
   public int? HorizontalScalingFactor { get => _HorizontalScalingFactor; set => UpdateField(ref _HorizontalScalingFactor, value); }
   private int? _HorizontalScalingFactor;
 
   /// <summary>
   ///   Vertical scaling factor for the shadow, as a percentage in thousands. Affects the shadow's height relative to the text.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.VerticalScalingFactor))]
   public int? VerticalScalingFactor { get => _VerticalScalingFactor; set => UpdateField(ref _VerticalScalingFactor, value); }
   private int? _VerticalScalingFactor;
 
   /// <summary>
   ///   Horizontal skew angle for the shadow, in 60,000ths of a degree. Positive values skew right, negative skew left.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.HorizontalSkewAngle))]
   public int? HorizontalSkewAngle { get => _HorizontalSkewAngle; set => UpdateField(ref _HorizontalSkewAngle, value); }
   private int? _HorizontalSkewAngle;
 
   /// <summary>
   ///   Vertical skew angle for the shadow, in 60,000ths of a degree. Positive values skew upward, negative downward.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.VerticalSkewAngle))]
   public int? VerticalSkewAngle { get => _VerticalSkewAngle; set => UpdateField(ref _VerticalSkewAngle, value); }
   private int? _VerticalSkewAngle;
 
   /// <summary>
   ///   Alignment of the shadow relative to the text bounds. Determines the anchor point for shadow transformations.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.Alignment))]
   public DMD.RectangleAlignment? Alignment { get => _Alignment; set => UpdateField(ref _Alignment, value); }
   private DMD.RectangleAlignment? _Alignment;
 
   /// <summary>
   ///   Shadow color using RGB hexadecimal notation (e.g., "000000" for black). Mutually exclusive with SchemeColor.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
   private RgbColorHex? _RgbColor;
 
   /// <summary>
   ///   Shadow color using a theme color scheme. Mutually exclusive with RgbColor.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.Shadow.SchemeColor))]
   public SchemeColor? SchemeColor { get => _SchemeColor; set => UpdateField(ref _SchemeColor, value); }
   private SchemeColor? _SchemeColor;
 }

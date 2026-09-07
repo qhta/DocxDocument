@@ -11,6 +11,7 @@ public partial class FilteredAreaSeries : ModelElement<DXO13DC.FilteredAreaSerie
   ///   AreaChartSeries.
   /// </summary>
   [OpenXmlType(typeof(DXO13DC.AreaChartSeries))]
+  [OpenXmlProperty(nameof(DXO13DC.FilteredAreaSeries.AreaChartSeries))]
   public AreaChartSeries? AreaChartSeries { get => _AreaChartSeries; set => UpdateField(ref _AreaChartSeries, value); }
   private AreaChartSeries? _AreaChartSeries;
 }

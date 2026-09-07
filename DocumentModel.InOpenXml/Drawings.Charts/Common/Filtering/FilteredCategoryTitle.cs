@@ -11,6 +11,7 @@ public partial class FilteredCategoryTitle : ModelElement<DXO13DC.FilteredCatego
  ///   Axis data source type associated with the filtered category title.
  /// </summary>
  [OpenXmlType(typeof(DXO13DC.AxisDataSourceType))]
+ [OpenXmlProperty(nameof(DXO13DC.FilteredCategoryTitle.AxisDataSourceType))]
  public AxisDataSourceType? AxisDataSourceType { get => _AxisDataSourceType; set => UpdateField(ref _AxisDataSourceType, value); }
  private AxisDataSourceType? _AxisDataSourceType;
 }

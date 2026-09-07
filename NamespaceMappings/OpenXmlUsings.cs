@@ -44,6 +44,7 @@ global using DXO21MLMD = DocumentFormat.OpenXml.Office2021.MipLabelMetaData;
 global using DXO21WCE = DocumentFormat.OpenXml.Office2021.Word.CommentsExt;
 global using DXOD = DocumentFormat.OpenXml.Office.Drawing;
 global using DXODY21OE = DocumentFormat.OpenXml.Office.Drawing.Y2021.OEmbed;
+global using DXODY21SL = DocumentFormat.OpenXml.Office.Drawing.Y2021.ScriptLink;
 global using DXOW = DocumentFormat.OpenXml.Office.Word;
 global using DXOWY20OE = DocumentFormat.OpenXml.Office.Word.Y2020.OEmbed;
 global using DXOY21SL = DocumentFormat.OpenXml.Office.Drawing.Y2021.ScriptLink;

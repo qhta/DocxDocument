@@ -29,6 +29,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   ///   Specifies that the run is normal text, i.e., math italics and math spacing are not applied. 
   ///   In a normal text run, no characters will trigger reformatting of a linear expression into a two-dimensional expression.
   /// </summary>
+  [OpenXmlElement(typeof(DXM.NormalText))]
   public bool? NormalText { get => _NormalText; set => UpdateField(ref _NormalText, value); }
 
   private bool? _NormalText;
@@ -36,6 +37,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// <summary>
   ///  Describes the script applied to the characters in the run.
   /// </summary>
+  [OpenXmlElement(typeof(DXM.Script))]
   public RunScript? Script { get => _Script; set => UpdateField(ref _Script, value); }
 
   private RunScript? _Script;
@@ -43,6 +45,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// <summary>
   /// Describes the font style applied to the characters in the run. 
   /// </summary>
+  [OpenXmlElement(typeof(DXM.Style))]
   public RunStyle? Style { get => _Style; set => UpdateField(ref _Style, value); }
 
   private RunStyle? _Style;
@@ -51,6 +54,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// Specifies whether there is a line break at the start of a run, or at the start of the Box object, 
   /// such that the line wraps at the start of the run or box object. 
   /// </summary>
+  [OpenXmlElement(typeof(DXM.Break))]
   public Break? Break { get => _Break; set => UpdateField(ref _Break, value); }
 
   private Break? _Break;
@@ -61,6 +65,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// When 1 or true, this operator emulator serves as an alignment point; 
   /// that is, designated alignment points in other equations can be aligned with it.
   /// </summary>
+  [OpenXmlElement(typeof(DXM.Alignment))]
   public bool? Alignment { get => _Alignment; set => UpdateField(ref _Alignment, value); }
 
   private bool? _Alignment;

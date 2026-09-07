@@ -43,6 +43,8 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   /// <summary>
   /// Gets or sets the last known RGB color value for the scheme color.
   /// </summary>
+  [DataMember]
+  [OpenXmlNotMapped]
   public HexColor? LastColor { get => _LastColor; set => UpdateField(ref _LastColor, value); }
   private HexColor? _LastColor;
 

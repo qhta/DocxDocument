@@ -15,6 +15,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   /// <summary>
   /// Gets a value indicating whether the target of the relationship is Internal or External to the <see cref="T:DocumentFormat.OpenXml.Packaging.OpenXmlPackage"/>.
   /// </summary>
+  [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.IsExternal))]
   public bool? IsExternal { get => _IsExternal; set => UpdateField(ref _IsExternal, value); }
   private bool? _IsExternal;
 

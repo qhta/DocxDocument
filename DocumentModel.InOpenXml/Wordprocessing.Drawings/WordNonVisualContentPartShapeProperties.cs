@@ -11,12 +11,14 @@ public partial class WordNonVisualContentPartShapeProperties : ModelElement<DXO1
   /// <summary>
   /// Non-visual properties for the drawing element, including identifiers, names, and descriptive information.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.WordNonVisualContentPartShapeProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value); }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
   /// Non-visual properties specific to ink content parts, such as comment status and content part locks.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10W.WordNonVisualContentPartShapeProperties.NonVisualInkContentPartProperties))]
   public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties { get => _NonVisualInkContentPartProperties; set => UpdateField(ref _NonVisualInkContentPartProperties, value); }
   private NonVisualInkContentPartProperties? _NonVisualInkContentPartProperties;
 }

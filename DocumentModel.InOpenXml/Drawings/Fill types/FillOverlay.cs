@@ -24,6 +24,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   /// <summary>
   ///   NoFill.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;

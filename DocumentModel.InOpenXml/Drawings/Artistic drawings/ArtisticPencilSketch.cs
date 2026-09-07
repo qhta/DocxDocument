@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPencilSketch))]
 [DataContract]
 [XmlRoot("ArtisticPencilSketch", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticPencilSketch: ModelElement<DXO10D.ArtisticPencilSketch>
+public partial class ArtisticPencilSketch: ArtisticEEffectWithTransparency<DXO10D.ArtisticPencilSketch>
 {
-  /// <summary>
-  /// Transparency level of the pencil sketch effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Pressure applied in the pencil sketch effect, influencing the intensity and darkness of the strokes.

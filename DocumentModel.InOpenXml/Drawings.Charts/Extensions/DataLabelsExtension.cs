@@ -45,6 +45,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   ///   Layout configuration for the data labels extension.
   /// </summary>
   [OpenXmlType(typeof(DXO13DC.Layout))]
+  [OpenXmlElement(typeof(DXO13DC.Layout))]
   public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value); }
   private Layout? _Layout;
 
@@ -60,6 +61,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   ///   Leader lines configuration for the data labels.
   /// </summary>
   [OpenXmlIndirectElement(typeof(DXO13DC.LeaderLines), typeof(DXDC.ChartShapeProperties))]
+  [OpenXmlElement(typeof(DXO13DC.LeaderLines))]
   public ChartShapeProperties? LeaderLines { get => _LeaderLines; set => UpdateField(ref _LeaderLines, value); }
   private ChartShapeProperties? _LeaderLines;
 }

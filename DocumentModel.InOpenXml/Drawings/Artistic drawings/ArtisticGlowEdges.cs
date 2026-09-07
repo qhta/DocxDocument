@@ -11,6 +11,8 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   /// <summary>
   /// Transparency level of the glow edges effect.
   /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXO10D.ArtisticChalkSketch.Transparancy))]
   public Int32? Transparency
   {
     get => _Transparency;

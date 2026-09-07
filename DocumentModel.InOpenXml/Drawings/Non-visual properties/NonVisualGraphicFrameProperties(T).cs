@@ -8,12 +8,14 @@ public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<
  /// <summary>
  ///   Graphic Frame Locks.
  /// </summary>
+ [OpenXmlElement(typeof(DXD.GraphicFrameLocks))]
  public GraphicFrameLocks? GraphicFrameLocks { get => _GraphicFrameLocks; set => UpdateField(ref _GraphicFrameLocks, value); }
  private GraphicFrameLocks? _GraphicFrameLocks;
 
  /// <summary>
  ///   ExtensionList.
  /// </summary>
+ [OpenXmlElement(typeof(DXD.ExtensionList))]
  public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private IExtensionList? _ExtensionList;
 }

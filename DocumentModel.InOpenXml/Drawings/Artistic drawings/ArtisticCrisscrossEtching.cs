@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticCrisscrossEtching))]
 [DataContract]
 [XmlRoot("ArtisticCrisscrossEtching", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticCrisscrossEtching: ModelElement<DXO10D.ArtisticCrisscrossEtching>
+public partial class ArtisticCrisscrossEtching: ArtisticEEffectWithTransparency<DXO10D.ArtisticCrisscrossEtching>
 {
-  /// <summary>
-  /// Transparency level of the crisscross etching effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Pressure applied in the crisscross etching effect, influencing the intensity of the etched lines.

@@ -12,6 +12,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   /// <summary>
   /// The RGB color value used for the contour, allowing precise color specification.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
 
   private RgbColorHex? _RgbColor;

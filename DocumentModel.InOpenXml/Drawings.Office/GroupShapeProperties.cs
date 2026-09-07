@@ -37,6 +37,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the fill properties for the group shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -44,6 +45,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the list of effects applied to the group shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
@@ -51,6 +53,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// <summary>
   ///   Represents the effect DAG (Directed Acyclic Graph) for the group shape.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;

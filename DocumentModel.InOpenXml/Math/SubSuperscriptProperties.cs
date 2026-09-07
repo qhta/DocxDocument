@@ -15,12 +15,14 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   ///   In other words, when the element is absent, the default is for the sub-superscript object 
   ///   to not align the superscript and subscript with each other
   /// </summary>
+  [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.AlignScripts))]
   public bool? AlignScripts { get => _AlignScripts; set => UpdateField(ref _AlignScripts, value); }
   private bool? _AlignScripts;
 
   /// <summary>
   ///   Specifies formatting of SubSuperscript object argument.
   /// </summary>
+  [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.ControlProperties))]
   public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
   private ControlProperties? _ControlProperties;
 }

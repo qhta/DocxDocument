@@ -25,48 +25,56 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the pos.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.Pos))]
   public DataLabelPos? Pos { get => _Pos; set => UpdateField(ref _Pos, value); }
 
   private DataLabelPos? _Pos;
   /// <summary>
   /// Specifies the number format.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.NumberFormat))]
   public NumberFormat? NumberFormat { get => _NumberFormat; set => UpdateField(ref _NumberFormat, value); }
 
   private NumberFormat? _NumberFormat;
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.ShapeProperties))]
   public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
 
   private ShapeProperties? _ShapeProperties;
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody { get => _TxPrTextBody; set => UpdateField(ref _TxPrTextBody, value); }
 
   private TxPrTextBody? _TxPrTextBody;
   /// <summary>
   /// Specifies the data label visibilities.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.DataLabelVisibilities))]
   public DataLabelVisibilities? DataLabelVisibilities { get => _DataLabelVisibilities; set => UpdateField(ref _DataLabelVisibilities, value); }
 
   private DataLabelVisibilities? _DataLabelVisibilities;
   /// <summary>
   /// Specifies the separator.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO16DCD.DataLabels.SeparatorXsdstring))]
   public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value); }
 
   private string? _Separator;
   /// <summary>
   /// Specifies the hidden data labels.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXO16DCD.DataLabelHidden))]
   public HiddenDataLabels? HiddenDataLabels { get => _HiddenDataLabels; set => UpdateField(ref _HiddenDataLabels, value); }
 
   private HiddenDataLabels? _HiddenDataLabels;
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
 
   private IExtensionList? _ExtensionList;

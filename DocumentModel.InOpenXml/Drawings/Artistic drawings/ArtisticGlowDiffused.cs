@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticGlowDiffused))]
 [DataContract]
 [XmlRoot("ArtisticGlowDiffused", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticGlowDiffused: ModelElement<DXO10D.ArtisticGlowDiffused>
+public partial class ArtisticGlowDiffused: ArtisticEEffectWithTransparency<DXO10D.ArtisticGlowDiffused>
 {
-  /// <summary>
-  /// Transparency level of the diffused glow effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Intensity of the diffused glow effect, influencing the strength of the glow.

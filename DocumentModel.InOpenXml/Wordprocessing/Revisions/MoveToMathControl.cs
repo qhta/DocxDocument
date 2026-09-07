@@ -11,18 +11,21 @@ public partial class MoveToMathControl : ModelElement<DXW.MoveToMathControl>
  /// <summary>
  /// Run properties for the moved math control, specifying character-level formatting.
  /// </summary>
+ [OpenXmlElement(typeof(DXW.RunProperties))]
  public RunProperties? RunProperties { get => _RunProperties; set => UpdateField(ref _RunProperties, value); }
  private RunProperties? _RunProperties;
 
  /// <summary>
  /// Inserted math control revision information, tracking newly added mathematical content.
  /// </summary>
+ [OpenXmlElement(typeof(DXW.InsertedMathControl))]
  public InsertedMathControl? InsertedMathControl { get => _InsertedMathControl; set => UpdateField(ref _InsertedMathControl, value); }
  private InsertedMathControl? _InsertedMathControl;
 
  /// <summary>
  /// Deleted math control revision information, tracking removed mathematical content.
  /// </summary>
+ [OpenXmlElement(typeof(DXW.DeletedMathControl))]
  public DeletedMathControl? DeletedMathControl { get => _DeletedMathControl; set => UpdateField(ref _DeletedMathControl, value); }
  private DeletedMathControl? _DeletedMathControl;
 }

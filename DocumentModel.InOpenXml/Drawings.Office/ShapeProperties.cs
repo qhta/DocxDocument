@@ -60,6 +60,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Fill formatting for the shape, specifying solid, gradient, pattern, or image fill.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
   private Fill? _Fill;
@@ -67,6 +68,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Outline (stroke) formatting for the shape, specifying line color, width, and style.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.LinePropertiesType))]
   public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
 
   private LineProperties? _Outline;
@@ -74,6 +76,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   List of visual effects applied to the shape, such as shadows, glows, and reflections.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
   private EffectList? _EffectList;
@@ -81,6 +84,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
   private EffectDag? _EffectDag;

@@ -12,6 +12,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// <summary>
   /// Border style, specifying the type of border (e.g., single, double, dashed).
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.BorderType.Type))]
   public BorderType? Type { get => _Type; set => UpdateField(ref _Type, value); }
 
   private BorderType? _Type;
@@ -19,6 +20,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// <summary>
   /// Border width, specified as a 64-bit integer value.
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.BorderType.Width))]
   public Int64? Width { get => _Width; set => UpdateField(ref _Width, value); }
 
   private Int64? _Width;

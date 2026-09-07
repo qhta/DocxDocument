@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Text;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Provides helper methods for XML serialization and deserialization of objects, including handling of type overrides for generic types and management of XML namespaces.
@@ -25,18 +27,34 @@ public static class XmlSerializationHelper
     return namespaces;
   }
 
+  private static readonly string namespaceStr = createNamespaceStr();
+
+  private static string createNamespaceStr()
+  {
+    var str = new StringBuilder();
+    foreach (var ns in Namespaces.ToArray())
+    {
+      str.Append(" xmlns");
+      if (!string.IsNullOrEmpty(ns.Name))
+        str.Append($":{ns.Name}");
+      str.Append($"=\"{ns.Namespace}\"");
+    }
+    return str.ToString();
+  }
+
   /// <summary>
   /// Serializes an object to XML using its runtime type.
   /// </summary>
   /// <param name="data">The object to serialize.</param>
   /// <param name="modelTypes">Array of model types to include in the serializer.</param>
   /// <param name="omitXmlDeclaration">Whether to omit the XML declaration.</param>
+  /// <param name="removeNamespaces">Whether to remove XML namespaces from the output.</param>
   /// <param name="indent">Whether to indent the XML output.</param>
   /// <returns>Serialized XML text.</returns>
-  public static string SerializeObjectToXml(object data, Type[]? modelTypes = null, bool omitXmlDeclaration = true, bool indent = true)
+  public static string SerializeObjectToXml(object data, Type[]? modelTypes = null, bool omitXmlDeclaration = true, bool removeNamespaces = false, bool indent = true)
   {
-    using (var stringWriter = new StringWriter())
-    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = indent, OmitXmlDeclaration = omitXmlDeclaration }))
+    using (var stringWriter = new Utf8StringWriter())
+    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = indent, OmitXmlDeclaration = omitXmlDeclaration, Encoding = Encoding.UTF8 }))
     {
       if (data is IXmlSerializable xmlSerializable)
       {
@@ -48,8 +66,67 @@ public static class XmlSerializationHelper
         var xmlSerializer = CreateXmlSerializer(data, modelTypes);
         xmlSerializer.Serialize(xmlWriter, data, Namespaces);
       }
-      return stringWriter.ToString();
+      var result = stringWriter.ToString();
+      if (removeNamespaces)
+      {
+        result = result.Replace(namespaceStr, "");
+      }
+      return result;
     }
+  }
+
+  private sealed class Utf8StringWriter : StringWriter
+  {
+    public override Encoding Encoding => Encoding.UTF8;
+  }
+
+  /// <summary>
+  /// Gets the XML string representation of the start element for the root of an XML document, including the appropriate namespace declarations, based on the provided <see cref="IXmlSerializable"/> instance.
+  /// </summary>
+  /// <param name="element">The <see cref="IXmlSerializable"/> instance for which the start element will be generated.</param>
+  /// <returns>The XML string representation of the start element for the root of the XML document.</returns>
+  public static string GetRootStartElementString(IXmlSerializable element)
+  {
+    using (var stringWriter = new Utf8StringWriter())
+    {
+      using (var xmlWriter =
+             XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = false, Encoding = Encoding.UTF8 }))
+      {
+
+        XmlSerializationHelper.WriteRootStartElement(xmlWriter, element);
+        xmlWriter.Flush();
+      }
+      var str = stringWriter.ToString();
+      str = str.Replace("/>", ">");
+      return str;
+    }
+  }
+
+  /// <summary>
+  /// Gets the XML string representation of the end element for the root of an XML document, based on the provided <see cref="IXmlSerializable"/> instance.
+  /// </summary>
+  /// <param name="element">The <see cref="IXmlSerializable"/> instance for which the end element will be generated.</param>
+  /// <returns>The XML string representation of the end element for the root of the XML document.</returns>
+  public static string GetRootEndElementString(IXmlSerializable element)
+  {
+    var (elementName, elementNamespace) = GetElementNameAndNamespace(element.GetType(), element.GetType().Name);
+    var prefix = Namespaces.ToArray().FirstOrDefault(ns => ns.Namespace == elementNamespace)?.Name ?? "";
+    var str = $"</{(string.IsNullOrEmpty(prefix) ? "" : prefix + ":")}{elementName}>";
+    return str;
+  }
+
+  /// <summary>
+  /// Writes the start element for the root of an XML document, including the appropriate namespace declarations, based on the provided <see cref="IXmlSerializable"/> instance.
+  /// </summary>
+  /// <param name="writer">The <see cref="XmlWriter"/> to which the start element will be written.</param>
+  /// <param name="instance">The <see cref="IXmlSerializable"/> instance for which the start element will be written.</param>
+  public static void WriteRootStartElement(XmlWriter writer, IXmlSerializable instance)
+  {
+    var (elementName, elementNamespace) = GetElementNameAndNamespace(instance.GetType(), instance.GetType().Name);
+    var prefix = Namespaces.ToArray().FirstOrDefault(ns => ns.Namespace == elementNamespace)?.Name ?? "";
+    writer.WriteStartElement(prefix, elementName, elementNamespace);
+    foreach (var ns in XmlSerializationHelper.Namespaces.ToArray())
+      writer.WriteAttributeString("xmlns", ns.Name, null, ns.Namespace);
   }
 
   /// <summary>
@@ -63,7 +140,7 @@ public static class XmlSerializationHelper
     var prefix = Namespaces.ToArray().FirstOrDefault(ns => ns.Namespace == elementNamespace)?.Name ?? "";
     writer.WriteStartElement(prefix, elementName, elementNamespace);
     foreach (var ns in XmlSerializationHelper.Namespaces.ToArray())
-      writer.WriteAttributeString("xmlns",ns.Name,null,ns.Namespace);
+      writer.WriteAttributeString("xmlns", ns.Name, null, ns.Namespace);
     instance.WriteXml(writer);
     writer.WriteEndElement();
   }

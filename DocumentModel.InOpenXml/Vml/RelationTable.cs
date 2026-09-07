@@ -11,6 +11,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   /// <summary>
   ///   Collection of diagram relationships.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXVO.Relation))]
   public Relations? Relations { get => _Relations; set => UpdateField(ref _Relations, value); }
 
   private Relations? _Relations;

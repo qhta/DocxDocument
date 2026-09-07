@@ -30,6 +30,7 @@ public partial class Underline: ModelElement<DXW.Underline>
   //  nameof(DXW.Underline.ThemeTint), nameof(DXW.Underline.ThemeShade))]
   [OpenXmlLoadData(nameof(LoadColor))]
   [OpenXmlUpdateData(nameof(UpdateColor))]
+  [OpenXmlProperty(nameof(DXW.Underline.Color))]
   public DMW.WordColor? Color { get => _Color; set => UpdateField(ref _Color, value); }
 
   private DMW.WordColor? _Color;

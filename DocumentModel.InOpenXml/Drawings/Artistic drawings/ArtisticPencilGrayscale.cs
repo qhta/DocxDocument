@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPencilGrayscale))]
 [DataContract]
 [XmlRoot("ArtisticPencilGrayscale", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticPencilGrayscale: ModelElement<DXO10D.ArtisticPencilGrayscale>
+public partial class ArtisticPencilGrayscale: ArtisticEEffectWithTransparency<DXO10D.ArtisticPencilGrayscale>
 {
-  /// <summary>
-  /// Transparency level of the pencil grayscale effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Size of the brush used in the pencil grayscale effect, influencing the thickness and coverage of the strokes.

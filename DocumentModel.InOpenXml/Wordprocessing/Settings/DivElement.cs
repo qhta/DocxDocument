@@ -19,18 +19,21 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Indicates whether the div represents an HTML blockquote element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.BlockQuote))]
   public bool? IsBlockQuote { get => _IsBlockQuote; set => UpdateField(ref _IsBlockQuote, value); }
   private bool? _IsBlockQuote;
 
   /// <summary>
   /// Indicates whether the div represents an HTML body element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.BodyDiv))]
   public bool? IsBody { get => _IsBody; set => UpdateField(ref _IsBody, value); }
   private bool? _IsBody;
 
   /// <summary>
   /// Left margin for the HTML div element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.LeftMarginDiv))]
   public Twips? LeftMargin { get => _LeftMargin; set => UpdateField(ref _LeftMargin, value); }
 
   private Twips? _LeftMargin;
@@ -38,18 +41,21 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Right margin for the HTML div element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.RightMarginDiv))]
   public Twips? RightMargin { get => _RightMargin; set => UpdateField(ref _RightMargin, value); }
   private Twips? _RightMargin;
 
   /// <summary>
   /// Top margin for the HTML div element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.TopMarginDiv))]
   public Twips? TopMargin { get => _TopMargin; set => UpdateField(ref _TopMargin, value); }
   private Twips? _TopMargin;
 
   /// <summary>
   /// Bottom margin for the HTML div element.
   /// </summary>
+  [OpenXmlProperty(nameof(DXW.Div.BottomMarginDiv))]
   public Twips? BottomMargin { get => _BottomMargin; set => UpdateField(ref _BottomMargin, value); }
   private Twips? _BottomMargin;
 
@@ -64,6 +70,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Collection of child div elements nested within this div.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXW.DivsChild))]
   public DivCollection? Children { get => _Children; set => UpdateField(ref _Children, value); }
   private DivCollection? _Children;
 }

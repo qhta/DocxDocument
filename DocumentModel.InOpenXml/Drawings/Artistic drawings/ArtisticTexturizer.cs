@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticTexturizer))]
 [DataContract]
 [XmlRoot("ArtisticTexturizer", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticTexturizer: ModelElement<DXO10D.ArtisticTexturizer>
+public partial class ArtisticTexturizer: ArtisticEEffectWithTransparency<DXO10D.ArtisticTexturizer>
 {
-  /// <summary>
-  /// Transparency level of the texturizer effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Scaling factor for the texturizer effect, influencing the size and intensity of the texture.

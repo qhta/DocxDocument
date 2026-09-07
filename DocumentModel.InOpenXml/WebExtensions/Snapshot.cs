@@ -72,6 +72,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies whether alpha values are clipped at the lower bound.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.AlphaFloor))]
   public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value); }
 
   private bool? _AlphaFloor;
@@ -123,6 +124,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the bi-level effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.BiLevel))]
   public DMD.BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value); }
 
   private DMD.BiLevel? _BiLevel;
@@ -130,6 +132,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the blur effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Blur))]
   public DMD.Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
 
   private DMD.Blur? _Blur;
@@ -159,6 +162,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the duotone effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Duotone))]
   public DMD.Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value); }
 
   private DMD.Duotone? _Duotone;
@@ -177,6 +181,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies whether grayscale rendering is applied.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Grayscale))]
   public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value); }
 
   private Boolean? _Grayscale;
@@ -184,6 +189,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   /// <summary>
   /// Specifies the hue-saturation-luminance effect.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Hsl))]
   public DMD.Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value); }
 
   private DMD.Hsl? _Hsl;

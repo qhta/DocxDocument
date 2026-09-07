@@ -10,24 +10,28 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   /// <summary>
   ///   Left offset of the rectangle.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Left))]
   public Int32? Left { get => _Left; set => UpdateField(ref _Left, value); }
   private Int32? _Left;
 
   /// <summary>
   ///   Top offset of the rectangle.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Top))]
   public Int32? Top { get => _Top; set => UpdateField(ref _Top, value); }
   private Int32? _Top;
 
   /// <summary>
   ///   Right offset of the rectangle.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Right))]
   public Int32? Right { get => _Right; set => UpdateField(ref _Right, value); }
   private Int32? _Right;
 
   /// <summary>
   ///   Bottom offset of the rectangle.
   /// </summary>
+  [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Bottom))]
   public Int32? Bottom { get => _Bottom; set => UpdateField(ref _Bottom, value); }
   private Int32? _Bottom;
 }

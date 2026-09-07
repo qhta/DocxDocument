@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticWatercolorSponge))]
 [DataContract]
 [XmlRoot("ArtisticWatercolorSponge", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticWatercolorSponge: ModelElement<DXO10D.ArtisticWatercolorSponge>
+public partial class ArtisticWatercolorSponge: ArtisticEEffectWithTransparency<DXO10D.ArtisticWatercolorSponge>
 {
-  /// <summary>
-  /// Transparency level of the watercolor sponge effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Size of the brush used in the watercolor sponge effect, influencing the coverage and texture.

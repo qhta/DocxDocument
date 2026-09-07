@@ -24,6 +24,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   /// <summary>
   /// Specifies the axes.
   /// </summary>
+  [OpenXmlElementCollection(typeof(DXO16DCD.Axis))]
   public AxisList? Axes { get => _axes; set => UpdateField(ref _axes, value); }
 
   private AxisList? _axes;

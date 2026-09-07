@@ -23,6 +23,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// Indicates whether picture locking is automatically applied for oEmbed content, controlling edit restrictions on the embedded media.
   /// </summary>
+  [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.PicLocksAutoForOEmbed))]
   public bool? PicLocksAutoForOEmbed { get => _PicLocksAutoForOEmbed; set => UpdateField(ref _PicLocksAutoForOEmbed, value); }
   private bool? _PicLocksAutoForOEmbed;
 }

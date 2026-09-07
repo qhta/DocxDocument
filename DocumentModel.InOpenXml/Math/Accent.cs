@@ -9,12 +9,6 @@ namespace DocumentModel.Math;
 [XmlRoot("Accent", Namespace = "DocumentModel.Math")]
 public partial class Accent : ModelElement<DXM.Accent>, ICommonMathContent
 {
-  public Accent() { }
-  public override bool IsEmpty()
-  {
-    return base.IsEmpty();
-  }
-
   /// <summary>
   ///   Specifies formatting properties of accent function.
   /// </summary>

@@ -11,42 +11,49 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// <summary>
   /// Background formatting settings for the canvas, specifying fill, effects, and other background properties.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.BackgroundFormatting))]
   public BackgroundFormatting? BackgroundFormatting { get => _BackgroundFormatting; set => UpdateField(ref _BackgroundFormatting, value); }
   private BackgroundFormatting? _BackgroundFormatting;
 
   /// <summary>
   /// Whole formatting settings for the canvas, specifying outline and effects applied to the entire canvas.
   /// </summary>
+  [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.WholeFormatting))]
   public WholeFormatting? WholeFormatting { get => _WholeFormatting; set => UpdateField(ref _WholeFormatting, value); }
   private WholeFormatting? _WholeFormatting;
 
   /// <summary>
   /// A shape element contained within the canvas, representing an individual graphical object.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Shape))]
   public Shape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
   private Shape? _WordprocessingShape;
 
   /// <summary>
   /// A picture element contained within the canvas, representing an embedded image.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Picture))]
   public DocumentModel.Drawings.Pictures.Picture? Picture { get => _Picture; set => UpdateField(ref _Picture, value); }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
   /// <summary>
   /// A group of drawing elements contained within the canvas, enabling hierarchical organization of graphical content.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDG.WordprocessingGroup))]
   public WordprocessingGroup? WordprocessingGroup { get => _WordprocessingGroup; set => UpdateField(ref _WordprocessingGroup, value); }
   private WordprocessingGroup? _WordprocessingGroup;
 
   /// <summary>
   /// A graphic frame type element contained within the canvas, used for advanced graphical content such as images, charts, or diagrams.
   /// </summary>
+  [OpenXmlElement(typeof(DXO10WDC.GraphicFrameType))]
   public GraphicFrameType? GraphicFrameType { get => _GraphicFrameType; set => UpdateField(ref _GraphicFrameType, value); }
   private GraphicFrameType? _GraphicFrameType;
 
   /// <summary>
   /// List of OfficeArt extensions associated with the canvas, allowing for additional metadata or custom features.
   /// </summary>
+  [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

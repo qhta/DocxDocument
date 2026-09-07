@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticMarker))]
 [DataContract]
 [XmlRoot("ArtisticMarker", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticMarker: ModelElement<DXO10D.ArtisticMarker>
+public partial class ArtisticMarker: ArtisticEEffectWithTransparency<DXO10D.ArtisticMarker>
 {
-  /// <summary>
-  /// Transparency level of the marker effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Size of the marker used in the effect, influencing the thickness of the strokes.

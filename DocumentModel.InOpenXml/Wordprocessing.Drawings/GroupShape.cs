@@ -11,24 +11,28 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// <summary>
   /// A shape element contained within the group, representing an individual graphical object.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.Shape))]
   public Shape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
   private Shape? _WordprocessingShape;
 
   /// <summary>
   /// A child group shape element, enabling nested grouping of shapes for hierarchical organization.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? ChildGroupShape { get => _ChildGroupShape; set => UpdateField(ref _ChildGroupShape, value); }
   private GroupShape? _ChildGroupShape;
 
   /// <summary>
   /// A graphic frame element contained within the group, used for advanced graphical content such as images, charts, or diagrams.
   /// </summary>
+  [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame { get => _GraphicFrame; set => UpdateField(ref _GraphicFrame, value); }
   private GraphicFrame? _GraphicFrame;
 
   /// <summary>
   /// A picture element contained within the group, representing an embedded image.
   /// </summary>
+  [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

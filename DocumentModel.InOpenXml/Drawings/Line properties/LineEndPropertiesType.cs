@@ -10,18 +10,21 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  /// <summary>
  ///   Type of the line head or end.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Type))]
  public LineEndType? Type { get => _Type; set => UpdateField(ref _Type, value); }
  private LineEndType? _Type;
 
  /// <summary>
  ///   Width of the line head or end.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Width))]
  public LineEndWidth? Width { get => _Width; set => UpdateField(ref _Width, value); }
  private LineEndWidth? _Width;
 
  /// <summary>
  ///   Length of the line head or end.
  /// </summary>
+ [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Length))]
  public LineEndLength? Length { get => _Length; set => UpdateField(ref _Length, value); }
  private LineEndLength? _Length;
 }

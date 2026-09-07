@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPastelsSmooth))]
 [DataContract]
 [XmlRoot("ArtisticPastelsSmooth", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticPastelsSmooth: ModelElement<DXO10D.ArtisticPastelsSmooth>
+public partial class ArtisticPastelsSmooth: ArtisticEEffectWithTransparency<DXO10D.ArtisticPastelsSmooth>
 {
-  /// <summary>
-  /// Transparency level of the pastels smooth effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Size of the brush used in the pastels smooth effect, influencing the smoothness and coverage of the strokes.

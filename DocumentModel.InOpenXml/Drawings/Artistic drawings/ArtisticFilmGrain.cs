@@ -6,19 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticFilmGrain))]
 [DataContract]
 [XmlRoot("ArtisticFilmGrain", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticFilmGrain: ModelElement<DXO10D.ArtisticFilmGrain>
+public partial class ArtisticFilmGrain: ArtisticEEffectWithTransparency<DXO10D.ArtisticFilmGrain>
 {
-  /// <summary>
-  /// Transparency level of the film grain effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
-
   /// <summary>
   /// Size of the grain in the film grain effect, influencing the texture's coarseness.
   /// </summary>

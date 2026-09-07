@@ -10,12 +10,14 @@ public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
   /// <summary>
   ///   Reference to the numeric values used for bubble sizes.
   /// </summary>
+  [OpenXmlProperty(nameof(DXDC.BubbleSize.NumberReference))]
   public NumberReference? NumberReference { get => _NumberReference; set => UpdateField(ref _NumberReference, value); }
   private NumberReference? _NumberReference;
 
   /// <summary>
   ///   Literal numeric values for bubble sizes.
   /// </summary>
+  [OpenXmlProperty(nameof(DXDC.BubbleSize.NumberLiteral))]
   public NumberLiteral? NumberLiteral { get => _NumberLiteral; set => UpdateField(ref _NumberLiteral, value); }
   private NumberLiteral? _NumberLiteral;
 }

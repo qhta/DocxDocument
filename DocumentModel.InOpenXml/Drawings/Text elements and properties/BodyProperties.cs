@@ -123,8 +123,8 @@ public partial class BodyProperties : ModelElement, IExtendableElement
  /// <summary>
  /// Preset text wrap type.
  /// </summary>
- public PresetTextWrap? PresetTextWrap { get => _PresetTextWrap; set => UpdateField(ref _PresetTextWrap, value); }
- private PresetTextWrap? _PresetTextWrap;
+ public PresetTextWarp? PresetTextWrap { get => _PresetTextWrap; set => UpdateField(ref _PresetTextWrap, value); }
+ private PresetTextWarp? _PresetTextWrap;
 
  /// <summary>
  /// Gets or sets a value indicating whether auto-fit is disabled.

@@ -16,12 +16,14 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  ///   When the element is present and the val attribute is absent, 
  ///   the default of the val attribute is 1 meaning that this property is applied.
  /// </summary>
+ [OpenXmlProperty(nameof(DXM.RadicalProperties.HideDegree))]
  public bool? HideDegree { get => _HideDegree; set => UpdateField(ref _HideDegree, value); }
  private bool? _HideDegree;
 
  /// <summary>
  ///   Specifies formatting of radical object argument.
  /// </summary>
+ [OpenXmlProperty(nameof(DXM.RadicalProperties.ControlProperties))]
  public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
  private ControlProperties? _ControlProperties;
 }

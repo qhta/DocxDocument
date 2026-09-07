@@ -12,7 +12,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXW.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Math")]
-public partial class Break : ModelElement<DXW.Break>
+public partial class Break : ModelElement<DXM.Break>
 {
   /// <summary>
   ///   Specifies the index of the operator on the previous line of mathematical text which shall be used 
@@ -21,6 +21,14 @@ public partial class Break : ModelElement<DXW.Break>
   ///   this attribute specifies exactly which operator shall be the target of that alignment in cases where there are multiple operators. 
   ///   If alnAt is omitted, then all runs (r tag) that follow a brk tag will align with the left margin of the first run of mathematical text.
   /// </summary>
+  [OpenXmlProperty(nameof(DXM.Break.AlignAt))]
   public Int32? AlignAt { get => _AlignAt; set => UpdateField(ref _AlignAt, value); }
   private Int32? _AlignAt;
+
+  /// <summary>
+  ///  Specifies the type of line break.
+  /// </summary>
+  [OpenXmlProperty(nameof(DXM.Break.Val))]
+  public Int32? Val { get => _Val; set => UpdateField(ref _Val, value); }
+  private Int32? _Val;
 }

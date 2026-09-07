@@ -48,8 +48,17 @@ public partial class Source: ModelElement<DXB.Source>
   private string? _Title;
 
   /// <summary>
+  ///   Gets or sets the author of the source.
+  /// </summary>
+  [OpenXmlElement(typeof(DXB.Author))]
+  public Contributor? Author { get => _Author; set => UpdateField(ref _Author, value); }
+
+  private Contributor? _Author;
+
+  /// <summary>
   ///   Gets or sets the author(s) of the source.
   /// </summary>
+  [OpenXmlElement(typeof(DXB.AuthorList))]
   public Contributors? Authors { get => _Authors; set => UpdateField(ref _Authors, value); }
 
   private Contributors? _Authors;
@@ -57,6 +66,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the editor(s) of the source.
   /// </summary>
+  [OpenXmlElement(typeof(DXB.Editor))]
   public Contributors? Editors { get => _Editors; set => UpdateField(ref _Editors, value); }
 
   private Contributors? _Editors;
@@ -221,13 +231,6 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Url { get => _Url; set => UpdateStringField(ref _Url, value); }
 
   private string? _Url;
-
-  /// <summary>
-  ///   Gets or sets the date the source was accessed (for electronic sources).
-  /// </summary>
-  public DateTime? AccessDate { get => _AccessDate; set => UpdateField(ref _AccessDate, value); }
-
-  private DateTime? _AccessDate;
 
   /// <summary>
   ///   Gets or sets the DOI (Digital Object Identifier).

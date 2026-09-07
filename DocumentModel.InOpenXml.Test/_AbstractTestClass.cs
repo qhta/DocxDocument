@@ -65,7 +65,7 @@ public abstract class _AbstractTestClass
   /// Runs a test and returns its result.
   /// </summary>
   /// <returns>True if test passed, false otherwise</returns>
-  public virtual bool Run() 
+  public virtual bool Run()
   {
     var testName = TestName;
     Console.WriteLine($"=== {TestName} test ===\n");
@@ -264,25 +264,40 @@ public abstract class _AbstractTestClass
   /// </summary>
   /// <param name="data">The object to serialize.</param>
   /// <param name="omitXmlDeclaration">Whether to omit the XML declaration.</param>
+  /// <param name="removeNamespaces">Whether to remove XML namespaces.</param>
   /// <returns>Serialized XML text.</returns>
-  protected string SerializeObjectToXml(object data, bool omitXmlDeclaration = false)
+  protected string SerializeObjectToXml(object data, bool omitXmlDeclaration = false, bool removeNamespaces = true)
   {
+    string result;
     if (data is ModelElement modelElement)
-     return XmlSerializationHelper.SerializeObjectToXml(modelElement, null, omitXmlDeclaration, true);
-
+    {
+      result = XmlSerializationHelper.SerializeObjectToXml(modelElement, null, omitXmlDeclaration, true);
+      return result;
+    }
     var xmlSerializer = CreateXmlSerializer(data);
-    var namespaces = new XmlSerializerNamespaces(
-      XmlSerializationHelper.Namespaces
-        .ToArray()
-        .Where(ns => !string.IsNullOrEmpty(ns.Name))
-        .ToArray());
+    var namespaces = new XmlSerializerNamespaces(XmlSerializationHelper.Namespaces.ToArray()
+      .Where(ns => !string.IsNullOrEmpty(ns.Name)).ToArray());
     namespaces.Add(string.Empty, string.Empty);
     using (var stringWriter = new StringWriter())
-    using (var xmlWriter = XmlWriter.Create(stringWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = omitXmlDeclaration }))
+    using (var xmlWriter = XmlWriter.Create(stringWriter,
+             new XmlWriterSettings
+             {
+               Indent = true,
+               OmitXmlDeclaration = omitXmlDeclaration,
+               NamespaceHandling = removeNamespaces ? NamespaceHandling.OmitDuplicates : NamespaceHandling.Default
+             }))
     {
       xmlSerializer.Serialize(xmlWriter, data, namespaces);
-      return stringWriter.ToString();
+      result = stringWriter.ToString();
     }
+
+    if (removeNamespaces)
+    {
+      var xDocument = XDocument.Parse(result);
+      xDocument.Descendants().Attributes().Where(a => a.IsNamespaceDeclaration).Remove();
+      result = xDocument.ToString();
+    }
+    return result;
   }
 
 

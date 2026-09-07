@@ -11,24 +11,28 @@ public partial class TextWrap : ModelElement<DXVW.TextWrap>
   /// <summary>
   /// The wrapping type applied to the shape, determining how text interacts with the object (e.g., square, tight, through).
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.TextWrap.Type))]
   public WrapType? Type { get => _Type; set => UpdateField(ref _Type, value); }
   private WrapType? _Type;
 
   /// <summary>
   /// The side of the shape where text wrapping occurs, specifying whether text wraps on both, left, or right sides.
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.TextWrap.Side))]
   public WrapSideKind? Side { get => _Side; set => UpdateField(ref _Side, value); }
   private WrapSideKind? _Side;
 
   /// <summary>
   /// The horizontal positioning anchor for the wrapped shape, indicating the reference point for horizontal alignment.
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.TextWrap.AnchorX))]
   public HorizontalAnchorType? AnchorX { get => _AnchorX; set => UpdateField(ref _AnchorX, value); }
   private HorizontalAnchorType? _AnchorX;
 
   /// <summary>
   /// The vertical positioning anchor for the wrapped shape, indicating the reference point for vertical alignment.
   /// </summary>
+  [OpenXmlProperty(nameof(DXVW.TextWrap.AnchorY))]
   public VerticalAnchorType? AnchorY { get => _AnchorY; set => UpdateField(ref _AnchorY, value); }
   private VerticalAnchorType? _AnchorY;
 }

@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPaintStrokes))]
 [DataContract]
 [XmlRoot("ArtisticPaintStrokes", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticPaintStrokes: ModelElement<DXO10D.ArtisticPaintStrokes>
+public partial class ArtisticPaintStrokes: ArtisticEEffectWithTransparency<DXO10D.ArtisticPaintStrokes>
 {
-  /// <summary>
-  /// Transparency level of the paint strokes effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Intensity of the paint strokes effect, influencing the strength and visibility of the strokes.

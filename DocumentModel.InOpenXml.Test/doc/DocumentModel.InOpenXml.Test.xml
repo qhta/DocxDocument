@@ -1769,12 +1769,13 @@
             <returns>A string containing the formatted XML with line numbers from the content properties part if it exists; otherwise,
             null.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.SerializeObjectToXml(System.Object,System.Boolean)">
+        <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.SerializeObjectToXml(System.Object,System.Boolean,System.Boolean)">
             <summary>
             Serializes an object to XML using its runtime type.
             </summary>
             <param name="data">The object to serialize.</param>
             <param name="omitXmlDeclaration">Whether to omit the XML declaration.</param>
+            <param name="removeNamespaces">Whether to remove XML namespaces.</param>
             <returns>Serialized XML text.</returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test._AbstractTestClass.DeserializeObjectFromXml(System.Type,System.String)">

@@ -6,17 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticChalkSketch))]
 [DataContract]
 [XmlRoot("ArtisticChalkSketch", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticChalkSketch: ModelElement<DXO10D.ArtisticChalkSketch>
+public partial class ArtisticChalkSketch: ArtisticEEffectWithTransparency<DXO10D.ArtisticChalkSketch>
 {
-  /// <summary>
-  /// Transparency level of the chalk sketch effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-  private Int32? _Transparency;
 
   /// <summary>
   /// Pressure applied in the chalk sketch effect, influencing the intensity of the strokes.

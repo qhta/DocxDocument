@@ -6,18 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticLightScreen))]
 [DataContract]
 [XmlRoot("ArtisticLightScreen", Namespace = "DocumentModel.Drawings")]
-public partial class ArtisticLightScreen: ModelElement<DXO10D.ArtisticLightScreen>
+public partial class ArtisticLightScreen: ArtisticEEffectWithTransparency<DXO10D.ArtisticLightScreen>
 {
-  /// <summary>
-  /// Transparency level of the light screen effect.
-  /// </summary>
-  public Int32? Transparency
-  {
-    get => _Transparency;
-    set => UpdateField(ref _Transparency, value);
-  }
-
-  private Int32? _Transparency;
 
   /// <summary>
   /// Size of the grid in the light screen effect, influencing the pattern's appearance.

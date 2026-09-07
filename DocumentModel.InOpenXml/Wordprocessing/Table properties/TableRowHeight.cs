@@ -11,12 +11,14 @@ public partial class TableRowHeight : ModelElement<DXW.TableRowHeight>
  /// <summary>
  /// Table row height value, specifying the height in twips.
  /// </summary>
+ [OpenXmlProperty(nameof(DXW.TableRowHeight.Val))]
  public Twips? Value { get => _Value; set => UpdateField(ref _Value, value); }
  private Twips? _Value;
 
  /// <summary>
  /// Table row height type, specifying whether the height is at least, exactly, or auto.
  /// </summary>
+ [OpenXmlProperty(nameof(DXW.TableRowHeight.HeightType))]
  public HeightMeasureType? Type { get => _Type; set => UpdateField(ref _Type, value); }
  private HeightMeasureType? _Type;
 }

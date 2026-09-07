@@ -52,6 +52,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the aggregation.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Aggregation))]
   public bool? Aggregation { get => _Aggregation; set => UpdateField(ref _Aggregation, value); }
 
   private bool? _Aggregation;
@@ -59,6 +60,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the binning.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Binning))]
   public Binning? Binning { get => _Binning; set => UpdateField(ref _Binning, value); }
 
   private Binning? _Binning;
@@ -66,6 +68,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the geography.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Geography))]
   public Geography? Geography { get => _Geography; set => UpdateField(ref _Geography, value); }
 
   private Geography? _Geography;
@@ -73,6 +76,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the statistics.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Statistics))]
   public Statistics? Statistics { get => _Statistics; set => UpdateField(ref _Statistics, value); }
 
   private Statistics? _Statistics;
@@ -80,6 +84,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// <summary>
   /// Specifies the subtotals.
   /// </summary>
+  [OpenXmlElement(typeof(DXO16DCD.Subtotals))]
   public Subtotals? Subtotals { get => _Subtotals; set => UpdateField(ref _Subtotals, value); }
 
   private Subtotals? _Subtotals;
