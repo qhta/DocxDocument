@@ -16,7 +16,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public string? Embed
   {
     get => GetStringProperty(ref _Embed, GetBackstageElement()?.Embed);
-    set => UpdateStringField(ref _Embed, value);
+    set => UpdateField(ref _Embed, value);
   }
 
   private string? _Embed;
@@ -29,7 +29,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   public string? Link
   {
     get => GetStringProperty(ref _Link, GetBackstageElement()?.Link);
-    set => UpdateStringField(ref _Link, value);
+    set => UpdateField(ref _Link, value);
   }
 
   private string? _Link;

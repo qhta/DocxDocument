@@ -36,7 +36,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public string? EntityName
   {
     get => GetStringProperty(ref _EntityName, GetBackstageElement()?.EntityName);
-    set => UpdateStringField(ref _EntityName, value);
+    set => UpdateField(ref _EntityName, value);
   }
 
   private string? _EntityName;
@@ -49,7 +49,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   public string? EntityId
   {
     get => GetStringProperty(ref _EntityId, GetBackstageElement()?.EntityId);
-    set => UpdateStringField(ref _EntityId, value);
+    set => UpdateField(ref _EntityId, value);
   }
 
   private string? _EntityId;

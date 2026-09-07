@@ -29,7 +29,7 @@ public partial class StringPoint: ModelElement<DXDC.StringPoint>
   public string? NumericValue
   {
     get => GetStringProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
-    set => UpdateStringField(ref _NumericValue, value);
+    set => UpdateField(ref _NumericValue, value);
   }
 
   private string? _NumericValue;

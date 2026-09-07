@@ -62,7 +62,7 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   ///   it to be properly rendered when the document is subsequently opened in an application that supports the
   ///   advanced features.
   /// </remarks>
-  [OpenXmlType(typeof(DX.AlternateContentFallback))]
+  [OpenXmlElement(typeof(DX.AlternateContentFallback))]
   public AlternateContentFallback? Fallback { get => _Fallback; set => UpdateField(ref _Fallback, value); }
   private AlternateContentFallback? _Fallback;
 }

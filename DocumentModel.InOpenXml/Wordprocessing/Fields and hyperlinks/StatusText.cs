@@ -30,7 +30,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   public string? Val
   {
     get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value);
+    set => UpdateField(ref _Val, value);
   }
 
   private string? _Val;

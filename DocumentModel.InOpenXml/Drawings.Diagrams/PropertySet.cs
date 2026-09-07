@@ -16,7 +16,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? PresentationElementId
   {
     get => GetStringProperty(ref _PresentationElementId, GetBackstageElement()?.PresentationElementId);
-    set => UpdateStringField(ref _PresentationElementId, value);
+    set => UpdateField(ref _PresentationElementId, value);
   }
 
   private string? _PresentationElementId;
@@ -29,7 +29,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? PresentationName
   {
     get => GetStringProperty(ref _PresentationName, GetBackstageElement()?.PresentationName);
-    set => UpdateStringField(ref _PresentationName, value);
+    set => UpdateField(ref _PresentationName, value);
   }
 
   private string? _PresentationName;
@@ -42,7 +42,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? PresentationStyleLabel
   {
     get => GetStringProperty(ref _PresentationStyleLabel, GetBackstageElement()?.PresentationStyleLabel);
-    set => UpdateStringField(ref _PresentationStyleLabel, value);
+    set => UpdateField(ref _PresentationStyleLabel, value);
   }
 
   private string? _PresentationStyleLabel;
@@ -81,7 +81,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? LayoutTypeId
   {
     get => GetStringProperty(ref _LayoutTypeId, GetBackstageElement()?.LayoutTypeId);
-    set => UpdateStringField(ref _LayoutTypeId, value);
+    set => UpdateField(ref _LayoutTypeId, value);
   }
 
   private string? _LayoutTypeId;
@@ -94,7 +94,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? LayoutCategoryId
   {
     get => GetStringProperty(ref _LayoutCategoryId, GetBackstageElement()?.LayoutCategoryId);
-    set => UpdateStringField(ref _LayoutCategoryId, value);
+    set => UpdateField(ref _LayoutCategoryId, value);
   }
 
   private string? _LayoutCategoryId;
@@ -107,7 +107,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? QuickStyleTypeId
   {
     get => GetStringProperty(ref _QuickStyleTypeId, GetBackstageElement()?.QuickStyleTypeId);
-    set => UpdateStringField(ref _QuickStyleTypeId, value);
+    set => UpdateField(ref _QuickStyleTypeId, value);
   }
 
   private string? _QuickStyleTypeId;
@@ -120,7 +120,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? QuickStyleCategoryId
   {
     get => GetStringProperty(ref _QuickStyleCategoryId, GetBackstageElement()?.QuickStyleCategoryId);
-    set => UpdateStringField(ref _QuickStyleCategoryId, value);
+    set => UpdateField(ref _QuickStyleCategoryId, value);
   }
 
   private string? _QuickStyleCategoryId;
@@ -133,7 +133,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? ColorType
   {
     get => GetStringProperty(ref _ColorType, GetBackstageElement()?.ColorType);
-    set => UpdateStringField(ref _ColorType, value);
+    set => UpdateField(ref _ColorType, value);
   }
 
   private string? _ColorType;
@@ -146,7 +146,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? ColorCategoryId
   {
     get => GetStringProperty(ref _ColorCategoryId, GetBackstageElement()?.ColorCategoryId);
-    set => UpdateStringField(ref _ColorCategoryId, value);
+    set => UpdateField(ref _ColorCategoryId, value);
   }
 
   private string? _ColorCategoryId;
@@ -172,7 +172,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   public string? PlaceholderText
   {
     get => GetStringProperty(ref _PlaceholderText, GetBackstageElement()?.PlaceholderText);
-    set => UpdateStringField(ref _PlaceholderText, value);
+    set => UpdateField(ref _PlaceholderText, value);
   }
 
   private string? _PlaceholderText;

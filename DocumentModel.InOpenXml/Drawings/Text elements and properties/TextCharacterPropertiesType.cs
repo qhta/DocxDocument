@@ -29,7 +29,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? Language
   {
     get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
-    set => UpdateStringField(ref _Language, value);
+    set => UpdateField(ref _Language, value);
   }
   private string? _Language;
 
@@ -41,7 +41,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? AlternativeLanguage
   {
     get => GetStringProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
-    set => UpdateStringField(ref _AlternativeLanguage, value);
+    set => UpdateField(ref _AlternativeLanguage, value);
   }
   private string? _AlternativeLanguage;
 
@@ -233,7 +233,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? Bookmark
   {
     get => GetStringProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
-    set => UpdateStringField(ref _Bookmark, value);
+    set => UpdateField(ref _Bookmark, value);
   }
   private string? _Bookmark;
 

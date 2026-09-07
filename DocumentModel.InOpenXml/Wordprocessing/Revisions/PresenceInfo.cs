@@ -17,7 +17,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   public string? ProviderId
   {
     get => GetStringProperty(ref _ProviderId, GetBackstageElement()?.ProviderId);
-    set => UpdateStringField(ref _ProviderId, value);
+    set => UpdateField(ref _ProviderId, value);
   }
 
   private string? _ProviderId;
@@ -30,7 +30,7 @@ public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
   public string? UserId
   {
     get => GetStringProperty(ref _UserId, GetBackstageElement()?.UserId);
-    set => UpdateStringField(ref _UserId, value);
+    set => UpdateField(ref _UserId, value);
   }
 
   private string? _UserId;

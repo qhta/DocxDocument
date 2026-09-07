@@ -15,7 +15,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Id))]
-  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value); }
+  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private string? _Id;
 
   /// <summary>
@@ -23,7 +23,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Style))]
-  public string? Style { get => _Style; set => UpdateStringField(ref _Style, value); }
+  public string? Style { get => _Style; set => UpdateField(ref _Style, value); }
   private string? _Style;
 
   /// <summary>
@@ -31,7 +31,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Href))]
-  public string? Href { get => _Href; set => UpdateStringField(ref _Href, value); }
+  public string? Href { get => _Href; set => UpdateField(ref _Href, value); }
   private string? _Href;
 
   /// <summary>
@@ -39,7 +39,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Target))]
-  public string? Target { get => _Target; set => UpdateStringField(ref _Target, value); }
+  public string? Target { get => _Target; set => UpdateField(ref _Target, value); }
   private string? _Target;
 
   /// <summary>
@@ -47,7 +47,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Class))]
-  public string? Class { get => _Class; set => UpdateStringField(ref _Class, value); }
+  public string? Class { get => _Class; set => UpdateField(ref _Class, value); }
   private string? _Class;
 
   /// <summary>
@@ -55,7 +55,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Title))]
-  public string? Title { get => _Title; set => UpdateStringField(ref _Title, value); }
+  public string? Title { get => _Title; set => UpdateField(ref _Title, value); }
   private string? _Title;
 
   /// <summary>
@@ -63,7 +63,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Alternate))]
-  public string? Alternate { get => _Alternate; set => UpdateStringField(ref _Alternate, value); }
+  public string? Alternate { get => _Alternate; set => UpdateField(ref _Alternate, value); }
   private string? _Alternate;
 
   /// <summary>
@@ -71,7 +71,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateSize))]
-  public string? CoordinateSize { get => _CoordinateSize; set => UpdateStringField(ref _CoordinateSize, value); }
+  public string? CoordinateSize { get => _CoordinateSize; set => UpdateField(ref _CoordinateSize, value); }
   private string? _CoordinateSize;
 
   /// <summary>
@@ -79,7 +79,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateOrigin))]
-  public string? CoordinateOrigin { get => _CoordinateOrigin; set => UpdateStringField(ref _CoordinateOrigin, value); }
+  public string? CoordinateOrigin { get => _CoordinateOrigin; set => UpdateField(ref _CoordinateOrigin, value); }
   private string? _CoordinateOrigin;
 
   /// <summary>
@@ -87,7 +87,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.WrapCoordinates))]
-  public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateStringField(ref _WrapCoordinates, value); }
+  public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateField(ref _WrapCoordinates, value); }
   private string? _WrapCoordinates;
 
   /// <summary>
@@ -103,7 +103,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.OptionalString))]
-  public string? OptionalString { get => _OptionalString; set => UpdateStringField(ref _OptionalString, value); }
+  public string? OptionalString { get => _OptionalString; set => UpdateField(ref _OptionalString, value); }
   private string? _OptionalString;
 
   /// <summary>
@@ -271,7 +271,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableProperties))]
-  public string? TableProperties { get => _TableProperties; set => UpdateStringField(ref _TableProperties, value); }
+  public string? TableProperties { get => _TableProperties; set => UpdateField(ref _TableProperties, value); }
   private string? _TableProperties;
 
   /// <summary>
@@ -279,7 +279,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableLimits))]
-  public string? TableLimits { get => _TableLimits; set => UpdateStringField(ref _TableLimits, value); }
+  public string? TableLimits { get => _TableLimits; set => UpdateField(ref _TableLimits, value); }
   private string? _TableLimits;
 
   /// <summary>

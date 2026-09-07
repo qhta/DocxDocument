@@ -32,7 +32,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   public String? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
   private String? _Title;
 
@@ -44,7 +44,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   public String? GetTitle
   {
     get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
-    set => UpdateStringField(ref _GetTitle, value);
+    set => UpdateField(ref _GetTitle, value);
   }
   private String? _GetTitle;
 

@@ -18,7 +18,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;
@@ -34,7 +34,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   public string? Caption
   {
     get => GetStringProperty(ref _Caption, GetBackstageElement()?.Caption);
-    set => UpdateStringField(ref _Caption, value);
+    set => UpdateField(ref _Caption, value);
   }
 
   private string? _Caption;

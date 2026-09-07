@@ -16,7 +16,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   public string? Embed
   {
     get => GetStringProperty(ref _Embed, GetBackstageElement()?.Embed);
-    set => UpdateStringField(ref _Embed, value);
+    set => UpdateField(ref _Embed, value);
   }
 
   private string? _Embed;
@@ -29,7 +29,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;

@@ -17,7 +17,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   public string? MacroName
   {
     get => GetStringProperty(ref _MacroName, GetBackstageElement()?.MacroName);
-    set => UpdateStringField(ref _MacroName, value);
+    set => UpdateField(ref _MacroName, value);
   }
 
   private string? _MacroName;
@@ -30,7 +30,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;
@@ -43,7 +43,7 @@ public class Mcd: ModelElement<DXOW.Mcd>
   public string? MenuHelp
   {
     get => GetStringProperty(ref _MenuHelp, GetBackstageElement()?.MenuHelp);
-    set => UpdateStringField(ref _MenuHelp, value);
+    set => UpdateField(ref _MenuHelp, value);
   }
 
   private string? _MenuHelp;

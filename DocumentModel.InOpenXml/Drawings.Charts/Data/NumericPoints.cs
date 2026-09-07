@@ -29,7 +29,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   public string? FormatCode
   {
     get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
-    set => UpdateStringField(ref _FormatCode, value);
+    set => UpdateField(ref _FormatCode, value);
   }
 
   private string? _FormatCode;
@@ -42,7 +42,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   public string? NumericValue
   {
     get => GetStringProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
-    set => UpdateStringField(ref _NumericValue, value);
+    set => UpdateField(ref _NumericValue, value);
   }
 
   private string? _NumericValue;

@@ -17,7 +17,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   public string? SectionTitle
   {
     get => GetStringProperty(ref _SectionTitle, GetBackstageElement()?.SectionTitle);
-    set => UpdateStringField(ref _SectionTitle, value);
+    set => UpdateField(ref _SectionTitle, value);
   }
 
   private string? _SectionTitle;

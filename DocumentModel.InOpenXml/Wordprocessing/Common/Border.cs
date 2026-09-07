@@ -26,7 +26,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadBorderType))]
   [OpenXmlUpdateData(nameof(UpdateBorderType))]
-  public string? ArtStyle { get => _ArtStyle; set => UpdateStringField(ref _ArtStyle, value); }
+  public string? ArtStyle { get => _ArtStyle; set => UpdateField(ref _ArtStyle, value); }
 
   private string? _ArtStyle;
 

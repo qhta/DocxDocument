@@ -16,7 +16,7 @@ public partial class Category : ModelElement<DXDD.Category>
   public string? Type
   {
     get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value);
+    set => UpdateField(ref _Type, value);
   }
   private string? _Type;
 

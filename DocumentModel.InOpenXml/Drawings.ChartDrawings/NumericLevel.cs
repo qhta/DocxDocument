@@ -29,7 +29,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   public string? FormatCode
   {
     get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
-    set => UpdateStringField(ref _FormatCode, value);
+    set => UpdateField(ref _FormatCode, value);
   }
 
   private string? _FormatCode;
@@ -42,7 +42,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;

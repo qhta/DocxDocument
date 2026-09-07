@@ -16,7 +16,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   public string? PivotTableName
   {
     get => GetStringProperty(ref _PivotTableName, GetBackstageElement()?.PivotTableName);
-    set => UpdateStringField(ref _PivotTableName, value);
+    set => UpdateField(ref _PivotTableName, value);
   }
 
   private string? _PivotTableName;

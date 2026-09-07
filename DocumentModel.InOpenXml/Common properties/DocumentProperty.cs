@@ -19,7 +19,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   public string? Name
   {
     get => _name;
-    set => UpdateStringField(ref _name, value);
+    set => UpdateField(ref _name, value);
   }
   /// <summary>
   /// Backing field for the Name property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -108,7 +108,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   /// </remarks>
   [XmlIgnore]
   [JsonIgnore]
-  public virtual string? LinkTarget { get => _linkTarget; set => UpdateStringField(ref _linkTarget, value); }
+  public virtual string? LinkTarget { get => _linkTarget; set => UpdateField(ref _linkTarget, value); }
   /// <summary>
   /// Backing field for the LinkTarget property. It must be protected to allow CustomProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
   /// </summary>

@@ -127,7 +127,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? CryptographicProvider
   {
     get => GetStringProperty(ref _CryptographicProvider, GetBackstageElement()?.CryptographicProvider);
-    set => UpdateStringField(ref _CryptographicProvider, value);
+    set => UpdateField(ref _CryptographicProvider, value);
   }
 
   private string? _CryptographicProvider;
@@ -155,7 +155,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? AlgorithmIdExtensibilitySource
   {
     get => GetStringProperty(ref _AlgorithmIdExtensibilitySource, GetBackstageElement()?.AlgorithmIdExtensibilitySource);
-    set => UpdateStringField(ref _AlgorithmIdExtensibilitySource, value);
+    set => UpdateField(ref _AlgorithmIdExtensibilitySource, value);
   }
 
   private string? _AlgorithmIdExtensibilitySource;
@@ -183,7 +183,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? CryptographicProviderTypeExtSource
   {
     get => GetStringProperty(ref _CryptographicProviderTypeExtSource, GetBackstageElement()?.CryptographicProviderTypeExtSource);
-    set => UpdateStringField(ref _CryptographicProviderTypeExtSource, value);
+    set => UpdateField(ref _CryptographicProviderTypeExtSource, value);
   }
 
   private string? _CryptographicProviderTypeExtSource;
@@ -224,7 +224,7 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
   public string? AlgorithmName
   {
     get => GetStringProperty(ref _AlgorithmName, GetBackstageElement()?.AlgorithmName);
-    set => UpdateStringField(ref _AlgorithmName, value);
+    set => UpdateField(ref _AlgorithmName, value);
   }
 
   private string? _AlgorithmName;

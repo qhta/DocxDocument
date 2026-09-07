@@ -17,7 +17,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   public string? CommandName
   {
     get => GetStringProperty(ref _CommandName, GetBackstageElement()?.CommandName);
-    set => UpdateStringField(ref _CommandName, value);
+    set => UpdateField(ref _CommandName, value);
   }
 
   private string? _CommandName;

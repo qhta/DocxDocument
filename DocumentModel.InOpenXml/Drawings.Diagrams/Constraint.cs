@@ -42,7 +42,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public string? ForName
   {
     get => GetStringProperty(ref _ForName, GetBackstageElement()?.ForName);
-    set => UpdateStringField(ref _ForName, value);
+    set => UpdateField(ref _ForName, value);
   }
 
   private string? _ForName;
@@ -94,7 +94,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public string? ReferenceForName
   {
     get => GetStringProperty(ref _ReferenceForName, GetBackstageElement()?.ReferenceForName);
-    set => UpdateStringField(ref _ReferenceForName, value);
+    set => UpdateField(ref _ReferenceForName, value);
   }
 
   private string? _ReferenceForName;

@@ -16,7 +16,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -29,7 +29,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   public string? Style
   {
     get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateStringField(ref _Style, value);
+    set => UpdateField(ref _Style, value);
   }
 
   private string? _Style;
@@ -42,7 +42,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   public string? Inset
   {
     get => GetStringProperty(ref _Inset, GetBackstageElement()?.Inset);
-    set => UpdateStringField(ref _Inset, value);
+    set => UpdateField(ref _Inset, value);
   }
 
   private string? _Inset;

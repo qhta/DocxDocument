@@ -16,7 +16,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -81,7 +81,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Opacity
   {
     get => GetStringProperty(ref _Opacity, GetBackstageElement()?.Opacity);
-    set => UpdateStringField(ref _Opacity, value);
+    set => UpdateField(ref _Opacity, value);
   }
 
   private string? _Opacity;
@@ -94,7 +94,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Offset
   {
     get => GetStringProperty(ref _Offset, GetBackstageElement()?.Offset);
-    set => UpdateStringField(ref _Offset, value);
+    set => UpdateField(ref _Offset, value);
   }
 
   private string? _Offset;
@@ -120,7 +120,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Offset2
   {
     get => GetStringProperty(ref _Offset2, GetBackstageElement()?.Offset2);
-    set => UpdateStringField(ref _Offset2, value);
+    set => UpdateField(ref _Offset2, value);
   }
 
   private string? _Offset2;
@@ -133,7 +133,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Origin
   {
     get => GetStringProperty(ref _Origin, GetBackstageElement()?.Origin);
-    set => UpdateStringField(ref _Origin, value);
+    set => UpdateField(ref _Origin, value);
   }
 
   private string? _Origin;
@@ -146,7 +146,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Matrix
   {
     get => GetStringProperty(ref _Matrix, GetBackstageElement()?.Matrix);
-    set => UpdateStringField(ref _Matrix, value);
+    set => UpdateField(ref _Matrix, value);
   }
 
   private string? _Matrix;

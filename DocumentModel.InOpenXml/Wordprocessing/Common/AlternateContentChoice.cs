@@ -45,7 +45,7 @@ public partial class
   public string? Requires
   {
     get => GetStringProperty(ref _Requires, GetBackstageElement()?.Requires);
-    set => UpdateStringField(ref _Requires, value);
+    set => UpdateField(ref _Requires, value);
   }
   private string? _Requires;
 }

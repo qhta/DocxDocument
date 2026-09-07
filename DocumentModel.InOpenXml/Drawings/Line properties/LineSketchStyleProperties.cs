@@ -62,7 +62,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   public string? LineSketchSeed
   {
     get => _LineSketchSeed;
-    set => UpdateStringField(ref _LineSketchSeed, value);
+    set => UpdateField(ref _LineSketchSeed, value);
   }
 
   private string? _LineSketchSeed;

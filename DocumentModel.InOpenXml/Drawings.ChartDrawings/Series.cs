@@ -57,7 +57,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public string? UniqueId
   {
     get => GetStringProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
-    set => UpdateStringField(ref _UniqueId, value);
+    set => UpdateField(ref _UniqueId, value);
   }
 
   private string? _UniqueId;

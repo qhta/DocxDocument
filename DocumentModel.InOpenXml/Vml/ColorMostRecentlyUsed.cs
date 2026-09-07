@@ -29,7 +29,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   public string? Colors
   {
     get => GetStringProperty(ref _Colors, GetBackstageElement()?.Colors);
-    set => UpdateStringField(ref _Colors, value);
+    set => UpdateField(ref _Colors, value);
   }
 
   private string? _Colors;

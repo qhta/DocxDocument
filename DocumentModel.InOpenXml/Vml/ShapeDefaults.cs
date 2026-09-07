@@ -28,7 +28,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public string? Style
   {
     get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateStringField(ref _Style, value);
+    set => UpdateField(ref _Style, value);
   }
   private string? _Style;
 

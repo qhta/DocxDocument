@@ -13,7 +13,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public string? Instruction
   {
     get => GetStringProperty(ref _Instruction,GetBackstageElement(), "Instruction");
-    set => UpdateStringField(ref _Instruction, value);
+    set => UpdateField(ref _Instruction, value);
   }
   private string? _Instruction;
 
@@ -46,7 +46,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   public string? FieldData
   {
     get => GetStringProperty(ref _FieldData,GetBackstageElement(), "FieldData");
-    set => UpdateStringField(ref _FieldData, value);
+    set => UpdateField(ref _FieldData, value);
   }
   private string? _FieldData;
 }

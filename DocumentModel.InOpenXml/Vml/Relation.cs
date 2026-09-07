@@ -29,7 +29,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? SourceId
   {
     get => GetStringProperty(ref _SourceId, GetBackstageElement()?.SourceId);
-    set => UpdateStringField(ref _SourceId, value);
+    set => UpdateField(ref _SourceId, value);
   }
 
   private string? _SourceId;
@@ -42,7 +42,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? DestinationId
   {
     get => GetStringProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
-    set => UpdateStringField(ref _DestinationId, value);
+    set => UpdateField(ref _DestinationId, value);
   }
 
   private string? _DestinationId;
@@ -55,7 +55,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   public string? CenterShapeId
   {
     get => GetStringProperty(ref _CenterShapeId, GetBackstageElement()?.CenterShapeId);
-    set => UpdateStringField(ref _CenterShapeId, value);
+    set => UpdateField(ref _CenterShapeId, value);
   }
 
   private string? _CenterShapeId;

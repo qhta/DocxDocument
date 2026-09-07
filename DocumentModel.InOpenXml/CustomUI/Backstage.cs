@@ -25,7 +25,7 @@ public partial class Backstage : ModelElement<DXO10CUI.Backstage>
   public String? OnShow
   {
     get => GetStringProperty(ref _OnShow, GetBackstageElement()?.OnShow);
-    set => UpdateStringField(ref _OnShow, value);
+    set => UpdateField(ref _OnShow, value);
   }
   private String? _OnShow;
 
@@ -37,7 +37,7 @@ public partial class Backstage : ModelElement<DXO10CUI.Backstage>
   public String? OnHide
   {
     get => GetStringProperty(ref _OnHide, GetBackstageElement()?.OnHide);
-    set => UpdateStringField(ref _OnHide, value);
+    set => UpdateField(ref _OnHide, value);
   }
   private String? _OnHide;
 }

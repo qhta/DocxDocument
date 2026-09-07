@@ -20,7 +20,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Name))]
- public string? Name { get => GetStringProperty(ref _Name, GetBackstageElement()?.Name); set => UpdateStringField(ref _Name, value); }
+ public string? Name { get => GetStringProperty(ref _Name, GetBackstageElement()?.Name); set => UpdateField(ref _Name, value); }
  private string? _Name;
 
  /// <summary>
@@ -28,7 +28,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Description))]
- public string? Description { get => GetStringProperty(ref _Description, GetBackstageElement()?.Description); set => UpdateStringField(ref _Description, value); }
+ public string? Description { get => GetStringProperty(ref _Description, GetBackstageElement()?.Description); set => UpdateField(ref _Description, value); }
  private string? _Description;
 
  /// <summary>
@@ -44,7 +44,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Title))]
- public string? Title { get => GetStringProperty(ref _Title, GetBackstageElement()?.Title); set => UpdateStringField(ref _Title, value); }
+ public string? Title { get => GetStringProperty(ref _Title, GetBackstageElement()?.Title); set => UpdateField(ref _Title, value); }
  private string? _Title;
 
  /// <summary>

@@ -102,7 +102,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDC.Separator))]
-  public string? Separator { get => _Separator; set => UpdateStringField(ref _Separator, value); }
+  public string? Separator { get => _Separator; set => UpdateField(ref _Separator, value); }
   private string? _Separator;
 
   /// <summary>

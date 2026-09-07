@@ -12,7 +12,7 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelText.Val))]
- public string? Text { get => _Text; set => UpdateStringField(ref _Text, value); }
+ public string? Text { get => _Text; set => UpdateField(ref _Text, value); }
  private string? _Text;
 
  /// <summary>

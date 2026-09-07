@@ -19,7 +19,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -32,7 +32,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Style
   {
     get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateStringField(ref _Style, value);
+    set => UpdateField(ref _Style, value);
   }
 
   private string? _Style;
@@ -45,7 +45,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Href
   {
     get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
-    set => UpdateStringField(ref _Href, value);
+    set => UpdateField(ref _Href, value);
   }
 
   private string? _Href;
@@ -58,7 +58,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Target
   {
     get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
-    set => UpdateStringField(ref _Target, value);
+    set => UpdateField(ref _Target, value);
   }
 
   private string? _Target;
@@ -71,7 +71,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Class
   {
     get => GetStringProperty(ref _Class, GetBackstageElement()?.Class);
-    set => UpdateStringField(ref _Class, value);
+    set => UpdateField(ref _Class, value);
   }
 
   private string? _Class;
@@ -84,7 +84,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
 
   private string? _Title;
@@ -97,7 +97,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? Alternate
   {
     get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
-    set => UpdateStringField(ref _Alternate, value);
+    set => UpdateField(ref _Alternate, value);
   }
 
   private string? _Alternate;
@@ -110,7 +110,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? CoordinateSize
   {
     get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
-    set => UpdateStringField(ref _CoordinateSize, value);
+    set => UpdateField(ref _CoordinateSize, value);
   }
 
   private string? _CoordinateSize;
@@ -123,7 +123,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? WrapCoordinates
   {
     get => GetStringProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
-    set => UpdateStringField(ref _WrapCoordinates, value);
+    set => UpdateField(ref _WrapCoordinates, value);
   }
 
   private string? _WrapCoordinates;
@@ -149,7 +149,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? OptionalString
   {
     get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
-    set => UpdateStringField(ref _OptionalString, value);
+    set => UpdateField(ref _OptionalString, value);
   }
 
   private string? _OptionalString;
@@ -682,7 +682,7 @@ public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbedded
   public string? ArcSize
   {
     get => GetStringProperty(ref _ArcSize, GetBackstageElement()?.ArcSize);
-    set => UpdateStringField(ref _ArcSize, value);
+    set => UpdateField(ref _ArcSize, value);
   }
 
   private string? _ArcSize;

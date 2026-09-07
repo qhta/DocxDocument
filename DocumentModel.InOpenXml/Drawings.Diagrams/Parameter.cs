@@ -29,7 +29,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   public string? Val
   {
     get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value);
+    set => UpdateField(ref _Val, value);
   }
 
   private string? _Val;

@@ -15,7 +15,7 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
   public string? AnnotationId
   {
     get => _AnnotationId;
-    set => UpdateStringField(ref _AnnotationId, value);
+    set => UpdateField(ref _AnnotationId, value);
   }
 
   private string? _AnnotationId;

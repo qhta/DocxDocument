@@ -19,7 +19,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -32,7 +32,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Style
   {
     get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateStringField(ref _Style, value);
+    set => UpdateField(ref _Style, value);
   }
 
   private string? _Style;
@@ -45,7 +45,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Href
   {
     get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
-    set => UpdateStringField(ref _Href, value);
+    set => UpdateField(ref _Href, value);
   }
 
   private string? _Href;
@@ -58,7 +58,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Target
   {
     get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
-    set => UpdateStringField(ref _Target, value);
+    set => UpdateField(ref _Target, value);
   }
 
   private string? _Target;
@@ -71,7 +71,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Class
   {
     get => GetStringProperty(ref _Class, GetBackstageElement()?.Class);
-    set => UpdateStringField(ref _Class, value);
+    set => UpdateField(ref _Class, value);
   }
 
   private string? _Class;
@@ -84,7 +84,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
 
   private string? _Title;
@@ -97,7 +97,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? Alternate
   {
     get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
-    set => UpdateStringField(ref _Alternate, value);
+    set => UpdateField(ref _Alternate, value);
   }
 
   private string? _Alternate;
@@ -110,7 +110,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? CoordinateSize
   {
     get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
-    set => UpdateStringField(ref _CoordinateSize, value);
+    set => UpdateField(ref _CoordinateSize, value);
   }
 
   private string? _CoordinateSize;
@@ -123,7 +123,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? CoordinateOrigin
   {
     get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
-    set => UpdateStringField(ref _CoordinateOrigin, value);
+    set => UpdateField(ref _CoordinateOrigin, value);
   }
 
   private string? _CoordinateOrigin;
@@ -136,7 +136,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? WrapCoordinates
   {
     get => GetStringProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
-    set => UpdateStringField(ref _WrapCoordinates, value);
+    set => UpdateField(ref _WrapCoordinates, value);
   }
 
   private string? _WrapCoordinates;
@@ -162,7 +162,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? OptionalString
   {
     get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
-    set => UpdateStringField(ref _OptionalString, value);
+    set => UpdateField(ref _OptionalString, value);
   }
 
   private string? _OptionalString;
@@ -357,7 +357,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? BorderTopColor
   {
     get => GetStringProperty(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
-    set => UpdateStringField(ref _BorderTopColor, value);
+    set => UpdateField(ref _BorderTopColor, value);
   }
 
   private string? _BorderTopColor;
@@ -370,7 +370,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? BorderLeftColor
   {
     get => GetStringProperty(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
-    set => UpdateStringField(ref _BorderLeftColor, value);
+    set => UpdateField(ref _BorderLeftColor, value);
   }
 
   private string? _BorderLeftColor;
@@ -383,7 +383,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? BorderBottomColor
   {
     get => GetStringProperty(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
-    set => UpdateStringField(ref _BorderBottomColor, value);
+    set => UpdateField(ref _BorderBottomColor, value);
   }
 
   private string? _BorderBottomColor;
@@ -396,7 +396,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? BorderRightColor
   {
     get => GetStringProperty(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
-    set => UpdateStringField(ref _BorderRightColor, value);
+    set => UpdateField(ref _BorderRightColor, value);
   }
 
   private string? _BorderRightColor;
@@ -474,7 +474,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? FillColor
   {
     get => GetStringProperty(ref _FillColor, GetBackstageElement()?.FillColor);
-    set => UpdateStringField(ref _FillColor, value);
+    set => UpdateField(ref _FillColor, value);
   }
 
   private string? _FillColor;
@@ -500,7 +500,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? StrokeColor
   {
     get => GetStringProperty(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
-    set => UpdateStringField(ref _StrokeColor, value);
+    set => UpdateField(ref _StrokeColor, value);
   }
 
   private string? _StrokeColor;
@@ -513,7 +513,7 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   public string? StrokeWeight
   {
     get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
-    set => UpdateStringField(ref _StrokeWeight, value);
+    set => UpdateField(ref _StrokeWeight, value);
   }
 
   private string? _StrokeWeight;

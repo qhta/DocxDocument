@@ -17,7 +17,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -30,7 +30,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public string? InvalidUrl
   {
     get => GetStringProperty(ref _InvalidUrl, GetBackstageElement()?.InvalidUrl);
-    set => UpdateStringField(ref _InvalidUrl, value);
+    set => UpdateField(ref _InvalidUrl, value);
   }
 
   private string? _InvalidUrl;
@@ -43,7 +43,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public string? Action
   {
     get => GetStringProperty(ref _Action, GetBackstageElement()?.Action);
-    set => UpdateStringField(ref _Action, value);
+    set => UpdateField(ref _Action, value);
   }
 
   private string? _Action;
@@ -56,7 +56,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public string? TargetFrame
   {
     get => GetStringProperty(ref _TargetFrame, GetBackstageElement()?.TargetFrame);
-    set => UpdateStringField(ref _TargetFrame, value);
+    set => UpdateField(ref _TargetFrame, value);
   }
 
   private string? _TargetFrame;
@@ -69,7 +69,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   public string? Tooltip
   {
     get => GetStringProperty(ref _Tooltip, GetBackstageElement()?.Tooltip);
-    set => UpdateStringField(ref _Tooltip, value);
+    set => UpdateField(ref _Tooltip, value);
   }
 
   private string? _Tooltip;

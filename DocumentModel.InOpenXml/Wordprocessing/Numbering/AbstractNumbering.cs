@@ -65,7 +65,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? Name
   {
     get => GetStringProperty(ref _name, GetBackstageElement()?.AbstractNumDefinitionName);
-    set => UpdateStringField(ref _name, value);
+    set => UpdateField(ref _name, value);
   }
   private string? _name;
 
@@ -106,7 +106,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? StyleLink
   {
     get => GetStringProperty(ref _StyleLink, GetBackstageElement()?.StyleLink);
-    set => UpdateStringField(ref _StyleLink, value);
+    set => UpdateField(ref _StyleLink, value);
   }
   private string? _StyleLink;
 
@@ -120,7 +120,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   public string? NumberingStyleLink
   {
     get => GetStringProperty(ref _NumberingStyleLink, GetBackstageElement()?.NumberingStyleLink);
-    set => UpdateStringField(ref _NumberingStyleLink, value);
+    set => UpdateField(ref _NumberingStyleLink, value);
   }
   private string? _NumberingStyleLink;
 

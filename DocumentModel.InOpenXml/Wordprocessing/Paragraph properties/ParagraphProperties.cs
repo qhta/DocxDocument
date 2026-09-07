@@ -32,7 +32,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public string? ParagraphStyleId
   {
     get => GetStringProperty(ref _ParagraphStyleId, GetBackstageElement()?.ParagraphStyleId);
-    set => UpdateStringField(ref _ParagraphStyleId, value);
+    set => UpdateField(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;
 
@@ -44,7 +44,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   public string? DivId
   {
     get => GetStringProperty(ref _DivId, GetBackstageElement()?.DivId);
-    set => UpdateStringField(ref _DivId, value);
+    set => UpdateField(ref _DivId, value);
   }
   private string? _DivId;
 

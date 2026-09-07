@@ -24,7 +24,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
-  public string? StyleId { get => _StyleId; set => UpdateStringField(ref _StyleId, value); }
+  public string? StyleId { get => _StyleId; set => UpdateField(ref _StyleId, value); }
   private string? _StyleId;
 
   /// <summary>
@@ -32,7 +32,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
-  public string? StyleName { get => _StyleName; set => UpdateStringField(ref _StyleName, value); }
+  public string? StyleName { get => _StyleName; set => UpdateField(ref _StyleName, value); }
   private string? _StyleName;
 
   /// <summary>
@@ -56,7 +56,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
-  public string? BasedOn { get => _BasedOn; set => UpdateStringField(ref _BasedOn, value); }
+  public string? BasedOn { get => _BasedOn; set => UpdateField(ref _BasedOn, value); }
   private string? _BasedOn;
 
   /// <summary>
@@ -64,7 +64,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
-  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateStringField(ref _NextParagraphStyle, value); }
+  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateField(ref _NextParagraphStyle, value); }
   private string? _NextParagraphStyle;
 
   /// <summary>
@@ -72,7 +72,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
-  public string? LinkedStyle { get => _LinkedStyle; set => UpdateStringField(ref _LinkedStyle, value); }
+  public string? LinkedStyle { get => _LinkedStyle; set => UpdateField(ref _LinkedStyle, value); }
   private string? _LinkedStyle;
 
   /// <summary>

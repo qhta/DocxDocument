@@ -69,7 +69,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public string? LanguageId
   {
     get => GetStringProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
-    set => UpdateStringField(ref _LanguageId, value);
+    set => UpdateField(ref _LanguageId, value);
   }
 
   private string? _LanguageId;

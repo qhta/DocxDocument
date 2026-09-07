@@ -16,7 +16,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   public string? UniqueId
   {
     get => GetStringProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
-    set => UpdateStringField(ref _UniqueId, value);
+    set => UpdateField(ref _UniqueId, value);
   }
 
   private string? _UniqueId;
@@ -29,7 +29,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   public string? MinVersion
   {
     get => GetStringProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
-    set => UpdateStringField(ref _MinVersion, value);
+    set => UpdateField(ref _MinVersion, value);
   }
 
   private string? _MinVersion;

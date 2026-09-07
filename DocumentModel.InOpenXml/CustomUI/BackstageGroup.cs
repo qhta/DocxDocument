@@ -26,7 +26,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -38,7 +38,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -50,7 +50,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -62,7 +62,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? IdMso
   {
     get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value);
+    set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -74,7 +74,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? InsertAfterMso
   {
     get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value);
+    set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -86,7 +86,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? InsertBeforeMso
   {
     get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value);
+    set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -98,7 +98,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? InsertAfterQualifiedId
   {
     get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
+    set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -110,7 +110,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? InsertBeforeQualifiedId
   {
     get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
+    set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -122,7 +122,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private String? _Label;
 
@@ -134,7 +134,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -158,7 +158,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -182,7 +182,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? GetStyle
   {
     get => GetStringProperty(ref _GetStyle, GetBackstageElement()?.GetStyle);
-    set => UpdateStringField(ref _GetStyle, value);
+    set => UpdateField(ref _GetStyle, value);
   }
   private String? _GetStyle;
 
@@ -194,7 +194,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? HelperText
   {
     get => GetStringProperty(ref _HelperText, GetBackstageElement()?.HelperText);
-    set => UpdateStringField(ref _HelperText, value);
+    set => UpdateField(ref _HelperText, value);
   }
   private String? _HelperText;
 
@@ -206,7 +206,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? GetHelperText
   {
     get => GetStringProperty(ref _GetHelperText, GetBackstageElement()?.GetHelperText);
-    set => UpdateStringField(ref _GetHelperText, value);
+    set => UpdateField(ref _GetHelperText, value);
   }
   private String? _GetHelperText;
 
@@ -230,7 +230,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   public String? GetShowLabel
   {
     get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value);
+    set => UpdateField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 }

@@ -34,7 +34,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -46,7 +46,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -58,7 +58,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -82,7 +82,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   public String? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private String? _Label;
 
@@ -94,7 +94,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   public String? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 }

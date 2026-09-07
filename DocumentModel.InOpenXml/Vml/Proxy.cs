@@ -42,7 +42,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   public string? ShapeReference
   {
     get => GetStringProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
-    set => UpdateStringField(ref _ShapeReference, value);
+    set => UpdateField(ref _ShapeReference, value);
   }
 
   private string? _ShapeReference;

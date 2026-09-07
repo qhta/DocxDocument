@@ -16,7 +16,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
   private string? _Name;
 
@@ -28,7 +28,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public string? Reference
   {
     get => GetStringProperty(ref _Reference, GetBackstageElement()?.Reference);
-    set => UpdateStringField(ref _Reference, value);
+    set => UpdateField(ref _Reference, value);
   }
   private string? _Reference;
 

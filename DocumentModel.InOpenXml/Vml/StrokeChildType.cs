@@ -42,7 +42,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? Weight
   {
     get => GetStringProperty(ref _Weight, GetBackstageElement()?.Weight);
-    set => UpdateStringField(ref _Weight, value);
+    set => UpdateField(ref _Weight, value);
   }
 
   private string? _Weight;
@@ -81,7 +81,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? Opacity
   {
     get => GetStringProperty(ref _Opacity, GetBackstageElement()?.Opacity);
-    set => UpdateStringField(ref _Opacity, value);
+    set => UpdateField(ref _Opacity, value);
   }
 
   private string? _Opacity;
@@ -146,7 +146,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? DashStyle
   {
     get => GetStringProperty(ref _DashStyle, GetBackstageElement()?.DashStyle);
-    set => UpdateStringField(ref _DashStyle, value);
+    set => UpdateField(ref _DashStyle, value);
   }
 
   private string? _DashStyle;
@@ -185,7 +185,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? Source
   {
     get => GetStringProperty(ref _Source, GetBackstageElement()?.Source);
-    set => UpdateStringField(ref _Source, value);
+    set => UpdateField(ref _Source, value);
   }
 
   private string? _Source;
@@ -211,7 +211,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? ImageSize
   {
     get => GetStringProperty(ref _ImageSize, GetBackstageElement()?.ImageSize);
-    set => UpdateStringField(ref _ImageSize, value);
+    set => UpdateField(ref _ImageSize, value);
   }
 
   private string? _ImageSize;
@@ -315,7 +315,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? Href
   {
     get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
-    set => UpdateStringField(ref _Href, value);
+    set => UpdateField(ref _Href, value);
   }
 
   private string? _Href;
@@ -328,7 +328,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? AlternateImageReference
   {
     get => GetStringProperty(ref _AlternateImageReference, GetBackstageElement()?.AlternateImageReference);
-    set => UpdateStringField(ref _AlternateImageReference, value);
+    set => UpdateField(ref _AlternateImageReference, value);
   }
 
   private string? _AlternateImageReference;
@@ -341,7 +341,7 @@ public partial class StrokeChildType: ModelElement<DXVO.StrokeChildType>
   public string? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
 
   private string? _Title;

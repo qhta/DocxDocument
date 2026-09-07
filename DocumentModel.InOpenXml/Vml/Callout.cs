@@ -42,7 +42,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Type
   {
     get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value);
+    set => UpdateField(ref _Type, value);
   }
 
   private string? _Type;
@@ -55,7 +55,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Gap
   {
     get => GetStringProperty(ref _Gap, GetBackstageElement()?.Gap);
-    set => UpdateStringField(ref _Gap, value);
+    set => UpdateField(ref _Gap, value);
   }
 
   private string? _Gap;
@@ -94,7 +94,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Drop
   {
     get => GetStringProperty(ref _Drop, GetBackstageElement()?.Drop);
-    set => UpdateStringField(ref _Drop, value);
+    set => UpdateField(ref _Drop, value);
   }
 
   private string? _Drop;
@@ -107,7 +107,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Distance
   {
     get => GetStringProperty(ref _Distance, GetBackstageElement()?.Distance);
-    set => UpdateStringField(ref _Distance, value);
+    set => UpdateField(ref _Distance, value);
   }
 
   private string? _Distance;
@@ -133,7 +133,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   public string? Length
   {
     get => GetStringProperty(ref _Length, GetBackstageElement()?.Length);
-    set => UpdateStringField(ref _Length, value);
+    set => UpdateField(ref _Length, value);
   }
 
   private string? _Length;

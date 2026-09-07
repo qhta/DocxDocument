@@ -18,7 +18,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Image
   {
     get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value);
+    set => UpdateField(ref _Image, value);
   }
   private String? _Image;
 
@@ -30,7 +30,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? ImageMso
   {
     get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value);
+    set => UpdateField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -42,7 +42,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetImage
   {
     get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateStringField(ref _GetImage, value);
+    set => UpdateField(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -54,7 +54,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Description
   {
     get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateStringField(ref _Description, value);
+    set => UpdateField(ref _Description, value);
   }
   private String? _Description;
 
@@ -66,7 +66,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetDescription
   {
     get => GetStringProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
-    set => UpdateStringField(ref _GetDescription, value);
+    set => UpdateField(ref _GetDescription, value);
   }
   private String? _GetDescription;
 
@@ -78,7 +78,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -90,7 +90,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -102,7 +102,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -114,7 +114,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? OnAction
   {
     get => GetStringProperty(ref _OnAction, GetBackstageElement()?.OnAction);
-    set => UpdateStringField(ref _OnAction, value);
+    set => UpdateField(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -126,7 +126,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetPressed
   {
     get => GetStringProperty(ref _GetPressed, GetBackstageElement()?.GetPressed);
-    set => UpdateStringField(ref _GetPressed, value);
+    set => UpdateField(ref _GetPressed, value);
   }
   private String? _GetPressed;
 
@@ -150,7 +150,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetEnabled
   {
     get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value);
+    set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -162,7 +162,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private String? _Label;
 
@@ -174,7 +174,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -198,7 +198,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -210,7 +210,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? Keytip
   {
     get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value);
+    set => UpdateField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -222,7 +222,7 @@ public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageM
   public String? GetKeytip
   {
     get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value);
+    set => UpdateField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 }

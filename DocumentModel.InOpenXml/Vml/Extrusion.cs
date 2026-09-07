@@ -68,7 +68,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? ViewpointOrigin
   {
     get => GetStringProperty(ref _ViewpointOrigin, GetBackstageElement()?.ViewpointOrigin);
-    set => UpdateStringField(ref _ViewpointOrigin, value);
+    set => UpdateField(ref _ViewpointOrigin, value);
   }
 
   private string? _ViewpointOrigin;
@@ -81,7 +81,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Viewpoint
   {
     get => GetStringProperty(ref _Viewpoint, GetBackstageElement()?.Viewpoint);
-    set => UpdateStringField(ref _Viewpoint, value);
+    set => UpdateField(ref _Viewpoint, value);
   }
 
   private string? _Viewpoint;
@@ -107,7 +107,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? SkewAmount
   {
     get => GetStringProperty(ref _SkewAmount, GetBackstageElement()?.SkewAmount);
-    set => UpdateStringField(ref _SkewAmount, value);
+    set => UpdateField(ref _SkewAmount, value);
   }
 
   private string? _SkewAmount;
@@ -120,7 +120,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? ForceDepth
   {
     get => GetStringProperty(ref _ForceDepth, GetBackstageElement()?.ForceDepth);
-    set => UpdateStringField(ref _ForceDepth, value);
+    set => UpdateField(ref _ForceDepth, value);
   }
 
   private string? _ForceDepth;
@@ -133,7 +133,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? BackDepth
   {
     get => GetStringProperty(ref _BackDepth, GetBackstageElement()?.BackDepth);
-    set => UpdateStringField(ref _BackDepth, value);
+    set => UpdateField(ref _BackDepth, value);
   }
 
   private string? _BackDepth;
@@ -146,7 +146,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Orientation
   {
     get => GetStringProperty(ref _Orientation, GetBackstageElement()?.Orientation);
-    set => UpdateStringField(ref _Orientation, value);
+    set => UpdateField(ref _Orientation, value);
   }
 
   private string? _Orientation;
@@ -198,7 +198,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? RotationCenter
   {
     get => GetStringProperty(ref _RotationCenter, GetBackstageElement()?.RotationCenter);
-    set => UpdateStringField(ref _RotationCenter, value);
+    set => UpdateField(ref _RotationCenter, value);
   }
 
   private string? _RotationCenter;
@@ -211,7 +211,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? RotationAngle
   {
     get => GetStringProperty(ref _RotationAngle, GetBackstageElement()?.RotationAngle);
-    set => UpdateStringField(ref _RotationAngle, value);
+    set => UpdateField(ref _RotationAngle, value);
   }
 
   private string? _RotationAngle;
@@ -263,7 +263,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Diffusity
   {
     get => GetStringProperty(ref _Diffusity, GetBackstageElement()?.Diffusity);
-    set => UpdateStringField(ref _Diffusity, value);
+    set => UpdateField(ref _Diffusity, value);
   }
 
   private string? _Diffusity;
@@ -289,7 +289,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Edge
   {
     get => GetStringProperty(ref _Edge, GetBackstageElement()?.Edge);
-    set => UpdateStringField(ref _Edge, value);
+    set => UpdateField(ref _Edge, value);
   }
 
   private string? _Edge;
@@ -302,7 +302,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Facet
   {
     get => GetStringProperty(ref _Facet, GetBackstageElement()?.Facet);
-    set => UpdateStringField(ref _Facet, value);
+    set => UpdateField(ref _Facet, value);
   }
 
   private string? _Facet;
@@ -328,7 +328,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? Brightness
   {
     get => GetStringProperty(ref _Brightness, GetBackstageElement()?.Brightness);
-    set => UpdateStringField(ref _Brightness, value);
+    set => UpdateField(ref _Brightness, value);
   }
 
   private string? _Brightness;
@@ -341,7 +341,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? LightPosition
   {
     get => GetStringProperty(ref _LightPosition, GetBackstageElement()?.LightPosition);
-    set => UpdateStringField(ref _LightPosition, value);
+    set => UpdateField(ref _LightPosition, value);
   }
 
   private string? _LightPosition;
@@ -354,7 +354,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? LightLevel
   {
     get => GetStringProperty(ref _LightLevel, GetBackstageElement()?.LightLevel);
-    set => UpdateStringField(ref _LightLevel, value);
+    set => UpdateField(ref _LightLevel, value);
   }
 
   private string? _LightLevel;
@@ -380,7 +380,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? LightPosition2
   {
     get => GetStringProperty(ref _LightPosition2, GetBackstageElement()?.LightPosition2);
-    set => UpdateStringField(ref _LightPosition2, value);
+    set => UpdateField(ref _LightPosition2, value);
   }
 
   private string? _LightPosition2;
@@ -393,7 +393,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   public string? LightLevel2
   {
     get => GetStringProperty(ref _LightLevel2, GetBackstageElement()?.LightLevel2);
-    set => UpdateStringField(ref _LightLevel2, value);
+    set => UpdateField(ref _LightLevel2, value);
   }
 
   private string? _LightLevel2;

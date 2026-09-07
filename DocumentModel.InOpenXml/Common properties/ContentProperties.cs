@@ -101,7 +101,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Template
   {
     get => GetStringProperty(ref _Template, OpenXmlProperties?.Template);
-    set => UpdateStringField(ref _Template, value);
+    set => UpdateField(ref _Template, value);
   }
   private string? _Template;
 
@@ -115,7 +115,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Manager
   {
     get => GetStringProperty(ref _Manager, OpenXmlProperties?.Manager);
-    set => UpdateStringField(ref _Manager, value);
+    set => UpdateField(ref _Manager, value);
   }
   private string? _Manager;
 
@@ -129,7 +129,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Company
   {
     get => GetStringProperty(ref _Company, OpenXmlProperties?.Company);
-    set => UpdateStringField(ref _Company, value);
+    set => UpdateField(ref _Company, value);
   }
   private string? _Company;
 
@@ -144,7 +144,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? PresentationFormat
   {
     get => GetStringProperty(ref _PresentationFormat, OpenXmlProperties?.PresentationFormat);
-    set => UpdateStringField(ref _PresentationFormat, value);
+    set => UpdateField(ref _PresentationFormat, value);
   }
   private string? _PresentationFormat;
 
@@ -235,7 +235,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? HyperlinkBase
   {
     get => GetStringProperty(ref _HyperlinkBase, OpenXmlProperties?.HyperlinkBase);
-    set => UpdateStringField(ref _HyperlinkBase, value);
+    set => UpdateField(ref _HyperlinkBase, value);
   }
   private string? _HyperlinkBase;
 
@@ -317,7 +317,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Application
   {
     get => GetStringProperty(ref _Application, OpenXmlProperties?.Application);
-    set => UpdateStringField(ref _Application, value);
+    set => UpdateField(ref _Application, value);
   }
   private string? _Application;
 
@@ -333,7 +333,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? ApplicationVersion
   {
     get => GetStringProperty(ref _ApplicationVersion, OpenXmlProperties?.ApplicationVersion);
-    set => UpdateStringField(ref _ApplicationVersion, value);
+    set => UpdateField(ref _ApplicationVersion, value);
   }
   private string? _ApplicationVersion;
 }

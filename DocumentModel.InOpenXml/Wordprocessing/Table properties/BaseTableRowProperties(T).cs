@@ -97,7 +97,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.DivId))]
-  public string? DivId { get => _DivId; set => UpdateStringField(ref _DivId, value); }
+  public string? DivId { get => _DivId; set => UpdateField(ref _DivId, value); }
   private string? _DivId;
 
   /// <summary>

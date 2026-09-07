@@ -16,7 +16,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? ModelId
   {
     get => GetStringProperty(ref _ModelId, GetBackstageElement()?.ModelId);
-    set => UpdateStringField(ref _ModelId, value);
+    set => UpdateField(ref _ModelId, value);
   }
 
   private string? _ModelId;
@@ -42,7 +42,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? SourceId
   {
     get => GetStringProperty(ref _SourceId, GetBackstageElement()?.SourceId);
-    set => UpdateStringField(ref _SourceId, value);
+    set => UpdateField(ref _SourceId, value);
   }
 
   private string? _SourceId;
@@ -55,7 +55,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? DestinationId
   {
     get => GetStringProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
-    set => UpdateStringField(ref _DestinationId, value);
+    set => UpdateField(ref _DestinationId, value);
   }
 
   private string? _DestinationId;
@@ -94,7 +94,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? ParentTransitionId
   {
     get => GetStringProperty(ref _ParentTransitionId, GetBackstageElement()?.ParentTransitionId);
-    set => UpdateStringField(ref _ParentTransitionId, value);
+    set => UpdateField(ref _ParentTransitionId, value);
   }
 
   private string? _ParentTransitionId;
@@ -107,7 +107,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? SiblingTransitionId
   {
     get => GetStringProperty(ref _SiblingTransitionId, GetBackstageElement()?.SiblingTransitionId);
-    set => UpdateStringField(ref _SiblingTransitionId, value);
+    set => UpdateField(ref _SiblingTransitionId, value);
   }
 
   private string? _SiblingTransitionId;
@@ -120,7 +120,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   public string? PresentationId
   {
     get => GetStringProperty(ref _PresentationId, GetBackstageElement()?.PresentationId);
-    set => UpdateStringField(ref _PresentationId, value);
+    set => UpdateField(ref _PresentationId, value);
   }
 
   private string? _PresentationId;

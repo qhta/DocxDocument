@@ -53,7 +53,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public string? FieldData
   {
     get => GetStringProperty(ref _FieldData, GetBackstageElement()?.FieldData);
-    set => UpdateStringField(ref _FieldData, value);
+    set => UpdateField(ref _FieldData, value);
   }
   private string? _FieldData;
 

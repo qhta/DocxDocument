@@ -237,7 +237,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   public string? BulletFont
   {
     get => GetElement<string, DXD.BulletFont>(ref _BulletFont, GetBackstageElement());
-    set => UpdateStringField(ref _BulletFont, value);
+    set => UpdateField(ref _BulletFont, value);
   }
 
   private string? _BulletFont;

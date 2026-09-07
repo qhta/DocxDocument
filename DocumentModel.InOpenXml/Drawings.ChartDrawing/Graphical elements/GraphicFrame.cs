@@ -24,7 +24,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   public string? Macro
   {
     get => GetStringProperty(ref _Macro, GetBackstageElement()?.Macro);
-    set => UpdateStringField(ref _Macro, value);
+    set => UpdateField(ref _Macro, value);
   }
 
   private string? _Macro;

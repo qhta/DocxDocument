@@ -13,7 +13,7 @@ public class WebExtension : Extension
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.Id))]
- public string? Id { get => _Id; set => UpdateStringField(ref _Id, value); }
+ public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
  private string? _Id;
 
  /// <summary>

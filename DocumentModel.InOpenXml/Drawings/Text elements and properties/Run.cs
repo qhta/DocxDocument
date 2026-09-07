@@ -29,7 +29,7 @@ public partial class Run: ModelElement<DXD.Run>
   public string? Text
   {
     get => GetStringProperty(ref _Text, GetBackstageElement()?.Text);
-    set => UpdateStringField(ref _Text, value);
+    set => UpdateField(ref _Text, value);
   }
 
   private string? _Text;

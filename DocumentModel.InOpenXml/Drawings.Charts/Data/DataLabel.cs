@@ -200,7 +200,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   public string? Separator
   {
     get => GetElement<string, DXDC.Separator>(ref _Separator, GetBackstageElement());
-    set => UpdateStringField(ref _Separator, value);
+    set => UpdateField(ref _Separator, value);
   }
 
   private string? _Separator;

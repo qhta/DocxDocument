@@ -30,7 +30,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   public string? FrameName
   {
     get => GetStringProperty(ref _FrameName, GetBackstageElement()?.FrameName);
-    set => UpdateStringField(ref _FrameName, value);
+    set => UpdateField(ref _FrameName, value);
   }
 
   private string? _FrameName;

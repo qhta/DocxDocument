@@ -43,6 +43,7 @@ public partial class Bibliography : ModelElement
   public Sources? CurrentList { get => _CurrentList; set => UpdateField(ref _CurrentList, value); }
   private Sources? _CurrentList;
   #endregion
+
   #region Bibliography GroupStyle and Formatting
   /// <summary>
   ///   Gets or sets the bibliographic style used for formatting citations and bibliography.
@@ -51,7 +52,7 @@ public partial class Bibliography : ModelElement
   ///   Common styles include APA, MLA, Chicago, Turabian, IEEE, etc.
   ///   The style determines how citations appear in-text and how the bibliography is formatted.
   /// </remarks>
-  public string? BibliographyStyle { get => _BibliographyStyle; set => UpdateStringField(ref _BibliographyStyle, value); }
+  public string? BibliographyStyle { get => _BibliographyStyle; set => UpdateField(ref _BibliographyStyle, value); }
   private string? _BibliographyStyle;
 
   /// <summary>

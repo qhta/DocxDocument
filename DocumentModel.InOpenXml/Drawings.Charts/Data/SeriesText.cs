@@ -30,7 +30,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   public string? NumericValue
   {
     get => GetStringProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
-    set => UpdateStringField(ref _NumericValue, value);
+    set => UpdateField(ref _NumericValue, value);
   }
 
   private string? _NumericValue;

@@ -27,7 +27,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public String? OnLoad
   {
     get => GetStringProperty(ref _OnLoad, GetBackstageElement()?.OnLoad);
-    set => UpdateStringField(ref _OnLoad, value);
+    set => UpdateField(ref _OnLoad, value);
   }
   private String? _OnLoad;
 
@@ -39,7 +39,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   public String? LoadImage
   {
     get => GetStringProperty(ref _LoadImage, GetBackstageElement()?.LoadImage);
-    set => UpdateStringField(ref _LoadImage, value);
+    set => UpdateField(ref _LoadImage, value);
   }
   private String? _LoadImage;
 

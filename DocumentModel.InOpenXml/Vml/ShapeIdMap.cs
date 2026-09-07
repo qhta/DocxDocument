@@ -29,7 +29,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   public string? Data
   {
     get => GetStringProperty(ref _Data, GetBackstageElement()?.Data);
-    set => UpdateStringField(ref _Data, value);
+    set => UpdateField(ref _Data, value);
   }
 
   private string? _Data;

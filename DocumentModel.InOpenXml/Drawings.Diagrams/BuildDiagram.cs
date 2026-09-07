@@ -16,7 +16,7 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
   public string? Build
   {
     get => GetStringProperty(ref _Build, GetBackstageElement()?.Build);
-    set => UpdateStringField(ref _Build, value);
+    set => UpdateField(ref _Build, value);
   }
 
   private string? _Build;

@@ -16,7 +16,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;
@@ -120,7 +120,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   public string? Argument
   {
     get => GetStringProperty(ref _Argument, GetBackstageElement()?.Argument);
-    set => UpdateStringField(ref _Argument, value);
+    set => UpdateField(ref _Argument, value);
   }
 
   private string? _Argument;
@@ -146,7 +146,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   public string? Val
   {
     get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateStringField(ref _Val, value);
+    set => UpdateField(ref _Val, value);
   }
 
   private string? _Val;

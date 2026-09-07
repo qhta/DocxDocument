@@ -30,7 +30,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public string? DateFormat
   {
     get => GetStringProperty(ref _DateFormat, GetBackstageElement()?.DateFormat);
-    set => UpdateStringField(ref _DateFormat, value);
+    set => UpdateField(ref _DateFormat, value);
   }
 
   private string? _DateFormat;
@@ -43,7 +43,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   public string? LanguageId
   {
     get => GetStringProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
-    set => UpdateStringField(ref _LanguageId, value);
+    set => UpdateField(ref _LanguageId, value);
   }
 
   private string? _LanguageId;

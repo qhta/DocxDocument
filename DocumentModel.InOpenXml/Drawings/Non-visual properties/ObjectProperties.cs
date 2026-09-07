@@ -16,7 +16,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -42,7 +42,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   public string? LinkType
   {
     get => GetStringProperty(ref _LinkType, GetBackstageElement()?.LinkType);
-    set => UpdateStringField(ref _LinkType, value);
+    set => UpdateField(ref _LinkType, value);
   }
 
   private string? _LinkType;

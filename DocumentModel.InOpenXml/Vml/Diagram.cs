@@ -120,7 +120,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public string? ConstrainBounds
   {
     get => GetStringProperty(ref _ConstrainBounds, GetBackstageElement()?.ConstrainBounds);
-    set => UpdateStringField(ref _ConstrainBounds, value);
+    set => UpdateField(ref _ConstrainBounds, value);
   }
 
   private string? _ConstrainBounds;

@@ -505,7 +505,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateStringField(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
+  protected void UpdateField(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = null;

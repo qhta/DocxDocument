@@ -17,7 +17,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   public string? Link
   {
     get => GetStringProperty(ref _Link, GetBackstageElement()?.Link);
-    set => UpdateStringField(ref _Link, value);
+    set => UpdateField(ref _Link, value);
   }
 
   private string? _Link;

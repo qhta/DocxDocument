@@ -50,7 +50,7 @@ public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuer
   public string? EntityId
   {
     get => GetStringProperty(ref _EntityId, GetBackstageElement()?.EntityId);
-    set => UpdateStringField(ref _EntityId, value);
+    set => UpdateField(ref _EntityId, value);
   }
 
   private string? _EntityId;

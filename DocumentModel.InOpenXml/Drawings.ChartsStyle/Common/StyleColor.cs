@@ -12,7 +12,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.StyleColor.Val))]
-  public string? Val { get => _Val; set => UpdateStringField(ref _Val, value); }
+  public string? Val { get => _Val; set => UpdateField(ref _Val, value); }
   private string? _Val;
 
   /// <summary>

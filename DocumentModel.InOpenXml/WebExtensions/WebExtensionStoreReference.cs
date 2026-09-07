@@ -16,7 +16,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Version
   {
     get => GetStringProperty(ref _Version, GetBackstageElement()?.Version);
-    set => UpdateStringField(ref _Version, value);
+    set => UpdateField(ref _Version, value);
   }
   private string? _Version;
 
@@ -40,7 +40,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Store
   {
     get => GetStringProperty(ref _Store, GetBackstageElement()?.Store);
-    set => UpdateStringField(ref _Store, value);
+    set => UpdateField(ref _Store, value);
   }
   private string? _Store;
 
@@ -52,7 +52,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? StoreType
   {
     get => GetStringProperty(ref _StoreType, GetBackstageElement()?.StoreType);
-    set => UpdateStringField(ref _StoreType, value);
+    set => UpdateField(ref _StoreType, value);
   }
   private string? _StoreType;
 

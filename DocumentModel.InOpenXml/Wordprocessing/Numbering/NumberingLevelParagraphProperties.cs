@@ -13,6 +13,6 @@ public partial class NumberingLevelParagraphProperties : BaseParagraphProperties
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.PreviousParagraphProperties.ParagraphStyleId))]
-  public string? ParagraphStyleId { get => _ParagraphStyleId; set => UpdateStringField(ref _ParagraphStyleId, value); }
+  public string? ParagraphStyleId { get => _ParagraphStyleId; set => UpdateField(ref _ParagraphStyleId, value); }
   private string? _ParagraphStyleId;
 }

@@ -41,7 +41,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   public string? SdtAlias
   {
     get => GetElement<string, DXW.SdtAlias>(ref _SdtAlias, GetBackstageElement());
-    set => UpdateStringField(ref _SdtAlias, value);
+    set => UpdateField(ref _SdtAlias, value);
   }
   private string? _SdtAlias;
 
@@ -113,7 +113,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   public string? Tag
   {
     get => GetElement<string, DXW.Tag>(ref _Tag, GetBackstageElement());
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private string? _Tag;
 

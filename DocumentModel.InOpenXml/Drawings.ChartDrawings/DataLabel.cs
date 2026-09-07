@@ -109,7 +109,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   public string? SeparatorXsdString
   {
     get => GetStringProperty(ref _SeparatorXsdString, GetBackstageElement()?.SeparatorXsdstring);
-    set => UpdateStringField(ref _SeparatorXsdString, value);
+    set => UpdateField(ref _SeparatorXsdString, value);
   }
 
   private string? _SeparatorXsdString;

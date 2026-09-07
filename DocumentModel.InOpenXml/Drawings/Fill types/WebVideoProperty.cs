@@ -10,7 +10,7 @@ public partial class WebVideoProperty : ModelElement<DXO13WD.WebVideoProperty>
   /// <summary>
   /// Gets or sets the embedded HTML markup used to render the web video.
   /// </summary>
-  public string? EmbeddedHtml { get => _EmbeddedHtml; set => UpdateStringField(ref _EmbeddedHtml, value); }
+  public string? EmbeddedHtml { get => _EmbeddedHtml; set => UpdateField(ref _EmbeddedHtml, value); }
   private string? _EmbeddedHtml;
 
   /// <summary>

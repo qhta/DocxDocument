@@ -65,7 +65,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public string? EntityName
   {
     get => GetStringProperty(ref _EntityName, GetBackstageElement()?.EntityName);
-    set => UpdateStringField(ref _EntityName, value);
+    set => UpdateField(ref _EntityName, value);
   }
 
   private string? _EntityName;

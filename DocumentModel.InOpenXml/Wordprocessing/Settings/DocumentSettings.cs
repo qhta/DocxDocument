@@ -296,7 +296,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? ClickAndTypeStyle
   {
     get => GetElement<string?, DXW.ClickAndTypeStyle>(ref _ClickAndTypeStyle, GetBackstageElement());
-    set => UpdateStringField(ref _ClickAndTypeStyle, value);
+    set => UpdateField(ref _ClickAndTypeStyle, value);
   }
   private string? _ClickAndTypeStyle;
 
@@ -344,7 +344,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? DecimalSymbol
   {
     get => GetElement<string?, DXW.DecimalSymbol>(ref _DecimalSymbol, GetBackstageElement());
-    set => UpdateStringField(ref _DecimalSymbol, value);
+    set => UpdateField(ref _DecimalSymbol, value);
   }
   private string? _DecimalSymbol;
 
@@ -360,7 +360,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? DefaultTableStyle
   {
     get => GetElement<string?, DXW.DefaultTableStyle>(ref _DefaultTableStyle, GetBackstageElement());
-    set => UpdateStringField(ref _DefaultTableStyle, value);
+    set => UpdateField(ref _DefaultTableStyle, value);
   }
   private string? _DefaultTableStyle;
 
@@ -899,7 +899,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   public string? ListSeparator
   {
     get => GetElement<string?, DXW.ListSeparator>(ref _ListSeparator, GetBackstageElement());
-    set => UpdateStringField(ref _ListSeparator, value);
+    set => UpdateField(ref _ListSeparator, value);
   }
   private string? _ListSeparator;
 

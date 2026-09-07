@@ -17,7 +17,7 @@ public partial class
   public string? AutoBulletPrefix
   {
     get => GetStringProperty(ref _AutoBulletPrefix, GetBackstageElement()?.AutoBulletPrefix);
-    set => UpdateStringField(ref _AutoBulletPrefix, value);
+    set => UpdateField(ref _AutoBulletPrefix, value);
   }
 
   private string? _AutoBulletPrefix;

@@ -18,7 +18,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -30,7 +30,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -42,7 +42,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -54,7 +54,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? InsertAfterMso
   {
     get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value);
+    set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -66,7 +66,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? InsertBeforeMso
   {
     get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value);
+    set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -78,7 +78,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? InsertAfterQualifiedId
   {
     get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
+    set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -90,7 +90,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? InsertBeforeQualifiedId
   {
     get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
+    set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -102,7 +102,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
   private String? _Title;
 
@@ -114,7 +114,7 @@ public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
   public String? GetTitle
   {
     get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
-    set => UpdateStringField(ref _GetTitle, value);
+    set => UpdateField(ref _GetTitle, value);
   }
   private String? _GetTitle;
 }

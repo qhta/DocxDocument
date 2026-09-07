@@ -29,8 +29,9 @@ CLASS_RE = re.compile(
 # Public property with inline body: public Type Name { ... }
 # Excludes methods by requiring no '(' before '{'
 PROPERTY_RE = re.compile(
-    r'\bpublic\s+(?!class\b|struct\b|interface\b|enum\b)'
-    r'[^;{}()\n]+\s+([A-Za-z_]\w*)\s*'
+    r'\bpublic\s+'
+    r'(?!\s*(?:partial\s+|abstract\s+|sealed\s+)*(?:class|struct|interface|enum)\b)'
+    r'[^:;{}()\n]+\s+([A-Za-z_]\w*)\s*'
     r'\{(?P<body>[^{}]*(?:\{[^{}]*\}[^{}]*)*)\}',
     re.DOTALL
 )

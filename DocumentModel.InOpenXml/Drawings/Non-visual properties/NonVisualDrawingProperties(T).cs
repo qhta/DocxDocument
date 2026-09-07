@@ -18,7 +18,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Name))]
- public string? Name { get => _Name; set => UpdateStringField(ref _Name, value); }
+ public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
  private string? _Name;
 
  /// <summary>
@@ -26,7 +26,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Description))]
- public string? Description { get => _Description; set => UpdateStringField(ref _Description, value); }
+ public string? Description { get => _Description; set => UpdateField(ref _Description, value); }
  private string? _Description;
 
  /// <summary>
@@ -42,7 +42,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Title))]
- public string? Title { get => _Title; set => UpdateStringField(ref _Title, value); }
+ public string? Title { get => _Title; set => UpdateField(ref _Title, value); }
  private string? _Title;
 
  /// <summary>

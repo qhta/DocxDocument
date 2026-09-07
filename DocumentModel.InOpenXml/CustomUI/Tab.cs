@@ -24,7 +24,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -36,7 +36,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -48,7 +48,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -60,7 +60,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? IdMso
   {
     get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value);
+    set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -72,7 +72,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private String? _Label;
 
@@ -84,7 +84,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -96,7 +96,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? InsertAfterMso
   {
     get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value);
+    set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -108,7 +108,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? InsertBeforeMso
   {
     get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value);
+    set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -120,7 +120,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? InsertAfterQualifiedId
   {
     get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
+    set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -132,7 +132,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? InsertBeforeQualifiedId
   {
     get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
+    set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -156,7 +156,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -168,7 +168,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? Keytip
   {
     get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value);
+    set => UpdateField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -180,7 +180,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   public String? GetKeytip
   {
     get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value);
+    set => UpdateField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 }

@@ -12,7 +12,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.Id))]
-  public string? Id { get => _Id; set => UpdateStringField(ref _Id, value); }
+  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private string? _Id;
 
   /// <summary>
@@ -20,7 +20,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.ChromAKey))]
-  public string? ChromAKey { get => _ChromAKey; set => UpdateStringField(ref _ChromAKey, value); }
+  public string? ChromAKey { get => _ChromAKey; set => UpdateField(ref _ChromAKey, value); }
   private string? _ChromAKey;
 
   /// <summary>
@@ -28,7 +28,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.CropLeft))]
-  public string? CropLeft { get => _CropLeft; set => UpdateStringField(ref _CropLeft, value); }
+  public string? CropLeft { get => _CropLeft; set => UpdateField(ref _CropLeft, value); }
   private string? _CropLeft;
 
   /// <summary>
@@ -36,7 +36,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.CropTop))]
-  public string? CropTop { get => _CropTop; set => UpdateStringField(ref _CropTop, value); }
+  public string? CropTop { get => _CropTop; set => UpdateField(ref _CropTop, value); }
   private string? _CropTop;
 
   /// <summary>
@@ -44,7 +44,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.CropRight))]
-  public string? CropRight { get => _CropRight; set => UpdateStringField(ref _CropRight, value); }
+  public string? CropRight { get => _CropRight; set => UpdateField(ref _CropRight, value); }
   private string? _CropRight;
 
   /// <summary>
@@ -52,7 +52,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.CropBottom))]
-  public string? CropBottom { get => _CropBottom; set => UpdateStringField(ref _CropBottom, value); }
+  public string? CropBottom { get => _CropBottom; set => UpdateField(ref _CropBottom, value); }
   private string? _CropBottom;
 
   /// <summary>
@@ -60,7 +60,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.Gain))]
-  public string? Gain { get => _Gain; set => UpdateStringField(ref _Gain, value); }
+  public string? Gain { get => _Gain; set => UpdateField(ref _Gain, value); }
   private string? _Gain;
 
   /// <summary>
@@ -68,7 +68,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.BlackLevel))]
-  public string? BlackLevel { get => _BlackLevel; set => UpdateStringField(ref _BlackLevel, value); }
+  public string? BlackLevel { get => _BlackLevel; set => UpdateField(ref _BlackLevel, value); }
   private string? _BlackLevel;
 
   /// <summary>
@@ -76,7 +76,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.Gamma))]
-  public string? Gamma { get => _Gamma; set => UpdateStringField(ref _Gamma, value); }
+  public string? Gamma { get => _Gamma; set => UpdateField(ref _Gamma, value); }
   private string? _Gamma;
 
   /// <summary>
@@ -116,7 +116,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.Title))]
-  public string? Title { get => _Title; set => UpdateStringField(ref _Title, value); }
+  public string? Title { get => _Title; set => UpdateField(ref _Title, value); }
   private string? _Title;
 
   /// <summary>
@@ -132,7 +132,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.RelId))]
-  public string? RelId { get => _RelId; set => UpdateStringField(ref _RelId, value); }
+  public string? RelId { get => _RelId; set => UpdateField(ref _RelId, value); }
   private string? _RelId;
 
   /// <summary>
@@ -140,7 +140,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.RelationshipId))]
-  public string? RelationshipId { get => _RelationshipId; set => UpdateStringField(ref _RelationshipId, value); }
+  public string? RelationshipId { get => _RelationshipId; set => UpdateField(ref _RelationshipId, value); }
   private string? _RelationshipId;
 
   /// <summary>
@@ -148,7 +148,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.Picture))]
-  public string? Picture { get => _Picture; set => UpdateStringField(ref _Picture, value); }
+  public string? Picture { get => _Picture; set => UpdateField(ref _Picture, value); }
   private string? _Picture;
 
   /// <summary>
@@ -156,6 +156,6 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.ImageData.RelHref))]
-  public string? RelHref { get => _RelHref; set => UpdateStringField(ref _RelHref, value); }
+  public string? RelHref { get => _RelHref; set => UpdateField(ref _RelHref, value); }
   private string? _RelHref;
 }

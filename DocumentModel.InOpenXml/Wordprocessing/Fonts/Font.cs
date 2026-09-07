@@ -19,7 +19,7 @@ public partial class Font: ModelElement<DXW.Font>
   public string? Typeface
   {
     get => GetStringProperty(ref _typeface, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _typeface, value);
+    set => UpdateField(ref _typeface, value);
   }
   private string? _typeface;
 

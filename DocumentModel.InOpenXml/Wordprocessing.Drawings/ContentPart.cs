@@ -32,7 +32,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   public string? RelationshipId
   {
     get => GetStringProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
-    set => UpdateStringField(ref _RelationshipId, value);
+    set => UpdateField(ref _RelationshipId, value);
   }
 
   private string? _RelationshipId;

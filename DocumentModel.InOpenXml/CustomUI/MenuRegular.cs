@@ -44,7 +44,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Description
   {
     get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateStringField(ref _Description, value);
+    set => UpdateField(ref _Description, value);
   }
   private String? _Description;
 
@@ -56,7 +56,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetDescription
   {
     get => GetStringProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
-    set => UpdateStringField(ref _GetDescription, value);
+    set => UpdateField(ref _GetDescription, value);
   }
   private String? _GetDescription;
 
@@ -68,7 +68,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private String? _Id;
 
@@ -80,7 +80,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -92,7 +92,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -104,7 +104,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? IdMso
   {
     get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value);
+    set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -116,7 +116,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Image
   {
     get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateStringField(ref _Image, value);
+    set => UpdateField(ref _Image, value);
   }
   private String? _Image;
 
@@ -128,7 +128,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? ImageMso
   {
     get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateStringField(ref _ImageMso, value);
+    set => UpdateField(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -140,7 +140,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetImage
   {
     get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateStringField(ref _GetImage, value);
+    set => UpdateField(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -152,7 +152,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Screentip
   {
     get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value);
+    set => UpdateField(ref _Screentip, value);
   }
   private String? _Screentip;
 
@@ -164,7 +164,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetScreentip
   {
     get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
-    set => UpdateStringField(ref _GetScreentip, value);
+    set => UpdateField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
 
@@ -176,7 +176,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Supertip
   {
     get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value);
+    set => UpdateField(ref _Supertip, value);
   }
   private String? _Supertip;
 
@@ -188,7 +188,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetSupertip
   {
     get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
-    set => UpdateStringField(ref _GetSupertip, value);
+    set => UpdateField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
 
@@ -212,7 +212,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetEnabled
   {
     get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value);
+    set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -224,7 +224,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private String? _Label;
 
@@ -236,7 +236,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -248,7 +248,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? InsertAfterMso
   {
     get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value);
+    set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -260,7 +260,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? InsertBeforeMso
   {
     get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value);
+    set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -272,7 +272,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? InsertAfterQualifiedId
   {
     get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
+    set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -284,7 +284,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? InsertBeforeQualifiedId
   {
     get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
+    set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -308,7 +308,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -320,7 +320,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? Keytip
   {
     get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value);
+    set => UpdateField(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -332,7 +332,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetKeytip
   {
     get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value);
+    set => UpdateField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -356,7 +356,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetShowLabel
   {
     get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value);
+    set => UpdateField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 
@@ -380,7 +380,7 @@ public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
   public String? GetShowImage
   {
     get => GetStringProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
-    set => UpdateStringField(ref _GetShowImage, value);
+    set => UpdateField(ref _GetShowImage, value);
   }
   private String? _GetShowImage;
 }

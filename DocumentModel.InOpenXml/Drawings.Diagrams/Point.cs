@@ -16,7 +16,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ModelId
   {
     get => GetStringProperty(ref _ModelId, GetBackstageElement()?.ModelId);
-    set => UpdateStringField(ref _ModelId, value);
+    set => UpdateField(ref _ModelId, value);
   }
 
   private string? _ModelId;
@@ -42,7 +42,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ConnectionId
   {
     get => GetStringProperty(ref _ConnectionId, GetBackstageElement()?.ConnectionId);
-    set => UpdateStringField(ref _ConnectionId, value);
+    set => UpdateField(ref _ConnectionId, value);
   }
 
   private string? _ConnectionId;

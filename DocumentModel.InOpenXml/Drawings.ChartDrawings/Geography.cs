@@ -64,7 +64,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureLanguage
   {
     get => GetStringProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
-    set => UpdateStringField(ref _CultureLanguage, value);
+    set => UpdateField(ref _CultureLanguage, value);
   }
 
   private string? _CultureLanguage;
@@ -77,7 +77,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureRegion
   {
     get => GetStringProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
-    set => UpdateStringField(ref _CultureRegion, value);
+    set => UpdateField(ref _CultureRegion, value);
   }
 
   private string? _CultureRegion;
@@ -90,7 +90,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? Attribution
   {
     get => GetStringProperty(ref _Attribution, GetBackstageElement()?.Attribution);
-    set => UpdateStringField(ref _Attribution, value);
+    set => UpdateField(ref _Attribution, value);
   }
 
   private string? _Attribution;

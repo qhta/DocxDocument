@@ -10,12 +10,12 @@ public partial class SdtListItem : ModelElement
  /// <summary>
  /// List entry display text, specifying the text shown to users in the combo box.
  /// </summary>
- public string? DisplayText { get => _DisplayText; set => UpdateStringField(ref _DisplayText, value); }
+ public string? DisplayText { get => _DisplayText; set => UpdateField(ref _DisplayText, value); }
  private string? _DisplayText;
 
  /// <summary>
  /// List entry value, specifying the underlying value associated with the display text.
  /// </summary>
- public string? Value { get => _Value; set => UpdateStringField(ref _Value, value); }
+ public string? Value { get => _Value; set => UpdateField(ref _Value, value); }
  private string? _Value;
 }

@@ -71,7 +71,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? ConnectString
   {
     get => GetStringProperty(ref _ConnectString, GetBackstageElement()?.ConnectString);
-    set => UpdateStringField(ref _ConnectString, value);
+    set => UpdateField(ref _ConnectString, value);
   }
 
   private string? _ConnectString;
@@ -84,7 +84,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? Query
   {
     get => GetStringProperty(ref _Query, GetBackstageElement()?.Query);
-    set => UpdateStringField(ref _Query, value);
+    set => UpdateField(ref _Query, value);
   }
 
   private string? _Query;
@@ -149,7 +149,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? AddressFieldName
   {
     get => GetStringProperty(ref _AddressFieldName, GetBackstageElement()?.AddressFieldName);
-    set => UpdateStringField(ref _AddressFieldName, value);
+    set => UpdateField(ref _AddressFieldName, value);
   }
 
   private string? _AddressFieldName;
@@ -162,7 +162,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   public string? MailSubject
   {
     get => GetStringProperty(ref _MailSubject, GetBackstageElement()?.MailSubject);
-    set => UpdateStringField(ref _MailSubject, value);
+    set => UpdateField(ref _MailSubject, value);
   }
 
   private string? _MailSubject;

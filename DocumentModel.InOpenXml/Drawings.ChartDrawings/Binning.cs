@@ -40,7 +40,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   public string? Underflow
   {
     get => GetStringProperty(ref _Underflow, GetBackstageElement()?.Underflow);
-    set => UpdateStringField(ref _Underflow, value);
+    set => UpdateField(ref _Underflow, value);
   }
 
   private string? _Underflow;
@@ -53,7 +53,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   public string? Overflow
   {
     get => GetStringProperty(ref _Overflow, GetBackstageElement()?.Overflow);
-    set => UpdateStringField(ref _Overflow, value);
+    set => UpdateField(ref _Overflow, value);
   }
 
   private string? _Overflow;
@@ -66,7 +66,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   public string? Xsddouble
   {
     get => GetStringProperty(ref _Xsddouble, GetBackstageElement()?.Xsddouble);
-    set => UpdateStringField(ref _Xsddouble, value);
+    set => UpdateField(ref _Xsddouble, value);
   }
 
   private string? _Xsddouble;
@@ -79,7 +79,7 @@ public partial class Binning: ModelElement<DXO16DCD.Binning>
   public string? BinCountXsdunsignedInt
   {
     get => GetStringProperty(ref _BinCountXsdunsignedInt, GetBackstageElement()?.BinCountXsdunsignedInt);
-    set => UpdateStringField(ref _BinCountXsdunsignedInt, value);
+    set => UpdateField(ref _BinCountXsdunsignedInt, value);
   }
 
   private string? _BinCountXsdunsignedInt;

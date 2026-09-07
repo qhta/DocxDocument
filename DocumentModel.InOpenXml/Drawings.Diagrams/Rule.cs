@@ -42,7 +42,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   public string? ForName
   {
     get => GetStringProperty(ref _ForName, GetBackstageElement()?.ForName);
-    set => UpdateStringField(ref _ForName, value);
+    set => UpdateField(ref _ForName, value);
   }
 
   private string? _ForName;

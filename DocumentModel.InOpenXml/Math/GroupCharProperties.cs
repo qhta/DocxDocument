@@ -16,7 +16,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   public string? AccentChar
   {
     get => GetStringProperty(ref _AccentChar, GetBackstageElement()?.AccentChar);
-    set => UpdateStringField(ref _AccentChar, value);
+    set => UpdateField(ref _AccentChar, value);
   }
 
   private string? _AccentChar;

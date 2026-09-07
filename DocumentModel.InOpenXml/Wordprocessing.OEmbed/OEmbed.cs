@@ -11,13 +11,13 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// The URL used for oEmbed, referencing the external media resource to be embedded in the document.
   /// </summary>
-  public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateStringField(ref _OEmbedUrl, value); }
+  public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateField(ref _OEmbedUrl, value); }
   private string? _OEmbedUrl;
 
   /// <summary>
   /// The media type of the embedded content, such as image, video, or rich media.
   /// </summary>
-  public string? MediaType { get => _MediaType; set => UpdateStringField(ref _MediaType, value); }
+  public string? MediaType { get => _MediaType; set => UpdateField(ref _MediaType, value); }
   private string? _MediaType;
 
   /// <summary>

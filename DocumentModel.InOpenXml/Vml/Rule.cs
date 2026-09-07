@@ -16,7 +16,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -55,7 +55,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? ShapeReference
   {
     get => GetStringProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
-    set => UpdateStringField(ref _ShapeReference, value);
+    set => UpdateField(ref _ShapeReference, value);
   }
 
   private string? _ShapeReference;

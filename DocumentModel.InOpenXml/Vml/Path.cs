@@ -16,7 +16,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -29,7 +29,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? Value
   {
     get => GetStringProperty(ref _Value, GetBackstageElement()?.Value);
-    set => UpdateStringField(ref _Value, value);
+    set => UpdateField(ref _Value, value);
   }
 
   private string? _Value;
@@ -42,7 +42,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? Limo
   {
     get => GetStringProperty(ref _Limo, GetBackstageElement()?.Limo);
-    set => UpdateStringField(ref _Limo, value);
+    set => UpdateField(ref _Limo, value);
   }
 
   private string? _Limo;
@@ -55,7 +55,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? TextboxRectangle
   {
     get => GetStringProperty(ref _TextboxRectangle, GetBackstageElement()?.TextboxRectangle);
-    set => UpdateStringField(ref _TextboxRectangle, value);
+    set => UpdateField(ref _TextboxRectangle, value);
   }
 
   private string? _TextboxRectangle;
@@ -172,7 +172,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? ConnectionPoints
   {
     get => GetStringProperty(ref _ConnectionPoints, GetBackstageElement()?.ConnectionPoints);
-    set => UpdateStringField(ref _ConnectionPoints, value);
+    set => UpdateField(ref _ConnectionPoints, value);
   }
 
   private string? _ConnectionPoints;
@@ -185,7 +185,7 @@ public partial class Path: ModelElement<DXV.Path>
   public string? ConnectAngles
   {
     get => GetStringProperty(ref _ConnectAngles, GetBackstageElement()?.ConnectAngles);
-    set => UpdateStringField(ref _ConnectAngles, value);
+    set => UpdateField(ref _ConnectAngles, value);
   }
 
   private string? _ConnectAngles;

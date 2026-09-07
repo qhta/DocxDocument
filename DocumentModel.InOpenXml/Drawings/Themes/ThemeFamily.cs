@@ -25,7 +25,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;
@@ -38,7 +38,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -51,7 +51,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Vid
   {
     get => GetStringProperty(ref _Vid, GetBackstageElement()?.Vid);
-    set => UpdateStringField(ref _Vid, value);
+    set => UpdateField(ref _Vid, value);
   }
 
   private string? _Vid;

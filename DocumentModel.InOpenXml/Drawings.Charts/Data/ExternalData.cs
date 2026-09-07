@@ -17,7 +17,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;

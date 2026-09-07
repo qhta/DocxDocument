@@ -54,7 +54,7 @@ public partial class VmlColor : ModelElement
   /// Name of the color, which can be used to specify a color by name, such as "Red", "Black", etc.
   /// If the color is not found in the PresetColors enumeration, an exception is raised.
   /// </summary>
-  public string? Name { get => _Name; set => UpdateStringField(ref _Name, value); }
+  public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
   private string? _Name;
 
   /// <summary>

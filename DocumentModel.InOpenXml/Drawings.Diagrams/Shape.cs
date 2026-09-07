@@ -29,7 +29,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public string? Type
   {
     get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value);
+    set => UpdateField(ref _Type, value);
   }
 
   private string? _Type;
@@ -42,7 +42,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public string? Blip
   {
     get => GetStringProperty(ref _Blip, GetBackstageElement()?.Blip);
-    set => UpdateStringField(ref _Blip, value);
+    set => UpdateField(ref _Blip, value);
   }
 
   private string? _Blip;

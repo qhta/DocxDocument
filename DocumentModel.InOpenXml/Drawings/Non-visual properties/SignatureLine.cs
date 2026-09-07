@@ -29,7 +29,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -42,7 +42,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? ProviderId
   {
     get => GetStringProperty(ref _ProviderId, GetBackstageElement()?.ProviderId);
-    set => UpdateStringField(ref _ProviderId, value);
+    set => UpdateField(ref _ProviderId, value);
   }
 
   private string? _ProviderId;
@@ -94,7 +94,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? SuggestedSigner
   {
     get => GetStringProperty(ref _SuggestedSigner, GetBackstageElement()?.SuggestedSigner);
-    set => UpdateStringField(ref _SuggestedSigner, value);
+    set => UpdateField(ref _SuggestedSigner, value);
   }
 
   private string? _SuggestedSigner;
@@ -107,7 +107,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? SuggestedSigner2
   {
     get => GetStringProperty(ref _SuggestedSigner2, GetBackstageElement()?.SuggestedSigner2);
-    set => UpdateStringField(ref _SuggestedSigner2, value);
+    set => UpdateField(ref _SuggestedSigner2, value);
   }
 
   private string? _SuggestedSigner2;
@@ -120,7 +120,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? SuggestedSignerEmail
   {
     get => GetStringProperty(ref _SuggestedSignerEmail, GetBackstageElement()?.SuggestedSignerEmail);
-    set => UpdateStringField(ref _SuggestedSignerEmail, value);
+    set => UpdateField(ref _SuggestedSignerEmail, value);
   }
 
   private string? _SuggestedSignerEmail;
@@ -133,7 +133,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? SigningInstructions
   {
     get => GetStringProperty(ref _SigningInstructions, GetBackstageElement()?.SigningInstructions);
-    set => UpdateStringField(ref _SigningInstructions, value);
+    set => UpdateField(ref _SigningInstructions, value);
   }
 
   private string? _SigningInstructions;
@@ -146,7 +146,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? AdditionalXml
   {
     get => GetStringProperty(ref _AdditionalXml, GetBackstageElement()?.AdditionalXml);
-    set => UpdateStringField(ref _AdditionalXml, value);
+    set => UpdateField(ref _AdditionalXml, value);
   }
 
   private string? _AdditionalXml;
@@ -159,7 +159,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   public string? SignatureProviderUrl
   {
     get => GetStringProperty(ref _SignatureProviderUrl, GetBackstageElement()?.SignatureProviderUrl);
-    set => UpdateStringField(ref _SignatureProviderUrl, value);
+    set => UpdateField(ref _SignatureProviderUrl, value);
   }
 
   private string? _SignatureProviderUrl;

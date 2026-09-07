@@ -29,7 +29,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   public String? Ascii
   {
     get => GetStringProperty(ref _Ascii, GetBackstageElement()?.Ascii);
-    set => UpdateStringField(ref _Ascii, value);
+    set => UpdateField(ref _Ascii, value);
   }
   private String? _Ascii;
 
@@ -41,7 +41,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   public String? HighAnsi
   {
     get => GetStringProperty(ref _highAnsi, GetBackstageElement()?.HighAnsi);
-    set => UpdateStringField(ref _highAnsi, value);
+    set => UpdateField(ref _highAnsi, value);
   }
   private String? _highAnsi;
 
@@ -53,7 +53,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   public String? EastAsia
   {
     get => GetStringProperty(ref _EastAsia, GetBackstageElement()?.EastAsia);
-    set => UpdateStringField(ref _EastAsia, value);
+    set => UpdateField(ref _EastAsia, value);
   }
   private String? _EastAsia;
 
@@ -65,7 +65,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   public String? ComplexScript
   {
     get => GetStringProperty(ref _ComplexScript, GetBackstageElement()?.ComplexScript);
-    set => UpdateStringField(ref _ComplexScript, value);
+    set => UpdateField(ref _ComplexScript, value);
   }
   private String? _ComplexScript;
 

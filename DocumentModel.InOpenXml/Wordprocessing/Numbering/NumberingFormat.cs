@@ -30,7 +30,7 @@ public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
   public string? Custom
   {
     get => GetStringProperty(ref _Custom, GetBackstageElement()?.Format);
-    set => UpdateStringField(ref _Custom, value);
+    set => UpdateField(ref _Custom, value);
   }
 
   private string? _Custom;

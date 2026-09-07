@@ -16,7 +16,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? Type
   {
     get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateStringField(ref _Type, value);
+    set => UpdateField(ref _Type, value);
   }
   private string? _Type;
 
@@ -40,7 +40,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? AppReference
   {
     get => GetStringProperty(ref _AppReference, GetBackstageElement()?.AppReference);
-    set => UpdateStringField(ref _AppReference, value);
+    set => UpdateField(ref _AppReference, value);
   }
   private string? _AppReference;
 

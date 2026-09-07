@@ -89,7 +89,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   public string? ParagraphStyleIdInLevel
   {
     get => GetStringProperty(ref _ParagraphStyleIdInLevel, GetBackstageElement()?.ParagraphStyleIdInLevel);
-    set => UpdateStringField(ref _ParagraphStyleIdInLevel, value);
+    set => UpdateField(ref _ParagraphStyleIdInLevel, value);
   }
 
   private string? _ParagraphStyleIdInLevel;

@@ -16,7 +16,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? UniqueId
   {
     get => GetStringProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
-    set => UpdateStringField(ref _UniqueId, value);
+    set => UpdateField(ref _UniqueId, value);
   }
 
   private string? _UniqueId;
@@ -29,7 +29,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? MinVersion
   {
     get => GetStringProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
-    set => UpdateStringField(ref _MinVersion, value);
+    set => UpdateField(ref _MinVersion, value);
   }
 
   private string? _MinVersion;
@@ -42,7 +42,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   public string? DefaultStyle
   {
     get => GetStringProperty(ref _DefaultStyle, GetBackstageElement()?.DefaultStyle);
-    set => UpdateStringField(ref _DefaultStyle, value);
+    set => UpdateField(ref _DefaultStyle, value);
   }
 
   private string? _DefaultStyle;

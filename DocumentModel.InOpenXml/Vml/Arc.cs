@@ -19,7 +19,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? OptionalString
   {
     get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
-    set => UpdateStringField(ref _OptionalString, value);
+    set => UpdateField(ref _OptionalString, value);
   }
 
   private string? _OptionalString;
@@ -370,7 +370,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? StrokeWeight
   {
     get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
-    set => UpdateStringField(ref _StrokeWeight, value);
+    set => UpdateField(ref _StrokeWeight, value);
   }
 
   private string? _StrokeWeight;
@@ -552,7 +552,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private string? _Id;
@@ -565,7 +565,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Style
   {
     get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateStringField(ref _Style, value);
+    set => UpdateField(ref _Style, value);
   }
 
   private string? _Style;
@@ -578,7 +578,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Href
   {
     get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
-    set => UpdateStringField(ref _Href, value);
+    set => UpdateField(ref _Href, value);
   }
 
   private string? _Href;
@@ -591,7 +591,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Target
   {
     get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
-    set => UpdateStringField(ref _Target, value);
+    set => UpdateField(ref _Target, value);
   }
 
   private string? _Target;
@@ -604,7 +604,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
 
   private string? _Title;
@@ -617,7 +617,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Alternate
   {
     get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
-    set => UpdateStringField(ref _Alternate, value);
+    set => UpdateField(ref _Alternate, value);
   }
 
   private string? _Alternate;
@@ -630,7 +630,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? CoordinateSize
   {
     get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
-    set => UpdateStringField(ref _CoordinateSize, value);
+    set => UpdateField(ref _CoordinateSize, value);
   }
 
   private string? _CoordinateSize;
@@ -643,7 +643,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? CoordinateOrigin
   {
     get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
-    set => UpdateStringField(ref _CoordinateOrigin, value);
+    set => UpdateField(ref _CoordinateOrigin, value);
   }
 
   private string? _CoordinateOrigin;
@@ -656,7 +656,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? WrapCoords
   {
     get => GetStringProperty(ref _wrapCoords, GetBackstageElement()?.Wrapcoords);
-    set => UpdateStringField(ref _wrapCoords, value);
+    set => UpdateField(ref _wrapCoords, value);
   }
 
   private string? _wrapCoords;

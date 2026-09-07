@@ -16,7 +16,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   public string? Formula
   {
     get => GetStringProperty(ref _Formula, GetBackstageElement()?.Formula);
-    set => UpdateStringField(ref _Formula, value);
+    set => UpdateField(ref _Formula, value);
   }
 
   private string? _Formula;

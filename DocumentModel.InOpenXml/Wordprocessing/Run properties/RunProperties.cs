@@ -18,7 +18,7 @@ public partial class RunProperties: BaseRunProperties<DXW.RunProperties>
   public string? RunStyle
   {
     get => GetElement<string?, DXW.RunStyle>(ref _RunStyle, GetBackstageElement());
-    set => UpdateStringField(ref _RunStyle, value);
+    set => UpdateField(ref _RunStyle, value);
   }
 
   private string? _RunStyle;

@@ -29,7 +29,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Name
   {
     get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateStringField(ref _Name, value);
+    set => UpdateField(ref _Name, value);
   }
 
   private string? _Name;
@@ -42,7 +42,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Description
   {
     get => GetStringProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateStringField(ref _Description, value);
+    set => UpdateField(ref _Description, value);
   }
 
   private string? _Description;
@@ -68,7 +68,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   public string? Title
   {
     get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateStringField(ref _Title, value);
+    set => UpdateField(ref _Title, value);
   }
 
   private string? _Title;

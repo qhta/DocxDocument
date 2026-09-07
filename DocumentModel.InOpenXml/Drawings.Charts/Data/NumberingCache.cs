@@ -16,7 +16,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   public string? FormatCode
   {
     get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
-    set => UpdateStringField(ref _FormatCode, value);
+    set => UpdateField(ref _FormatCode, value);
   }
 
   private string? _FormatCode;

@@ -39,7 +39,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetEnabled
   {
     get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value);
+    set => UpdateField(ref _GetEnabled, value);
   }
 
   private String? _GetEnabled;
@@ -52,7 +52,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
 
   private String? _Id;
@@ -65,7 +65,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
 
   private String? _QualifiedId;
@@ -78,7 +78,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
 
   private String? _Tag;
@@ -91,7 +91,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? IdMso
   {
     get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateStringField(ref _IdMso, value);
+    set => UpdateField(ref _IdMso, value);
   }
 
   private String? _IdMso;
@@ -104,7 +104,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertAfterMso
   {
     get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateStringField(ref _InsertAfterMso, value);
+    set => UpdateField(ref _InsertAfterMso, value);
   }
 
   private String? _InsertAfterMso;
@@ -117,7 +117,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertBeforeMso
   {
     get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateStringField(ref _InsertBeforeMso, value);
+    set => UpdateField(ref _InsertBeforeMso, value);
   }
 
   private String? _InsertBeforeMso;
@@ -130,7 +130,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertAfterQualifiedId
   {
     get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateStringField(ref _InsertAfterQualifiedId, value);
+    set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
 
   private String? _InsertAfterQualifiedId;
@@ -143,7 +143,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? InsertBeforeQualifiedId
   {
     get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateStringField(ref _InsertBeforeQualifiedId, value);
+    set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
 
   private String? _InsertBeforeQualifiedId;
@@ -169,7 +169,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
 
   private String? _GetVisible;
@@ -182,7 +182,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? Keytip
   {
     get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value);
+    set => UpdateField(ref _Keytip, value);
   }
 
   private String? _Keytip;
@@ -195,7 +195,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetKeytip
   {
     get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value);
+    set => UpdateField(ref _GetKeytip, value);
   }
 
   private String? _GetKeytip;
@@ -221,7 +221,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   public String? GetShowLabel
   {
     get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateStringField(ref _GetShowLabel, value);
+    set => UpdateField(ref _GetShowLabel, value);
   }
 
   private String? _GetShowLabel;

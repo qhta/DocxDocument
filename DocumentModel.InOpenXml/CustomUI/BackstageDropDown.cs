@@ -16,7 +16,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Id
   {
     get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateStringField(ref _Id, value);
+    set => UpdateField(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? QualifiedId
   {
     get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateStringField(ref _QualifiedId, value);
+    set => UpdateField(ref _QualifiedId, value);
   }
   private string? _QualifiedId;
 
@@ -40,7 +40,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Tag
   {
     get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateStringField(ref _Tag, value);
+    set => UpdateField(ref _Tag, value);
   }
   private string? _Tag;
 
@@ -88,7 +88,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetEnabled
   {
     get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateStringField(ref _GetEnabled, value);
+    set => UpdateField(ref _GetEnabled, value);
   }
   private string? _GetEnabled;
 
@@ -100,7 +100,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Label
   {
     get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateStringField(ref _Label, value);
+    set => UpdateField(ref _Label, value);
   }
   private string? _Label;
 
@@ -112,7 +112,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetLabel
   {
     get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateStringField(ref _GetLabel, value);
+    set => UpdateField(ref _GetLabel, value);
   }
   private string? _GetLabel;
 
@@ -136,7 +136,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetVisible
   {
     get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateStringField(ref _GetVisible, value);
+    set => UpdateField(ref _GetVisible, value);
   }
   private string? _GetVisible;
 
@@ -148,7 +148,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? OnAction
   {
     get => GetStringProperty(ref _OnAction, GetBackstageElement()?.OnAction);
-    set => UpdateStringField(ref _OnAction, value);
+    set => UpdateField(ref _OnAction, value);
   }
   private string? _OnAction;
 
@@ -160,7 +160,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Screentip
   {
     get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
-    set => UpdateStringField(ref _Screentip, value);
+    set => UpdateField(ref _Screentip, value);
   }
   private string? _Screentip;
 
@@ -172,7 +172,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetScreentip
   {
     get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
-    set => UpdateStringField(ref _GetScreentip, value);
+    set => UpdateField(ref _GetScreentip, value);
   }
   private string? _GetScreentip;
 
@@ -184,7 +184,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Supertip
   {
     get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
-    set => UpdateStringField(ref _Supertip, value);
+    set => UpdateField(ref _Supertip, value);
   }
   private string? _Supertip;
 
@@ -196,7 +196,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetSupertip
   {
     get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
-    set => UpdateStringField(ref _GetSupertip, value);
+    set => UpdateField(ref _GetSupertip, value);
   }
   private string? _GetSupertip;
 
@@ -208,7 +208,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? Keytip
   {
     get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateStringField(ref _Keytip, value);
+    set => UpdateField(ref _Keytip, value);
   }
   private string? _Keytip;
 
@@ -220,7 +220,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetKeytip
   {
     get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateStringField(ref _GetKeytip, value);
+    set => UpdateField(ref _GetKeytip, value);
   }
   private string? _GetKeytip;
 
@@ -232,7 +232,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetSelectedItemIndex
   {
     get => GetStringProperty(ref _GetSelectedItemIndex, GetBackstageElement()?.GetSelectedItemIndex);
-    set => UpdateStringField(ref _GetSelectedItemIndex, value);
+    set => UpdateField(ref _GetSelectedItemIndex, value);
   }
   private string? _GetSelectedItemIndex;
 
@@ -244,7 +244,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? SizeString
   {
     get => GetStringProperty(ref _SizeString, GetBackstageElement()?.SizeString);
-    set => UpdateStringField(ref _SizeString, value);
+    set => UpdateField(ref _SizeString, value);
   }
   private string? _SizeString;
 
@@ -256,7 +256,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetItemCount
   {
     get => GetStringProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
-    set => UpdateStringField(ref _GetItemCount, value);
+    set => UpdateField(ref _GetItemCount, value);
   }
   private string? _GetItemCount;
 
@@ -268,7 +268,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetItemLabel
   {
     get => GetStringProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
-    set => UpdateStringField(ref _GetItemLabel, value);
+    set => UpdateField(ref _GetItemLabel, value);
   }
   private string? _GetItemLabel;
 
@@ -280,7 +280,7 @@ public partial class BackstageDropDown : ModelElement<DXO10CUI.BackstageDropDown
   public string? GetItemID
   {
     get => GetStringProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
-    set => UpdateStringField(ref _GetItemID, value);
+    set => UpdateField(ref _GetItemID, value);
   }
   private string? _GetItemID;
 

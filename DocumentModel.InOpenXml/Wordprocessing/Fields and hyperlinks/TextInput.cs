@@ -30,7 +30,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   public string? DefaultTextBoxFormFieldString
   {
     get => GetStringProperty(ref _DefaultTextBoxFormFieldString, GetBackstageElement()?.DefaultTextBoxFormFieldString);
-    set => UpdateStringField(ref _DefaultTextBoxFormFieldString, value);
+    set => UpdateField(ref _DefaultTextBoxFormFieldString, value);
   }
 
   private string? _DefaultTextBoxFormFieldString;
@@ -56,7 +56,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   public string? Format
   {
     get => GetStringProperty(ref _Format, GetBackstageElement()?.Format);
-    set => UpdateStringField(ref _Format, value);
+    set => UpdateField(ref _Format, value);
   }
 
   private string? _Format;
