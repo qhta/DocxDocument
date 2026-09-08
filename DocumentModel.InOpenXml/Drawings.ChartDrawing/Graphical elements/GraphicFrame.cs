@@ -36,7 +36,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Published))]
   public bool? Published
   {
-    get => GetValueProperty<bool>(ref _Published, GetBackstageElement()?.Published);
+    get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
 

@@ -17,7 +17,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.PaperSize))]
   public UInt32? PaperSize
   {
-    get => GetValueProperty<uint>(ref _PaperSize, GetBackstageElement()?.PaperSize);
+    get => GetProperty<uint>(ref _PaperSize, GetBackstageElement()?.PaperSize);
     set => UpdateField(ref _PaperSize, value);
   }
 
@@ -30,7 +30,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.FirstPageNumber))]
   public UInt32? FirstPageNumber
   {
-    get => GetValueProperty<uint>(ref _FirstPageNumber, GetBackstageElement()?.FirstPageNumber);
+    get => GetProperty<uint>(ref _FirstPageNumber, GetBackstageElement()?.FirstPageNumber);
     set => UpdateField(ref _FirstPageNumber, value);
   }
 
@@ -43,7 +43,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Orientation))]
   public PageOrientation? Orientation
   {
-    get => GetValueProperty<PageOrientation>(ref _Orientation, GetBackstageElement()?.Orientation);
+    get => GetProperty<PageOrientation>(ref _Orientation, GetBackstageElement()?.Orientation);
     set => UpdateField(ref _Orientation, value);
   }
 
@@ -56,7 +56,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.BlackAndWhite))]
   public bool? BlackAndWhite
   {
-    get => GetValueProperty<bool>(ref _BlackAndWhite, GetBackstageElement()?.BlackAndWhite);
+    get => GetProperty<bool>(ref _BlackAndWhite, GetBackstageElement()?.BlackAndWhite);
     set => UpdateField(ref _BlackAndWhite, value);
   }
 
@@ -69,7 +69,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Draft))]
   public bool? Draft
   {
-    get => GetValueProperty<bool>(ref _Draft, GetBackstageElement()?.Draft);
+    get => GetProperty<bool>(ref _Draft, GetBackstageElement()?.Draft);
     set => UpdateField(ref _Draft, value);
   }
 
@@ -82,7 +82,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.UseFirstPageNumber))]
   public bool? UseFirstPageNumber
   {
-    get => GetValueProperty<bool>(ref _UseFirstPageNumber, GetBackstageElement()?.UseFirstPageNumber);
+    get => GetProperty<bool>(ref _UseFirstPageNumber, GetBackstageElement()?.UseFirstPageNumber);
     set => UpdateField(ref _UseFirstPageNumber, value);
   }
 
@@ -95,7 +95,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.HorizontalDpi))]
   public Int32? HorizontalDpi
   {
-    get => GetValueProperty<int>(ref _HorizontalDpi, GetBackstageElement()?.HorizontalDpi);
+    get => GetProperty<int>(ref _HorizontalDpi, GetBackstageElement()?.HorizontalDpi);
     set => UpdateField(ref _HorizontalDpi, value);
   }
 
@@ -108,7 +108,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.VerticalDpi))]
   public Int32? VerticalDpi
   {
-    get => GetValueProperty<int>(ref _VerticalDpi, GetBackstageElement()?.VerticalDpi);
+    get => GetProperty<int>(ref _VerticalDpi, GetBackstageElement()?.VerticalDpi);
     set => UpdateField(ref _VerticalDpi, value);
   }
 
@@ -121,7 +121,7 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
   [OpenXmlProperty(nameof(DXO16DCD.PageSetup.Copies))]
   public UInt32? Copies
   {
-    get => GetValueProperty<uint>(ref _Copies, GetBackstageElement()?.Copies);
+    get => GetProperty<uint>(ref _Copies, GetBackstageElement()?.Copies);
     set => UpdateField(ref _Copies, value);
   }
 

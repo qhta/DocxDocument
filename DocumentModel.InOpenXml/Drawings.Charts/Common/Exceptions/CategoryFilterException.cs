@@ -42,7 +42,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Explosion))]
   public UInt32? Explosion
   {
-    get => GetValueProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
+    get => GetProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
 
@@ -55,7 +55,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.InvertIfNegativeBoolean))]
   public bool? InvertIfNegativeBoolean
   {
-    get => GetValueProperty<bool>(ref _InvertIfNegativeBoolean, GetBackstageElement()?.InvertIfNegativeBoolean);
+    get => GetProperty<bool>(ref _InvertIfNegativeBoolean, GetBackstageElement()?.InvertIfNegativeBoolean);
     set => UpdateField(ref _InvertIfNegativeBoolean, value);
   }
 
@@ -68,7 +68,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.Bubble3D))]
   public bool? Bubble3D
   {
-    get => GetValueProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
+    get => GetProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value);
   }
 

@@ -28,7 +28,7 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
   [OpenXmlProperty(nameof(DXD.BuildDiagram.ReverseAnimation))]
   public bool? ReverseAnimation
   {
-    get => GetValueProperty<bool>(ref _ReverseAnimation, GetBackstageElement()?.ReverseAnimation);
+    get => GetProperty<bool>(ref _ReverseAnimation, GetBackstageElement()?.ReverseAnimation);
     set => UpdateField(ref _ReverseAnimation, value);
   }
 

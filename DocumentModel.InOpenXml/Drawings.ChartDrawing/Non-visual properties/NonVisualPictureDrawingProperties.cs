@@ -15,7 +15,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PreferRelativeResize))]
   public bool? PreferRelativeResize
   {
-    get => GetValueProperty<bool>(ref _PreferRelativeResize, GetBackstageElement()?.PreferRelativeResize);
+    get => GetProperty<bool>(ref _PreferRelativeResize, GetBackstageElement()?.PreferRelativeResize);
     set => UpdateField(ref _PreferRelativeResize, value);
   }
 

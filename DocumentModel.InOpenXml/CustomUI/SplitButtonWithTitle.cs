@@ -25,7 +25,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
 
@@ -155,7 +155,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
 
@@ -207,7 +207,7 @@ public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWith
   [OpenXmlProperty(nameof(DXO10CUI.SplitButtonWithTitle.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
 

@@ -29,7 +29,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.LeadZeros))]
   public bool? LeadZeros
   {
-    get => GetValueProperty<bool>(ref _LeadZeros, GetBackstageElement()?.LeadZeros);
+    get => GetProperty<bool>(ref _LeadZeros, GetBackstageElement()?.LeadZeros);
     set => UpdateField(ref _LeadZeros, value);
   }
 
@@ -42,7 +42,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.NoBullet))]
   public bool? NoBullet
   {
-    get => GetValueProperty<bool>(ref _NoBullet, GetBackstageElement()?.NoBullet);
+    get => GetProperty<bool>(ref _NoBullet, GetBackstageElement()?.NoBullet);
     set => UpdateField(ref _NoBullet, value);
   }
 

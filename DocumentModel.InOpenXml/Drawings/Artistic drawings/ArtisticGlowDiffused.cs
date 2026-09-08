@@ -16,7 +16,7 @@ public partial class ArtisticGlowDiffused: ArtisticEEffectWithTransparency<DXO10
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowDiffused.Intensity))]
   public Int32? Intensity
   {
-    get => GetValueProperty<int>(ref _Intensity, GetBackstageElement()?.Intensity);
+    get => GetProperty<int>(ref _Intensity, GetBackstageElement()?.Intensity);
     set => UpdateField(ref _Intensity, value);
   }
 

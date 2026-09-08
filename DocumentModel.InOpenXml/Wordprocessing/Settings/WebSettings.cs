@@ -52,7 +52,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.OptimizeForBrowser))]
   public bool? OptimizeForBrowser
   {
-    get => GetValueProperty<bool>(ref _OptimizeForBrowser, GetBackstageElement()?.OptimizeForBrowser);
+    get => GetProperty<bool>(ref _OptimizeForBrowser, GetBackstageElement()?.OptimizeForBrowser);
     set => UpdateField(ref _OptimizeForBrowser, value);
   }
   private bool? _OptimizeForBrowser;
@@ -64,7 +64,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.RelyOnVML))]
   public bool? RelyOnVML
   {
-    get => GetValueProperty<bool>(ref _RelyOnVML, GetBackstageElement()?.RelyOnVML);
+    get => GetProperty<bool>(ref _RelyOnVML, GetBackstageElement()?.RelyOnVML);
     set => UpdateField(ref _RelyOnVML, value);
   }
   private bool? _RelyOnVML;
@@ -76,7 +76,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.AllowPNG))]
   public bool? AllowPNG
   {
-    get => GetValueProperty<bool>(ref _AllowPNG, GetBackstageElement()?.AllowPNG);
+    get => GetProperty<bool>(ref _AllowPNG, GetBackstageElement()?.AllowPNG);
     set => UpdateField(ref _AllowPNG, value);
   }
   private bool? _AllowPNG;
@@ -88,7 +88,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotRelyOnCSS))]
   public bool? DoNotRelyOnCSS
   {
-    get => GetValueProperty<bool>(ref _DoNotRelyOnCSS, GetBackstageElement()?.DoNotRelyOnCSS);
+    get => GetProperty<bool>(ref _DoNotRelyOnCSS, GetBackstageElement()?.DoNotRelyOnCSS);
     set => UpdateField(ref _DoNotRelyOnCSS, value);
   }
   private bool? _DoNotRelyOnCSS;
@@ -100,7 +100,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotSaveAsSingleFile))]
   public bool? DoNotSaveAsSingleFile
   {
-    get => GetValueProperty<bool>(ref _DoNotSaveAsSingleFile, GetBackstageElement()?.DoNotSaveAsSingleFile);
+    get => GetProperty<bool>(ref _DoNotSaveAsSingleFile, GetBackstageElement()?.DoNotSaveAsSingleFile);
     set => UpdateField(ref _DoNotSaveAsSingleFile, value);
   }
   private bool? _DoNotSaveAsSingleFile;
@@ -112,7 +112,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotOrganizeInFolder))]
   public bool? DoNotOrganizeInFolder
   {
-    get => GetValueProperty<bool>(ref _DoNotOrganizeInFolder, GetBackstageElement()?.DoNotOrganizeInFolder);
+    get => GetProperty<bool>(ref _DoNotOrganizeInFolder, GetBackstageElement()?.DoNotOrganizeInFolder);
     set => UpdateField(ref _DoNotOrganizeInFolder, value);
   }
   private bool? _DoNotOrganizeInFolder;
@@ -124,7 +124,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.DoNotUseLongFileNames))]
   public bool? DoNotUseLongFileNames
   {
-    get => GetValueProperty<bool>(ref _DoNotUseLongFileNames, GetBackstageElement()?.DoNotUseLongFileNames);
+    get => GetProperty<bool>(ref _DoNotUseLongFileNames, GetBackstageElement()?.DoNotUseLongFileNames);
     set => UpdateField(ref _DoNotUseLongFileNames, value);
   }
   private bool? _DoNotUseLongFileNames;
@@ -136,7 +136,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.PixelsPerInch))]
   public int? PixelsPerInch
   {
-    get => GetValueProperty<int>(ref _PixelsPerInch, GetBackstageElement()?.PixelsPerInch);
+    get => GetProperty<int>(ref _PixelsPerInch, GetBackstageElement()?.PixelsPerInch);
     set => UpdateField(ref _PixelsPerInch, value);
   }
   private int? _PixelsPerInch;
@@ -148,7 +148,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.TargetScreenSize))]
   public TargetScreenSize? TargetScreenSize
   {
-    get => GetValueProperty<TargetScreenSize>(ref _TargetScreenSize, GetBackstageElement()?.TargetScreenSize);
+    get => GetProperty<TargetScreenSize>(ref _TargetScreenSize, GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value);
   }
   private TargetScreenSize? _TargetScreenSize;

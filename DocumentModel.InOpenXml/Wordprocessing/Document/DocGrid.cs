@@ -16,7 +16,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.Type))]
   public DocGridType? Type
   {
-    get => GetValueProperty<DocGridType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<DocGridType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

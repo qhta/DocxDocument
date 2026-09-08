@@ -15,7 +15,7 @@ public partial class AutoNumberedBullet: ModelElement<DXD.AutoNumberedBullet>
   [OpenXmlProperty(nameof(DXD.AutoNumberedBullet.Type))]
   public TextAutoNumberSchemeType? Type
   {
-    get => GetValueProperty<TextAutoNumberSchemeType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<TextAutoNumberSchemeType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -28,7 +28,7 @@ public partial class AutoNumberedBullet: ModelElement<DXD.AutoNumberedBullet>
   [OpenXmlProperty(nameof(DXD.AutoNumberedBullet.StartAt))]
   public Int32? StartAt
   {
-    get => GetValueProperty<int>(ref _StartAt, GetBackstageElement()?.StartAt);
+    get => GetProperty<int>(ref _StartAt, GetBackstageElement()?.StartAt);
     set => UpdateField(ref _StartAt, value);
   }
 

@@ -121,7 +121,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
 
@@ -225,7 +225,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
 
@@ -251,7 +251,7 @@ public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
   [OpenXmlProperty(nameof(DXO10CUI.LabelControl.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
 

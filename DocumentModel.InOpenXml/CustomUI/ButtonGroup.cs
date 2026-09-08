@@ -66,7 +66,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

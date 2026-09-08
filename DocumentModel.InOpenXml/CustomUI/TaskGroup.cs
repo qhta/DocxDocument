@@ -143,7 +143,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -191,7 +191,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroup.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -215,7 +215,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroup.AllowedTaskSizes))]
   public TaskSizesType? AllowedTaskSizes
   {
-    get => GetValueProperty<TaskSizesType>(ref _AllowedTaskSizes, GetBackstageElement()?.AllowedTaskSizes);
+    get => GetProperty<TaskSizesType>(ref _AllowedTaskSizes, GetBackstageElement()?.AllowedTaskSizes);
     set => UpdateField(ref _AllowedTaskSizes, value);
   }
   private TaskSizesType? _AllowedTaskSizes;

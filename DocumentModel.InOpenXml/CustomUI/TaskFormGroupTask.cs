@@ -155,7 +155,7 @@ public partial class TaskFormGroupTask : ModelElement<DXO10CUI.TaskFormGroupTask
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupTask.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -203,7 +203,7 @@ public partial class TaskFormGroupTask : ModelElement<DXO10CUI.TaskFormGroupTask
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupTask.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

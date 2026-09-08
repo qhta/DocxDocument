@@ -16,7 +16,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Id))]
   public UInt16? Id
   {
-    get => GetValueProperty<UInt16>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<UInt16>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -29,7 +29,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Sequence))]
   public UInt16? Sequence
   {
-    get => GetValueProperty<UInt16>(ref _Sequence, GetBackstageElement()?.Sequence);
+    get => GetProperty<UInt16>(ref _Sequence, GetBackstageElement()?.Sequence);
     set => UpdateField(ref _Sequence, value);
   }
 

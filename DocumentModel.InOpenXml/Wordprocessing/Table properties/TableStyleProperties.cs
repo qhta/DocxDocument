@@ -16,7 +16,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   [OpenXmlProperty(nameof(DXW.TableStyleProperties.Type))]
   public TableStyleOverride? Type
   {
-    get => GetValueProperty<TableStyleOverride>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<TableStyleOverride>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

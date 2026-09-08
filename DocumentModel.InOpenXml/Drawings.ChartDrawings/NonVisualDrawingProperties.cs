@@ -15,7 +15,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Id))]
   public UInt32? Id
   {
-    get => GetValueProperty<uint>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -54,7 +54,7 @@ public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisual
   [OpenXmlProperty(nameof(DXO10DCD.NonVisualDrawingProperties.Hidden))]
   public bool? Hidden
   {
-    get => GetValueProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
+    get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value);
   }
 

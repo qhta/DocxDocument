@@ -28,7 +28,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.Type))]
   public ConnectionType? Type
   {
-    get => GetValueProperty<ConnectionType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<ConnectionType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -67,7 +67,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SourcePosition))]
   public UInt32? SourcePosition
   {
-    get => GetValueProperty<uint>(ref _SourcePosition, GetBackstageElement()?.SourcePosition);
+    get => GetProperty<uint>(ref _SourcePosition, GetBackstageElement()?.SourcePosition);
     set => UpdateField(ref _SourcePosition, value);
   }
 
@@ -80,7 +80,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationPosition))]
   public UInt32? DestinationPosition
   {
-    get => GetValueProperty<uint>(ref _DestinationPosition, GetBackstageElement()?.DestinationPosition);
+    get => GetProperty<uint>(ref _DestinationPosition, GetBackstageElement()?.DestinationPosition);
     set => UpdateField(ref _DestinationPosition, value);
   }
 

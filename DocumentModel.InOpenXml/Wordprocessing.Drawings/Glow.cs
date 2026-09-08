@@ -18,7 +18,7 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
   [OpenXmlProperty(nameof(DXO10W.Glow.GlowRadius))]
   public Int64? GlowRadius
   {
-    get => GetValueProperty<Int64>(ref _GlowRadius, GetBackstageElement()?.GlowRadius);
+    get => GetProperty<Int64>(ref _GlowRadius, GetBackstageElement()?.GlowRadius);
     set => UpdateField(ref _GlowRadius, value);
   }
 

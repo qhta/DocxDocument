@@ -33,7 +33,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.Idx))]
   public UInt32? Idx
   {
-    get => GetValueProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
+    get => GetProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
     set => UpdateField(ref _Idx, value);
   }
 

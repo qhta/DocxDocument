@@ -15,7 +15,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   [OpenXmlProperty(nameof(DXDC.Protection.ChartObject))]
   public bool? ChartObject
   {
-    get => GetValueProperty<bool>(ref _ChartObject, GetBackstageElement()?.ChartObject);
+    get => GetProperty<bool>(ref _ChartObject, GetBackstageElement()?.ChartObject);
     set => UpdateField(ref _ChartObject, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   [OpenXmlProperty(nameof(DXDC.Protection.Data))]
   public bool? Data
   {
-    get => GetValueProperty<bool>(ref _Data, GetBackstageElement()?.Data);
+    get => GetProperty<bool>(ref _Data, GetBackstageElement()?.Data);
     set => UpdateField(ref _Data, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   [OpenXmlProperty(nameof(DXDC.Protection.Formatting))]
   public bool? Formatting
   {
-    get => GetValueProperty<bool>(ref _Formatting, GetBackstageElement()?.Formatting);
+    get => GetProperty<bool>(ref _Formatting, GetBackstageElement()?.Formatting);
     set => UpdateField(ref _Formatting, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   [OpenXmlProperty(nameof(DXDC.Protection.Selection))]
   public bool? Selection
   {
-    get => GetValueProperty<bool>(ref _Selection, GetBackstageElement()?.Selection);
+    get => GetProperty<bool>(ref _Selection, GetBackstageElement()?.Selection);
     set => UpdateField(ref _Selection, value);
   }
 

@@ -59,7 +59,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetValueProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
+    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
     set => UpdateField(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -71,7 +71,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -83,7 +83,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -131,7 +131,7 @@ public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
   [OpenXmlProperty(nameof(DXO10CUI.RadioGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

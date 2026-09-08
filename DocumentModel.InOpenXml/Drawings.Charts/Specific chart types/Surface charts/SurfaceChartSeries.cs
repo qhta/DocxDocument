@@ -15,7 +15,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 
@@ -28,7 +28,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetValueProperty<uint>(ref _Order, GetBackstageElement()?.Order);
+    get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
 
@@ -106,7 +106,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Bubble3D))]
   public bool? Bubble3D
   {
-    get => GetValueProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
+    get => GetProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value);
   }
 

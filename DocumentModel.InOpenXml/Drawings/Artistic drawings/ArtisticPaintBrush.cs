@@ -16,7 +16,7 @@ public partial class ArtisticPaintBrush: ArtisticEEffectWithTransparency<DXO10D.
   [OpenXmlProperty(nameof(DXO10D.ArtisticPaintBrush.BrushSize))]
   public Int32? BrushSize
   {
-    get => GetValueProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
+    get => GetProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
     set => UpdateField(ref _BrushSize, value);
   }
 

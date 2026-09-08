@@ -29,7 +29,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.DoNotAllowInsertDeleteSection))]
   public bool? DoNotAllowInsertDeleteSection
   {
-    get => GetValueProperty<bool>(ref _DoNotAllowInsertDeleteSection, GetBackstageElement()?.DoNotAllowInsertDeleteSection);
+    get => GetProperty<bool>(ref _DoNotAllowInsertDeleteSection, GetBackstageElement()?.DoNotAllowInsertDeleteSection);
     set => UpdateField(ref _DoNotAllowInsertDeleteSection, value);
   }
 

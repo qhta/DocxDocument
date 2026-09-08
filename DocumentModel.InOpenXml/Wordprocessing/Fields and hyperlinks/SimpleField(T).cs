@@ -23,7 +23,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? FieldLock
   {
-    get => GetValueProperty<bool>(ref _FieldLock, GetBackstageElement(), "FieldLock");
+    get => GetProperty<bool>(ref _FieldLock, GetBackstageElement(), "FieldLock");
     set => UpdateField(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -34,7 +34,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? Dirty
   {
-    get => GetValueProperty<bool>(ref _Dirty, GetBackstageElement(), "Dirty");
+    get => GetProperty<bool>(ref _Dirty, GetBackstageElement(), "Dirty");
     set => UpdateField(ref _Dirty, value);
   }
   private bool? _Dirty;

@@ -16,7 +16,7 @@ public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
   [OpenXmlProperty(nameof(DXO10W.FillTextEffect.NoFillEmpty))]
   public bool? NoFillEmpty
   {
-    get => GetValueProperty<bool>(ref _NoFillEmpty, GetBackstageElement()?.NoFillEmpty);
+    get => GetProperty<bool>(ref _NoFillEmpty, GetBackstageElement()?.NoFillEmpty);
     set => UpdateField(ref _NoFillEmpty, value);
   }
 

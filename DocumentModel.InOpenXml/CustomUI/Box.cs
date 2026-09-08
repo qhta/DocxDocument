@@ -72,7 +72,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -144,7 +144,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   [OpenXmlProperty(nameof(DXO10CUI.Box.BoxStyle))]
   public BoxStyle? BoxStyle
   {
-    get => GetValueProperty<BoxStyle>(ref _BoxStyle, GetBackstageElement()?.BoxStyle);
+    get => GetProperty<BoxStyle>(ref _BoxStyle, GetBackstageElement()?.BoxStyle);
     set => UpdateField(ref _BoxStyle, value);
   }
   private BoxStyle? _BoxStyle;

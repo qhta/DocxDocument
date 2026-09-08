@@ -51,7 +51,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetValueProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
+    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
     set => UpdateField(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -63,7 +63,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -75,7 +75,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Enabled))]
   public bool? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -123,7 +123,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Visible))]
   public bool? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private bool? _Visible;

@@ -15,7 +15,7 @@ public partial class AlphaOutset: ModelElement<DXD.AlphaOutset>
   [OpenXmlProperty(nameof(DXD.AlphaOutset.Radius))]
   public Int64? Radius
   {
-    get => GetValueProperty<Int64>(ref _Radius, GetBackstageElement()?.Radius);
+    get => GetProperty<Int64>(ref _Radius, GetBackstageElement()?.Radius);
     set => UpdateField(ref _Radius, value);
   }
 

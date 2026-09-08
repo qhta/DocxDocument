@@ -32,7 +32,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => GetValueProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
+    get => GetProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
     set => UpdateField(ref _Shadow, value);
   }
 

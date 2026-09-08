@@ -125,7 +125,7 @@ public partial class BackstageFastCommandButton: ModelElement<DXO10CUI.Backstage
   [OpenXmlProperty(nameof(DXO10CUI.BackstageFastCommandButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
-    get => GetValueProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
+    get => GetProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
     set => UpdateField(ref _IsDefinitive, value);
   }
   private Boolean? _IsDefinitive;
@@ -137,7 +137,7 @@ public partial class BackstageFastCommandButton: ModelElement<DXO10CUI.Backstage
   [OpenXmlProperty(nameof(DXO10CUI.BackstageFastCommandButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -185,7 +185,7 @@ public partial class BackstageFastCommandButton: ModelElement<DXO10CUI.Backstage
   [OpenXmlProperty(nameof(DXO10CUI.BackstageFastCommandButton.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

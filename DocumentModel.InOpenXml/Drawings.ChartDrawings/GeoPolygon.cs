@@ -47,7 +47,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   [OpenXmlProperty(nameof(DXO16DCD.GeoPolygon.NumPoints))]
   public Int64? NumPoints
   {
-    get => GetValueProperty<Int64>(ref _NumPoints, GetBackstageElement()?.NumPoints);
+    get => GetProperty<Int64>(ref _NumPoints, GetBackstageElement()?.NumPoints);
     set => UpdateField(ref _NumPoints, value);
   }
 

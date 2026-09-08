@@ -17,7 +17,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Size))]
   public Size? Size
   {
-    get => GetValueProperty<Size>(ref _Size, GetBackstageElement()?.Size);
+    get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value);
   }
   private Size? _Size;
@@ -41,7 +41,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -281,7 +281,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -329,7 +329,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -353,7 +353,7 @@ public partial class ControlClone: ModelElement<DXO10CUI.ControlClone>
   [OpenXmlProperty(nameof(DXO10CUI.ControlClone.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

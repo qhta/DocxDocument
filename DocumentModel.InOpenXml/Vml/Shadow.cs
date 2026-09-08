@@ -28,7 +28,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.On))]
   public bool? On
   {
-    get => GetValueProperty<bool>(ref _On, GetBackstageElement()?.On);
+    get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
     set => UpdateField(ref _On, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Type))]
   public ShadowType? Type
   {
-    get => GetValueProperty<ShadowType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<ShadowType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Obscured))]
   public bool? Obscured
   {
-    get => GetValueProperty<bool>(ref _Obscured, GetBackstageElement()?.Obscured);
+    get => GetProperty<bool>(ref _Obscured, GetBackstageElement()?.Obscured);
     set => UpdateField(ref _Obscured, value);
   }
 

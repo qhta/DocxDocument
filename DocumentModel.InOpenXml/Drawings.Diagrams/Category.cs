@@ -27,7 +27,7 @@ public partial class Category : ModelElement<DXDD.Category>
   [OpenXmlProperty(nameof(DXDD.Category.Priority))]
   public UInt32? Priority
   {
-    get => GetValueProperty<uint>(ref _Priority, GetBackstageElement()?.Priority);
+    get => GetProperty<uint>(ref _Priority, GetBackstageElement()?.Priority);
     set => UpdateField(ref _Priority, value);
   }
   private UInt32? _Priority;

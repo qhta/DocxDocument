@@ -30,7 +30,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.SeriesName))]
   public bool? SeriesName
   {
-    get => GetValueProperty<bool>(ref _SeriesName, GetBackstageElement()?.SeriesName);
+    get => GetProperty<bool>(ref _SeriesName, GetBackstageElement()?.SeriesName);
     set => UpdateField(ref _SeriesName, value);
   }
 
@@ -43,7 +43,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.CategoryName))]
   public bool? CategoryName
   {
-    get => GetValueProperty<bool>(ref _CategoryName, GetBackstageElement()?.CategoryName);
+    get => GetProperty<bool>(ref _CategoryName, GetBackstageElement()?.CategoryName);
     set => UpdateField(ref _CategoryName, value);
   }
 
@@ -56,7 +56,7 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
   [OpenXmlProperty(nameof(DXO16DCD.DataLabelVisibilities.Value))]
   public bool? Value
   {
-    get => GetValueProperty<bool>(ref _Value, GetBackstageElement()?.Value);
+    get => GetProperty<bool>(ref _Value, GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value);
   }
 

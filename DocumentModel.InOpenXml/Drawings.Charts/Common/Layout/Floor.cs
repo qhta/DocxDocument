@@ -18,7 +18,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   [OpenXmlProperty(nameof(DXDC.Floor.Thickness))]
   public Byte? Thickness
   {
-    get => GetValueProperty<Byte>(ref _Thickness, GetBackstageElement()?.Thickness);
+    get => GetProperty<Byte>(ref _Thickness, GetBackstageElement()?.Thickness);
     set => UpdateField(ref _Thickness, value);
   }
 

@@ -42,7 +42,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Orient))]
   public PageOrientation? Orient
   {
-    get => GetValueProperty<PageOrientation>(ref _Orient, GetBackstageElement()?.Orient);
+    get => GetProperty<PageOrientation>(ref _Orient, GetBackstageElement()?.Orient);
     set => UpdateField(ref _Orient, value);
   }
 

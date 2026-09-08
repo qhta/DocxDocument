@@ -15,7 +15,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   [OpenXmlProperty(nameof(DXD.PatternFill.Preset))]
   public PresetPattern? Preset
   {
-    get => GetValueProperty<PresetPattern>(ref _Preset, GetBackstageElement()?.Preset);
+    get => GetProperty<PresetPattern>(ref _Preset, GetBackstageElement()?.Preset);
     set => UpdateField(ref _Preset, value);
   }
 

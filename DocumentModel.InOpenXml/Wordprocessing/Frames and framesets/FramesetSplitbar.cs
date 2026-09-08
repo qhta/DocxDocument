@@ -42,7 +42,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.NoBorder))]
   public bool? NoBorder
   {
-    get => GetValueProperty<bool>(ref _NoBorder, GetBackstageElement()?.NoBorder);
+    get => GetProperty<bool>(ref _NoBorder, GetBackstageElement()?.NoBorder);
     set => UpdateField(ref _NoBorder, value);
   }
 
@@ -55,7 +55,7 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
   [OpenXmlProperty(nameof(DXW.FramesetSplitbar.FlatBorders))]
   public bool? FlatBorders
   {
-    get => GetValueProperty<bool>(ref _FlatBorders, GetBackstageElement()?.FlatBorders);
+    get => GetProperty<bool>(ref _FlatBorders, GetBackstageElement()?.FlatBorders);
     set => UpdateField(ref _FlatBorders, value);
   }
 

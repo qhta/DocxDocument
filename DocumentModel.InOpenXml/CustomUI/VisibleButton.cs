@@ -29,7 +29,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -305,7 +305,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -329,7 +329,7 @@ public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
   [OpenXmlProperty(nameof(DXO10CUI.VisibleButton.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

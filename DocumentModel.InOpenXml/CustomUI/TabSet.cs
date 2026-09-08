@@ -35,7 +35,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   [OpenXmlProperty(nameof(DXO10CUI.TabSet.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

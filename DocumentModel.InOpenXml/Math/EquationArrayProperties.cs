@@ -15,7 +15,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.BaseJustification))]
   public VertAlignmentType? BaseJustification
   {
-    get => GetValueProperty<VertAlignmentType>(ref _BaseJustification, GetBackstageElement()?.BaseJustification);
+    get => GetProperty<VertAlignmentType>(ref _BaseJustification, GetBackstageElement()?.BaseJustification);
     set => UpdateField(ref _BaseJustification, value);
   }
 
@@ -28,7 +28,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.MaxDistribution))]
   public bool? MaxDistribution
   {
-    get => GetValueProperty<bool>(ref _MaxDistribution, GetBackstageElement()?.MaxDistribution);
+    get => GetProperty<bool>(ref _MaxDistribution, GetBackstageElement()?.MaxDistribution);
     set => UpdateField(ref _MaxDistribution, value);
   }
 
@@ -41,7 +41,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.ObjectDistribution))]
   public bool? ObjectDistribution
   {
-    get => GetValueProperty<bool>(ref _ObjectDistribution, GetBackstageElement()?.ObjectDistribution);
+    get => GetProperty<bool>(ref _ObjectDistribution, GetBackstageElement()?.ObjectDistribution);
     set => UpdateField(ref _ObjectDistribution, value);
   }
 
@@ -54,7 +54,7 @@ public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProp
   [OpenXmlProperty(nameof(DXM.EquationArrayProperties.RowSpacing))]
   public RowSpacing? RowSpacing
   {
-    get => GetValueProperty<RowSpacing>(ref _RowSpacing, GetBackstageElement()?.RowSpacing);
+    get => GetProperty<RowSpacing>(ref _RowSpacing, GetBackstageElement()?.RowSpacing);
     set => UpdateField(ref _RowSpacing, value);
   }
 

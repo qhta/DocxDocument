@@ -17,7 +17,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Size))]
   public Size? Size
   {
-    get => GetValueProperty<Size>(ref _Size, GetBackstageElement()?.Size);
+    get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value);
   }
   private Size? _Size;
@@ -65,7 +65,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Enabled))]
   public bool? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -317,7 +317,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.Visible))]
   public bool? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private bool? _Visible;
@@ -365,7 +365,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.ShowLabel))]
   public bool? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private bool? _ShowLabel;
@@ -389,7 +389,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButton.ShowImage))]
   public bool? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private bool? _ShowImage;

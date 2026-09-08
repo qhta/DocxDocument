@@ -15,7 +15,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   [OpenXmlProperty(nameof(DXD.GradientStop.Position))]
   public Percentage? Position
   {
-    get => GetValueProperty<Percentage>(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty<Percentage>(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
 

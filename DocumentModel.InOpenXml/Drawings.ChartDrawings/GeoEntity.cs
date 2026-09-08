@@ -49,7 +49,7 @@ public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
   [OpenXmlProperty(nameof(DXO16DCD.GeoEntity.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetValueProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
+    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value);
   }
 

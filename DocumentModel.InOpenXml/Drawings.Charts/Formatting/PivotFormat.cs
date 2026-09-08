@@ -15,7 +15,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Index))]
   public UInt32? Index
   {
-    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 

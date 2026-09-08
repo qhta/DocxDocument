@@ -53,7 +53,7 @@ public partial class Separator: ModelElement<DXO10CUI.Separator>
   [OpenXmlProperty(nameof(DXO10CUI.Separator.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

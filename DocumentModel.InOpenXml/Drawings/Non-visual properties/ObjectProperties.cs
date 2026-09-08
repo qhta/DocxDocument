@@ -28,7 +28,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.IsActiveX))]
   public bool? IsActiveX
   {
-    get => GetValueProperty<bool>(ref _IsActiveX, GetBackstageElement()?.IsActiveX);
+    get => GetProperty<bool>(ref _IsActiveX, GetBackstageElement()?.IsActiveX);
     set => UpdateField(ref _IsActiveX, value);
   }
 

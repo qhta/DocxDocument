@@ -55,7 +55,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.ColumnDelimiter))]
   public UInt32? ColumnDelimiter
   {
-    get => GetValueProperty<uint>(ref _ColumnDelimiter, GetBackstageElement()?.ColumnDelimiter);
+    get => GetProperty<uint>(ref _ColumnDelimiter, GetBackstageElement()?.ColumnDelimiter);
     set => UpdateField(ref _ColumnDelimiter, value);
   }
 
@@ -68,7 +68,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.MailMergeSource))]
   public MailMergeSource? MailMergeSource
   {
-    get => GetValueProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageElement()?.MailMergeSource);
+    get => GetProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageElement()?.MailMergeSource);
     set => UpdateField(ref _MailMergeSource, value);
   }
 
@@ -81,7 +81,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.FirstRowHeader))]
   public bool? FirstRowHeader
   {
-    get => GetValueProperty<bool>(ref _FirstRowHeader, GetBackstageElement()?.FirstRowHeader);
+    get => GetProperty<bool>(ref _FirstRowHeader, GetBackstageElement()?.FirstRowHeader);
     set => UpdateField(ref _FirstRowHeader, value);
   }
 

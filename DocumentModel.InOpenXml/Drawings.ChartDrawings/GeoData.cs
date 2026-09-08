@@ -61,7 +61,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.East))]
   public Double? East
   {
-    get => GetValueProperty<Double>(ref _East, GetBackstageElement()?.East);
+    get => GetProperty<Double>(ref _East, GetBackstageElement()?.East);
     set => UpdateField(ref _East, value);
   }
 
@@ -74,7 +74,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.West))]
   public Double? West
   {
-    get => GetValueProperty<Double>(ref _West, GetBackstageElement()?.West);
+    get => GetProperty<Double>(ref _West, GetBackstageElement()?.West);
     set => UpdateField(ref _West, value);
   }
 
@@ -87,7 +87,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.North))]
   public Double? North
   {
-    get => GetValueProperty<Double>(ref _North, GetBackstageElement()?.North);
+    get => GetProperty<Double>(ref _North, GetBackstageElement()?.North);
     set => UpdateField(ref _North, value);
   }
 
@@ -100,7 +100,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.South))]
   public Double? South
   {
-    get => GetValueProperty<Double>(ref _South, GetBackstageElement()?.South);
+    get => GetProperty<Double>(ref _South, GetBackstageElement()?.South);
     set => UpdateField(ref _South, value);
   }
 

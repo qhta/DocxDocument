@@ -55,7 +55,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
-    get => GetValueProperty<ConditionalFormatFlags>(ref _ConditionalFormatStyle, GetBackstageElement()?.ConditionalFormatStyle);
+    get => GetProperty<ConditionalFormatFlags>(ref _ConditionalFormatStyle, GetBackstageElement()?.ConditionalFormatStyle);
     set => UpdateField(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;

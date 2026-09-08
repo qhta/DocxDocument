@@ -28,7 +28,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Blip.CompressionState))]
-  public BlipCompression? CompressionState { get => GetValueProperty<BlipCompression>(ref _CompressionState, GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value); }
+  public BlipCompression? CompressionState { get => GetProperty<BlipCompression>(ref _CompressionState, GetBackstageElement()?.CompressionState); set => UpdateField(ref _CompressionState, value); }
   private BlipCompression? _CompressionState;
 
   /// <summary>

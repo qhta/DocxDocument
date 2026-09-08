@@ -219,7 +219,7 @@ public abstract partial class ModelElement
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetValueProperty<ModelType>(ref ModelType? field,
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field,
     DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
   {
     if (field != null)
@@ -232,7 +232,7 @@ public abstract partial class ModelElement
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetValueProperty(ref field, valValue);
+        return GetProperty(ref field, valValue);
     }
     return null;
   }
@@ -244,7 +244,7 @@ public abstract partial class ModelElement
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetValueProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: struct
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: struct
   {
     if (field != null)
       return field;

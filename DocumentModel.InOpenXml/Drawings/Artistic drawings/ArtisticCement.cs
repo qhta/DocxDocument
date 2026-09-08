@@ -15,7 +15,7 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
   [OpenXmlProperty(nameof(DXO10D.ArtisticCement.Transparancy))]
   public Int32? Transparency
   {
-    get => GetValueProperty<int>(ref _Transparency, GetBackstageElement()?.Transparancy);
+    get => GetProperty<int>(ref _Transparency, GetBackstageElement()?.Transparancy);
     set => UpdateField(ref _Transparency, value);
   }
 
@@ -28,7 +28,7 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
   [OpenXmlProperty(nameof(DXO10D.ArtisticCement.CrackSpacing))]
   public Int32? CrackSpacing
   {
-    get => GetValueProperty<int>(ref _CrackSpacing, GetBackstageElement()?.CrackSpacing);
+    get => GetProperty<int>(ref _CrackSpacing, GetBackstageElement()?.CrackSpacing);
     set => UpdateField(ref _CrackSpacing, value);
   }
 

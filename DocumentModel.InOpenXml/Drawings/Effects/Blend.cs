@@ -12,7 +12,7 @@ public partial class Blend : ModelElement<DXD.Blend>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blend.BlendMode))]
- public BlendMode? BlendMode { get => GetValueProperty<BlendMode>(ref _BlendMode, GetBackstageElement()?.BlendMode); set => UpdateField(ref _BlendMode, value); }
+ public BlendMode? BlendMode { get => GetProperty<BlendMode>(ref _BlendMode, GetBackstageElement()?.BlendMode); set => UpdateField(ref _BlendMode, value); }
  private BlendMode? _BlendMode;
 
  /// <summary>

@@ -41,7 +41,7 @@ public partial class ToggleButtonRegular : ModelElement<DXO10CUI.ToggleButtonReg
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButtonRegular.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -293,7 +293,7 @@ public partial class ToggleButtonRegular : ModelElement<DXO10CUI.ToggleButtonReg
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButtonRegular.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -341,7 +341,7 @@ public partial class ToggleButtonRegular : ModelElement<DXO10CUI.ToggleButtonReg
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButtonRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -365,7 +365,7 @@ public partial class ToggleButtonRegular : ModelElement<DXO10CUI.ToggleButtonReg
   [OpenXmlProperty(nameof(DXO10CUI.ToggleButtonRegular.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

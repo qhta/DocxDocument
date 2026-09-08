@@ -29,7 +29,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.AlignWithMargins))]
-  public bool? AlignWithMargins { get => GetValueProperty<bool>(ref _AlignWithMargins, GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value); }
+  public bool? AlignWithMargins { get => GetProperty<bool>(ref _AlignWithMargins, GetBackstageElement()?.AlignWithMargins); set => UpdateField(ref _AlignWithMargins, value); }
 
   private bool? _AlignWithMargins;
   /// <summary>
@@ -37,7 +37,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentOddEven))]
-  public bool? DifferentOddEven { get => GetValueProperty<bool>(ref _DifferentOddEven, GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value); }
+  public bool? DifferentOddEven { get => GetProperty<bool>(ref _DifferentOddEven, GetBackstageElement()?.DifferentOddEven); set => UpdateField(ref _DifferentOddEven, value); }
 
   private bool? _DifferentOddEven;
   /// <summary>
@@ -45,7 +45,7 @@ public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.HeaderFooter.DifferentFirst))]
-  public bool? DifferentFirst { get => GetValueProperty<bool>(ref _DifferentFirst, GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value); }
+  public bool? DifferentFirst { get => GetProperty<bool>(ref _DifferentFirst, GetBackstageElement()?.DifferentFirst); set => UpdateField(ref _DifferentFirst, value); }
 
   private bool? _DifferentFirst;
   /// <summary>

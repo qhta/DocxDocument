@@ -15,7 +15,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.SurfaceChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetValueProperty<bool>(ref _Wireframe, GetBackstageElement()?.Wireframe);
+    get => GetProperty<bool>(ref _Wireframe, GetBackstageElement()?.Wireframe);
     set => UpdateField(ref _Wireframe, value);
   }
 

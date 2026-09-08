@@ -16,7 +16,7 @@ public partial class ArtisticPaintStrokes: ArtisticEEffectWithTransparency<DXO10
   [OpenXmlProperty(nameof(DXO10D.ArtisticPaintStrokes.Intensity))]
   public Int32? Intensity
   {
-    get => GetValueProperty<int>(ref _Intensity, GetBackstageElement()?.Intensity);
+    get => GetProperty<int>(ref _Intensity, GetBackstageElement()?.Intensity);
     set => UpdateField(ref _Intensity, value);
   }
 

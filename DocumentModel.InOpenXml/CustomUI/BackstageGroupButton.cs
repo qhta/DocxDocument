@@ -17,7 +17,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -29,7 +29,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Style))]
   public ButtonStyle? Style
   {
-    get => GetValueProperty<ButtonStyle>(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty<ButtonStyle>(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
   private ButtonStyle? _Style;
@@ -137,7 +137,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
-    get => GetValueProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
+    get => GetProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
     set => UpdateField(ref _IsDefinitive, value);
   }
   private Boolean? _IsDefinitive;
@@ -149,7 +149,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -197,7 +197,7 @@ public partial class BackstageGroupButton : ModelElement<DXO10CUI.BackstageGroup
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroupButton.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

@@ -15,7 +15,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlProperty(nameof(DXDC.AreaChart.Grouping))]
   public Grouping? Grouping
   {
-    get => GetValueProperty<Grouping>(ref _Grouping, GetBackstageElement()?.Grouping);
+    get => GetProperty<Grouping>(ref _Grouping, GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value);
   }
 
@@ -28,7 +28,7 @@ public partial class AreaChart: ModelElement<DXDC.AreaChart>
   [OpenXmlProperty(nameof(DXDC.AreaChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetValueProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
 

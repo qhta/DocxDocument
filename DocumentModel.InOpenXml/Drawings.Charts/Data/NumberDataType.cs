@@ -28,7 +28,7 @@ public partial class NumberDataType: ModelElement<DXDC.NumberDataType>
   [OpenXmlProperty(nameof(DXDC.NumberDataType.PointCount))]
   public UInt32? PointCount
   {
-    get => GetValueProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
+    get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
 

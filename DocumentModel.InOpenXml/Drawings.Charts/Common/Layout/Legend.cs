@@ -15,7 +15,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXDC.Legend.LegendPosition))]
   public LegendPosition? LegendPosition
   {
-    get => GetValueProperty<LegendPosition>(ref _LegendPosition, GetBackstageElement()?.LegendPosition);
+    get => GetProperty<LegendPosition>(ref _LegendPosition, GetBackstageElement()?.LegendPosition);
     set => UpdateField(ref _LegendPosition, value);
   }
 

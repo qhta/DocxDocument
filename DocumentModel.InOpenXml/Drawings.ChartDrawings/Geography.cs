@@ -37,7 +37,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ProjectionType))]
   public GeoProjectionType? ProjectionType
   {
-    get => GetValueProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageElement()?.ProjectionType);
+    get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageElement()?.ProjectionType);
     set => UpdateField(ref _ProjectionType, value);
   }
 
@@ -50,7 +50,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ViewedRegionType))]
   public GeoMappingLevel? ViewedRegionType
   {
-    get => GetValueProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageElement()?.ViewedRegionType);
+    get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageElement()?.ViewedRegionType);
     set => UpdateField(ref _ViewedRegionType, value);
   }
 

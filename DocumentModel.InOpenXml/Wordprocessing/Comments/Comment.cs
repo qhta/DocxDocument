@@ -55,7 +55,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Date))]
   public DateTime? Date
   {
-    get => GetValueProperty<DateTime>(ref _Date, GetBackstageElement()?.Date);
+    get => GetProperty<DateTime>(ref _Date, GetBackstageElement()?.Date);
     set => UpdateField(ref _Date, value);
   }
 

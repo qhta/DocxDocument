@@ -16,7 +16,7 @@ public partial class ArtisticPlasticWrap: ArtisticEEffectWithTransparency<DXO10D
   [OpenXmlProperty(nameof(DXO10D.ArtisticPlasticWrap.Smoothness))]
   public Int32? Smoothness
   {
-    get => GetValueProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
+    get => GetProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
     set => UpdateField(ref _Smoothness, value);
   }
 

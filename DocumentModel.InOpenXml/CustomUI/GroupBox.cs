@@ -69,7 +69,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;

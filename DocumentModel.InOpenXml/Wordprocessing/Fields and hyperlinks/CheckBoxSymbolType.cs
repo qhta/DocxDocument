@@ -29,7 +29,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Val))]
   public HexChar? Val
   {
-    get => GetValueProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 

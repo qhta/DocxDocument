@@ -15,7 +15,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetValueProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 
@@ -28,7 +28,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetValueProperty<uint>(ref _Order, GetBackstageElement()?.Order);
+    get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
 
@@ -67,7 +67,7 @@ public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
   [OpenXmlProperty(nameof(DXDC.BarChartSeries.InvertIfNegative))]
   public bool? InvertIfNegative
   {
-    get => GetValueProperty<bool>(ref _InvertIfNegative, GetBackstageElement()?.InvertIfNegative);
+    get => GetProperty<bool>(ref _InvertIfNegative, GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value);
   }
 

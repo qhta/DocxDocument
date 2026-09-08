@@ -79,7 +79,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => GetValueProperty<ItemSize>(ref _ItemSize, GetBackstageElement()?.ItemSize);
+    get => GetProperty<ItemSize>(ref _ItemSize, GetBackstageElement()?.ItemSize);
     set => UpdateField(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;
@@ -199,7 +199,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -295,7 +295,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -343,7 +343,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -367,7 +367,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

@@ -15,7 +15,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
+    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 
@@ -28,7 +28,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
-    get => GetValueProperty<bool>(ref _IsSignatureLine, GetBackstageElement()?.IsSignatureLine);
+    get => GetProperty<bool>(ref _IsSignatureLine, GetBackstageElement()?.IsSignatureLine);
     set => UpdateField(ref _IsSignatureLine, value);
   }
 
@@ -67,7 +67,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
-    get => GetValueProperty<bool>(ref _SigningInstructionsSet, GetBackstageElement()?.SigningInstructionsSet);
+    get => GetProperty<bool>(ref _SigningInstructionsSet, GetBackstageElement()?.SigningInstructionsSet);
     set => UpdateField(ref _SigningInstructionsSet, value);
   }
 
@@ -80,7 +80,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
-    get => GetValueProperty<bool>(ref _AllowComments, GetBackstageElement()?.AllowComments);
+    get => GetProperty<bool>(ref _AllowComments, GetBackstageElement()?.AllowComments);
     set => UpdateField(ref _AllowComments, value);
   }
 
@@ -93,7 +93,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
-    get => GetValueProperty<bool>(ref _ShowSignDate, GetBackstageElement()?.ShowSignDate);
+    get => GetProperty<bool>(ref _ShowSignDate, GetBackstageElement()?.ShowSignDate);
     set => UpdateField(ref _ShowSignDate, value);
   }
 

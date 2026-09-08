@@ -29,7 +29,7 @@ public partial class Command : ModelElement<DXO10CUI.Command>
   [OpenXmlProperty(nameof(DXO10CUI.Command.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;

@@ -294,7 +294,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [BuiltInProperty("Revision number")]
   public int? Revision
   {
-    get => GetValueProperty<int>(ref _Revision, nameof(Revision));
+    get => GetProperty<int>(ref _Revision, nameof(Revision));
     set => UpdateField(ref _Revision, value);
   }
   private int? _Revision;
@@ -308,7 +308,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.LastPrinted))]
   public DateTime? LastPrinted
   {
-    get => GetValueProperty<DateTime>(ref _LastPrinted, nameof(LastPrinted));
+    get => GetProperty<DateTime>(ref _LastPrinted, nameof(LastPrinted));
     set => UpdateField(ref _LastPrinted, value);
   }
   private DateTime? _LastPrinted;
@@ -322,7 +322,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Created))]
   public DateTime? Created
   {
-    get => GetValueProperty<DateTime>(ref _Created, nameof(Created));
+    get => GetProperty<DateTime>(ref _Created, nameof(Created));
     set => UpdateField(ref _Created, value);
   }
   private DateTime? _Created;
@@ -336,7 +336,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Modified))]
   public DateTime? Modified
   {
-    get => GetValueProperty<DateTime>(ref _Modified, nameof(Modified));
+    get => GetProperty<DateTime>(ref _Modified, nameof(Modified));
     set => UpdateField(ref _Modified, value);
   }
   private DateTime? _Modified;

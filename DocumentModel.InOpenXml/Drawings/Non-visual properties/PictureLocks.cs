@@ -15,7 +15,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => GetValueProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
+    get => GetProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => GetValueProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
+    get => GetProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value);
   }
 
@@ -41,7 +41,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoRotation))]
   public bool? NoRotation
   {
-    get => GetValueProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
+    get => GetProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
     set => UpdateField(ref _NoRotation, value);
   }
 
@@ -54,7 +54,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => GetValueProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
+    get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value);
   }
 
@@ -67,7 +67,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoMove))]
   public bool? NoMove
   {
-    get => GetValueProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
+    get => GetProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value);
   }
 
@@ -80,7 +80,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoResize))]
   public bool? NoResize
   {
-    get => GetValueProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
+    get => GetProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value);
   }
 
@@ -93,7 +93,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
-    get => GetValueProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
+    get => GetProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
     set => UpdateField(ref _NoEditPoints, value);
   }
 
@@ -106,7 +106,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
-    get => GetValueProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
+    get => GetProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
     set => UpdateField(ref _NoAdjustHandles, value);
   }
 
@@ -119,7 +119,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
-    get => GetValueProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
+    get => GetProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
     set => UpdateField(ref _NoChangeArrowheads, value);
   }
 
@@ -132,7 +132,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
-    get => GetValueProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
+    get => GetProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
     set => UpdateField(ref _NoChangeShapeType, value);
   }
 
@@ -145,7 +145,7 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
   [OpenXmlProperty(nameof(DXD.PictureLocks.NoCrop))]
   public bool? NoCrop
   {
-    get => GetValueProperty<bool>(ref _NoCrop, GetBackstageElement()?.NoCrop);
+    get => GetProperty<bool>(ref _NoCrop, GetBackstageElement()?.NoCrop);
     set => UpdateField(ref _NoCrop, value);
   }
 

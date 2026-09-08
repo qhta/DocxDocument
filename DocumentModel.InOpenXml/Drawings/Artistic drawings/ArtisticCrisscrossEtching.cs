@@ -16,7 +16,7 @@ public partial class ArtisticCrisscrossEtching: ArtisticEEffectWithTransparency<
   [OpenXmlProperty(nameof(DXO10D.ArtisticCrisscrossEtching.Pressure))]
   public Int32? Pressure
   {
-    get => GetValueProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
+    get => GetProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value);
   }
 

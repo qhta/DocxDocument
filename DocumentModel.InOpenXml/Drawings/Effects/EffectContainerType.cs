@@ -30,7 +30,7 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
   [OpenXmlProperty(nameof(DXD.EffectContainerType.Type))]
   public EffectContainment? Type
   {
-    get => GetValueProperty<EffectContainment>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<EffectContainment>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

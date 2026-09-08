@@ -64,7 +64,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlProperty(nameof(DXD.NonVisualPicturePropertiesExtension.Uri))]
   public UriString? Uri
   {
-    get => GetValueProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
+    get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
 

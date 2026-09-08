@@ -26,7 +26,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [DataMember]
   public Int32? ColumnFirst
   {
-    get => GetValueProperty<int>(ref _ColumnFirst, GetBackstageElement(), "ColumnFirst");
+    get => GetProperty<int>(ref _ColumnFirst, GetBackstageElement(), "ColumnFirst");
     set => UpdateField(ref _ColumnFirst, value);
   }
   private int? _ColumnFirst;
@@ -37,7 +37,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   [DataMember]
   public Int32? ColumnLast
   {
-    get => GetValueProperty<int>(ref _ColumnLast, GetBackstageElement(), "ColumnLast");
+    get => GetProperty<int>(ref _ColumnLast, GetBackstageElement(), "ColumnLast");
     set => UpdateField(ref _ColumnLast, value);
   }
   private int? _ColumnLast;

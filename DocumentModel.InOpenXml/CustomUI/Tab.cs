@@ -143,7 +143,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

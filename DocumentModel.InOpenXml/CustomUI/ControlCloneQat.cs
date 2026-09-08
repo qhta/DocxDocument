@@ -82,7 +82,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Size))]
   public Size? Size
   {
-    get => GetValueProperty<Size>(ref _Size, GetBackstageElement()?.Size);
+    get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value);
   }
 
@@ -199,7 +199,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
 
@@ -303,7 +303,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
 
@@ -355,7 +355,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
 
@@ -381,7 +381,7 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneQat.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
 

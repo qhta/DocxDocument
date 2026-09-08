@@ -20,7 +20,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumberFormat.SourceLinked))]
-  public bool? SourceLinked { get => GetValueProperty<bool>(ref _SourceLinked, GetBackstageElement()?.SourceLinked); set => UpdateField(ref _SourceLinked, value); }
+  public bool? SourceLinked { get => GetProperty<bool>(ref _SourceLinked, GetBackstageElement()?.SourceLinked); set => UpdateField(ref _SourceLinked, value); }
 
   private bool? _SourceLinked;
 }

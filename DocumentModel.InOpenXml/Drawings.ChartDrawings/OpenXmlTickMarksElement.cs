@@ -17,7 +17,7 @@ public partial class OpenXmlTickMarksElement: ModelElement<DXO16DCD.OpenXmlTickM
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlTickMarksElement.Type))]
   public TickMarksType? Type
   {
-    get => GetValueProperty<TickMarksType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<TickMarksType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

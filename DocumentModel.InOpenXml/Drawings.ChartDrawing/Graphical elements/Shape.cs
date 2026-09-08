@@ -50,7 +50,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.LockText))]
   public bool? LockText
   {
-    get => GetValueProperty<bool>(ref _LockText, GetBackstageElement()?.LockText);
+    get => GetProperty<bool>(ref _LockText, GetBackstageElement()?.LockText);
     set => UpdateField(ref _LockText, value);
   }
 
@@ -63,7 +63,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   [OpenXmlProperty(nameof(DXDCD.Shape.Published))]
   public bool? Published
   {
-    get => GetValueProperty<bool>(ref _Published, GetBackstageElement()?.Published);
+    get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
 

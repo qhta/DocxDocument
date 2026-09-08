@@ -17,7 +17,7 @@ public partial class Rules : ModelElementCollection<Rule, DXVO.Rules, DXVO.Rule>
   public ExtensionHandlingBehavior? Extension
   {
 
-    get => GetValueProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
+    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
 

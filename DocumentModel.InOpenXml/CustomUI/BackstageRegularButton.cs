@@ -113,7 +113,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.IsDefinitive))]
   public Boolean? IsDefinitive
   {
-    get => GetValueProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
+    get => GetProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
     set => UpdateField(ref _IsDefinitive, value);
   }
   private Boolean? _IsDefinitive;
@@ -125,7 +125,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -173,7 +173,7 @@ public partial class BackstageRegularButton : ModelElement<DXO10CUI.BackstageReg
   [OpenXmlProperty(nameof(DXO10CUI.BackstageRegularButton.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

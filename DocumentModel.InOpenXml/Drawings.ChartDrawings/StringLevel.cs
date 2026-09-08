@@ -15,7 +15,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.PtCount))]
   public UInt32? PtCount
   {
-    get => GetValueProperty<uint>(ref _PtCount, GetBackstageElement()?.PtCount);
+    get => GetProperty<uint>(ref _PtCount, GetBackstageElement()?.PtCount);
     set => UpdateField(ref _PtCount, value);
   }
 

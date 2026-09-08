@@ -16,7 +16,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   [OpenXmlProperty(nameof(DXO13W.CommentEx.ParaId))]
   public HexInt? ParaId
   {
-    get => GetValueProperty<HexInt>(ref _ParaId, GetBackstageElement()?.ParaId);
+    get => GetProperty<HexInt>(ref _ParaId, GetBackstageElement()?.ParaId);
     set => UpdateField(ref _ParaId, value);
   }
 
@@ -29,7 +29,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   [OpenXmlProperty(nameof(DXO13W.CommentEx.ParaIdParent))]
   public HexInt? ParaIdParent
   {
-    get => GetValueProperty<HexInt>(ref _ParaIdParent, GetBackstageElement()?.ParaIdParent);
+    get => GetProperty<HexInt>(ref _ParaIdParent, GetBackstageElement()?.ParaIdParent);
     set => UpdateField(ref _ParaIdParent, value);
   }
 
@@ -42,7 +42,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   [OpenXmlProperty(nameof(DXO13W.CommentEx.Done))]
   public bool? Done
   {
-    get => GetValueProperty<bool>(ref _Done, GetBackstageElement()?.Done);
+    get => GetProperty<bool>(ref _Done, GetBackstageElement()?.Done);
     set => UpdateField(ref _Done, value);
   }
 

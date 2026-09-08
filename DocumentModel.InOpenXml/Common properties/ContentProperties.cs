@@ -159,7 +159,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.ScaleCrop))]
   public bool? ScaleCrop
   {
-    get => GetValueProperty(ref _ScaleCrop, OpenXmlProperties?.ScaleCrop);
+    get => GetProperty(ref _ScaleCrop, OpenXmlProperties?.ScaleCrop);
     set => UpdateField(ref _ScaleCrop, value);
   }
   private bool? _ScaleCrop;
@@ -204,7 +204,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.LinksUpToDate))]
   public bool? LinksUpToDate
   {
-    get => GetValueProperty<bool>(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
+    get => GetProperty<bool>(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
     set => UpdateField(ref _LinksUpToDate, value);
   }
   private bool? _LinksUpToDate;
@@ -219,7 +219,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.SharedDocument))]
   public bool? SharedDocument
   {
-    get => GetValueProperty<bool>(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
+    get => GetProperty<bool>(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
     set => UpdateField(ref _SharedDocument, value);
   }
   private bool? _SharedDocument;
@@ -263,7 +263,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinksChanged))]
   public bool? HyperlinksChanged
   {
-    get => GetValueProperty<bool>(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
+    get => GetProperty<bool>(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
     set => UpdateField(ref _HyperlinksChanged, value);
   }
   private bool? _HyperlinksChanged;
@@ -283,7 +283,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.DocumentSecurity))]
   public DocumentSecurity? DocumentSecurity
   {
-    get => GetValueProperty<DocumentSecurity>(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
+    get => GetProperty<DocumentSecurity>(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
     set => UpdateField(ref _DocumentSecurity, value);
   }
   private DocumentSecurity? _DocumentSecurity;

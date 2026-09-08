@@ -15,7 +15,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.OfPieChart.OfPieType))]
   public OfPie? OfPieType
   {
-    get => GetValueProperty<OfPie>(ref _OfPieType, GetBackstageElement()?.OfPieType);
+    get => GetProperty<OfPie>(ref _OfPieType, GetBackstageElement()?.OfPieType);
     set => UpdateField(ref _OfPieType, value);
   }
   private OfPie? _OfPieType;
@@ -27,7 +27,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.OfPieChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetValueProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
   private bool? _VaryColors;

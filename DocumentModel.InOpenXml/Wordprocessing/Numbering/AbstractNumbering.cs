@@ -36,7 +36,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [Required]
   public Int32? AbstractNumId
   {
-    get => GetValueProperty<int>(ref _abstractNumId, GetBackstageElement()?.AbstractNumberId);
+    get => GetProperty<int>(ref _abstractNumId, GetBackstageElement()?.AbstractNumberId);
     set => UpdateField(ref _abstractNumId, value);
   }
   private Int32? _abstractNumId;
@@ -50,7 +50,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.Nsid))]
   public HexInt? NsId
   {
-    get => GetValueProperty<HexInt>(ref _NsId, GetBackstageElement()?.Nsid);
+    get => GetProperty<HexInt>(ref _NsId, GetBackstageElement()?.Nsid);
     set => UpdateField(ref _NsId, value);
   }
   private HexInt? _NsId;
@@ -79,7 +79,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.MultiLevelType))]
   public MultiLevel? MultiLevelType
   {
-    get => GetValueProperty<MultiLevel>(ref _MultiLevelType, GetBackstageElement()?.MultiLevelType);
+    get => GetProperty<MultiLevel>(ref _MultiLevelType, GetBackstageElement()?.MultiLevelType);
     set => UpdateField(ref _MultiLevelType, value);
   }
   private MultiLevel? _MultiLevelType;
@@ -92,7 +92,7 @@ public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
   [OpenXmlProperty(nameof(DXW.AbstractNum.TemplateCode))]
   public HexInt? TemplateCode
   {
-    get => GetValueProperty<HexInt>(ref _TemplateCode, GetBackstageElement()?.TemplateCode);
+    get => GetProperty<HexInt>(ref _TemplateCode, GetBackstageElement()?.TemplateCode);
     set => UpdateField(ref _TemplateCode, value);
   }
   private HexInt? _TemplateCode;

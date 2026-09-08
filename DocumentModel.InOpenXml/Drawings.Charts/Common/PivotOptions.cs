@@ -15,7 +15,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneFilter))]
   public bool? DropZoneFilter
   {
-    get => GetValueProperty<bool>(ref _DropZoneFilter, GetBackstageElement()?.DropZoneFilter);
+    get => GetProperty<bool>(ref _DropZoneFilter, GetBackstageElement()?.DropZoneFilter);
     set => UpdateField(ref _DropZoneFilter, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneCategories))]
   public bool? DropZoneCategories
   {
-    get => GetValueProperty<bool>(ref _DropZoneCategories, GetBackstageElement()?.DropZoneCategories);
+    get => GetProperty<bool>(ref _DropZoneCategories, GetBackstageElement()?.DropZoneCategories);
     set => UpdateField(ref _DropZoneCategories, value);
   }
 
@@ -41,7 +41,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneData))]
   public bool? DropZoneData
   {
-    get => GetValueProperty<bool>(ref _DropZoneData, GetBackstageElement()?.DropZoneData);
+    get => GetProperty<bool>(ref _DropZoneData, GetBackstageElement()?.DropZoneData);
     set => UpdateField(ref _DropZoneData, value);
   }
 
@@ -54,7 +54,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZoneSeries))]
   public bool? DropZoneSeries
   {
-    get => GetValueProperty<bool>(ref _DropZoneSeries, GetBackstageElement()?.DropZoneSeries);
+    get => GetProperty<bool>(ref _DropZoneSeries, GetBackstageElement()?.DropZoneSeries);
     set => UpdateField(ref _DropZoneSeries, value);
   }
 
@@ -67,7 +67,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   [OpenXmlProperty(nameof(DXO10DC.PivotOptions.DropZonesVisible))]
   public bool? DropZonesVisible
   {
-    get => GetValueProperty<bool>(ref _DropZonesVisible, GetBackstageElement()?.DropZonesVisible);
+    get => GetProperty<bool>(ref _DropZonesVisible, GetBackstageElement()?.DropZonesVisible);
     set => UpdateField(ref _DropZonesVisible, value);
   }
 

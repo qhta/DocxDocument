@@ -19,7 +19,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   [Required]
   public Int32? NumberID
   {
-    get => GetValueProperty<int>(ref _NumberID, GetBackstageElement()?.NumberID);
+    get => GetProperty<int>(ref _NumberID, GetBackstageElement()?.NumberID);
     set => UpdateField(ref _NumberID, value);
   }
 
@@ -32,7 +32,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   [OpenXmlProperty(nameof(DXW.NumberingInstance.DurableId))]
   public Int32? DurableId
   {
-    get => GetValueProperty<int>(ref _DurableId, GetBackstageElement()?.DurableId);
+    get => GetProperty<int>(ref _DurableId, GetBackstageElement()?.DurableId);
     set => UpdateField(ref _DurableId, value);
   }
 
@@ -46,7 +46,7 @@ public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
   [OpenXmlProperty(nameof(DXW.NumberingInstance.AbstractNumId))]
   public Int32? AbstractNumId
   {
-    get => GetValueProperty<int>(ref _AbstractNumId, GetBackstageElement()?.AbstractNumId);
+    get => GetProperty<int>(ref _AbstractNumId, GetBackstageElement()?.AbstractNumId);
     set => UpdateField(ref _AbstractNumId, value);
   }
 

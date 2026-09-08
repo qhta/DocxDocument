@@ -15,7 +15,7 @@ public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
   [OpenXmlProperty(nameof(DXD.PresetGeometry.Preset))]
   public BuiltInShapeType? Preset
   {
-    get => GetValueProperty<BuiltInShapeType>(ref _Preset, GetBackstageElement()?.Preset);
+    get => GetProperty<BuiltInShapeType>(ref _Preset, GetBackstageElement()?.Preset);
     set => UpdateField(ref _Preset, value);
   }
 

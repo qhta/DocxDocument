@@ -17,7 +17,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlProperty(nameof(DXO21DSS.LineSketchStyleProperties.Sd))]
   public UInt32? Sd
   {
-    get => GetValueProperty<uint>(ref _Sd, GetBackstageElement()?.Sd);
+    get => GetProperty<uint>(ref _Sd, GetBackstageElement()?.Sd);
     set => UpdateField(ref _Sd, value);
   }
 

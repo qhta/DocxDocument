@@ -37,7 +37,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetValueProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
+    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value);
   }
 
@@ -50,7 +50,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointQuery.Latitude))]
   public Double? Latitude
   {
-    get => GetValueProperty<Double>(ref _Latitude, GetBackstageElement()?.Latitude);
+    get => GetProperty<Double>(ref _Latitude, GetBackstageElement()?.Latitude);
     set => UpdateField(ref _Latitude, value);
   }
 
@@ -63,7 +63,7 @@ public partial class GeoDataPointQuery: ModelElement<DXO16DCD.GeoDataPointQuery>
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointQuery.Longitude))]
   public Double? Longitude
   {
-    get => GetValueProperty<Double>(ref _Longitude, GetBackstageElement()?.Longitude);
+    get => GetProperty<Double>(ref _Longitude, GetBackstageElement()?.Longitude);
     set => UpdateField(ref _Longitude, value);
   }
 

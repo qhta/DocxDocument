@@ -12,7 +12,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Id))]
- public UInt32? Id { get => GetValueProperty<uint>(ref _Id, GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
+ public UInt32? Id { get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
  private UInt32? _Id;
 
  /// <summary>
@@ -36,7 +36,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties.Hidden))]
- public bool? Hidden { get => GetValueProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden); set => UpdateField(ref _Hidden, value); }
+ public bool? Hidden { get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden); set => UpdateField(ref _Hidden, value); }
  private bool? _Hidden;
 
  /// <summary>

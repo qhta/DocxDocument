@@ -17,7 +17,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.Lvl))]
   public UInt32? Lvl
   {
-    get => GetValueProperty<uint>(ref _Lvl, GetBackstageElement()?.Lvl);
+    get => GetProperty<uint>(ref _Lvl, GetBackstageElement()?.Lvl);
     set => UpdateField(ref _Lvl, value);
   }
 
@@ -30,7 +30,7 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
   [OpenXmlProperty(nameof(DXO19DD1.NumberDiagramInfo.PtType))]
   public StorageType? PtType
   {
-    get => GetValueProperty<StorageType>(ref _PtType, GetBackstageElement()?.PtType);
+    get => GetProperty<StorageType>(ref _PtType, GetBackstageElement()?.PtType);
     set => UpdateField(ref _PtType, value);
   }
 

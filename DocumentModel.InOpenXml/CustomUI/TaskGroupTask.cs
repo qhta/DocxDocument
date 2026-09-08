@@ -134,7 +134,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.IsDefinitive))]
   public Boolean? IsDefinitive
   {
-    get => GetValueProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
+    get => GetProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
     set => UpdateField(ref _IsDefinitive, value);
   }
 
@@ -186,7 +186,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
 
@@ -238,7 +238,7 @@ public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
   [OpenXmlProperty(nameof(DXO10CUI.TaskGroupTask.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
 

@@ -17,7 +17,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -161,7 +161,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -209,7 +209,7 @@ public partial class BackstageCheckBox: ModelElement<DXO10CUI.BackstageCheckBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageCheckBox.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;

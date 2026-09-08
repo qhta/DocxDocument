@@ -81,7 +81,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.History))]
   public bool? History
   {
-    get => GetValueProperty<bool>(ref _History, GetBackstageElement()?.History);
+    get => GetProperty<bool>(ref _History, GetBackstageElement()?.History);
     set => UpdateField(ref _History, value);
   }
 
@@ -94,7 +94,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HighlightClick))]
   public bool? HighlightClick
   {
-    get => GetValueProperty<bool>(ref _HighlightClick, GetBackstageElement()?.HighlightClick);
+    get => GetProperty<bool>(ref _HighlightClick, GetBackstageElement()?.HighlightClick);
     set => UpdateField(ref _HighlightClick, value);
   }
 
@@ -107,7 +107,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.EndSound))]
   public bool? EndSound
   {
-    get => GetValueProperty<bool>(ref _EndSound, GetBackstageElement()?.EndSound);
+    get => GetProperty<bool>(ref _EndSound, GetBackstageElement()?.EndSound);
     set => UpdateField(ref _EndSound, value);
   }
 

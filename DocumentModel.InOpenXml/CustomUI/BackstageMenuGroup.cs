@@ -86,7 +86,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => GetValueProperty<ItemSize>(ref _ItemSize, GetBackstageElement()?.ItemSize);
+    get => GetProperty<ItemSize>(ref _ItemSize, GetBackstageElement()?.ItemSize);
     set => UpdateField(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;

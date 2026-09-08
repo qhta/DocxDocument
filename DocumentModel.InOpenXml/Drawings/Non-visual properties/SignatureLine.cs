@@ -15,7 +15,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
-    get => GetValueProperty<bool>(ref _IsSignatureLine, GetBackstageElement()?.IsSignatureLine);
+    get => GetProperty<bool>(ref _IsSignatureLine, GetBackstageElement()?.IsSignatureLine);
     set => UpdateField(ref _IsSignatureLine, value);
   }
 
@@ -54,7 +54,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
-    get => GetValueProperty<bool>(ref _SigningInstructionsSet, GetBackstageElement()?.SigningInstructionsSet);
+    get => GetProperty<bool>(ref _SigningInstructionsSet, GetBackstageElement()?.SigningInstructionsSet);
     set => UpdateField(ref _SigningInstructionsSet, value);
   }
 
@@ -67,7 +67,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
-    get => GetValueProperty<bool>(ref _AllowComments, GetBackstageElement()?.AllowComments);
+    get => GetProperty<bool>(ref _AllowComments, GetBackstageElement()?.AllowComments);
     set => UpdateField(ref _AllowComments, value);
   }
 
@@ -80,7 +80,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
-    get => GetValueProperty<bool>(ref _ShowSignDate, GetBackstageElement()?.ShowSignDate);
+    get => GetProperty<bool>(ref _ShowSignDate, GetBackstageElement()?.ShowSignDate);
     set => UpdateField(ref _ShowSignDate, value);
   }
 

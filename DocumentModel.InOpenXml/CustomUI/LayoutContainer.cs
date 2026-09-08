@@ -69,7 +69,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Align))]
   public Expand? Align
   {
-    get => GetValueProperty<Expand>(ref _Align, GetBackstageElement()?.Align);
+    get => GetProperty<Expand>(ref _Align, GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value);
   }
   private Expand? _Align;
@@ -81,7 +81,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Expand))]
   public Expand? Expand
   {
-    get => GetValueProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
     set => UpdateField(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -93,7 +93,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.LayoutChildren))]
   public LayoutChildren? LayoutChildren
   {
-    get => GetValueProperty<LayoutChildren>(ref _LayoutChildren, GetBackstageElement()?.LayoutChildren);
+    get => GetProperty<LayoutChildren>(ref _LayoutChildren, GetBackstageElement()?.LayoutChildren);
     set => UpdateField(ref _LayoutChildren, value);
   }
   private LayoutChildren? _LayoutChildren;

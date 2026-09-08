@@ -28,7 +28,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.Position))]
   public VerticalJustification? Position
   {
-    get => GetValueProperty<VerticalJustification>(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty<VerticalJustification>(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
 
@@ -41,7 +41,7 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
   [OpenXmlProperty(nameof(DXM.GroupCharProperties.VerticalJustification))]
   public VerticalJustification? VerticalJustification
   {
-    get => GetValueProperty<VerticalJustification>(ref _VerticalJustification, GetBackstageElement()?.VerticalJustification);
+    get => GetProperty<VerticalJustification>(ref _VerticalJustification, GetBackstageElement()?.VerticalJustification);
     set => UpdateField(ref _VerticalJustification, value);
   }
 

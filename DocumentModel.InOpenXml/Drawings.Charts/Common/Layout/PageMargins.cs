@@ -15,7 +15,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Left))]
   public Double? Left
   {
-    get => GetValueProperty<Double>(ref _Left, GetBackstageElement()?.Left);
+    get => GetProperty<Double>(ref _Left, GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value);
   }
 
@@ -28,7 +28,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Right))]
   public Double? Right
   {
-    get => GetValueProperty<Double>(ref _Right, GetBackstageElement()?.Right);
+    get => GetProperty<Double>(ref _Right, GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value);
   }
 
@@ -41,7 +41,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Top))]
   public Double? Top
   {
-    get => GetValueProperty<Double>(ref _Top, GetBackstageElement()?.Top);
+    get => GetProperty<Double>(ref _Top, GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value);
   }
 
@@ -54,7 +54,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Bottom))]
   public Double? Bottom
   {
-    get => GetValueProperty<Double>(ref _Bottom, GetBackstageElement()?.Bottom);
+    get => GetProperty<Double>(ref _Bottom, GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value);
   }
 
@@ -67,7 +67,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Header))]
   public Double? Header
   {
-    get => GetValueProperty<Double>(ref _Header, GetBackstageElement()?.Header);
+    get => GetProperty<Double>(ref _Header, GetBackstageElement()?.Header);
     set => UpdateField(ref _Header, value);
   }
 
@@ -80,7 +80,7 @@ public partial class PageMargins: ModelElement<DXDC.PageMargins>
   [OpenXmlProperty(nameof(DXDC.PageMargins.Footer))]
   public Double? Footer
   {
-    get => GetValueProperty<Double>(ref _Footer, GetBackstageElement()?.Footer);
+    get => GetProperty<Double>(ref _Footer, GetBackstageElement()?.Footer);
     set => UpdateField(ref _Footer, value);
   }
 

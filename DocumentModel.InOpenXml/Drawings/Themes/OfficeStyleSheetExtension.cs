@@ -29,7 +29,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   [OpenXmlProperty(nameof(DXD.OfficeStyleSheetExtension.Uri))]
   public UriString? Uri
   {
-    get => GetValueProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
+    get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
 

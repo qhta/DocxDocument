@@ -17,7 +17,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Pos))]
   public SidePos? Pos
   {
-    get => GetValueProperty<SidePos>(ref _Pos, GetBackstageElement()?.Pos);
+    get => GetProperty<SidePos>(ref _Pos, GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value);
   }
 
@@ -30,7 +30,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Align))]
   public PosAlign? Align
   {
-    get => GetValueProperty<PosAlign>(ref _Align, GetBackstageElement()?.Align);
+    get => GetProperty<PosAlign>(ref _Align, GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value);
   }
 
@@ -43,7 +43,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Overlay))]
   public bool? Overlay
   {
-    get => GetValueProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
+    get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value);
   }
 

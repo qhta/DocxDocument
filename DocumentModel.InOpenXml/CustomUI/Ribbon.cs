@@ -25,7 +25,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.StartFromScratch))]
   public Boolean? StartFromScratch
   {
-    get => GetValueProperty<bool>(ref _StartFromScratch, GetBackstageElement()?.StartFromScratch);
+    get => GetProperty<bool>(ref _StartFromScratch, GetBackstageElement()?.StartFromScratch);
     set => UpdateField(ref _StartFromScratch, value);
   }
   private Boolean? _StartFromScratch;

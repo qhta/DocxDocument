@@ -29,7 +29,7 @@ public partial class DocPartName: ModelElement<DXW.DocPartName>
   [OpenXmlProperty(nameof(DXW.DocPartName.Decorated))]
   public bool? Decorated
   {
-    get => GetValueProperty<bool>(ref _Decorated, GetBackstageElement()?.Decorated);
+    get => GetProperty<bool>(ref _Decorated, GetBackstageElement()?.Decorated);
     set => UpdateField(ref _Decorated, value);
   }
 

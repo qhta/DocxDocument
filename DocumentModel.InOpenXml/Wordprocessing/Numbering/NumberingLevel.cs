@@ -20,7 +20,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [Required]
   public NumLevel? LevelIndex
   {
-    get => GetValueProperty<NumLevel>(ref _LevelIndex, GetBackstageElement()?.LevelIndex);
+    get => GetProperty<NumLevel>(ref _LevelIndex, GetBackstageElement()?.LevelIndex);
     set => UpdateField(ref _LevelIndex, value);
   }
 
@@ -33,7 +33,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.Tentative))]
   public bool? Tentative
   {
-    get => GetValueProperty<bool>(ref _Tentative, GetBackstageElement()?.Tentative);
+    get => GetProperty<bool>(ref _Tentative, GetBackstageElement()?.Tentative);
     set => UpdateField(ref _Tentative, value);
   }
 
@@ -46,7 +46,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.StartNumberingValue))]
   public Int32? StartNumberingValue
   {
-    get => GetValueProperty<int>(ref _StartNumberingValue, GetBackstageElement()?.StartNumberingValue);
+    get => GetProperty<int>(ref _StartNumberingValue, GetBackstageElement()?.StartNumberingValue);
     set => UpdateField(ref _StartNumberingValue, value);
   }
 
@@ -62,7 +62,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelRestart))]
   public NumLevel? LevelRestart
   {
-    get => GetValueProperty<NumLevel>(ref _LevelRestart, GetBackstageElement()?.LevelRestart);
+    get => GetProperty<NumLevel>(ref _LevelRestart, GetBackstageElement()?.LevelRestart);
     set => UpdateField(ref _LevelRestart, value);
   }
 
@@ -101,7 +101,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.IsLegalNumberingStyle))]
   public bool? IsLegalNumberingStyle
   {
-    get => GetValueProperty<bool>(ref _IsLegalNumberingStyle, GetBackstageElement()?.IsLegalNumberingStyle);
+    get => GetProperty<bool>(ref _IsLegalNumberingStyle, GetBackstageElement()?.IsLegalNumberingStyle);
     set => UpdateField(ref _IsLegalNumberingStyle, value);
   }
 
@@ -114,7 +114,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelSuffix))]
   public LevelSuffix? LevelSuffix
   {
-    get => GetValueProperty<LevelSuffix>(ref _LevelSuffix, GetBackstageElement()?.LevelSuffix);
+    get => GetProperty<LevelSuffix>(ref _LevelSuffix, GetBackstageElement()?.LevelSuffix);
     set => UpdateField(ref _LevelSuffix, value);
   }
 
@@ -140,7 +140,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelPictureBulletId))]
   public Int32? LevelPictureBulletId
   {
-    get => GetValueProperty<int>(ref _LevelPictureBulletId, GetBackstageElement()?.LevelPictureBulletId);
+    get => GetProperty<int>(ref _LevelPictureBulletId, GetBackstageElement()?.LevelPictureBulletId);
     set => UpdateField(ref _LevelPictureBulletId, value);
   }
 
@@ -153,7 +153,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.TemplateCode))]
   public HexInt? TemplateCode
   {
-    get => GetValueProperty<HexInt>(ref _TemplateCode, GetBackstageElement()?.TemplateCode);
+    get => GetProperty<HexInt>(ref _TemplateCode, GetBackstageElement()?.TemplateCode);
     set => UpdateField(ref _TemplateCode, value);
   }
 
@@ -179,7 +179,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.LevelJustification))]
   public LevelJustification? Justification
   {
-    get => GetValueProperty<LevelJustification>(ref _justification, GetBackstageElement()?.LevelJustification);
+    get => GetProperty<LevelJustification>(ref _justification, GetBackstageElement()?.LevelJustification);
     set => UpdateField(ref _justification, value);
   }
 

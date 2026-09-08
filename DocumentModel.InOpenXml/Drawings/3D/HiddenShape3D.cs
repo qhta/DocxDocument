@@ -15,7 +15,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.Z))]
   public Int64? Z
   {
-    get => GetValueProperty<Int64>(ref _Z, GetBackstageElement()?.Z);
+    get => GetProperty<Int64>(ref _Z, GetBackstageElement()?.Z);
     set => UpdateField(ref _Z, value);
   }
   private Int64? _Z;
@@ -27,7 +27,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => GetValueProperty<Int64>(ref _ExtrusionHeight, GetBackstageElement()?.ExtrusionHeight);
+    get => GetProperty<Int64>(ref _ExtrusionHeight, GetBackstageElement()?.ExtrusionHeight);
     set => UpdateField(ref _ExtrusionHeight, value);
   }
   private Int64? _ExtrusionHeight;
@@ -39,7 +39,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => GetValueProperty<Int64>(ref _ContourWidth, GetBackstageElement()?.ContourWidth);
+    get => GetProperty<Int64>(ref _ContourWidth, GetBackstageElement()?.ContourWidth);
     set => UpdateField(ref _ContourWidth, value);
   }
   private Int64? _ContourWidth;
@@ -51,7 +51,7 @@ public partial class HiddenShape3D: ModelElement<DXO10D.HiddenShape3D>, IExtenda
   [OpenXmlProperty(nameof(DXO10D.HiddenShape3D.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => GetValueProperty<PresetMaterial>(ref _PresetMaterial, GetBackstageElement()?.PresetMaterial);
+    get => GetProperty<PresetMaterial>(ref _PresetMaterial, GetBackstageElement()?.PresetMaterial);
     set => UpdateField(ref _PresetMaterial, value);
   }
   private PresetMaterial? _PresetMaterial;

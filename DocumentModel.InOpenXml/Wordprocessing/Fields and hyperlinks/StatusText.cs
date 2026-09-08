@@ -16,7 +16,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   [OpenXmlProperty(nameof(DXW.StatusText.Type))]
   public InfoTextType? Type
   {
-    get => GetValueProperty<InfoTextType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<InfoTextType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

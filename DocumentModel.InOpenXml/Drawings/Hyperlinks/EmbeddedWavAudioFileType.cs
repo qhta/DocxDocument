@@ -41,7 +41,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.BuiltIn))]
   public bool? BuiltIn
   {
-    get => GetValueProperty<bool>(ref _BuiltIn, GetBackstageElement()?.BuiltIn);
+    get => GetProperty<bool>(ref _BuiltIn, GetBackstageElement()?.BuiltIn);
     set => UpdateField(ref _BuiltIn, value);
   }
 

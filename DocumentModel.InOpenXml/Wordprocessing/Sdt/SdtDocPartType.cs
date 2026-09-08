@@ -42,7 +42,7 @@ public partial class SdtDocPartType: ModelElement<DXW.SdtDocPartType>
   [OpenXmlProperty(nameof(DXW.SdtDocPartType.DocPartUnique))]
   public bool? DocPartUnique
   {
-    get => GetValueProperty<bool>(ref _DocPartUnique, GetBackstageElement()?.DocPartUnique);
+    get => GetProperty<bool>(ref _DocPartUnique, GetBackstageElement()?.DocPartUnique);
     set => UpdateField(ref _DocPartUnique, value);
   }
 

@@ -28,7 +28,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   [OpenXmlProperty(nameof(DXDC.PivotSource.FormatId))]
   public UInt32? FormatId
   {
-    get => GetValueProperty<uint>(ref _FormatId, GetBackstageElement()?.FormatId);
+    get => GetProperty<uint>(ref _FormatId, GetBackstageElement()?.FormatId);
     set => UpdateField(ref _FormatId, value);
   }
 

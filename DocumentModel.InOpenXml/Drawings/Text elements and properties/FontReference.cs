@@ -15,7 +15,7 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   [OpenXmlProperty(nameof(DXD.FontReference.Index))]
   public FontCollectionIndex? Index
   {
-    get => GetValueProperty<FontCollectionIndex>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<FontCollectionIndex>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
 

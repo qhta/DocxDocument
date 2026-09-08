@@ -17,7 +17,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -77,7 +77,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.MaxLength))]
   public int? MaxLength
   {
-    get => GetValueProperty<int>(ref _MaxLength, GetBackstageElement()?.MaxLength);
+    get => GetProperty<int>(ref _MaxLength, GetBackstageElement()?.MaxLength);
     set => UpdateField(ref _MaxLength, value);
   }
   private int? _MaxLength;
@@ -293,7 +293,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -341,7 +341,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetValueProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -365,7 +365,7 @@ public partial class EditBox: ModelElement<DXO10CUI.EditBox>
   [OpenXmlProperty(nameof(DXO10CUI.EditBox.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetValueProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

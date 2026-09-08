@@ -28,7 +28,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowEdges.Smoothness))]
   public Int32? Smoothness
   {
-    get => GetValueProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
+    get => GetProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
     set => UpdateField(ref _Smoothness, value);
   }
 

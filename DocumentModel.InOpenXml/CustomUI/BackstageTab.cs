@@ -120,7 +120,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Enabled))]
   public Boolean? Enabled
   {
-    get => GetValueProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -168,7 +168,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Visible))]
   public Boolean? Visible
   {
-    get => GetValueProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -240,7 +240,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.ColumnWidthPercent))]
   public int? ColumnWidthPercent
   {
-    get => GetValueProperty<int>(ref _ColumnWidthPercent, GetBackstageElement()?.ColumnWidthPercent);
+    get => GetProperty<int>(ref _ColumnWidthPercent, GetBackstageElement()?.ColumnWidthPercent);
     set => UpdateField(ref _ColumnWidthPercent, value);
   }
   private int? _ColumnWidthPercent;
@@ -252,7 +252,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMinWidth))]
   public int? FirstColumnMinWidth
   {
-    get => GetValueProperty<int>(ref _FirstColumnMinWidth, GetBackstageElement()?.FirstColumnMinWidth);
+    get => GetProperty<int>(ref _FirstColumnMinWidth, GetBackstageElement()?.FirstColumnMinWidth);
     set => UpdateField(ref _FirstColumnMinWidth, value);
   }
   private int? _FirstColumnMinWidth;
@@ -264,7 +264,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMaxWidth))]
   public int? FirstColumnMaxWidth
   {
-    get => GetValueProperty<int>(ref _FirstColumnMaxWidth, GetBackstageElement()?.FirstColumnMaxWidth);
+    get => GetProperty<int>(ref _FirstColumnMaxWidth, GetBackstageElement()?.FirstColumnMaxWidth);
     set => UpdateField(ref _FirstColumnMaxWidth, value);
   }
   private int? _FirstColumnMaxWidth;
@@ -276,7 +276,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMinWidth))]
   public int? SecondColumnMinWidth
   {
-    get => GetValueProperty<int>(ref _SecondColumnMinWidth, GetBackstageElement()?.SecondColumnMinWidth);
+    get => GetProperty<int>(ref _SecondColumnMinWidth, GetBackstageElement()?.SecondColumnMinWidth);
     set => UpdateField(ref _SecondColumnMinWidth, value);
   }
   private int? _SecondColumnMinWidth;
@@ -288,7 +288,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMaxWidth))]
   public int? SecondColumnMaxWidth
   {
-    get => GetValueProperty<int>(ref _SecondColumnMaxWidth, GetBackstageElement()?.SecondColumnMaxWidth);
+    get => GetProperty<int>(ref _SecondColumnMaxWidth, GetBackstageElement()?.SecondColumnMaxWidth);
     set => UpdateField(ref _SecondColumnMaxWidth, value);
   }
   private int? _SecondColumnMaxWidth;

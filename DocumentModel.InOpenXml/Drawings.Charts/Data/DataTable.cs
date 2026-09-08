@@ -17,7 +17,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowHorizontalBorder))]
   public bool? ShowHorizontalBorder
   {
-    get => GetValueProperty<bool>(ref _ShowHorizontalBorder, GetBackstageElement()?.ShowHorizontalBorder);
+    get => GetProperty<bool>(ref _ShowHorizontalBorder, GetBackstageElement()?.ShowHorizontalBorder);
     set => UpdateField(ref _ShowHorizontalBorder, value);
   }
 
@@ -30,7 +30,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowVerticalBorder))]
   public bool? ShowVerticalBorder
   {
-    get => GetValueProperty<bool>(ref _ShowVerticalBorder, GetBackstageElement()?.ShowVerticalBorder);
+    get => GetProperty<bool>(ref _ShowVerticalBorder, GetBackstageElement()?.ShowVerticalBorder);
     set => UpdateField(ref _ShowVerticalBorder, value);
   }
 
@@ -43,7 +43,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowOutlineBorder))]
   public bool? ShowOutlineBorder
   {
-    get => GetValueProperty<bool>(ref _ShowOutlineBorder, GetBackstageElement()?.ShowOutlineBorder);
+    get => GetProperty<bool>(ref _ShowOutlineBorder, GetBackstageElement()?.ShowOutlineBorder);
     set => UpdateField(ref _ShowOutlineBorder, value);
   }
 
@@ -56,7 +56,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   [OpenXmlProperty(nameof(DXDC.DataTable.ShowKeys))]
   public bool? ShowKeys
   {
-    get => GetValueProperty<bool>(ref _ShowKeys, GetBackstageElement()?.ShowKeys);
+    get => GetProperty<bool>(ref _ShowKeys, GetBackstageElement()?.ShowKeys);
     set => UpdateField(ref _ShowKeys, value);
   }
 
