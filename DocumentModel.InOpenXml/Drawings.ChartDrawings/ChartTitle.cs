@@ -30,7 +30,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<SidePos>(ref _Pos, GetBackstageElement()?.Pos);
     set => UpdateField(ref _Pos, value);
   }
-
   private SidePos? _Pos;
 
   /// <summary>
@@ -43,7 +42,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<PosAlign>(ref _Align, GetBackstageElement()?.Align);
     set => UpdateField(ref _Align, value);
   }
-
   private PosAlign? _Align;
 
   /// <summary>
@@ -56,7 +54,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value);
   }
-
   private bool? _Overlay;
 
   /// <summary>
@@ -69,7 +66,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<Text>(ref _Text, GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value);
   }
-
   private Text? _Text;
 
   /// <summary>
@@ -82,7 +78,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -95,7 +90,6 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value);
   }
-
   private TxPrTextBody? _TxPrTextBody;
 
   /// <summary>
@@ -108,6 +102,5 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

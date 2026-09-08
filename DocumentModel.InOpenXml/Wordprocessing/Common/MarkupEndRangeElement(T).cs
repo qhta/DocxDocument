@@ -27,6 +27,10 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public MarkupStartRangeElement<T1, T2>? PairedElement { get => _PairedElement; set => UpdateField(ref _PairedElement, value); }
+  public MarkupStartRangeElement<T1, T2>? PairedElement
+  {
+    get => _PairedElement;
+    set => UpdateField(ref _PairedElement, value);
+  }
   private MarkupStartRangeElement<T1, T2>? _PairedElement;
 }

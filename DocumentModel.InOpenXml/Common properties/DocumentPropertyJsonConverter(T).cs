@@ -121,7 +121,6 @@ public class DocumentPropertyJsonConverter<T> : JsonConverter<T> where T : Docum
     if (value.LinkTarget != null)
       writer.WriteString("LinkTarget", value.LinkTarget);
 
-
     if (value.Value is not null)
     {
       writer.WritePropertyName("Value");

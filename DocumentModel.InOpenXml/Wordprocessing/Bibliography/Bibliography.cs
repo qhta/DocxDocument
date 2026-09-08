@@ -9,7 +9,7 @@ namespace DocumentModel.Wordprocessing;
 /// </remarks>
 [DataContract]
 [XmlRoot("Bibliography", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Bibliography : ModelElement
+public partial class Bibliography : ModelElement<DX.OpenXmlCompositeElement>
 {
   /// <summary>
   ///   Gets the collection of all sources (references) available in the document.
@@ -20,7 +20,10 @@ public partial class Bibliography : ModelElement
   /// </remarks>
   [DataMember]
   [OpenXmlElement(typeof(DXB.Sources))]
-  public Sources? Sources { get => _Sources; set => UpdateField(ref _Sources, value); }
+  public Sources? Sources
+  {
+    get => GetElement<Sources?, DXB.Sources>(ref _Sources, GetBackstageElement());
+    set => UpdateField(ref _Sources, value);
+  }
   private Sources? _Sources;
-
 }

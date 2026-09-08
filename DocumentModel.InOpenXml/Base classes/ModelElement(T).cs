@@ -46,7 +46,6 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     SetBackstageObject((OpenXmlType?)openXmlElement);
   }
 
-
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElement{Format}"/> class with the specified OpenXml element.
   /// </summary>
@@ -82,7 +81,11 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
   /// </summary>
   [OpenXmlNotMapped]
-  public OpenXmlType? BackstageElement { get => BackstageObject as OpenXmlType; set => BackstageObject = value; }
+  public OpenXmlType? BackstageElement
+  {
+    get => BackstageObject as OpenXmlType;
+    set => BackstageObject = value;
+  }
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.

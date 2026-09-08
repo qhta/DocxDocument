@@ -18,7 +18,6 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty<Scene3D>(ref _Scene3D, GetBackstageElement()?.Scene3D);
     set => UpdateField(ref _Scene3D, value);
   }
-
   private Scene3D? _Scene3D;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty<Shape3D>(ref _Shape3D, GetBackstageElement()?.Shape3D);
     set => UpdateField(ref _Shape3D, value);
   }
-
   private Shape3D? _Shape3D;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty<Style>(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
-
   private Style? _Style;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

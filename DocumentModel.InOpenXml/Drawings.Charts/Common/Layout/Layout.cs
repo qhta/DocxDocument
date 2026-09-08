@@ -18,7 +18,6 @@ public partial class Layout: ModelElement<DXDC.Layout>
     get => GetProperty<ManualLayout>(ref _ManualLayout, GetBackstageElement()?.ManualLayout);
     set => UpdateField(ref _ManualLayout, value);
   }
-
   private ManualLayout? _ManualLayout;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Layout: ModelElement<DXDC.Layout>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

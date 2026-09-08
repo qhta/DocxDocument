@@ -19,5 +19,4 @@ public class SupplementalFonts : ModelElementCollection<SupplementalFont, DXD.Fo
   /// <param name="openXmlCollection">The OpenXml collection of supplemental fonts.</param>
   public SupplementalFonts(ModelElement parent, DXD.FontCollectionType? openXmlCollection) : base(parent, openXmlCollection) { }
 
-
 }

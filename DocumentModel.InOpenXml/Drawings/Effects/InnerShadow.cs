@@ -12,7 +12,11 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.InnerShadow.BlurRadius))]
-  public Int64? BlurRadius { get => _BlurRadius; set => UpdateField(ref _BlurRadius, value); }
+  public Int64? BlurRadius
+  {
+    get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
+    set => UpdateField(ref _BlurRadius, value);
+  }
   private Int64? _BlurRadius;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.InnerShadow.Distance))]
-  public Int64? Distance { get => _Distance; set => UpdateField(ref _Distance, value); }
+  public Int64? Distance
+  {
+    get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
+    set => UpdateField(ref _Distance, value);
+  }
   private Int64? _Distance;
 
   /// <summary>
@@ -28,7 +36,11 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.InnerShadow.Direction))]
-  public Int32? Direction { get => _Direction; set => UpdateField(ref _Direction, value); }
+  public Int32? Direction
+  {
+    get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
+    set => UpdateField(ref _Direction, value);
+  }
   private Int32? _Direction;
 
   /// <summary>
@@ -36,7 +48,10 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ColorType))]
-  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
+  public ColorType? Color
+  {
+    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
+    set => UpdateField(ref _Color, value);
+  }
   private ColorType? _Color;
-
 }

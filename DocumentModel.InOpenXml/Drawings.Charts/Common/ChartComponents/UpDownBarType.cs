@@ -18,6 +18,5 @@ public partial class UpDownBarType: ModelElement<DXDC.UpDownBarType>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 }

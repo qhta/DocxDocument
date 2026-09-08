@@ -20,7 +20,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private UInt32? _Index;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
     set => UpdateField(ref _Delete, value);
   }
-
   private bool? _Delete;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value);
   }
-
   private Layout? _Layout;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<ChartText, DXDC.ChartText>(ref _ChartText, GetBackstageElement());
     set => UpdateField(ref _ChartText, value);
   }
-
   private ChartText? _ChartText;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<NumberingFormat, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
     set => UpdateField(ref _NumberingFormat, value);
   }
-
   private NumberingFormat? _NumberingFormat;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -98,7 +92,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -111,7 +104,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<XlDataLabelPosition?, DXDC.DataLabelPosition>(ref _DataLabelPosition, GetBackstageElement());
     set => UpdateField(ref _DataLabelPosition, value);
   }
-
   private XlDataLabelPosition? _DataLabelPosition;
 
   /// <summary>
@@ -124,7 +116,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowLegendKey>(ref _ShowLegendKey, GetBackstageElement());
     set => UpdateField(ref _ShowLegendKey, value);
   }
-
   private bool? _ShowLegendKey;
 
   /// <summary>
@@ -137,7 +128,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowValue>(ref _ShowValue, GetBackstageElement());
     set => UpdateField(ref _ShowValue, value);
   }
-
   private bool? _ShowValue;
 
   /// <summary>
@@ -150,7 +140,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowCategoryName>(ref _ShowCategoryName, GetBackstageElement());
     set => UpdateField(ref _ShowCategoryName, value);
   }
-
   private bool? _ShowCategoryName;
 
   /// <summary>
@@ -163,7 +152,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowSeriesName>(ref _ShowSeriesName, GetBackstageElement());
     set => UpdateField(ref _ShowSeriesName, value);
   }
-
   private bool? _ShowSeriesName;
 
   /// <summary>
@@ -176,7 +164,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowPercent>(ref _ShowPercent, GetBackstageElement());
     set => UpdateField(ref _ShowPercent, value);
   }
-
   private bool? _ShowPercent;
 
   /// <summary>
@@ -189,7 +176,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<bool?, DXDC.ShowBubbleSize>(ref _ShowBubbleSize, GetBackstageElement());
     set => UpdateField(ref _ShowBubbleSize, value);
   }
-
   private bool? _ShowBubbleSize;
 
   /// <summary>
@@ -202,7 +188,6 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<string, DXDC.Separator>(ref _Separator, GetBackstageElement());
     set => UpdateField(ref _Separator, value);
   }
-
   private string? _Separator;
 
   /// <summary>
@@ -215,6 +200,5 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
     get => GetElement<DLblExtensionList, DXDC.DLblExtensionList>(ref _DLblExtensionList, GetBackstageElement());
     set => UpdateField(ref _DLblExtensionList, value);
   }
-
   private DLblExtensionList? _DLblExtensionList;
 }

@@ -18,7 +18,6 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
     get => GetProperty<Int64>(ref _X, GetBackstageElement()?.X);
     set => UpdateField(ref _X, value);
   }
-
   private Int64? _X;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
     get => GetProperty<Int64>(ref _Y, GetBackstageElement()?.Y);
     set => UpdateField(ref _Y, value);
   }
-
   private Int64? _Y;
 }

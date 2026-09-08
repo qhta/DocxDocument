@@ -18,7 +18,6 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
     get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value);
   }
-
   private string? _Formula;
 }

@@ -3,9 +3,7 @@ namespace DocumentModel;
 public partial class BuiltInProperties : IDocumentProperties, IModelCollection<DocumentProperty>
 {
 
-
   IEnumerator<DocumentProperty> IEnumerable<DocumentProperty>.GetEnumerator() => this.GetEnumerator();
-
 
   DocumentProperty IModelCollection<DocumentProperty>.this[object index]
   {

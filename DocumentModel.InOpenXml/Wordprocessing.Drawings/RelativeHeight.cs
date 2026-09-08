@@ -13,7 +13,11 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WD.RelativeHeight.RelativeFrom))]
- public RelativeVerticalSize? RelativeFrom { get => _RelativeFrom; set => UpdateField(ref _RelativeFrom, value); }
+ public RelativeVerticalSize? RelativeFrom
+ {
+   get => GetProperty(ref _RelativeFrom, GetBackstageElement()?.RelativeFrom);
+   set => UpdateField(ref _RelativeFrom, value);
+ }
  private RelativeVerticalSize? _RelativeFrom;
 
   /// <summary>
@@ -21,6 +25,10 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10WD.PercentageHeight))]
- public string? PercentageHeight { get => _PercentageHeight; set => UpdateField(ref _PercentageHeight, value); }
+ public string? PercentageHeight
+ {
+   get => GetElement<string?, DXO10WD.PercentageHeight>(ref _PercentageHeight, GetBackstageElement());
+   set => UpdateField(ref _PercentageHeight, value);
+ }
  private string? _PercentageHeight;
 }

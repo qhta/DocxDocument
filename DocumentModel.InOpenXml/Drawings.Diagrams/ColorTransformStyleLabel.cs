@@ -18,7 +18,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<FillColor>(ref _FillColorList, GetBackstageElement()?.FillColorList);
     set => UpdateField(ref _FillColorList, value);
   }
-
   private FillColor? _FillColorList;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<LineColorList>(ref _LineColorList, GetBackstageElement()?.LineColorList);
     set => UpdateField(ref _LineColorList, value);
   }
-
   private LineColorList? _LineColorList;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<EffectColorList>(ref _EffectColorList, GetBackstageElement()?.EffectColorList);
     set => UpdateField(ref _EffectColorList, value);
   }
-
   private EffectColorList? _EffectColorList;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<TextLineColorList>(ref _TextLineColorList, GetBackstageElement()?.TextLineColorList);
     set => UpdateField(ref _TextLineColorList, value);
   }
-
   private TextLineColorList? _TextLineColorList;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<TextFillColorList>(ref _TextFillColorList, GetBackstageElement()?.TextFillColorList);
     set => UpdateField(ref _TextFillColorList, value);
   }
-
   private TextFillColorList? _TextFillColorList;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<TextEffectColorList>(ref _TextEffectColorList, GetBackstageElement()?.TextEffectColorList);
     set => UpdateField(ref _TextEffectColorList, value);
   }
-
   private TextEffectColorList? _TextEffectColorList;
 
   /// <summary>
@@ -109,6 +102,5 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

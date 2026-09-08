@@ -18,7 +18,6 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
     get => GetProperty<Shape3DType>(ref _Shape3DType, GetBackstageElement()?.Shape3DType);
     set => UpdateField(ref _Shape3DType, value);
   }
-
   private Shape3DType? _Shape3DType;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class TextProperties: ModelElement<DXDD.TextProperties>
     get => GetProperty<FlatText>(ref _FlatText, GetBackstageElement()?.FlatText);
     set => UpdateField(ref _FlatText, value);
   }
-
   private FlatText? _FlatText;
 }

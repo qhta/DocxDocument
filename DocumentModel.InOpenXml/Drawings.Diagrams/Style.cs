@@ -18,7 +18,6 @@ public partial class Style: ModelElement<DXDD.Style>
     get => GetProperty<LineReference>(ref _LineReference, GetBackstageElement()?.LineReference);
     set => UpdateField(ref _LineReference, value);
   }
-
   private LineReference? _LineReference;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Style: ModelElement<DXDD.Style>
     get => GetProperty<FillReference>(ref _FillReference, GetBackstageElement()?.FillReference);
     set => UpdateField(ref _FillReference, value);
   }
-
   private FillReference? _FillReference;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Style: ModelElement<DXDD.Style>
     get => GetProperty<EffectReference>(ref _EffectReference, GetBackstageElement()?.EffectReference);
     set => UpdateField(ref _EffectReference, value);
   }
-
   private EffectReference? _EffectReference;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class Style: ModelElement<DXDD.Style>
     get => GetProperty<FontReference>(ref _FontReference, GetBackstageElement()?.FontReference);
     set => UpdateField(ref _FontReference, value);
   }
-
   private FontReference? _FontReference;
 }

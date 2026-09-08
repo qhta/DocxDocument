@@ -20,7 +20,6 @@ public partial class Shading: ModelElement<DXW.Shading>
     get => GetProperty<ShadingPattern>(ref _Pattern, GetBackstageElement()?.Val);
     set => UpdateField(ref _Pattern, value);
   }
-
   private ShadingPattern? _Pattern;
 
   /// <summary>
@@ -29,13 +28,11 @@ public partial class Shading: ModelElement<DXW.Shading>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadForegroundColor))]
   [OpenXmlUpdateData(nameof(UpdateForegroundColor))]
-  [OpenXmlElement(typeof(DXW.Color))]
   public DMW.WordColor? ForegroundColor
   {
     get => _ForegroundColor;
     set => UpdateField(ref _ForegroundColor, value);
   }
-
   private DMW.WordColor? _ForegroundColor;
 
   /// <summary>
@@ -44,13 +41,11 @@ public partial class Shading: ModelElement<DXW.Shading>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadBackgroundColor))]
   [OpenXmlUpdateData(nameof(UpdateBackgroundColor))]
-  [OpenXmlElement(typeof(DXW.Color))]
   public DMW.WordColor? BackgroundColor
   {
     get => _BackgroundColor;
     set => UpdateField(ref _BackgroundColor, value);
   }
-
   private DMW.WordColor? _BackgroundColor;
 
   /// <summary>

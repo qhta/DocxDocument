@@ -26,7 +26,11 @@ public partial class Schema : ModelElement<DXCXSR.Schema>
   [XmlAttribute]
   [DataMember]
   [OpenXmlProperty(nameof(DXCXSR.Schema.Uri))]
-  public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
+  public string? Uri
+  {
+    get => GetProperty(ref _Uri, GetBackstageElement()?.Uri);
+    set => UpdateField(ref _Uri, value);
+  }
   private string? _Uri;
 
   /// <summary>
@@ -39,7 +43,11 @@ public partial class Schema : ModelElement<DXCXSR.Schema>
   [XmlAttribute]
   [DataMember]
   [OpenXmlProperty(nameof(DXCXSR.Schema.ManifestLocation))]
-  public string? ManifestLocation { get => _ManifestLocation; set => UpdateField(ref _ManifestLocation, value); }
+  public string? ManifestLocation
+  {
+    get => GetProperty(ref _ManifestLocation, GetBackstageElement()?.ManifestLocation);
+    set => UpdateField(ref _ManifestLocation, value);
+  }
   private string? _ManifestLocation;
 
   /// <summary>
@@ -53,6 +61,10 @@ public partial class Schema : ModelElement<DXCXSR.Schema>
   [XmlAttribute]
   [DataMember]
   [OpenXmlProperty(nameof(DXCXSR.Schema.SchemaLocation))]
-  public string? SchemaLocation { get => _SchemaLocation; set => UpdateField(ref _SchemaLocation, value); }
+  public string? SchemaLocation
+  {
+    get => GetProperty(ref _SchemaLocation, GetBackstageElement()?.SchemaLocation);
+    set => UpdateField(ref _SchemaLocation, value);
+  }
   private string? _SchemaLocation;
 }

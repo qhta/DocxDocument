@@ -18,7 +18,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetProperty<Grouping>(ref _Grouping, GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value);
   }
-
   private Grouping? _Grouping;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
-
   private bool? _VaryColors;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageElement());
     set => UpdateField(ref _LineChartSeries, value);
   }
-
   private LineChartSeriesList? _LineChartSeries;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
     set => UpdateField(ref _DropLines, value);
   }
-
   private DropLines? _DropLines;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageElement());
     set => UpdateField(ref _HighLowLines, value);
   }
-
   private HighLowLines? _HighLowLines;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageElement());
     set => UpdateField(ref _UpDownBars, value);
   }
-
   private UpDownBars? _UpDownBars;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<bool?, DXDC.ShowMarker>(ref _ShowMarker, GetBackstageElement());
     set => UpdateField(ref _ShowMarker, value);
   }
-
   private bool? _ShowMarker;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
     set => UpdateField(ref _Smooth, value);
   }
-
   private bool? _Smooth;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value);
   }
-
   private AxisIds? _AxisIds;
 
   /// <summary>
@@ -148,6 +138,5 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
     get => GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(ref _LineChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _LineChartExtensionList, value);
   }
-
   private LineChartExtensionList? _LineChartExtensionList;
 }

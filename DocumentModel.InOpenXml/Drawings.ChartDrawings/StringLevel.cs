@@ -18,7 +18,6 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
     get => GetProperty<uint>(ref _PtCount, GetBackstageElement()?.PtCount);
     set => UpdateField(ref _PtCount, value);
   }
-
   private UInt32? _PtCount;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -43,6 +41,5 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
     get => _ChartStringValues;
     set => UpdateField(ref _ChartStringValues, value);
   }
-
   private ChartStringValues? _ChartStringValues;
 }

@@ -18,7 +18,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
-
   private bool? _Enabled;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _SetDate, GetBackstageElement()?.SetDate);
     set => UpdateField(ref _SetDate, value);
   }
-
   private string? _SetDate;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _Method, GetBackstageElement()?.Method);
     set => UpdateField(ref _Method, value);
   }
-
   private string? _Method;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _SiteId, GetBackstageElement()?.SiteId);
     set => UpdateField(ref _SiteId, value);
   }
-
   private string? _SiteId;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty(ref _ActionId, GetBackstageElement()?.ActionId);
     set => UpdateField(ref _ActionId, value);
   }
-
   private string? _ActionId;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty<uint>(ref _ContentBits, GetBackstageElement()?.ContentBits);
     set => UpdateField(ref _ContentBits, value);
   }
-
   private UInt32? _ContentBits;
 
   /// <summary>
@@ -122,6 +114,5 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
     get => GetProperty<bool>(ref _Removed, GetBackstageElement()?.Removed);
     set => UpdateField(ref _Removed, value);
   }
-
   private bool? _Removed;
 }

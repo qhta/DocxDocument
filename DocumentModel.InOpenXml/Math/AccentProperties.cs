@@ -20,5 +20,4 @@ public partial class AccentProperties : MathElementProperties<DXM.AccentProperti
     set => UpdateField(ref _AccentChar, value);
   }
   private string? _AccentChar;
-
 }

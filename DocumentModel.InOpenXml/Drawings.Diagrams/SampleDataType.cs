@@ -18,7 +18,6 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
     get => GetProperty<bool>(ref _UseDefault, GetBackstageElement()?.UseDefault);
     set => UpdateField(ref _UseDefault, value);
   }
-
   private bool? _UseDefault;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class SampleDataType: ModelElement<DXDD.SampleDataType>
     get => GetProperty<DataModel>(ref _DataModel, GetBackstageElement()?.DataModel);
     set => UpdateField(ref _DataModel, value);
   }
-
   private DataModel? _DataModel;
 }

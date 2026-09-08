@@ -13,7 +13,11 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
+  public string? Name
+  {
+    get => _Name;
+    set => UpdateField(ref _Name, value);
+  }
   private string? _Name;
 
   /// <summary>
@@ -21,6 +25,10 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorMappingType.ExtensionList))]
-  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+  public ExtensionList? ExtensionList
+  {
+    get => GetProperty(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    set => UpdateField(ref _ExtensionList, value);
+  }
   private ExtensionList? _ExtensionList;
 }

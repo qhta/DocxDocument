@@ -19,7 +19,6 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private UInt32? _Index;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class BandFormat: ModelElement<DXDC.BandFormat>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 }

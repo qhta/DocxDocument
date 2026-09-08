@@ -69,7 +69,6 @@ public class Section: ModelElement
   [NotMapped]
   public Range Range => GetRange();
 
-
   /// <summary>
   /// Gets the range of the section, which includes the start and end positions of the section within the document.
   /// </summary>
@@ -107,6 +106,5 @@ public class Section: ModelElement
   /// Gets the collection of items within the section's range, allowing access to the block-level content that exists between the start and end model elements of the section.
   /// </summary>
   public RangeItemsCollections Items => Range.Items;
-
 
 }

@@ -19,6 +19,5 @@ public partial class BackgroundBlurProperties: ModelElement<DXO21DL.BackgroundBl
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

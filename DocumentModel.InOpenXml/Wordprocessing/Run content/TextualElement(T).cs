@@ -11,7 +11,11 @@ public abstract partial class TextualElement<T> : ModelElement<T>, ITextualEleme
   /// Indicates whether this textual element is deleted.
   /// </summary>
   [OpenXmlNotMapped]
-  public bool? IsDeleted { get => _IsDeleted; set => UpdateField(ref _IsDeleted, value); }
+  public bool? IsDeleted
+  {
+    get => _IsDeleted;
+    set => UpdateField(ref _IsDeleted, value);
+  }
   private bool? _IsDeleted;
 
   /// <summary>
@@ -19,7 +23,11 @@ public abstract partial class TextualElement<T> : ModelElement<T>, ITextualEleme
   /// </summary>
   [XmlText]
   [DataMember]
-  public string? Text { get => GetText(); set => SetText(value); }
+  public string? Text
+  {
+    get => GetText();
+    set => SetText(value);
+  }
 
   /// <summary>
   /// Retrieves the text content of this textual element.

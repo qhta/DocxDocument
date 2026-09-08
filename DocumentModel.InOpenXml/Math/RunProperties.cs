@@ -22,7 +22,6 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
     get => GetProperty<bool>(ref _Literal, GetBackstageElement()?.Literal);
     set => UpdateField(ref _Literal, value);
   }
-
   private bool? _Literal;
 
   /// <summary>
@@ -31,8 +30,11 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.NormalText))]
-  public bool? NormalText { get => _NormalText; set => UpdateField(ref _NormalText, value); }
-
+  public bool? NormalText
+  {
+    get => GetElement<bool?, DXM.NormalText>(ref _NormalText, GetBackstageElement());
+    set => UpdateField(ref _NormalText, value);
+  }
   private bool? _NormalText;
 
   /// <summary>
@@ -40,8 +42,11 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.Script))]
-  public RunScript? Script { get => _Script; set => UpdateField(ref _Script, value); }
-
+  public RunScript? Script
+  {
+    get => GetElement<RunScript?, DXM.Script>(ref _Script, GetBackstageElement());
+    set => UpdateField(ref _Script, value);
+  }
   private RunScript? _Script;
 
   /// <summary>
@@ -49,8 +54,11 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.Style))]
-  public RunStyle? Style { get => _Style; set => UpdateField(ref _Style, value); }
-
+  public RunStyle? Style
+  {
+    get => GetElement<RunStyle?, DXM.Style>(ref _Style, GetBackstageElement());
+    set => UpdateField(ref _Style, value);
+  }
   private RunStyle? _Style;
 
   /// <summary>
@@ -59,8 +67,11 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.Break))]
-  public Break? Break { get => _Break; set => UpdateField(ref _Break, value); }
-
+  public Break? Break
+  {
+    get => GetElement<Break?, DXM.Break>(ref _Break, GetBackstageElement());
+    set => UpdateField(ref _Break, value);
+  }
   private Break? _Break;
 
   /// <summary>
@@ -71,7 +82,10 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXM.Alignment))]
-  public bool? Alignment { get => _Alignment; set => UpdateField(ref _Alignment, value); }
-
+  public bool? Alignment
+  {
+    get => GetElement<bool?, DXM.Alignment>(ref _Alignment, GetBackstageElement());
+    set => UpdateField(ref _Alignment, value);
+  }
   private bool? _Alignment;
 }

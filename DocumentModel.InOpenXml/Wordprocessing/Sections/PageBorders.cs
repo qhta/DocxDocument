@@ -19,7 +19,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<PageBorderZOrder>(ref _ZOrder, GetBackstageElement()?.ZOrder);
     set => UpdateField(ref _ZOrder, value);
   }
-
   private PageBorderZOrder? _ZOrder;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<PageBorderDisplay>(ref _Display, GetBackstageElement()?.Display);
     set => UpdateField(ref _Display, value);
   }
-
   private PageBorderDisplay? _Display;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<PageBorderOffset>(ref _OffsetFrom, GetBackstageElement()?.OffsetFrom);
     set => UpdateField(ref _OffsetFrom, value);
   }
-
   private PageBorderOffset? _OffsetFrom;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<Border>(ref _TopBorder, GetBackstageElement()?.TopBorder);
     set => UpdateField(ref _TopBorder, value);
   }
-
   private Border? _TopBorder;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<Border>(ref _LeftBorder, GetBackstageElement()?.LeftBorder);
     set => UpdateField(ref _LeftBorder, value);
   }
-
   private Border? _LeftBorder;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<Border>(ref _BottomBorder, GetBackstageElement()?.BottomBorder);
     set => UpdateField(ref _BottomBorder, value);
   }
-
   private Border? _BottomBorder;
 
   /// <summary>
@@ -97,6 +91,5 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
     get => GetProperty<Border>(ref _RightBorder, GetBackstageElement()?.RightBorder);
     set => UpdateField(ref _RightBorder, value);
   }
-
   private Border? _RightBorder;
 }

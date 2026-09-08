@@ -19,6 +19,5 @@ public partial class FilteredRadarSeries: ModelElement<DXO13DC.FilteredRadarSeri
     get => GetElement<RadarChartSeries, DXO13DC.RadarChartSeries>(ref _RadarChartSeries, GetBackstageElement());
     set => UpdateField(ref _RadarChartSeries, value);
   }
-
   private RadarChartSeries? _RadarChartSeries;
 }

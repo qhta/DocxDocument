@@ -1,6 +1,5 @@
 namespace DocumentModel.Drawings;
 
-
 /// <summary>
 /// An abstract transformation class for color adjustments in drawing elements, specifically for transformations that involve a percentage parameter. This class serves as a base for specific percentage-based color transformations.
 /// </summary>

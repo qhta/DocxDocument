@@ -18,7 +18,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value);
   }
-
   private bool? _NoGrouping;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoDrilldown, GetBackstageElement()?.NoDrilldown);
     set => UpdateField(ref _NoDrilldown, value);
   }
-
   private bool? _NoDrilldown;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value);
   }
-
   private bool? _NoSelection;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value);
   }
-
   private bool? _NoChangeAspect;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value);
   }
-
   private bool? _NoMove;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value);
   }
-
   private bool? _NoResize;
 
   /// <summary>
@@ -96,6 +90,5 @@ public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>, IEx
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

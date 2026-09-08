@@ -40,7 +40,6 @@ public partial class Languages: ModelElement<DXW.Languages>
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private string? _Val;
 
   /// <summary>
@@ -53,7 +52,6 @@ public partial class Languages: ModelElement<DXW.Languages>
     get => GetProperty(ref _Bidi, GetBackstageElement()?.Bidi);
     set => UpdateField(ref _Bidi, value);
   }
-
   private string? _Bidi;
 
   /// <summary>
@@ -66,7 +64,6 @@ public partial class Languages: ModelElement<DXW.Languages>
     get => GetProperty(ref _EastAsia, GetBackstageElement()?.EastAsia);
     set => UpdateField(ref _EastAsia, value);
   }
-
   private string? _EastAsia;
 
   /// <summary>

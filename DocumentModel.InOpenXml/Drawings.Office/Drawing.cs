@@ -18,6 +18,5 @@ public partial class Drawing: ModelElement<DXOD.Drawing>
     get => GetProperty<ShapeTree>(ref _ShapeTree, GetBackstageElement()?.ShapeTree);
     set => UpdateField(ref _ShapeTree, value);
   }
-
   private ShapeTree? _ShapeTree;
 }

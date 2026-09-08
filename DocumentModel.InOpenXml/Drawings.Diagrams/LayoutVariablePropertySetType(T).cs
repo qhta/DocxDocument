@@ -10,7 +10,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.OrganizationChart))]
-  public bool? OrganizationChart { get => _OrganizationChart; set => UpdateField(ref _OrganizationChart, value); }
+  public bool? OrganizationChart
+  {
+    get => GetProperty(ref _OrganizationChart, GetBackstageElement()?.OrganizationChart);
+    set => UpdateField(ref _OrganizationChart, value);
+  }
   private bool? _OrganizationChart;
 
   /// <summary>
@@ -18,7 +22,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.MaxNumberOfChildren))]
-  public Int32? MaxNumberOfChildren { get => _MaxNumberOfChildren; set => UpdateField(ref _MaxNumberOfChildren, value); }
+  public Int32? MaxNumberOfChildren
+  {
+    get => GetProperty(ref _MaxNumberOfChildren, GetBackstageElement()?.MaxNumberOfChildren);
+    set => UpdateField(ref _MaxNumberOfChildren, value);
+  }
   private Int32? _MaxNumberOfChildren;
 
   /// <summary>
@@ -26,7 +34,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.PreferredNumberOfChildren))]
-  public Int32? PreferredNumberOfChildren { get => _PreferredNumberOfChildren; set => UpdateField(ref _PreferredNumberOfChildren, value); }
+  public Int32? PreferredNumberOfChildren
+  {
+    get => GetProperty(ref _PreferredNumberOfChildren, GetBackstageElement()?.PreferredNumberOfChildren);
+    set => UpdateField(ref _PreferredNumberOfChildren, value);
+  }
   private Int32? _PreferredNumberOfChildren;
 
   /// <summary>
@@ -34,7 +46,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.BulletEnabled))]
-  public bool? BulletEnabled { get => _BulletEnabled; set => UpdateField(ref _BulletEnabled, value); }
+  public bool? BulletEnabled
+  {
+    get => GetProperty(ref _BulletEnabled, GetBackstageElement()?.BulletEnabled);
+    set => UpdateField(ref _BulletEnabled, value);
+  }
   private bool? _BulletEnabled;
 
   /// <summary>
@@ -42,7 +58,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.Direction))]
-  public Direction? Direction { get => _Direction; set => UpdateField(ref _Direction, value); }
+  public Direction? Direction
+  {
+    get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
+    set => UpdateField(ref _Direction, value);
+  }
   private Direction? _Direction;
 
   /// <summary>
@@ -50,7 +70,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.HierarchyBranch))]
-  public HierarchyBranchStyle? HierarchyBranch { get => _HierarchyBranch; set => UpdateField(ref _HierarchyBranch, value); }
+  public HierarchyBranchStyle? HierarchyBranch
+  {
+    get => GetProperty(ref _HierarchyBranch, GetBackstageElement()?.HierarchyBranch);
+    set => UpdateField(ref _HierarchyBranch, value);
+  }
   private HierarchyBranchStyle? _HierarchyBranch;
 
   /// <summary>
@@ -58,7 +82,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.AnimateOneByOne))]
-  public AnimateOneByOne? AnimateOneByOne { get => _AnimateOneByOne; set => UpdateField(ref _AnimateOneByOne, value); }
+  public AnimateOneByOne? AnimateOneByOne
+  {
+    get => GetProperty(ref _AnimateOneByOne, GetBackstageElement()?.AnimateOneByOne);
+    set => UpdateField(ref _AnimateOneByOne, value);
+  }
   private AnimateOneByOne? _AnimateOneByOne;
 
   /// <summary>
@@ -66,7 +94,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.AnimationLevel))]
-  public AnimationLevelString? AnimationLevel { get => _AnimationLevel; set => UpdateField(ref _AnimationLevel, value); }
+  public AnimationLevelString? AnimationLevel
+  {
+    get => GetProperty(ref _AnimationLevel, GetBackstageElement()?.AnimationLevel);
+    set => UpdateField(ref _AnimationLevel, value);
+  }
   private AnimationLevelString? _AnimationLevel;
 
   /// <summary>
@@ -74,7 +106,11 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.LayoutVariablePropertySetType.ResizeHandles))]
-  public ResizeHandlesString? ResizeHandles { get => _ResizeHandles; set => UpdateField(ref _ResizeHandles, value); }
+  public ResizeHandlesString? ResizeHandles
+  {
+    get => GetProperty(ref _ResizeHandles, GetBackstageElement()?.ResizeHandles);
+    set => UpdateField(ref _ResizeHandles, value);
+  }
   private ResizeHandlesString? _ResizeHandles;
 }
 

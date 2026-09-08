@@ -307,7 +307,6 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   }
   private CustomProperties? _CustomProperties;
 
-
   /// <summary>
   /// Gets the built-in properties of the document.
   /// This property allows access to all built-in document properties through a single collection interface.
@@ -321,7 +320,6 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
     set => UpdateField(ref _builtInProperties, value);
   }
   private BuiltInProperties? _builtInProperties;
-
 
   /// <summary>
   /// Gets the document properties of the document.
@@ -420,7 +418,6 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
     set => FontTable.CopyFrom(value);
   }
   private FontTable? _FontTable;
-
 
   /// <summary>
   ///   Theme colors and fonts.

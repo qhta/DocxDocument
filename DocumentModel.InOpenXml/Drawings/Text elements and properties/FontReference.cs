@@ -18,7 +18,6 @@ public partial class FontReference: ModelElement<DXD.FontReference>
     get => GetProperty<FontCollectionIndex>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private FontCollectionIndex? _Index;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class FontReference: ModelElement<DXD.FontReference>
     get => GetProperty<ColorType>(ref _Color, GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value);
   }
-
   private ColorType? _Color;
 }

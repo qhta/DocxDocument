@@ -12,6 +12,10 @@ public partial class Area3DChartExtension : Extension<DXDC.Area3DChartExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredAreaSeries))]
-  public FilteredAreaSeries? FilteredAreaSeries { get => _FilteredAreaSeries; set => UpdateField(ref _FilteredAreaSeries, value); }
+  public FilteredAreaSeries? FilteredAreaSeries
+  {
+    get => GetElement<FilteredAreaSeries?, DXO13DC.FilteredAreaSeries>(ref _FilteredAreaSeries, GetBackstageElement());
+    set => UpdateField(ref _FilteredAreaSeries, value);
+  }
   private FilteredAreaSeries? _FilteredAreaSeries;
 }

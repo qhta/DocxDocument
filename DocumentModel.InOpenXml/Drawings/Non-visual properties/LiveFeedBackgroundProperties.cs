@@ -12,7 +12,11 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO21DL.BackgroundNormalProperties))]
-  public BackgroundNormalProperties? BackgroundNormalProperties { get => _BackgroundNormalProperties; set => UpdateField(ref _BackgroundNormalProperties, value); }
+  public BackgroundNormalProperties? BackgroundNormalProperties
+  {
+    get => GetElement<BackgroundNormalProperties?, DXO21DL.BackgroundNormalProperties>(ref _BackgroundNormalProperties, GetBackstageElement());
+    set => UpdateField(ref _BackgroundNormalProperties, value);
+  }
   private BackgroundNormalProperties? _BackgroundNormalProperties;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO21DL.BackgroundRemovedProperties))]
-  public BackgroundRemovedProperties? BackgroundRemovedProperties { get => _BackgroundRemovedProperties; set => UpdateField(ref _BackgroundRemovedProperties, value); }
+  public BackgroundRemovedProperties? BackgroundRemovedProperties
+  {
+    get => GetElement<BackgroundRemovedProperties?, DXO21DL.BackgroundRemovedProperties>(ref _BackgroundRemovedProperties, GetBackstageElement());
+    set => UpdateField(ref _BackgroundRemovedProperties, value);
+  }
   private BackgroundRemovedProperties? _BackgroundRemovedProperties;
 
   /// <summary>
@@ -28,7 +36,11 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO21DL.BackgroundBlurProperties))]
-  public BackgroundBlurProperties? BackgroundBlurProperties { get => _BackgroundBlurProperties; set => UpdateField(ref _BackgroundBlurProperties, value); }
+  public BackgroundBlurProperties? BackgroundBlurProperties
+  {
+    get => GetElement<BackgroundBlurProperties?, DXO21DL.BackgroundBlurProperties>(ref _BackgroundBlurProperties, GetBackstageElement());
+    set => UpdateField(ref _BackgroundBlurProperties, value);
+  }
   private BackgroundBlurProperties? _BackgroundBlurProperties;
 
   /// <summary>
@@ -36,7 +48,11 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO21DL.BackgroundCustomProperties))]
-  public BackgroundCustomProperties? BackgroundCustomProperties { get => _BackgroundCustomProperties; set => UpdateField(ref _BackgroundCustomProperties, value); }
+  public BackgroundCustomProperties? BackgroundCustomProperties
+  {
+    get => GetElement<BackgroundCustomProperties?, DXO21DL.BackgroundCustomProperties>(ref _BackgroundCustomProperties, GetBackstageElement());
+    set => UpdateField(ref _BackgroundCustomProperties, value);
+  }
   private BackgroundCustomProperties? _BackgroundCustomProperties;
 
   /// <summary>
@@ -44,6 +60,10 @@ public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFee
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO21DL.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+  public OfficeArtExtensionList? OfficeArtExtensionList
+  {
+    get => GetElement<OfficeArtExtensionList?, DXO21DL.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    set => UpdateField(ref _OfficeArtExtensionList, value);
+  }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

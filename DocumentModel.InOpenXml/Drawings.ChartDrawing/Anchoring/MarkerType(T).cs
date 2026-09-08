@@ -10,15 +10,22 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.XPosition))]
-  public string? XPosition { get => _XPosition; set => UpdateField(ref _XPosition, value); }
-
+  public string? XPosition
+  {
+    get => GetElement<string?, DXDCD.XPosition>(ref _XPosition, GetBackstageElement());
+    set => UpdateField(ref _XPosition, value);
+  }
   private string? _XPosition;
+
   /// <summary>
   /// Relative vertical coordinate for positioning the marker.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXDCD.YPosition))]
-  public string? YPosition { get => _YPosition; set => UpdateField(ref _YPosition, value); }
-
+  public string? YPosition
+  {
+    get => GetElement<string?, DXDCD.YPosition>(ref _YPosition, GetBackstageElement());
+    set => UpdateField(ref _YPosition, value);
+  }
   private string? _YPosition;
 }

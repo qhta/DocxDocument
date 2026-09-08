@@ -140,9 +140,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
       return result;
     }
   }
-
   private StoryItemsCollection? _Items;
-
 
   /// <summary>
   /// Gets a collection of paragraphs within the story, providing access to all paragraph elements contained in the story's items.
@@ -155,9 +153,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   {
     get => _Paragraphs ??= new DMW.Paragraphs(this, Items);
   }
-
   private DMW.Paragraphs? _Paragraphs;
-
 
   /// <summary>
   /// Gets a collection of paragraphs within the story, providing access to all paragraph elements contained in the story's items.
@@ -174,9 +170,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
       return result;
     }
   }
-
   private DMW.Sections? _Sections;
-
 
   /// <summary>
   /// Clears the content of the story by removing all child elements from the underlying OpenXmlCollectionType element and resetting the items, paragraphs, and sections collections to null.

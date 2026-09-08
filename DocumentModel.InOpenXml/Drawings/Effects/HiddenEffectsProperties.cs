@@ -18,7 +18,6 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
     get => GetProperty<EffectList>(ref _EffectList, GetBackstageElement()?.EffectList);
     set => UpdateField(ref _EffectList, value);
   }
-
   private EffectList? _EffectList;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsP
     get => GetProperty<EffectDag>(ref _EffectDag, GetBackstageElement()?.EffectDag);
     set => UpdateField(ref _EffectDag, value);
   }
-
   private EffectDag? _EffectDag;
 }

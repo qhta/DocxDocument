@@ -13,7 +13,11 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Shape))]
-  public WordprocessingShape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
+  public WordprocessingShape? WordprocessingShape
+  {
+    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+    set => UpdateField(ref _WordprocessingShape, value);
+  }
   private WordprocessingShape? _WordprocessingShape;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GroupShape))]
-  public GroupShape? ChildGroupShape { get => _ChildGroupShape; set => UpdateField(ref _ChildGroupShape, value); }
+  public GroupShape? ChildGroupShape
+  {
+    get => GetElement<GroupShape?, DXD.GroupShape>(ref _ChildGroupShape, GetBackstageElement());
+    set => UpdateField(ref _ChildGroupShape, value);
+  }
   private GroupShape? _ChildGroupShape;
 
   /// <summary>
@@ -29,7 +37,11 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
-  public GraphicFrame? GraphicFrame { get => _GraphicFrame; set => UpdateField(ref _GraphicFrame, value); }
+  public GraphicFrame? GraphicFrame
+  {
+    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    set => UpdateField(ref _GraphicFrame, value);
+  }
   private GraphicFrame? _GraphicFrame;
 
   /// <summary>
@@ -37,6 +49,10 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+  public OfficeArtExtensionList? OfficeArtExtensionList
+  {
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    set => UpdateField(ref _OfficeArtExtensionList, value);
+  }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

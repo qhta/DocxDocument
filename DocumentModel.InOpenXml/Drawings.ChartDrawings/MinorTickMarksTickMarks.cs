@@ -18,6 +18,5 @@ public partial class MinorTickMarksTickMarks: ModelElement<DXO16DCD.MinorTickMar
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

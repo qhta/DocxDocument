@@ -20,7 +20,6 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
     get => GetProperty<uint>(ref _Lvl, GetBackstageElement()?.Lvl);
     set => UpdateField(ref _Lvl, value);
   }
-
   private UInt32? _Lvl;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
     get => GetProperty<StorageType>(ref _PtType, GetBackstageElement()?.PtType);
     set => UpdateField(ref _PtType, value);
   }
-
   private StorageType? _PtType;
 
   /// <summary>
@@ -46,6 +44,5 @@ public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
     get => GetProperty<DiagramAutoBullet>(ref _DiagramAutoBullet, GetBackstageElement()?.DiagramAutoBullet);
     set => UpdateField(ref _DiagramAutoBullet, value);
   }
-
   private DiagramAutoBullet? _DiagramAutoBullet;
 }

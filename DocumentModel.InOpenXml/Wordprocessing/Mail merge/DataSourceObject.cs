@@ -19,7 +19,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty(ref _UdlConnectionString, GetBackstageElement()?.UdlConnectionString);
     set => UpdateField(ref _UdlConnectionString, value);
   }
-
   private string? _UdlConnectionString;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty(ref _DataSourceTableName, GetBackstageElement()?.DataSourceTableName);
     set => UpdateField(ref _DataSourceTableName, value);
   }
-
   private string? _DataSourceTableName;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty<SourceReference>(ref _SourceReference, GetBackstageElement()?.SourceReference);
     set => UpdateField(ref _SourceReference, value);
   }
-
   private SourceReference? _SourceReference;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty<uint>(ref _ColumnDelimiter, GetBackstageElement()?.ColumnDelimiter);
     set => UpdateField(ref _ColumnDelimiter, value);
   }
-
   private UInt32? _ColumnDelimiter;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageElement()?.MailMergeSource);
     set => UpdateField(ref _MailMergeSource, value);
   }
-
   private MailMergeSource? _MailMergeSource;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetProperty<bool>(ref _FirstRowHeader, GetBackstageElement()?.FirstRowHeader);
     set => UpdateField(ref _FirstRowHeader, value);
   }
-
   private bool? _FirstRowHeader;
 
   /// <summary>
@@ -97,7 +91,6 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetElement<FieldMapData, DXW.FieldMapData>(ref _FieldMap, GetBackstageElement());
     set => UpdateField(ref _FieldMap, value);
   }
-
   private FieldMapData? _FieldMap;
 
   /// <summary>
@@ -110,6 +103,5 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
     get => GetElement<RecipientDataReference, DXW.RecipientDataReference>(ref _recipientDataReference, GetBackstageElement());
     set => UpdateField(ref _recipientDataReference, value);
   }
-
   private RecipientDataReference? _recipientDataReference;
 }

@@ -19,7 +19,6 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
     get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value);
   }
-
   private Twips? _Width;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
     get => GetProperty<Twips>(ref _Height, GetBackstageElement()?.Height);
     set => UpdateField(ref _Height, value);
   }
-
   private Twips? _Height;
 
   /// <summary>
@@ -45,14 +43,16 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
     get => GetProperty<PageOrientation>(ref _Orient, GetBackstageElement()?.Orient);
     set => UpdateField(ref _Orient, value);
   }
-
   private PageOrientation? _Orient;
 
   /// <summary>
   /// Printer paper size, mapped from the printer paper code.
   /// </summary>
   [OpenXmlNotMapped]
-  public PaperSize? PaperSize { get => _PaperSize; set => UpdateField(ref _PaperSize, value); }
-
+  public PaperSize? PaperSize
+  {
+    get => _PaperSize;
+    set => UpdateField(ref _PaperSize, value);
+  }
   private PaperSize? _PaperSize;
 }

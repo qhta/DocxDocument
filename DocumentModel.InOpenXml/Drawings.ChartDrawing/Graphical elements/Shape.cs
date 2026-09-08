@@ -27,7 +27,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value);
   }
-
   private string? _Macro;
 
   /// <summary>
@@ -40,7 +39,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetProperty(ref _TextLink, GetBackstageElement()?.TextLink);
     set => UpdateField(ref _TextLink, value);
   }
-
   private string? _TextLink;
 
   /// <summary>
@@ -53,7 +51,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetProperty<bool>(ref _LockText, GetBackstageElement()?.LockText);
     set => UpdateField(ref _LockText, value);
   }
-
   private bool? _LockText;
 
   /// <summary>
@@ -66,7 +63,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
-
   private bool? _Published;
 
   /// <summary>
@@ -80,7 +76,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
       ref _NonVisualShapeProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualShapeProperties, value);
   }
-
   private NonVisualShapeProperties? _NonVisualShapeProperties;
 
   /// <summary>
@@ -93,7 +88,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -106,7 +100,6 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
     set => UpdateField(ref _Style, value);
   }
-
   private Style? _Style;
 
   /// <summary>
@@ -119,6 +112,5 @@ public partial class Shape: ModelElement<DXDCD.Shape>
     get => GetElement<TextBody, DXDCD.TextBody>(ref _TextBody, GetBackstageElement());
     set => UpdateField(ref _TextBody, value);
   }
-
   private TextBody? _TextBody;
 }

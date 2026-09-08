@@ -12,7 +12,11 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDP.NonVisualPictureProperties))]
- public NonVisualPictureProperties? NonVisualPictureProperties { get => _NonVisualPictureProperties; set => UpdateField(ref _NonVisualPictureProperties, value); }
+ public NonVisualPictureProperties? NonVisualPictureProperties
+ {
+   get => GetElement<NonVisualPictureProperties?, DXDP.NonVisualPictureProperties>(ref _NonVisualPictureProperties, GetBackstageElement());
+   set => UpdateField(ref _NonVisualPictureProperties, value);
+ }
  private NonVisualPictureProperties? _NonVisualPictureProperties;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDP.BlipFill))]
- public BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value); }
+ public BlipFill? BlipFill
+ {
+   get => GetElement<BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageElement());
+   set => UpdateField(ref _BlipFill, value);
+ }
  private BlipFill? _BlipFill;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDP.ShapeProperties))]
- public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
+ public ShapeProperties? ShapeProperties
+ {
+   get => GetElement<ShapeProperties?, DXDP.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
+   set => UpdateField(ref _ShapeProperties, value);
+ }
  private ShapeProperties? _ShapeProperties;
 
  /// <summary>
@@ -36,7 +48,11 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ShapeStyle))]
- public ShapeStyle? ShapeStyle { get => _ShapeStyle; set => UpdateField(ref _ShapeStyle, value); }
+ public ShapeStyle? ShapeStyle
+ {
+   get => GetElement<ShapeStyle?, DXD.ShapeStyle>(ref _ShapeStyle, GetBackstageElement());
+   set => UpdateField(ref _ShapeStyle, value);
+ }
  private ShapeStyle? _ShapeStyle;
 
  /// <summary>
@@ -44,6 +60,10 @@ public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
- public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+ public OfficeArtExtensionList? OfficeArtExtensionList
+ {
+   get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+   set => UpdateField(ref _OfficeArtExtensionList, value);
+ }
  private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

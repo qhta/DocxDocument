@@ -19,6 +19,5 @@ public partial class ArtisticCrisscrossEtching: ArtisticEEffectWithTransparency<
     get => GetProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value);
   }
-
   private Int32? _Pressure;
 }

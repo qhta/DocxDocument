@@ -18,7 +18,6 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => GetProperty<int>(ref _MarqueeTop, GetBackstageElement()?.MarqueeTop);
     set => UpdateField(ref _MarqueeTop, value);
   }
-
   private Int32? _MarqueeTop;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => GetProperty<int>(ref _MarqueeBottom, GetBackstageElement()?.MarqueeBottom);
     set => UpdateField(ref _MarqueeBottom, value);
   }
-
   private Int32? _MarqueeBottom;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => GetProperty<int>(ref _MarqueeLeft, GetBackstageElement()?.MarqueeLeft);
     set => UpdateField(ref _MarqueeLeft, value);
   }
-
   private Int32? _MarqueeLeft;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => GetProperty<int>(ref _MarqueeRight, GetBackstageElement()?.MarqueeRight);
     set => UpdateField(ref _MarqueeRight, value);
   }
-
   private Int32? _MarqueeRight;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => _ForegroundMarks;
     set => UpdateField(ref _ForegroundMarks, value);
   }
-
   private ForegroundMarks? _ForegroundMarks;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
     get => _BackgroundMarks;
     set => UpdateField(ref _BackgroundMarks, value);
   }
-
   private BackgroundMarks? _BackgroundMarks;
 }

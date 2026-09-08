@@ -18,7 +18,6 @@ public partial class RichTextBody: ModelElement<DXO16DCD.RichTextBody>
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value);
   }
-
   private BodyProperties? _BodyProperties;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class RichTextBody: ModelElement<DXO16DCD.RichTextBody>
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value);
   }
-
   private ListStyle? _ListStyle;
 }

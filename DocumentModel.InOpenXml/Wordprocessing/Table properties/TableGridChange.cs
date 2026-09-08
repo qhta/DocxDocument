@@ -16,10 +16,9 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
   [OpenXmlProperty(nameof(DXW.TableGridChange.Id))]
   public string? AnnotationId
   {
-    get => _AnnotationId;
+    get => GetProperty(ref _AnnotationId, GetBackstageElement()?.Id);
     set => UpdateField(ref _AnnotationId, value);
   }
-
   private string? _AnnotationId;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class TableGridChange: ModelElement<DXW.TableGridChange>
     get => GetProperty<PreviousTableGrid>(ref _PreviousTableGrid, GetBackstageElement()?.PreviousTableGrid);
     set => UpdateField(ref _PreviousTableGrid, value);
   }
-
   private PreviousTableGrid? _PreviousTableGrid;
 }

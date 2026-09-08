@@ -18,7 +18,6 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
     get => GetProperty(ref _AccentChar, GetBackstageElement()?.AccentChar);
     set => UpdateField(ref _AccentChar, value);
   }
-
   private string? _AccentChar;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
     get => GetProperty<VerticalJustification>(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
-
   private VerticalJustification? _Position;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
     get => GetProperty<VerticalJustification>(ref _VerticalJustification, GetBackstageElement()?.VerticalJustification);
     set => UpdateField(ref _VerticalJustification, value);
   }
-
   private VerticalJustification? _VerticalJustification;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

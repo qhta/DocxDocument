@@ -18,7 +18,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetProperty<bool>(ref _Date1904, GetBackstageElement()?.Date1904);
     set => UpdateField(ref _Date1904, value);
   }
-
   private bool? _Date1904;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetProperty(ref _EditingLanguage, GetBackstageElement()?.EditingLanguage);
     set => UpdateField(ref _EditingLanguage, value);
   }
-
   private string? _EditingLanguage;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetProperty<bool>(ref _RoundedCorners, GetBackstageElement()?.RoundedCorners);
     set => UpdateField(ref _RoundedCorners, value);
   }
-
   private bool? _RoundedCorners;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<Byte?, DXDC.Style>(ref _Style, GetBackstageElement());
     set => UpdateField(ref _Style, value);
   }
-
   private Byte? _Style;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<ColorMapOverride?, DXDC.ColorMapOverride>(ref _ColorMapOverride, GetBackstageElement());
     set => UpdateField(ref _ColorMapOverride, value);
   }
-
   private ColorMapOverride? _ColorMapOverride;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<PivotSource?, DXDC.PivotSource>(ref _PivotSource, GetBackstageElement());
     set => UpdateField(ref _PivotSource, value);
   }
-
   private PivotSource? _PivotSource;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<Protection?, DXDC.Protection>(ref _Protection, GetBackstageElement());
     set => UpdateField(ref _Protection, value);
   }
-
   private Protection? _Protection;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<Chart?, DXDC.Chart>(ref _Chart, GetBackstageElement());
     set => UpdateField(ref _Chart, value);
   }
-
   private Chart? _Chart;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<ShapeProperties?, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<ExternalData?, DXDC.ExternalData>(ref _ExternalData, GetBackstageElement());
     set => UpdateField(ref _ExternalData, value);
   }
-
   private ExternalData? _ExternalData;
 
   /// <summary>
@@ -161,7 +150,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<PrintSettings?, DXDC.PrintSettings>(ref _PrintSettings, GetBackstageElement());
     set => UpdateField(ref _PrintSettings, value);
   }
-
   private PrintSettings? _PrintSettings;
 
   /// <summary>
@@ -174,7 +162,6 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
     get => GetElement<RelationshipIdType?, DXDC.UserShapesReference>(ref _UserShapesReference, GetBackstageElement());
     set => UpdateField(ref _UserShapesReference, value);
   }
-
   private RelationshipIdType? _UserShapesReference;
 
   /// <summary>
@@ -188,6 +175,5 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
       ref _ChartSpaceExtensionList, GetBackstageElement());
     set => UpdateField(ref _ChartSpaceExtensionList, value);
   }
-
   private ChartSpaceExtensionList? _ChartSpaceExtensionList;
 }

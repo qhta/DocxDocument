@@ -17,7 +17,11 @@ public abstract partial class RelationshipType<T> : ModelElement<T>, IRelationsh
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.RelationshipType.Id))]
-  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
+  public string? Id
+  {
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    set => UpdateField(ref _Id, value);
+  }
   private string? _Id;
 
   /// <summary>

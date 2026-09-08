@@ -18,6 +18,5 @@ public partial class LimitLowerProperties: ModelElement<DXM.LimitLowerProperties
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

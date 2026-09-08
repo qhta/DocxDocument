@@ -19,7 +19,6 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
     get => GetProperty<FootnotePosition>(ref _FootnotePosition, GetBackstageElement()?.FootnotePosition);
     set => UpdateField(ref _FootnotePosition, value);
   }
-
   private FootnotePosition? _FootnotePosition;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
     get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value);
   }
-
   private NumberingFormat? _NumberingFormat;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
     get => GetProperty<UInt16>(ref _NumberingStart, GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value);
   }
-
   private UInt16? _NumberingStart;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
     get => GetProperty<RestartNumber>(ref _NumberingRestart, GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value);
   }
-
   private RestartNumber? _NumberingRestart;
 
   /// <summary>
@@ -71,6 +67,5 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
     get => _FootnoteSeparators ??= new FootnoteSeparators(this);
     set => UpdateField(ref _FootnoteSeparators, value);
   }
-
   private FootnoteSeparators? _FootnoteSeparators;
 }

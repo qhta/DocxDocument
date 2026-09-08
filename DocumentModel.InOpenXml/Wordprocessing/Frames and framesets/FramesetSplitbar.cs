@@ -19,7 +19,6 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
     get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value);
   }
-
   private Twips? _Width;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
     get => GetProperty<DocumentModel.AnyColor>(ref _Color, GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value);
   }
-
   private DocumentModel.AnyColor? _Color;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
     get => GetProperty<bool>(ref _NoBorder, GetBackstageElement()?.NoBorder);
     set => UpdateField(ref _NoBorder, value);
   }
-
   private bool? _NoBorder;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
     get => GetProperty<bool>(ref _FlatBorders, GetBackstageElement()?.FlatBorders);
     set => UpdateField(ref _FlatBorders, value);
   }
-
   private bool? _FlatBorders;
 }

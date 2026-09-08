@@ -20,7 +20,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<bool>(ref _ShowHorizontalBorder, GetBackstageElement()?.ShowHorizontalBorder);
     set => UpdateField(ref _ShowHorizontalBorder, value);
   }
-
   private bool? _ShowHorizontalBorder;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<bool>(ref _ShowVerticalBorder, GetBackstageElement()?.ShowVerticalBorder);
     set => UpdateField(ref _ShowVerticalBorder, value);
   }
-
   private bool? _ShowVerticalBorder;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<bool>(ref _ShowOutlineBorder, GetBackstageElement()?.ShowOutlineBorder);
     set => UpdateField(ref _ShowOutlineBorder, value);
   }
-
   private bool? _ShowOutlineBorder;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<bool>(ref _ShowKeys, GetBackstageElement()?.ShowKeys);
     set => UpdateField(ref _ShowKeys, value);
   }
-
   private bool? _ShowKeys;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -98,6 +92,5 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

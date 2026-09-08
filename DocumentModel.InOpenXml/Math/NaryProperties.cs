@@ -18,7 +18,11 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.LimitLocation))]
-  public LimitLocation? LimitLocation { get => _LimitLocation; set => UpdateField(ref _LimitLocation, value); }
+  public LimitLocation? LimitLocation
+  {
+    get => GetProperty(ref _LimitLocation, GetBackstageElement()?.LimitLocation);
+    set => UpdateField(ref _LimitLocation, value);
+  }
   private LimitLocation? _LimitLocation;
 
   /// <summary>
@@ -29,7 +33,11 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.GrowOperators))]
-  public bool? GrowOperators { get => _GrowOperators; set => UpdateField(ref _GrowOperators, value); }
+  public bool? GrowOperators
+  {
+    get => GetProperty(ref _GrowOperators, GetBackstageElement()?.GrowOperators);
+    set => UpdateField(ref _GrowOperators, value);
+  }
   private bool? _GrowOperators;
 
   /// <summary>
@@ -38,7 +46,11 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSubArgument))]
-  public bool? HideSubArgument { get => _HideSubArgument; set => UpdateField(ref _HideSubArgument, value); }
+  public bool? HideSubArgument
+  {
+    get => GetProperty(ref _HideSubArgument, GetBackstageElement()?.HideSubArgument);
+    set => UpdateField(ref _HideSubArgument, value);
+  }
   private bool? _HideSubArgument;
 
   /// <summary>
@@ -47,7 +59,11 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSuperArgument))]
-  public bool? HideSuperArgument { get => _HideSuperArgument; set => UpdateField(ref _HideSuperArgument, value); }
+  public bool? HideSuperArgument
+  {
+    get => GetProperty(ref _HideSuperArgument, GetBackstageElement()?.HideSuperArgument);
+    set => UpdateField(ref _HideSuperArgument, value);
+  }
   private bool? _HideSuperArgument;
 
   /// <summary>
@@ -55,6 +71,10 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.ControlProperties))]
-  public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
+    set => UpdateField(ref _ControlProperties, value);
+  }
   private ControlProperties? _ControlProperties;
 }

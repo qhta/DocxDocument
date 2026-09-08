@@ -18,7 +18,6 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
     get => GetElement<Double?, DXDC.LogBase>(ref _LogBase, GetBackstageElement());
     set => UpdateField(ref _LogBase, value);
   }
-
   private Double? _LogBase;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
     get => GetElement<Orientation?, DXDC.Orientation>(ref _Orientation, GetBackstageElement());
     set => UpdateField(ref _Orientation, value);
   }
-
   private Orientation? _Orientation;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
     get => GetElement<Double?, DXDC.MaxAxisValue>(ref _MaxAxisValue, GetBackstageElement());
     set => UpdateField(ref _MaxAxisValue, value);
   }
-
   private Double? _MaxAxisValue;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
     get => GetElement<Double?, DXDC.MinAxisValue>(ref _MinAxisValue, GetBackstageElement());
     set => UpdateField(ref _MinAxisValue, value);
   }
-
   private Double? _MinAxisValue;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

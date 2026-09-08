@@ -42,7 +42,6 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
     get => GetProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
     set => UpdateField(ref _CountryRegion, value);
   }
-
   private string? _CountryRegion;
 
   /// <summary>
@@ -55,7 +54,6 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
     get => GetProperty(ref _AdminDistrict1, GetBackstageElement()?.AdminDistrict1);
     set => UpdateField(ref _AdminDistrict1, value);
   }
-
   private string? _AdminDistrict1;
 
   /// <summary>
@@ -68,7 +66,6 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
     get => GetProperty(ref _AdminDistrict2, GetBackstageElement()?.AdminDistrict2);
     set => UpdateField(ref _AdminDistrict2, value);
   }
-
   private string? _AdminDistrict2;
 
   /// <summary>
@@ -81,7 +78,6 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
     get => GetProperty(ref _PostalCode, GetBackstageElement()?.PostalCode);
     set => UpdateField(ref _PostalCode, value);
   }
-
   private string? _PostalCode;
 
   /// <summary>
@@ -94,6 +90,5 @@ public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
     get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
     set => UpdateField(ref _EntityType, value);
   }
-
   private EntityTypeEnum? _EntityType;
 }

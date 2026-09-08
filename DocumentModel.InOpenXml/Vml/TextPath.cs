@@ -18,7 +18,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
-
   private string? _Style;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
     set => UpdateField(ref _On, value);
   }
-
   private bool? _On;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty<bool>(ref _FitShape, GetBackstageElement()?.FitShape);
     set => UpdateField(ref _FitShape, value);
   }
-
   private bool? _FitShape;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty<bool>(ref _FitPath, GetBackstageElement()?.FitPath);
     set => UpdateField(ref _FitPath, value);
   }
-
   private bool? _FitPath;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty<bool>(ref _Trim, GetBackstageElement()?.Trim);
     set => UpdateField(ref _Trim, value);
   }
-
   private bool? _Trim;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty<bool>(ref _XScale, GetBackstageElement()?.XScale);
     set => UpdateField(ref _XScale, value);
   }
-
   private bool? _XScale;
 
   /// <summary>
@@ -109,6 +102,5 @@ public partial class TextPath: ModelElement<DXV.TextPath>
     get => GetProperty(ref _String, GetBackstageElement()?.String);
     set => UpdateField(ref _String, value);
   }
-
   private string? _String;
 }

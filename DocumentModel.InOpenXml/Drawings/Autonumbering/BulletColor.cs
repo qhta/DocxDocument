@@ -14,6 +14,10 @@ public partial class BulletColor : ColorHolder<DXD.BulletColor>, IExtendableElem
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+  public ExtensionList? ExtensionList
+  {
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    set => UpdateField(ref _ExtensionList, value);
+  }
   private ExtensionList? _ExtensionList;
 }

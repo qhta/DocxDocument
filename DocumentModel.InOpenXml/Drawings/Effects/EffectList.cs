@@ -12,7 +12,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.Blur))]
- public Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
+ public Blur? Blur
+ {
+   get => GetProperty(ref _Blur, GetBackstageElement()?.Blur);
+   set => UpdateField(ref _Blur, value);
+ }
  private Blur? _Blur;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.FillOverlay))]
- public FillOverlay? FillOverlay { get => _FillOverlay; set => UpdateField(ref _FillOverlay, value); }
+ public FillOverlay? FillOverlay
+ {
+   get => GetProperty(ref _FillOverlay, GetBackstageElement()?.FillOverlay);
+   set => UpdateField(ref _FillOverlay, value);
+ }
  private FillOverlay? _FillOverlay;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.Glow))]
- public Glow? Glow { get => _Glow; set => UpdateField(ref _Glow, value); }
+ public Glow? Glow
+ {
+   get => GetProperty(ref _Glow, GetBackstageElement()?.Glow);
+   set => UpdateField(ref _Glow, value);
+ }
  private Glow? _Glow;
 
  /// <summary>
@@ -36,7 +48,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.InnerShadow))]
- public InnerShadow? InnerShadow { get => _InnerShadow; set => UpdateField(ref _InnerShadow, value); }
+ public InnerShadow? InnerShadow
+ {
+   get => GetProperty(ref _InnerShadow, GetBackstageElement()?.InnerShadow);
+   set => UpdateField(ref _InnerShadow, value);
+ }
  private InnerShadow? _InnerShadow;
 
  /// <summary>
@@ -44,7 +60,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.OuterShadow))]
- public OuterShadow? OuterShadow { get => _OuterShadow; set => UpdateField(ref _OuterShadow, value); }
+ public OuterShadow? OuterShadow
+ {
+   get => GetProperty(ref _OuterShadow, GetBackstageElement()?.OuterShadow);
+   set => UpdateField(ref _OuterShadow, value);
+ }
  private OuterShadow? _OuterShadow;
 
  /// <summary>
@@ -52,7 +72,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.PresetShadow))]
- public PresetShadow? PresetShadow { get => _PresetShadow; set => UpdateField(ref _PresetShadow, value); }
+ public PresetShadow? PresetShadow
+ {
+   get => GetProperty(ref _PresetShadow, GetBackstageElement()?.PresetShadow);
+   set => UpdateField(ref _PresetShadow, value);
+ }
  private PresetShadow? _PresetShadow;
 
  /// <summary>
@@ -60,7 +84,11 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.Reflection))]
- public Reflection? Reflection { get => _Reflection; set => UpdateField(ref _Reflection, value); }
+ public Reflection? Reflection
+ {
+   get => GetProperty(ref _Reflection, GetBackstageElement()?.Reflection);
+   set => UpdateField(ref _Reflection, value);
+ }
  private Reflection? _Reflection;
 
  /// <summary>
@@ -68,6 +96,10 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.EffectList.SoftEdge))]
- public SoftEdge? SoftEdge { get => _SoftEdge; set => UpdateField(ref _SoftEdge, value); }
+ public SoftEdge? SoftEdge
+ {
+   get => GetProperty(ref _SoftEdge, GetBackstageElement()?.SoftEdge);
+   set => UpdateField(ref _SoftEdge, value);
+ }
  private SoftEdge? _SoftEdge;
 }

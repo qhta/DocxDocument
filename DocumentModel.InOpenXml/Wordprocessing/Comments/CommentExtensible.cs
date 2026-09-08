@@ -19,7 +19,6 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
     get => GetProperty<HexInt>(ref _DurableId, GetBackstageElement()?.DurableId);
     set => UpdateField(ref _DurableId, value);
   }
-
   private HexInt? _DurableId;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
     get => GetProperty<DateTime>(ref _DateUtc, GetBackstageElement()?.DateUtc);
     set => UpdateField(ref _DateUtc, value);
   }
-
   private DateTime? _DateUtc;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
     get => GetProperty<bool>(ref _IntelligentPlaceholder, GetBackstageElement()?.IntelligentPlaceholder);
     set => UpdateField(ref _IntelligentPlaceholder, value);
   }
-
   private bool? _IntelligentPlaceholder;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

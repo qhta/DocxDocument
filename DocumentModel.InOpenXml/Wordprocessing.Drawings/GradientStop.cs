@@ -19,7 +19,6 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
     get => GetProperty<int>(ref _StopPosition, GetBackstageElement()?.StopPosition);
     set => UpdateField(ref _StopPosition, value);
   }
-
   private Int32? _StopPosition;
 
   /// <summary>
@@ -27,8 +26,11 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
-  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
-
+  public RgbColorHex? RgbColor
+  {
+    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageElement());
+    set => UpdateField(ref _RgbColor, value);
+  }
   private RgbColorHex? _RgbColor;
 
   /// <summary>
@@ -41,6 +43,5 @@ public partial class GradientStop: ModelElement<DXO10W.GradientStop>
     get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value);
   }
-
   private SchemeColor? _SchemeColor;
 }

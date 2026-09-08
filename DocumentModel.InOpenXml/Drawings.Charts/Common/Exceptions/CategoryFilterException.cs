@@ -18,7 +18,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
     set => UpdateField(ref _SequenceOfReferences, value);
   }
-
   private string? _SequenceOfReferences;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
-
   private UInt32? _Explosion;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<bool>(ref _InvertIfNegativeBoolean, GetBackstageElement()?.InvertIfNegativeBoolean);
     set => UpdateField(ref _InvertIfNegativeBoolean, value);
   }
-
   private bool? _InvertIfNegativeBoolean;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value);
   }
-
   private bool? _Bubble3D;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value);
   }
-
   private Marker? _Marker;
 
   /// <summary>
@@ -97,6 +91,5 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
     get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
     set => UpdateField(ref _DataLabel, value);
   }
-
   private DataLabel? _DataLabel;
 }

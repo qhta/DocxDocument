@@ -13,6 +13,10 @@ public partial class FilteredLineSeriesExtension : Extension<DXO13DC.FilteredLin
   [DataMember]
   [OpenXmlType(typeof(DXO13DC.LineChartSeries))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredLineSeriesExtension.LineChartSeries))]
-  public LineChartSeries? LineChartSeries { get => _LineChartSeries; set => UpdateField(ref _LineChartSeries, value); }
+  public LineChartSeries? LineChartSeries
+  {
+    get => GetProperty(ref _LineChartSeries, GetBackstageElement()?.LineChartSeries);
+    set => UpdateField(ref _LineChartSeries, value);
+  }
   private LineChartSeries? _LineChartSeries;
 }

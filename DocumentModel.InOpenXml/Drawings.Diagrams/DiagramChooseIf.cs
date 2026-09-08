@@ -18,7 +18,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<AxisType>(ref _Axis, GetBackstageElement()?.Axis);
     set => UpdateField(ref _Axis, value);
   }
-
   private AxisType? _Axis;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
-
   private ElementType? _PointType;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<bool>(ref _HideLastTrans, GetBackstageElement()?.HideLastTrans);
     set => UpdateField(ref _HideLastTrans, value);
   }
-
   private bool? _HideLastTrans;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<int>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
-
   private Int32? _Start;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<UInt32>(ref _Count, GetBackstageElement()?.Count);
     set => UpdateField(ref _Count, value);
   }
-
   private UInt32? _Count;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<int>(ref _Step, GetBackstageElement()?.Step);
     set => UpdateField(ref _Step, value);
   }
-
   private Int32? _Step;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<Function>(ref _Function, GetBackstageElement()?.Function);
     set => UpdateField(ref _Function, value);
   }
-
   private Function? _Function;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty(ref _Argument, GetBackstageElement()?.Argument);
     set => UpdateField(ref _Argument, value);
   }
-
   private string? _Argument;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty<FunctionOperator>(ref _Operator, GetBackstageElement()?.Operator);
     set => UpdateField(ref _Operator, value);
   }
-
   private FunctionOperator? _Operator;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private string? _Val;
 
   /// <summary>
@@ -161,7 +150,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
     set => UpdateField(ref _Algorithm, value);
   }
-
   private Algorithm? _Algorithm;
 
   /// <summary>
@@ -174,7 +162,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
     set => UpdateField(ref _Shape, value);
   }
-
   private Shape? _Shape;
 
   /// <summary>
@@ -187,7 +174,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
     set => UpdateField(ref _PresentationOf, value);
   }
-
   private PresentationOf? _PresentationOf;
 
   /// <summary>
@@ -200,7 +186,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
     set => UpdateField(ref _Constraints, value);
   }
-
   private Constraints? _Constraints;
 
   /// <summary>
@@ -213,7 +198,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
     set => UpdateField(ref _RuleList, value);
   }
-
   private RuleList? _RuleList;
 
   /// <summary>
@@ -226,7 +210,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement());
     set => UpdateField(ref _ForEach, value);
   }
-
   private ForEach? _ForEach;
 
   /// <summary>
@@ -239,7 +222,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
     set => UpdateField(ref _LayoutNode, value);
   }
-
   private LayoutNode? _LayoutNode;
 
   /// <summary>
@@ -252,7 +234,6 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
     set => UpdateField(ref _Choose, value);
   }
-
   private Choose? _Choose;
 
   /// <summary>
@@ -265,6 +246,5 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

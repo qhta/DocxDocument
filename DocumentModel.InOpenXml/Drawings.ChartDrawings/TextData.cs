@@ -12,15 +12,22 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Formula))]
-  public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
-
+  public OpenXmlFormulaElement? Formula
+  {
+    get => GetElement<OpenXmlFormulaElement?, DXO16DCD.Formula>(ref _Formula, GetBackstageElement());
+    set => UpdateField(ref _Formula, value);
+  }
   private OpenXmlFormulaElement? _Formula;
+
   /// <summary>
   /// Specifies the v xsd string.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.VXsdstring))]
-  public string? VXsdString { get => _VXsdString; set => UpdateField(ref _VXsdString, value); }
-
+  public string? VXsdString
+  {
+    get => GetElement<string?, DXO16DCD.VXsdstring>(ref _VXsdString, GetBackstageElement());
+    set => UpdateField(ref _VXsdString, value);
+  }
   private string? _VXsdString;
 }

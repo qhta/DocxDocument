@@ -19,7 +19,6 @@ public partial class SdtRunRuby: ModelElement<DXW.SdtRunRuby>, IRubyContent
     get => GetProperty<SdtProperties>(ref _SdtProperties, GetBackstageElement()?.SdtProperties);
     set => UpdateField(ref _SdtProperties, value);
   }
-
   private SdtProperties? _SdtProperties;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class SdtRunRuby: ModelElement<DXW.SdtRunRuby>, IRubyContent
     get => GetProperty<SdtEndCharProperties>(ref _SdtEndCharProperties, GetBackstageElement()?.SdtEndCharProperties);
     set => UpdateField(ref _SdtEndCharProperties, value);
   }
-
   private SdtEndCharProperties? _SdtEndCharProperties;
 }

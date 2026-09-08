@@ -13,7 +13,11 @@ public partial class Captions : ModelElement<DXW.Captions>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadCaptionsInOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateCaptionDefinitionsInOpenXml))]
-  public CaptionDefinitions? CaptionDefinitions { get => _CaptionDefinitions; set => UpdateField(ref _CaptionDefinitions, value); }
+  public CaptionDefinitions? CaptionDefinitions
+  {
+    get => _CaptionDefinitions;
+    set => UpdateField(ref _CaptionDefinitions, value);
+  }
   private CaptionDefinitions? _CaptionDefinitions;
 
   /// <summary>
@@ -64,7 +68,11 @@ public partial class Captions : ModelElement<DXW.Captions>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadAutoCaptionsInOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateAutoCaptionsInOpenXml))]
-  public AutoCaptions? AutoCaptions { get => _AutoCaptions; set => UpdateField(ref _AutoCaptions, value); }
+  public AutoCaptions? AutoCaptions
+  {
+    get => _AutoCaptions;
+    set => UpdateField(ref _AutoCaptions, value);
+  }
   private AutoCaptions? _AutoCaptions;
 
   /// <summary>

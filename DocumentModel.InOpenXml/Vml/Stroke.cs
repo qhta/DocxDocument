@@ -18,7 +18,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
     set => UpdateField(ref _On, value);
   }
-
   private bool? _On;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Weight, GetBackstageElement()?.Weight);
     set => UpdateField(ref _Weight, value);
   }
-
   private string? _Weight;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<VmlColor>(ref _Color, GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value);
   }
-
   private VmlColor? _Color;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Opacity, GetBackstageElement()?.Opacity);
     set => UpdateField(ref _Opacity, value);
   }
-
   private string? _Opacity;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeLineStyle>(ref _LineStyle, GetBackstageElement()?.LineStyle);
     set => UpdateField(ref _LineStyle, value);
   }
-
   private StrokeLineStyle? _LineStyle;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _MiterLimit, GetBackstageElement()?.Miterlimit);
     set => UpdateField(ref _MiterLimit, value);
   }
-
   private string? _MiterLimit;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeJoinStyle>(ref _JoinStyle, GetBackstageElement()?.JoinStyle);
     set => UpdateField(ref _JoinStyle, value);
   }
-
   private StrokeJoinStyle? _JoinStyle;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeEndCap>(ref _EndCap, GetBackstageElement()?.EndCap);
     set => UpdateField(ref _EndCap, value);
   }
-
   private StrokeEndCap? _EndCap;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _DashStyle, GetBackstageElement()?.DashStyle);
     set => UpdateField(ref _DashStyle, value);
   }
-
   private string? _DashStyle;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeFill>(ref _FillType, GetBackstageElement()?.FillType);
     set => UpdateField(ref _FillType, value);
   }
-
   private StrokeFill? _FillType;
 
   /// <summary>
@@ -161,7 +150,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Source, GetBackstageElement()?.Source);
     set => UpdateField(ref _Source, value);
   }
-
   private string? _Source;
 
   /// <summary>
@@ -174,7 +162,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<ImageAspectType>(ref _ImageAspect, GetBackstageElement()?.ImageAspect);
     set => UpdateField(ref _ImageAspect, value);
   }
-
   private ImageAspectType? _ImageAspect;
 
   /// <summary>
@@ -187,7 +174,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _ImageSize, GetBackstageElement()?.ImageSize);
     set => UpdateField(ref _ImageSize, value);
   }
-
   private string? _ImageSize;
 
   /// <summary>
@@ -200,7 +186,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<bool>(ref _ImageAlignShape, GetBackstageElement()?.ImageAlignShape);
     set => UpdateField(ref _ImageAlignShape, value);
   }
-
   private bool? _ImageAlignShape;
 
   /// <summary>
@@ -213,7 +198,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<VmlColor>(ref _Color2, GetBackstageElement()?.Color2);
     set => UpdateField(ref _Color2, value);
   }
-
   private VmlColor? _Color2;
 
   /// <summary>
@@ -226,7 +210,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowStyle>(ref _StartArrow, GetBackstageElement()?.StartArrow);
     set => UpdateField(ref _StartArrow, value);
   }
-
   private StrokeArrowStyle? _StartArrow;
 
   /// <summary>
@@ -239,7 +222,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowWidth>(ref _StartArrowWidth, GetBackstageElement()?.StartArrowWidth);
     set => UpdateField(ref _StartArrowWidth, value);
   }
-
   private StrokeArrowWidth? _StartArrowWidth;
 
   /// <summary>
@@ -252,7 +234,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowLength>(ref _StartArrowLength, GetBackstageElement()?.StartArrowLength);
     set => UpdateField(ref _StartArrowLength, value);
   }
-
   private StrokeArrowLength? _StartArrowLength;
 
   /// <summary>
@@ -265,7 +246,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowStyle>(ref _EndArrow, GetBackstageElement()?.EndArrow);
     set => UpdateField(ref _EndArrow, value);
   }
-
   private StrokeArrowStyle? _EndArrow;
 
   /// <summary>
@@ -278,7 +258,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowWidth>(ref _EndArrowWidth, GetBackstageElement()?.EndArrowWidth);
     set => UpdateField(ref _EndArrowWidth, value);
   }
-
   private StrokeArrowWidth? _EndArrowWidth;
 
   /// <summary>
@@ -291,7 +270,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeArrowLength>(ref _EndArrowLength, GetBackstageElement()?.EndArrowLength);
     set => UpdateField(ref _EndArrowLength, value);
   }
-
   private StrokeArrowLength? _EndArrowLength;
 
   /// <summary>
@@ -304,7 +282,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value);
   }
-
   private string? _Href;
 
   /// <summary>
@@ -317,7 +294,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _AlternateImageReference, GetBackstageElement()?.AlternateImageReference);
     set => UpdateField(ref _AlternateImageReference, value);
   }
-
   private string? _AlternateImageReference;
 
   /// <summary>
@@ -330,7 +306,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
-
   private string? _Title;
 
   /// <summary>
@@ -343,7 +318,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<bool>(ref _ForceDash, GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value);
   }
-
   private bool? _ForceDash;
 
   /// <summary>
@@ -356,7 +330,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
     set => UpdateField(ref _RelationshipId, value);
   }
-
   private string? _RelationshipId;
 
   /// <summary>
@@ -369,7 +342,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<bool>(ref _Insetpen, GetBackstageElement()?.Insetpen);
     set => UpdateField(ref _Insetpen, value);
   }
-
   private bool? _Insetpen;
 
   /// <summary>
@@ -382,7 +354,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeChildType>(ref _LeftStroke, GetBackstageElement()?.LeftStroke);
     set => UpdateField(ref _LeftStroke, value);
   }
-
   private StrokeChildType? _LeftStroke;
 
   /// <summary>
@@ -395,7 +366,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeChildType>(ref _TopStroke, GetBackstageElement()?.TopStroke);
     set => UpdateField(ref _TopStroke, value);
   }
-
   private StrokeChildType? _TopStroke;
 
   /// <summary>
@@ -408,7 +378,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeChildType>(ref _RightStroke, GetBackstageElement()?.RightStroke);
     set => UpdateField(ref _RightStroke, value);
   }
-
   private StrokeChildType? _RightStroke;
 
   /// <summary>
@@ -421,7 +390,6 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeChildType>(ref _BottomStroke, GetBackstageElement()?.BottomStroke);
     set => UpdateField(ref _BottomStroke, value);
   }
-
   private StrokeChildType? _BottomStroke;
 
   /// <summary>
@@ -434,6 +402,5 @@ public partial class Stroke: ModelElement<DXV.Stroke>
     get => GetProperty<StrokeChildType>(ref _ColumnStroke, GetBackstageElement()?.ColumnStroke);
     set => UpdateField(ref _ColumnStroke, value);
   }
-
   private StrokeChildType? _ColumnStroke;
 }

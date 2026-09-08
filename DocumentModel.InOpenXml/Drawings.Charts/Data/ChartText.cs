@@ -18,7 +18,6 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
     get => GetProperty<StringReference>(ref _StringReference, GetBackstageElement()?.StringReference);
     set => UpdateField(ref _StringReference, value);
   }
-
   private StringReference? _StringReference;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
     get => GetProperty<RichText>(ref _RichText, GetBackstageElement()?.RichText);
     set => UpdateField(ref _RichText, value);
   }
-
   private RichText? _RichText;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class ChartText: ModelElement<DXDC.ChartText>
     get => GetProperty<StringLiteral>(ref _StringLiteral, GetBackstageElement()?.StringLiteral);
     set => UpdateField(ref _StringLiteral, value);
   }
-
   private StringLiteral? _StringLiteral;
 }

@@ -29,7 +29,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<ChartData>(ref _ChartData, GetBackstageElement()?.ChartData);
     set => UpdateField(ref _ChartData, value);
   }
-
   private ChartData? _ChartData;
 
   /// <summary>
@@ -42,7 +41,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<Chart>(ref _Chart, GetBackstageElement()?.Chart);
     set => UpdateField(ref _Chart, value);
   }
-
   private Chart? _Chart;
 
   /// <summary>
@@ -55,7 +53,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -68,7 +65,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value);
   }
-
   private TxPrTextBody? _TxPrTextBody;
 
   /// <summary>
@@ -81,7 +77,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<ColorMappingType>(ref _ColorMappingType, GetBackstageElement()?.ColorMappingType);
     set => UpdateField(ref _ColorMappingType, value);
   }
-
   private ColorMappingType? _ColorMappingType;
 
   /// <summary>
@@ -94,7 +89,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<FormatOverrides>(ref _FormatOverrides, GetBackstageElement()?.FormatOverrides);
     set => UpdateField(ref _FormatOverrides, value);
   }
-
   private FormatOverrides? _FormatOverrides;
 
   /// <summary>
@@ -107,7 +101,6 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<PrintSettings>(ref _PrintSettings, GetBackstageElement()?.PrintSettings);
     set => UpdateField(ref _PrintSettings, value);
   }
-
   private PrintSettings? _PrintSettings;
 
   /// <summary>
@@ -120,6 +113,5 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

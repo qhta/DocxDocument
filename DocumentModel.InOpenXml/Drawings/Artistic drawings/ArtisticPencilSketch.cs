@@ -19,6 +19,5 @@ public partial class ArtisticPencilSketch: ArtisticEEffectWithTransparency<DXO10
     get => GetProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
     set => UpdateField(ref _Pressure, value);
   }
-
   private Int32? _Pressure;
 }

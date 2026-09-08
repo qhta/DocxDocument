@@ -18,7 +18,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value);
   }
-
   private Transform2D? _Transform2D;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<CustomGeometry, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageElement());
     set => UpdateField(ref _CustomGeometry, value);
   }
-
   private CustomGeometry? _CustomGeometry;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<PresetGeometry, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageElement());
     set => UpdateField(ref _PresetGeometry, value);
   }
-
   private PresetGeometry? _PresetGeometry;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
     set => UpdateField(ref _Fill, value);
   }
-
   private Fill? _Fill;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<LineProperties, DXD.Outline>(ref _Outline, GetBackstageElement());
     set => UpdateField(ref _Outline, value);
   }
-
   private LineProperties? _Outline;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value);
   }
-
   private EffectList? _EffectList;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value);
   }
-
   private EffectDag? _EffectDag;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
     set => UpdateField(ref _Scene3DType, value);
   }
-
   private Scene3DType? _Scene3DType;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
     set => UpdateField(ref _Shape3DType, value);
   }
-
   private Shape3DType? _Shape3DType;
 
   /// <summary>
@@ -148,6 +138,5 @@ public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
     get => GetElement<ShapePropertiesExtensionList, DXD.ShapePropertiesExtensionList>(ref _ShapePropertiesExtensionList, GetBackstageElement());
     set => UpdateField(ref _ShapePropertiesExtensionList, value);
   }
-
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;
 }

@@ -19,7 +19,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Background1, GetBackstageElement()?.Background1);
     set => UpdateField(ref _Background1, value);
   }
-
   private ColorType? _Background1;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Text1, GetBackstageElement()?.Text1);
     set => UpdateField(ref _Text1, value);
   }
-
   private ColorType? _Text1;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Background2, GetBackstageElement()?.Background2);
     set => UpdateField(ref _Background2, value);
   }
-
   private ColorType? _Background2;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Text2, GetBackstageElement()?.Text2);
     set => UpdateField(ref _Text2, value);
   }
-
   private ColorType? _Text2;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent1, GetBackstageElement()?.Accent1);
     set => UpdateField(ref _Accent1, value);
   }
-
   private ColorType? _Accent1;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent2, GetBackstageElement()?.Accent2);
     set => UpdateField(ref _Accent2, value);
   }
-
   private ColorType? _Accent2;
 
   /// <summary>
@@ -97,7 +91,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent3, GetBackstageElement()?.Accent3);
     set => UpdateField(ref _Accent3, value);
   }
-
   private ColorType? _Accent3;
 
   /// <summary>
@@ -110,7 +103,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent4, GetBackstageElement()?.Accent4);
     set => UpdateField(ref _Accent4, value);
   }
-
   private ColorType? _Accent4;
 
   /// <summary>
@@ -123,7 +115,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent5, GetBackstageElement()?.Accent5);
     set => UpdateField(ref _Accent5, value);
   }
-
   private ColorType? _Accent5;
 
   /// <summary>
@@ -136,7 +127,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Accent6, GetBackstageElement()?.Accent6);
     set => UpdateField(ref _Accent6, value);
   }
-
   private ColorType? _Accent6;
 
   /// <summary>
@@ -149,7 +139,6 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _Hyperlink, GetBackstageElement()?.Hyperlink);
     set => UpdateField(ref _Hyperlink, value);
   }
-
   private ColorType? _Hyperlink;
 
   /// <summary>
@@ -162,6 +151,5 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
     get => GetProperty<ColorType>(ref _FollowedHyperlink, GetBackstageElement()?.FollowedHyperlink);
     set => UpdateField(ref _FollowedHyperlink, value);
   }
-
   private ColorType? _FollowedHyperlink;
 }

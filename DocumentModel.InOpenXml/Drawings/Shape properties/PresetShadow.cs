@@ -18,7 +18,6 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
     get => GetProperty<PresetShadows>(ref _Preset, GetBackstageElement()?.Preset);
     set => UpdateField(ref _Preset, value);
   }
-
   private PresetShadows? _Preset;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
     get => GetProperty<Int64>(ref _Distance, GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value);
   }
-
   private Int64? _Distance;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
     get => GetProperty<int>(ref _Direction, GetBackstageElement()?.Direction);
     set => UpdateField(ref _Direction, value);
   }
-
   private Int32? _Direction;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class PresetShadow: ModelElement<DXD.PresetShadow>
     get => GetProperty<ColorType>(ref _Color, GetBackstageElement()?.RgbColorModelPercentage);
     set => UpdateField(ref _Color, value);
   }
-
   private ColorType? _Color;
 }

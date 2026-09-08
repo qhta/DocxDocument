@@ -43,7 +43,11 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   /// </remarks>
   [DataMember]
   [OpenXmlElement(typeof(DX.AlternateContentFallback))]
-  public AlternateContentFallback? Fallback { get => _Fallback; set => UpdateField(ref _Fallback, value); }
+  public AlternateContentFallback? Fallback
+  {
+    get => GetElement<AlternateContentFallback?, DX.AlternateContentFallback>(ref _Fallback, GetBackstageElement());
+    set => UpdateField(ref _Fallback, value);
+  }
   private AlternateContentFallback? _Fallback;
 
   /// <summary>
@@ -69,5 +73,4 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
     set => UpdateField(ref _Choices, value);
   }
   private AlternateContentChoiceCollection? _Choices;
-
 }

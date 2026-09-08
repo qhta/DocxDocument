@@ -18,7 +18,6 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
     get => GetProperty(ref _RelId, GetBackstageElement()?.RelId);
     set => UpdateField(ref _RelId, value);
   }
-
   private string? _RelId;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensi
     get => GetProperty(ref _MinVer, GetBackstageElement()?.MinVer);
     set => UpdateField(ref _MinVer, value);
   }
-
   private string? _MinVer;
 }

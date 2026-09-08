@@ -18,7 +18,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<Constraint>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private Constraint? _Type;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<ConstraintRelationship>(ref _For, GetBackstageElement()?.For);
     set => UpdateField(ref _For, value);
   }
-
   private ConstraintRelationship? _For;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty(ref _ForName, GetBackstageElement()?.ForName);
     set => UpdateField(ref _ForName, value);
   }
-
   private string? _ForName;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
     set => UpdateField(ref _PointType, value);
   }
-
   private ElementType? _PointType;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<Double>(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private Double? _Val;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<Double>(ref _Fact, GetBackstageElement()?.Fact);
     set => UpdateField(ref _Fact, value);
   }
-
   private Double? _Fact;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<Double>(ref _Max, GetBackstageElement()?.Max);
     set => UpdateField(ref _Max, value);
   }
-
   private Double? _Max;
 
   /// <summary>
@@ -109,6 +102,5 @@ public partial class Rule: ModelElement<DXDD.Rule>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

@@ -4,14 +4,18 @@ namespace DocumentModel.Wordprocessing;
 /// Contains common properties for table formatting, including alignment, indentation, cell margins, cell spacing, borders, and shading.
 /// </summary>
 [OpenXmlType(typeof(DXW.TableProperties))]
-public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenXmlElement
+public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// Table alignment, specifying horizontal justification of the table within the document.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableProperties.TableJustification))]
-  public TableRowAlignment? TableJustification { get => _TableJustification; set => UpdateField(ref _TableJustification, value); }
+  public TableRowAlignment? TableJustification
+  {
+    get => GetProperty(ref _TableJustification, GetBackstageElement(),"TableJustification");
+    set => UpdateField(ref _TableJustification, value);
+  }
   private TableRowAlignment? _TableJustification;
 
   /// <summary>
@@ -19,7 +23,11 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableProperties.TableIndentation))]
-  public TableMeasure? TableIndentation { get => _TableIndentation; set => UpdateField(ref _TableIndentation, value); }
+  public TableMeasure? TableIndentation
+  {
+    get => GetProperty(ref _TableIndentation, GetBackstageElement(),"TableIndentation");
+    set => UpdateField(ref _TableIndentation, value);
+  }
   private TableMeasure? _TableIndentation;
 
   /// <summary>
@@ -27,7 +35,11 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellSpacing))]
-  public TableCellMargin? DefaultTableCellMargin { get => _DefaultTableCellMargin; set => UpdateField(ref _DefaultTableCellMargin, value); }
+  public TableCellMargin? DefaultTableCellMargin
+  {
+    get => GetElement<TableCellMargin?, DXW.TableCellSpacing>(ref _DefaultTableCellMargin, GetBackstageElement());
+    set => UpdateField(ref _DefaultTableCellMargin, value);
+  }
   private TableCellMargin? _DefaultTableCellMargin;
 
   /// <summary>
@@ -35,7 +47,11 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableProperties.TableCellSpacing))]
-  public TableMeasure? TableCellSpacing { get => _TableCellSpacing; set => UpdateField(ref _TableCellSpacing, value); }
+  public TableMeasure? TableCellSpacing
+  {
+    get => GetProperty(ref _TableCellSpacing, GetBackstageElement(),"TableCellSpacing");
+    set => UpdateField(ref _TableCellSpacing, value);
+  }
   private TableMeasure? _TableCellSpacing;
 
   /// <summary>
@@ -43,7 +59,11 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableProperties.TableBorders))]
-  public TableBorders? TableBorders { get => _TableBorders; set => UpdateField(ref _TableBorders, value); }
+  public TableBorders? TableBorders
+  {
+    get => GetProperty(ref _TableBorders, GetBackstageElement(),"TableBorders");
+    set => UpdateField(ref _TableBorders, value);
+  }
   private TableBorders? _TableBorders;
 
   /// <summary>
@@ -51,7 +71,11 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableProperties.Shading))]
-  public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value); }
+  public Shading? Shading
+  {
+    get => GetProperty(ref _Shading, GetBackstageElement(),"Shading");
+    set => UpdateField(ref _Shading, value);
+  }
   private Shading? _Shading;
 }
 

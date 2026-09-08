@@ -18,7 +18,6 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
     get => GetProperty(ref _Build, GetBackstageElement()?.Build);
     set => UpdateField(ref _Build, value);
   }
-
   private string? _Build;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
     get => GetProperty<bool>(ref _ReverseAnimation, GetBackstageElement()?.ReverseAnimation);
     set => UpdateField(ref _ReverseAnimation, value);
   }
-
   private bool? _ReverseAnimation;
 }

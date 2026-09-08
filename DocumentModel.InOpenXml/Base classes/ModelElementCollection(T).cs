@@ -80,7 +80,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
     }
   }
 
-
   /// <summary>
   /// Returns the number of items in the collection.
   /// </summary>
@@ -116,7 +115,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
 
     return !Items.Any();
   }
-
 
   /// <summary>
   /// Returns or assigns the item at the specified index.
@@ -194,7 +192,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
     }
   }
 
-
   /// <summary>
   /// Enumerates the items in the collection, loading them lazily from the source collection if lazy loading is enabled.
   /// </summary>
@@ -215,7 +212,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
       var sourceCollection = SourceCollection ??
                              throw new ApplicationException(
                                "Can't lazy load data because the source collection is null.");
-
 
       var sourceArray = GetSourceElements().Where(AcceptSourceItem).Skip(alreadyLoaded).ToArray();
       int i;
@@ -305,7 +301,6 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
 
       int alreadyLoaded = base.Items.Count;
 
-
       var sourceArray = sourceCollection.Where(AcceptSourceItem).Skip(alreadyLoaded).ToArray();
       int i;
       for (i = 0; i < sourceArray.Length; i++)
@@ -346,6 +341,5 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   /// <param name="item">The OpenXmlElement to check.</param>
   /// <returns>True if the item is accepted; otherwise, false.</returns>
   public virtual bool AcceptSourceItem(DX.OpenXmlElement item) => true;
-
 
 }

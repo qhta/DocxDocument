@@ -18,7 +18,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
-
   private string? _Tag;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty<SourceType>(ref _SourceType, GetBackstageElement()?.SourceType);
     set => UpdateField(ref _SourceType, value);
   }
-
   private SourceType? _SourceType;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
-
   private string? _Title;
 
   /// <summary>
@@ -52,8 +49,11 @@ public partial class Source: ModelElement<DXB.Source>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.Author))]
-  public Contributor? Author { get => _Author; set => UpdateField(ref _Author, value); }
-
+  public Contributor? Author
+  {
+    get => GetElement<Contributor?, DXB.Author>(ref _Author, GetBackstageElement());
+    set => UpdateField(ref _Author, value);
+  }
   private Contributor? _Author;
 
   /// <summary>
@@ -61,8 +61,11 @@ public partial class Source: ModelElement<DXB.Source>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.AuthorList))]
-  public Contributors? Authors { get => _Authors; set => UpdateField(ref _Authors, value); }
-
+  public Contributors? Authors
+  {
+    get => GetElement<Contributors?, DXB.AuthorList>(ref _Authors, GetBackstageElement());
+    set => UpdateField(ref _Authors, value);
+  }
   private Contributors? _Authors;
 
   /// <summary>
@@ -70,22 +73,24 @@ public partial class Source: ModelElement<DXB.Source>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.Editor))]
-  public Contributors? Editors { get => _Editors; set => UpdateField(ref _Editors, value); }
-
+  public Contributors? Editors
+  {
+    get => GetElement<Contributors?, DXB.Editor>(ref _Editors, GetBackstageElement());
+    set => UpdateField(ref _Editors, value);
+  }
   private Contributors? _Editors;
 
-  /// <summary>
-  ///   Gets or sets additional contributors (translators, compilers, etc.).
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DMW.Contributor))]
-  public Contributors? Contributors
-  {
-    get => _Contributors;
-    set => UpdateField(ref _Contributors, value);
-  }
-
-  private Contributors? _Contributors;
+  ///// <summary>
+  /////   Gets or sets additional contributors (translators, compilers, etc.).
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DMW.Contributor))]
+  //public Contributors? Contributors
+  //{
+  //  get => GetElement<Contributors?, DXB.Contributors>(ref _Contributors, GetBackstageElement());
+  //  set => UpdateField(ref _Contributors, value);
+  //}
+  //private Contributors? _Contributors;
 
   /// <summary>
   ///   Gets or sets the year of publication.
@@ -97,7 +102,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Year, GetBackstageElement()?.Year);
     set => UpdateField(ref _Year, value);
   }
-
   private string? _Year;
 
   /// <summary>
@@ -110,7 +114,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Month, GetBackstageElement()?.Month);
     set => UpdateField(ref _Month, value);
   }
-
   private string? _Month;
 
   /// <summary>
@@ -123,7 +126,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Day, GetBackstageElement()?.Day);
     set => UpdateField(ref _Day, value);
   }
-
   private string? _Day;
 
   /// <summary>
@@ -136,7 +138,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Publisher, GetBackstageElement()?.Publisher);
     set => UpdateField(ref _Publisher, value);
   }
-
   private string? _Publisher;
 
   /// <summary>
@@ -149,7 +150,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _City, GetBackstageElement()?.City);
     set => UpdateField(ref _City, value);
   }
-
   private string? _City;
 
   /// <summary>
@@ -162,7 +162,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _StateProvince, GetBackstageElement()?.StateProvince);
     set => UpdateField(ref _StateProvince, value);
   }
-
   private string? _StateProvince;
 
   /// <summary>
@@ -175,7 +174,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
     set => UpdateField(ref _CountryRegion, value);
   }
-
   private string? _CountryRegion;
 
   /// <summary>
@@ -188,7 +186,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Volume, GetBackstageElement()?.Volume);
     set => UpdateField(ref _Volume, value);
   }
-
   private string? _Volume;
 
   /// <summary>
@@ -201,7 +198,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Issue, GetBackstageElement()?.Issue);
     set => UpdateField(ref _Issue, value);
   }
-
   private string? _Issue;
 
   /// <summary>
@@ -214,7 +210,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Pages, GetBackstageElement()?.Pages);
     set => UpdateField(ref _Pages, value);
   }
-
   private string? _Pages;
 
   /// <summary>
@@ -227,7 +222,6 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Edition, GetBackstageElement()?.Edition);
     set => UpdateField(ref _Edition, value);
   }
-
   private string? _Edition;
 
   /// <summary>
@@ -235,40 +229,55 @@ public partial class Source: ModelElement<DXB.Source>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.UrlString))]
-  public string? Url { get => _Url; set => UpdateField(ref _Url, value); }
-
+  public string? Url
+  {
+    get => GetProperty(ref _Url, GetBackstageElement()?.UrlString);
+    set => UpdateField(ref _Url, value);
+  }
   private string? _Url;
 
   /// <summary>
   ///   Gets or sets the DOI (Digital Object Identifier).
   /// </summary>
   [OpenXmlNotMapped]
-  public string? DOI { get => _DOI; set => UpdateField(ref _DOI, value); }
-
+  public string? DOI
+  {
+    get => _DOI;
+    set => UpdateField(ref _DOI, value);
+  }
   private string? _DOI;
 
   /// <summary>
   ///   Gets or sets the ISBN (International Standard Book Number).
   /// </summary>
   [OpenXmlNotMapped]
-  public string? ISBN { get => _ISBN; set => UpdateField(ref _ISBN, value); }
-
+  public string? ISBN
+  {
+    get => _ISBN;
+    set => UpdateField(ref _ISBN, value);
+  }
   private string? _ISBN;
 
   /// <summary>
   ///   Gets or sets the ISSN (International Standard Serial Number).
   /// </summary>
   [OpenXmlNotMapped]
-  public string? ISSN { get => _ISSN; set => UpdateField(ref _ISSN, value); }
-
+  public string? ISSN
+  {
+    get => _ISSN;
+    set => UpdateField(ref _ISSN, value);
+  }
   private string? _ISSN;
 
   /// <summary>
   ///   Gets or sets the abstract or summary.
   /// </summary>
   [OpenXmlNotMapped]
-  public string? Abstract { get => _Abstract; set => UpdateField(ref _Abstract, value); }
-
+  public string? Abstract
+  {
+    get => _Abstract;
+    set => UpdateField(ref _Abstract, value);
+  }
   private string? _Abstract;
 
   /// <summary>
@@ -281,15 +290,17 @@ public partial class Source: ModelElement<DXB.Source>
     get => GetProperty(ref _Comments, GetBackstageElement()?.Comments);
     set => UpdateField(ref _Comments, value);
   }
-
   private string? _Comments;
 
   /// <summary>
   ///   Gets or sets keywords or tags associated with the source.
   /// </summary>
   [OpenXmlNotMapped]
-  public string? Keywords { get => _Keywords; set => UpdateField(ref _Keywords, value); }
-
+  public string? Keywords
+  {
+    get => _Keywords;
+    set => UpdateField(ref _Keywords, value);
+  }
   private string? _Keywords;
 
   /// <summary>
@@ -297,8 +308,11 @@ public partial class Source: ModelElement<DXB.Source>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.LcId))]
-  public string? Language { get => _Language; set => UpdateField(ref _Language, value); }
-
+  public string? Language
+  {
+    get => GetProperty(ref _Language, GetBackstageElement()?.LcId);
+    set => UpdateField(ref _Language, value);
+  }
   private string? _Language;
 
   /// <summary>
@@ -310,14 +324,16 @@ public partial class Source: ModelElement<DXB.Source>
     get => _IsCorporateAuthor;
     set => UpdateField(ref _IsCorporateAuthor, value);
   }
-
   private bool? _IsCorporateAuthor;
 
   /// <summary>
   ///   Gets or sets the XML representation of the source.
   /// </summary>
   [OpenXmlNotMapped]
-  public string? Xml { get => _Xml; set => UpdateField(ref _Xml, value); }
-
+  public string? Xml
+  {
+    get => _Xml;
+    set => UpdateField(ref _Xml, value);
+  }
   private string? _Xml;
 }

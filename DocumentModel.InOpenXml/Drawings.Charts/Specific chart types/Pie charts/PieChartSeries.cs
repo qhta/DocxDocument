@@ -18,7 +18,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private UInt32? _Index;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
-
   private UInt32? _Order;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value);
   }
-
   private SeriesText? _SeriesText;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value);
   }
-
   private PictureOptions? _PictureOptions;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
-
   private UInt32? _Explosion;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
     set => UpdateField(ref _DataPoints, value);
   }
-
   private DataPoints? _DataPoints;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement());
     set => UpdateField(ref _CategoryAxisData, value);
   }
-
   private CategoryAxisData? _CategoryAxisData;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageElement());
     set => UpdateField(ref _Values, value);
   }
-
   private Values? _Values;
 
   /// <summary>
@@ -148,6 +138,5 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
     get => GetElement<PieSerExtensionList, DXDC.PieSerExtensionList>(ref _PieSerExtensionList, GetBackstageElement());
     set => UpdateField(ref _PieSerExtensionList, value);
   }
-
   private PieSerExtensionList? _PieSerExtensionList;
 }

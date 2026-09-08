@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.BrightnessContrast))]
 [DataContract]
 [XmlRoot("BrightnessContrast", Namespace = "DocumentModel.Drawings")]
-public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>, IExtendableElement
+public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
 {
   /// <summary>
   /// Brightness adjustment value.
@@ -18,7 +18,6 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
     get => GetProperty<int>(ref _Bright, GetBackstageElement()?.Bright);
     set => UpdateField(ref _Bright, value);
   }
-
   private Int32? _Bright;
 
   /// <summary>
@@ -31,19 +30,6 @@ public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
     get => GetProperty<int>(ref _Contrast, GetBackstageElement()?.Contrast);
     set => UpdateField(ref _Contrast, value);
   }
-
   private Int32? _Contrast;
 
-  /// <summary>
-  /// List of extensions for additional brightness and contrast settings.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList
-  {
-    get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value);
-  }
-
-  private ExtensionList? _ExtensionList;
 }

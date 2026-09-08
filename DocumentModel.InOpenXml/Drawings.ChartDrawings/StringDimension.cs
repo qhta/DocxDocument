@@ -14,31 +14,46 @@ public partial class StringDimension : ModelElementCollection<StringLevel, DXO16
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.StringDimension.Type))]
-  public StringDimensionType? Type { get => _Type; set => UpdateField(ref _Type, value); }
-
+  public StringDimensionType? Type
+  {
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+    set => UpdateField(ref _Type, value);
+  }
   private StringDimensionType? _Type;
+
   /// <summary>
   /// Specifies the formula.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Formula))]
-  public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
-
+  public OpenXmlFormulaElement? Formula
+  {
+    get => GetElement<OpenXmlFormulaElement?, DXO16DCD.Formula>(ref _Formula, GetBackstageElement());
+    set => UpdateField(ref _Formula, value);
+  }
   private OpenXmlFormulaElement? _Formula;
+
   /// <summary>
   /// Specifies the nf formula.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.NfFormula))]
-  public OpenXmlFormulaElement? NfFormula { get => _NfFormula; set => UpdateField(ref _NfFormula, value); }
-
+  public OpenXmlFormulaElement? NfFormula
+  {
+    get => GetElement<OpenXmlFormulaElement?, DXO16DCD.NfFormula>(ref _NfFormula, GetBackstageElement());
+    set => UpdateField(ref _NfFormula, value);
+  }
   private OpenXmlFormulaElement? _NfFormula;
+
   /// <summary>
   /// Specifies the string level.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.StringLevel))]
-  public StringLevel? StringLevel { get => _StringLevel; set => UpdateField(ref _StringLevel, value); }
-
+  public StringLevel? StringLevel
+  {
+    get => GetElement<StringLevel?, DXO16DCD.StringLevel>(ref _StringLevel, GetBackstageElement());
+    set => UpdateField(ref _StringLevel, value);
+  }
   private StringLevel? _StringLevel;
 }

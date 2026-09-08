@@ -225,7 +225,6 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
     return false;
   }
 
-
   /// <summary>
   /// Removes a built-in property from the collection by setting its value to null in the corresponding subordinate properties (core, content, or statistic) based on the property name.
   /// </summary>

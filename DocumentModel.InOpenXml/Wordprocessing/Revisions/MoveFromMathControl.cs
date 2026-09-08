@@ -13,7 +13,11 @@ public partial class MoveFromMathControl : ModelElement<DXW.MoveFromMathControl>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.RunProperties))]
- public RunProperties? RunProperties { get => _RunProperties; set => UpdateField(ref _RunProperties, value); }
+ public RunProperties? RunProperties
+ {
+   get => GetElement<RunProperties?, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
+   set => UpdateField(ref _RunProperties, value);
+ }
  private RunProperties? _RunProperties;
 
  /// <summary>
@@ -21,7 +25,11 @@ public partial class MoveFromMathControl : ModelElement<DXW.MoveFromMathControl>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.InsertedMathControl))]
- public InsertedMathControl? InsertedMathControl { get => _InsertedMathControl; set => UpdateField(ref _InsertedMathControl, value); }
+ public InsertedMathControl? InsertedMathControl
+ {
+   get => GetElement<InsertedMathControl?, DXW.InsertedMathControl>(ref _InsertedMathControl, GetBackstageElement());
+   set => UpdateField(ref _InsertedMathControl, value);
+ }
  private InsertedMathControl? _InsertedMathControl;
 
  /// <summary>
@@ -29,6 +37,10 @@ public partial class MoveFromMathControl : ModelElement<DXW.MoveFromMathControl>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.DeletedMathControl))]
- public DeletedMathControl? DeletedMathControl { get => _DeletedMathControl; set => UpdateField(ref _DeletedMathControl, value); }
+ public DeletedMathControl? DeletedMathControl
+ {
+   get => GetElement<DeletedMathControl?, DXW.DeletedMathControl>(ref _DeletedMathControl, GetBackstageElement());
+   set => UpdateField(ref _DeletedMathControl, value);
+ }
  private DeletedMathControl? _DeletedMathControl;
 }

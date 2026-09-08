@@ -19,7 +19,6 @@ public partial class Break: ModelElement<DXW.Break>, IRunContent
     get => GetProperty<BreakType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private BreakType? _Type;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class Break: ModelElement<DXW.Break>, IRunContent
     get => GetProperty<BreakTextRestartLocation>(ref _Clear, GetBackstageElement()?.Clear);
     set => UpdateField(ref _Clear, value);
   }
-
   private BreakTextRestartLocation? _Clear;
 }

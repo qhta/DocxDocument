@@ -18,6 +18,5 @@ public partial class MinorGridlines: ModelElement<DXDC.MinorGridlines>
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 }

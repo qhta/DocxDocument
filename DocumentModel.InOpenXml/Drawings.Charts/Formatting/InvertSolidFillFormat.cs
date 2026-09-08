@@ -20,6 +20,5 @@ public partial class InvertSolidFillFormat: ModelElement<DXO10DC.InvertSolidFill
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 }

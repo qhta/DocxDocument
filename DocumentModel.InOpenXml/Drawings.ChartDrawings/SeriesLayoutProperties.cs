@@ -20,7 +20,6 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
     get => GetProperty<ParentLabelLayout>(ref _ParentLabelLayout, GetBackstageElement()?.ParentLabelLayout);
     set => UpdateField(ref _ParentLabelLayout, value);
   }
-
   private ParentLabelLayout? _ParentLabelLayout;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
     get => GetProperty<RegionLabelLayoutEnum>(ref _RegionLabelLayout, GetBackstageElement()?.RegionLabelLayout);
     set => UpdateField(ref _RegionLabelLayout, value);
   }
-
   private RegionLabelLayoutEnum? _RegionLabelLayout;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
     get => GetProperty<SeriesElementVisibilities>(ref _SeriesElementVisibilities, GetBackstageElement()?.SeriesElementVisibilities);
     set => UpdateField(ref _SeriesElementVisibilities, value);
   }
-
   private SeriesElementVisibilities? _SeriesElementVisibilities;
 
   /// <summary>
@@ -54,8 +51,11 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Aggregation))]
-  public bool? Aggregation { get => _Aggregation; set => UpdateField(ref _Aggregation, value); }
-
+  public bool? Aggregation
+  {
+    get => GetElement<bool?, DXO16DCD.Aggregation>(ref _Aggregation, GetBackstageElement());
+    set => UpdateField(ref _Aggregation, value);
+  }
   private bool? _Aggregation;
 
   /// <summary>
@@ -63,8 +63,11 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Binning))]
-  public Binning? Binning { get => _Binning; set => UpdateField(ref _Binning, value); }
-
+  public Binning? Binning
+  {
+    get => GetElement<Binning?, DXO16DCD.Binning>(ref _Binning, GetBackstageElement());
+    set => UpdateField(ref _Binning, value);
+  }
   private Binning? _Binning;
 
   /// <summary>
@@ -72,8 +75,11 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Geography))]
-  public Geography? Geography { get => _Geography; set => UpdateField(ref _Geography, value); }
-
+  public Geography? Geography
+  {
+    get => GetElement<Geography?, DXO16DCD.Geography>(ref _Geography, GetBackstageElement());
+    set => UpdateField(ref _Geography, value);
+  }
   private Geography? _Geography;
 
   /// <summary>
@@ -81,8 +87,11 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Statistics))]
-  public Statistics? Statistics { get => _Statistics; set => UpdateField(ref _Statistics, value); }
-
+  public Statistics? Statistics
+  {
+    get => GetElement<Statistics?, DXO16DCD.Statistics>(ref _Statistics, GetBackstageElement());
+    set => UpdateField(ref _Statistics, value);
+  }
   private Statistics? _Statistics;
 
   /// <summary>
@@ -90,8 +99,11 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Subtotals))]
-  public Subtotals? Subtotals { get => _Subtotals; set => UpdateField(ref _Subtotals, value); }
-
+  public Subtotals? Subtotals
+  {
+    get => GetElement<Subtotals?, DXO16DCD.Subtotals>(ref _Subtotals, GetBackstageElement());
+    set => UpdateField(ref _Subtotals, value);
+  }
   private Subtotals? _Subtotals;
 
   /// <summary>
@@ -101,9 +113,8 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => _ExtensionList;
+    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

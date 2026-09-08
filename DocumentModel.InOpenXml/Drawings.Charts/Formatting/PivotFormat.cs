@@ -18,7 +18,6 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private UInt32? _Index;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value);
   }
-
   private Marker? _Marker;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
     get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
     set => UpdateField(ref _DataLabel, value);
   }
-
   private DataLabel? _DataLabel;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

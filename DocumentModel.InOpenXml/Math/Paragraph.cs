@@ -21,5 +21,4 @@ public partial class Paragraph : ModelElementWithItems<DXM.Paragraph>, ICommonMa
     set => UpdateField(ref _ParagraphProperties, value);
   }
   private ParagraphProperties? _ParagraphProperties;
-
 }

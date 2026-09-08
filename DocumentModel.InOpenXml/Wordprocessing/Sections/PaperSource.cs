@@ -19,7 +19,6 @@ public partial class PaperSource: ModelElement<DXW.PaperSource>, ISectionPropert
     get => GetProperty<UInt16>(ref _First, GetBackstageElement()?.First);
     set => UpdateField(ref _First, value);
   }
-
   private UInt16? _First;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class PaperSource: ModelElement<DXW.PaperSource>, ISectionPropert
     get => GetProperty<UInt16>(ref _Other, GetBackstageElement()?.Other);
     set => UpdateField(ref _Other, value);
   }
-
   private UInt16? _Other;
 }

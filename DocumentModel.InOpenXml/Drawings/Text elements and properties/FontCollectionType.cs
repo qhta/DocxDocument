@@ -11,7 +11,11 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.LatinFont))]
- public TextFontType? LatinFont { get => _LatinFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.LatinFont); set => UpdateField(ref _LatinFont, value); }
+ public TextFontType? LatinFont
+ {
+   get => _LatinFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.LatinFont);
+   set => UpdateField(ref _LatinFont, value);
+ }
  private TextFontType? _LatinFont;
 
  /// <summary>
@@ -19,7 +23,11 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.EastAsianFont))]
- public TextFontType? EastAsianFont { get => _EastAsianFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.EastAsianFont); set => UpdateField(ref _EastAsianFont, value); }
+ public TextFontType? EastAsianFont
+ {
+   get => _EastAsianFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.EastAsianFont);
+   set => UpdateField(ref _EastAsianFont, value);
+ }
  private TextFontType? _EastAsianFont;
 
  /// <summary>
@@ -27,6 +35,10 @@ public partial class FontCollectionType : ModelElement<DXD.FontCollectionType>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.FontCollectionType.ComplexScriptFont))]
- public TextFontType? ComplexScriptFont { get => _ComplexScriptFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.ComplexScriptFont); set => UpdateField(ref _ComplexScriptFont, value); }
+ public TextFontType? ComplexScriptFont
+ {
+   get => _ComplexScriptFont ??= GetObjectProperty<TextFontType>((GetUpdatableElement() as DXD.FontCollectionType)?.ComplexScriptFont);
+   set => UpdateField(ref _ComplexScriptFont, value);
+ }
  private TextFontType? _ComplexScriptFont;
 }

@@ -35,23 +35,34 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityName))]
-  public string? EntityName { get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName); set => UpdateField(ref _EntityName, value); }
-
+  public string? EntityName
+  {
+    get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
+    set => UpdateField(ref _EntityName, value);
+  }
   private string? _EntityName;
+
   /// <summary>
   /// Specifies the entity id.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityId))]
-  public string? EntityId { get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId); set => UpdateField(ref _EntityId, value); }
-
+  public string? EntityId
+  {
+    get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
+    set => UpdateField(ref _EntityId, value);
+  }
   private string? _EntityId;
+
   /// <summary>
   /// Specifies the entity type.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityType))]
-  public EntityTypeEnum? EntityType { get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType); set => UpdateField(ref _EntityType, value); }
-
+  public EntityTypeEnum? EntityType
+  {
+    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
+    set => UpdateField(ref _EntityType, value);
+  }
   private EntityTypeEnum? _EntityType;
 }

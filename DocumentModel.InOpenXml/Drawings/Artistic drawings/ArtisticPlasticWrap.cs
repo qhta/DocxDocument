@@ -19,6 +19,5 @@ public partial class ArtisticPlasticWrap: ArtisticEEffectWithTransparency<DXO10D
     get => GetProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
     set => UpdateField(ref _Smoothness, value);
   }
-
   private Int32? _Smoothness;
 }

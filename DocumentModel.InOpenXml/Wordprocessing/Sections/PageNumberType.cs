@@ -19,7 +19,6 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
     get => GetProperty<NumberFormat>(ref _Format, GetBackstageElement()?.Format);
     set => UpdateField(ref _Format, value);
   }
-
   private NumberFormat? _Format;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
     get => GetProperty<int>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
-
   private Int32? _Start;
 
   /// <summary>
@@ -61,7 +59,6 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
     get => GetProperty<Byte>(ref _ChapterStyle, GetBackstageElement()?.ChapterStyle);
     set => UpdateField(ref _ChapterStyle, value);
   }
-
   private Byte? _ChapterStyle;
 
   /// <summary>
@@ -74,6 +71,5 @@ public partial class PageNumberType: ModelElement<DXW.PageNumberType>, ISectionP
     get => GetProperty<ChapterSeparator>(ref _ChapterSeparator, GetBackstageElement()?.ChapterSeparator);
     set => UpdateField(ref _ChapterSeparator, value);
   }
-
   private ChapterSeparator? _ChapterSeparator;
 }

@@ -34,7 +34,11 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   [XmlIgnore]
   [JsonIgnore]
   [OpenXmlNotMapped]
-  public virtual int? PropertyId { get => _propertyId; set => UpdateField(ref _propertyId, value); }
+  public virtual int? PropertyId
+  {
+    get => _propertyId;
+    set => UpdateField(ref _propertyId, value);
+  }
   /// <summary>
   /// Backing field for the PropertyId property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
   /// </summary>
@@ -113,7 +117,11 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   [XmlIgnore]
   [JsonIgnore]
   [OpenXmlNotMapped]
-  public virtual string? LinkTarget { get => _linkTarget; set => UpdateField(ref _linkTarget, value); }
+  public virtual string? LinkTarget
+  {
+    get => _linkTarget;
+    set => UpdateField(ref _linkTarget, value);
+  }
   /// <summary>
   /// Backing field for the LinkTarget property. It must be protected to allow CustomProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
   /// </summary>

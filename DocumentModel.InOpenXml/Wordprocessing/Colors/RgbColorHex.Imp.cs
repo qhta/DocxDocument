@@ -58,7 +58,6 @@ public partial class RgbColorHex : IColor, ITintableColor, ITransformableColor
     }
   }
 
-
   /// <summary>
   /// Blue component of the color as percentage value.
   /// The value is between 0 and 1, where 0 represents no blue and 1 represents full blue (255 in RGB).
@@ -135,7 +134,6 @@ public partial class RgbColorHex : IColor, ITintableColor, ITransformableColor
       this.RGBAComponents = (R, G, B, value.A);
     }
   }
-
 
   /// <summary>
   /// Name of the color. It may be used to specify a color by name, such as "Red", "Blue", etc

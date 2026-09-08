@@ -12,7 +12,11 @@ public partial class Blend : ModelElement<DXD.Blend>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blend.BlendMode))]
- public BlendMode? BlendMode { get => GetProperty<BlendMode>(ref _BlendMode, GetBackstageElement()?.BlendMode); set => UpdateField(ref _BlendMode, value); }
+ public BlendMode? BlendMode
+ {
+   get => GetProperty<BlendMode>(ref _BlendMode, GetBackstageElement()?.BlendMode);
+   set => UpdateField(ref _BlendMode, value);
+ }
  private BlendMode? _BlendMode;
 
  /// <summary>
@@ -20,6 +24,10 @@ public partial class Blend : ModelElement<DXD.Blend>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Blend.EffectContainer))]
- public EffectContainer? EffectContainer { get => GetProperty<EffectContainer>(ref _EffectContainer, GetBackstageElement()?.EffectContainer); set => UpdateField(ref _EffectContainer, value); }
+ public EffectContainer? EffectContainer
+ {
+   get => GetProperty<EffectContainer>(ref _EffectContainer, GetBackstageElement()?.EffectContainer);
+   set => UpdateField(ref _EffectContainer, value);
+ }
  private EffectContainer? _EffectContainer;
 }

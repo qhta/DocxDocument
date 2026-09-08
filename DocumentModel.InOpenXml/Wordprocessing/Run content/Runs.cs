@@ -10,5 +10,4 @@ public class Runs : ContentItemsQuery<Run>
   /// </summary>
   public Runs(ModelElement parent, ContentItemsCollection baseCollection) : base(parent, baseCollection) { }
 
-
 }

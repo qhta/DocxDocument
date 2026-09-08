@@ -2,7 +2,7 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Provides extended base table properties for WordprocessingML tables, including additional formatting and metadata not present in <see cref = "CurrentTableProperties{T}"/>.
 /// </summary>
-public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where T : DX.OpenXmlElement
+public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   ///   Name of the table style applied to this table.

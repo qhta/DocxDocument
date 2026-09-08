@@ -12,7 +12,11 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.CrossBetween))]
- public CrossBetween? CrossBetween { get => _CrossBetween; set => UpdateField(ref _CrossBetween, value); }
+ public CrossBetween? CrossBetween
+ {
+   get => GetElement<CrossBetween?, DXDC.CrossBetween>(ref _CrossBetween, GetBackstageElement());
+   set => UpdateField(ref _CrossBetween, value);
+ }
  private CrossBetween? _CrossBetween;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.MajorUnit))]
- public Double? MajorUnit { get => _MajorUnit; set => UpdateField(ref _MajorUnit, value); }
+ public Double? MajorUnit
+ {
+   get => GetElement<Double?, DXDC.MajorUnit>(ref _MajorUnit, GetBackstageElement());
+   set => UpdateField(ref _MajorUnit, value);
+ }
  private Double? _MajorUnit;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.MinorUnit))]
- public Double? MinorUnit { get => _MinorUnit; set => UpdateField(ref _MinorUnit, value); }
+ public Double? MinorUnit
+ {
+   get => GetElement<Double?, DXDC.MinorUnit>(ref _MinorUnit, GetBackstageElement());
+   set => UpdateField(ref _MinorUnit, value);
+ }
  private Double? _MinorUnit;
 
  /// <summary>
@@ -36,7 +48,11 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.DisplayUnits))]
- public DisplayUnits? DisplayUnits { get => _DisplayUnits; set => UpdateField(ref _DisplayUnits, value); }
+ public DisplayUnits? DisplayUnits
+ {
+   get => GetElement<DisplayUnits?, DXDC.DisplayUnits>(ref _DisplayUnits, GetBackstageElement());
+   set => UpdateField(ref _DisplayUnits, value);
+ }
  private DisplayUnits? _DisplayUnits;
 
  /// <summary>
@@ -44,6 +60,10 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXDC.ValAxExtensionList))]
- public ValAxExtensionList? ValAxExtensionList { get => _ValAxExtensionList; set => UpdateField(ref _ValAxExtensionList, value); }
+ public ValAxExtensionList? ValAxExtensionList
+ {
+   get => GetElement<ValAxExtensionList?, DXDC.ValAxExtensionList>(ref _ValAxExtensionList, GetBackstageElement());
+   set => UpdateField(ref _ValAxExtensionList, value);
+ }
  private ValAxExtensionList? _ValAxExtensionList;
 }

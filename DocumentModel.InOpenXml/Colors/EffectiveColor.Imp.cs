@@ -20,7 +20,6 @@ public partial class EffectiveColor : IColor
     }
   }
 
-
   /// <summary>
   /// Gets or sets the RGB components of the color as a tuple of double values between 0 and 1.
   /// </summary>

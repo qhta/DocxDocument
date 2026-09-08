@@ -19,7 +19,6 @@ public partial class Category: ModelElement<DXW.Category>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class Category: ModelElement<DXW.Category>
     get => GetProperty<DocPartGalleryType>(ref _Gallery, GetBackstageElement()?.Gallery);
     set => UpdateField(ref _Gallery, value);
   }
-
   private DocPartGalleryType? _Gallery;
 }

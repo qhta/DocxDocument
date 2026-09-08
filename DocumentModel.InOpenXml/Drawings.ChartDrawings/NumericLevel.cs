@@ -18,7 +18,6 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
     get => GetProperty<uint>(ref _PtCount, GetBackstageElement()?.PtCount);
     set => UpdateField(ref _PtCount, value);
   }
-
   private UInt32? _PtCount;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
     get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value);
   }
-
   private string? _FormatCode;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 }

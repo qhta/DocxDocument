@@ -15,7 +15,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.Rotation))]
- public Int32? Rotation { get => _Rotation; set => UpdateField(ref _Rotation, value); }
+ public Int32? Rotation
+ {
+   get => GetProperty(ref _Rotation, GetBackstageElement()?.Rotation);
+   set => UpdateField(ref _Rotation, value);
+ }
  private Int32? _Rotation;
 
  /// <summary>
@@ -23,7 +27,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.UseParagraphSpacing))]
- public bool? UseParagraphSpacing { get => _UseParagraphSpacing; set => UpdateField(ref _UseParagraphSpacing, value); }
+ public bool? UseParagraphSpacing
+ {
+   get => GetProperty(ref _UseParagraphSpacing, GetBackstageElement()?.UseParagraphSpacing);
+   set => UpdateField(ref _UseParagraphSpacing, value);
+ }
  private bool? _UseParagraphSpacing;
 
  /// <summary>
@@ -31,7 +39,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.VerticalOverflow))]
- public TextVerticalOverflow? VerticalOverflow { get => _VerticalOverflow; set => UpdateField(ref _VerticalOverflow, value); }
+ public TextVerticalOverflow? VerticalOverflow
+ {
+   get => GetProperty(ref _VerticalOverflow, GetBackstageElement()?.VerticalOverflow);
+   set => UpdateField(ref _VerticalOverflow, value);
+ }
  private TextVerticalOverflow? _VerticalOverflow;
 
  /// <summary>
@@ -39,7 +51,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.HorizontalOverflow))]
- public TextHorizontalOverflow? HorizontalOverflow { get => _HorizontalOverflow; set => UpdateField(ref _HorizontalOverflow, value); }
+ public TextHorizontalOverflow? HorizontalOverflow
+ {
+   get => GetProperty(ref _HorizontalOverflow, GetBackstageElement()?.HorizontalOverflow);
+   set => UpdateField(ref _HorizontalOverflow, value);
+ }
  private TextHorizontalOverflow? _HorizontalOverflow;
 
  /// <summary>
@@ -47,7 +63,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.Vertical))]
- public TextVertical? Vertical { get => _Vertical; set => UpdateField(ref _Vertical, value); }
+ public TextVertical? Vertical
+ {
+   get => GetProperty(ref _Vertical, GetBackstageElement()?.Vertical);
+   set => UpdateField(ref _Vertical, value);
+ }
  private TextVertical? _Vertical;
 
  /// <summary>
@@ -55,7 +75,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.Wrap))]
- public TextWrapping? Wrap { get => _Wrap; set => UpdateField(ref _Wrap, value); }
+ public TextWrapping? Wrap
+ {
+   get => GetProperty(ref _Wrap, GetBackstageElement()?.Wrap);
+   set => UpdateField(ref _Wrap, value);
+ }
  private TextWrapping? _Wrap;
 
  /// <summary>
@@ -63,7 +87,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.LeftInset))]
- public Int32? LeftInset { get => _LeftInset; set => UpdateField(ref _LeftInset, value); }
+ public Int32? LeftInset
+ {
+   get => GetProperty(ref _LeftInset, GetBackstageElement()?.LeftInset);
+   set => UpdateField(ref _LeftInset, value);
+ }
  private Int32? _LeftInset;
 
  /// <summary>
@@ -71,7 +99,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.TopInset))]
- public Int32? TopInset { get => _TopInset; set => UpdateField(ref _TopInset, value); }
+ public Int32? TopInset
+ {
+   get => GetProperty(ref _TopInset, GetBackstageElement()?.TopInset);
+   set => UpdateField(ref _TopInset, value);
+ }
  private Int32? _TopInset;
 
  /// <summary>
@@ -79,7 +111,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.RightInset))]
- public Int32? RightInset { get => _RightInset; set => UpdateField(ref _RightInset, value); }
+ public Int32? RightInset
+ {
+   get => GetProperty(ref _RightInset, GetBackstageElement()?.RightInset);
+   set => UpdateField(ref _RightInset, value);
+ }
  private Int32? _RightInset;
 
  /// <summary>
@@ -87,7 +123,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.BottomInset))]
- public Int32? BottomInset { get => _BottomInset; set => UpdateField(ref _BottomInset, value); }
+ public Int32? BottomInset
+ {
+   get => GetProperty(ref _BottomInset, GetBackstageElement()?.BottomInset);
+   set => UpdateField(ref _BottomInset, value);
+ }
  private Int32? _BottomInset;
 
  /// <summary>
@@ -95,7 +135,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.ColumnCount))]
- public Int32? ColumnCount { get => _ColumnCount; set => UpdateField(ref _ColumnCount, value); }
+ public Int32? ColumnCount
+ {
+   get => GetProperty(ref _ColumnCount, GetBackstageElement()?.ColumnCount);
+   set => UpdateField(ref _ColumnCount, value);
+ }
  private Int32? _ColumnCount;
 
  /// <summary>
@@ -103,7 +147,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.ColumnSpacing))]
- public Int32? ColumnSpacing { get => _ColumnSpacing; set => UpdateField(ref _ColumnSpacing, value); }
+ public Int32? ColumnSpacing
+ {
+   get => GetProperty(ref _ColumnSpacing, GetBackstageElement()?.ColumnSpacing);
+   set => UpdateField(ref _ColumnSpacing, value);
+ }
  private Int32? _ColumnSpacing;
 
  /// <summary>
@@ -111,7 +159,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.RightToLeftColumns))]
- public bool? RightToLeftColumns { get => _RightToLeftColumns; set => UpdateField(ref _RightToLeftColumns, value); }
+ public bool? RightToLeftColumns
+ {
+   get => GetProperty(ref _RightToLeftColumns, GetBackstageElement()?.RightToLeftColumns);
+   set => UpdateField(ref _RightToLeftColumns, value);
+ }
  private bool? _RightToLeftColumns;
 
  /// <summary>
@@ -119,7 +171,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.FromWordArt))]
- public bool? FromWordArt { get => _FromWordArt; set => UpdateField(ref _FromWordArt, value); }
+ public bool? FromWordArt
+ {
+   get => GetProperty(ref _FromWordArt, GetBackstageElement()?.FromWordArt);
+   set => UpdateField(ref _FromWordArt, value);
+ }
  private bool? _FromWordArt;
 
  /// <summary>
@@ -127,7 +183,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.Anchor))]
- public TextAnchoring? Anchor { get => _Anchor; set => UpdateField(ref _Anchor, value); }
+ public TextAnchoring? Anchor
+ {
+   get => GetProperty(ref _Anchor, GetBackstageElement()?.Anchor);
+   set => UpdateField(ref _Anchor, value);
+ }
  private TextAnchoring? _Anchor;
 
  /// <summary>
@@ -135,7 +195,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.AnchorCenter))]
- public bool? AnchorCenter { get => _AnchorCenter; set => UpdateField(ref _AnchorCenter, value); }
+ public bool? AnchorCenter
+ {
+   get => GetProperty(ref _AnchorCenter, GetBackstageElement()?.AnchorCenter);
+   set => UpdateField(ref _AnchorCenter, value);
+ }
  private bool? _AnchorCenter;
 
  /// <summary>
@@ -143,7 +207,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.ForceAntiAlias))]
- public bool? ForceAntiAlias { get => _ForceAntiAlias; set => UpdateField(ref _ForceAntiAlias, value); }
+ public bool? ForceAntiAlias
+ {
+   get => GetProperty(ref _ForceAntiAlias, GetBackstageElement()?.ForceAntiAlias);
+   set => UpdateField(ref _ForceAntiAlias, value);
+ }
  private bool? _ForceAntiAlias;
 
  /// <summary>
@@ -151,7 +219,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.UpRight))]
- public bool? UpRight { get => _UpRight; set => UpdateField(ref _UpRight, value); }
+ public bool? UpRight
+ {
+   get => GetProperty(ref _UpRight, GetBackstageElement()?.UpRight);
+   set => UpdateField(ref _UpRight, value);
+ }
  private bool? _UpRight;
 
  /// <summary>
@@ -159,7 +231,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.CompatibleLineSpacing))]
- public bool? CompatibleLineSpacing { get => _CompatibleLineSpacing; set => UpdateField(ref _CompatibleLineSpacing, value); }
+ public bool? CompatibleLineSpacing
+ {
+   get => GetProperty(ref _CompatibleLineSpacing, GetBackstageElement()?.CompatibleLineSpacing);
+   set => UpdateField(ref _CompatibleLineSpacing, value);
+ }
  private bool? _CompatibleLineSpacing;
 
  /// <summary>
@@ -167,7 +243,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.PresetTextWarp))]
- public PresetTextWarp? PresetTextWrap { get => _PresetTextWrap; set => UpdateField(ref _PresetTextWrap, value); }
+ public PresetTextWarp? PresetTextWrap
+ {
+   get => GetElement<PresetTextWarp?, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
+   set => UpdateField(ref _PresetTextWrap, value);
+ }
  private PresetTextWarp? _PresetTextWrap;
 
  /// <summary>
@@ -175,7 +255,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.NoAutoFit))]
- public bool? NoAutoFit { get => _NoAutoFit; set => UpdateField(ref _NoAutoFit, value); }
+ public bool? NoAutoFit
+ {
+   get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageElement());
+   set => UpdateField(ref _NoAutoFit, value);
+ }
  private bool? _NoAutoFit;
 
  /// <summary>
@@ -183,7 +267,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.NormalAutoFit))]
- public NormalAutoFit? NormalAutoFit { get => _NormalAutoFit; set => UpdateField(ref _NormalAutoFit, value); }
+ public NormalAutoFit? NormalAutoFit
+ {
+   get => GetElement<NormalAutoFit?, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageElement());
+   set => UpdateField(ref _NormalAutoFit, value);
+ }
  private NormalAutoFit? _NormalAutoFit;
 
  /// <summary>
@@ -191,7 +279,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ShapeAutoFit))]
- public bool? ShapeAutoFit { get => _ShapeAutoFit; set => UpdateField(ref _ShapeAutoFit, value); }
+ public bool? ShapeAutoFit
+ {
+   get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageElement());
+   set => UpdateField(ref _ShapeAutoFit, value);
+ }
  private bool? _ShapeAutoFit;
 
  /// <summary>
@@ -199,7 +291,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Scene3DType))]
- public Scene3DType? Scene3DType { get => _Scene3DType; set => UpdateField(ref _Scene3DType, value); }
+ public Scene3DType? Scene3DType
+ {
+   get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
+   set => UpdateField(ref _Scene3DType, value);
+ }
  private Scene3DType? _Scene3DType;
 
  /// <summary>
@@ -207,7 +303,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Shape3DType))]
- public Shape3DType? Shape3DType { get => _Shape3DType; set => UpdateField(ref _Shape3DType, value); }
+ public Shape3DType? Shape3DType
+ {
+   get => GetElement<Shape3DType?, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
+   set => UpdateField(ref _Shape3DType, value);
+ }
  private Shape3DType? _Shape3DType;
 
  /// <summary>
@@ -215,7 +315,11 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.FlatText))]
- public FlatText? FlatText { get => _FlatText; set => UpdateField(ref _FlatText, value); }
+ public FlatText? FlatText
+ {
+   get => GetElement<FlatText?, DXD.FlatText>(ref _FlatText, GetBackstageElement());
+   set => UpdateField(ref _FlatText, value);
+ }
  private FlatText? _FlatText;
 
  /// <summary>
@@ -223,6 +327,10 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ExtensionList))]
- public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+ public IExtensionList? ExtensionList
+ {
+   get => GetElement<IExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   set => UpdateField(ref _ExtensionList, value);
+ }
  private IExtensionList? _ExtensionList;
 }

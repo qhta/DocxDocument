@@ -57,7 +57,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
     }
   }
 
-
   /// <summary>
   /// The name of the font in High ANSI (Latin) text.
   /// It uses the HighAnsiTheme property of the RunFonts class to determine the font name based on the theme, or it uses the HighAnsi property for a specific font name.
@@ -153,7 +152,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
     set => this.FontSize = value;
   }
 
-
   /// <summary>
   /// The font size in points for complex script.
   /// </summary>
@@ -175,7 +173,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
     get => this.Bold.ToOnOffToggle();
     set => this.Bold = value.ToBoolean();
   }
-
 
   /// <summary>
   /// True if the text is formatted as bold for complex script.
@@ -439,8 +436,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
     set => this.Color = value?.ARGB;
   }
 
-
-
   /// <summary>
   /// The name of the font for complex script.
   /// </summary>
@@ -464,7 +459,6 @@ public partial class BaseRunProperties<OpenXmlElementType> : ITextFormat
   /// </summary>
   /// <seealso cref="https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word._font.underlinecolor?view=word-pia"/>
   IColor? ITextFormat.UnderlineColor { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
-
 
   /// <summary>
   /// Gets or sets the shading formatting for the font.

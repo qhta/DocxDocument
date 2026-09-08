@@ -21,7 +21,6 @@ public partial class BuiltInDocumentProperties : DocumentProperties<BuiltInPrope
   /// </summary>
   protected KnownProperties KnownProperties { get; private set; }
 
-
   /// <summary>
   /// Attempt to add a property to this instance. The property is added by setting the value of the property to the value of the item parameter. If the property does not exist, an exception is thrown.
   /// </summary>
@@ -70,7 +69,6 @@ public partial class BuiltInDocumentProperties : DocumentProperties<BuiltInPrope
       throw new ArgumentException("DocumentProperty name cannot be null.");
     }
   }
-
 
   /// <summary>
   ///  Clears all property values in this instance by setting them to null. 

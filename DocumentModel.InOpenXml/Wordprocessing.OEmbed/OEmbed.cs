@@ -13,7 +13,11 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.OEmbedUrl))]
-  public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateField(ref _OEmbedUrl, value); }
+  public string? OEmbedUrl
+  {
+    get => GetProperty(ref _OEmbedUrl, GetBackstageElement()?.OEmbedUrl);
+    set => UpdateField(ref _OEmbedUrl, value);
+  }
   private string? _OEmbedUrl;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.MediaType))]
-  public string? MediaType { get => _MediaType; set => UpdateField(ref _MediaType, value); }
+  public string? MediaType
+  {
+    get => GetProperty(ref _MediaType, GetBackstageElement()?.MediaType);
+    set => UpdateField(ref _MediaType, value);
+  }
   private string? _MediaType;
 
   /// <summary>
@@ -29,6 +37,10 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.PicLocksAutoForOEmbed))]
-  public bool? PicLocksAutoForOEmbed { get => _PicLocksAutoForOEmbed; set => UpdateField(ref _PicLocksAutoForOEmbed, value); }
+  public bool? PicLocksAutoForOEmbed
+  {
+    get => GetProperty(ref _PicLocksAutoForOEmbed, GetBackstageElement()?.PicLocksAutoForOEmbed);
+    set => UpdateField(ref _PicLocksAutoForOEmbed, value);
+  }
   private bool? _PicLocksAutoForOEmbed;
 }

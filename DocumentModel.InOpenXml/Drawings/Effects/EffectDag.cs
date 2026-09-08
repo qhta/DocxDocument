@@ -33,7 +33,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.EffectContainer))]
- public EffectContainer? EffectContainer { get => _EffectContainer; set => UpdateField(ref _EffectContainer, value); }
+ public EffectContainer? EffectContainer
+ {
+   get => GetElement<EffectContainer?, DXD.EffectContainer>(ref _EffectContainer, GetBackstageElement());
+   set => UpdateField(ref _EffectContainer, value);
+ }
  private EffectContainer? _EffectContainer;
 
  /// <summary>
@@ -41,7 +45,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Effect))]
- public Effect? Effect { get => _Effect; set => UpdateField(ref _Effect, value); }
+ public Effect? Effect
+ {
+   get => GetElement<Effect?, DXD.Effect>(ref _Effect, GetBackstageElement());
+   set => UpdateField(ref _Effect, value);
+ }
  private Effect? _Effect;
 
  /// <summary>
@@ -49,7 +57,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
- public AlphaBiLevel? AlphaBiLevel { get => _AlphaBiLevel; set => UpdateField(ref _AlphaBiLevel, value); }
+ public AlphaBiLevel? AlphaBiLevel
+ {
+   get => GetElement<AlphaBiLevel?, DXD.AlphaBiLevel>(ref _AlphaBiLevel, GetBackstageElement());
+   set => UpdateField(ref _AlphaBiLevel, value);
+ }
  private AlphaBiLevel? _AlphaBiLevel;
 
  /// <summary>
@@ -57,7 +69,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaCeiling))]
- public bool? AlphaCeiling { get => _AlphaCeiling; set => UpdateField(ref _AlphaCeiling, value); }
+ public bool? AlphaCeiling
+ {
+   get => GetElement<bool?, DXD.AlphaCeiling>(ref _AlphaCeiling, GetBackstageElement());
+   set => UpdateField(ref _AlphaCeiling, value);
+ }
  private bool? _AlphaCeiling;
 
  /// <summary>
@@ -65,7 +81,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaFloor))]
- public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value); }
+ public bool? AlphaFloor
+ {
+   get => GetElement<bool?, DXD.AlphaFloor>(ref _AlphaFloor, GetBackstageElement());
+   set => UpdateField(ref _AlphaFloor, value);
+ }
  private bool? _AlphaFloor;
 
  /// <summary>
@@ -73,7 +93,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaInverse))]
- public AlphaInverse? AlphaInverse { get => _AlphaInverse; set => UpdateField(ref _AlphaInverse, value); }
+ public AlphaInverse? AlphaInverse
+ {
+   get => GetElement<AlphaInverse?, DXD.AlphaInverse>(ref _AlphaInverse, GetBackstageElement());
+   set => UpdateField(ref _AlphaInverse, value);
+ }
  private AlphaInverse? _AlphaInverse;
 
  /// <summary>
@@ -81,7 +105,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
- public AlphaModulationEffect? AlphaModulationEffect { get => _AlphaModulationEffect; set => UpdateField(ref _AlphaModulationEffect, value); }
+ public AlphaModulationEffect? AlphaModulationEffect
+ {
+   get => GetElement<AlphaModulationEffect?, DXD.AlphaModulationEffect>(ref _AlphaModulationEffect, GetBackstageElement());
+   set => UpdateField(ref _AlphaModulationEffect, value);
+ }
  private AlphaModulationEffect? _AlphaModulationEffect;
 
  /// <summary>
@@ -89,7 +117,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
- public AlphaModulationFixed? AlphaModulationFixed { get => _AlphaModulationFixed; set => UpdateField(ref _AlphaModulationFixed, value); }
+ public AlphaModulationFixed? AlphaModulationFixed
+ {
+   get => GetElement<AlphaModulationFixed?, DXD.AlphaModulationFixed>(ref _AlphaModulationFixed, GetBackstageElement());
+   set => UpdateField(ref _AlphaModulationFixed, value);
+ }
  private AlphaModulationFixed? _AlphaModulationFixed;
 
  /// <summary>
@@ -97,7 +129,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaOutset))]
- public AlphaOutset? AlphaOutset { get => _AlphaOutset; set => UpdateField(ref _AlphaOutset, value); }
+ public AlphaOutset? AlphaOutset
+ {
+   get => GetElement<AlphaOutset?, DXD.AlphaOutset>(ref _AlphaOutset, GetBackstageElement());
+   set => UpdateField(ref _AlphaOutset, value);
+ }
  private AlphaOutset? _AlphaOutset;
 
  /// <summary>
@@ -105,7 +141,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaReplace))]
- public AlphaReplace? AlphaReplace { get => _AlphaReplace; set => UpdateField(ref _AlphaReplace, value); }
+ public AlphaReplace? AlphaReplace
+ {
+   get => GetElement<AlphaReplace?, DXD.AlphaReplace>(ref _AlphaReplace, GetBackstageElement());
+   set => UpdateField(ref _AlphaReplace, value);
+ }
  private AlphaReplace? _AlphaReplace;
 
  /// <summary>
@@ -113,7 +153,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.BiLevel))]
- public BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value); }
+ public BiLevel? BiLevel
+ {
+   get => GetElement<BiLevel?, DXD.BiLevel>(ref _BiLevel, GetBackstageElement());
+   set => UpdateField(ref _BiLevel, value);
+ }
  private BiLevel? _BiLevel;
 
  /// <summary>
@@ -121,7 +165,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Blend))]
- public Blend? Blend { get => _Blend; set => UpdateField(ref _Blend, value); }
+ public Blend? Blend
+ {
+   get => GetElement<Blend?, DXD.Blend>(ref _Blend, GetBackstageElement());
+   set => UpdateField(ref _Blend, value);
+ }
  private Blend? _Blend;
 
  /// <summary>
@@ -129,7 +177,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Blur))]
- public Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
+ public Blur? Blur
+ {
+   get => GetElement<Blur?, DXD.Blur>(ref _Blur, GetBackstageElement());
+   set => UpdateField(ref _Blur, value);
+ }
  private Blur? _Blur;
 
  /// <summary>
@@ -137,7 +189,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ColorChange))]
- public ColorChange? ColorChange { get => _ColorChange; set => UpdateField(ref _ColorChange, value); }
+ public ColorChange? ColorChange
+ {
+   get => GetElement<ColorChange?, DXD.ColorChange>(ref _ColorChange, GetBackstageElement());
+   set => UpdateField(ref _ColorChange, value);
+ }
  private ColorChange? _ColorChange;
 
  /// <summary>
@@ -145,7 +201,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ColorReplacement))]
- public ColorReplacement? ColorReplacement { get => _ColorReplacement; set => UpdateField(ref _ColorReplacement, value); }
+ public ColorReplacement? ColorReplacement
+ {
+   get => GetElement<ColorReplacement?, DXD.ColorReplacement>(ref _ColorReplacement, GetBackstageElement());
+   set => UpdateField(ref _ColorReplacement, value);
+ }
  private ColorReplacement? _ColorReplacement;
 
  /// <summary>
@@ -153,7 +213,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Duotone))]
- public Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value); }
+ public Duotone? Duotone
+ {
+   get => GetElement<Duotone?, DXD.Duotone>(ref _Duotone, GetBackstageElement());
+   set => UpdateField(ref _Duotone, value);
+ }
  private Duotone? _Duotone;
 
  /// <summary>
@@ -161,7 +225,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Fill))]
- public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
+ public Fill? Fill
+ {
+   get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageElement());
+   set => UpdateField(ref _Fill, value);
+ }
  private Fill? _Fill;
 
  /// <summary>
@@ -169,7 +237,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.FillOverlay))]
- public FillOverlay? FillOverlay { get => _FillOverlay; set => UpdateField(ref _FillOverlay, value); }
+ public FillOverlay? FillOverlay
+ {
+   get => GetElement<FillOverlay?, DXD.FillOverlay>(ref _FillOverlay, GetBackstageElement());
+   set => UpdateField(ref _FillOverlay, value);
+ }
  private FillOverlay? _FillOverlay;
 
  /// <summary>
@@ -177,7 +249,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Glow))]
- public Glow? Glow { get => _Glow; set => UpdateField(ref _Glow, value); }
+ public Glow? Glow
+ {
+   get => GetElement<Glow?, DXD.Glow>(ref _Glow, GetBackstageElement());
+   set => UpdateField(ref _Glow, value);
+ }
  private Glow? _Glow;
 
  /// <summary>
@@ -185,7 +261,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Grayscale))]
- public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value); }
+ public Boolean? Grayscale
+ {
+   get => GetElement<Boolean?, DXD.Grayscale>(ref _Grayscale, GetBackstageElement());
+   set => UpdateField(ref _Grayscale, value);
+ }
  private Boolean? _Grayscale;
 
  /// <summary>
@@ -193,7 +273,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Hsl))]
- public Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value); }
+ public Hsl? Hsl
+ {
+   get => GetElement<Hsl?, DXD.Hsl>(ref _Hsl, GetBackstageElement());
+   set => UpdateField(ref _Hsl, value);
+ }
  private Hsl? _Hsl;
 
  /// <summary>
@@ -201,7 +285,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.InnerShadow))]
- public InnerShadow? InnerShadow { get => _InnerShadow; set => UpdateField(ref _InnerShadow, value); }
+ public InnerShadow? InnerShadow
+ {
+   get => GetElement<InnerShadow?, DXD.InnerShadow>(ref _InnerShadow, GetBackstageElement());
+   set => UpdateField(ref _InnerShadow, value);
+ }
  private InnerShadow? _InnerShadow;
 
  /// <summary>
@@ -209,7 +297,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.LuminanceEffect))]
- public LuminanceEffect? LuminanceEffect { get => _LuminanceEffect; set => UpdateField(ref _LuminanceEffect, value); }
+ public LuminanceEffect? LuminanceEffect
+ {
+   get => GetElement<LuminanceEffect?, DXD.LuminanceEffect>(ref _LuminanceEffect, GetBackstageElement());
+   set => UpdateField(ref _LuminanceEffect, value);
+ }
  private LuminanceEffect? _LuminanceEffect;
 
  /// <summary>
@@ -217,7 +309,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.OuterShadow))]
- public OuterShadow? OuterShadow { get => _OuterShadow; set => UpdateField(ref _OuterShadow, value); }
+ public OuterShadow? OuterShadow
+ {
+   get => GetElement<OuterShadow?, DXD.OuterShadow>(ref _OuterShadow, GetBackstageElement());
+   set => UpdateField(ref _OuterShadow, value);
+ }
  private OuterShadow? _OuterShadow;
 
  /// <summary>
@@ -225,7 +321,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.PresetShadow))]
- public PresetShadow? PresetShadow { get => _PresetShadow; set => UpdateField(ref _PresetShadow, value); }
+ public PresetShadow? PresetShadow
+ {
+   get => GetElement<PresetShadow?, DXD.PresetShadow>(ref _PresetShadow, GetBackstageElement());
+   set => UpdateField(ref _PresetShadow, value);
+ }
  private PresetShadow? _PresetShadow;
 
  /// <summary>
@@ -233,7 +333,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Reflection))]
- public Reflection? Reflection { get => _Reflection; set => UpdateField(ref _Reflection, value); }
+ public Reflection? Reflection
+ {
+   get => GetElement<Reflection?, DXD.Reflection>(ref _Reflection, GetBackstageElement());
+   set => UpdateField(ref _Reflection, value);
+ }
  private Reflection? _Reflection;
 
  /// <summary>
@@ -241,7 +345,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.RelativeOffset))]
- public RelativeOffset? RelativeOffset { get => _RelativeOffset; set => UpdateField(ref _RelativeOffset, value); }
+ public RelativeOffset? RelativeOffset
+ {
+   get => GetElement<RelativeOffset?, DXD.RelativeOffset>(ref _RelativeOffset, GetBackstageElement());
+   set => UpdateField(ref _RelativeOffset, value);
+ }
  private RelativeOffset? _RelativeOffset;
 
  /// <summary>
@@ -249,7 +357,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.SoftEdge))]
- public SoftEdge? SoftEdge { get => _SoftEdge; set => UpdateField(ref _SoftEdge, value); }
+ public SoftEdge? SoftEdge
+ {
+   get => GetElement<SoftEdge?, DXD.SoftEdge>(ref _SoftEdge, GetBackstageElement());
+   set => UpdateField(ref _SoftEdge, value);
+ }
  private SoftEdge? _SoftEdge;
 
  /// <summary>
@@ -257,7 +369,11 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.TintEffect))]
- public TintEffect? TintEffect { get => _TintEffect; set => UpdateField(ref _TintEffect, value); }
+ public TintEffect? TintEffect
+ {
+   get => GetElement<TintEffect?, DXD.TintEffect>(ref _TintEffect, GetBackstageElement());
+   set => UpdateField(ref _TintEffect, value);
+ }
  private TintEffect? _TintEffect;
 
  /// <summary>
@@ -265,6 +381,10 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.TransformEffect))]
- public TransformEffect? TransformEffect { get => _TransformEffect; set => UpdateField(ref _TransformEffect, value); }
+ public TransformEffect? TransformEffect
+ {
+   get => GetElement<TransformEffect?, DXD.TransformEffect>(ref _TransformEffect, GetBackstageElement());
+   set => UpdateField(ref _TransformEffect, value);
+ }
  private TransformEffect? _TransformEffect;
 }

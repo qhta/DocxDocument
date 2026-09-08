@@ -19,7 +19,6 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
     get => GetProperty<Int16>(ref _CountBy, GetBackstageElement()?.CountBy);
     set => UpdateField(ref _CountBy, value);
   }
-
   private Int16? _CountBy;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
     get => GetProperty<Int16>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
-
   private Int16? _Start;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
     get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value);
   }
-
   private string? _Distance;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
     get => GetProperty<LineNumberRestart>(ref _Restart, GetBackstageElement()?.Restart);
     set => UpdateField(ref _Restart, value);
   }
-
   private LineNumberRestart? _Restart;
 }

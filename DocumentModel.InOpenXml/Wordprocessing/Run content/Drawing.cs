@@ -23,7 +23,6 @@ public class Drawing : ModelElement<DXW.Drawing>
     get => GetProperty<DMWD.Anchor>(ref _Anchor, GetBackstageElement()?.Anchor);
     set => UpdateField(ref _Anchor, value);
   }
-
   private DMWD.Anchor? _Anchor;
 
   /// <summary>

@@ -13,7 +13,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.Id))]
-  public Int32? Id { get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
+  public Int32? Id
+  {
+    get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
+    set => UpdateField(ref _Id, value);
+  }
   private Int32? _Id;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BlockQuote))]
-  public bool? IsBlockQuote { get => _IsBlockQuote; set => UpdateField(ref _IsBlockQuote, value); }
+  public bool? IsBlockQuote
+  {
+    get => GetProperty(ref _IsBlockQuote, GetBackstageElement()?.BlockQuote);
+    set => UpdateField(ref _IsBlockQuote, value);
+  }
   private bool? _IsBlockQuote;
 
   /// <summary>
@@ -29,7 +37,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BodyDiv))]
-  public bool? IsBody { get => _IsBody; set => UpdateField(ref _IsBody, value); }
+  public bool? IsBody
+  {
+    get => GetProperty(ref _IsBody, GetBackstageElement()?.BodyDiv);
+    set => UpdateField(ref _IsBody, value);
+  }
   private bool? _IsBody;
 
   /// <summary>
@@ -37,8 +49,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.LeftMarginDiv))]
-  public Twips? LeftMargin { get => _LeftMargin; set => UpdateField(ref _LeftMargin, value); }
-
+  public Twips? LeftMargin
+  {
+    get => GetProperty(ref _LeftMargin, GetBackstageElement()?.LeftMarginDiv);
+    set => UpdateField(ref _LeftMargin, value);
+  }
   private Twips? _LeftMargin;
 
   /// <summary>
@@ -46,7 +61,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.RightMarginDiv))]
-  public Twips? RightMargin { get => _RightMargin; set => UpdateField(ref _RightMargin, value); }
+  public Twips? RightMargin
+  {
+    get => GetProperty(ref _RightMargin, GetBackstageElement()?.RightMarginDiv);
+    set => UpdateField(ref _RightMargin, value);
+  }
   private Twips? _RightMargin;
 
   /// <summary>
@@ -54,7 +73,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.TopMarginDiv))]
-  public Twips? TopMargin { get => _TopMargin; set => UpdateField(ref _TopMargin, value); }
+  public Twips? TopMargin
+  {
+    get => GetProperty(ref _TopMargin, GetBackstageElement()?.TopMarginDiv);
+    set => UpdateField(ref _TopMargin, value);
+  }
   private Twips? _TopMargin;
 
   /// <summary>
@@ -62,7 +85,11 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BottomMarginDiv))]
-  public Twips? BottomMargin { get => _BottomMargin; set => UpdateField(ref _BottomMargin, value); }
+  public Twips? BottomMargin
+  {
+    get => GetProperty(ref _BottomMargin, GetBackstageElement()?.BottomMarginDiv);
+    set => UpdateField(ref _BottomMargin, value);
+  }
   private Twips? _BottomMargin;
 
   /// <summary>
@@ -70,13 +97,21 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.DivBorder))]
-  public DivBorders? DivBorder { get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageElement()?.DivBorder); set => UpdateField(ref _DivBorder, value); }
+  public DivBorders? DivBorder
+  {
+    get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageElement()?.DivBorder);
+    set => UpdateField(ref _DivBorder, value);
+  }
   private DivBorders? _DivBorder;
 
   /// <summary>
   /// Collection of child div elements nested within this div.
   /// </summary>
   [OpenXmlElementCollection(typeof(DXW.DivsChild))]
-  public DivCollection? Children { get => _Children; set => UpdateField(ref _Children, value); }
+  public DivCollection? Children
+  {
+    get => _Children;
+    set => UpdateField(ref _Children, value);
+  }
   private DivCollection? _Children;
 }

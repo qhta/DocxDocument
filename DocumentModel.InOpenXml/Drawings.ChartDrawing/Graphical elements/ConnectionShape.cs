@@ -26,7 +26,6 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value);
   }
-
   private string? _Macro;
 
   /// <summary>
@@ -39,7 +38,6 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
-
   private bool? _Published;
 
   /// <summary>
@@ -53,7 +51,6 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
       ref _NonVisualConnectorShapeDrawingProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualConnectorShapeDrawingProperties, value);
   }
-
   private NonVisualConnectorShapeDrawingProperties? _NonVisualConnectorShapeDrawingProperties;
 
   /// <summary>
@@ -66,7 +63,6 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -79,6 +75,5 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
     set => UpdateField(ref _Style, value);
   }
-
   private Style? _Style;
 }

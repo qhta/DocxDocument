@@ -39,7 +39,6 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
     ObjectToStringConverter.RegisterConverter(typeof(PixelsMeasure), new PixelsTypeToStringConverter());
   }
 
-
   /// <summary>
   /// Gets or sets the value represented as a 32-bit unsigned integer.
   /// </summary>
@@ -47,7 +46,6 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   [JsonIgnore]
   [NotMapped]
   public readonly UInt32 Value;
-
 
   #region Constructors
   /// <summary>
@@ -75,7 +73,6 @@ public partial class PixelsMeasure : IComparable<PixelsMeasure>, IEquatable<Pixe
   {
     Value = (UInt32)System.Math.Max(value, 0); // Ensure non-negative value
   }
-
 
   /// <summary>
   /// Initializes a new instance of the <see cref = "PixelsMeasure"/> from a UInt64 value.

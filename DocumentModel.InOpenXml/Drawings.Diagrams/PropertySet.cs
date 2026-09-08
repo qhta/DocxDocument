@@ -18,7 +18,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _PresentationElementId, GetBackstageElement()?.PresentationElementId);
     set => UpdateField(ref _PresentationElementId, value);
   }
-
   private string? _PresentationElementId;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _PresentationName, GetBackstageElement()?.PresentationName);
     set => UpdateField(ref _PresentationName, value);
   }
-
   private string? _PresentationName;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _PresentationStyleLabel, GetBackstageElement()?.PresentationStyleLabel);
     set => UpdateField(ref _PresentationStyleLabel, value);
   }
-
   private string? _PresentationStyleLabel;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _PresentationStyleIndex, GetBackstageElement()?.PresentationStyleIndex);
     set => UpdateField(ref _PresentationStyleIndex, value);
   }
-
   private Int32? _PresentationStyleIndex;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _PresentationStyleCount, GetBackstageElement()?.PresentationStyleCount);
     set => UpdateField(ref _PresentationStyleCount, value);
   }
-
   private Int32? _PresentationStyleCount;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _LayoutTypeId, GetBackstageElement()?.LayoutTypeId);
     set => UpdateField(ref _LayoutTypeId, value);
   }
-
   private string? _LayoutTypeId;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _LayoutCategoryId, GetBackstageElement()?.LayoutCategoryId);
     set => UpdateField(ref _LayoutCategoryId, value);
   }
-
   private string? _LayoutCategoryId;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _QuickStyleTypeId, GetBackstageElement()?.QuickStyleTypeId);
     set => UpdateField(ref _QuickStyleTypeId, value);
   }
-
   private string? _QuickStyleTypeId;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _QuickStyleCategoryId, GetBackstageElement()?.QuickStyleCategoryId);
     set => UpdateField(ref _QuickStyleCategoryId, value);
   }
-
   private string? _QuickStyleCategoryId;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _ColorType, GetBackstageElement()?.ColorType);
     set => UpdateField(ref _ColorType, value);
   }
-
   private string? _ColorType;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _ColorCategoryId, GetBackstageElement()?.ColorCategoryId);
     set => UpdateField(ref _ColorCategoryId, value);
   }
-
   private string? _ColorCategoryId;
 
   /// <summary>
@@ -161,7 +150,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<bool>(ref _Coherent3D, GetBackstageElement()?.Coherent3D);
     set => UpdateField(ref _Coherent3D, value);
   }
-
   private bool? _Coherent3D;
 
   /// <summary>
@@ -174,7 +162,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty(ref _PlaceholderText, GetBackstageElement()?.PlaceholderText);
     set => UpdateField(ref _PlaceholderText, value);
   }
-
   private string? _PlaceholderText;
 
   /// <summary>
@@ -187,7 +174,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<bool>(ref _Placeholder, GetBackstageElement()?.Placeholder);
     set => UpdateField(ref _Placeholder, value);
   }
-
   private bool? _Placeholder;
 
   /// <summary>
@@ -200,7 +186,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
-
   private Int32? _Rotation;
 
   /// <summary>
@@ -213,7 +198,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<bool>(ref _VerticalFlip, GetBackstageElement()?.VerticalFlip);
     set => UpdateField(ref _VerticalFlip, value);
   }
-
   private bool? _VerticalFlip;
 
   /// <summary>
@@ -226,7 +210,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<bool>(ref _HorizontalFlip, GetBackstageElement()?.HorizontalFlip);
     set => UpdateField(ref _HorizontalFlip, value);
   }
-
   private bool? _HorizontalFlip;
 
   /// <summary>
@@ -239,7 +222,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _FixedWidthOverride, GetBackstageElement()?.FixedWidthOverride);
     set => UpdateField(ref _FixedWidthOverride, value);
   }
-
   private Int32? _FixedWidthOverride;
 
   /// <summary>
@@ -252,7 +234,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _FixedHeightOverride, GetBackstageElement()?.FixedHeightOverride);
     set => UpdateField(ref _FixedHeightOverride, value);
   }
-
   private Int32? _FixedHeightOverride;
 
   /// <summary>
@@ -265,7 +246,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _WidthScale, GetBackstageElement()?.WidthScale);
     set => UpdateField(ref _WidthScale, value);
   }
-
   private Int32? _WidthScale;
 
   /// <summary>
@@ -278,7 +258,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetElement<Int32?, DXDD.Style>(ref _HightScale, GetBackstageElement());
     set => UpdateField(ref _HightScale, value);
   }
-
   private Int32? _HightScale;
 
   /// <summary>
@@ -291,7 +270,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<bool>(ref _TextChanged, GetBackstageElement()?.TextChanged);
     set => UpdateField(ref _TextChanged, value);
   }
-
   private bool? _TextChanged;
 
   /// <summary>
@@ -304,7 +282,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _FactorWidth, GetBackstageElement()?.FactorWidth);
     set => UpdateField(ref _FactorWidth, value);
   }
-
   private Int32? _FactorWidth;
 
   /// <summary>
@@ -317,7 +294,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _FactorHeight, GetBackstageElement()?.FactorHeight);
     set => UpdateField(ref _FactorHeight, value);
   }
-
   private Int32? _FactorHeight;
 
   /// <summary>
@@ -330,7 +306,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _NeighborOffsetWidth, GetBackstageElement()?.NeighborOffsetWidth);
     set => UpdateField(ref _NeighborOffsetWidth, value);
   }
-
   private Int32? _NeighborOffsetWidth;
 
   /// <summary>
@@ -343,7 +318,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _NeighborOffsetHeight, GetBackstageElement()?.NeighborOffsetHeight);
     set => UpdateField(ref _NeighborOffsetHeight, value);
   }
-
   private Int32? _NeighborOffsetHeight;
 
   /// <summary>
@@ -356,7 +330,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _RadiusScale, GetBackstageElement()?.RadiusScale);
     set => UpdateField(ref _RadiusScale, value);
   }
-
   private Int32? _RadiusScale;
 
   /// <summary>
@@ -369,7 +342,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<int>(ref _IncludeAngleScale, GetBackstageElement()?.IncludeAngleScale);
     set => UpdateField(ref _IncludeAngleScale, value);
   }
-
   private Int32? _IncludeAngleScale;
 
   /// <summary>
@@ -382,7 +354,6 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<PresentationLayoutVariables>(ref _PresentationLayoutVariables, GetBackstageElement()?.PresentationLayoutVariables);
     set => UpdateField(ref _PresentationLayoutVariables, value);
   }
-
   private PresentationLayoutVariables? _PresentationLayoutVariables;
 
   /// <summary>
@@ -395,6 +366,5 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
     get => GetProperty<Style>(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
-
   private Style? _Style;
 }

@@ -18,7 +18,6 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
     get => GetProperty<ColorScheme>(ref _ColorScheme, GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value);
   }
-
   private ColorScheme? _ColorScheme;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
     get => GetProperty<FontScheme>(ref _FontScheme, GetBackstageElement()?.FontScheme);
     set => UpdateField(ref _FontScheme, value);
   }
-
   private FontScheme? _FontScheme;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
     get => GetProperty<FormatScheme>(ref _FormatScheme, GetBackstageElement()?.FormatScheme);
     set => UpdateField(ref _FormatScheme, value);
   }
-
   private FormatScheme? _FormatScheme;
 }

@@ -19,7 +19,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty(ref _InvalidUrl, GetBackstageElement()?.InvalidUrl);
     set => UpdateField(ref _InvalidUrl, value);
   }
-
   private string? _InvalidUrl;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty(ref _Action, GetBackstageElement()?.Action);
     set => UpdateField(ref _Action, value);
   }
-
   private string? _Action;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty(ref _TargetFrame, GetBackstageElement()?.TargetFrame);
     set => UpdateField(ref _TargetFrame, value);
   }
-
   private string? _TargetFrame;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty(ref _Tooltip, GetBackstageElement()?.Tooltip);
     set => UpdateField(ref _Tooltip, value);
   }
-
   private string? _Tooltip;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty<bool>(ref _History, GetBackstageElement()?.History);
     set => UpdateField(ref _History, value);
   }
-
   private bool? _History;
 
   /// <summary>
@@ -97,7 +91,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty<bool>(ref _HighlightClick, GetBackstageElement()?.HighlightClick);
     set => UpdateField(ref _HighlightClick, value);
   }
-
   private bool? _HighlightClick;
 
   /// <summary>
@@ -110,7 +103,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty<bool>(ref _EndSound, GetBackstageElement()?.EndSound);
     set => UpdateField(ref _EndSound, value);
   }
-
   private bool? _EndSound;
 
   /// <summary>
@@ -123,7 +115,6 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageElement()?.HyperlinkSound);
     set => UpdateField(ref _HyperlinkSound, value);
   }
-
   private EmbeddedWavAudioFileType? _HyperlinkSound;
 
   /// <summary>
@@ -136,6 +127,5 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
     get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageElement()?.HyperlinkExtensionList);
     set => UpdateField(ref _HyperlinkExtensionList, value);
   }
-
   private HyperlinkExtensionList? _HyperlinkExtensionList;
 }

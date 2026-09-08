@@ -231,7 +231,11 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.ColorScheme.ExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.ExtensionList); set => UpdateField(ref _OfficeArtExtensionList, value); }
+  public OfficeArtExtensionList? OfficeArtExtensionList
+  {
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.ExtensionList);
+    set => UpdateField(ref _OfficeArtExtensionList, value);
+  }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 
   /// <summary>

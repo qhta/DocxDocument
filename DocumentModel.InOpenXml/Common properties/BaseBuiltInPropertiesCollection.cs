@@ -33,7 +33,6 @@ public partial class BaseBuiltInPropertiesCollection : DocumentPropertiesCollect
   /// </summary>
   public KnownProperties? KnownProperties { get; private set; }
 
-
   /// <summary>
   /// Attempt to add a property to the owner. The property is added by setting the value of the property to the value of the item parameter. If the property does not exist, an exception is thrown.
   /// </summary>
@@ -84,7 +83,6 @@ public partial class BaseBuiltInPropertiesCollection : DocumentPropertiesCollect
       throw new ArgumentException("DocumentProperty name cannot be null.");
     }
   }
-
 
   /// <summary>
   ///  Clears all property values in the owner by setting them to null. 

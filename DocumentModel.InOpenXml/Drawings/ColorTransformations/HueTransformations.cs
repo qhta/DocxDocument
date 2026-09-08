@@ -2,7 +2,6 @@
 
 using Math = System.Math;
 
-
 /// <summary>
 /// Transforms the Hue component of the color based on the specified degrees value.
 /// </summary>
@@ -23,7 +22,6 @@ public class Hue : DegreesTransformation<DXD.Hue>
     return new EffectiveColor(new Degrees(h * 360), HSLA.S, HSLA.L, HSLA.A);
   }
 }
-
 
 /// <summary>
 /// Increases or decreases the input Hue percentage by the specified percentage offset. A 10% Hue offset increases a 50% hue to 60%.

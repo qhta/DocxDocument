@@ -18,7 +18,6 @@ public partial class Text: ModelElement<DXO16DCD.Text>
     get => GetProperty<TextData>(ref _TextData, GetBackstageElement()?.TextData);
     set => UpdateField(ref _TextData, value);
   }
-
   private TextData? _TextData;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Text: ModelElement<DXO16DCD.Text>
     get => GetProperty<RichTextBody>(ref _RichTextBody, GetBackstageElement()?.RichTextBody);
     set => UpdateField(ref _RichTextBody, value);
   }
-
   private RichTextBody? _RichTextBody;
 }

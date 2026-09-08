@@ -19,7 +19,6 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
     get => GetProperty<RubyProperties>(ref _RubyProperties, GetBackstageElement()?.RubyProperties);
     set => UpdateField(ref _RubyProperties, value);
   }
-
   private RubyProperties? _RubyProperties;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
     get => GetProperty<IRubyContent>(ref _RubyContent, GetBackstageElement()?.RubyContent);
     set => UpdateField(ref _RubyContent, value);
   }
-
   private IRubyContent? _RubyContent;
 
   /// <summary>
@@ -45,6 +43,5 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
     get => GetProperty<RubyBase>(ref _RubyBase, GetBackstageElement()?.RubyBase);
     set => UpdateField(ref _RubyBase, value);
   }
-
   private RubyBase? _RubyBase;
 }

@@ -20,7 +20,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty<OleType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private OleType? _Type;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _ProgId, GetBackstageElement()?.ProgId);
     set => UpdateField(ref _ProgId, value);
   }
-
   private string? _ProgId;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _ShapeId, GetBackstageElement()?.ShapeId);
     set => UpdateField(ref _ShapeId, value);
   }
-
   private string? _ShapeId;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty<OleDrawAspect>(ref _DrawAspect, GetBackstageElement()?.DrawAspect);
     set => UpdateField(ref _DrawAspect, value);
   }
-
   private OleDrawAspect? _DrawAspect;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _ObjectId, GetBackstageElement()?.ObjectId);
     set => UpdateField(ref _ObjectId, value);
   }
-
   private string? _ObjectId;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -98,7 +92,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty<OleUpdateMode>(ref _UpdateMode, GetBackstageElement()?.UpdateMode);
     set => UpdateField(ref _UpdateMode, value);
   }
-
   private OleUpdateMode? _UpdateMode;
 
   /// <summary>
@@ -111,7 +104,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _LinkType, GetBackstageElement()?.LinkType);
     set => UpdateField(ref _LinkType, value);
   }
-
   private string? _LinkType;
 
   /// <summary>
@@ -124,7 +116,6 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _LockedField, GetBackstageElement()?.LockedField);
     set => UpdateField(ref _LockedField, value);
   }
-
   private string? _LockedField;
 
   /// <summary>
@@ -137,6 +128,5 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
     get => GetProperty(ref _FieldCodes, GetBackstageElement()?.FieldCodes);
     set => UpdateField(ref _FieldCodes, value);
   }
-
   private string? _FieldCodes;
 }

@@ -18,7 +18,6 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private string? _Val;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ScriptLink: ModelElement<DXOY21SL.ScriptLink>
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

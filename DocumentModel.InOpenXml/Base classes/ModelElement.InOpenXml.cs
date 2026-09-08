@@ -142,8 +142,6 @@ public abstract partial class ModelElement
     return modelValue;
   }
 
-
-
   /// <summary>
   /// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
   /// </summary>
@@ -426,7 +424,6 @@ public abstract partial class ModelElement
     return true;
   }
 
-
   /// <summary>
   /// Updates the current model element's data in an external source. This method is intended to be overridden in derived classes to implement specific data updating logic. The base implementation throws a NotImplementedException, indicating that derived classes must provide their own implementation.
   /// </summary>
@@ -484,7 +481,6 @@ public abstract partial class ModelElement
 
     OpenXmlModelConverter.TryUpdateOpenXmlProperty(this, modelProperty, updatableObject, openXmlProperty);
   }
-
 
   /// <summary>
   ///   The WordprocessingDocument instance to which this model element is attached, or null if not attached.

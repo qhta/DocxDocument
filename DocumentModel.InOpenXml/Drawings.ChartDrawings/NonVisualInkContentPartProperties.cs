@@ -18,7 +18,6 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
     get => GetProperty<bool>(ref _IsComment, GetBackstageElement()?.IsComment);
     set => UpdateField(ref _IsComment, value);
   }
-
   private bool? _IsComment;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
     get => GetProperty<ContentPartLocks>(ref _ContentPartLocks, GetBackstageElement()?.ContentPartLocks);
     set => UpdateField(ref _ContentPartLocks, value);
   }
-
   private ContentPartLocks? _ContentPartLocks;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class NonVisualInkContentPartProperties: ModelElement<DXO10DCD.No
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

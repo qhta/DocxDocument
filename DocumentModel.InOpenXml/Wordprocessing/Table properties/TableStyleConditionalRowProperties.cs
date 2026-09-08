@@ -12,7 +12,11 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.Hidden))]
- public bool? Hidden { get => _Hidden; set => UpdateField(ref _Hidden, value); }
+ public bool? Hidden
+ {
+   get => GetElement<bool?, DXW.Hidden>(ref _Hidden, GetBackstageElement());
+   set => UpdateField(ref _Hidden, value);
+ }
  private bool? _Hidden;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.CantSplit))]
- public bool? CantSplit { get => _CantSplit; set => UpdateField(ref _CantSplit, value); }
+ public bool? CantSplit
+ {
+   get => GetElement<bool?, DXW.CantSplit>(ref _CantSplit, GetBackstageElement());
+   set => UpdateField(ref _CantSplit, value);
+ }
  private bool? _CantSplit;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.TableHeader))]
- public bool? TableHeader { get => _TableHeader; set => UpdateField(ref _TableHeader, value); }
+ public bool? TableHeader
+ {
+   get => GetElement<bool?, DXW.TableHeader>(ref _TableHeader, GetBackstageElement());
+   set => UpdateField(ref _TableHeader, value);
+ }
  private bool? _TableHeader;
 
  /// <summary>
@@ -36,7 +48,11 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
- public TableMeasure? TableCellSpacing { get => _TableCellSpacing; set => UpdateField(ref _TableCellSpacing, value); }
+ public TableMeasure? TableCellSpacing
+ {
+   get => GetElement<TableMeasure?, DXW.TableCellSpacing>(ref _TableCellSpacing, GetBackstageElement());
+   set => UpdateField(ref _TableCellSpacing, value);
+ }
  private TableMeasure? _TableCellSpacing;
 
  /// <summary>
@@ -44,6 +60,10 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXW.TableJustification))]
- public TableRowAlignment? TableJustification { get => _TableJustification; set => UpdateField(ref _TableJustification, value); }
+ public TableRowAlignment? TableJustification
+ {
+   get => GetElement<TableRowAlignment?, DXW.TableJustification>(ref _TableJustification, GetBackstageElement());
+   set => UpdateField(ref _TableJustification, value);
+ }
  private TableRowAlignment? _TableJustification;
 }

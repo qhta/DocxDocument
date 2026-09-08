@@ -92,5 +92,4 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
     set => StyleDefinitions.CopyFrom(value);
   }
   private StyleDefinitions? _StyleDefinitions;
-
 }

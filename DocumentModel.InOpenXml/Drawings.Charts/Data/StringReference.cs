@@ -19,7 +19,6 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
     get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value);
   }
-
   private string? _Formula;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
     get => GetProperty<StringCache>(ref _StringCache, GetBackstageElement()?.StringCache);
     set => UpdateField(ref _StringCache, value);
   }
-
   private StringCache? _StringCache;
 
   /// <summary>
@@ -45,6 +43,5 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
     get => GetElement<StrRefExtension, DXDC.StrRefExtensionList>(ref _StrRefExtension, GetBackstageElement());
     set => UpdateField(ref _StrRefExtension, value);
   }
-
   private StrRefExtension? _StrRefExtension;
 }

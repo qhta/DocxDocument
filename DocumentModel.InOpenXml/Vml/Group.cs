@@ -15,7 +15,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Id))]
-  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
+  public string? Id
+  {
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    set => UpdateField(ref _Id, value);
+  }
   private string? _Id;
 
   /// <summary>
@@ -23,7 +27,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Style))]
-  public string? Style { get => _Style; set => UpdateField(ref _Style, value); }
+  public string? Style
+  {
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
+    set => UpdateField(ref _Style, value);
+  }
   private string? _Style;
 
   /// <summary>
@@ -31,7 +39,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Href))]
-  public string? Href { get => _Href; set => UpdateField(ref _Href, value); }
+  public string? Href
+  {
+    get => GetProperty(ref _Href, GetBackstageElement()?.Href);
+    set => UpdateField(ref _Href, value);
+  }
   private string? _Href;
 
   /// <summary>
@@ -39,7 +51,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Target))]
-  public string? Target { get => _Target; set => UpdateField(ref _Target, value); }
+  public string? Target
+  {
+    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
+    set => UpdateField(ref _Target, value);
+  }
   private string? _Target;
 
   /// <summary>
@@ -47,7 +63,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Class))]
-  public string? Class { get => _Class; set => UpdateField(ref _Class, value); }
+  public string? Class
+  {
+    get => GetProperty(ref _Class, GetBackstageElement()?.Class);
+    set => UpdateField(ref _Class, value);
+  }
   private string? _Class;
 
   /// <summary>
@@ -55,7 +75,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Title))]
-  public string? Title { get => _Title; set => UpdateField(ref _Title, value); }
+  public string? Title
+  {
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
+    set => UpdateField(ref _Title, value);
+  }
   private string? _Title;
 
   /// <summary>
@@ -63,7 +87,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Alternate))]
-  public string? Alternate { get => _Alternate; set => UpdateField(ref _Alternate, value); }
+  public string? Alternate
+  {
+    get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
+    set => UpdateField(ref _Alternate, value);
+  }
   private string? _Alternate;
 
   /// <summary>
@@ -71,7 +99,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateSize))]
-  public string? CoordinateSize { get => _CoordinateSize; set => UpdateField(ref _CoordinateSize, value); }
+  public string? CoordinateSize
+  {
+    get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
+    set => UpdateField(ref _CoordinateSize, value);
+  }
   private string? _CoordinateSize;
 
   /// <summary>
@@ -79,7 +111,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.CoordinateOrigin))]
-  public string? CoordinateOrigin { get => _CoordinateOrigin; set => UpdateField(ref _CoordinateOrigin, value); }
+  public string? CoordinateOrigin
+  {
+    get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
+    set => UpdateField(ref _CoordinateOrigin, value);
+  }
   private string? _CoordinateOrigin;
 
   /// <summary>
@@ -87,7 +123,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.WrapCoordinates))]
-  public string? WrapCoordinates { get => _WrapCoordinates; set => UpdateField(ref _WrapCoordinates, value); }
+  public string? WrapCoordinates
+  {
+    get => GetProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
+    set => UpdateField(ref _WrapCoordinates, value);
+  }
   private string? _WrapCoordinates;
 
   /// <summary>
@@ -95,7 +135,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Print))]
-  public bool? Print { get => _Print; set => UpdateField(ref _Print, value); }
+  public bool? Print
+  {
+    get => GetProperty(ref _Print, GetBackstageElement()?.Print);
+    set => UpdateField(ref _Print, value);
+  }
   private bool? _Print;
 
   /// <summary>
@@ -103,7 +147,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.OptionalString))]
-  public string? OptionalString { get => _OptionalString; set => UpdateField(ref _OptionalString, value); }
+  public string? OptionalString
+  {
+    get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
+    set => UpdateField(ref _OptionalString, value);
+  }
   private string? _OptionalString;
 
   /// <summary>
@@ -111,7 +159,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Oned))]
-  public bool? Oned { get => _Oned; set => UpdateField(ref _Oned, value); }
+  public bool? Oned
+  {
+    get => GetProperty(ref _Oned, GetBackstageElement()?.Oned);
+    set => UpdateField(ref _Oned, value);
+  }
   private bool? _Oned;
 
   /// <summary>
@@ -119,7 +171,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.RegroupId))]
-  public Int64? RegroupId { get => _RegroupId; set => UpdateField(ref _RegroupId, value); }
+  public Int64? RegroupId
+  {
+    get => GetProperty(ref _RegroupId, GetBackstageElement()?.RegroupId);
+    set => UpdateField(ref _RegroupId, value);
+  }
   private Int64? _RegroupId;
 
   /// <summary>
@@ -127,7 +183,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DoubleClickNotify))]
-  public bool? DoubleClickNotify { get => _DoubleClickNotify; set => UpdateField(ref _DoubleClickNotify, value); }
+  public bool? DoubleClickNotify
+  {
+    get => GetProperty(ref _DoubleClickNotify, GetBackstageElement()?.DoubleClickNotify);
+    set => UpdateField(ref _DoubleClickNotify, value);
+  }
   private bool? _DoubleClickNotify;
 
   /// <summary>
@@ -135,7 +195,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Button))]
-  public bool? Button { get => _Button; set => UpdateField(ref _Button, value); }
+  public bool? Button
+  {
+    get => GetProperty(ref _Button, GetBackstageElement()?.Button);
+    set => UpdateField(ref _Button, value);
+  }
   private bool? _Button;
 
   /// <summary>
@@ -143,7 +207,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.UserHidden))]
-  public bool? UserHidden { get => _UserHidden; set => UpdateField(ref _UserHidden, value); }
+  public bool? UserHidden
+  {
+    get => GetProperty(ref _UserHidden, GetBackstageElement()?.UserHidden);
+    set => UpdateField(ref _UserHidden, value);
+  }
   private bool? _UserHidden;
 
   /// <summary>
@@ -151,7 +219,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Bullet))]
-  public bool? Bullet { get => _Bullet; set => UpdateField(ref _Bullet, value); }
+  public bool? Bullet
+  {
+    get => GetProperty(ref _Bullet, GetBackstageElement()?.Bullet);
+    set => UpdateField(ref _Bullet, value);
+  }
   private bool? _Bullet;
 
   /// <summary>
@@ -159,7 +231,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Horizontal))]
-  public bool? Horizontal { get => _Horizontal; set => UpdateField(ref _Horizontal, value); }
+  public bool? Horizontal
+  {
+    get => GetProperty(ref _Horizontal, GetBackstageElement()?.Horizontal);
+    set => UpdateField(ref _Horizontal, value);
+  }
   private bool? _Horizontal;
 
   /// <summary>
@@ -167,7 +243,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalStandard))]
-  public bool? HorizontalStandard { get => _HorizontalStandard; set => UpdateField(ref _HorizontalStandard, value); }
+  public bool? HorizontalStandard
+  {
+    get => GetProperty(ref _HorizontalStandard, GetBackstageElement()?.HorizontalStandard);
+    set => UpdateField(ref _HorizontalStandard, value);
+  }
   private bool? _HorizontalStandard;
 
   /// <summary>
@@ -175,7 +255,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalNoShade))]
-  public bool? HorizontalNoShade { get => _HorizontalNoShade; set => UpdateField(ref _HorizontalNoShade, value); }
+  public bool? HorizontalNoShade
+  {
+    get => GetProperty(ref _HorizontalNoShade, GetBackstageElement()?.HorizontalNoShade);
+    set => UpdateField(ref _HorizontalNoShade, value);
+  }
   private bool? _HorizontalNoShade;
 
   /// <summary>
@@ -183,7 +267,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalPercentage))]
-  public Single? HorizontalPercentage { get => _HorizontalPercentage; set => UpdateField(ref _HorizontalPercentage, value); }
+  public Single? HorizontalPercentage
+  {
+    get => GetProperty(ref _HorizontalPercentage, GetBackstageElement()?.HorizontalPercentage);
+    set => UpdateField(ref _HorizontalPercentage, value);
+  }
   private Single? _HorizontalPercentage;
 
   /// <summary>
@@ -191,7 +279,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.HorizontalAlignment))]
-  public HorizontalRuleAlignment? HorizontalAlignment { get => _HorizontalAlignment; set => UpdateField(ref _HorizontalAlignment, value); }
+  public HorizontalRuleAlignment? HorizontalAlignment
+  {
+    get => GetProperty(ref _HorizontalAlignment, GetBackstageElement()?.HorizontalAlignment);
+    set => UpdateField(ref _HorizontalAlignment, value);
+  }
   private HorizontalRuleAlignment? _HorizontalAlignment;
 
   /// <summary>
@@ -199,7 +291,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.AllowInCell))]
-  public bool? AllowInCell { get => _AllowInCell; set => UpdateField(ref _AllowInCell, value); }
+  public bool? AllowInCell
+  {
+    get => GetProperty(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
+    set => UpdateField(ref _AllowInCell, value);
+  }
   private bool? _AllowInCell;
 
   /// <summary>
@@ -207,7 +303,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.AllowOverlap))]
-  public bool? AllowOverlap { get => _AllowOverlap; set => UpdateField(ref _AllowOverlap, value); }
+  public bool? AllowOverlap
+  {
+    get => GetProperty(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
+    set => UpdateField(ref _AllowOverlap, value);
+  }
   private bool? _AllowOverlap;
 
   /// <summary>
@@ -215,7 +315,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.UserDrawn))]
-  public bool? UserDrawn { get => _UserDrawn; set => UpdateField(ref _UserDrawn, value); }
+  public bool? UserDrawn
+  {
+    get => GetProperty(ref _UserDrawn, GetBackstageElement()?.UserDrawn);
+    set => UpdateField(ref _UserDrawn, value);
+  }
   private bool? _UserDrawn;
 
   /// <summary>
@@ -223,7 +327,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayout))]
-  public Int64? DiagramLayout { get => _DiagramLayout; set => UpdateField(ref _DiagramLayout, value); }
+  public Int64? DiagramLayout
+  {
+    get => GetProperty(ref _DiagramLayout, GetBackstageElement()?.DiagramLayout);
+    set => UpdateField(ref _DiagramLayout, value);
+  }
   private Int64? _DiagramLayout;
 
   /// <summary>
@@ -231,7 +339,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramNodeKind))]
-  public Int64? DiagramNodeKind { get => _DiagramNodeKind; set => UpdateField(ref _DiagramNodeKind, value); }
+  public Int64? DiagramNodeKind
+  {
+    get => GetProperty(ref _DiagramNodeKind, GetBackstageElement()?.DiagramNodeKind);
+    set => UpdateField(ref _DiagramNodeKind, value);
+  }
   private Int64? _DiagramNodeKind;
 
   /// <summary>
@@ -239,7 +351,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.DiagramLayoutMostRecentUsed))]
-  public Int64? DiagramLayoutMostRecentUsed { get => _DiagramLayoutMostRecentUsed; set => UpdateField(ref _DiagramLayoutMostRecentUsed, value); }
+  public Int64? DiagramLayoutMostRecentUsed
+  {
+    get => GetProperty(ref _DiagramLayoutMostRecentUsed, GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    set => UpdateField(ref _DiagramLayoutMostRecentUsed, value);
+  }
   private Int64? _DiagramLayoutMostRecentUsed;
 
   /// <summary>
@@ -247,7 +363,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.InsetMode))]
-  public InsetMargin? InsetMode { get => _InsetMode; set => UpdateField(ref _InsetMode, value); }
+  public InsetMargin? InsetMode
+  {
+    get => GetProperty(ref _InsetMode, GetBackstageElement()?.InsetMode);
+    set => UpdateField(ref _InsetMode, value);
+  }
   private InsetMargin? _InsetMode;
 
   /// <summary>
@@ -255,7 +375,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.Gfxdata))]
-  public Base64Binary? GfxData { get => _GfxData; set => UpdateField(ref _GfxData, value); }
+  public Base64Binary? GfxData
+  {
+    get => GetProperty(ref _GfxData, GetBackstageElement()?.Gfxdata);
+    set => UpdateField(ref _GfxData, value);
+  }
   private Base64Binary? _GfxData;
 
   /// <summary>
@@ -263,7 +387,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.EditAs))]
-  public EditAs? EditAs { get => _EditAs; set => UpdateField(ref _EditAs, value); }
+  public EditAs? EditAs
+  {
+    get => GetProperty(ref _EditAs, GetBackstageElement()?.EditAs);
+    set => UpdateField(ref _EditAs, value);
+  }
   private EditAs? _EditAs;
 
   /// <summary>
@@ -271,7 +399,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableProperties))]
-  public string? TableProperties { get => _TableProperties; set => UpdateField(ref _TableProperties, value); }
+  public string? TableProperties
+  {
+    get => GetProperty(ref _TableProperties, GetBackstageElement()?.TableProperties);
+    set => UpdateField(ref _TableProperties, value);
+  }
   private string? _TableProperties;
 
   /// <summary>
@@ -279,7 +411,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Group.TableLimits))]
-  public string? TableLimits { get => _TableLimits; set => UpdateField(ref _TableLimits, value); }
+  public string? TableLimits
+  {
+    get => GetProperty(ref _TableLimits, GetBackstageElement()?.TableLimits);
+    set => UpdateField(ref _TableLimits, value);
+  }
   private string? _TableLimits;
 
   /// <summary>
@@ -287,7 +423,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Group))]
-  public Group? ChildGroup { get => _ChildGroup; set => UpdateField(ref _ChildGroup, value); }
+  public Group? ChildGroup
+  {
+    get => GetElement<Group?, DXV.Group>(ref _ChildGroup, GetBackstageElement());
+    set => UpdateField(ref _ChildGroup, value);
+  }
   private Group? _ChildGroup;
 
   /// <summary>
@@ -295,7 +435,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Shape))]
-  public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
+  public Shape? Shape
+  {
+    get => GetElement<Shape?, DXV.Shape>(ref _Shape, GetBackstageElement());
+    set => UpdateField(ref _Shape, value);
+  }
   private Shape? _Shape;
 
   /// <summary>
@@ -303,7 +447,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Shapetype))]
-  public ShapeType? ShapeType { get => _ShapeType; set => UpdateField(ref _ShapeType, value); }
+  public ShapeType? ShapeType
+  {
+    get => GetElement<ShapeType?, DXV.Shapetype>(ref _ShapeType, GetBackstageElement());
+    set => UpdateField(ref _ShapeType, value);
+  }
   private ShapeType? _ShapeType;
 
   /// <summary>
@@ -311,7 +459,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Arc))]
-  public Arc? Arc { get => _Arc; set => UpdateField(ref _Arc, value); }
+  public Arc? Arc
+  {
+    get => GetElement<Arc?, DXV.Arc>(ref _Arc, GetBackstageElement());
+    set => UpdateField(ref _Arc, value);
+  }
   private Arc? _Arc;
 
   /// <summary>
@@ -319,7 +471,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Curve))]
-  public Curve? Curve { get => _Curve; set => UpdateField(ref _Curve, value); }
+  public Curve? Curve
+  {
+    get => GetElement<Curve?, DXV.Curve>(ref _Curve, GetBackstageElement());
+    set => UpdateField(ref _Curve, value);
+  }
   private Curve? _Curve;
 
   /// <summary>
@@ -327,7 +483,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.ImageFile))]
-  public ImageFile? ImageFile { get => _ImageFile; set => UpdateField(ref _ImageFile, value); }
+  public ImageFile? ImageFile
+  {
+    get => GetElement<ImageFile?, DXV.ImageFile>(ref _ImageFile, GetBackstageElement());
+    set => UpdateField(ref _ImageFile, value);
+  }
   private ImageFile? _ImageFile;
 
   /// <summary>
@@ -335,7 +495,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Line))]
-  public Line? Line { get => _Line; set => UpdateField(ref _Line, value); }
+  public Line? Line
+  {
+    get => GetElement<Line?, DXV.Line>(ref _Line, GetBackstageElement());
+    set => UpdateField(ref _Line, value);
+  }
   private Line? _Line;
 
   /// <summary>
@@ -343,7 +507,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Oval))]
-  public Oval? Oval { get => _Oval; set => UpdateField(ref _Oval, value); }
+  public Oval? Oval
+  {
+    get => GetElement<Oval?, DXV.Oval>(ref _Oval, GetBackstageElement());
+    set => UpdateField(ref _Oval, value);
+  }
   private Oval? _Oval;
 
   /// <summary>
@@ -351,7 +519,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.PolyLine))]
-  public PolyLine? PolyLine { get => _PolyLine; set => UpdateField(ref _PolyLine, value); }
+  public PolyLine? PolyLine
+  {
+    get => GetElement<PolyLine?, DXV.PolyLine>(ref _PolyLine, GetBackstageElement());
+    set => UpdateField(ref _PolyLine, value);
+  }
   private PolyLine? _PolyLine;
 
   /// <summary>
@@ -359,7 +531,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Rectangle))]
-  public Rectangle? Rectangle { get => _Rectangle; set => UpdateField(ref _Rectangle, value); }
+  public Rectangle? Rectangle
+  {
+    get => GetElement<Rectangle?, DXV.Rectangle>(ref _Rectangle, GetBackstageElement());
+    set => UpdateField(ref _Rectangle, value);
+  }
   private Rectangle? _Rectangle;
 
   /// <summary>
@@ -367,7 +543,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.RoundRectangle))]
-  public RoundRectangle? RoundRectangle { get => _RoundRectangle; set => UpdateField(ref _RoundRectangle, value); }
+  public RoundRectangle? RoundRectangle
+  {
+    get => GetElement<RoundRectangle?, DXV.RoundRectangle>(ref _RoundRectangle, GetBackstageElement());
+    set => UpdateField(ref _RoundRectangle, value);
+  }
   private RoundRectangle? _RoundRectangle;
 
   /// <summary>
@@ -375,7 +555,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Diagram))]
-  public Diagram? Diagram { get => _Diagram; set => UpdateField(ref _Diagram, value); }
+  public Diagram? Diagram
+  {
+    get => GetElement<Diagram?, DXD.Diagram>(ref _Diagram, GetBackstageElement());
+    set => UpdateField(ref _Diagram, value);
+  }
   private Diagram? _Diagram;
 
   /// <summary>
@@ -383,7 +567,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Lock))]
-  public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
+  public Lock? Lock
+  {
+    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageElement());
+    set => UpdateField(ref _Lock, value);
+  }
   private Lock? _Lock;
 
   /// <summary>
@@ -391,7 +579,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.ClipPath))]
-  public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
+  public ClipPath? ClipPath
+  {
+    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageElement());
+    set => UpdateField(ref _ClipPath, value);
+  }
   private ClipPath? _ClipPath;
 
   /// <summary>
@@ -399,7 +591,11 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.TextWrap))]
-  public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
+  public TextWrap? TextWrap
+  {
+    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageElement());
+    set => UpdateField(ref _TextWrap, value);
+  }
   private TextWrap? _TextWrap;
 
   /// <summary>
@@ -407,6 +603,10 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
-  public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
+  public bool? AnchorLock
+  {
+    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageElement());
+    set => UpdateField(ref _AnchorLock, value);
+  }
   private bool? _AnchorLock;
 }

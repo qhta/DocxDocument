@@ -33,7 +33,6 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
     get => GetProperty<bool>(ref _SeriesName, GetBackstageElement()?.SeriesName);
     set => UpdateField(ref _SeriesName, value);
   }
-
   private bool? _SeriesName;
 
   /// <summary>
@@ -46,7 +45,6 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
     get => GetProperty<bool>(ref _CategoryName, GetBackstageElement()?.CategoryName);
     set => UpdateField(ref _CategoryName, value);
   }
-
   private bool? _CategoryName;
 
   /// <summary>
@@ -59,6 +57,5 @@ public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisib
     get => GetProperty<bool>(ref _Value, GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value);
   }
-
   private bool? _Value;
 }

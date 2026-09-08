@@ -12,7 +12,11 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDC.CustomDisplayUnit))]
- public Double? CustomDisplayUnit { get => _CustomDisplayUnit; set => UpdateField(ref _CustomDisplayUnit, value); }
+ public Double? CustomDisplayUnit
+ {
+   get => GetElement<Double?, DXDC.CustomDisplayUnit>(ref _CustomDisplayUnit, GetBackstageElement());
+   set => UpdateField(ref _CustomDisplayUnit, value);
+ }
  private Double? _CustomDisplayUnit;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDC.BuiltInUnit))]
- public BuiltInUnit? BuiltInUnit { get => _BuiltInUnit; set => UpdateField(ref _BuiltInUnit, value); }
+ public BuiltInUnit? BuiltInUnit
+ {
+   get => GetElement<BuiltInUnit?, DXDC.BuiltInUnit>(ref _BuiltInUnit, GetBackstageElement());
+   set => UpdateField(ref _BuiltInUnit, value);
+ }
  private BuiltInUnit? _BuiltInUnit;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDC.DisplayUnitsLabel))]
- public DisplayUnitsLabel? DisplayUnitsLabel { get => _DisplayUnitsLabel; set => UpdateField(ref _DisplayUnitsLabel, value); }
+ public DisplayUnitsLabel? DisplayUnitsLabel
+ {
+   get => GetElement<DisplayUnitsLabel?, DXDC.DisplayUnitsLabel>(ref _DisplayUnitsLabel, GetBackstageElement());
+   set => UpdateField(ref _DisplayUnitsLabel, value);
+ }
  private DisplayUnitsLabel? _DisplayUnitsLabel;
 
  /// <summary>
@@ -36,6 +48,10 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXDC.ExtensionList))]
- public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+ public IExtensionList? ExtensionList
+ {
+   get => GetElement<IExtensionList?, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   set => UpdateField(ref _ExtensionList, value);
+ }
  private IExtensionList? _ExtensionList;
 }

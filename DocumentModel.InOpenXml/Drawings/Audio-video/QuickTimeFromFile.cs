@@ -18,7 +18,6 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
     get => GetProperty(ref _Link, GetBackstageElement()?.Link);
     set => UpdateField(ref _Link, value);
   }
-
   private string? _Link;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

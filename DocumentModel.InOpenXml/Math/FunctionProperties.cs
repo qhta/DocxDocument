@@ -18,6 +18,5 @@ public partial class FunctionProperties: ModelElement<DXM.FunctionProperties>
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

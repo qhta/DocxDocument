@@ -20,7 +20,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<uint>(ref _PaperSize, GetBackstageElement()?.PaperSize);
     set => UpdateField(ref _PaperSize, value);
   }
-
   private UInt32? _PaperSize;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<uint>(ref _FirstPageNumber, GetBackstageElement()?.FirstPageNumber);
     set => UpdateField(ref _FirstPageNumber, value);
   }
-
   private UInt32? _FirstPageNumber;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<PageOrientation>(ref _Orientation, GetBackstageElement()?.Orientation);
     set => UpdateField(ref _Orientation, value);
   }
-
   private PageOrientation? _Orientation;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<bool>(ref _BlackAndWhite, GetBackstageElement()?.BlackAndWhite);
     set => UpdateField(ref _BlackAndWhite, value);
   }
-
   private bool? _BlackAndWhite;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<bool>(ref _Draft, GetBackstageElement()?.Draft);
     set => UpdateField(ref _Draft, value);
   }
-
   private bool? _Draft;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<bool>(ref _UseFirstPageNumber, GetBackstageElement()?.UseFirstPageNumber);
     set => UpdateField(ref _UseFirstPageNumber, value);
   }
-
   private bool? _UseFirstPageNumber;
 
   /// <summary>
@@ -98,7 +92,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<int>(ref _HorizontalDpi, GetBackstageElement()?.HorizontalDpi);
     set => UpdateField(ref _HorizontalDpi, value);
   }
-
   private Int32? _HorizontalDpi;
 
   /// <summary>
@@ -111,7 +104,6 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<int>(ref _VerticalDpi, GetBackstageElement()?.VerticalDpi);
     set => UpdateField(ref _VerticalDpi, value);
   }
-
   private Int32? _VerticalDpi;
 
   /// <summary>
@@ -124,6 +116,5 @@ public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
     get => GetProperty<uint>(ref _Copies, GetBackstageElement()?.Copies);
     set => UpdateField(ref _Copies, value);
   }
-
   private UInt32? _Copies;
 }

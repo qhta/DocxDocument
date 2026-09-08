@@ -18,7 +18,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
     set => UpdateField(ref _NoGrouping, value);
   }
-
   private bool? _NoGrouping;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
     set => UpdateField(ref _NoSelection, value);
   }
-
   private bool? _NoSelection;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
     set => UpdateField(ref _NoRotation, value);
   }
-
   private bool? _NoRotation;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
     set => UpdateField(ref _NoChangeAspect, value);
   }
-
   private bool? _NoChangeAspect;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
     set => UpdateField(ref _NoMove, value);
   }
-
   private bool? _NoMove;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
     set => UpdateField(ref _NoResize, value);
   }
-
   private bool? _NoResize;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
     set => UpdateField(ref _NoEditPoints, value);
   }
-
   private bool? _NoEditPoints;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
     set => UpdateField(ref _NoAdjustHandles, value);
   }
-
   private bool? _NoAdjustHandles;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
     set => UpdateField(ref _NoChangeArrowheads, value);
   }
-
   private bool? _NoChangeArrowheads;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
     set => UpdateField(ref _NoChangeShapeType, value);
   }
-
   private bool? _NoChangeShapeType;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<bool>(ref _NoCrop, GetBackstageElement()?.NoCrop);
     set => UpdateField(ref _NoCrop, value);
   }
-
   private bool? _NoCrop;
 
   /// <summary>
@@ -161,6 +150,5 @@ public partial class PictureLocks: ModelElement<DXD.PictureLocks>, IExtendableEl
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

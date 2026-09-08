@@ -12,6 +12,10 @@ public partial class Highlight : ModelElement<DXD.Highlight>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Color2Type))]
-  public AnyColor? Color { get => _Color; set => UpdateField(ref _Color, value); }
+  public AnyColor? Color
+  {
+    get => GetElement<AnyColor?, DXD.Color2Type>(ref _Color, GetBackstageElement());
+    set => UpdateField(ref _Color, value);
+  }
   private AnyColor? _Color;
 }

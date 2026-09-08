@@ -12,7 +12,11 @@ public partial class StyleMatrixReferenceType : ModelElement<DXD.StyleMatrixRefe
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.StyleMatrixReferenceType.Index))]
-  public UInt32? Index { get => _Index; set => UpdateField(ref _Index, value); }
+  public UInt32? Index
+  {
+    get => GetProperty(ref _Index, GetBackstageElement()?.Index);
+    set => UpdateField(ref _Index, value);
+  }
   private UInt32? _Index;
 
   /// <summary>
@@ -20,7 +24,10 @@ public partial class StyleMatrixReferenceType : ModelElement<DXD.StyleMatrixRefe
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ColorType))]
-  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
+  public ColorType? Color
+  {
+    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
+    set => UpdateField(ref _Color, value);
+  }
   private ColorType? _Color;
-
 }

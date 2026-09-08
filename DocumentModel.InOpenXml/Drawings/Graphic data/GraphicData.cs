@@ -12,6 +12,10 @@ public partial class GraphicData : ModelElement<DXD.GraphicData>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.GraphicData.Uri))]
-  public string? UriString { get => _UriString; set => UpdateField(ref _UriString, value); }
+  public string? UriString
+  {
+    get => GetProperty(ref _UriString, GetBackstageElement()?.Uri);
+    set => UpdateField(ref _UriString, value);
+  }
   private string? _UriString;
 }

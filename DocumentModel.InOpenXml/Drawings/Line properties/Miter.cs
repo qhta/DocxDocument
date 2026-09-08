@@ -12,6 +12,10 @@ public partial class Miter : ModelElement<DXD.Miter>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.Miter.Limit))]
- public Int32? Limit { get => _Limit; set => UpdateField(ref _Limit, value); }
+ public Int32? Limit
+ {
+   get => GetProperty(ref _Limit, GetBackstageElement()?.Limit);
+   set => UpdateField(ref _Limit, value);
+ }
  private Int32? _Limit;
 }

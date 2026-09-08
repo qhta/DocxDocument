@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.CharacterBullet))]
 [DataContract]
 [XmlRoot("CharacterBullet", Namespace = "DocumentModel.Drawings")]
-public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtendableElement
+public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>
 {
   /// <summary>
   /// Bullet character.
@@ -18,19 +18,5 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
     get => GetProperty(ref _Char, GetBackstageElement()?.Char);
     set => UpdateField(ref _Char, value);
   }
-
   private string? _Char;
-
-  /// <summary>
-  /// List of extension elements.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList
-  {
-    get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value);
-  }
-
-  private ExtensionList? _ExtensionList;
 }

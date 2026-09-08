@@ -18,7 +18,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<Title>(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
-
   private Title? _Title;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<bool>(ref _AutoTitleDeleted, GetBackstageElement()?.AutoTitleDeleted);
     set => UpdateField(ref _AutoTitleDeleted, value);
   }
-
   private bool? _AutoTitleDeleted;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<PivotFormats>(ref _PivotFormats, GetBackstageElement()?.PivotFormats);
     set => UpdateField(ref _PivotFormats, value);
   }
-
   private PivotFormats? _PivotFormats;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<View3D>(ref _View3D, GetBackstageElement()?.View3D);
     set => UpdateField(ref _View3D, value);
   }
-
   private View3D? _View3D;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<Floor>(ref _Floor, GetBackstageElement()?.Floor);
     set => UpdateField(ref _Floor, value);
   }
-
   private Floor? _Floor;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<SideWall>(ref _SideWall, GetBackstageElement()?.SideWall);
     set => UpdateField(ref _SideWall, value);
   }
-
   private SideWall? _SideWall;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<BackWall>(ref _BackWall, GetBackstageElement()?.BackWall);
     set => UpdateField(ref _BackWall, value);
   }
-
   private BackWall? _BackWall;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<PlotArea>(ref _PlotArea, GetBackstageElement()?.PlotArea);
     set => UpdateField(ref _PlotArea, value);
   }
-
   private PlotArea? _PlotArea;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<Legend>(ref _Legend, GetBackstageElement()?.Legend);
     set => UpdateField(ref _Legend, value);
   }
-
   private Legend? _Legend;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<bool>(ref _PlotVisibleOnly, GetBackstageElement()?.PlotVisibleOnly);
     set => UpdateField(ref _PlotVisibleOnly, value);
   }
-
   private bool? _PlotVisibleOnly;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<DisplayBlanksAs>(ref _DisplayBlanksAs, GetBackstageElement()?.DisplayBlanksAs);
     set => UpdateField(ref _DisplayBlanksAs, value);
   }
-
   private DisplayBlanksAs? _DisplayBlanksAs;
 
   /// <summary>
@@ -161,6 +150,5 @@ public partial class Chart: ModelElement<DXDC.Chart>
     get => GetProperty<bool>(ref _ShowDataLabelsOverMaximum, GetBackstageElement()?.ShowDataLabelsOverMaximum);
     set => UpdateField(ref _ShowDataLabelsOverMaximum, value);
   }
-
   private bool? _ShowDataLabelsOverMaximum;
 }

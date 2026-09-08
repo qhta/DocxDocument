@@ -21,7 +21,6 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
     get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
     get => GetProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
     set => UpdateField(ref _RelationshipId, value);
   }
-
   private string? _RelationshipId;
 
   /// <summary>
@@ -48,7 +46,6 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
         ?.WordNonVisualContentPartShapeProperties);
     set => UpdateField(ref _WordNonVisualContentPartShapeProperties, value);
   }
-
   private WordNonVisualContentPartShapeProperties? _WordNonVisualContentPartShapeProperties;
 
   /// <summary>
@@ -61,7 +58,6 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value);
   }
-
   private Transform2D? _Transform2D;
 
   /// <summary>
@@ -74,6 +70,5 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

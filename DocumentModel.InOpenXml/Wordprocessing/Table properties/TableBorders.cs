@@ -19,7 +19,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _TopBorder, GetBackstageElement()?.TopBorder);
     set => UpdateField(ref _TopBorder, value);
   }
-
   private Border? _TopBorder;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _LeftBorder, GetBackstageElement()?.LeftBorder);
     set => UpdateField(ref _LeftBorder, value);
   }
-
   private Border? _LeftBorder;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _StartBorder, GetBackstageElement()?.StartBorder);
     set => UpdateField(ref _StartBorder, value);
   }
-
   private Border? _StartBorder;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _BottomBorder, GetBackstageElement()?.BottomBorder);
     set => UpdateField(ref _BottomBorder, value);
   }
-
   private Border? _BottomBorder;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _RightBorder, GetBackstageElement()?.RightBorder);
     set => UpdateField(ref _RightBorder, value);
   }
-
   private Border? _RightBorder;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _EndBorder, GetBackstageElement()?.EndBorder);
     set => UpdateField(ref _EndBorder, value);
   }
-
   private Border? _EndBorder;
 
   /// <summary>
@@ -97,7 +91,6 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _InsideHorizontalBorder, GetBackstageElement()?.InsideHorizontalBorder);
     set => UpdateField(ref _InsideHorizontalBorder, value);
   }
-
   private Border? _InsideHorizontalBorder;
 
   /// <summary>
@@ -110,6 +103,5 @@ public partial class TableBorders: ModelElement<DXW.TableBorders>
     get => GetProperty<Border>(ref _InsideVerticalBorder, GetBackstageElement()?.InsideVerticalBorder);
     set => UpdateField(ref _InsideVerticalBorder, value);
   }
-
   private Border? _InsideVerticalBorder;
 }

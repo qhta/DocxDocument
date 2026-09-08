@@ -18,7 +18,6 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
     get => GetProperty<Byte>(ref _Track, GetBackstageElement()?.Track);
     set => UpdateField(ref _Track, value);
   }
-
   private Byte? _Track;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
     get => GetProperty<uint>(ref _Time, GetBackstageElement()?.Time);
     set => UpdateField(ref _Time, value);
   }
-
   private UInt32? _Time;
 }

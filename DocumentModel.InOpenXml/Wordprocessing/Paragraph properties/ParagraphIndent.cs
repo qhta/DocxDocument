@@ -23,7 +23,11 @@ public class ParagraphIndent: ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
+  public Twips? Distance
+  {
+    get => _distance;
+    set => UpdateField(ref _distance, value);
+  }
   private Twips? _distance;
 
   /// <summary>
@@ -31,7 +35,11 @@ public class ParagraphIndent: ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public Int32? Chars { get => _chars; set => UpdateField(ref _chars, value); }
+  public Int32? Chars
+  {
+    get => _chars;
+    set => UpdateField(ref _chars, value);
+  }
   private Int32? _chars;
 
   /// <summary>

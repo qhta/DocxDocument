@@ -12,6 +12,10 @@ public partial class SoftEdge : ModelElement<DXD.SoftEdge>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.SoftEdge.Radius))]
- public Int64? Radius { get => _Radius; set => UpdateField(ref _Radius, value); }
+ public Int64? Radius
+ {
+   get => GetProperty(ref _Radius, GetBackstageElement()?.Radius);
+   set => UpdateField(ref _Radius, value);
+ }
  private Int64? _Radius;
 }

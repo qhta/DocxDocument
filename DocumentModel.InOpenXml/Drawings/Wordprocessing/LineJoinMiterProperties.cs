@@ -13,6 +13,10 @@ public partial class LineJoinMiterProperties : ModelElement<DXO10W.LineJoinMiter
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10W.LineJoinMiterProperties.Limit))]
- public Int32? Limit { get => _Limit; set => UpdateField(ref _Limit, value); }
+ public Int32? Limit
+ {
+   get => GetProperty(ref _Limit, GetBackstageElement()?.Limit);
+   set => UpdateField(ref _Limit, value);
+ }
  private Int32? _Limit;
 }

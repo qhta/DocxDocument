@@ -12,7 +12,11 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO10DC.InvertSolidFillFormat))]
- public InvertSolidFillFormat? InvertSolidFillFormat { get => _InvertSolidFillFormat; set => UpdateField(ref _InvertSolidFillFormat, value); }
+ public InvertSolidFillFormat? InvertSolidFillFormat
+ {
+   get => GetElement<InvertSolidFillFormat?, DXO10DC.InvertSolidFillFormat>(ref _InvertSolidFillFormat, GetBackstageElement());
+   set => UpdateField(ref _InvertSolidFillFormat, value);
+ }
  private InvertSolidFillFormat? _InvertSolidFillFormat;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredCategoryTitle))]
- public FilteredCategoryTitle? FilteredCategoryTitle { get => _FilteredCategoryTitle; set => UpdateField(ref _FilteredCategoryTitle, value); }
+ public FilteredCategoryTitle? FilteredCategoryTitle
+ {
+   get => GetElement<FilteredCategoryTitle?, DXO13DC.FilteredCategoryTitle>(ref _FilteredCategoryTitle, GetBackstageElement());
+   set => UpdateField(ref _FilteredCategoryTitle, value);
+ }
  private FilteredCategoryTitle? _FilteredCategoryTitle;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRange))]
- public DataLabelsRange? DataLabelsRange { get => _DataLabelsRange; set => UpdateField(ref _DataLabelsRange, value); }
+ public DataLabelsRange? DataLabelsRange
+ {
+   get => GetElement<DataLabelsRange?, DXO13DC.DataLabelsRange>(ref _DataLabelsRange, GetBackstageElement());
+   set => UpdateField(ref _DataLabelsRange, value);
+ }
  private DataLabelsRange? _DataLabelsRange;
 
  /// <summary>
@@ -36,6 +48,10 @@ public partial class BubbleSerExtension : Extension<DXDC.BubbleSerExtension>
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.CategoryFilterExceptions))]
- public CategoryFilterExceptions? CategoryFilterExceptions { get => _CategoryFilterExceptions; set => UpdateField(ref _CategoryFilterExceptions, value); }
+ public CategoryFilterExceptions? CategoryFilterExceptions
+ {
+   get => GetElement<CategoryFilterExceptions?, DXO13DC.CategoryFilterExceptions>(ref _CategoryFilterExceptions, GetBackstageElement());
+   set => UpdateField(ref _CategoryFilterExceptions, value);
+ }
  private CategoryFilterExceptions? _CategoryFilterExceptions;
 }

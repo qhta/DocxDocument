@@ -19,7 +19,6 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
     get => GetProperty<bool>(ref _AutoUpdate, GetBackstageElement()?.AutoUpdate);
     set => UpdateField(ref _AutoUpdate, value);
   }
-
   private bool? _AutoUpdate;
 }

@@ -59,7 +59,6 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
   }
   private Percentage? _BluePercentage;
 
-
   /// <summary>
   /// Gets or sets the red component of the color as a double value between 0 and 1.
   /// </summary>
@@ -77,7 +76,6 @@ public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorMod
     get => _GreenPercentage?.AsDouble() ?? 0;
     set => Green = new Percentage(value);
   }
-
 
   /// <summary>
   /// Gets or sets the blue component of the color as a double value between 0 and 1.

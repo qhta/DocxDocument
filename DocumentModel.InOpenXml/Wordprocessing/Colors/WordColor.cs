@@ -40,7 +40,11 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.Val))]
-  public HexColor? Value { get => _value; set => UpdateField(ref _value, value); }
+  public HexColor? Value
+  {
+    get => GetProperty(ref _value, GetBackstageElement()?.Val);
+    set => UpdateField(ref _value, value);
+  }
   private HexColor? _value;
 
   /// <summary>
@@ -48,7 +52,11 @@ public partial class WordColor : WordColorBase<DXW.Color>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Color.ThemeColor))]
-  public DMD.SchemeColors? ThemeColor { get => _ThemeColor; set => UpdateField(ref _ThemeColor, value); }
+  public DMD.SchemeColors? ThemeColor
+  {
+    get => GetProperty(ref _ThemeColor, GetBackstageElement()?.ThemeColor);
+    set => UpdateField(ref _ThemeColor, value);
+  }
   private DMD.SchemeColors? _ThemeColor;
 
   /// <summary>
@@ -58,13 +66,21 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.ThemeTint))]
   [XmlIgnore]
   [JsonIgnore]
-  public HexPercent? ThemeTint { get => _tint; set => UpdateField(ref _tint, value); }
+  public HexPercent? ThemeTint
+  {
+    get => GetProperty(ref _tint, GetBackstageElement()?.ThemeTint);
+    set => UpdateField(ref _tint, value);
+  }
   private HexPercent? _tint;
 
   /// <summary>
   /// Implements the Tint property from the WordColorBase class
   /// </summary>
-  public override Percentage? Tint { get => ThemeTint; set => ThemeTint = value; }
+  public override Percentage? Tint
+  {
+    get => ThemeTint;
+    set => ThemeTint = value;
+  }
 
   /// <summary>
   /// Gets or sets the theme shade associated with this color definition. This property corresponds to the 'w:themeShade' attribute in the WordprocessingML schema and allows for the application of a shade to the theme color, enabling darker variations of the base theme color.
@@ -73,13 +89,21 @@ public partial class WordColor : WordColorBase<DXW.Color>
   [OpenXmlProperty(nameof(DXW.Color.ThemeShade))]
   [XmlIgnore]
   [JsonIgnore]
-  public HexPercent? ThemeShade { get => _shade; set => UpdateField(ref _shade, value); }
+  public HexPercent? ThemeShade
+  {
+    get => GetProperty(ref _shade, GetBackstageElement()?.ThemeShade);
+    set => UpdateField(ref _shade, value);
+  }
   private HexPercent? _shade;
 
   /// <summary>
   /// Implements the Shade property from the WordColorBase class
   /// </summary>
-  public override Percentage? Shade { get => ThemeShade; set => ThemeShade = value; }
+  public override Percentage? Shade
+  {
+    get => ThemeShade;
+    set => ThemeShade = value;
+  }
 
   /// <summary>
   /// Implicitly converts a string to a <see cref = "WordColor"/> value.

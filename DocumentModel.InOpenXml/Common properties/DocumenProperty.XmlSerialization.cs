@@ -48,7 +48,6 @@ public partial class DocumentProperty : IXmlSerializableObject
       }
     }
 
-
     string? linkTarget = reader.GetAttribute("linkTarget");
     reader.Read(); // Move to content
     object? value = null;

@@ -18,7 +18,6 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
     get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
-
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
     get => GetProperty<NonVisualDrawingShapeProperties>(ref _NonVisualDrawingShapeProperties, GetBackstageElement()?.NonVisualDrawingShapeProperties);
     set => UpdateField(ref _NonVisualDrawingShapeProperties, value);
   }
-
   private NonVisualDrawingShapeProperties? _NonVisualDrawingShapeProperties;
 }

@@ -13,7 +13,11 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Shape))]
-  public WordprocessingShape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
+  public WordprocessingShape? WordprocessingShape
+  {
+    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+    set => UpdateField(ref _WordprocessingShape, value);
+  }
   private WordprocessingShape? _WordprocessingShape;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GroupShape))]
-  public GroupShape? GroupShape { get => _GroupShape; set => UpdateField(ref _GroupShape, value); }
+  public GroupShape? GroupShape
+  {
+    get => GetElement<GroupShape?, DXD.GroupShape>(ref _GroupShape, GetBackstageElement());
+    set => UpdateField(ref _GroupShape, value);
+  }
   private GroupShape? _GroupShape;
 
   /// <summary>
@@ -29,7 +37,11 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
-  public GraphicFrame? GraphicFrame { get => _GraphicFrame; set => UpdateField(ref _GraphicFrame, value); }
+  public GraphicFrame? GraphicFrame
+  {
+    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    set => UpdateField(ref _GraphicFrame, value);
+  }
   private GraphicFrame? _GraphicFrame;
 
   /// <summary>
@@ -37,7 +49,11 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Picture))]
-  public DocumentModel.Drawings.Pictures.Picture? Picture { get => _Picture; set => UpdateField(ref _Picture, value); }
+  public DocumentModel.Drawings.Pictures.Picture? Picture
+  {
+    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
+    set => UpdateField(ref _Picture, value);
+  }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
   /// <summary>
@@ -45,6 +61,10 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+  public OfficeArtExtensionList? OfficeArtExtensionList
+  {
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    set => UpdateField(ref _OfficeArtExtensionList, value);
+  }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

@@ -31,7 +31,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Background1, GetBackstageElement()?.Background1);
     set => UpdateField(ref _Background1, value);
   }
-
   private ColorSchemeIndex? _Background1;
 
   /// <summary>
@@ -44,7 +43,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Text1, GetBackstageElement()?.Text1);
     set => UpdateField(ref _Text1, value);
   }
-
   private ColorSchemeIndex? _Text1;
 
   /// <summary>
@@ -57,7 +55,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Background2, GetBackstageElement()?.Background2);
     set => UpdateField(ref _Background2, value);
   }
-
   private ColorSchemeIndex? _Background2;
 
   /// <summary>
@@ -70,7 +67,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Text2, GetBackstageElement()?.Text2);
     set => UpdateField(ref _Text2, value);
   }
-
   private ColorSchemeIndex? _Text2;
 
   /// <summary>
@@ -83,7 +79,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent1, GetBackstageElement()?.Accent1);
     set => UpdateField(ref _Accent1, value);
   }
-
   private ColorSchemeIndex? _Accent1;
 
   /// <summary>
@@ -96,7 +91,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent2, GetBackstageElement()?.Accent2);
     set => UpdateField(ref _Accent2, value);
   }
-
   private ColorSchemeIndex? _Accent2;
 
   /// <summary>
@@ -109,7 +103,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent3, GetBackstageElement()?.Accent3);
     set => UpdateField(ref _Accent3, value);
   }
-
   private ColorSchemeIndex? _Accent3;
 
   /// <summary>
@@ -122,7 +115,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent4, GetBackstageElement()?.Accent4);
     set => UpdateField(ref _Accent4, value);
   }
-
   private ColorSchemeIndex? _Accent4;
 
   /// <summary>
@@ -135,7 +127,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent5, GetBackstageElement()?.Accent5);
     set => UpdateField(ref _Accent5, value);
   }
-
   private ColorSchemeIndex? _Accent5;
 
   /// <summary>
@@ -148,7 +139,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Accent6, GetBackstageElement()?.Accent6);
     set => UpdateField(ref _Accent6, value);
   }
-
   private ColorSchemeIndex? _Accent6;
 
   /// <summary>
@@ -161,7 +151,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _Hyperlink, GetBackstageElement()?.Hyperlink);
     set => UpdateField(ref _Hyperlink, value);
   }
-
   private ColorSchemeIndex? _Hyperlink;
 
   /// <summary>
@@ -174,7 +163,6 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<ColorSchemeIndex>(ref _FollowedHyperlink, GetBackstageElement()?.FollowedHyperlink);
     set => UpdateField(ref _FollowedHyperlink, value);
   }
-
   private ColorSchemeIndex? _FollowedHyperlink;
 
   /// <summary>
@@ -187,6 +175,5 @@ public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

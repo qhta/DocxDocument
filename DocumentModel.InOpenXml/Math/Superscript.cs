@@ -18,7 +18,6 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
     get => GetProperty<SuperscriptProperties>(ref _SuperscriptProperties, GetBackstageElement()?.SuperscriptProperties);
     set => UpdateField(ref _SuperscriptProperties, value);
   }
-
   private SuperscriptProperties? _SuperscriptProperties;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value);
   }
-
   private Base? _Base;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class Superscript: ModelElement<DXM.Superscript>, ICommonMathCont
     get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
     set => UpdateField(ref _SuperArgument, value);
   }
-
   private SuperArgument? _SuperArgument;
 }

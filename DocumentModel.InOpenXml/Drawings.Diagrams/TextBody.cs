@@ -18,7 +18,6 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value);
   }
-
   private BodyProperties? _BodyProperties;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value);
   }
-
   private ListStyle? _ListStyle;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
     get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageElement());
     set => UpdateField(ref _Paragraph, value);
   }
-
   private Paragraph? _Paragraph;
 }

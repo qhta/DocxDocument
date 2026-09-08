@@ -12,6 +12,10 @@ public partial class FillReference : DocumentModel.Drawings.FillReference
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DCS.StyleColor))]
-  public StyleColor? StyleColor { get => _StyleColor; set => UpdateField(ref _StyleColor, value); }
+  public StyleColor? StyleColor
+  {
+    get => GetElement<StyleColor?, DXO13DCS.StyleColor>(ref _StyleColor, GetBackstageElement());
+    set => UpdateField(ref _StyleColor, value);
+  }
   private StyleColor? _StyleColor;
 }

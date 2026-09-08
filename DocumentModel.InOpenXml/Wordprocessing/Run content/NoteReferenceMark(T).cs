@@ -13,6 +13,10 @@ public abstract partial class NoteReferenceMark<T> : ModelElement<T>, IRunConten
   /// </summary>
   [DataMember]
   [OpenXmlProperty("Type")]
-  public ReferenceType? Type { get => _Type; set => UpdateField(ref _Type, value); }
+  public ReferenceType? Type
+  {
+    get => GetProperty(ref _Type, GetBackstageElement(), "Type");
+    set => UpdateField(ref _Type, value);
+  }
   private ReferenceType? _Type;
 }

@@ -15,7 +15,11 @@ public partial class WholeFormatting : ModelElement<DXO10WDC.WholeFormatting>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.WholeFormatting.Outline))]
-  public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
+  public LineProperties? Outline
+  {
+    get => GetProperty(ref _Outline, GetBackstageElement()?.Outline);
+    set => UpdateField(ref _Outline, value);
+  }
   private LineProperties? _Outline;
 
   /// <summary>
@@ -23,7 +27,11 @@ public partial class WholeFormatting : ModelElement<DXO10WDC.WholeFormatting>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
+  public EffectList? EffectList
+  {
+    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageElement());
+    set => UpdateField(ref _EffectList, value);
+  }
   private EffectList? _EffectList;
 
   /// <summary>
@@ -31,6 +39,10 @@ public partial class WholeFormatting : ModelElement<DXO10WDC.WholeFormatting>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
+  public EffectDag? EffectDag
+  {
+    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
+    set => UpdateField(ref _EffectDag, value);
+  }
   private EffectDag? _EffectDag;
 }

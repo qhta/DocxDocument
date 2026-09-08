@@ -36,5 +36,4 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
     set => UpdateField(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;
-
 }

@@ -55,5 +55,4 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
     set => UpdateField(ref _Luminance, value);
   }
   private Percentage? _Luminance;
-
 }

@@ -18,7 +18,6 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<AdjustValueList>(ref _AdjustValueList, GetBackstageElement()?.AdjustValueList);
     set => UpdateField(ref _AdjustValueList, value);
   }
-
   private AdjustValueList? _AdjustValueList;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<ShapeGuideList>(ref _ShapeGuideList, GetBackstageElement()?.ShapeGuideList);
     set => UpdateField(ref _ShapeGuideList, value);
   }
-
   private ShapeGuideList? _ShapeGuideList;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<AdjustHandleList>(ref _AdjustHandleList, GetBackstageElement()?.AdjustHandleList);
     set => UpdateField(ref _AdjustHandleList, value);
   }
-
   private AdjustHandleList? _AdjustHandleList;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<ConnectionSiteList>(ref _ConnectionSiteList, GetBackstageElement()?.ConnectionSiteList);
     set => UpdateField(ref _ConnectionSiteList, value);
   }
-
   private ConnectionSiteList? _ConnectionSiteList;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<Rectangle>(ref _Rectangle, GetBackstageElement()?.Rectangle);
     set => UpdateField(ref _Rectangle, value);
   }
-
   private Rectangle? _Rectangle;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
     get => GetProperty<PathList>(ref _PathList, GetBackstageElement()?.PathList);
     set => UpdateField(ref _PathList, value);
   }
-
   private PathList? _PathList;
 }

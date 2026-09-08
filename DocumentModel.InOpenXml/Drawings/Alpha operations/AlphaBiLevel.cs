@@ -18,6 +18,5 @@ public partial class AlphaBiLevel : ModelElement<DXD.AlphaBiLevel>
     get => GetProperty<int>(ref _Threshold, GetBackstageElement()?.Threshold);
     set => UpdateField(ref _Threshold, value);
   }
-
   private Int32? _Threshold;
 }

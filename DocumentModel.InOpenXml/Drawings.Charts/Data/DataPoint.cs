@@ -20,7 +20,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private UInt32? _Index;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<bool>(ref _InvertIfNegative, GetBackstageElement()?.InvertIfNegative);
     set => UpdateField(ref _InvertIfNegative, value);
   }
-
   private bool? _InvertIfNegative;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
     set => UpdateField(ref _Marker, value);
   }
-
   private Marker? _Marker;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
     set => UpdateField(ref _Bubble3D, value);
   }
-
   private bool? _Bubble3D;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
     set => UpdateField(ref _Explosion, value);
   }
-
   private UInt32? _Explosion;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -98,7 +92,6 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
     set => UpdateField(ref _PictureOptions, value);
   }
-
   private PictureOptions? _PictureOptions;
 
   /// <summary>
@@ -111,6 +104,5 @@ public partial class DataPoint: ModelElement<DXDC.DataPoint>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

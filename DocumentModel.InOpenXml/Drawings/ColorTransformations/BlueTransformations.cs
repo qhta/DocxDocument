@@ -1,7 +1,6 @@
 ﻿namespace DocumentModel.Drawings;
 using Math = System.Math;
 
-
 /// <summary>
 /// Transforms the Blue component of the color based on the specified percentage value.
 /// </summary>
@@ -22,7 +21,6 @@ public class Blue: PercentageTransformation<DXD.Blue>
     return new EffectiveColor( new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a) );
   }
 }
-
 
 /// <summary>
 /// Specifies a more or less blue version of its input color.

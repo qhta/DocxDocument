@@ -12,7 +12,11 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10DC.PivotOptions))]
-  public PivotOptions? PivotOptions { get => _PivotOptions; set => UpdateField(ref _PivotOptions, value); }
+  public PivotOptions? PivotOptions
+  {
+    get => GetElement<PivotOptions?, DXO10DC.PivotOptions>(ref _PivotOptions, GetBackstageElement());
+    set => UpdateField(ref _PivotOptions, value);
+  }
   private PivotOptions? _PivotOptions;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10DC.SketchOptions))]
-  public SketchOptions? SketchOptions { get => _SketchOptions; set => UpdateField(ref _SketchOptions, value); }
+  public SketchOptions? SketchOptions
+  {
+    get => GetElement<SketchOptions?, DXO10DC.SketchOptions>(ref _SketchOptions, GetBackstageElement());
+    set => UpdateField(ref _SketchOptions, value);
+  }
   private SketchOptions? _SketchOptions;
 
   /// <summary>
@@ -28,6 +36,10 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.PivotSource))]
-  public PivotSource? PivotSource { get => _PivotSource; set => UpdateField(ref _PivotSource, value); }
+  public PivotSource? PivotSource
+  {
+    get => GetElement<PivotSource?, DXO13DC.PivotSource>(ref _PivotSource, GetBackstageElement());
+    set => UpdateField(ref _PivotSource, value);
+  }
   private PivotSource? _PivotSource;
 }

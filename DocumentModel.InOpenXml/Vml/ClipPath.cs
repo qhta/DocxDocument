@@ -18,6 +18,5 @@ public partial class ClipPath: ModelElement<DXVO.ClipPath>
     get => GetProperty(ref _Value, GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value);
   }
-
   private string? _Value;
 }

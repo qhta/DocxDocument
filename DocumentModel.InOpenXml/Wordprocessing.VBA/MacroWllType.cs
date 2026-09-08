@@ -19,6 +19,5 @@ public class MacroWllType: ModelElement<DXOW.MacroWllType>
     get => GetProperty(ref _MacroName, GetBackstageElement()?.MacroName);
     set => UpdateField(ref _MacroName, value);
   }
-
   private string? _MacroName;
 }

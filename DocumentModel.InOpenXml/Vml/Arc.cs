@@ -508,7 +508,11 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXV.Arc.Id))]
-  public string? Id { get => GetProperty(ref _Id, GetBackstageElement()?.Id); set => UpdateField(ref _Id, value); }
+  public string? Id
+  {
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    set => UpdateField(ref _Id, value);
+  }
   private string? _Id;
 
   /// <summary>

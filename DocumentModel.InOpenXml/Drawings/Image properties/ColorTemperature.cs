@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ColorTemperature))]
 [DataContract]
 [XmlRoot("ColorTemperature", Namespace = "DocumentModel.Drawings")]
-public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IExtendableElement
+public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>
 {
   /// <summary>
   /// Color temperature value.
@@ -18,19 +18,6 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
     get => GetProperty<int>(ref _ColorTemperatureValue, GetBackstageElement()?.ColorTemperatureValue);
     set => UpdateField(ref _ColorTemperatureValue, value);
   }
-
   private Int32? _ColorTemperatureValue;
 
-  /// <summary>
-  /// List of extensions for the color temperature effect.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList
-  {
-    get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value);
-  }
-
-  private ExtensionList? _ExtensionList;
 }

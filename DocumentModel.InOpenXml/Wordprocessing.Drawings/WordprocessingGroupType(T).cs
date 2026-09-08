@@ -11,7 +11,11 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualDrawingProperties))]
-  public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value); }
+  public NonVisualDrawingProperties? NonVisualDrawingProperties
+  {
+    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
+    set => UpdateField(ref _NonVisualDrawingProperties, value);
+  }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -19,7 +23,11 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualGroupDrawingShapeProperties))]
-  public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties { get => _NonVisualGroupDrawingShapeProperties; set => UpdateField(ref _NonVisualGroupDrawingShapeProperties, value); }
+  public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties
+  {
+    get => GetProperty(ref _NonVisualGroupDrawingShapeProperties, GetBackstageElement()?.NonVisualGroupDrawingShapeProperties);
+    set => UpdateField(ref _NonVisualGroupDrawingShapeProperties, value);
+  }
   private NonVisualGroupDrawingShapeProperties? _NonVisualGroupDrawingShapeProperties;
 
   /// <summary>
@@ -27,6 +35,10 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.GroupShapeProperties))]
-  public GroupShapeProperties? GroupShapeProperties { get => _GroupShapeProperties; set => UpdateField(ref _GroupShapeProperties, value); }
+  public GroupShapeProperties? GroupShapeProperties
+  {
+    get => GetProperty(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
+    set => UpdateField(ref _GroupShapeProperties, value);
+  }
   private GroupShapeProperties? _GroupShapeProperties;
 }

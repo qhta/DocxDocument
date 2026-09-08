@@ -20,7 +20,6 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
     get => GetProperty<uint>(ref _Sd, GetBackstageElement()?.Sd);
     set => UpdateField(ref _Sd, value);
   }
-
   private UInt32? _Sd;
 
   /// <summary>
@@ -30,10 +29,9 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
-    get => _CustomGeometry;
+    get => GetElement<CustomGeometry?, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageElement());
     set => UpdateField(ref _CustomGeometry, value);
   }
-
   private CustomGeometry? _CustomGeometry;
 
   /// <summary>
@@ -43,10 +41,9 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
-    get => _PresetGeometry;
+    get => GetElement<PresetGeometry?, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageElement());
     set => UpdateField(ref _PresetGeometry, value);
   }
-
   private PresetGeometry? _PresetGeometry;
 
   /// <summary>
@@ -56,10 +53,9 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlElement(typeof(DXO21DSS.LineSketchTypeProperties))]
   public LineSketchTypeProperties? LineSketchTypeProperties
   {
-    get => _LineSketchTypeProperties;
+    get => GetElement<LineSketchTypeProperties?, DXO21DSS.LineSketchTypeProperties>(ref _LineSketchTypeProperties, GetBackstageElement());
     set => UpdateField(ref _LineSketchTypeProperties, value);
   }
-
   private LineSketchTypeProperties? _LineSketchTypeProperties;
 
   /// <summary>
@@ -69,10 +65,9 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlElement(typeof(DXO21DSS.LineSketchSeed))]
   public string? LineSketchSeed
   {
-    get => _LineSketchSeed;
+    get => GetElement<string?, DXO21DSS.LineSketchSeed>(ref _LineSketchSeed, GetBackstageElement());
     set => UpdateField(ref _LineSketchSeed, value);
   }
-
   private string? _LineSketchSeed;
 
   /// <summary>
@@ -82,9 +77,8 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList;
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

@@ -18,7 +18,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
-
   private ExtensionHandlingBehavior? _Extension;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
-
   private bool? _Position;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Selection, GetBackstageElement()?.Selection);
     set => UpdateField(ref _Selection, value);
   }
-
   private bool? _Selection;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Grouping, GetBackstageElement()?.Grouping);
     set => UpdateField(ref _Grouping, value);
   }
-
   private bool? _Grouping;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Ungrouping, GetBackstageElement()?.Ungrouping);
     set => UpdateField(ref _Ungrouping, value);
   }
-
   private bool? _Ungrouping;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
-
   private bool? _Rotation;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Cropping, GetBackstageElement()?.Cropping);
     set => UpdateField(ref _Cropping, value);
   }
-
   private bool? _Cropping;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _Verticies, GetBackstageElement()?.Verticies);
     set => UpdateField(ref _Verticies, value);
   }
-
   private bool? _Verticies;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _AdjustHandles, GetBackstageElement()?.AdjustHandles);
     set => UpdateField(ref _AdjustHandles, value);
   }
-
   private bool? _AdjustHandles;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _TextLock, GetBackstageElement()?.TextLock);
     set => UpdateField(ref _TextLock, value);
   }
-
   private bool? _TextLock;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _AspectRatio, GetBackstageElement()?.AspectRatio);
     set => UpdateField(ref _AspectRatio, value);
   }
-
   private bool? _AspectRatio;
 
   /// <summary>
@@ -161,6 +150,5 @@ public partial class Lock: ModelElement<DXVO.Lock>
     get => GetProperty<bool>(ref _ShapeType, GetBackstageElement()?.ShapeType);
     set => UpdateField(ref _ShapeType, value);
   }
-
   private bool? _ShapeType;
 }

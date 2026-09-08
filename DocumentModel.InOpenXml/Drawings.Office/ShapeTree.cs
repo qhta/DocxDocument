@@ -19,7 +19,6 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
     get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
     set => UpdateField(ref _GroupShapeNonVisualProperties, value);
   }
-
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
     get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
     set => UpdateField(ref _GroupShapeProperties, value);
   }
-
   private GroupShapeProperties? _GroupShapeProperties;
 
   /// <summary>
@@ -40,8 +38,11 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.Shape))]
-  public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
-
+  public Shape? Shape
+  {
+    get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageElement());
+    set => UpdateField(ref _Shape, value);
+  }
   private Shape? _Shape;
 
   /// <summary>
@@ -49,8 +50,11 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.GroupShape))]
-  public GroupShape? GroupShape { get => _GroupShape; set => UpdateField(ref _GroupShape, value); }
-
+  public GroupShape? GroupShape
+  {
+    get => GetElement<GroupShape?, DXOD.GroupShape>(ref _GroupShape, GetBackstageElement());
+    set => UpdateField(ref _GroupShape, value);
+  }
   private GroupShape? _GroupShape;
 
   /// <summary>
@@ -60,9 +64,8 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList;
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

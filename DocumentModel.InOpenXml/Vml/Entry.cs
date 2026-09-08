@@ -18,7 +18,6 @@ public partial class Entry: ModelElement<DXVO.Entry>
     get => GetProperty<int>(ref _New, GetBackstageElement()?.New);
     set => UpdateField(ref _New, value);
   }
-
   private Int32? _New;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Entry: ModelElement<DXVO.Entry>
     get => GetProperty<int>(ref _Old, GetBackstageElement()?.Old);
     set => UpdateField(ref _Old, value);
   }
-
   private Int32? _Old;
 }

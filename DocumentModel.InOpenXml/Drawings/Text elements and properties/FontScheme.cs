@@ -19,7 +19,6 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
     get => GetProperty<MajorFont>(ref _MajorFont, GetBackstageElement()?.MajorFont);
     set => UpdateField(ref _MajorFont, value);
   }
-
   private MajorFont? _MajorFont;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
     get => GetProperty<MinorFont>(ref _MinorFont, GetBackstageElement()?.MinorFont);
     set => UpdateField(ref _MinorFont, value);
   }
-
   private MinorFont? _MinorFont;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

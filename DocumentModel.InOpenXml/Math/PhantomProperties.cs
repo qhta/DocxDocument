@@ -23,7 +23,6 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<bool>(ref _ShowPhantom, GetBackstageElement()?.ShowPhantom);
     set => UpdateField(ref _ShowPhantom, value);
   }
-
   private bool? _ShowPhantom;
 
   /// <summary>
@@ -41,7 +40,6 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<bool>(ref _ZeroWidth, GetBackstageElement()?.ZeroWidth);
     set => UpdateField(ref _ZeroWidth, value);
   }
-
   private bool? _ZeroWidth;
 
   /// <summary>
@@ -59,7 +57,6 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<bool>(ref _ZeroAscent, GetBackstageElement()?.ZeroAscent);
     set => UpdateField(ref _ZeroAscent, value);
   }
-
   private bool? _ZeroAscent;
 
   /// <summary>
@@ -77,7 +74,6 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<bool>(ref _ZeroDescent, GetBackstageElement()?.ZeroDescent);
     set => UpdateField(ref _ZeroDescent, value);
   }
-
   private bool? _ZeroDescent;
 
   /// <summary>
@@ -98,7 +94,6 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<bool>(ref _Transparent, GetBackstageElement()?.Transparent);
     set => UpdateField(ref _Transparent, value);
   }
-
   private bool? _Transparent;
 
   /// <summary>
@@ -111,6 +106,5 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

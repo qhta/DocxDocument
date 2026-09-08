@@ -18,7 +18,6 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
     set => UpdateField(ref _BodyProperties, value);
   }
-
   private BodyProperties? _BodyProperties;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
     set => UpdateField(ref _ListStyle, value);
   }
-
   private ListStyle? _ListStyle;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
     get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
     set => UpdateField(ref _ShapeStyle, value);
   }
-
   private ShapeStyle? _ShapeStyle;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

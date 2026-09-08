@@ -5,13 +5,17 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXW.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Drawings")]
-public partial class Break : ModelElement<DXW.Break>
+public partial class Break : ModelElement<DXD.Break>
 {
   /// <summary>
   /// Text run properties applied to the break.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.RunProperties))]
-  public RunProperties? RunProperties { get => _RunProperties; set => UpdateField(ref _RunProperties, value); }
+  public RunProperties? RunProperties
+  {
+    get => GetElement<RunProperties?, DXW.RunProperties>(ref _RunProperties, GetBackstageElement());
+    set => UpdateField(ref _RunProperties, value);
+  }
   private RunProperties? _RunProperties;
 }

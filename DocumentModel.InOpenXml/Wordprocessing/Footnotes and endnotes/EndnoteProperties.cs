@@ -19,7 +19,6 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
     get => GetProperty<EndnotePosition>(ref _EndnotePosition, GetBackstageElement()?.EndnotePosition);
     set => UpdateField(ref _EndnotePosition, value);
   }
-
   private EndnotePosition? _EndnotePosition;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
     get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageElement()?.NumberingFormat);
     set => UpdateField(ref _NumberingFormat, value);
   }
-
   private NumberingFormat? _NumberingFormat;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
     get => GetProperty<UInt16>(ref _NumberingStart, GetBackstageElement()?.NumberingStart);
     set => UpdateField(ref _NumberingStart, value);
   }
-
   private UInt16? _NumberingStart;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class EndnoteProperties: ModelElement<DXW.EndnoteProperties>, ISe
     get => GetProperty<RestartNumber>(ref _NumberingRestart, GetBackstageElement()?.NumberingRestart);
     set => UpdateField(ref _NumberingRestart, value);
   }
-
   private RestartNumber? _NumberingRestart;
 }

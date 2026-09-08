@@ -18,7 +18,6 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
     get => GetProperty<ShapeDefault>(ref _ShapeDefault, GetBackstageElement()?.ShapeDefault);
     set => UpdateField(ref _ShapeDefault, value);
   }
-
   private ShapeDefault? _ShapeDefault;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
     get => GetProperty<LineDefault>(ref _LineDefault, GetBackstageElement()?.LineDefault);
     set => UpdateField(ref _LineDefault, value);
   }
-
   private LineDefault? _LineDefault;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
     get => GetProperty<TextDefault>(ref _TextDefault, GetBackstageElement()?.TextDefault);
     set => UpdateField(ref _TextDefault, value);
   }
-
   private TextDefault? _TextDefault;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

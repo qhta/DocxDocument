@@ -18,6 +18,5 @@ public partial class NumericValue: ModelElement<DXO16DCD.NumericValue>
     get => GetProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
     set => UpdateField(ref _Idx, value);
   }
-
   private UInt32? _Idx;
 }

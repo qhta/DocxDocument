@@ -18,7 +18,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value);
   }
-
   private string? _UniqueId;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value);
   }
-
   private string? _MinVersion;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<StyleDefinitionTitles, DXDD.StyleDefinitionTitle>(ref _StyleDefinitionTitles, GetBackstageElement());
     set => UpdateField(ref _StyleDefinitionTitles, value);
   }
-
   private StyleDefinitionTitles? _StyleDefinitionTitles;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<StyleLabelDescriptions, DXDD.StyleLabelDescription>(ref _StyleLabelDescriptions, GetBackstageElement());
     set => UpdateField(ref _StyleLabelDescriptions, value);
   }
-
   private StyleLabelDescriptions? _StyleLabelDescriptions;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<StyleDisplayCategories, DXDD.StyleDisplayCategories>(ref _StyleDisplayCategories, GetBackstageElement());
     set => UpdateField(ref _StyleDisplayCategories, value);
   }
-
   private StyleDisplayCategories? _StyleDisplayCategories;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<Scene3D, DXDD.Scene3D>(ref _Scene3D, GetBackstageElement());
     set => UpdateField(ref _Scene3D, value);
   }
-
   private Scene3D? _Scene3D;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<StyleLabel, DXDD.StyleLabel>(ref _StyleLabel, GetBackstageElement());
     set => UpdateField(ref _StyleLabel, value);
   }
-
   private StyleLabel? _StyleLabel;
 
   /// <summary>
@@ -109,6 +102,5 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

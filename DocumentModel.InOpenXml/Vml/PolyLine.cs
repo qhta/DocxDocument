@@ -21,7 +21,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
-
   private string? _Style;
 
   /// <summary>
@@ -47,7 +45,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value);
   }
-
   private string? _Href;
 
   /// <summary>
@@ -60,7 +57,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Target, GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value);
   }
-
   private string? _Target;
 
   /// <summary>
@@ -73,7 +69,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Class, GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value);
   }
-
   private string? _Class;
 
   /// <summary>
@@ -86,7 +81,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
-
   private string? _Title;
 
   /// <summary>
@@ -99,7 +93,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value);
   }
-
   private string? _Alternate;
 
   /// <summary>
@@ -112,7 +105,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value);
   }
-
   private string? _CoordinateSize;
 
   /// <summary>
@@ -125,7 +117,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value);
   }
-
   private string? _CoordinateOrigin;
 
   /// <summary>
@@ -138,7 +129,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value);
   }
-
   private string? _WrapCoordinates;
 
   /// <summary>
@@ -151,7 +141,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Print, GetBackstageElement()?.Print);
     set => UpdateField(ref _Print, value);
   }
-
   private bool? _Print;
 
   /// <summary>
@@ -164,7 +153,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value);
   }
-
   private string? _OptionalString;
 
   /// <summary>
@@ -177,7 +165,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Oned, GetBackstageElement()?.Oned);
     set => UpdateField(ref _Oned, value);
   }
-
   private bool? _Oned;
 
   /// <summary>
@@ -190,7 +177,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Int64>(ref _RegroupId, GetBackstageElement()?.RegroupId);
     set => UpdateField(ref _RegroupId, value);
   }
-
   private Int64? _RegroupId;
 
   /// <summary>
@@ -203,7 +189,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _DoubleClickNotify, GetBackstageElement()?.DoubleClickNotify);
     set => UpdateField(ref _DoubleClickNotify, value);
   }
-
   private bool? _DoubleClickNotify;
 
   /// <summary>
@@ -216,7 +201,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Button, GetBackstageElement()?.Button);
     set => UpdateField(ref _Button, value);
   }
-
   private bool? _Button;
 
   /// <summary>
@@ -229,7 +213,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _UserHidden, GetBackstageElement()?.UserHidden);
     set => UpdateField(ref _UserHidden, value);
   }
-
   private bool? _UserHidden;
 
   /// <summary>
@@ -242,7 +225,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Bullet, GetBackstageElement()?.Bullet);
     set => UpdateField(ref _Bullet, value);
   }
-
   private bool? _Bullet;
 
   /// <summary>
@@ -255,7 +237,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Horizontal, GetBackstageElement()?.Horizontal);
     set => UpdateField(ref _Horizontal, value);
   }
-
   private bool? _Horizontal;
 
   /// <summary>
@@ -268,7 +249,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _HorizontalStandard, GetBackstageElement()?.HorizontalStandard);
     set => UpdateField(ref _HorizontalStandard, value);
   }
-
   private bool? _HorizontalStandard;
 
   /// <summary>
@@ -281,7 +261,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _HorizontalNoShade, GetBackstageElement()?.HorizontalNoShade);
     set => UpdateField(ref _HorizontalNoShade, value);
   }
-
   private bool? _HorizontalNoShade;
 
   /// <summary>
@@ -294,7 +273,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Single>(ref _HorizontalPercentage, GetBackstageElement()?.HorizontalPercentage);
     set => UpdateField(ref _HorizontalPercentage, value);
   }
-
   private Single? _HorizontalPercentage;
 
   /// <summary>
@@ -307,7 +285,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<HorizontalRuleAlignment>(ref _HorizontalAlignment, GetBackstageElement()?.HorizontalAlignment);
     set => UpdateField(ref _HorizontalAlignment, value);
   }
-
   private HorizontalRuleAlignment? _HorizontalAlignment;
 
   /// <summary>
@@ -320,7 +297,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
     set => UpdateField(ref _AllowInCell, value);
   }
-
   private bool? _AllowInCell;
 
   /// <summary>
@@ -333,7 +309,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
     set => UpdateField(ref _AllowOverlap, value);
   }
-
   private bool? _AllowOverlap;
 
   /// <summary>
@@ -346,7 +321,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _UserDrawn, GetBackstageElement()?.UserDrawn);
     set => UpdateField(ref _UserDrawn, value);
   }
-
   private bool? _UserDrawn;
 
   /// <summary>
@@ -359,7 +333,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value);
   }
-
   private string? _BorderTopColor;
 
   /// <summary>
@@ -372,7 +345,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value);
   }
-
   private string? _BorderLeftColor;
 
   /// <summary>
@@ -385,7 +357,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value);
   }
-
   private string? _BorderBottomColor;
 
   /// <summary>
@@ -398,7 +369,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value);
   }
-
   private string? _BorderRightColor;
 
   /// <summary>
@@ -411,7 +381,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Int64>(ref _DiagramLayout, GetBackstageElement()?.DiagramLayout);
     set => UpdateField(ref _DiagramLayout, value);
   }
-
   private Int64? _DiagramLayout;
 
   /// <summary>
@@ -424,7 +393,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Int64>(ref _DiagramNodeKind, GetBackstageElement()?.DiagramNodeKind);
     set => UpdateField(ref _DiagramNodeKind, value);
   }
-
   private Int64? _DiagramNodeKind;
 
   /// <summary>
@@ -437,7 +405,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Int64>(ref _DiagramLayoutMostRecentUsed, GetBackstageElement()?.DiagramLayoutMostRecentUsed);
     set => UpdateField(ref _DiagramLayoutMostRecentUsed, value);
   }
-
   private Int64? _DiagramLayoutMostRecentUsed;
 
   /// <summary>
@@ -450,7 +417,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
     set => UpdateField(ref _InsetMode, value);
   }
-
   private InsetMargin? _InsetMode;
 
   /// <summary>
@@ -463,7 +429,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Filled, GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value);
   }
-
   private bool? _Filled;
 
   /// <summary>
@@ -476,7 +441,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _FillColor, GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value);
   }
-
   private string? _FillColor;
 
   /// <summary>
@@ -489,7 +453,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Stroked, GetBackstageElement()?.Stroked);
     set => UpdateField(ref _Stroked, value);
   }
-
   private bool? _Stroked;
 
   /// <summary>
@@ -502,7 +465,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value);
   }
-
   private string? _StrokeColor;
 
   /// <summary>
@@ -515,7 +477,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value);
   }
-
   private string? _StrokeWeight;
 
   /// <summary>
@@ -528,7 +489,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _InsetPen, GetBackstageElement()?.InsetPen);
     set => UpdateField(ref _InsetPen, value);
   }
-
   private bool? _InsetPen;
 
   /// <summary>
@@ -541,7 +501,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<int>(ref _OptionalNumber, GetBackstageElement()?.OptionalNumber);
     set => UpdateField(ref _OptionalNumber, value);
   }
-
   private Int32? _OptionalNumber;
 
   /// <summary>
@@ -554,7 +513,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<ConnectorType>(ref _ConnectorType, GetBackstageElement()?.ConnectorType);
     set => UpdateField(ref _ConnectorType, value);
   }
-
   private ConnectorType? _ConnectorType;
 
   /// <summary>
@@ -567,7 +525,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<BlackAndWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -580,7 +537,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<BlackAndWhiteMode>(ref _PureBlackWhiteMode, GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _PureBlackWhiteMode;
 
   /// <summary>
@@ -593,7 +549,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<BlackAndWhiteMode>(ref _NormalBlackWhiteMode, GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
 
   /// <summary>
@@ -606,7 +561,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _ForceDash, GetBackstageElement()?.ForceDash);
     set => UpdateField(ref _ForceDash, value);
   }
-
   private bool? _ForceDash;
 
   /// <summary>
@@ -619,7 +573,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _OleIcon, GetBackstageElement()?.OleIcon);
     set => UpdateField(ref _OleIcon, value);
   }
-
   private bool? _OleIcon;
 
   /// <summary>
@@ -632,7 +585,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Ole, GetBackstageElement()?.Ole);
     set => UpdateField(ref _Ole, value);
   }
-
   private bool? _Ole;
 
   /// <summary>
@@ -645,7 +597,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _PreferRelative, GetBackstageElement()?.PreferRelative);
     set => UpdateField(ref _PreferRelative, value);
   }
-
   private bool? _PreferRelative;
 
   /// <summary>
@@ -658,7 +609,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _ClipToWrap, GetBackstageElement()?.ClipToWrap);
     set => UpdateField(ref _ClipToWrap, value);
   }
-
   private bool? _ClipToWrap;
 
   /// <summary>
@@ -671,7 +621,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<bool>(ref _Clip, GetBackstageElement()?.Clip);
     set => UpdateField(ref _Clip, value);
   }
-
   private bool? _Clip;
 
   /// <summary>
@@ -684,7 +633,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty<Base64Binary>(ref _GfxData, GetBackstageElement()?.Gfxdata);
     set => UpdateField(ref _GfxData, value);
   }
-
   private Base64Binary? _GfxData;
 
   /// <summary>
@@ -697,7 +645,6 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
     get => GetProperty(ref _Points, GetBackstageElement()?.Points);
     set => UpdateField(ref _Points, value);
   }
-
   private string? _Points;
 
   /// <summary>
@@ -705,8 +652,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Path))]
-  public Path? Path { get => _Path; set => UpdateField(ref _Path, value); }
-
+  public Path? Path
+  {
+    get => GetElement<Path?, DXV.Path>(ref _Path, GetBackstageElement());
+    set => UpdateField(ref _Path, value);
+  }
   private Path? _Path;
 
   /// <summary>
@@ -714,8 +664,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Formulas))]
-  public Formulas? Formulas { get => _Formulas; set => UpdateField(ref _Formulas, value); }
-
+  public Formulas? Formulas
+  {
+    get => GetElement<Formulas?, DXV.Formulas>(ref _Formulas, GetBackstageElement());
+    set => UpdateField(ref _Formulas, value);
+  }
   private Formulas? _Formulas;
 
   /// <summary>
@@ -725,10 +678,9 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
-    get => _ShapeHandles;
+    get => GetElement<ShapeHandles?, DXV.ShapeHandles>(ref _ShapeHandles, GetBackstageElement());
     set => UpdateField(ref _ShapeHandles, value);
   }
-
   private ShapeHandles? _ShapeHandles;
 
   /// <summary>
@@ -736,8 +688,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
-
+  public Fill? Fill
+  {
+    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageElement());
+    set => UpdateField(ref _Fill, value);
+  }
   private Fill? _Fill;
 
   /// <summary>
@@ -745,8 +700,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Stroke))]
-  public Stroke? Stroke { get => _Stroke; set => UpdateField(ref _Stroke, value); }
-
+  public Stroke? Stroke
+  {
+    get => GetElement<Stroke?, DXV.Stroke>(ref _Stroke, GetBackstageElement());
+    set => UpdateField(ref _Stroke, value);
+  }
   private Stroke? _Stroke;
 
   /// <summary>
@@ -754,8 +712,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.Shadow))]
-  public Shadow? Shadow { get => _Shadow; set => UpdateField(ref _Shadow, value); }
-
+  public Shadow? Shadow
+  {
+    get => GetElement<Shadow?, DXV.Shadow>(ref _Shadow, GetBackstageElement());
+    set => UpdateField(ref _Shadow, value);
+  }
   private Shadow? _Shadow;
 
   /// <summary>
@@ -763,8 +724,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.TextBox))]
-  public TextBox? TextBox { get => _TextBox; set => UpdateField(ref _TextBox, value); }
-
+  public TextBox? TextBox
+  {
+    get => GetElement<TextBox?, DXV.TextBox>(ref _TextBox, GetBackstageElement());
+    set => UpdateField(ref _TextBox, value);
+  }
   private TextBox? _TextBox;
 
   /// <summary>
@@ -772,8 +736,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.TextPath))]
-  public TextPath? TextPath { get => _TextPath; set => UpdateField(ref _TextPath, value); }
-
+  public TextPath? TextPath
+  {
+    get => GetElement<TextPath?, DXV.TextPath>(ref _TextPath, GetBackstageElement());
+    set => UpdateField(ref _TextPath, value);
+  }
   private TextPath? _TextPath;
 
   /// <summary>
@@ -781,8 +748,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXV.ImageData))]
-  public ImageData? ImageData { get => _ImageData; set => UpdateField(ref _ImageData, value); }
-
+  public ImageData? ImageData
+  {
+    get => GetElement<ImageData?, DXV.ImageData>(ref _ImageData, GetBackstageElement());
+    set => UpdateField(ref _ImageData, value);
+  }
   private ImageData? _ImageData;
 
   /// <summary>
@@ -790,8 +760,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Skew))]
-  public Skew? Skew { get => _Skew; set => UpdateField(ref _Skew, value); }
-
+  public Skew? Skew
+  {
+    get => GetElement<Skew?, DXVO.Skew>(ref _Skew, GetBackstageElement());
+    set => UpdateField(ref _Skew, value);
+  }
   private Skew? _Skew;
 
   /// <summary>
@@ -799,8 +772,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Extrusion))]
-  public Extrusion? Extrusion { get => _Extrusion; set => UpdateField(ref _Extrusion, value); }
-
+  public Extrusion? Extrusion
+  {
+    get => GetElement<Extrusion?, DXVO.Extrusion>(ref _Extrusion, GetBackstageElement());
+    set => UpdateField(ref _Extrusion, value);
+  }
   private Extrusion? _Extrusion;
 
   /// <summary>
@@ -808,8 +784,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Callout))]
-  public Callout? Callout { get => _Callout; set => UpdateField(ref _Callout, value); }
-
+  public Callout? Callout
+  {
+    get => GetElement<Callout?, DXVO.Callout>(ref _Callout, GetBackstageElement());
+    set => UpdateField(ref _Callout, value);
+  }
   private Callout? _Callout;
 
   /// <summary>
@@ -817,8 +796,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Lock))]
-  public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
-
+  public Lock? Lock
+  {
+    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageElement());
+    set => UpdateField(ref _Lock, value);
+  }
   private Lock? _Lock;
 
   /// <summary>
@@ -826,8 +808,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.ClipPath))]
-  public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
-
+  public ClipPath? ClipPath
+  {
+    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageElement());
+    set => UpdateField(ref _ClipPath, value);
+  }
   private ClipPath? _ClipPath;
 
   /// <summary>
@@ -837,10 +822,9 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => _SignatureLine;
+    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageElement());
     set => UpdateField(ref _SignatureLine, value);
   }
-
   private SignatureLine? _SignatureLine;
 
   /// <summary>
@@ -848,8 +832,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.TextWrap))]
-  public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
-
+  public TextWrap? TextWrap
+  {
+    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageElement());
+    set => UpdateField(ref _TextWrap, value);
+  }
   private TextWrap? _TextWrap;
 
   /// <summary>
@@ -857,8 +844,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
-  public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
-
+  public bool? AnchorLock
+  {
+    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageElement());
+    set => UpdateField(ref _AnchorLock, value);
+  }
   private bool? _AnchorLock;
 
   /// <summary>
@@ -866,8 +856,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? TopBorder { get => _TopBorder; set => UpdateField(ref _TopBorder, value); }
-
+  public Border? TopBorder
+  {
+    get => GetElement<Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageElement());
+    set => UpdateField(ref _TopBorder, value);
+  }
   private Border? _TopBorder;
 
   /// <summary>
@@ -877,10 +870,9 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? BottomBorder
   {
-    get => _BottomBorder;
+    get => GetElement<Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageElement());
     set => UpdateField(ref _BottomBorder, value);
   }
-
   private Border? _BottomBorder;
 
   /// <summary>
@@ -888,8 +880,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? LeftBorder { get => _LeftBorder; set => UpdateField(ref _LeftBorder, value); }
-
+  public Border? LeftBorder
+  {
+    get => GetElement<Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageElement());
+    set => UpdateField(ref _LeftBorder, value);
+  }
   private Border? _LeftBorder;
 
   /// <summary>
@@ -897,8 +892,11 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? RightBorder { get => _RightBorder; set => UpdateField(ref _RightBorder, value); }
-
+  public Border? RightBorder
+  {
+    get => GetElement<Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageElement());
+    set => UpdateField(ref _RightBorder, value);
+  }
   private Border? _RightBorder;
 
   /// <summary>
@@ -906,7 +904,10 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVO.Ink))]
-  public Ink? Ink { get => _Ink; set => UpdateField(ref _Ink, value); }
-
+  public Ink? Ink
+  {
+    get => GetElement<Ink?, DXVO.Ink>(ref _Ink, GetBackstageElement());
+    set => UpdateField(ref _Ink, value);
+  }
   private Ink? _Ink;
 }

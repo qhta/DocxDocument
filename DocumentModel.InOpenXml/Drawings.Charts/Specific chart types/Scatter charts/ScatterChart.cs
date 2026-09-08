@@ -18,7 +18,6 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetProperty<ScatterStyle>(ref _ScatterStyle, GetBackstageElement()?.ScatterStyle);
     set => UpdateField(ref _ScatterStyle, value);
   }
-
   private ScatterStyle? _ScatterStyle;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
-
   private bool? _VaryColors;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetElement<ScatterChartSeriesList, DXDC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageElement());
     set => UpdateField(ref _ScatterChartSeries, value);
   }
-
   private ScatterChartSeriesList? _ScatterChartSeries;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value);
   }
-
   private AxisIds? _AxisIds;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
     get => GetElement<ScatterChartExtensionList, DXDC.ScatterChartExtensionList>(ref _ScatterChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _ScatterChartExtensionList, value);
   }
-
   private ScatterChartExtensionList? _ScatterChartExtensionList;
 }

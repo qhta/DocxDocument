@@ -12,6 +12,10 @@ public partial class Stretch : ModelElement<DXD.Stretch>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Stretch.FillRectangle))]
-  public RelativeRectangleType? FillRectangle { get => _FillRectangle; set => UpdateField(ref _FillRectangle, value); }
+  public RelativeRectangleType? FillRectangle
+  {
+    get => GetProperty(ref _FillRectangle, GetBackstageElement()?.FillRectangle);
+    set => UpdateField(ref _FillRectangle, value);
+  }
   private RelativeRectangleType? _FillRectangle;
 }

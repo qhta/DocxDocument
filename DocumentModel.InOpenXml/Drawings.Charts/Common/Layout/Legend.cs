@@ -18,7 +18,6 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetProperty<LegendPosition>(ref _LegendPosition, GetBackstageElement()?.LegendPosition);
     set => UpdateField(ref _LegendPosition, value);
   }
-
   private LegendPosition? _LegendPosition;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetElement<LegendEntries, DXDC.LegendEntry>(ref _LegendEntries, GetBackstageElement());
     set => UpdateField(ref _LegendEntries, value);
   }
-
   private LegendEntries? _LegendEntries;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value);
   }
-
   private Layout? _Layout;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetElement<bool?, DXDC.Overlay>(ref _Overlay, GetBackstageElement());
     set => UpdateField(ref _Overlay, value);
   }
-
   private bool? _Overlay;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 }

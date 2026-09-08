@@ -13,6 +13,10 @@ public partial class FilteredAreaSeries : ModelElement<DXO13DC.FilteredAreaSerie
   [DataMember]
   [OpenXmlType(typeof(DXO13DC.AreaChartSeries))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredAreaSeries.AreaChartSeries))]
-  public AreaChartSeries? AreaChartSeries { get => _AreaChartSeries; set => UpdateField(ref _AreaChartSeries, value); }
+  public AreaChartSeries? AreaChartSeries
+  {
+    get => GetProperty(ref _AreaChartSeries, GetBackstageElement()?.AreaChartSeries);
+    set => UpdateField(ref _AreaChartSeries, value);
+  }
   private AreaChartSeries? _AreaChartSeries;
 }

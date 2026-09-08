@@ -74,7 +74,11 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.RunFonts.AsciiTheme))]
-  public ThemeFont? AsciiTheme { get => GetProperty<ThemeFont>(ref _AsciiTheme, GetBackstageElement()?.AsciiTheme); set => UpdateField(ref _AsciiTheme, value); }
+  public ThemeFont? AsciiTheme
+  {
+    get => GetProperty<ThemeFont>(ref _AsciiTheme, GetBackstageElement()?.AsciiTheme);
+    set => UpdateField(ref _AsciiTheme, value);
+  }
   private ThemeFont? _AsciiTheme;
 
   /// <summary>

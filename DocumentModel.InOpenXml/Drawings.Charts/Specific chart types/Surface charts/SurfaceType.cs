@@ -18,7 +18,6 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
     get => GetElement<Byte?, DXDC.Thickness>(ref _Thickness, GetBackstageElement());
     set => UpdateField(ref _Thickness, value);
   }
-
   private Byte? _Thickness;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
     get => GetElement<ShapeProperties, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
     get => GetElement<PictureOptions, DXDC.PictureOptions>(ref _PictureOptions, GetBackstageElement());
     set => UpdateField(ref _PictureOptions, value);
   }
-
   private PictureOptions? _PictureOptions;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class SurfaceType: ModelElement<DXDC.SurfaceType>
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

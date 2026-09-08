@@ -256,7 +256,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXO13W.SdtRepeatedSectionItem))]
   public bool? IsRepeatedSectionItem
   {
-    get => _IsRepeatedSectionItem;
+    get => GetElement<bool?, DXO13W.SdtRepeatedSectionItem>(ref _IsRepeatedSectionItem, GetBackstageElement());
     set => UpdateField(ref _IsRepeatedSectionItem, value);
   }
   private bool? _IsRepeatedSectionItem;
@@ -292,7 +292,7 @@ public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryConte
   [OpenXmlElement(typeof(DXW.SdtContentComboBox))]
   public SdtContentComboBox? SdtContentComboBox
   {
-    get => _SdtContentComboBox;
+    get => GetElement<SdtContentComboBox?, DXW.SdtContentComboBox>(ref _SdtContentComboBox, GetBackstageElement());
     set => UpdateField(ref _SdtContentComboBox, value);
   }
   private SdtContentComboBox? _SdtContentComboBox;

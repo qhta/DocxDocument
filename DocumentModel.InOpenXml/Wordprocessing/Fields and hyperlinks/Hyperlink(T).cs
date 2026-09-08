@@ -12,7 +12,11 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.TargetFrame))]
-  public string? TargetFrame { get => _TargetFrame; set => UpdateField(ref _TargetFrame, value); }
+  public string? TargetFrame
+  {
+    get => GetProperty(ref _TargetFrame, GetBackstageElement(),"TargetFrame");
+    set => UpdateField(ref _TargetFrame, value);
+  }
   private string? _TargetFrame;
 
   /// <summary>
@@ -20,7 +24,11 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Tooltip))]
-  public string? Tooltip { get => _Tooltip; set => UpdateField(ref _Tooltip, value); }
+  public string? Tooltip
+  {
+    get => GetProperty(ref _Tooltip, GetBackstageElement(),"Tooltip");
+    set => UpdateField(ref _Tooltip, value);
+  }
   private string? _Tooltip;
 
   /// <summary>
@@ -28,7 +36,11 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.DocLocation))]
-  public string? DocLocation { get => _DocLocation; set => UpdateField(ref _DocLocation, value); }
+  public string? DocLocation
+  {
+    get => GetProperty(ref _DocLocation, GetBackstageElement(),"DocLocation");
+    set => UpdateField(ref _DocLocation, value);
+  }
   private string? _DocLocation;
 
   /// <summary>
@@ -36,7 +48,11 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.History))]
-  public bool? History { get => _History; set => UpdateField(ref _History, value); }
+  public bool? History
+  {
+    get => GetProperty(ref _History, GetBackstageElement(),"History");
+    set => UpdateField(ref _History, value);
+  }
   private bool? _History;
 
   /// <summary>
@@ -44,7 +60,11 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Anchor))]
-  public string? Anchor { get => _Anchor; set => UpdateField(ref _Anchor, value); }
+  public string? Anchor
+  {
+    get => GetProperty(ref _Anchor, GetBackstageElement(),"Anchor");
+    set => UpdateField(ref _Anchor, value);
+  }
   private string? _Anchor;
 
   /// <summary>
@@ -52,6 +72,10 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Id))]
-  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
+  public string? Id
+  {
+    get => GetProperty(ref _Id, GetBackstageElement(),"Id");
+    set => UpdateField(ref _Id, value);
+  }
   private string? _Id;
 }

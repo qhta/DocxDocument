@@ -47,7 +47,6 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value);
   }
-
   private Layout? _Layout;
 
   /// <summary>
@@ -60,7 +59,6 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<Charts, DXDC.BarChart>(ref _Charts, GetBackstageElement());
     set => UpdateField(ref _Charts, value);
   }
-
   private Charts? _Charts;
 
   /// <summary>
@@ -73,7 +71,6 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<AxisList, DXDC.DateAxis>(ref _Axes, GetBackstageElement());
     set => UpdateField(ref _Axes, value);
   }
-
   private AxisList? _Axes;
 
   /// <summary>
@@ -86,7 +83,6 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<DataTable, DXDC.DataTable>(ref _DataTable, GetBackstageElement());
     set => UpdateField(ref _DataTable, value);
   }
-
   private DataTable? _DataTable;
 
   /// <summary>
@@ -99,7 +95,6 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<ShapeProperties, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -112,6 +107,5 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

@@ -49,7 +49,11 @@ public partial class VmlColor : ModelElement
   /// </remarks>
   [DataMember]
   [OpenXmlNotMapped]
-  public HexColor? Value { get => _Value; set => UpdateField(ref _Value, value); }
+  public HexColor? Value
+  {
+    get => _Value;
+    set => UpdateField(ref _Value, value);
+  }
   private HexColor? _Value;
 
   /// <summary>
@@ -58,7 +62,11 @@ public partial class VmlColor : ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
+  public string? Name
+  {
+    get => _Name;
+    set => UpdateField(ref _Name, value);
+  }
   private string? _Name;
 
   /// <summary>

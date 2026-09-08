@@ -26,7 +26,6 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value);
   }
-
   private string? _Macro;
 
   /// <summary>
@@ -39,7 +38,6 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
-
   private bool? _Published;
 
   /// <summary>
@@ -53,7 +51,6 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
       ref _NonVisualGraphicFrameProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualGraphicFrameProperties, value);
   }
-
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
 
   /// <summary>
@@ -66,7 +63,6 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
     get => GetElement<Transform, DXDCD.Transform>(ref _Transform, GetBackstageElement());
     set => UpdateField(ref _Transform, value);
   }
-
   private Transform? _Transform;
 
   /// <summary>
@@ -79,6 +75,5 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
     get => GetElement<Graphic, DXD.Graphic>(ref _Graphic, GetBackstageElement());
     set => UpdateField(ref _Graphic, value);
   }
-
   private Graphic? _Graphic;
 }

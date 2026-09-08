@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.FilteredSurfaceSeries))]
 [DataContract]
 [XmlRoot("FilteredSurfaceSeries", Namespace = "DocumentModel.Drawings.Charts")]
-public partial class FilteredSurfaceSeries : ModelElement<DXDC.SurfaceChartSeries>
+public partial class FilteredSurfaceSeries : ModelElement<DXO13DC.FilteredSurfaceSeries>
 {
   /// <summary>
   ///   Surface chart series associated with the filtered surface series.
@@ -13,6 +13,10 @@ public partial class FilteredSurfaceSeries : ModelElement<DXDC.SurfaceChartSerie
   [DataMember]
   [OpenXmlType(typeof(DXO13DC.SurfaceChartSeries))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredSurfaceSeries.SurfaceChartSeries))]
-  public SurfaceChartSeries? SurfaceChartSeries { get => _SurfaceChartSeries; set => UpdateField(ref _SurfaceChartSeries, value); }
+  public SurfaceChartSeries? SurfaceChartSeries
+  {
+    get => GetProperty(ref _SurfaceChartSeries, GetBackstageElement()?.SurfaceChartSeries);
+    set => UpdateField(ref _SurfaceChartSeries, value);
+  }
   private SurfaceChartSeries? _SurfaceChartSeries;
 }

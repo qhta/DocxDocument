@@ -12,7 +12,11 @@ public partial class RelativeOffset : ModelElement<DXD.RelativeOffset>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeOffset.OffsetX))]
-  public Int32? OffsetX { get => _OffsetX; set => UpdateField(ref _OffsetX, value); }
+  public Int32? OffsetX
+  {
+    get => GetProperty(ref _OffsetX, GetBackstageElement()?.OffsetX);
+    set => UpdateField(ref _OffsetX, value);
+  }
   private Int32? _OffsetX;
 
   /// <summary>
@@ -20,6 +24,10 @@ public partial class RelativeOffset : ModelElement<DXD.RelativeOffset>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeOffset.OffsetY))]
-  public Int32? OffsetY { get => _OffsetY; set => UpdateField(ref _OffsetY, value); }
+  public Int32? OffsetY
+  {
+    get => GetProperty(ref _OffsetY, GetBackstageElement()?.OffsetY);
+    set => UpdateField(ref _OffsetY, value);
+  }
   private Int32? _OffsetY;
 }

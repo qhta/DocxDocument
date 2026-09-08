@@ -12,7 +12,11 @@ public partial class SdtListItem : ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty("DisplayText")]
- public string? DisplayText { get => _DisplayText; set => UpdateField(ref _DisplayText, value); }
+ public string? DisplayText
+ {
+   get => GetProperty(ref _DisplayText, GetBackstageElement(), "DisplayText");
+   set => UpdateField(ref _DisplayText, value);
+ }
  private string? _DisplayText;
 
   /// <summary>
@@ -20,6 +24,10 @@ public partial class SdtListItem : ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty("Val")]
- public string? Value { get => _Value; set => UpdateField(ref _Value, value); }
+ public string? Value
+ {
+   get => GetProperty(ref _Value, GetBackstageElement(), "Val");
+   set => UpdateField(ref _Value, value);
+ }
  private string? _Value;
 }

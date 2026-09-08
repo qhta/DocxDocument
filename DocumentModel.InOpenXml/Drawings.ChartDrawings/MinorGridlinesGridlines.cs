@@ -18,7 +18,6 @@ public partial class MinorGridlinesGridlines: ModelElement<DXO16DCD.MinorGridlin
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class MinorGridlinesGridlines: ModelElement<DXO16DCD.MinorGridlin
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

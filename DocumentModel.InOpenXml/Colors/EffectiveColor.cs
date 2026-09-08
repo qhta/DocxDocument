@@ -76,8 +76,6 @@ public partial class EffectiveColor : ModelElement
   /// </remarks>
   public Percentage? Alpha { get; set; }
 
-
-
   /// <summary>
   /// Gets or sets the red component of the color as a double value between 0 and 1.
   /// </summary>
@@ -101,7 +99,6 @@ public partial class EffectiveColor : ModelElement
     get => Green.AsDouble();
     set => Green = new Percentage(value);
   }
-
 
   /// <summary>
   /// Gets or sets the blue component of the color as a double value between 0 and 1.

@@ -18,10 +18,9 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXD.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => _NonVisualDrawingProperties;
+    get => GetElement<NonVisualDrawingProperties?, DXD.NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
-
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
     get => GetProperty<NonVisualGraphicFrameProperties>(ref _NonVisualGraphicFrameProperties, GetBackstageElement()?.NonVisualGraphicFrameProperties);
     set => UpdateField(ref _NonVisualGraphicFrameProperties, value);
   }
-
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
 
   /// <summary>
@@ -47,7 +45,6 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value);
   }
-
   private Transform2D? _Transform2D;
 
   /// <summary>
@@ -60,7 +57,6 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
     get => GetProperty<Graphic>(ref _Graphic, GetBackstageElement()?.Graphic);
     set => UpdateField(ref _Graphic, value);
   }
-
   private Graphic? _Graphic;
 
   /// <summary>
@@ -70,9 +66,8 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList;
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

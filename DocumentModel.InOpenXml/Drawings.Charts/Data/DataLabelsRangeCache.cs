@@ -20,7 +20,6 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
     get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
-
   private UInt32? _PointCount;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
     get => GetElement<StringPoints, DXDC.StringPoint>(ref _StringPoints, GetBackstageElement());
     set => UpdateField(ref _StringPoints, value);
   }
-
   private StringPoints? _StringPoints;
 
   /// <summary>
@@ -46,6 +44,5 @@ public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeC
     get => GetElement<StrDataExtension, DXDC.StrDataExtensionList>(ref _StrDataExtension, GetBackstageElement());
     set => UpdateField(ref _StrDataExtension, value);
   }
-
   private StrDataExtension? _StrDataExtension;
 }

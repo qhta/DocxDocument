@@ -12,7 +12,11 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.Scene3D.Camera))]
-  public Camera? Camera { get => _Camera; set => UpdateField(ref _Camera, value); }
+  public Camera? Camera
+  {
+    get => GetProperty(ref _Camera, GetBackstageElement()?.Camera);
+    set => UpdateField(ref _Camera, value);
+  }
   private Camera? _Camera;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.Scene3D.LightRig))]
-  public LightRig? LightRig { get => _LightRig; set => UpdateField(ref _LightRig, value); }
+  public LightRig? LightRig
+  {
+    get => GetProperty(ref _LightRig, GetBackstageElement()?.LightRig);
+    set => UpdateField(ref _LightRig, value);
+  }
   private LightRig? _LightRig;
 
   /// <summary>
@@ -28,7 +36,11 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(typeof(DXDD.Scene3D), nameof(DXDD.Scene3D.Backdrop))]
-  public Backdrop? Backdrop { get => _Backdrop; set => UpdateField(ref _Backdrop, value); }
+  public Backdrop? Backdrop
+  {
+    get => _Backdrop;
+    set => UpdateField(ref _Backdrop, value);
+  }
   private Backdrop? _Backdrop;
 
   /// <summary>
@@ -36,6 +48,10 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// </summary>
   [DataMember]
   [OpenXmlProperty(typeof(DXDD.Scene3D), nameof(DXDD.Scene3D.ExtensionList))]
-  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+  public ExtensionList? ExtensionList
+  {
+    get => _ExtensionList;
+    set => UpdateField(ref _ExtensionList, value);
+  }
   private ExtensionList? _ExtensionList;
 }

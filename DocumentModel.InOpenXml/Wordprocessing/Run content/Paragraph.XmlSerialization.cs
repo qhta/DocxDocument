@@ -24,5 +24,4 @@ public partial class Paragraph: IXmlSerializableObject
     return false;
   }
 
-
 }

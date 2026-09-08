@@ -39,7 +39,7 @@ public partial class LatentStyles:
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultLockedState))]
   public bool? DefaultLockedState
   {
-    get => _DefaultLockedState;
+    get => GetProperty(ref _DefaultLockedState, GetBackstageElement()?.DefaultLockedState);
     set => UpdateField(ref _DefaultLockedState, value);
   }
   private bool? _DefaultLockedState;
@@ -51,7 +51,7 @@ public partial class LatentStyles:
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultUiPriority))]
   public Int32? DefaultUiPriority
   {
-    get => _DefaultUiPriority;
+    get => GetProperty(ref _DefaultUiPriority, GetBackstageElement()?.DefaultUiPriority);
     set => UpdateField(ref _DefaultUiPriority, value);
   }
   private Int32? _DefaultUiPriority;
@@ -63,7 +63,7 @@ public partial class LatentStyles:
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultSemiHidden))]
   public bool? DefaultSemiHidden
   {
-    get => _DefaultSemiHidden;
+    get => GetProperty(ref _DefaultSemiHidden, GetBackstageElement()?.DefaultSemiHidden);
     set => UpdateField(ref _DefaultSemiHidden, value);
   }
   private bool? _DefaultSemiHidden;
@@ -75,7 +75,7 @@ public partial class LatentStyles:
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultUnhideWhenUsed))]
   public bool? DefaultUnhideWhenUsed
   {
-    get => _DefaultUnhideWhenUsed;
+    get => GetProperty(ref _DefaultUnhideWhenUsed, GetBackstageElement()?.DefaultUnhideWhenUsed);
     set => UpdateField(ref _DefaultUnhideWhenUsed, value);
   }
   private bool? _DefaultUnhideWhenUsed;
@@ -87,7 +87,7 @@ public partial class LatentStyles:
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultPrimaryStyle))]
   public bool? DefaultPrimaryStyle
   {
-    get => _DefaultPrimaryStyle;
+    get => GetProperty(ref _DefaultPrimaryStyle, GetBackstageElement()?.DefaultPrimaryStyle);
     set => UpdateField(ref _DefaultPrimaryStyle, value);
   }
   private bool? _DefaultPrimaryStyle;

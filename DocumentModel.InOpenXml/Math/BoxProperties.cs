@@ -20,7 +20,6 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<bool>(ref _OperatorEmulator, GetBackstageElement()?.OperatorEmulator);
     set => UpdateField(ref _OperatorEmulator, value);
   }
-
   private bool? _OperatorEmulator;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<bool>(ref _NoBreak, GetBackstageElement()?.NoBreak);
     set => UpdateField(ref _NoBreak, value);
   }
-
   private bool? _NoBreak;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<bool>(ref _Differential, GetBackstageElement()?.Differential);
     set => UpdateField(ref _Differential, value);
   }
-
   private bool? _Differential;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<Break>(ref _Break, GetBackstageElement()?.Break);
     set => UpdateField(ref _Break, value);
   }
-
   private Break? _Break;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<bool>(ref _Alignment, GetBackstageElement()?.Alignment);
     set => UpdateField(ref _Alignment, value);
   }
-
   private bool? _Alignment;
 
   /// <summary>
@@ -85,6 +80,5 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

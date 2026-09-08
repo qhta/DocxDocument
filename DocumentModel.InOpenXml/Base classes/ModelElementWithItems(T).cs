@@ -18,7 +18,6 @@ public abstract class ModelElementWithItems<OpenXmlType> : ModelElement<OpenXmlT
   /// </summary>
   protected ContentItemsCollection? _Items;
 
-
   /// <summary>
   /// Adds a new ModelElement to the paragraph's items collection.
   /// </summary>

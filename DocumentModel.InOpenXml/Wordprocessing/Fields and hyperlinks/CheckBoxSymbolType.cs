@@ -19,7 +19,6 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
     get => GetProperty(ref _Font, GetBackstageElement()?.Font);
     set => UpdateField(ref _Font, value);
   }
-
   private string? _Font;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
     get => GetProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private HexChar? _Val;
 }

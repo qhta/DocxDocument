@@ -18,7 +18,6 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
     get => GetProperty<ParameterId>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private ParameterId? _Type;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private string? _Val;
 }

@@ -19,7 +19,6 @@ public partial class DocPart: ModelElement<DXW.DocPart>
     get => GetProperty<DocPartProperties>(ref _DocPartProperties, GetBackstageElement()?.DocPartProperties);
     set => UpdateField(ref _DocPartProperties, value);
   }
-
   private DocPartProperties? _DocPartProperties;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class DocPart: ModelElement<DXW.DocPart>
     get => GetProperty<DocPartBody>(ref _DocPartBody, GetBackstageElement()?.DocPartBody);
     set => UpdateField(ref _DocPartBody, value);
   }
-
   private DocPartBody? _DocPartBody;
 }

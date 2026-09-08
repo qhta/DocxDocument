@@ -20,15 +20,22 @@ public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10D
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ApplicationNonVisualDrawingProperties.Macro))]
-  public string? Macro { get => GetProperty(ref _Macro, GetBackstageElement()?.Macro); set => UpdateField(ref _Macro, value); }
-
+  public string? Macro
+  {
+    get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
+    set => UpdateField(ref _Macro, value);
+  }
   private string? _Macro;
+
   /// <summary>
   /// Specifies the published.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10DCD.ApplicationNonVisualDrawingProperties.Published))]
-  public bool? Published { get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published); set => UpdateField(ref _Published, value); }
-
+  public bool? Published
+  {
+    get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
+    set => UpdateField(ref _Published, value);
+  }
   private bool? _Published;
 }

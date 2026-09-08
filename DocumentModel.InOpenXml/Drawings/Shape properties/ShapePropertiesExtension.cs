@@ -15,10 +15,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? HiddenFillProperties
   {
-    get => _HiddenFillProperties;
+    get => GetElement<Fill?, DXV.Fill>(ref _HiddenFillProperties, GetBackstageElement());
     set => UpdateField(ref _HiddenFillProperties, value);
   }
-
   private Fill? _HiddenFillProperties;
 
   /// <summary>
@@ -28,10 +27,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXO10D.HiddenLineProperties))]
   public HiddenLineProperties? HiddenLineProperties
   {
-    get => _HiddenLineProperties;
+    get => GetElement<HiddenLineProperties?, DXO10D.HiddenLineProperties>(ref _HiddenLineProperties, GetBackstageElement());
     set => UpdateField(ref _HiddenLineProperties, value);
   }
-
   private HiddenLineProperties? _HiddenLineProperties;
 
   /// <summary>
@@ -41,10 +39,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXO10D.HiddenEffectsProperties))]
   public HiddenEffectsProperties? HiddenEffectsProperties
   {
-    get => _HiddenEffectsProperties;
+    get => GetElement<HiddenEffectsProperties?, DXO10D.HiddenEffectsProperties>(ref _HiddenEffectsProperties, GetBackstageElement());
     set => UpdateField(ref _HiddenEffectsProperties, value);
   }
-
   private HiddenEffectsProperties? _HiddenEffectsProperties;
 
   /// <summary>
@@ -54,10 +51,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXO10D.HiddenScene3D))]
   public HiddenScene3D? HiddenScene3D
   {
-    get => _HiddenScene3D;
+    get => GetElement<HiddenScene3D?, DXO10D.HiddenScene3D>(ref _HiddenScene3D, GetBackstageElement());
     set => UpdateField(ref _HiddenScene3D, value);
   }
-
   private HiddenScene3D? _HiddenScene3D;
 
   /// <summary>
@@ -67,10 +63,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXO10D.HiddenShape3D))]
   public HiddenShape3D? HiddenShape3D
   {
-    get => _HiddenShape3D;
+    get => GetElement<HiddenShape3D?, DXO10D.HiddenShape3D>(ref _HiddenShape3D, GetBackstageElement());
     set => UpdateField(ref _HiddenShape3D, value);
   }
-
   private HiddenShape3D? _HiddenShape3D;
 
   /// <summary>
@@ -80,10 +75,9 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
   [OpenXmlElement(typeof(DXO10D.ShadowObscured))]
   public bool? ShadowObscured
   {
-    get => _ShadowObscured;
+    get => GetElement<bool?, DXO10D.ShadowObscured>(ref _ShadowObscured, GetBackstageElement());
     set => UpdateField(ref _ShadowObscured, value);
   }
-
   private bool? _ShadowObscured;
 
   /// <summary>
@@ -96,6 +90,5 @@ public partial class ShapePropertiesExtension: ModelElement<DXD.ShapePropertiesE
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
-
   private UriString? _Uri;
 }

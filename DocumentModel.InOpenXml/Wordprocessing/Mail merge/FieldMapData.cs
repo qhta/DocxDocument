@@ -19,7 +19,6 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<MailMergeOdsoField?, DXW.MailMergeFieldType>(ref _MailMergeFieldType, GetBackstageElement());
     set => UpdateField(ref _MailMergeFieldType, value);
   }
-
   private MailMergeOdsoField? _MailMergeFieldType;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<string, DXW.Name>(ref _Name, GetBackstageElement());
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<string, DXW.MappedName>(ref _MappedName, GetBackstageElement());
     set => UpdateField(ref _MappedName, value);
   }
-
   private string? _MappedName;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<UInt16?, DXW.ColumnIndex>(ref _ColumnIndex, GetBackstageElement());
     set => UpdateField(ref _ColumnIndex, value);
   }
-
   private UInt16? _ColumnIndex;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<string, DXW.LanguageId>(ref _LanguageId, GetBackstageElement());
     set => UpdateField(ref _LanguageId, value);
   }
-
   private string? _LanguageId;
 
   /// <summary>
@@ -84,6 +79,5 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
     get => GetElement<bool?, DXW.DynamicAddress>(ref _DynamicAddress, GetBackstageElement());
     set => UpdateField(ref _DynamicAddress, value);
   }
-
   private bool? _DynamicAddress;
 }

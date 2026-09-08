@@ -15,8 +15,11 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10D.CameraTool))]
-  public CameraTool? CameraTool { get => _CameraTool; set => UpdateField(ref _CameraTool, value); }
-
+  public CameraTool? CameraTool
+  {
+    get => GetElement<CameraTool?, DXO10D.CameraTool>(ref _CameraTool, GetBackstageElement());
+    set => UpdateField(ref _CameraTool, value);
+  }
   private CameraTool? _CameraTool;
 
   /// <summary>
@@ -26,10 +29,9 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => _SignatureLine;
+    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageElement());
     set => UpdateField(ref _SignatureLine, value);
   }
-
   private SignatureLine? _SignatureLine;
 
   /// <summary>
@@ -39,10 +41,9 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.ObjectProperties))]
   public ObjectProperties? ObjectProperties
   {
-    get => _ObjectProperties;
+    get => GetElement<ObjectProperties?, DXO13D.ObjectProperties>(ref _ObjectProperties, GetBackstageElement());
     set => UpdateField(ref _ObjectProperties, value);
   }
-
   private ObjectProperties? _ObjectProperties;
 
   /// <summary>
@@ -52,10 +53,9 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO21DL.LiveFeedProperties))]
   public LiveFeedProperties? LiveFeedProperties
   {
-    get => _LiveFeedProperties;
+    get => GetElement<LiveFeedProperties?, DXO21DL.LiveFeedProperties>(ref _LiveFeedProperties, GetBackstageElement());
     set => UpdateField(ref _LiveFeedProperties, value);
   }
-
   private LiveFeedProperties? _LiveFeedProperties;
 
   /// <summary>
@@ -68,6 +68,5 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
-
   private UriString? _Uri;
 }

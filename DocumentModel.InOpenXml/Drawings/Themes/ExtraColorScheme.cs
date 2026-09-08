@@ -18,7 +18,6 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
     get => GetProperty<ColorScheme>(ref _ColorScheme, GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value);
   }
-
   private ColorScheme? _ColorScheme;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
     get => GetProperty<ColorMap>(ref _ColorMap, GetBackstageElement()?.ColorMap);
     set => UpdateField(ref _ColorMap, value);
   }
-
   private ColorMap? _ColorMap;
 }

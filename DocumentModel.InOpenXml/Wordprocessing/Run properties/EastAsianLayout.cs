@@ -19,7 +19,6 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
     get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private Int32? _Id;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
     get => GetProperty<bool>(ref _Combine, GetBackstageElement()?.Combine);
     set => UpdateField(ref _Combine, value);
   }
-
   private bool? _Combine;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
     get => GetProperty<CombineBracket>(ref _CombineBrackets, GetBackstageElement()?.CombineBrackets);
     set => UpdateField(ref _CombineBrackets, value);
   }
-
   private CombineBracket? _CombineBrackets;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
     get => GetProperty<bool>(ref _Vertical, GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value);
   }
-
   private bool? _Vertical;
 
   /// <summary>
@@ -71,6 +67,5 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
     get => GetProperty<bool>(ref _VerticalCompress, GetBackstageElement()?.VerticalCompress);
     set => UpdateField(ref _VerticalCompress, value);
   }
-
   private bool? _VerticalCompress;
 }

@@ -79,7 +79,6 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
     get => _ColorTransformations is not null && _ColorTransformations.Any() ? _ColorTransformations : null;
     set => _ColorTransformations = value;
   }
-
   private DMD.ColorTransformations? _ColorTransformations;
 
   /// <summary>

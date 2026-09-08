@@ -19,7 +19,6 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
     get => GetProperty<WordColor>(ref _Color, GetBackstageElement()?.Color);
     set => UpdateField(ref _Color, value);
   }
-
   private WordColor? _Color;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
     get => GetProperty<DMV.Background>(ref _Background, GetBackstageElement()?.Background);
     set => UpdateField(ref _Background, value);
   }
-
   private DMV.Background? _Background;
 }

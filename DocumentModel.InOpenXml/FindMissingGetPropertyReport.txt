@@ -4,9 +4,6 @@ AdjustHandleList (Drawings\Adjust handles\AdjustHandleList.cs)
 AlternateContent (Wordprocessing\Common\AlternateContent.cs)
   - Fallback
 
-Arc (Vml\Arc.cs)
-  - AnchorLock, BottomBorder, Callout, ClipPath, Extrusion, Fill, Formulas, ImageData, LeftBorder, Lock, Path, RightBorder, Shadow, ShapeHandles, SignatureLine, Skew, Stroke, TextBox, TextPath, TextWrap, TopBorder
-
 Area3DChartExtension (Drawings.Charts\Specific chart types\Area charts\Area3DChartExtension.cs)
   - FilteredAreaSeries
 

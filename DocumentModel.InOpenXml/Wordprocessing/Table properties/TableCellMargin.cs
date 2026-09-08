@@ -26,7 +26,6 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _TopMargin, GetBackstageElement()?.TopMargin);
     set => UpdateField(ref _TopMargin, value);
   }
-
   private TableMeasure? _TopMargin;
 
   /// <summary>
@@ -39,7 +38,6 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _LeftMargin, GetBackstageElement()?.LeftMargin);
     set => UpdateField(ref _LeftMargin, value);
   }
-
   private TableMeasure? _LeftMargin;
 
   /// <summary>
@@ -53,7 +51,6 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _StartMargin, GetBackstageElement()?.StartMargin);
     set => UpdateField(ref _StartMargin, value);
   }
-
   private TableMeasure? _StartMargin;
 
   /// <summary>
@@ -66,7 +63,6 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _BottomMargin, GetBackstageElement()?.BottomMargin);
     set => UpdateField(ref _BottomMargin, value);
   }
-
   private TableMeasure? _BottomMargin;
 
   /// <summary>
@@ -79,7 +75,6 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _RightMargin, GetBackstageElement()?.RightMargin);
     set => UpdateField(ref _RightMargin, value);
   }
-
   private TableMeasure? _RightMargin;
 
   /// <summary>
@@ -93,6 +88,5 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
     get => GetProperty<TableMeasure>(ref _EndMargin, GetBackstageElement()?.EndMargin);
     set => UpdateField(ref _EndMargin, value);
   }
-
   private TableMeasure? _EndMargin;
 }

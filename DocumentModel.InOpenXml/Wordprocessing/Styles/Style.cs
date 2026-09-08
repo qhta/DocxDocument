@@ -16,7 +16,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Type))]
-  public StyleType? Type { get => _Type; set => UpdateField(ref _Type, value); }
+  public StyleType? Type
+  {
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+    set => UpdateField(ref _Type, value);
+  }
   private StyleType? _Type;
 
   /// <summary>
@@ -24,7 +28,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
-  public string? StyleId { get => _StyleId; set => UpdateField(ref _StyleId, value); }
+  public string? StyleId
+  {
+    get => GetProperty(ref _StyleId, GetBackstageElement()?.StyleId);
+    set => UpdateField(ref _StyleId, value);
+  }
   private string? _StyleId;
 
   /// <summary>
@@ -32,7 +40,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
-  public string? StyleName { get => _StyleName; set => UpdateField(ref _StyleName, value); }
+  public string? StyleName
+  {
+    get => GetProperty(ref _StyleName, GetBackstageElement()?.StyleName);
+    set => UpdateField(ref _StyleName, value);
+  }
   private string? _StyleName;
 
   /// <summary>
@@ -40,7 +52,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Default))]
-  public bool? IsDefault { get => _IsDefault; set => UpdateField(ref _IsDefault, value); }
+  public bool? IsDefault
+  {
+    get => GetProperty(ref _IsDefault, GetBackstageElement()?.Default);
+    set => UpdateField(ref _IsDefault, value);
+  }
   private bool? _IsDefault;
 
   /// <summary>
@@ -48,7 +64,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.CustomStyle))]
-  public bool? IsCustom { get => _IsCustom; set => UpdateField(ref _IsCustom, value); }
+  public bool? IsCustom
+  {
+    get => GetProperty(ref _IsCustom, GetBackstageElement()?.CustomStyle);
+    set => UpdateField(ref _IsCustom, value);
+  }
   private bool? _IsCustom;
 
   /// <summary>
@@ -56,7 +76,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
-  public string? BasedOn { get => _BasedOn; set => UpdateField(ref _BasedOn, value); }
+  public string? BasedOn
+  {
+    get => GetProperty(ref _BasedOn, GetBackstageElement()?.BasedOn);
+    set => UpdateField(ref _BasedOn, value);
+  }
   private string? _BasedOn;
 
   /// <summary>
@@ -64,7 +88,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
-  public string? NextParagraphStyle { get => _NextParagraphStyle; set => UpdateField(ref _NextParagraphStyle, value); }
+  public string? NextParagraphStyle
+  {
+    get => GetProperty(ref _NextParagraphStyle, GetBackstageElement()?.NextParagraphStyle);
+    set => UpdateField(ref _NextParagraphStyle, value);
+  }
   private string? _NextParagraphStyle;
 
   /// <summary>
@@ -72,7 +100,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
-  public string? LinkedStyle { get => _LinkedStyle; set => UpdateField(ref _LinkedStyle, value); }
+  public string? LinkedStyle
+  {
+    get => GetProperty(ref _LinkedStyle, GetBackstageElement()?.LinkedStyle);
+    set => UpdateField(ref _LinkedStyle, value);
+  }
   private string? _LinkedStyle;
 
   /// <summary>
@@ -81,7 +113,11 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.AutoRedefine))]
   [DefaultValue(false)]
-  public Boolean? IsAutoRedefined { get => _IsAutoRedefined; set => UpdateField(ref _IsAutoRedefined, value); }
+  public Boolean? IsAutoRedefined
+  {
+    get => GetProperty(ref _IsAutoRedefined, GetBackstageElement()?.AutoRedefine);
+    set => UpdateField(ref _IsAutoRedefined, value);
+  }
   private Boolean? _IsAutoRedefined;
 
   /// <summary>
@@ -90,7 +126,11 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlLoadData(nameof(LoadStyleHide))]
   [OpenXmlUpdateData(nameof(UpdateStyleHide))]
-  public StyleHide? IsHidden { get => _IsHidden; set => UpdateField(ref _IsHidden, value); }
+  public StyleHide? IsHidden
+  {
+    get => _IsHidden;
+    set => UpdateField(ref _IsHidden, value);
+  }
   private StyleHide? _IsHidden;
 
   /// <summary>
@@ -153,7 +193,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.UIPriority))]
-  public Int32? UIPriority { get => _UIPriority; set => UpdateField(ref _UIPriority, value); }
+  public Int32? UIPriority
+  {
+    get => GetProperty(ref _UIPriority, GetBackstageElement()?.UIPriority);
+    set => UpdateField(ref _UIPriority, value);
+  }
   private Int32? _UIPriority;
 
   /// <summary>
@@ -162,7 +206,11 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PrimaryStyle))]
   [DefaultValue(false)]
-  public Boolean? IsPrimary { get => _IsPrimary; set => UpdateField(ref _IsPrimary, value); }
+  public Boolean? IsPrimary
+  {
+    get => GetProperty(ref _IsPrimary, GetBackstageElement()?.PrimaryStyle);
+    set => UpdateField(ref _IsPrimary, value);
+  }
   private Boolean? _IsPrimary;
 
   /// <summary>
@@ -171,7 +219,11 @@ public partial class Style : ModelElement<DXW.Style>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Locked))]
   [DefaultValue(false)]
-  public Boolean? IsLocked { get => _IsLocked; set => UpdateField(ref _IsLocked, value); }
+  public Boolean? IsLocked
+  {
+    get => GetProperty(ref _IsLocked, GetBackstageElement()?.Locked);
+    set => UpdateField(ref _IsLocked, value);
+  }
   private Boolean? _IsLocked;
 
   /// <summary>
@@ -179,9 +231,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Personal))]
-  public Boolean? IsPersonal { get => _IsPersonal; set => UpdateField(ref _IsPersonal, value); }
-
-  [DefaultValue(false)]
+  public Boolean? IsPersonal
+  {
+    get => GetProperty(ref _IsPersonal, GetBackstageElement()?.Personal);
+    set => UpdateField(ref _IsPersonal, value);
+  }
   private Boolean? _IsPersonal;
 
   /// <summary>
@@ -189,8 +243,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalCompose))]
-  [DefaultValue(false)]
-  public Boolean? IsPersonalCompose { get => _IsPersonalCompose; set => UpdateField(ref _IsPersonalCompose, value); }
+  public Boolean? IsPersonalCompose
+  {
+    get => GetProperty(ref _IsPersonalCompose, GetBackstageElement()?.PersonalCompose);
+    set => UpdateField(ref _IsPersonalCompose, value);
+  }
   private Boolean? _IsPersonalCompose;
 
   /// <summary>
@@ -198,8 +255,11 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.PersonalReply))]
-  [DefaultValue(false)]
-  public Boolean? IsPersonalReply { get => _IsPersonalReply; set => UpdateField(ref _IsPersonalReply, value); }
+  public Boolean? IsPersonalReply
+  {
+    get => GetProperty(ref _IsPersonalReply, GetBackstageElement()?.PersonalReply);
+    set => UpdateField(ref _IsPersonalReply, value);
+  }
   private Boolean? _IsPersonalReply;
 
   /// <summary>
@@ -207,8 +267,13 @@ public partial class Style : ModelElement<DXW.Style>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.Style.Rsid))]
-  public HexInt? Rsid { get => _Rsid; set => UpdateField(ref _Rsid, value); }
+  public HexInt? Rsid
+  {
+    get => GetProperty(ref _Rsid, GetBackstageElement()?.Rsid);
+    set => UpdateField(ref _Rsid, value);
+  }
   private HexInt? _Rsid;
+
   ///// <summary>
   ///// GroupStyle paragraph properties, specifying formatting for paragraphs in the style.
   ///// </summary>

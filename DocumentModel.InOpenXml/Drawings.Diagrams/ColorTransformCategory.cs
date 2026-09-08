@@ -18,7 +18,6 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private string? _Type;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
     get => GetProperty<uint>(ref _Priority, GetBackstageElement()?.Priority);
     set => UpdateField(ref _Priority, value);
   }
-
   private UInt32? _Priority;
 }

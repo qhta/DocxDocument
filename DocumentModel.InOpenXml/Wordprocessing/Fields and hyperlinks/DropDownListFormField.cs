@@ -13,7 +13,11 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DropDownListSelection))]
-  public Int32? DropDownListSelection { get => GetProperty<int>(ref _DropDownListSelection, GetBackstageElement()?.DropDownListSelection); set => UpdateField(ref _DropDownListSelection, value); }
+  public Int32? DropDownListSelection
+  {
+    get => GetProperty<int>(ref _DropDownListSelection, GetBackstageElement()?.DropDownListSelection);
+    set => UpdateField(ref _DropDownListSelection, value);
+  }
   private Int32? _DropDownListSelection;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DefaultDropDownListItemIndex))]
-  public Int32? DefaultDropDownListItemIndex { get => GetProperty<int>(ref _DefaultDropDownListItemIndex, GetBackstageElement()?.DefaultDropDownListItemIndex); set => UpdateField(ref _DefaultDropDownListItemIndex, value); }
+  public Int32? DefaultDropDownListItemIndex
+  {
+    get => GetProperty<int>(ref _DefaultDropDownListItemIndex, GetBackstageElement()?.DefaultDropDownListItemIndex);
+    set => UpdateField(ref _DefaultDropDownListItemIndex, value);
+  }
   private Int32? _DefaultDropDownListItemIndex;
 
   /// <summary>

@@ -12,7 +12,11 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
- public ParagraphProperties? ParagraphProperties { get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties); set => UpdateField(ref _ParagraphProperties, value); }
+ public ParagraphProperties? ParagraphProperties
+ {
+   get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties);
+   set => UpdateField(ref _ParagraphProperties, value);
+ }
  private ParagraphProperties? _ParagraphProperties;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Run))]
- public Run? Run { get => _Run; set => UpdateField(ref _Run, value); }
+ public Run? Run
+ {
+   get => GetElement<Run?, DXD.Run>(ref _Run, GetBackstageElement());
+   set => UpdateField(ref _Run, value);
+ }
  private Run? _Run;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Break))]
- public Break? Break { get => _Break; set => UpdateField(ref _Break, value); }
+ public Break? Break
+ {
+   get => GetElement<Break?, DXD.Break>(ref _Break, GetBackstageElement());
+   set => UpdateField(ref _Break, value);
+ }
  private Break? _Break;
 
  /// <summary>
@@ -36,7 +48,11 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.Field))]
- public Field? Field { get => _Field; set => UpdateField(ref _Field, value); }
+ public Field? Field
+ {
+   get => GetElement<Field?, DXD.Field>(ref _Field, GetBackstageElement());
+   set => UpdateField(ref _Field, value);
+ }
  private Field? _Field;
 
  /// <summary>
@@ -44,7 +60,11 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXO10D.TextMath))]
- public bool? TextMath { get => _TextMath; set => UpdateField(ref _TextMath, value); }
+ public bool? TextMath
+ {
+   get => GetElement<bool?, DXO10D.TextMath>(ref _TextMath, GetBackstageElement());
+   set => UpdateField(ref _TextMath, value);
+ }
  private bool? _TextMath;
 
  /// <summary>
@@ -52,6 +72,10 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.EndParagraphRunProperties))]
- public EndParagraphRunProperties? EndParagraphRunProperties { get => _EndParagraphRunProperties; set => UpdateField(ref _EndParagraphRunProperties, value); }
+ public EndParagraphRunProperties? EndParagraphRunProperties
+ {
+   get => GetElement<EndParagraphRunProperties?, DXD.EndParagraphRunProperties>(ref _EndParagraphRunProperties, GetBackstageElement());
+   set => UpdateField(ref _EndParagraphRunProperties, value);
+ }
  private EndParagraphRunProperties? _EndParagraphRunProperties;
 }

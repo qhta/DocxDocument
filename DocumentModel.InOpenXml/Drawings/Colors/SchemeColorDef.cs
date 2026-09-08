@@ -67,8 +67,6 @@ public class SchemeColorDef : ColorHolder<DXD.Color2Type>
     return schemeColorDef;
   }
 
-
-
   ///// <summary>
   ///// Gets or sets the effective color value of the scheme color
   ///// <para>

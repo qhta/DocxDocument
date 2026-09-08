@@ -25,32 +25,56 @@ public partial class ColorType : ModelElement<DXD.ColorType>
   /// <summary>
   /// Gets or sets the RGB color model in hexadecimal format.
   /// </summary>
-  public RgbColorModelHex? RgbColorModelHex { get => InternalColor as RgbColorModelHex; set => InternalColor = value; }
+  public RgbColorModelHex? RgbColorModelHex
+  {
+    get => InternalColor as RgbColorModelHex;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Gets or sets the RGB color model in percentage format.
   /// </summary>
-  public RgbColorModelPercentage? RgbColorModelPercentage { get => InternalColor as RgbColorModelPercentage; set => InternalColor = value; }
+  public RgbColorModelPercentage? RgbColorModelPercentage
+  {
+    get => InternalColor as RgbColorModelPercentage;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Gets or sets the HSL color model.
   /// </summary>
-  public HslColor? HslColor { get => InternalColor as HslColor; set => InternalColor = value; }
+  public HslColor? HslColor
+  {
+    get => InternalColor as HslColor;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Gets or sets the system color model.
   /// </summary>
-  public SystemColor? SystemColor { get => InternalColor as SystemColor; set => InternalColor = value; }
+  public SystemColor? SystemColor
+  {
+    get => InternalColor as SystemColor;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Gets or sets the preset color model.
   /// </summary>
-  public PresetColor? PresetColor { get => InternalColor as PresetColor; set => InternalColor = value; }
+  public PresetColor? PresetColor
+  {
+    get => InternalColor as PresetColor;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Gets or sets the scheme color model.
   /// </summary>
-  public SchemeColor? SchemeColor { get => InternalColor as SchemeColor; set => InternalColor = value; }
+  public SchemeColor? SchemeColor
+  {
+    get => InternalColor as SchemeColor;
+    set => InternalColor = value;
+  }
 
   /// <summary>
   /// Loads the color information from the specified Open XML element.
@@ -165,7 +189,6 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       }
     }
   }
-
 
   /// <summary>
   /// Gets or sets the color model type that indicates which specific color model variant is being used (e.g., RGB Hex, RGB Percentage, HSL, System Color, Preset Color).

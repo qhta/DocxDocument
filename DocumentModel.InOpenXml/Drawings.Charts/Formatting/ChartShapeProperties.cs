@@ -38,7 +38,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -51,7 +50,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value);
   }
-
   private Transform2D? _Transform2D;
 
   /// <summary>
@@ -64,7 +62,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<CustomGeometry, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageElement());
     set => UpdateField(ref _CustomGeometry, value);
   }
-
   private CustomGeometry? _CustomGeometry;
 
   /// <summary>
@@ -77,7 +74,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<PresetGeometry, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageElement());
     set => UpdateField(ref _PresetGeometry, value);
   }
-
   private PresetGeometry? _PresetGeometry;
 
   /// <summary>
@@ -90,7 +86,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageElement());
     set => UpdateField(ref _Fill, value);
   }
-
   private Fill? _Fill;
 
   /// <summary>
@@ -103,7 +98,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<LineProperties, DXD.Outline>(ref _Outline, GetBackstageElement());
     set => UpdateField(ref _Outline, value);
   }
-
   private LineProperties? _Outline;
 
   /// <summary>
@@ -116,7 +110,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value);
   }
-
   private EffectList? _EffectList;
 
   /// <summary>
@@ -129,7 +122,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value);
   }
-
   private EffectDag? _EffectDag;
 
   /// <summary>
@@ -142,7 +134,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
     set => UpdateField(ref _Scene3DType, value);
   }
-
   private Scene3DType? _Scene3DType;
 
   /// <summary>
@@ -155,7 +146,6 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
     set => UpdateField(ref _Shape3DType, value);
   }
-
   private Shape3DType? _Shape3DType;
 
   /// <summary>
@@ -168,6 +158,5 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

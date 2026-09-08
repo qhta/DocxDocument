@@ -13,7 +13,11 @@ public partial class Interline : ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
+  public Twips? Distance
+  {
+    get => _distance;
+    set => UpdateField(ref _distance, value);
+  }
   private Twips? _distance;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class Interline : ModelElement
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public LineSpacingRule? Rule { get => _rule; set => UpdateField(ref _rule, value); }
+  public LineSpacingRule? Rule
+  {
+    get => _rule;
+    set => UpdateField(ref _rule, value);
+  }
   private LineSpacingRule? _rule;
 
   /// <summary>

@@ -19,6 +19,5 @@ public partial class ProofError: ModelElement<DXW.ProofError>
     get => GetProperty<ProofingError>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private ProofingError? _Type;
 }

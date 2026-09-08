@@ -12,7 +12,11 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.StyleMatrixReferenceType.Index))]
- public int? StyleMatrixIndex { get => _StyleMatrixIndex; set => UpdateField(ref _StyleMatrixIndex, value); }
+ public int? StyleMatrixIndex
+ {
+   get => GetProperty(ref _StyleMatrixIndex, GetBackstageElement()?.Index);
+   set => UpdateField(ref _StyleMatrixIndex, value);
+ }
  private int? _StyleMatrixIndex;
 
  /// <summary>
@@ -20,7 +24,10 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ColorType))]
- public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
+ public ColorType? Color
+ {
+   get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
+   set => UpdateField(ref _Color, value);
+ }
  private ColorType? _Color;
-
 }

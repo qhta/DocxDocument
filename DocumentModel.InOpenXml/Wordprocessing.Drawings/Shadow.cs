@@ -13,7 +13,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.BlurRadius))]
-  public long? BlurRadius { get => _BlurRadius; set => UpdateField(ref _BlurRadius, value); }
+  public long? BlurRadius
+  {
+    get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
+    set => UpdateField(ref _BlurRadius, value);
+  }
   private long? _BlurRadius;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.DistanceFromText))]
-  public long? DistanceFromText { get => _DistanceFromText; set => UpdateField(ref _DistanceFromText, value); }
+  public long? DistanceFromText
+  {
+    get => GetProperty(ref _DistanceFromText, GetBackstageElement()?.DistanceFromText);
+    set => UpdateField(ref _DistanceFromText, value);
+  }
   private long? _DistanceFromText;
 
   /// <summary>
@@ -29,7 +37,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.DirectionAngle))]
-  public int? DirectionAngle { get => _DirectionAngle; set => UpdateField(ref _DirectionAngle, value); }
+  public int? DirectionAngle
+  {
+    get => GetProperty(ref _DirectionAngle, GetBackstageElement()?.DirectionAngle);
+    set => UpdateField(ref _DirectionAngle, value);
+  }
   private int? _DirectionAngle;
 
   /// <summary>
@@ -37,7 +49,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.HorizontalScalingFactor))]
-  public int? HorizontalScalingFactor { get => _HorizontalScalingFactor; set => UpdateField(ref _HorizontalScalingFactor, value); }
+  public int? HorizontalScalingFactor
+  {
+    get => GetProperty(ref _HorizontalScalingFactor, GetBackstageElement()?.HorizontalScalingFactor);
+    set => UpdateField(ref _HorizontalScalingFactor, value);
+  }
   private int? _HorizontalScalingFactor;
 
   /// <summary>
@@ -45,7 +61,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.VerticalScalingFactor))]
-  public int? VerticalScalingFactor { get => _VerticalScalingFactor; set => UpdateField(ref _VerticalScalingFactor, value); }
+  public int? VerticalScalingFactor
+  {
+    get => GetProperty(ref _VerticalScalingFactor, GetBackstageElement()?.VerticalScalingFactor);
+    set => UpdateField(ref _VerticalScalingFactor, value);
+  }
   private int? _VerticalScalingFactor;
 
   /// <summary>
@@ -53,7 +73,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.HorizontalSkewAngle))]
-  public int? HorizontalSkewAngle { get => _HorizontalSkewAngle; set => UpdateField(ref _HorizontalSkewAngle, value); }
+  public int? HorizontalSkewAngle
+  {
+    get => GetProperty(ref _HorizontalSkewAngle, GetBackstageElement()?.HorizontalSkewAngle);
+    set => UpdateField(ref _HorizontalSkewAngle, value);
+  }
   private int? _HorizontalSkewAngle;
 
   /// <summary>
@@ -61,7 +85,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.VerticalSkewAngle))]
-  public int? VerticalSkewAngle { get => _VerticalSkewAngle; set => UpdateField(ref _VerticalSkewAngle, value); }
+  public int? VerticalSkewAngle
+  {
+    get => GetProperty(ref _VerticalSkewAngle, GetBackstageElement()?.VerticalSkewAngle);
+    set => UpdateField(ref _VerticalSkewAngle, value);
+  }
   private int? _VerticalSkewAngle;
 
   /// <summary>
@@ -69,7 +97,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.Alignment))]
-  public DMD.RectangleAlignment? Alignment { get => _Alignment; set => UpdateField(ref _Alignment, value); }
+  public DMD.RectangleAlignment? Alignment
+  {
+    get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
+    set => UpdateField(ref _Alignment, value);
+  }
   private DMD.RectangleAlignment? _Alignment;
 
   /// <summary>
@@ -77,7 +109,11 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
-  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
+  public RgbColorHex? RgbColor
+  {
+    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageElement());
+    set => UpdateField(ref _RgbColor, value);
+  }
   private RgbColorHex? _RgbColor;
 
   /// <summary>
@@ -85,6 +121,10 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.Shadow.SchemeColor))]
-  public SchemeColor? SchemeColor { get => _SchemeColor; set => UpdateField(ref _SchemeColor, value); }
+  public SchemeColor? SchemeColor
+  {
+    get => GetProperty(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
+    set => UpdateField(ref _SchemeColor, value);
+  }
   private SchemeColor? _SchemeColor;
 }

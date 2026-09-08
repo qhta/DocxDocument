@@ -12,7 +12,11 @@ public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFi
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
-  public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
+  public RgbColorHex? RgbColor
+  {
+    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageElement());
+    set => UpdateField(ref _RgbColor, value);
+  }
   private RgbColorHex? _RgbColor;
 
   /// <summary>
@@ -20,6 +24,10 @@ public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFi
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.SchemeColor))]
-  public SchemeColor? SchemeColor { get => _SchemeColor; set => UpdateField(ref _SchemeColor, value); }
+  public SchemeColor? SchemeColor
+  {
+    get => GetElement<SchemeColor?, DXD.SchemeColor>(ref _SchemeColor, GetBackstageElement());
+    set => UpdateField(ref _SchemeColor, value);
+  }
   private SchemeColor? _SchemeColor;
 }

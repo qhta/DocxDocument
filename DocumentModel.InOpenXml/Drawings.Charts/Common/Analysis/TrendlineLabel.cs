@@ -19,7 +19,6 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
     set => UpdateField(ref _Layout, value);
   }
-
   private Layout? _Layout;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<ChartText, DXDC.ChartText>(ref _ChartText, GetBackstageElement());
     set => UpdateField(ref _ChartText, value);
   }
-
   private ChartText? _ChartText;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<NumberingFormat, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
     set => UpdateField(ref _NumberingFormat, value);
   }
-
   private NumberingFormat? _NumberingFormat;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -84,6 +79,5 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

@@ -18,7 +18,6 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
     get => GetProperty<int>(ref _FirstXCoordinate, GetBackstageElement()?.FirstXCoordinate);
     set => UpdateField(ref _FirstXCoordinate, value);
   }
-
   private Int32? _FirstXCoordinate;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
     get => GetProperty<int>(ref _FirstYCoordinate, GetBackstageElement()?.FirstYCoordinate);
     set => UpdateField(ref _FirstYCoordinate, value);
   }
-
   private Int32? _FirstYCoordinate;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
     get => GetProperty<int>(ref _SecondXCoordinate, GetBackstageElement()?.SecondXCoordinate);
     set => UpdateField(ref _SecondXCoordinate, value);
   }
-
   private Int32? _SecondXCoordinate;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
     get => GetProperty<int>(ref _SecondYCoordinate, GetBackstageElement()?.SecondYCoordinate);
     set => UpdateField(ref _SecondYCoordinate, value);
   }
-
   private Int32? _SecondYCoordinate;
 }

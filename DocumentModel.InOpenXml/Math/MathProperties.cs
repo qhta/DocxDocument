@@ -209,7 +209,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   [OpenXmlElement(typeof(DXM.WrapIndent))]
   public Twips? WrapIndent
   {
-    get => _WrapIndent;
+    get => GetElement<Twips?, DXM.WrapIndent>(ref _WrapIndent, GetBackstageElement());
     set
     {
       if (WrapRight != null)
@@ -232,7 +232,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
   [OpenXmlElement(typeof(DXM.WrapRight))]
   public bool? WrapRight
   {
-    get => _WrapRight;
+    get => GetElement<bool?, DXM.WrapRight>(ref _WrapRight, GetBackstageElement());
     set
     {
       if (WrapIndent != null)

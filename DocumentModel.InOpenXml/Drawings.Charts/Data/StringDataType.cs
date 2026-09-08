@@ -18,6 +18,5 @@ public partial class StringDataType: ModelElement<DXDC.StringDataType>
     get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
     set => UpdateField(ref _PointCount, value);
   }
-
   private UInt32? _PointCount;
 }

@@ -20,7 +20,6 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
     get => GetProperty<PhantomProperties>(ref _PhantomProperties, GetBackstageElement()?.PhantomProperties);
     set => UpdateField(ref _PhantomProperties, value);
   }
-
   private PhantomProperties? _PhantomProperties;
 
   /// <summary>
@@ -33,6 +32,5 @@ public partial class Phantom: ModelElement<DXM.Phantom>, ICommonMathContent
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value);
   }
-
   private Base? _Base;
 }

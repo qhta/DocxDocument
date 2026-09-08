@@ -13,7 +13,11 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FullReference))]
- public FullReference? FullReference { get => _FullReference; set => UpdateField(ref _FullReference, value); }
+ public FullReference? FullReference
+ {
+   get => GetElement<FullReference?, DXO13DC.FullReference>(ref _FullReference, GetBackstageElement());
+   set => UpdateField(ref _FullReference, value);
+ }
  private FullReference? _FullReference;
 
  /// <summary>
@@ -21,7 +25,11 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.LevelReference))]
- public LevelReference? LevelReference { get => _LevelReference; set => UpdateField(ref _LevelReference, value); }
+ public LevelReference? LevelReference
+ {
+   get => GetElement<LevelReference?, DXO13DC.LevelReference>(ref _LevelReference, GetBackstageElement());
+   set => UpdateField(ref _LevelReference, value);
+ }
  private LevelReference? _LevelReference;
 
  /// <summary>
@@ -29,6 +37,10 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  /// </summary>
  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FormulaReference))]
- public FormulaReference? FormulaReference { get => _FormulaReference; set => UpdateField(ref _FormulaReference, value); }
+ public FormulaReference? FormulaReference
+ {
+   get => GetElement<FormulaReference?, DXO13DC.FormulaReference>(ref _FormulaReference, GetBackstageElement());
+   set => UpdateField(ref _FormulaReference, value);
+ }
  private FormulaReference? _FormulaReference;
 }

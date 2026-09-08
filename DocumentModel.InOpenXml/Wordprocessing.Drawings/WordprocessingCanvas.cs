@@ -13,7 +13,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.BackgroundFormatting))]
-  public BackgroundFormatting? BackgroundFormatting { get => _BackgroundFormatting; set => UpdateField(ref _BackgroundFormatting, value); }
+  public BackgroundFormatting? BackgroundFormatting
+  {
+    get => GetProperty(ref _BackgroundFormatting, GetBackstageElement()?.BackgroundFormatting);
+    set => UpdateField(ref _BackgroundFormatting, value);
+  }
   private BackgroundFormatting? _BackgroundFormatting;
 
   /// <summary>
@@ -21,7 +25,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.WholeFormatting))]
-  public WholeFormatting? WholeFormatting { get => _WholeFormatting; set => UpdateField(ref _WholeFormatting, value); }
+  public WholeFormatting? WholeFormatting
+  {
+    get => GetProperty(ref _WholeFormatting, GetBackstageElement()?.WholeFormatting);
+    set => UpdateField(ref _WholeFormatting, value);
+  }
   private WholeFormatting? _WholeFormatting;
 
   /// <summary>
@@ -29,7 +37,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Shape))]
-  public WordprocessingShape? WordprocessingShape { get => _WordprocessingShape; set => UpdateField(ref _WordprocessingShape, value); }
+  public WordprocessingShape? WordprocessingShape
+  {
+    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+    set => UpdateField(ref _WordprocessingShape, value);
+  }
   private WordprocessingShape? _WordprocessingShape;
 
   /// <summary>
@@ -37,7 +49,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Picture))]
-  public DocumentModel.Drawings.Pictures.Picture? Picture { get => _Picture; set => UpdateField(ref _Picture, value); }
+  public DocumentModel.Drawings.Pictures.Picture? Picture
+  {
+    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
+    set => UpdateField(ref _Picture, value);
+  }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
   /// <summary>
@@ -45,7 +61,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10WDG.WordprocessingGroup))]
-  public WordprocessingGroup? WordprocessingGroup { get => _WordprocessingGroup; set => UpdateField(ref _WordprocessingGroup, value); }
+  public WordprocessingGroup? WordprocessingGroup
+  {
+    get => GetElement<WordprocessingGroup?, DXO10WDG.WordprocessingGroup>(ref _WordprocessingGroup, GetBackstageElement());
+    set => UpdateField(ref _WordprocessingGroup, value);
+  }
   private WordprocessingGroup? _WordprocessingGroup;
 
   /// <summary>
@@ -53,7 +73,11 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10WDC.GraphicFrameType))]
-  public GraphicFrameType? GraphicFrameType { get => _GraphicFrameType; set => UpdateField(ref _GraphicFrameType, value); }
+  public GraphicFrameType? GraphicFrameType
+  {
+    get => GetElement<GraphicFrameType?, DXO10WDC.GraphicFrameType>(ref _GraphicFrameType, GetBackstageElement());
+    set => UpdateField(ref _GraphicFrameType, value);
+  }
   private GraphicFrameType? _GraphicFrameType;
 
   /// <summary>
@@ -61,6 +85,10 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+  public OfficeArtExtensionList? OfficeArtExtensionList
+  {
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    set => UpdateField(ref _OfficeArtExtensionList, value);
+  }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

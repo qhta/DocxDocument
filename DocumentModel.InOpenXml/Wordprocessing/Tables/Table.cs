@@ -20,7 +20,6 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
     get => GetProperty<TableProperties>(ref _TableProperties, GetBackstageElement()?.TableProperties);
     set => UpdateField(ref _TableProperties, value);
   }
-
   private TableProperties? _TableProperties;
 
   /// <summary>
@@ -33,6 +32,5 @@ public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellCo
     get => GetProperty<TableGrid>(ref _TableGrid, GetBackstageElement()?.TableGrid);
     set => UpdateField(ref _TableGrid, value);
   }
-
   private TableGrid? _TableGrid;
 }

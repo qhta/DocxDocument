@@ -21,7 +21,6 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
     get => GetProperty<Camera>(ref _Camera, GetBackstageElement()?.Camera);
     set => UpdateField(ref _Camera, value);
   }
-
   private Camera? _Camera;
 
   /// <summary>
@@ -34,6 +33,5 @@ public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
     get => GetProperty<LightRig>(ref _LightRig, GetBackstageElement()?.LightRig);
     set => UpdateField(ref _LightRig, value);
   }
-
   private LightRig? _LightRig;
 }

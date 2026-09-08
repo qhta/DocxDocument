@@ -33,7 +33,6 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
     get => GetProperty<EffectContainment>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private EffectContainment? _Type;
 
   /// <summary>
@@ -61,6 +60,5 @@ public partial class EffectContainerType: ModelElement<DXD.EffectContainerType>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 }

@@ -22,7 +22,11 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public Twips? Distance { get => _distance; set => UpdateField(ref _distance, value); }
+  public Twips? Distance
+  {
+    get => _distance;
+    set => UpdateField(ref _distance, value);
+  }
   private Twips? _distance;
 
   /// <summary>
@@ -30,7 +34,11 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public Int32? Lines { get => _Lines; set => UpdateField(ref _Lines, value); }
+  public Int32? Lines
+  {
+    get => _Lines;
+    set => UpdateField(ref _Lines, value);
+  }
   private Int32? _Lines;
 
   /// <summary>
@@ -38,7 +46,11 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public bool? AutoSpacing { get => _AutoSpacing; set => UpdateField(ref _AutoSpacing, value); }
+  public bool? AutoSpacing
+  {
+    get => _AutoSpacing;
+    set => UpdateField(ref _AutoSpacing, value);
+  }
   private bool? _AutoSpacing;
 
   /// <summary>

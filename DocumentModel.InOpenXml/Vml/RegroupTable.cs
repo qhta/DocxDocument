@@ -18,7 +18,6 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
-
   private ExtensionHandlingBehavior? _Extension;
 
   /// <summary>
@@ -26,7 +25,10 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXVO.Entry))]
-  public Entries? Entries { get => _Entries; set => UpdateField(ref _Entries, value); }
-
+  public Entries? Entries
+  {
+    get => _Entries;
+    set => UpdateField(ref _Entries, value);
+  }
   private Entries? _Entries;
 }

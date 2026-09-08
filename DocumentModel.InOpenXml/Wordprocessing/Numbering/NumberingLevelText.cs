@@ -12,7 +12,11 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelText.Val))]
- public string? Text { get => _Text; set => UpdateField(ref _Text, value); }
+ public string? Text
+ {
+   get => GetProperty(ref _Text, GetBackstageElement()?.Val);
+   set => UpdateField(ref _Text, value);
+ }
  private string? _Text;
 
  /// <summary>
@@ -20,6 +24,10 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXW.LevelText.Null))]
- public Boolean? IsNull { get => _IsNull; set => UpdateField(ref _IsNull, value); }
+ public Boolean? IsNull
+ {
+   get => GetProperty(ref _IsNull, GetBackstageElement()?.Null);
+   set => UpdateField(ref _IsNull, value);
+ }
  private Boolean? _IsNull;
 }

@@ -34,7 +34,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -47,7 +46,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetProperty<TransformGroup>(ref _TransformGroup, GetBackstageElement()?.TransformGroup);
     set => UpdateField(ref _TransformGroup, value);
   }
-
   private TransformGroup? _TransformGroup;
 
   /// <summary>
@@ -60,7 +58,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageElement());
     set => UpdateField(ref _Fill, value);
   }
-
   private Fill? _Fill;
 
   /// <summary>
@@ -73,7 +70,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
     set => UpdateField(ref _EffectList, value);
   }
-
   private EffectList? _EffectList;
 
   /// <summary>
@@ -86,7 +82,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
     set => UpdateField(ref _EffectDag, value);
   }
-
   private EffectDag? _EffectDag;
 
   /// <summary>
@@ -99,7 +94,6 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
     set => UpdateField(ref _Scene3DType, value);
   }
-
   private Scene3DType? _Scene3DType;
 
   /// <summary>
@@ -112,6 +106,5 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
     get => GetElement<ExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

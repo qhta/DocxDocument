@@ -12,7 +12,11 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.Layout))]
- public Layout? Layout { get => _Layout; set => UpdateField(ref _Layout, value); }
+ public Layout? Layout
+ {
+   get => GetProperty(ref _Layout, GetBackstageElement()?.Layout);
+   set => UpdateField(ref _Layout, value);
+ }
  private Layout? _Layout;
 
  /// <summary>
@@ -20,7 +24,11 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.ChartText))]
- public ChartText? ChartText { get => _ChartText; set => UpdateField(ref _ChartText, value); }
+ public ChartText? ChartText
+ {
+   get => GetProperty(ref _ChartText, GetBackstageElement()?.ChartText);
+   set => UpdateField(ref _ChartText, value);
+ }
  private ChartText? _ChartText;
 
  /// <summary>
@@ -28,7 +36,11 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.ChartShapeProperties))]
- public ChartShapeProperties? ChartShapeProperties { get => _ChartShapeProperties; set => UpdateField(ref _ChartShapeProperties, value); }
+ public ChartShapeProperties? ChartShapeProperties
+ {
+   get => GetProperty(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
+   set => UpdateField(ref _ChartShapeProperties, value);
+ }
  private ChartShapeProperties? _ChartShapeProperties;
 
  /// <summary>
@@ -36,6 +48,10 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXDC.DisplayUnitsLabel.TextProperties))]
- public TextProperties? TextProperties { get => _TextProperties; set => UpdateField(ref _TextProperties, value); }
+ public TextProperties? TextProperties
+ {
+   get => GetProperty(ref _TextProperties, GetBackstageElement()?.TextProperties);
+   set => UpdateField(ref _TextProperties, value);
+ }
  private TextProperties? _TextProperties;
 }

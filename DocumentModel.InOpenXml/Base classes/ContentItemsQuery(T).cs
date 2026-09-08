@@ -12,6 +12,7 @@ public abstract partial class ContentItemsQuery<ItemType> : ModelElement, IColle
 {
 
   private ModelElement _Parent;
+
   private ContentItemsCollection _baseCollection;
 
   /// <summary>

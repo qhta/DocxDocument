@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// Contains properties for preferred table width, layout, and conditional formatting settings, enabling advanced configuration and management of table appearance and behavior.
 /// </summary>
 [OpenXmlType(typeof(DXW.TableProperties))]
-public partial class CurrentTableProperties<T> : BaseTableProperties<T> where T : DX.OpenXmlElement
+public partial class CurrentTableProperties<T> : BaseTableProperties<T> where T : DX.OpenXmlCompositeElement
 {
  /// <summary>
  /// Preferred table width, used in table layout algorithms to determine the optimal width of the table.

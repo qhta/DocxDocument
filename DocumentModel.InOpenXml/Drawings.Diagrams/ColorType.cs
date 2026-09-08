@@ -7,19 +7,27 @@ namespace DocumentModel.Drawings.Diagrams;
 [XmlRoot("Color", Namespace = "DocumentModel.Drawings.Diagrams")]
 public partial class ColorType : Drawings.ColorType
 {
- /// <summary>
- ///   Color Application Method Type
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Color Application Method Type
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsType.Method))]
- public ColorApplicationMethod? Method { get => _Method; set => UpdateField(ref _Method, value); }
- private ColorApplicationMethod? _Method;
+  public ColorApplicationMethod? Method
+  {
+    get => GetProperty(ref _Method, GetBackstageElement(), "Method");
+    set => UpdateField(ref _Method, value);
+  }
+  private ColorApplicationMethod? _Method;
 
- /// <summary>
- ///   Hue Direction
- /// </summary>
- [DataMember]
+  /// <summary>
+  ///   Hue Direction
+  /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDD.ColorsType.HueDirection))]
- public HueDirection? HueDirection { get => _HueDirection; set => UpdateField(ref _HueDirection, value); }
- private HueDirection? _HueDirection;
+  public HueDirection? HueDirection
+  {
+    get => GetProperty(ref _HueDirection, GetBackstageElement(), "HueDirection");
+    set => UpdateField(ref _HueDirection, value);
+  }
+  private HueDirection? _HueDirection;
 }

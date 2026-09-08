@@ -31,7 +31,11 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  [DataMember]
  [OpenXmlUpdateData(nameof(UpdateDefaultRunPropertiesInOpenXml))]
  [OpenXmlLoadData(nameof(LoadDefaultRunProperties))]
- public BaseRunProperties? DefaultRunProperties { get => _defaultRunProperties; set => UpdateField(ref _defaultRunProperties, value); }
+ public BaseRunProperties? DefaultRunProperties
+ {
+   get => _defaultRunProperties;
+   set => UpdateField(ref _defaultRunProperties, value);
+ }
  private BaseRunProperties? _defaultRunProperties;
 
  /// <summary>
@@ -40,7 +44,11 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  [DataMember]
  [OpenXmlUpdateData(nameof(UpdateDefaultParagraphPropertiesInOpenXml))]
  [OpenXmlLoadData(nameof(LoadDefaultParagraphProperties))]
- public BaseParagraphProperties? DefaultParagraphProperties { get => _defaultParagraphProperties; set => UpdateField(ref _defaultParagraphProperties, value); }
+ public BaseParagraphProperties? DefaultParagraphProperties
+ {
+   get => _defaultParagraphProperties;
+   set => UpdateField(ref _defaultParagraphProperties, value);
+ }
  private BaseParagraphProperties? _defaultParagraphProperties;
 
  /// <summary>

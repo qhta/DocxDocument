@@ -20,7 +20,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private String? _Id;
 
   /// <summary>
@@ -33,7 +32,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _IdQ, GetBackstageElement()?.IdQ);
     set => UpdateField(ref _IdQ, value);
   }
-
   private String? _IdQ;
 
   /// <summary>
@@ -46,7 +44,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value);
   }
-
   private String? _IdMso;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
     set => UpdateField(ref _Description, value);
   }
-
   private String? _Description;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
     set => UpdateField(ref _GetDescription, value);
   }
-
   private String? _GetDescription;
 
   /// <summary>
@@ -85,7 +80,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
     set => UpdateField(ref _Size, value);
   }
-
   private Size? _Size;
 
   /// <summary>
@@ -98,7 +92,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetSize, GetBackstageElement()?.GetSize);
     set => UpdateField(ref _GetSize, value);
   }
-
   private String? _GetSize;
 
   /// <summary>
@@ -111,7 +104,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value);
   }
-
   private String? _Image;
 
   /// <summary>
@@ -124,7 +116,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value);
   }
-
   private String? _ImageMso;
 
   /// <summary>
@@ -137,7 +128,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value);
   }
-
   private String? _GetImage;
 
   /// <summary>
@@ -150,7 +140,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value);
   }
-
   private String? _Screentip;
 
   /// <summary>
@@ -163,7 +152,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value);
   }
-
   private String? _GetScreentip;
 
   /// <summary>
@@ -176,7 +164,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value);
   }
-
   private String? _Supertip;
 
   /// <summary>
@@ -189,7 +176,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value);
   }
-
   private String? _GetSupertip;
 
   /// <summary>
@@ -202,7 +188,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
     set => UpdateField(ref _Enabled, value);
   }
-
   private Boolean? _Enabled;
 
   /// <summary>
@@ -215,7 +200,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
-
   private String? _GetEnabled;
 
   /// <summary>
@@ -228,7 +212,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
-
   private String? _Label;
 
   /// <summary>
@@ -241,7 +224,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
-
   private String? _GetLabel;
 
   /// <summary>
@@ -254,7 +236,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value);
   }
-
   private String? _InsertAfterMso;
 
   /// <summary>
@@ -267,7 +248,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value);
   }
-
   private String? _InsertBeforeMso;
 
   /// <summary>
@@ -280,7 +260,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
-
   private String? _InsertAfterQualifiedId;
 
   /// <summary>
@@ -293,7 +272,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
-
   private String? _InsertBeforeQualifiedId;
 
   /// <summary>
@@ -306,7 +284,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
     set => UpdateField(ref _Visible, value);
   }
-
   private Boolean? _Visible;
 
   /// <summary>
@@ -319,7 +296,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
-
   private String? _GetVisible;
 
   /// <summary>
@@ -332,7 +308,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value);
   }
-
   private String? _Keytip;
 
   /// <summary>
@@ -345,7 +320,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value);
   }
-
   private String? _GetKeytip;
 
   /// <summary>
@@ -358,7 +332,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
     set => UpdateField(ref _ShowLabel, value);
   }
-
   private Boolean? _ShowLabel;
 
   /// <summary>
@@ -371,7 +344,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value);
   }
-
   private String? _GetShowLabel;
 
   /// <summary>
@@ -384,7 +356,6 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
     set => UpdateField(ref _ShowImage, value);
   }
-
   private Boolean? _ShowImage;
 
   /// <summary>
@@ -397,6 +368,5 @@ public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
     get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
     set => UpdateField(ref _GetShowImage, value);
   }
-
   private String? _GetShowImage;
 }

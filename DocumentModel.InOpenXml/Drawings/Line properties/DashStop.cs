@@ -18,7 +18,6 @@ public partial class DashStop: ModelElement<DXD.DashStop>
     get => GetProperty<int>(ref _DashLength, GetBackstageElement()?.DashLength);
     set => UpdateField(ref _DashLength, value);
   }
-
   private Int32? _DashLength;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class DashStop: ModelElement<DXD.DashStop>
     get => GetProperty<int>(ref _SpaceLength, GetBackstageElement()?.SpaceLength);
     set => UpdateField(ref _SpaceLength, value);
   }
-
   private Int32? _SpaceLength;
 }

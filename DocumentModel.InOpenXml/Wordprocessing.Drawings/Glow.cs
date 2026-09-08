@@ -21,7 +21,6 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
     get => GetProperty<Int64>(ref _GlowRadius, GetBackstageElement()?.GlowRadius);
     set => UpdateField(ref _GlowRadius, value);
   }
-
   private Int64? _GlowRadius;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
     get => GetProperty<RgbColorHex>(ref _RgbColorModelHex, GetBackstageElement()?.RgbColorModelHex);
     set => UpdateField(ref _RgbColorModelHex, value);
   }
-
   private RgbColorHex? _RgbColorModelHex;
 
   /// <summary>
@@ -47,6 +45,5 @@ public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
     get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
     set => UpdateField(ref _SchemeColor, value);
   }
-
   private SchemeColor? _SchemeColor;
 }

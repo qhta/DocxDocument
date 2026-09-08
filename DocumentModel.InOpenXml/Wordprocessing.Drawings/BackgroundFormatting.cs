@@ -15,7 +15,11 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Fill))]
-  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
+  public Fill? Fill
+  {
+    get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageElement());
+    set => UpdateField(ref _Fill, value);
+  }
   private Fill? _Fill;
 
   /// <summary>
@@ -23,7 +27,11 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
+  public EffectList? EffectList
+  {
+    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageElement());
+    set => UpdateField(ref _EffectList, value);
+  }
   private EffectList? _EffectList;
 
   /// <summary>
@@ -31,6 +39,10 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
+  public EffectDag? EffectDag
+  {
+    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
+    set => UpdateField(ref _EffectDag, value);
+  }
   private EffectDag? _EffectDag;
 }

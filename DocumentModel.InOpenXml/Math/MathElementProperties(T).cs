@@ -20,6 +20,5 @@ public abstract class MathElementProperties<OpenXmlType> : ModelElement<OpenXmlT
     }
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

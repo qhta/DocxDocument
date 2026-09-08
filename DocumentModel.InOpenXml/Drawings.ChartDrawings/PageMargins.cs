@@ -18,7 +18,6 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _L, GetBackstageElement()?.L);
     set => UpdateField(ref _L, value);
   }
-
   private Double? _L;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _R, GetBackstageElement()?.R);
     set => UpdateField(ref _R, value);
   }
-
   private Double? _R;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _T, GetBackstageElement()?.T);
     set => UpdateField(ref _T, value);
   }
-
   private Double? _T;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _B, GetBackstageElement()?.B);
     set => UpdateField(ref _B, value);
   }
-
   private Double? _B;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _Header, GetBackstageElement()?.Header);
     set => UpdateField(ref _Header, value);
   }
-
   private Double? _Header;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
     get => GetProperty<Double>(ref _Footer, GetBackstageElement()?.Footer);
     set => UpdateField(ref _Footer, value);
   }
-
   private Double? _Footer;
 }

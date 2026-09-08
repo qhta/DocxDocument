@@ -23,7 +23,11 @@ public partial class Break : ModelElement<DXM.Break>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Break.AlignAt))]
-  public Int32? AlignAt { get => _AlignAt; set => UpdateField(ref _AlignAt, value); }
+  public Int32? AlignAt
+  {
+    get => GetProperty(ref _AlignAt, GetBackstageElement()?.AlignAt);
+    set => UpdateField(ref _AlignAt, value);
+  }
   private Int32? _AlignAt;
 
   /// <summary>
@@ -31,6 +35,10 @@ public partial class Break : ModelElement<DXM.Break>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.Break.Val))]
-  public Int32? Val { get => _Val; set => UpdateField(ref _Val, value); }
+  public Int32? Val
+  {
+    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    set => UpdateField(ref _Val, value);
+  }
   private Int32? _Val;
 }

@@ -13,6 +13,10 @@ public partial class FilteredSeriesTitle : ModelElement<DXO13DC.FilteredSeriesTi
   [DataMember]
   [OpenXmlType(typeof(DXO13DC.ChartText))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredSeriesTitle.ChartText))]
-  public ChartText? ChartText { get => _ChartText; set => UpdateField(ref _ChartText, value); }
+  public ChartText? ChartText
+  {
+    get => GetProperty(ref _ChartText, GetBackstageElement()?.ChartText);
+    set => UpdateField(ref _ChartText, value);
+  }
   private ChartText? _ChartText;
 }

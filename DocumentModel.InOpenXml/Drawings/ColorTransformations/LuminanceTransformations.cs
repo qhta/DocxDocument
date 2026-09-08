@@ -1,7 +1,6 @@
 ﻿namespace DocumentModel.Drawings;
 using Math = System.Math;
 
-
 /// <summary>
 /// Transforms the Luminance component of the color based on the specified percentage value.
 /// </summary>
@@ -22,7 +21,6 @@ public class Luminance: PercentageTransformation<DXD.Luminance>
     return new EffectiveColor( new Degrees(h * 360), s, l, a );
   }
 }
-
 
 /// <summary>
 /// Specifies a more or less luminant version of its input color.

@@ -17,7 +17,11 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.AlignScripts))]
-  public bool? AlignScripts { get => _AlignScripts; set => UpdateField(ref _AlignScripts, value); }
+  public bool? AlignScripts
+  {
+    get => GetProperty(ref _AlignScripts, GetBackstageElement()?.AlignScripts);
+    set => UpdateField(ref _AlignScripts, value);
+  }
   private bool? _AlignScripts;
 
   /// <summary>
@@ -25,6 +29,10 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.SubSuperscriptProperties.ControlProperties))]
-  public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
+    set => UpdateField(ref _ControlProperties, value);
+  }
   private ControlProperties? _ControlProperties;
 }

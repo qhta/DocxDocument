@@ -18,7 +18,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private UInt32? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
     set => UpdateField(ref _Description, value);
   }
-
   private string? _Description;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
     set => UpdateField(ref _Hidden, value);
   }
-
   private bool? _Hidden;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
-
   private string? _Title;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty<HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement()?.HyperlinkOnClick);
     set => UpdateField(ref _HyperlinkOnClick, value);
   }
-
   private HyperlinkOnClick? _HyperlinkOnClick;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
     get => GetProperty<HyperlinkOnHover>(ref _HyperlinkOnHover, GetBackstageElement()?.HyperlinkOnHover);
     set => UpdateField(ref _HyperlinkOnHover, value);
   }
-
   private HyperlinkOnHover? _HyperlinkOnHover;
 
   /// <summary>
@@ -110,6 +103,5 @@ public partial class NonVisualDrawingProperties: ModelElement<DXDCD.NonVisualDra
         ?.NonVisualDrawingPropertiesExtensionList);
     set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value);
   }
-
   private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }

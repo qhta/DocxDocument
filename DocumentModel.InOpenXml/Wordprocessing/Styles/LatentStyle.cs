@@ -19,7 +19,6 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty<bool>(ref _Locked, GetBackstageElement()?.Locked);
     set => UpdateField(ref _Locked, value);
   }
-
   private bool? _Locked;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty<int>(ref _UiPriority, GetBackstageElement()?.UiPriority);
     set => UpdateField(ref _UiPriority, value);
   }
-
   private Int32? _UiPriority;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty<bool>(ref _SemiHidden, GetBackstageElement()?.SemiHidden);
     set => UpdateField(ref _SemiHidden, value);
   }
-
   private bool? _SemiHidden;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty<bool>(ref _UnhideWhenUsed, GetBackstageElement()?.UnhideWhenUsed);
     set => UpdateField(ref _UnhideWhenUsed, value);
   }
-
   private bool? _UnhideWhenUsed;
 
   /// <summary>
@@ -84,6 +79,5 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
     get => GetProperty<bool>(ref _PrimaryStyle, GetBackstageElement()?.PrimaryStyle);
     set => UpdateField(ref _PrimaryStyle, value);
   }
-
   private bool? _PrimaryStyle;
 }

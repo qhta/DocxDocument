@@ -19,7 +19,6 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
     get => GetProperty(ref _ShapeId, GetBackstageElement()?.ShapeId);
     set => UpdateField(ref _ShapeId, value);
   }
-
   private string? _ShapeId;
 
   /// <summary>
@@ -27,7 +26,10 @@ public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExt
   /// </summary>
   [DataMember]
   [OpenXmlNotMapped]
-  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
-
+  public UriString? Uri
+  {
+    get => _Uri;
+    set => UpdateField(ref _Uri, value);
+  }
   private UriString? _Uri;
 }

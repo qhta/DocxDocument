@@ -29,7 +29,6 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
     get => GetProperty<ColorScheme>(ref _ColorScheme, GetBackstageElement()?.ColorScheme);
     set => UpdateField(ref _ColorScheme, value);
   }
-
   private ColorScheme? _ColorScheme;
 
   /// <summary>
@@ -42,7 +41,6 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
     get => GetProperty<FontScheme>(ref _FontScheme, GetBackstageElement()?.FontScheme);
     set => UpdateField(ref _FontScheme, value);
   }
-
   private FontScheme? _FontScheme;
 
   /// <summary>
@@ -55,7 +53,6 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
     get => GetProperty<FormatScheme>(ref _FormatScheme, GetBackstageElement()?.FormatScheme);
     set => UpdateField(ref _FormatScheme, value);
   }
-
   private FormatScheme? _FormatScheme;
 
   /// <summary>
@@ -68,6 +65,5 @@ public partial class ThemeElements: ModelElement<DXD.ThemeElements>, IExtendable
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private ExtensionList? _ExtensionList;
 }

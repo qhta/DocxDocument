@@ -37,7 +37,11 @@ public partial class BuiltInProperty : DocumentProperty
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public override string? LinkTarget { get => base.LinkTarget; set => base.LinkTarget = value; }
+  public override string? LinkTarget
+  {
+    get => base.LinkTarget;
+    set => base.LinkTarget = value;
+  }
 
   /// <summary>
   ///   Value of the property

@@ -44,7 +44,6 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
     return Styles?.GetBackstageObject(context) as DXW.Styles;
   }
 
-
   /// <summary>
   /// Updates the styles in the specified OpenXml element by removing all existing styles and adding new styles defined
   /// in the current collection.  

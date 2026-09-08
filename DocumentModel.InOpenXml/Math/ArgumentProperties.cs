@@ -51,6 +51,5 @@ public partial class ArgumentProperties: ModelElement<DXM.ArgumentProperties>
     get => GetProperty<int>(ref _ArgumentSize, GetBackstageElement()?.ArgumentSize);
     set => UpdateField(ref _ArgumentSize, value);
   }
-
   private Int32? _ArgumentSize;
 }

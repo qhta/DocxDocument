@@ -18,7 +18,6 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
     get => GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(ref _MultiLevelStringReference, GetBackstageElement());
     set => UpdateField(ref _MultiLevelStringReference, value);
   }
-
   private MultiLevelStringReference? _MultiLevelStringReference;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
     get => GetElement<NumberReference, DXDC.NumberReference>(ref _NumberReference, GetBackstageElement());
     set => UpdateField(ref _NumberReference, value);
   }
-
   private NumberReference? _NumberReference;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
     get => GetElement<NumberLiteral, DXDC.NumberLiteral>(ref _NumberLiteral, GetBackstageElement());
     set => UpdateField(ref _NumberLiteral, value);
   }
-
   private NumberLiteral? _NumberLiteral;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
     get => GetElement<StringReference, DXDC.StringReference>(ref _StringReference, GetBackstageElement());
     set => UpdateField(ref _StringReference, value);
   }
-
   private StringReference? _StringReference;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
     get => GetElement<StringLiteral, DXDC.StringLiteral>(ref _StringLiteral, GetBackstageElement());
     set => UpdateField(ref _StringLiteral, value);
   }
-
   private StringLiteral? _StringLiteral;
 }

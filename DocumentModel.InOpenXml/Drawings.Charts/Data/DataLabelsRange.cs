@@ -19,7 +19,6 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
     get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value);
   }
-
   private string? _Formula;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
     get => GetElement<DataLabelsRangeCache, DXO13DC.DataLabelsRangeChache>(ref _DataLabelsRangeCache, GetBackstageElement());
     set => UpdateField(ref _DataLabelsRangeCache, value);
   }
-
   private DataLabelsRangeCache? _DataLabelsRangeCache;
 }

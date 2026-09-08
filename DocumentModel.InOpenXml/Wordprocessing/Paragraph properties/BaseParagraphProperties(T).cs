@@ -301,7 +301,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     set => UpdateField(ref _LeftIndent, value);
   }
   private ParagraphIndent? _LeftIndent;
-  
+
   /// <summary>
   /// Right indentation settings for the paragraph.
   /// </summary>
@@ -314,7 +314,7 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     set => UpdateField(ref _RightIndent, value);
   }
   private ParagraphIndent? _RightIndent;
-  
+
   /// <summary>
   /// Start indentation settings for the paragraph.
   /// </summary>
@@ -682,7 +682,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
       target.LeftChars = LeftIndent.Chars.Value;
   }
 
-
   /// <summary>
   /// Loads the right indentation settings for the paragraph from the specified OpenXmlElement.
   /// </summary>
@@ -733,7 +732,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     if (RightIndent.Chars != null)
       target.RightChars = RightIndent.Chars.Value;
   }
-
 
   /// <summary>
   /// Loads the start indentation settings for the paragraph from the specified OpenXmlElement.
@@ -786,7 +784,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
       target.StartCharacters = StartIndent.Chars.Value;
   }
 
-
   /// <summary>
   /// Loads the end indentation settings for the paragraph from the specified OpenXmlElement.
   /// </summary>
@@ -837,7 +834,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     if (EndIndent.Chars != null)
       target.EndCharacters = EndIndent.Chars.Value;
   }
-
 
   /// <summary>
   /// Loads the hanging indentation settings for the paragraph from the specified OpenXmlElement.
@@ -890,7 +886,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
       target.HangingChars = HangingIndent.Chars.Value;
   }
 
-
   /// <summary>
   /// Loads the firstline indentation settings for the paragraph from the specified OpenXmlElement.
   /// </summary>
@@ -941,7 +936,6 @@ public abstract partial class BaseParagraphProperties<T>: ModelElement<T> //, IB
     if (FirstLineIndent.Chars != null)
       target.FirstLineChars = FirstLineIndent.Chars.Value;
   }
-
 
 }
 

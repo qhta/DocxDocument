@@ -12,7 +12,11 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.First))]
- public string? First { get => _First; set => UpdateField(ref _First, value); }
+ public string? First
+ {
+   get => GetElement<string?, DXB.First>(ref _First, GetBackstageElement());
+   set => UpdateField(ref _First, value);
+ }
  private string? _First;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.Middle))]
- public string? Middle { get => _Middle; set => UpdateField(ref _Middle, value); }
+ public string? Middle
+ {
+   get => GetElement<string?, DXB.Middle>(ref _Middle, GetBackstageElement());
+   set => UpdateField(ref _Middle, value);
+ }
  private string? _Middle;
 
   /// <summary>
@@ -28,21 +36,33 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXB.Last))]
- public string? Last { get => _Last; set => UpdateField(ref _Last, value); }
+ public string? Last
+ {
+   get => GetElement<string?, DXB.Last>(ref _Last, GetBackstageElement());
+   set => UpdateField(ref _Last, value);
+ }
  private string? _Last;
 
   /// <summary>
   ///   Gets or sets the name suffix (Jr., Sr., III, etc.).
   /// </summary>
   [OpenXmlNotMapped]
- public string? Suffix { get => _Suffix; set => UpdateField(ref _Suffix, value); }
+ public string? Suffix
+ {
+   get => _Suffix;
+   set => UpdateField(ref _Suffix, value);
+ }
  private string? _Suffix;
 
   /// <summary>
   ///   Gets or sets the corporate or organizational name.
   /// </summary>
   [OpenXmlNotMapped]
- public string? Corporate { get => _Corporate; set => UpdateField(ref _Corporate, value); }
+ public string? Corporate
+ {
+   get => _Corporate;
+   set => UpdateField(ref _Corporate, value);
+ }
  private string? _Corporate;
 
  /// <summary>

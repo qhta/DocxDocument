@@ -18,6 +18,5 @@ public partial class TickLabels: ModelElement<DXO16DCD.TickLabels>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

@@ -67,16 +67,20 @@ public sealed partial class CustomProperty : DocumentProperty
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.PropertyId))]
-  public override int? PropertyId { get => base.PropertyId; set => base.PropertyId = value; }
+  public override int? PropertyId
+  {
+    get => base.PropertyId;
+    set => base.PropertyId = value;
+  }
 
   /// <summary>
   /// Format identifier (FormatId) for the custom document property in OpenXml.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.FormatId))]
+  [OpenXmlProperty("FormatId")]
   public Guid? FormatId
   {
-    get => _FormatId;
+    get => GetProperty(ref _FormatId, GetBackstageElement(), "FormatId");
     // ReSharper disable once ValueParameterNotUsed
     set { /* this setter is intentionally left blank */}
   }
@@ -101,7 +105,11 @@ public sealed partial class CustomProperty : DocumentProperty
   /// </remarks>
   [DataMember]
   [OpenXmlProperty(nameof(DXCP.CustomDocumentProperty.LinkTarget))]
-  public override string? LinkTarget { get => base.LinkTarget; set => base.LinkTarget = value; }
+  public override string? LinkTarget
+  {
+    get => base.LinkTarget;
+    set => base.LinkTarget = value;
+  }
 
   /// <summary>
   ///   Value of the property
@@ -177,8 +185,6 @@ public sealed partial class CustomProperty : DocumentProperty
     }
     return null;
   }
-
-
 
   /// <summary>
   /// Value of the custom document property.

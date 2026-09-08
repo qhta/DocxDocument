@@ -8,14 +8,18 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.NonVisualInkContentPartProperties))]
 [DataContract]
 [XmlRoot("NonVisualInkContentPartProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.WordNonVisualContentPartShapeProperties>
+public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.NonVisualInkContentPartProperties>
 {
  /// <summary>
  /// Indicates whether the ink content part is associated with a comment, distinguishing it from other ink elements.
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.IsComment))]
- public bool? IsComment { get => _IsComment; set => UpdateField(ref _IsComment, value); }
+ public bool? IsComment
+ {
+   get => GetProperty(ref _IsComment, GetBackstageElement()?.IsComment);
+   set => UpdateField(ref _IsComment, value);
+ }
  private bool? _IsComment;
 
  /// <summary>
@@ -23,7 +27,11 @@ public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.Wor
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.ContentPartLocks))]
- public ContentPartLocks? ContentPartLocks { get => _ContentPartLocks; set => UpdateField(ref _ContentPartLocks, value); }
+ public ContentPartLocks? ContentPartLocks
+ {
+   get => GetProperty(ref _ContentPartLocks, GetBackstageElement()?.ContentPartLocks);
+   set => UpdateField(ref _ContentPartLocks, value);
+ }
  private ContentPartLocks? _ContentPartLocks;
 
  /// <summary>
@@ -31,6 +39,10 @@ public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.Wor
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXO10W.NonVisualInkContentPartProperties.OfficeArtExtensionList))]
- public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
+ public OfficeArtExtensionList? OfficeArtExtensionList
+ {
+   get => GetProperty(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+   set => UpdateField(ref _OfficeArtExtensionList, value);
+ }
  private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

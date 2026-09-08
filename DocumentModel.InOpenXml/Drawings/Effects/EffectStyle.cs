@@ -12,7 +12,11 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
-  public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
+  public EffectList? EffectList
+  {
+    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageElement());
+    set => UpdateField(ref _EffectList, value);
+  }
   private EffectList? _EffectList;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
-  public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
+  public EffectDag? EffectDag
+  {
+    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
+    set => UpdateField(ref _EffectDag, value);
+  }
   private EffectDag? _EffectDag;
 
   /// <summary>
@@ -28,7 +36,11 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
-  public Scene3DType? Scene3DType { get => _Scene3DType; set => UpdateField(ref _Scene3DType, value); }
+  public Scene3DType? Scene3DType
+  {
+    get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
+    set => UpdateField(ref _Scene3DType, value);
+  }
   private Scene3DType? _Scene3DType;
 
   /// <summary>
@@ -36,7 +48,11 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
-  public Shape3DType? Shape3DType { get => _Shape3DType; set => UpdateField(ref _Shape3DType, value); }
+  public Shape3DType? Shape3DType
+  {
+    get => GetElement<Shape3DType?, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
+    set => UpdateField(ref _Shape3DType, value);
+  }
   private Shape3DType? _Shape3DType;
 
   /// <summary>
@@ -44,6 +60,10 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+  public ExtensionList? ExtensionList
+  {
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    set => UpdateField(ref _ExtensionList, value);
+  }
   private ExtensionList? _ExtensionList;
 }

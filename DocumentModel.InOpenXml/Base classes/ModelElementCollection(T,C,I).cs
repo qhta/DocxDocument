@@ -155,7 +155,6 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
       // else
       //  Debug.WriteLine("Context is null");
 
-
       var children = openXmlCompositeElement.Elements().Where(item => item is OpenXmlItemType).ToArray();
       foreach (var child in children)
       {

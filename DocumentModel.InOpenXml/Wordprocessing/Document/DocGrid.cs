@@ -19,7 +19,6 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
     get => GetProperty<DocGridType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private DocGridType? _Type;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
     get => GetProperty<Twips>(ref _LinePitch, GetBackstageElement()?.LinePitch);
     set => UpdateField(ref _LinePitch, value);
   }
-
   private Twips? _LinePitch;
 
   /// <summary>
@@ -45,6 +43,5 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
     get => GetProperty<Twips>(ref _CharacterSpace, GetBackstageElement()?.CharacterSpace);
     set => UpdateField(ref _CharacterSpace, value);
   }
-
   private Twips? _CharacterSpace;
 }

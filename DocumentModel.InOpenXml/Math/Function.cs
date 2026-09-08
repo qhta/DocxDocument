@@ -19,7 +19,6 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
     get => GetProperty<FunctionProperties>(ref _FunctionProperties, GetBackstageElement()?.FunctionProperties);
     set => UpdateField(ref _FunctionProperties, value);
   }
-
   private FunctionProperties? _FunctionProperties;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
     get => GetProperty<FunctionName>(ref _FunctionName, GetBackstageElement()?.FunctionName);
     set => UpdateField(ref _FunctionName, value);
   }
-
   private FunctionName? _FunctionName;
 
   /// <summary>
@@ -45,6 +43,5 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value);
   }
-
   private Base? _Base;
 }

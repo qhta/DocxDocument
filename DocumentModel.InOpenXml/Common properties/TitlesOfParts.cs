@@ -21,7 +21,6 @@ public class TitlesOfParts: StringList, IEquatable<TitlesOfParts>, ICollection, 
   /// <param name="items"></param>
   public TitlesOfParts(IEnumerable<string> items): base(items) { }
 
-
   /// <summary>
   ///   Determines whether the specified object is equal to the current TitlesOfParts collection.
   /// </summary>

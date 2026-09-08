@@ -27,7 +27,6 @@ public partial class Picture: ModelElement<DXDCD.Picture>
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value);
   }
-
   private string? _Macro;
 
   /// <summary>
@@ -40,7 +39,6 @@ public partial class Picture: ModelElement<DXDCD.Picture>
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
     set => UpdateField(ref _Published, value);
   }
-
   private bool? _Published;
 
   /// <summary>
@@ -53,7 +51,6 @@ public partial class Picture: ModelElement<DXDCD.Picture>
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
     set => UpdateField(ref _Style, value);
   }
-
   private Style? _Style;
 
   /// <summary>
@@ -67,7 +64,6 @@ public partial class Picture: ModelElement<DXDCD.Picture>
       ref _NonVisualPictureProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualPictureProperties, value);
   }
-
   private NonVisualPictureProperties? _NonVisualPictureProperties;
 
   /// <summary>
@@ -80,7 +76,6 @@ public partial class Picture: ModelElement<DXDCD.Picture>
     get => GetElement<BlipFill, DXDCD.BlipFill>(ref _BlipFill, GetBackstageElement());
     set => UpdateField(ref _BlipFill, value);
   }
-
   private BlipFill? _BlipFill;
 
   /// <summary>
@@ -93,6 +88,5 @@ public partial class Picture: ModelElement<DXDCD.Picture>
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 }

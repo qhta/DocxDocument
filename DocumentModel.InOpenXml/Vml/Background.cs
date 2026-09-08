@@ -18,7 +18,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<bool>(ref _Filled, GetBackstageElement()?.Filled);
     set => UpdateField(ref _Filled, value);
   }
-
   private bool? _Filled;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<VmlColor>(ref _fillColor, GetBackstageElement()?.Fillcolor);
     set => UpdateField(ref _fillColor, value);
   }
-
   private VmlColor? _fillColor;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<BlackAndWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
     set => UpdateField(ref _BlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _BlackWhiteMode;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<BlackAndWhiteMode>(ref _PureBlackWhiteMode, GetBackstageElement()?.PureBlackWhiteMode);
     set => UpdateField(ref _PureBlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _PureBlackWhiteMode;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<BlackAndWhiteMode>(ref _NormalBlackWhiteMode, GetBackstageElement()?.NormalBlackWhiteMode);
     set => UpdateField(ref _NormalBlackWhiteMode, value);
   }
-
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<ScreenSize>(ref _TargetScreenSize, GetBackstageElement()?.TargetScreenSize);
     set => UpdateField(ref _TargetScreenSize, value);
   }
-
   private ScreenSize? _TargetScreenSize;
 
   /// <summary>
@@ -109,6 +102,5 @@ public partial class Background: ModelElement<DXV.Background>
     get => GetProperty<Fill>(ref _Fill, GetBackstageElement()?.Fill);
     set => UpdateField(ref _Fill, value);
   }
-
   private Fill? _Fill;
 }

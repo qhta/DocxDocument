@@ -8,7 +8,11 @@ public partial class WordColor : IColor, INamedColor, ITintableColor
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped] 
-  public override UInt32 ARGB { get => ((this.Value ?? (UInt32)PresetColors.Auto) ^ 0xFF000000); set => this.Value = value ^ 0xFF000000; }
+  public override UInt32 ARGB
+  {
+    get => ((this.Value ?? (UInt32)PresetColors.Auto) ^ 0xFF000000);
+    set => this.Value = value ^ 0xFF000000;
+  }
 
   /// <summary>
   /// Gets or sets the RGB components of the color as a tuple of double values between 0 and 1.
@@ -89,7 +93,5 @@ public partial class WordColor : IColor, INamedColor, ITintableColor
       _Name = value;
     }
   }
-
   private string? _Name;
-
 }

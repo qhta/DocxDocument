@@ -2,7 +2,6 @@
 
 using Math = System.Math;
 
-
 /// <summary>
 /// Transforms the alpha (opacity) component of the color based on the specified percentage value.
 /// </summary>
@@ -23,7 +22,6 @@ public class Alpha : PercentageTransformation<DXD.Alpha>
     return new EffectiveColor(new Percentage(r), new Percentage(g), new Percentage(b), new Percentage(a));
   }
 }
-
 
 /// <summary>
 /// Specifies a more or less opaque version of its input color.

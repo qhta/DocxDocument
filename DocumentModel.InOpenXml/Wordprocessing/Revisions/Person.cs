@@ -13,8 +13,11 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   /// Contact information for the person, available for backwards compatibility.
   /// </summary>
   [OpenXmlNotMapped]
-  public string? Contact { get => _Contact; set => UpdateField(ref _Contact, value); }
-
+  public string? Contact
+  {
+    get => _Contact;
+    set => UpdateField(ref _Contact, value);
+  }
   private string? _Contact;
 
   /// <summary>
@@ -27,7 +30,6 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
     get => GetProperty(ref _Author, GetBackstageElement()?.Author);
     set => UpdateField(ref _Author, value);
   }
-
   private string? _Author;
 
   /// <summary>
@@ -40,6 +42,5 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
     get => GetProperty<PresenceInfo>(ref _PresenceInfo, GetBackstageElement()?.PresenceInfo);
     set => UpdateField(ref _PresenceInfo, value);
   }
-
   private PresenceInfo? _PresenceInfo;
 }

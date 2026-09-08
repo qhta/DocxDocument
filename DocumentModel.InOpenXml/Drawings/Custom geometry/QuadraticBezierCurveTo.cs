@@ -13,6 +13,10 @@ public partial class QuadraticBezierCurveTo : ModelElement<DXD.QuadraticBezierCu
   ///   Typically includes a control point and an endpoint.
   /// </summary>
   [OpenXmlElementCollection(typeof(DXD.AdjustPoint2DType))]
-  public AdjustPoints? Points { get => _Points; set => UpdateField(ref _Points, value); }
+  public AdjustPoints? Points
+  {
+    get => _Points;
+    set => UpdateField(ref _Points, value);
+  }
   private AdjustPoints? _Points;
 }

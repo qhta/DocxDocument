@@ -22,7 +22,6 @@ public abstract partial class AbstractBody<T> : Story<T> where T : DXW.BodyType
   {
   }
 
-
   /// <summary>
   /// Initializes a new instance of the AbstractBody class with the specified parent element.
   /// </summary>

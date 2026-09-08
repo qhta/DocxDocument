@@ -21,7 +21,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
       return _KnownProperties;
     }
   }
-
   private static KnownProperties? _KnownProperties;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<MailMergeDocument>(ref _MainDocumentType, GetBackstageElement()?.MainDocumentType);
     set => UpdateField(ref _MainDocumentType, value);
   }
-
   private MailMergeDocument? _MainDocumentType;
 
   /// <summary>
@@ -47,7 +45,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<bool>(ref _LinkToQuery, GetBackstageElement()?.LinkToQuery);
     set => UpdateField(ref _LinkToQuery, value);
   }
-
   private bool? _LinkToQuery;
 
   /// <summary>
@@ -60,7 +57,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<MailMergeData>(ref _DataType, GetBackstageElement()?.DataType);
     set => UpdateField(ref _DataType, value);
   }
-
   private MailMergeData? _DataType;
 
   /// <summary>
@@ -73,7 +69,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty(ref _ConnectString, GetBackstageElement()?.ConnectString);
     set => UpdateField(ref _ConnectString, value);
   }
-
   private string? _ConnectString;
 
   /// <summary>
@@ -86,7 +81,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty(ref _Query, GetBackstageElement()?.Query);
     set => UpdateField(ref _Query, value);
   }
-
   private string? _Query;
 
   /// <summary>
@@ -99,7 +93,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<DataSourceReference>(ref _DataSourceReference, GetBackstageElement()?.DataSourceReference);
     set => UpdateField(ref _DataSourceReference, value);
   }
-
   private DataSourceReference? _DataSourceReference;
 
   /// <summary>
@@ -112,7 +105,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<HeaderSource>(ref _HeaderSource, GetBackstageElement()?.HeaderSource);
     set => UpdateField(ref _HeaderSource, value);
   }
-
   private HeaderSource? _HeaderSource;
 
   /// <summary>
@@ -125,7 +117,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<bool>(ref _DoNotSuppressBlankLines, GetBackstageElement()?.DoNotSuppressBlankLines);
     set => UpdateField(ref _DoNotSuppressBlankLines, value);
   }
-
   private bool? _DoNotSuppressBlankLines;
 
   /// <summary>
@@ -138,7 +129,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<MailMergeDestination>(ref _Destination, GetBackstageElement()?.Destination);
     set => UpdateField(ref _Destination, value);
   }
-
   private MailMergeDestination? _Destination;
 
   /// <summary>
@@ -151,7 +141,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty(ref _AddressFieldName, GetBackstageElement()?.AddressFieldName);
     set => UpdateField(ref _AddressFieldName, value);
   }
-
   private string? _AddressFieldName;
 
   /// <summary>
@@ -164,7 +153,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty(ref _MailSubject, GetBackstageElement()?.MailSubject);
     set => UpdateField(ref _MailSubject, value);
   }
-
   private string? _MailSubject;
 
   /// <summary>
@@ -177,7 +165,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<bool>(ref _MailAsAttachment, GetBackstageElement()?.MailAsAttachment);
     set => UpdateField(ref _MailAsAttachment, value);
   }
-
   private bool? _MailAsAttachment;
 
   /// <summary>
@@ -190,7 +177,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<bool>(ref _ViewMergedData, GetBackstageElement()?.ViewMergedData);
     set => UpdateField(ref _ViewMergedData, value);
   }
-
   private bool? _ViewMergedData;
 
   /// <summary>
@@ -203,7 +189,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<int>(ref _ActiveRecord, GetBackstageElement()?.ActiveRecord);
     set => UpdateField(ref _ActiveRecord, value);
   }
-
   private Int32? _ActiveRecord;
 
   /// <summary>
@@ -216,7 +201,6 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<int>(ref _CheckErrors, GetBackstageElement()?.CheckErrors);
     set => UpdateField(ref _CheckErrors, value);
   }
-
   private Int32? _CheckErrors;
 
   /// <summary>
@@ -229,6 +213,5 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
     get => GetProperty<DataSourceObject>(ref _DataSourceObject, GetBackstageElement()?.DataSourceObject);
     set => UpdateField(ref _DataSourceObject, value);
   }
-
   private DataSourceObject? _DataSourceObject;
 }

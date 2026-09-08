@@ -14,7 +14,11 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// </summary>
   [DataMember]
   [OpenXmlElementCollection(typeof(DXW.HeaderReference))]
-  public HeaderReferences? HeaderReferences { get => _HeaderReferences; set => UpdateField(ref _HeaderReferences, value); }
+  public HeaderReferences? HeaderReferences
+  {
+    get => _HeaderReferences;
+    set => UpdateField(ref _HeaderReferences, value);
+  }
   private HeaderReferences? _HeaderReferences;
 
   /// <summary>
@@ -34,6 +38,10 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.SectionPropertiesChange))]
-  public SectionPropertiesChange? SectionPropertiesChange { get => _SectionPropertiesChange; set => UpdateField(ref _SectionPropertiesChange, value); }
+  public SectionPropertiesChange? SectionPropertiesChange
+  {
+    get => GetElement<SectionPropertiesChange?, DXW.SectionPropertiesChange>(ref _SectionPropertiesChange, GetBackstageElement());
+    set => UpdateField(ref _SectionPropertiesChange, value);
+  }
   private SectionPropertiesChange? _SectionPropertiesChange;
 }

@@ -11,6 +11,10 @@ public abstract partial class BidirectionalElement<T> : ModelElement<T>, //IElem
   /// </summary>
   [DataMember]
   [OpenXmlProperty("Val")]
-  public Direction? Type { get => _Type; set => UpdateField(ref _Type, value); }
+  public Direction? Type
+  {
+    get => GetProperty(ref _Type, GetBackstageElement(), "Val");
+    set => UpdateField(ref _Type, value);
+  }
   private Direction? _Type;
 }

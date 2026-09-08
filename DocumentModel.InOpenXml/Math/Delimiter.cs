@@ -20,6 +20,5 @@ public partial class Delimiter: ModelElement<DXM.Delimiter> //, IElementCollecti
     get => GetProperty<DelimiterProperties>(ref _DelimiterProperties, GetBackstageElement()?.DelimiterProperties);
     set => UpdateField(ref _DelimiterProperties, value);
   }
-
   private DelimiterProperties? _DelimiterProperties;
 }

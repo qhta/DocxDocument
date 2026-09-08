@@ -18,7 +18,6 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetProperty<bool>(ref _Wireframe, GetBackstageElement()?.Wireframe);
     set => UpdateField(ref _Wireframe, value);
   }
-
   private bool? _Wireframe;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
-
   private bool? _VaryColors;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
     set => UpdateField(ref _SurfaceChartSeries, value);
   }
-
   private SurfaceChartSeriesList? _SurfaceChartSeries;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
     set => UpdateField(ref _BandFormats, value);
   }
-
   private BandFormats? _BandFormats;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value);
   }
-
   private AxisIds? _AxisIds;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
     get => GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(ref _Surface3DChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _Surface3DChartExtensionList, value);
   }
-
   private Surface3DChartExtensionList? _Surface3DChartExtensionList;
 }

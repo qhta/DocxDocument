@@ -18,7 +18,6 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
     get => GetProperty<bool>(ref _Start, GetBackstageElement()?.Start);
     set => UpdateField(ref _Start, value);
   }
-
   private bool? _Start;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
     get => GetProperty<bool>(ref _End, GetBackstageElement()?.End);
     set => UpdateField(ref _End, value);
   }
-
   private bool? _End;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
     get => GetProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
     set => UpdateField(ref _ShapeReference, value);
   }
-
   private string? _ShapeReference;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
     get => GetProperty<int>(ref _ConnectionLocation, GetBackstageElement()?.ConnectionLocation);
     set => UpdateField(ref _ConnectionLocation, value);
   }
-
   private Int32? _ConnectionLocation;
 }

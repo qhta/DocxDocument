@@ -19,7 +19,6 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
     get => GetProperty<DMD.LightRigType>(ref _LightRigType, GetBackstageElement()?.LightRigType);
     set => UpdateField(ref _LightRigType, value);
   }
-
   private DMD.LightRigType? _LightRigType;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
     get => GetProperty<DMD.LightRigDirection>(ref _LightDirectionType, GetBackstageElement()?.LightDirectionType);
     set => UpdateField(ref _LightDirectionType, value);
   }
-
   private DMD.LightRigDirection? _LightDirectionType;
 
   /// <summary>
@@ -45,6 +43,5 @@ public partial class LightRig: ModelElement<DXO10W.LightRig>
     get => GetProperty<SphereCoordinates>(ref _SphereCoordinates, GetBackstageElement()?.SphereCoordinates);
     set => UpdateField(ref _SphereCoordinates, value);
   }
-
   private SphereCoordinates? _SphereCoordinates;
 }

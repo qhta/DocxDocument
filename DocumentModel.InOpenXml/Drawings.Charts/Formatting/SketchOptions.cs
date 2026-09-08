@@ -18,7 +18,6 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
     get => GetProperty<bool>(ref _InSketchMode, GetBackstageElement()?.InSketchMode);
     set => UpdateField(ref _InSketchMode, value);
   }
-
   private bool? _InSketchMode;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
     get => GetProperty<bool>(ref _ShowSketchButton, GetBackstageElement()?.ShowSketchButton);
     set => UpdateField(ref _ShowSketchButton, value);
   }
-
   private bool? _ShowSketchButton;
 }

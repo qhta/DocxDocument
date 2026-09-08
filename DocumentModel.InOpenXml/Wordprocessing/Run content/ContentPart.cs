@@ -19,6 +19,5 @@ public partial class ContentPart: ModelElement<DXW.ContentPart>, IRunContent, DM
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 }

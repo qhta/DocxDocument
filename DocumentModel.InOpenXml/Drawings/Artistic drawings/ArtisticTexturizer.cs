@@ -19,6 +19,5 @@ public partial class ArtisticTexturizer: ArtisticEEffectWithTransparency<DXO10D.
     get => GetProperty<int>(ref _Scaling, GetBackstageElement()?.Scaling);
     set => UpdateField(ref _Scaling, value);
   }
-
   private Int32? _Scaling;
 }

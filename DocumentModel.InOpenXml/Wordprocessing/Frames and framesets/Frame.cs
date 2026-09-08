@@ -19,7 +19,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<uint>(ref _FrameSize, GetBackstageElement()?.FrameSize);
     set => UpdateField(ref _FrameSize, value);
   }
-
   private UInt32? _FrameSize;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty(ref _FrameName, GetBackstageElement()?.FrameName);
     set => UpdateField(ref _FrameName, value);
   }
-
   private string? _FrameName;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<SourceReference>(ref _SourceFileReference, GetBackstageElement()?.SourceFileReference);
     set => UpdateField(ref _SourceFileReference, value);
   }
-
   private SourceReference? _SourceFileReference;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<uint>(ref _MarginWidth, GetBackstageElement()?.MarginWidth);
     set => UpdateField(ref _MarginWidth, value);
   }
-
   private UInt32? _MarginWidth;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<uint>(ref _MarginHeight, GetBackstageElement()?.MarginHeight);
     set => UpdateField(ref _MarginHeight, value);
   }
-
   private UInt32? _MarginHeight;
 
   /// <summary>
@@ -84,7 +79,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<FrameScrollbarVisibility>(ref _ScrollbarVisibility, GetBackstageElement()?.ScrollbarVisibility);
     set => UpdateField(ref _ScrollbarVisibility, value);
   }
-
   private FrameScrollbarVisibility? _ScrollbarVisibility;
 
   /// <summary>
@@ -97,7 +91,6 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<bool>(ref _NoResizeAllowed, GetBackstageElement()?.NoResizeAllowed);
     set => UpdateField(ref _NoResizeAllowed, value);
   }
-
   private bool? _NoResizeAllowed;
 
   /// <summary>
@@ -110,6 +103,5 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
     get => GetProperty<bool>(ref _LinkedToFile, GetBackstageElement()?.LinkedToFile);
     set => UpdateField(ref _LinkedToFile, value);
   }
-
   private bool? _LinkedToFile;
 }

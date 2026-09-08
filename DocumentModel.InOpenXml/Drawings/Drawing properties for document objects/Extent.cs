@@ -18,7 +18,6 @@ public partial class Extent: ModelElement<DXDW.Extent>
     get => GetProperty<EMU>(ref _Cx, GetBackstageElement()?.Cx);
     set => UpdateField(ref _Cx, value);
   }
-
   private EMU? _Cx;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class Extent: ModelElement<DXDW.Extent>
     get => GetProperty<EMU>(ref _Cy, GetBackstageElement()?.Cy);
     set => UpdateField(ref _Cy, value);
   }
-
   private EMU? _Cy;
 }

@@ -381,7 +381,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   }
   private Twips? _DefaultTabStop;
 
-
   /// <summary>
   /// Specifies whether background images and colors are displayed in print layout view.
   /// </summary>
@@ -1468,7 +1467,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   }
   private DMCX.SchemaLibrary? _SchemaLibrary;
 
-
   /// <summary>
   /// Specifies that the user was resolving conflicting edits when the document was saved.
   /// </summary>
@@ -1484,7 +1482,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
     set => UpdateField(ref _ConflictMode, value);
   }
   private bool? _ConflictMode;
-
 
   /// <summary>
   /// Specifies the resolution in DPI at which images will be saved.
@@ -1502,7 +1499,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   }
   private int? _DefaultImageDpi;
 
-
   /// <summary>
   /// Specifies that cropped-out areas of images are not to be saved.
   /// </summary>
@@ -1519,7 +1515,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   }
   private bool? _DiscardImageEditingData;
 
-
   /// <summary>
   /// Specifies an arbitrary identifier for the context of paragraph identifiers in the document.
   /// </summary>
@@ -1535,7 +1530,6 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
     set => UpdateField(ref _DocumentId, value);
   }
   private HexInt? _DocumentId;
-
 
   /// <summary>
   /// Specifies how chart datapoint properties and data labels behave in all charts in the document.

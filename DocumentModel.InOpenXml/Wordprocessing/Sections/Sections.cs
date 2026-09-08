@@ -103,7 +103,6 @@ public class Sections : ModelElementCollection<Section>
 
       int alreadyLoaded = base.Items.Count;
 
-
       var sourceArray = sourceCollection.Where(AcceptSourceItem).Skip(alreadyLoaded).ToArray();
       int i;
       for (i = 0; i < sourceArray.Length; i++)

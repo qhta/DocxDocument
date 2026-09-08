@@ -19,11 +19,10 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   [OpenXmlProperty(nameof(DXD.SchemeColor.Val))]
   public SchemeColors? Index
   {
-    get => _index; 
+    get => GetProperty(ref _index, GetBackstageElement()?.Val); 
     set => UpdateField(ref _index, value);
   }
   private SchemeColors? _index;
-
 
   /// <summary>
   /// Gets or sets the last known RGB color value for the scheme color.

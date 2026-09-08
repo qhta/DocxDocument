@@ -15,7 +15,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Group))]
- public Group? Group { get => _Group; set => UpdateField(ref _Group, value); }
+ public Group? Group
+ {
+   get => GetElement<Group?, DXV.Group>(ref _Group, GetBackstageElement());
+   set => UpdateField(ref _Group, value);
+ }
  private Group? _Group;
 
  /// <summary>
@@ -23,7 +27,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.ImageFile))]
- public ImageFile? ImageFile { get => _ImageFile; set => UpdateField(ref _ImageFile, value); }
+ public ImageFile? ImageFile
+ {
+   get => GetElement<ImageFile?, DXV.ImageFile>(ref _ImageFile, GetBackstageElement());
+   set => UpdateField(ref _ImageFile, value);
+ }
  private ImageFile? _ImageFile;
 
  /// <summary>
@@ -31,7 +39,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Line))]
- public Line? Line { get => _Line; set => UpdateField(ref _Line, value); }
+ public Line? Line
+ {
+   get => GetElement<Line?, DXV.Line>(ref _Line, GetBackstageElement());
+   set => UpdateField(ref _Line, value);
+ }
  private Line? _Line;
 
  /// <summary>
@@ -39,7 +51,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Oval))]
- public Oval? Oval { get => _Oval; set => UpdateField(ref _Oval, value); }
+ public Oval? Oval
+ {
+   get => GetElement<Oval?, DXV.Oval>(ref _Oval, GetBackstageElement());
+   set => UpdateField(ref _Oval, value);
+ }
  private Oval? _Oval;
 
  /// <summary>
@@ -47,7 +63,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.PolyLine))]
- public PolyLine? PolyLine { get => _PolyLine; set => UpdateField(ref _PolyLine, value); }
+ public PolyLine? PolyLine
+ {
+   get => GetElement<PolyLine?, DXV.PolyLine>(ref _PolyLine, GetBackstageElement());
+   set => UpdateField(ref _PolyLine, value);
+ }
  private PolyLine? _PolyLine;
 
  /// <summary>
@@ -55,7 +75,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Rectangle))]
- public Rectangle? Rectangle { get => _Rectangle; set => UpdateField(ref _Rectangle, value); }
+ public Rectangle? Rectangle
+ {
+   get => GetElement<Rectangle?, DXV.Rectangle>(ref _Rectangle, GetBackstageElement());
+   set => UpdateField(ref _Rectangle, value);
+ }
  private Rectangle? _Rectangle;
 
  /// <summary>
@@ -63,7 +87,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.RoundRectangle))]
- public RoundRectangle? RoundRectangle { get => _RoundRectangle; set => UpdateField(ref _RoundRectangle, value); }
+ public RoundRectangle? RoundRectangle
+ {
+   get => GetElement<RoundRectangle?, DXV.RoundRectangle>(ref _RoundRectangle, GetBackstageElement());
+   set => UpdateField(ref _RoundRectangle, value);
+ }
  private RoundRectangle? _RoundRectangle;
 
  /// <summary>
@@ -71,7 +99,11 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Shape))]
- public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
+ public Shape? Shape
+ {
+   get => GetElement<Shape?, DXV.Shape>(ref _Shape, GetBackstageElement());
+   set => UpdateField(ref _Shape, value);
+ }
  private Shape? _Shape;
 
  /// <summary>
@@ -79,6 +111,10 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXV.Shapetype))]
- public ShapeType? ShapeType { get => _ShapeType; set => UpdateField(ref _ShapeType, value); }
+ public ShapeType? ShapeType
+ {
+   get => GetElement<ShapeType?, DXV.Shapetype>(ref _ShapeType, GetBackstageElement());
+   set => UpdateField(ref _ShapeType, value);
+ }
  private ShapeType? _ShapeType;
 }

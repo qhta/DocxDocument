@@ -18,7 +18,6 @@ public partial class
     get => _NonVisualGroupProperties;
     set => UpdateField(ref _NonVisualGroupProperties, value);
   }
-
   private NonVisualGroupProperties? _NonVisualGroupProperties;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
-
   private UriString? _Uri;
 }

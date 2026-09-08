@@ -2,7 +2,6 @@
 
 using Math = System.Math;
 
-
 /// <summary>
 /// Transforms the Saturation component of the color based on the specified percentage value.
 /// </summary>
@@ -23,7 +22,6 @@ public class Saturation : PercentageTransformation<DXD.Saturation>
     return new EffectiveColor(new Degrees(h * 360), s, l, a);
   }
 }
-
 
 /// <summary>
 /// Specifies a more or less saturated version of its input color.

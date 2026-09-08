@@ -16,10 +16,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => _ShapeStyle;
+    get => GetElement<ShapeStyle?, DXO10WDS.ShapeStyle>(ref _ShapeStyle, GetBackstageElement());
     set => UpdateField(ref _ShapeStyle, value);
   }
-
   private ShapeStyle? _ShapeStyle;
 
   /// <summary>
@@ -29,10 +28,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.TextBoxInfo2))]
   public TextBoxInfo2? TextBoxInfo2
   {
-    get => _TextBoxInfo2;
+    get => GetElement<TextBoxInfo2?, DXO10WDS.TextBoxInfo2>(ref _TextBoxInfo2, GetBackstageElement());
     set => UpdateField(ref _TextBoxInfo2, value);
   }
-
   private TextBoxInfo2? _TextBoxInfo2;
 
   /// <summary>
@@ -42,10 +40,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.LinkedTextBox))]
   public LinkedTextBox? LinkedTextBox
   {
-    get => _LinkedTextBox;
+    get => GetElement<LinkedTextBox?, DXO10WDS.LinkedTextBox>(ref _LinkedTextBox, GetBackstageElement());
     set => UpdateField(ref _LinkedTextBox, value);
   }
-
   private LinkedTextBox? _LinkedTextBox;
 
   /// <summary>
@@ -55,10 +52,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlProperty(nameof(DXO10WDS.WordprocessingShape.NormalEastAsianFlow))]
   public bool? NormalEastAsianFlow
   {
-    get => _NormalEastAsianFlow;
+    get => GetProperty(ref _NormalEastAsianFlow, GetBackstageElement()?.NormalEastAsianFlow);
     set => UpdateField(ref _NormalEastAsianFlow, value);
   }
-
   private bool? _NormalEastAsianFlow;
 
   /// <summary>
@@ -68,10 +64,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => _ShapeProperties;
+    get => GetElement<ShapeProperties?, DXO10WDS.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -81,10 +76,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.TextBodyProperties))]
   public TextBodyProperties? TextBodyProperties
   {
-    get => _TextBodyProperties;
+    get => GetElement<TextBodyProperties?, DXO10WDS.TextBodyProperties>(ref _TextBodyProperties, GetBackstageElement());
     set => UpdateField(ref _TextBodyProperties, value);
   }
-
   private TextBodyProperties? _TextBodyProperties;
 
   /// <summary>
@@ -94,10 +88,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => _NonVisualDrawingProperties;
+    get => GetElement<NonVisualDrawingProperties?, DXO10WDS.NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
-
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -107,10 +100,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingShapeProperties))]
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {
-    get => _NonVisualDrawingShapeProperties;
+    get => GetElement<NonVisualDrawingShapeProperties?, DXO10WDS.NonVisualDrawingShapeProperties>(ref _NonVisualDrawingShapeProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualDrawingShapeProperties, value);
   }
-
   private NonVisualDrawingShapeProperties? _NonVisualDrawingShapeProperties;
 
   /// <summary>
@@ -120,10 +112,9 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.NonVisualConnectorProperties))]
   public NonVisualConnectorProperties? NonVisualConnectorProperties
   {
-    get => _NonVisualConnectorProperties;
+    get => GetElement<NonVisualConnectorProperties?, DXO10WDS.NonVisualConnectorProperties>(ref _NonVisualConnectorProperties, GetBackstageElement());
     set => UpdateField(ref _NonVisualConnectorProperties, value);
   }
-
   private NonVisualConnectorProperties? _NonVisualConnectorProperties;
 
   /// <summary>
@@ -133,9 +124,8 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   [OpenXmlElement(typeof(DXO10WDS.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => _OfficeArtExtensionList;
+    get => GetElement<OfficeArtExtensionList?, DXO10WDS.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

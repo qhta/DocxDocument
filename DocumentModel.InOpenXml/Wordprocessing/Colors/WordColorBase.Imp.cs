@@ -18,7 +18,6 @@ public partial class WordColorBase<T> : IColor, ITintableColor, ITransformableCo
   [NotMapped]
   public virtual (double R, double G, double B, double A) RGBAComponents { get; set; }
 
-
   /// <summary>
   /// Gets or sets the HSL components of the color as a tuple of double values between 0 and 1.
   /// </summary>
@@ -26,7 +25,6 @@ public partial class WordColorBase<T> : IColor, ITintableColor, ITransformableCo
   [JsonIgnore]
   [NotMapped]
   public virtual (double H, double S, double L, double A) HSLAComponents { get; set; }
-
 
   double? ITintableColor.Tint
   {

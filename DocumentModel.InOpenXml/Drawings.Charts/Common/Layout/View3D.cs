@@ -18,7 +18,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<SByte>(ref _RotateX, GetBackstageElement()?.RotateX);
     set => UpdateField(ref _RotateX, value);
   }
-
   private SByte? _RotateX;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<UInt16>(ref _HeightPercent, GetBackstageElement()?.HeightPercent);
     set => UpdateField(ref _HeightPercent, value);
   }
-
   private UInt16? _HeightPercent;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<UInt16>(ref _RotateY, GetBackstageElement()?.RotateY);
     set => UpdateField(ref _RotateY, value);
   }
-
   private UInt16? _RotateY;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<UInt16>(ref _DepthPercent, GetBackstageElement()?.DepthPercent);
     set => UpdateField(ref _DepthPercent, value);
   }
-
   private UInt16? _DepthPercent;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<bool>(ref _RightAngleAxes, GetBackstageElement()?.RightAngleAxes);
     set => UpdateField(ref _RightAngleAxes, value);
   }
-
   private bool? _RightAngleAxes;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<Byte>(ref _Perspective, GetBackstageElement()?.Perspective);
     set => UpdateField(ref _Perspective, value);
   }
-
   private Byte? _Perspective;
 
   /// <summary>
@@ -96,6 +90,5 @@ public partial class View3D: ModelElement<DXDC.View3D>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

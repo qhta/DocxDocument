@@ -51,7 +51,6 @@ public partial class SchemeColor : IColor, INamedColor, ITransformableColor
       _Name = value;
     }
   }
-
   private string? _Name;
 
   /// <summary>

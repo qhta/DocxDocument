@@ -13,8 +13,11 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Graphic))]
-  public Graphic? Graphic { get => _Graphic; set => UpdateField(ref _Graphic, value); }
-
+  public Graphic? Graphic
+  {
+    get => GetElement<Graphic?, DXD.Graphic>(ref _Graphic, GetBackstageElement());
+    set => UpdateField(ref _Graphic, value);
+  }
   private Graphic? _Graphic;
 
   /// <summary>
@@ -27,6 +30,5 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
     set => UpdateField(ref _Uri, value);
   }
-
   private UriString? _Uri;
 }

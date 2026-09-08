@@ -283,5 +283,4 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
     set => UpdateField(ref _GetItemID, value);
   }
   private string? _GetItemID;
-
 }

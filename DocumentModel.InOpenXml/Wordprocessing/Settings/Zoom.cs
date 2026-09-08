@@ -22,7 +22,6 @@ public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
     set => UpdateField(ref InternalValue, value);
   }
 
-
   /// <summary>
   /// Zoom percentage, specifying the magnification level as a percentage.
   /// </summary>

@@ -24,7 +24,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   {
   }
 
-
   /// <summary>
   /// Checks if the specified item is acceptable for this collection.
   /// </summary>
@@ -74,7 +73,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     }
   }
 
-
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
   /// </summary>
@@ -106,7 +104,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
 
     return (ItemType)modelItem!;
   }
-
 
   /// <summary>
   /// Loads model elements from the specified Open XML composite element and populates the collection.

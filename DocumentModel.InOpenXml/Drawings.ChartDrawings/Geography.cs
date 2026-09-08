@@ -40,7 +40,6 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageElement()?.ProjectionType);
     set => UpdateField(ref _ProjectionType, value);
   }
-
   private GeoProjectionType? _ProjectionType;
 
   /// <summary>
@@ -53,7 +52,6 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageElement()?.ViewedRegionType);
     set => UpdateField(ref _ViewedRegionType, value);
   }
-
   private GeoMappingLevel? _ViewedRegionType;
 
   /// <summary>
@@ -66,7 +64,6 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
     set => UpdateField(ref _CultureLanguage, value);
   }
-
   private string? _CultureLanguage;
 
   /// <summary>
@@ -79,7 +76,6 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
     set => UpdateField(ref _CultureRegion, value);
   }
-
   private string? _CultureRegion;
 
   /// <summary>
@@ -92,7 +88,6 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty(ref _Attribution, GetBackstageElement()?.Attribution);
     set => UpdateField(ref _Attribution, value);
   }
-
   private string? _Attribution;
 
   /// <summary>
@@ -105,6 +100,5 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
     get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageElement()?.GeoCache);
     set => UpdateField(ref _GeoCache, value);
   }
-
   private GeoCache? _GeoCache;
 }

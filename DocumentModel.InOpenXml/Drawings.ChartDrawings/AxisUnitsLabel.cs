@@ -28,7 +28,6 @@ public partial class AxisUnitsLabel: ModelElement<DXO16DCD.AxisUnitsLabel>
     get => GetProperty<Text>(ref _Text, GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value);
   }
-
   private Text? _Text;
 
   /// <summary>
@@ -41,7 +40,6 @@ public partial class AxisUnitsLabel: ModelElement<DXO16DCD.AxisUnitsLabel>
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -54,7 +52,6 @@ public partial class AxisUnitsLabel: ModelElement<DXO16DCD.AxisUnitsLabel>
     get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
     set => UpdateField(ref _TxPrTextBody, value);
   }
-
   private TxPrTextBody? _TxPrTextBody;
 
   /// <summary>
@@ -67,6 +64,5 @@ public partial class AxisUnitsLabel: ModelElement<DXO16DCD.AxisUnitsLabel>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

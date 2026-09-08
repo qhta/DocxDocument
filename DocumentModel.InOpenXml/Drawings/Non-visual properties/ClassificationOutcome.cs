@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO21DDC.ClassificationOutcome))]
 [DataContract]
 [XmlRoot("ClassificationOutcome", Namespace = "DocumentModel.Drawings")]
-public partial class ClassificationOutcome: ModelElement<DXO21DDC.ClassificationOutcome>, IExtendableElement
+public partial class ClassificationOutcome: ModelElement<DXO21DDC.ClassificationOutcome>
 {
   /// <summary>
   /// Classification outcome type.
@@ -20,15 +20,4 @@ public partial class ClassificationOutcome: ModelElement<DXO21DDC.Classification
   }
   private ClassificationOutcomeType? _ClassificationOutcomeType;
 
-  /// <summary>
-  /// List of extensions for additional data.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.ExtensionList))]
-  public ExtensionList? ExtensionList
-  {
-    get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value);
-  }
-  private ExtensionList? _ExtensionList;
 }

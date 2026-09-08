@@ -19,7 +19,6 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty(ref _BeginChar, GetBackstageElement()?.BeginChar);
     set => UpdateField(ref _BeginChar, value);
   }
-
   private string? _BeginChar;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty(ref _SeparatorChar, GetBackstageElement()?.SeparatorChar);
     set => UpdateField(ref _SeparatorChar, value);
   }
-
   private string? _SeparatorChar;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty(ref _EndChar, GetBackstageElement()?.EndChar);
     set => UpdateField(ref _EndChar, value);
   }
-
   private string? _EndChar;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty<bool>(ref _GrowOperators, GetBackstageElement()?.GrowOperators);
     set => UpdateField(ref _GrowOperators, value);
   }
-
   private bool? _GrowOperators;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty<ShapeDelimiter>(ref _Shape, GetBackstageElement()?.Shape);
     set => UpdateField(ref _Shape, value);
   }
-
   private ShapeDelimiter? _Shape;
 
   /// <summary>
@@ -85,6 +80,5 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
     set => UpdateField(ref _ControlProperties, value);
   }
-
   private ControlProperties? _ControlProperties;
 }

@@ -18,7 +18,6 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
     get => GetProperty<PointList>(ref _PointList, GetBackstageElement()?.PointList);
     set => UpdateField(ref _PointList, value);
   }
-
   private PointList? _PointList;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
     get => GetProperty<ConnectionList>(ref _ConnectionList, GetBackstageElement()?.ConnectionList);
     set => UpdateField(ref _ConnectionList, value);
   }
-
   private ConnectionList? _ConnectionList;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
     get => GetProperty<Background>(ref _Background, GetBackstageElement()?.Background);
     set => UpdateField(ref _Background, value);
   }
-
   private Background? _Background;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
     get => GetProperty<Whole>(ref _Whole, GetBackstageElement()?.Whole);
     set => UpdateField(ref _Whole, value);
   }
-
   private Whole? _Whole;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
     get => GetProperty<DataModelExtensionList>(ref _DataModelExtensionList, GetBackstageElement()?.DataModelExtensionList);
     set => UpdateField(ref _DataModelExtensionList, value);
   }
-
   private DataModelExtensionList? _DataModelExtensionList;
 }

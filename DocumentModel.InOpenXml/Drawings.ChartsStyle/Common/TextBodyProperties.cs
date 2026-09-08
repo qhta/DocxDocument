@@ -18,7 +18,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
     set => UpdateField(ref _Rotation, value);
   }
-
   private Int32? _Rotation;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _UseParagraphSpacing, GetBackstageElement()?.UseParagraphSpacing);
     set => UpdateField(ref _UseParagraphSpacing, value);
   }
-
   private bool? _UseParagraphSpacing;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<TextVerticalOverflow>(ref _VerticalOverflow, GetBackstageElement()?.VerticalOverflow);
     set => UpdateField(ref _VerticalOverflow, value);
   }
-
   private TextVerticalOverflow? _VerticalOverflow;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<TextHorizontalOverflow>(ref _HorizontalOverflow, GetBackstageElement()?.HorizontalOverflow);
     set => UpdateField(ref _HorizontalOverflow, value);
   }
-
   private TextHorizontalOverflow? _HorizontalOverflow;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<TextVertical>(ref _Vertical, GetBackstageElement()?.Vertical);
     set => UpdateField(ref _Vertical, value);
   }
-
   private TextVertical? _Vertical;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<DMW.TextWrapping>(ref _Wrap, GetBackstageElement()?.Wrap);
     set => UpdateField(ref _Wrap, value);
   }
-
   private DMW.TextWrapping? _Wrap;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _LeftInset, GetBackstageElement()?.LeftInset);
     set => UpdateField(ref _LeftInset, value);
   }
-
   private Int32? _LeftInset;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _TopInset, GetBackstageElement()?.TopInset);
     set => UpdateField(ref _TopInset, value);
   }
-
   private Int32? _TopInset;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _RightInset, GetBackstageElement()?.RightInset);
     set => UpdateField(ref _RightInset, value);
   }
-
   private Int32? _RightInset;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _BottomInset, GetBackstageElement()?.BottomInset);
     set => UpdateField(ref _BottomInset, value);
   }
-
   private Int32? _BottomInset;
 
   /// <summary>
@@ -148,7 +138,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _ColumnCount, GetBackstageElement()?.ColumnCount);
     set => UpdateField(ref _ColumnCount, value);
   }
-
   private Int32? _ColumnCount;
 
   /// <summary>
@@ -161,7 +150,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<int>(ref _ColumnSpacing, GetBackstageElement()?.ColumnSpacing);
     set => UpdateField(ref _ColumnSpacing, value);
   }
-
   private Int32? _ColumnSpacing;
 
   /// <summary>
@@ -174,7 +162,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _RightToLeftColumns, GetBackstageElement()?.RightToLeftColumns);
     set => UpdateField(ref _RightToLeftColumns, value);
   }
-
   private bool? _RightToLeftColumns;
 
   /// <summary>
@@ -187,7 +174,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _FromWordArt, GetBackstageElement()?.FromWordArt);
     set => UpdateField(ref _FromWordArt, value);
   }
-
   private bool? _FromWordArt;
 
   /// <summary>
@@ -200,7 +186,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<TextAnchoring>(ref _Anchor, GetBackstageElement()?.Anchor);
     set => UpdateField(ref _Anchor, value);
   }
-
   private TextAnchoring? _Anchor;
 
   /// <summary>
@@ -213,7 +198,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _AnchorCenter, GetBackstageElement()?.AnchorCenter);
     set => UpdateField(ref _AnchorCenter, value);
   }
-
   private bool? _AnchorCenter;
 
   /// <summary>
@@ -226,7 +210,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _ForceAntiAlias, GetBackstageElement()?.ForceAntiAlias);
     set => UpdateField(ref _ForceAntiAlias, value);
   }
-
   private bool? _ForceAntiAlias;
 
   /// <summary>
@@ -239,7 +222,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _UpRight, GetBackstageElement()?.UpRight);
     set => UpdateField(ref _UpRight, value);
   }
-
   private bool? _UpRight;
 
   /// <summary>
@@ -252,7 +234,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetProperty<bool>(ref _CompatibleLineSpacing, GetBackstageElement()?.CompatibleLineSpacing);
     set => UpdateField(ref _CompatibleLineSpacing, value);
   }
-
   private bool? _CompatibleLineSpacing;
 
   /// <summary>
@@ -265,7 +246,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<PresetTextWarp, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
     set => UpdateField(ref _PresetTextWrap, value);
   }
-
   private PresetTextWarp? _PresetTextWrap;
 
   /// <summary>
@@ -278,7 +258,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageElement());
     set => UpdateField(ref _NoAutoFit, value);
   }
-
   private bool? _NoAutoFit;
 
   /// <summary>
@@ -291,7 +270,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<NormalAutoFit, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageElement());
     set => UpdateField(ref _NormalAutoFit, value);
   }
-
   private NormalAutoFit? _NormalAutoFit;
 
   /// <summary>
@@ -304,7 +282,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageElement());
     set => UpdateField(ref _ShapeAutoFit, value);
   }
-
   private bool? _ShapeAutoFit;
 
   /// <summary>
@@ -317,7 +294,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
     set => UpdateField(ref _Scene3DType, value);
   }
-
   private Scene3DType? _Scene3DType;
 
   /// <summary>
@@ -330,7 +306,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
     set => UpdateField(ref _Shape3DType, value);
   }
-
   private Shape3DType? _Shape3DType;
 
   /// <summary>
@@ -343,7 +318,6 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<FlatText, DXD.FlatText>(ref _FlatText, GetBackstageElement());
     set => UpdateField(ref _FlatText, value);
   }
-
   private FlatText? _FlatText;
 
   /// <summary>
@@ -356,6 +330,5 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

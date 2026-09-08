@@ -12,8 +12,11 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   ///   Collection of diagram relationships.
   /// </summary>
   [OpenXmlElementCollection(typeof(DXVO.Relation))]
-  public Relations? Relations { get => _Relations; set => UpdateField(ref _Relations, value); }
-
+  public Relations? Relations
+  {
+    get => _Relations;
+    set => UpdateField(ref _Relations, value);
+  }
   private Relations? _Relations;
 
   /// <summary>
@@ -26,6 +29,5 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
     set => UpdateField(ref _Extension, value);
   }
-
   private ExtensionHandlingBehavior? _Extension;
 }

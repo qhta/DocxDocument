@@ -103,7 +103,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
         SetIsModified(true);
   }
 
-
   /// <summary>
   /// Occurs when a property value changes. Can be subscribed to by listeners to receive notifications of property changes.
   /// </summary>
@@ -307,7 +306,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     }
     return _knownProperties;
   }
-
   private KnownProperties? _knownProperties;
 
   /// <summary>
@@ -328,7 +326,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
     get => _BackstageObject;
     set => _BackstageObject = value;
   }
-
   private object? _BackstageObject;
 
   /// <summary>
@@ -387,7 +384,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   {
     _Collection = collection;
   }
-
   private object? _Collection;
 
   /// <summary>
@@ -532,7 +528,6 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
       }
       return null;
   }
-
 
   /// <summary>
   /// Returns a string that represents the current object, including its type name and, if applicable, its hex identifier.

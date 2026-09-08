@@ -26,6 +26,5 @@ public partial class DialogBoxLauncher: ModelElement<DXO10CUI.DialogBoxLauncher>
     get => GetProperty<ButtonRegular>(ref _ButtonRegular, GetBackstageElement()?.ButtonRegular);
     set => UpdateField(ref _ButtonRegular, value);
   }
-
   private ButtonRegular? _ButtonRegular;
 }

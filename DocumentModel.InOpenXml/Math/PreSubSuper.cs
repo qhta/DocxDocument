@@ -18,7 +18,6 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
     get => GetProperty<PreSubSuperProperties>(ref _PreSubSuperProperties, GetBackstageElement()?.PreSubSuperProperties);
     set => UpdateField(ref _PreSubSuperProperties, value);
   }
-
   private PreSubSuperProperties? _PreSubSuperProperties;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
     get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
     set => UpdateField(ref _SubArgument, value);
   }
-
   private SubArgument? _SubArgument;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
     get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
     set => UpdateField(ref _SuperArgument, value);
   }
-
   private SuperArgument? _SuperArgument;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class PreSubSuper: ModelElement<DXM.PreSubSuper>, ICommonMathCont
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value);
   }
-
   private Base? _Base;
 }

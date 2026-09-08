@@ -25,7 +25,6 @@ public abstract partial class DrawingsColorBase<T> : AnyColor<T> where T : DX.Op
     get => _ColorTransformations is not null && _ColorTransformations.Any() ? _ColorTransformations : null;
     set => _ColorTransformations = value;
   }
-
   private ColorTransformations? _ColorTransformations;
 
   /// <summary>
@@ -88,7 +87,6 @@ public abstract partial class DrawingsColorBase<T> : AnyColor<T> where T : DX.Op
     get => GetPercentage<DMD.Shade, DXD.Shade>();
     set => SetPercentage<DMD.Shade, DXD.Shade>(value);
   }
-
 
   /// <summary>
   /// Absolute alpha (transparency) value.

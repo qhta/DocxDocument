@@ -21,7 +21,6 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
     get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
     set => UpdateField(ref _NonVisualDrawingProperties, value);
   }
-
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -34,7 +33,6 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
     get => GetProperty<NonVisualGraphicFrameProperties>(ref _NonVisualGraphicFrameProperties, GetBackstageElement()?.NonVisualGraphicFrameProperties);
     set => UpdateField(ref _NonVisualGraphicFrameProperties, value);
   }
-
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
 
   /// <summary>
@@ -47,7 +45,6 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
     set => UpdateField(ref _Transform2D, value);
   }
-
   private Transform2D? _Transform2D;
 
   /// <summary>
@@ -60,7 +57,6 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
     get => GetProperty<Graphic>(ref _Graphic, GetBackstageElement()?.Graphic);
     set => UpdateField(ref _Graphic, value);
   }
-
   private Graphic? _Graphic;
 
   /// <summary>
@@ -73,6 +69,5 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
     set => UpdateField(ref _OfficeArtExtensionList, value);
   }
-
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

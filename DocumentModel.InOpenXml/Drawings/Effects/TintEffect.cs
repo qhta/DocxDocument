@@ -12,7 +12,11 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.TintEffect.Hue))]
- public Int32? Hue { get => _Hue; set => UpdateField(ref _Hue, value); }
+ public Int32? Hue
+ {
+   get => GetProperty(ref _Hue, GetBackstageElement()?.Hue);
+   set => UpdateField(ref _Hue, value);
+ }
  private Int32? _Hue;
 
  /// <summary>
@@ -20,6 +24,10 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.TintEffect.Amount))]
- public Int32? Amount { get => _Amount; set => UpdateField(ref _Amount, value); }
+ public Int32? Amount
+ {
+   get => GetProperty(ref _Amount, GetBackstageElement()?.Amount);
+   set => UpdateField(ref _Amount, value);
+ }
  private Int32? _Amount;
 }

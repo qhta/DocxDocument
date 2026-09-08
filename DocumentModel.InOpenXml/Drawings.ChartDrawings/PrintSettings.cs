@@ -18,7 +18,6 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
     get => GetProperty<HeaderFooter>(ref _HeaderFooter, GetBackstageElement()?.HeaderFooter);
     set => UpdateField(ref _HeaderFooter, value);
   }
-
   private HeaderFooter? _HeaderFooter;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
     get => GetProperty<PageMargins>(ref _PageMargins, GetBackstageElement()?.PageMargins);
     set => UpdateField(ref _PageMargins, value);
   }
-
   private PageMargins? _PageMargins;
 
   /// <summary>
@@ -44,6 +42,5 @@ public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
     get => GetProperty<PageSetup>(ref _PageSetup, GetBackstageElement()?.PageSetup);
     set => UpdateField(ref _PageSetup, value);
   }
-
   private PageSetup? _PageSetup;
 }

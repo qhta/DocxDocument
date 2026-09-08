@@ -326,7 +326,6 @@ public partial class ModelElement : IXmlSerializableObject
     }
   }
 
-
   /// <summary>
   /// Writes the child elements of the current instance to the specified <see cref="XmlWriter"/>.
   /// </summary>

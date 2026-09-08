@@ -19,7 +19,6 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
     get => GetProperty<int>(ref _Left, GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value);
   }
-
   private Int32? _Left;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
     get => GetProperty<int>(ref _Top, GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value);
   }
-
   private Int32? _Top;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
     get => GetProperty<int>(ref _Right, GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value);
   }
-
   private Int32? _Right;
 
   /// <summary>
@@ -58,6 +55,5 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
     get => GetProperty<int>(ref _Bottom, GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value);
   }
-
   private Int32? _Bottom;
 }

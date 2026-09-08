@@ -18,7 +18,6 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
     get => GetProperty<int>(ref _Transparency, GetBackstageElement()?.Transparancy);
     set => UpdateField(ref _Transparency, value);
   }
-
   private Int32? _Transparency;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
     get => GetProperty<int>(ref _CrackSpacing, GetBackstageElement()?.CrackSpacing);
     set => UpdateField(ref _CrackSpacing, value);
   }
-
   private Int32? _CrackSpacing;
 }

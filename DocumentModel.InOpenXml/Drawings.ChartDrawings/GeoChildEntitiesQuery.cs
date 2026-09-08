@@ -36,7 +36,6 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
     get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
     set => UpdateField(ref _EntityId, value);
   }
-
   private string? _EntityId;
 
   /// <summary>
@@ -49,6 +48,5 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
     get => GetProperty<StringList>(ref _GeoChildTypes, GetBackstageElement()?.GeoChildTypes);
     set => UpdateField(ref _GeoChildTypes, value);
   }
-
   private StringList? _GeoChildTypes;
 }

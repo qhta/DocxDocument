@@ -19,7 +19,6 @@ public partial class Values: ModelElement<DXDC.Values>
     get => GetProperty<NumberReference>(ref _NumberReference, GetBackstageElement()?.NumberReference);
     set => UpdateField(ref _NumberReference, value);
   }
-
   private NumberReference? _NumberReference;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class Values: ModelElement<DXDC.Values>
     get => GetProperty<NumberLiteral>(ref _NumberLiteral, GetBackstageElement()?.NumberLiteral);
     set => UpdateField(ref _NumberLiteral, value);
   }
-
   private NumberLiteral? _NumberLiteral;
 }

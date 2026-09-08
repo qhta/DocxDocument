@@ -19,7 +19,6 @@ public partial class
     get => GetProperty(ref _AutoBulletPrefix, GetBackstageElement()?.AutoBulletPrefix);
     set => UpdateField(ref _AutoBulletPrefix, value);
   }
-
   private string? _AutoBulletPrefix;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class
     get => GetProperty<bool>(ref _LeadZeros, GetBackstageElement()?.LeadZeros);
     set => UpdateField(ref _LeadZeros, value);
   }
-
   private bool? _LeadZeros;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class
     get => GetProperty<bool>(ref _NoBullet, GetBackstageElement()?.NoBullet);
     set => UpdateField(ref _NoBullet, value);
   }
-
   private bool? _NoBullet;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class
     get => GetProperty<AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageElement()?.AutoNumberedBullet);
     set => UpdateField(ref _AutoNumberedBullet, value);
   }
-
   private AutoNumberedBullet? _AutoNumberedBullet;
 
   /// <summary>
@@ -71,7 +67,6 @@ public partial class
     get => GetProperty<CharacterBullet>(ref _CharacterBullet, GetBackstageElement()?.CharacterBullet);
     set => UpdateField(ref _CharacterBullet, value);
   }
-
   private CharacterBullet? _CharacterBullet;
 
   /// <summary>
@@ -84,6 +79,5 @@ public partial class
     get => GetProperty<PictureBullet>(ref _PictureBullet, GetBackstageElement()?.PictureBullet);
     set => UpdateField(ref _PictureBullet, value);
   }
-
   private PictureBullet? _PictureBullet;
 }

@@ -54,7 +54,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _ParagraphId, _openXmlParagraph!.ParagraphId);
     set => UpdateField(ref _ParagraphId, value);
   }
-
   private HexInt? _ParagraphId;
 
   /// <summary>
@@ -67,7 +66,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _TextId, _openXmlParagraph!.TextId);
     set => UpdateField(ref _TextId, value);
   }
-
   private HexInt? _TextId;
 
   /// <summary>
@@ -80,7 +78,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _RsidParagraphAddition, _openXmlParagraph!.RsidParagraphAddition);
     set => UpdateField(ref _RsidParagraphAddition, value);
   }
-
   private HexInt? _RsidParagraphAddition;
 
   /// <summary>
@@ -93,7 +90,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _RsidParagraphDeletion, _openXmlParagraph!.RsidParagraphDeletion);
     set => UpdateField(ref _RsidParagraphDeletion, value);
   }
-
   private HexInt? _RsidParagraphDeletion;
 
   /// <summary>
@@ -106,7 +102,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _RsidParagraphProperties, _openXmlParagraph!.RsidParagraphProperties);
     set => UpdateField(ref _RsidParagraphProperties, value);
   }
-
   private HexInt? _RsidParagraphProperties;
 
   /// <summary>
@@ -119,7 +114,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _RsidRunAdditionDefault, _openXmlParagraph!.RsidRunAdditionDefault);
     set => UpdateField(ref _RsidRunAdditionDefault, value);
   }
-
   private HexInt? _RsidRunAdditionDefault;
 
   /// <summary>
@@ -132,7 +126,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<HexInt>(ref _RsidParagraphMarkRevision, _openXmlParagraph!.RsidParagraphMarkRevision);
     set => UpdateField(ref _RsidParagraphMarkRevision, value);
   }
-
   private HexInt? _RsidParagraphMarkRevision;
 
   /// <summary>
@@ -153,7 +146,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<bool>(ref _NoSpellError, _openXmlParagraph!.NoSpellError);
     set => UpdateField(ref _NoSpellError, value);
   }
-
   private bool? _NoSpellError;
 
   /// <summary>
@@ -166,7 +158,6 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, _openXmlParagraph?.ParagraphProperties);
     set => UpdateField(ref _ParagraphProperties, value);
   }
-
   private ParagraphProperties? _ParagraphProperties;
 
   /// <summary>
@@ -177,5 +168,4 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   public DMW.Runs Runs => _Runs ??= new DMW.Runs(this, Items);
 
   private DMW.Runs? _Runs;
-
 }

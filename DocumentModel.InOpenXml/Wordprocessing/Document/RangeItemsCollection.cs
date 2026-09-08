@@ -31,7 +31,6 @@ public class RangeItemsCollections : ContentItemsCollection
   /// </summary>
   public Range Range => (Parent as Range)!;
 
-
   /// <summary>
   /// Gets an enumerator that iterates through the collection, yielding each item in the collection. This method overrides the base implementation to provide direct enumeration of the items in the collection, converting them from the source collection as needed.
   /// </summary>

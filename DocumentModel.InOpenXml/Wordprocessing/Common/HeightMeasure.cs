@@ -29,7 +29,11 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public Int64? Value { get => (Int64?)value; set => base.value = value; }
+  public Int64? Value
+  {
+    get => (Int64?)value;
+    set => base.value = value;
+  }
 
   /// <summary>
   /// Represents the type of the HeightMeasure value, which can be Exactly (in HeightMeasure), relative (in fiftieth of percent),
@@ -38,8 +42,13 @@ public sealed partial class HeightMeasure : UniversalMeasure, IComparable<Height
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public HeightMeasureType Type { get => _type; set => _type = value; }
+  public HeightMeasureType Type
+  {
+    get => _type;
+    set => _type = value;
+  }
   private HeightMeasureType _type;
+
   #region Constructors
   /// <summary>
   /// Default constructor. Creates an empty instance.

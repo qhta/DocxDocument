@@ -47,7 +47,6 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   [NotMapped]
   public override DXPP.WordprocessingDocument? WordprocessingDocument { get; protected set; }
 
-
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ValueCollection{ItemType, OpenXmlCollectionType}"/> class.
   ///   Subscribes to collection change events to synchronize with the underlying OpenXml collection.
@@ -159,7 +158,6 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
     }
     return false;
   }
-
 
   /// <summary>
   ///   Returns the wrapped OpenXml collection element instance, or null if not set.

@@ -13,7 +13,11 @@ public partial class WordNonVisualContentPartShapeProperties : ModelElement<DXO1
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.WordNonVisualContentPartShapeProperties.NonVisualDrawingProperties))]
-  public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value); }
+  public NonVisualDrawingProperties? NonVisualDrawingProperties
+  {
+    get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
+    set => UpdateField(ref _NonVisualDrawingProperties, value);
+  }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
   /// <summary>
@@ -21,6 +25,10 @@ public partial class WordNonVisualContentPartShapeProperties : ModelElement<DXO1
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10W.WordNonVisualContentPartShapeProperties.NonVisualInkContentPartProperties))]
-  public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties { get => _NonVisualInkContentPartProperties; set => UpdateField(ref _NonVisualInkContentPartProperties, value); }
+  public NonVisualInkContentPartProperties? NonVisualInkContentPartProperties
+  {
+    get => GetProperty(ref _NonVisualInkContentPartProperties, GetBackstageElement()?.NonVisualInkContentPartProperties);
+    set => UpdateField(ref _NonVisualInkContentPartProperties, value);
+  }
   private NonVisualInkContentPartProperties? _NonVisualInkContentPartProperties;
 }

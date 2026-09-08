@@ -18,7 +18,6 @@ public partial class TextBox: ModelElement<DXV.TextBox>
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
-
   private string? _Id;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class TextBox: ModelElement<DXV.TextBox>
     get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
-
   private string? _Style;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class TextBox: ModelElement<DXV.TextBox>
     get => GetProperty(ref _Inset, GetBackstageElement()?.Inset);
     set => UpdateField(ref _Inset, value);
   }
-
   private string? _Inset;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class TextBox: ModelElement<DXV.TextBox>
     get => GetProperty<bool>(ref _SingleClick, GetBackstageElement()?.SingleClick);
     set => UpdateField(ref _SingleClick, value);
   }
-
   private bool? _SingleClick;
 
   /// <summary>
@@ -72,7 +68,6 @@ public partial class TextBox: ModelElement<DXV.TextBox>
     get => _TextBoxContent;
     set => UpdateField(ref _TextBoxContent, value);
   }
-
   private TextBoxContent? _TextBoxContent;
 
   /// <summary>

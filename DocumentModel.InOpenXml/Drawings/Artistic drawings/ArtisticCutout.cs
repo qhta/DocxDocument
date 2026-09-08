@@ -19,6 +19,5 @@ public partial class ArtisticCutout: ArtisticEEffectWithTransparency<DXO10D.Arti
     get => GetProperty<int>(ref _NumberOfShades, GetBackstageElement()?.NumberOfShades);
     set => UpdateField(ref _NumberOfShades, value);
   }
-
   private Int32? _NumberOfShades;
 }

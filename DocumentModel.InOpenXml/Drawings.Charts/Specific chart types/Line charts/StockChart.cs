@@ -18,7 +18,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageElement());
     set => UpdateField(ref _LineChartSeries, value);
   }
-
   private LineChartSeriesList? _LineChartSeries;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
     set => UpdateField(ref _DropLines, value);
   }
-
   private DropLines? _DropLines;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageElement());
     set => UpdateField(ref _HighLowLines, value);
   }
-
   private HighLowLines? _HighLowLines;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageElement());
     set => UpdateField(ref _UpDownBars, value);
   }
-
   private UpDownBars? _UpDownBars;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
     set => UpdateField(ref _AxisIds, value);
   }
-
   private AxisIds? _AxisIds;
 
   /// <summary>
@@ -96,6 +90,5 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
     get => GetElement<StockChartExtensionList, DXDC.StockChartExtensionList>(ref _StockChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _StockChartExtensionList, value);
   }
-
   private StockChartExtensionList? _StockChartExtensionList;
 }

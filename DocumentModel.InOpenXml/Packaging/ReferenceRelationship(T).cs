@@ -11,7 +11,11 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.RelationshipType))]
-  public string? RelationshipType { get => _RelationshipType; set => UpdateField(ref _RelationshipType, value); }
+  public string? RelationshipType
+  {
+    get => GetProperty(ref _RelationshipType, GetBackstageElement(),"RelationshipType");
+    set => UpdateField(ref _RelationshipType, value);
+  }
   private string? _RelationshipType;
 
   /// <summary>
@@ -19,18 +23,30 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.IsExternal))]
-  public bool? IsExternal { get => _IsExternal; set => UpdateField(ref _IsExternal, value); }
+  public bool? IsExternal
+  {
+    get => GetProperty(ref _IsExternal, GetBackstageElement(),"IsExternal");
+    set => UpdateField(ref _IsExternal, value);
+  }
   private bool? _IsExternal;
 
   /// <summary>Gets the relationship ID.</summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Id))]
-  public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
+  public string? Id
+  {
+    get => GetProperty(ref _Id, GetBackstageElement(),"Id");
+    set => UpdateField(ref _Id, value);
+  }
   private string? _Id;
 
   /// <summary>Gets the target URI of the relationship.</summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXPP.ReferenceRelationship.Uri))]
-  public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
+  public string? Uri
+  {
+    get => GetProperty(ref _Uri, GetBackstageElement(),"Uri");
+    set => UpdateField(ref _Uri, value);
+  }
   private string? _Uri;
 }

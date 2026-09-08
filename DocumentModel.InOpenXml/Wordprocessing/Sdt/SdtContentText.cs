@@ -19,6 +19,5 @@ public partial class SdtContentText: ModelElement<DXW.SdtContentText>
     get => GetProperty<bool>(ref _MultiLine, GetBackstageElement()?.MultiLine);
     set => UpdateField(ref _MultiLine, value);
   }
-
   private bool? _MultiLine;
 }

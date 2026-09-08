@@ -18,7 +18,6 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<ChartText>(ref _ChartText, GetBackstageElement()?.ChartText);
     set => UpdateField(ref _ChartText, value);
   }
-
   private ChartText? _ChartText;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<Layout>(ref _Layout, GetBackstageElement()?.Layout);
     set => UpdateField(ref _Layout, value);
   }
-
   private Layout? _Layout;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
     set => UpdateField(ref _Overlay, value);
   }
-
   private bool? _Overlay;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
     set => UpdateField(ref _ChartShapeProperties, value);
   }
-
   private ChartShapeProperties? _ChartShapeProperties;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
     set => UpdateField(ref _TextProperties, value);
   }
-
   private TextProperties? _TextProperties;
 
   /// <summary>
@@ -83,6 +78,5 @@ public partial class Title: ModelElement<DXDC.Title>
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

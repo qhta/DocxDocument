@@ -42,7 +42,6 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   }
   private MoveFrom? _MoveFrom;
 
-
   /// <summary>
   /// Indicates that the paragraph is the destination of a move operation, with revision tracking information.
   /// </summary>
@@ -67,7 +66,6 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   }
   private ConflictInsertion? _ConflictInsertion;
 
-
   /// <summary>
   /// Indicates that the paragraph has been deleted in conflict with edits made by other users.
   /// </summary>
@@ -79,7 +77,6 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
     set => UpdateField(ref _ConflictDeletion, value);
   }
   private ConflictDeletion? _ConflictDeletion;
-
 
   /// <summary>
   /// Indicates that this run contains WordprocessingML to be handled as Office Open XML Math, allowing equations on empty paragraphs and marking the paragraph as part of an Office Math equation.

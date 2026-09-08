@@ -19,7 +19,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<DocumentProtectionType>(ref _Edit, GetBackstageElement()?.Edit);
     set => UpdateField(ref _Edit, value);
   }
-
   private DocumentProtectionType? _Edit;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<bool>(ref _Formatting, GetBackstageElement()?.Formatting);
     set => UpdateField(ref _Formatting, value);
   }
-
   private bool? _Formatting;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<bool>(ref _Enforcement, GetBackstageElement()?.Enforcement);
     set => UpdateField(ref _Enforcement, value);
   }
-
   private bool? _Enforcement;
 
   /// <summary>
@@ -59,7 +56,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<CryptProvider>(ref _CryptographicProviderType, GetBackstageElement()?.CryptographicProviderType);
     set => UpdateField(ref _CryptographicProviderType, value);
   }
-
   private CryptProvider? _CryptographicProviderType;
 
   /// <summary>
@@ -73,7 +69,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<CryptAlgorithmClass>(ref _CryptographicAlgorithmClass, GetBackstageElement()?.CryptographicAlgorithmClass);
     set => UpdateField(ref _CryptographicAlgorithmClass, value);
   }
-
   private CryptAlgorithmClass? _CryptographicAlgorithmClass;
 
   /// <summary>
@@ -87,7 +82,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<CryptAlgorithm>(ref _CryptographicAlgorithmType, GetBackstageElement()?.CryptographicAlgorithmType);
     set => UpdateField(ref _CryptographicAlgorithmType, value);
   }
-
   private CryptAlgorithm? _CryptographicAlgorithmType;
 
   /// <summary>
@@ -101,7 +95,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<int>(ref _CryptographicAlgorithmSid, GetBackstageElement()?.CryptographicAlgorithmSid);
     set => UpdateField(ref _CryptographicAlgorithmSid, value);
   }
-
   private Int32? _CryptographicAlgorithmSid;
 
   /// <summary>
@@ -115,7 +108,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<uint>(ref _CryptographicSpinCount, GetBackstageElement()?.CryptographicSpinCount);
     set => UpdateField(ref _CryptographicSpinCount, value);
   }
-
   private UInt32? _CryptographicSpinCount;
 
   /// <summary>
@@ -129,7 +121,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty(ref _CryptographicProvider, GetBackstageElement()?.CryptographicProvider);
     set => UpdateField(ref _CryptographicProvider, value);
   }
-
   private string? _CryptographicProvider;
 
   /// <summary>
@@ -143,7 +134,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<HexInt>(ref _AlgorithmIdExtensibility, GetBackstageElement()?.AlgorithmIdExtensibility);
     set => UpdateField(ref _AlgorithmIdExtensibility, value);
   }
-
   private HexInt? _AlgorithmIdExtensibility;
 
   /// <summary>
@@ -157,7 +147,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty(ref _AlgorithmIdExtensibilitySource, GetBackstageElement()?.AlgorithmIdExtensibilitySource);
     set => UpdateField(ref _AlgorithmIdExtensibilitySource, value);
   }
-
   private string? _AlgorithmIdExtensibilitySource;
 
   /// <summary>
@@ -171,7 +160,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<HexInt>(ref _CryptographicProviderTypeExtensibility, GetBackstageElement()?.CryptographicProviderTypeExtensibility);
     set => UpdateField(ref _CryptographicProviderTypeExtensibility, value);
   }
-
   private HexInt? _CryptographicProviderTypeExtensibility;
 
   /// <summary>
@@ -185,7 +173,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty(ref _CryptographicProviderTypeExtSource, GetBackstageElement()?.CryptographicProviderTypeExtSource);
     set => UpdateField(ref _CryptographicProviderTypeExtSource, value);
   }
-
   private string? _CryptographicProviderTypeExtSource;
 
   /// <summary>
@@ -199,7 +186,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<Base64Binary>(ref _Hash, GetBackstageElement()?.Hash);
     set => UpdateField(ref _Hash, value);
   }
-
   private Base64Binary? _Hash;
 
   /// <summary>
@@ -213,7 +199,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<Base64Binary>(ref _Salt, GetBackstageElement()?.Salt);
     set => UpdateField(ref _Salt, value);
   }
-
   private Base64Binary? _Salt;
 
   /// <summary>
@@ -226,7 +211,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty(ref _AlgorithmName, GetBackstageElement()?.AlgorithmName);
     set => UpdateField(ref _AlgorithmName, value);
   }
-
   private string? _AlgorithmName;
 
   /// <summary>
@@ -239,7 +223,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<Base64Binary>(ref _HashValue, GetBackstageElement()?.HashValue);
     set => UpdateField(ref _HashValue, value);
   }
-
   private Base64Binary? _HashValue;
 
   /// <summary>
@@ -252,7 +235,6 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<Base64Binary>(ref _SaltValue, GetBackstageElement()?.SaltValue);
     set => UpdateField(ref _SaltValue, value);
   }
-
   private Base64Binary? _SaltValue;
 
   /// <summary>
@@ -265,6 +247,5 @@ public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
     get => GetProperty<int>(ref _SpinCount, GetBackstageElement()?.SpinCount);
     set => UpdateField(ref _SpinCount, value);
   }
-
   private Int32? _SpinCount;
 }

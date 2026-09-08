@@ -18,7 +18,6 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
     get => GetProperty<SubSuperscriptProperties>(ref _SubSuperscriptProperties, GetBackstageElement()?.SubSuperscriptProperties);
     set => UpdateField(ref _SubSuperscriptProperties, value);
   }
-
   private SubSuperscriptProperties? _SubSuperscriptProperties;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
     set => UpdateField(ref _Base, value);
   }
-
   private Base? _Base;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
     get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
     set => UpdateField(ref _SubArgument, value);
   }
-
   private SubArgument? _SubArgument;
 
   /// <summary>
@@ -57,6 +54,5 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
     get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
     set => UpdateField(ref _SuperArgument, value);
   }
-
   private SuperArgument? _SuperArgument;
 }

@@ -12,7 +12,11 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Left))]
-  public Int32? Left { get => _Left; set => UpdateField(ref _Left, value); }
+  public Int32? Left
+  {
+    get => GetProperty(ref _Left, GetBackstageElement()?.Left);
+    set => UpdateField(ref _Left, value);
+  }
   private Int32? _Left;
 
   /// <summary>
@@ -20,7 +24,11 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Top))]
-  public Int32? Top { get => _Top; set => UpdateField(ref _Top, value); }
+  public Int32? Top
+  {
+    get => GetProperty(ref _Top, GetBackstageElement()?.Top);
+    set => UpdateField(ref _Top, value);
+  }
   private Int32? _Top;
 
   /// <summary>
@@ -28,7 +36,11 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Right))]
-  public Int32? Right { get => _Right; set => UpdateField(ref _Right, value); }
+  public Int32? Right
+  {
+    get => GetProperty(ref _Right, GetBackstageElement()?.Right);
+    set => UpdateField(ref _Right, value);
+  }
   private Int32? _Right;
 
   /// <summary>
@@ -36,6 +48,10 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.RelativeRectangleType.Bottom))]
-  public Int32? Bottom { get => _Bottom; set => UpdateField(ref _Bottom, value); }
+  public Int32? Bottom
+  {
+    get => GetProperty(ref _Bottom, GetBackstageElement()?.Bottom);
+    set => UpdateField(ref _Bottom, value);
+  }
   private Int32? _Bottom;
 }

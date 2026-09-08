@@ -19,7 +19,6 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
     get => GetProperty<DMD.PathShade>(ref _Path, GetBackstageElement()?.Path);
     set => UpdateField(ref _Path, value);
   }
-
   private DMD.PathShade? _Path;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
     get => GetProperty<FillToRectangle>(ref _FillToRectangle, GetBackstageElement()?.FillToRectangle);
     set => UpdateField(ref _FillToRectangle, value);
   }
-
   private FillToRectangle? _FillToRectangle;
 }

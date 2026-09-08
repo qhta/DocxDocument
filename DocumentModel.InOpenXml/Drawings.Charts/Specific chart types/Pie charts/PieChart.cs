@@ -18,7 +18,6 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
     set => UpdateField(ref _VaryColors, value);
   }
-
   private bool? _VaryColors;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
     get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
     set => UpdateField(ref _PieChartSeries, value);
   }
-
   private PieChartSeriesList? _PieChartSeries;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
     get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement());
     set => UpdateField(ref _FirstSliceAngle, value);
   }
-
   private UInt16? _FirstSliceAngle;
 
   /// <summary>
@@ -70,6 +66,5 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
     get => GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(ref _PieChartExtensionList, GetBackstageElement());
     set => UpdateField(ref _PieChartExtensionList, value);
   }
-
   private PieChartExtensionList? _PieChartExtensionList;
 }

@@ -18,7 +18,6 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class OpenXmlGridlinesElement: ModelElement<DXO16DCD.OpenXmlGridl
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

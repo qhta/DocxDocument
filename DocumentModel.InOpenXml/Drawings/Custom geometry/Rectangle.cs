@@ -24,7 +24,6 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
     get => GetProperty(ref _Left, GetBackstageElement()?.Left);
     set => UpdateField(ref _Left, value);
   }
-
   private string? _Left;
 
   /// <summary>
@@ -37,7 +36,6 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
     get => GetProperty(ref _Top, GetBackstageElement()?.Top);
     set => UpdateField(ref _Top, value);
   }
-
   private string? _Top;
 
   /// <summary>
@@ -50,7 +48,6 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
     get => GetProperty(ref _Right, GetBackstageElement()?.Right);
     set => UpdateField(ref _Right, value);
   }
-
   private string? _Right;
 
   /// <summary>
@@ -63,6 +60,5 @@ public partial class Rectangle: ModelElement<DXD.Rectangle>
     get => GetProperty(ref _Bottom, GetBackstageElement()?.Bottom);
     set => UpdateField(ref _Bottom, value);
   }
-
   private string? _Bottom;
 }

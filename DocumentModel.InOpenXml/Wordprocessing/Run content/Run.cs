@@ -33,7 +33,6 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
     get => GetProperty<HexInt>(ref _RsidProps, GetBackstageElement()?.RsidRunProperties);
     set => UpdateField(ref _RsidProps, value);
   }
-
   private HexInt? _RsidProps;
 
   /// <summary>
@@ -46,7 +45,6 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
     get => GetProperty<HexInt>(ref _RsidDel, GetBackstageElement()?.RsidRunDeletion);
     set => UpdateField(ref _RsidDel, value);
   }
-
   private HexInt? _RsidDel;
 
   /// <summary>
@@ -59,7 +57,6 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
     get => GetProperty<HexInt>(ref _RsidAdd, GetBackstageElement()?.RsidRunAddition);
     set => UpdateField(ref _RsidAdd, value);
   }
-
   private HexInt? _RsidAdd;
 
   /// <summary>
@@ -74,7 +71,6 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
     get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
     set => UpdateField(ref _RunProperties, value);
   }
-
   private RunProperties? _RunProperties;
 
   /// <summary>
@@ -112,7 +108,11 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   /// <summary>
   /// The text value represented by this element.
   /// </summary>
-  public string? Text { get => GetText(); set => SetText(value); }
+  public string? Text
+  {
+    get => GetText();
+    set => SetText(value);
+  }
 
   /// <summary>
   /// Gets the concatenated text content of the run, combining all text elements within the run's items collection.

@@ -19,7 +19,6 @@ public partial class HelpText: ModelElement<DXW.HelpText>
     get => GetProperty<InfoTextType>(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
-
   private InfoTextType? _Type;
 
   /// <summary>
@@ -32,6 +31,5 @@ public partial class HelpText: ModelElement<DXW.HelpText>
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
-
   private string? _Val;
 }

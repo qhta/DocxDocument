@@ -14,7 +14,11 @@ public partial class AttachedSchema : ModelElement<DXW.AttachedSchema>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.AttachedSchema.Val))]
-  public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
+  public string? Uri
+  {
+    get => GetProperty(ref _Uri, GetBackstageElement()?.Val);
+    set => UpdateField(ref _Uri, value);
+  }
   private string? _Uri;
 
   /// <summary>

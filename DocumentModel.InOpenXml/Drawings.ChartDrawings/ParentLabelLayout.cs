@@ -20,6 +20,5 @@ public partial class ParentLabelLayout: ModelElement<DXO16DCD.ParentLabelLayout>
     get => GetProperty<ParentLabelLayoutVal>(ref _ParentLabelLayoutVal, GetBackstageElement()?.ParentLabelLayoutVal);
     set => UpdateField(ref _ParentLabelLayoutVal, value);
   }
-
   private ParentLabelLayoutVal? _ParentLabelLayoutVal;
 }

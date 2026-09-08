@@ -12,6 +12,10 @@ public partial class SurfaceChartExtension : Extension<DXDC.SurfaceChartExtensio
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredSurfaceSeries))]
-  public FilteredSurfaceSeries? FilteredSurfaceSeries { get => _FilteredSurfaceSeries; set => UpdateField(ref _FilteredSurfaceSeries, value); }
+  public FilteredSurfaceSeries? FilteredSurfaceSeries
+  {
+    get => GetElement<FilteredSurfaceSeries?, DXO13DC.FilteredSurfaceSeries>(ref _FilteredSurfaceSeries, GetBackstageElement());
+    set => UpdateField(ref _FilteredSurfaceSeries, value);
+  }
   private FilteredSurfaceSeries? _FilteredSurfaceSeries;
 }

@@ -11,15 +11,23 @@ public partial class AdjustHandleList : ModelElement<DXD.AdjustHandleList>
   /// XY adjust handle, which provides guides and limits for horizontal and vertical adjustments.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.AdjustHandleXY))]
-  public AdjustHandleXY? AdjustHandleXY { get => _AdjustHandleXY; set => UpdateField(ref _AdjustHandleXY, value); }
+  [OpenXmlElement(typeof(DXD.AdjustHandleXY))]
+  public AdjustHandleXY? AdjustHandleXY
+  {
+    get => GetElement<AdjustHandleXY, DXD.AdjustHandleXY>(ref _AdjustHandleXY, GetBackstageElement());
+    set => UpdateField(ref _AdjustHandleXY, value);
+  }
   private AdjustHandleXY? _AdjustHandleXY;
 
   /// <summary>
   /// Polar adjust handle, which provides guides and limits for radial and angular adjustments.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.AdjustHandlePolar))]
-  public AdjustHandlePolar? AdjustHandlePolar { get => _AdjustHandlePolar; set => UpdateField(ref _AdjustHandlePolar, value); }
+  [OpenXmlElement(typeof(DXD.AdjustHandlePolar))]
+  public AdjustHandlePolar? AdjustHandlePolar
+  {
+    get => GetElement<AdjustHandlePolar, DXD.AdjustHandlePolar>(ref _AdjustHandlePolar, GetBackstageElement());
+    set => UpdateField(ref _AdjustHandlePolar, value);
+  }
   private AdjustHandlePolar? _AdjustHandlePolar;
 }

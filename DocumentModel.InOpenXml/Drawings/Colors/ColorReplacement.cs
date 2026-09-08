@@ -13,6 +13,10 @@ public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>, IExte
  /// </summary>
  [DataMember]
  [OpenXmlElement(typeof(DXD.ExtensionList))]
- public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
+ public ExtensionList? ExtensionList
+ {
+   get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   set => UpdateField(ref _ExtensionList, value);
+ }
  private ExtensionList? _ExtensionList;
 }

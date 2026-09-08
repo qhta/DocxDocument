@@ -18,7 +18,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value);
   }
-
   private string? _UniqueId;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value);
   }
-
   private string? _MinVersion;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetElement<ColorDefinitionTitles, DXDD.ColorDefinitionTitle>(ref _ColorDefinitionTitles, GetBackstageElement());
     set => UpdateField(ref _ColorDefinitionTitles, value);
   }
-
   private ColorDefinitionTitles? _ColorDefinitionTitles;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetElement<ColorTransformDescriptions, DXDD.ColorTransformDescription>(ref _ColorTransformDescriptions, GetBackstageElement());
     set => UpdateField(ref _ColorTransformDescriptions, value);
   }
-
   private ColorTransformDescriptions? _ColorTransformDescriptions;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetElement<ColorTransformCategories, DXDD.ColorTransformCategories>(ref _ColorTransformCategories, GetBackstageElement());
     set => UpdateField(ref _ColorTransformCategories, value);
   }
-
   private ColorTransformCategories? _ColorTransformCategories;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetElement<ColorTransformStyleLabels, DXDD.ColorTransformStyleLabel>(ref _ColorTransformStyleLabels, GetBackstageElement());
     set => UpdateField(ref _ColorTransformStyleLabels, value);
   }
-
   private ColorTransformStyleLabels? _ColorTransformStyleLabels;
 
   /// <summary>
@@ -96,6 +90,5 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
     set => UpdateField(ref _ExtensionList, value);
   }
-
   private IExtensionList? _ExtensionList;
 }

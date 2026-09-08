@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// Contains properties for conditional formatting, preferred width, grid span, merge states, borders, text direction, fit text, cell mark visibility, and revision tracking for table cells.
 /// </summary>
 [OpenXmlType(typeof(DXW.TableCellProperties))]
-public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> where T : DX.OpenXmlElement
+public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> where T : DX.OpenXmlCompositeElement
 {
   static CurrentTableCellProperties()
   {
@@ -16,7 +16,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.ConditionalFormatStyle))]
-  public ConditionalFormatFlags? ConditionalFormatStyle { get => _ConditionalFormatStyle; set => UpdateField(ref _ConditionalFormatStyle, value); }
+  public ConditionalFormatFlags? ConditionalFormatStyle
+  {
+    get => GetProperty(ref _ConditionalFormatStyle, GetBackstageElement(),"ConditionalFormatStyle");
+    set => UpdateField(ref _ConditionalFormatStyle, value);
+  }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 
   /// <summary>
@@ -24,7 +28,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellWidth))]
-  public TableMeasure? TableCellWidth { get => _TableCellWidth; set => UpdateField(ref _TableCellWidth, value); }
+  public TableMeasure? TableCellWidth
+  {
+    get => GetProperty(ref _TableCellWidth, GetBackstageElement(),"TableCellWidth");
+    set => UpdateField(ref _TableCellWidth, value);
+  }
   private TableMeasure? _TableCellWidth;
 
   /// <summary>
@@ -32,7 +40,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.GridSpan))]
-  public Int32? GridSpan { get => _GridSpan; set => UpdateField(ref _GridSpan, value); }
+  public Int32? GridSpan
+  {
+    get => GetProperty(ref _GridSpan, GetBackstageElement(),"GridSpan");
+    set => UpdateField(ref _GridSpan, value);
+  }
   private Int32? _GridSpan;
 
   /// <summary>
@@ -40,7 +52,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.HorizontalMerge))]
-  public MergedCell? HorizontalMerge { get => _HorizontalMerge; set => UpdateField(ref _HorizontalMerge, value); }
+  public MergedCell? HorizontalMerge
+  {
+    get => GetProperty(ref _HorizontalMerge, GetBackstageElement(),"HorizontalMerge");
+    set => UpdateField(ref _HorizontalMerge, value);
+  }
   private MergedCell? _HorizontalMerge;
 
   /// <summary>
@@ -48,7 +64,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.VerticalMerge))]
-  public MergedCell? VerticalMerge { get => _VerticalMerge; set => UpdateField(ref _VerticalMerge, value); }
+  public MergedCell? VerticalMerge
+  {
+    get => GetProperty(ref _VerticalMerge, GetBackstageElement(),"VerticalMerge");
+    set => UpdateField(ref _VerticalMerge, value);
+  }
   private MergedCell? _VerticalMerge;
 
   /// <summary>
@@ -56,7 +76,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellBorders))]
-  public TableCellBorders? TableCellBorders { get => _TableCellBorders; set => UpdateField(ref _TableCellBorders, value); }
+  public TableCellBorders? TableCellBorders
+  {
+    get => GetProperty(ref _TableCellBorders, GetBackstageElement(),"TableCellBorders");
+    set => UpdateField(ref _TableCellBorders, value);
+  }
   private TableCellBorders? _TableCellBorders;
 
   /// <summary>
@@ -64,7 +88,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TextDirection))]
-  public TextDirection? TextDirection { get => _TextDirection; set => UpdateField(ref _TextDirection, value); }
+  public TextDirection? TextDirection
+  {
+    get => GetProperty(ref _TextDirection, GetBackstageElement(),"TextDirection");
+    set => UpdateField(ref _TextDirection, value);
+  }
   private TextDirection? _TextDirection;
 
   /// <summary>
@@ -72,7 +100,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.TableCellFitText))]
-  public bool? TableCellFitText { get => _TableCellFitText; set => UpdateField(ref _TableCellFitText, value); }
+  public bool? TableCellFitText
+  {
+    get => GetProperty(ref _TableCellFitText, GetBackstageElement(),"TableCellFitText");
+    set => UpdateField(ref _TableCellFitText, value);
+  }
   private bool? _TableCellFitText;
 
   /// <summary>
@@ -80,7 +112,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.TableCellProperties.HideMark))]
-  public bool? HideMark { get => _HideMark; set => UpdateField(ref _HideMark, value); }
+  public bool? HideMark
+  {
+    get => GetProperty(ref _HideMark, GetBackstageElement(),"HideMark");
+    set => UpdateField(ref _HideMark, value);
+  }
   private bool? _HideMark;
 
   /// <summary>
@@ -88,7 +124,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
-  public CellInsertion? CellInsertion { get => _CellInsertion; set => UpdateField(ref _CellInsertion, value); }
+  public CellInsertion? CellInsertion
+  {
+    get => GetElement<CellInsertion?, DXW.TableCellProperties>(ref _CellInsertion, GetBackstageElement());
+    set => UpdateField(ref _CellInsertion, value);
+  }
   private CellInsertion? _CellInsertion;
 
   /// <summary>
@@ -96,7 +136,11 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
-  public CellDeletion? CellDeletion { get => _CellDeletion; set => UpdateField(ref _CellDeletion, value); }
+  public CellDeletion? CellDeletion
+  {
+    get => GetElement<CellDeletion?, DXW.TableCellProperties>(ref _CellDeletion, GetBackstageElement());
+    set => UpdateField(ref _CellDeletion, value);
+  }
   private CellDeletion? _CellDeletion;
 
   /// <summary>
@@ -104,6 +148,10 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
-  public CellMerge? CellMerge { get => _CellMerge; set => UpdateField(ref _CellMerge, value); }
+  public CellMerge? CellMerge
+  {
+    get => GetElement<CellMerge?, DXW.TableCellProperties>(ref _CellMerge, GetBackstageElement());
+    set => UpdateField(ref _CellMerge, value);
+  }
   private CellMerge? _CellMerge;
 }

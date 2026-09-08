@@ -27,62 +27,93 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.Pos))]
-  public DataLabelPos? Pos { get => _Pos; set => UpdateField(ref _Pos, value); }
-
+  public DataLabelPos? Pos
+  {
+    get => GetProperty(ref _Pos, GetBackstageElement()?.Pos);
+    set => UpdateField(ref _Pos, value);
+  }
   private DataLabelPos? _Pos;
+
   /// <summary>
   /// Specifies the number format.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.NumberFormat))]
-  public NumberFormat? NumberFormat { get => _NumberFormat; set => UpdateField(ref _NumberFormat, value); }
-
+  public NumberFormat? NumberFormat
+  {
+    get => GetProperty(ref _NumberFormat, GetBackstageElement()?.NumberFormat);
+    set => UpdateField(ref _NumberFormat, value);
+  }
   private NumberFormat? _NumberFormat;
+
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.ShapeProperties))]
-  public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
-
+  public ShapeProperties? ShapeProperties
+  {
+    get => GetProperty(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    set => UpdateField(ref _ShapeProperties, value);
+  }
   private ShapeProperties? _ShapeProperties;
+
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.TxPrTextBody))]
-  public TxPrTextBody? TxPrTextBody { get => _TxPrTextBody; set => UpdateField(ref _TxPrTextBody, value); }
-
+  public TxPrTextBody? TxPrTextBody
+  {
+    get => GetProperty(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
+    set => UpdateField(ref _TxPrTextBody, value);
+  }
   private TxPrTextBody? _TxPrTextBody;
+
   /// <summary>
   /// Specifies the data label visibilities.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.DataLabelVisibilities))]
-  public DataLabelVisibilities? DataLabelVisibilities { get => _DataLabelVisibilities; set => UpdateField(ref _DataLabelVisibilities, value); }
-
+  public DataLabelVisibilities? DataLabelVisibilities
+  {
+    get => GetProperty(ref _DataLabelVisibilities, GetBackstageElement()?.DataLabelVisibilities);
+    set => UpdateField(ref _DataLabelVisibilities, value);
+  }
   private DataLabelVisibilities? _DataLabelVisibilities;
+
   /// <summary>
   /// Specifies the separator.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.SeparatorXsdstring))]
-  public string? Separator { get => _Separator; set => UpdateField(ref _Separator, value); }
-
+  public string? Separator
+  {
+    get => GetProperty(ref _Separator, GetBackstageElement()?.SeparatorXsdstring);
+    set => UpdateField(ref _Separator, value);
+  }
   private string? _Separator;
+
   /// <summary>
   /// Specifies the hidden data labels.
   /// </summary>
   [OpenXmlElementCollection(typeof(DXO16DCD.DataLabelHidden))]
-  public HiddenDataLabels? HiddenDataLabels { get => _HiddenDataLabels; set => UpdateField(ref _HiddenDataLabels, value); }
-
+  public HiddenDataLabels? HiddenDataLabels
+  {
+    get => _HiddenDataLabels;
+    set => UpdateField(ref _HiddenDataLabels, value);
+  }
   private HiddenDataLabels? _HiddenDataLabels;
+
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
-  public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
-
+  public IExtensionList? ExtensionList
+  {
+    get => GetElement<IExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    set => UpdateField(ref _ExtensionList, value);
+  }
   private IExtensionList? _ExtensionList;
 }

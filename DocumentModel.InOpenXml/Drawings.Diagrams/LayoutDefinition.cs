@@ -18,7 +18,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value);
   }
-
   private string? _UniqueId;
 
   /// <summary>
@@ -31,7 +30,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value);
   }
-
   private string? _MinVersion;
 
   /// <summary>
@@ -44,7 +42,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetProperty(ref _DefaultStyle, GetBackstageElement()?.DefaultStyle);
     set => UpdateField(ref _DefaultStyle, value);
   }
-
   private string? _DefaultStyle;
 
   /// <summary>
@@ -57,7 +54,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<Titles, DXDD.Title>(ref _Titles, GetBackstageElement());
     set => UpdateField(ref _Titles, value);
   }
-
   private Titles? _Titles;
 
   /// <summary>
@@ -70,7 +66,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<Descriptions, DXDD.Description>(ref _Descriptions, GetBackstageElement());
     set => UpdateField(ref _Descriptions, value);
   }
-
   private Descriptions? _Descriptions;
 
   /// <summary>
@@ -83,7 +78,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<CategoryList, DXDD.CategoryList>(ref _CategoryList, GetBackstageElement());
     set => UpdateField(ref _CategoryList, value);
   }
-
   private CategoryList? _CategoryList;
 
   /// <summary>
@@ -96,7 +90,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<SampleData, DXDD.SampleData>(ref _SampleData, GetBackstageElement());
     set => UpdateField(ref _SampleData, value);
   }
-
   private SampleData? _SampleData;
 
   /// <summary>
@@ -109,7 +102,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<StyleData, DXDD.StyleData>(ref _StyleData, GetBackstageElement());
     set => UpdateField(ref _StyleData, value);
   }
-
   private StyleData? _StyleData;
 
   /// <summary>
@@ -122,7 +114,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<ColorData, DXDD.ColorData>(ref _ColorData, GetBackstageElement());
     set => UpdateField(ref _ColorData, value);
   }
-
   private ColorData? _ColorData;
 
   /// <summary>
@@ -135,7 +126,6 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
     set => UpdateField(ref _LayoutNode, value);
   }
-
   private LayoutNode? _LayoutNode;
 
   /// <summary>
@@ -148,6 +138,5 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
     get => GetElement<DiagramDefinitionExtensionList, DXDD.DiagramDefinitionExtensionList>(ref _DiagramDefinitionExtensionList, GetBackstageElement());
     set => UpdateField(ref _DiagramDefinitionExtensionList, value);
   }
-
   private DiagramDefinitionExtensionList? _DiagramDefinitionExtensionList;
 }

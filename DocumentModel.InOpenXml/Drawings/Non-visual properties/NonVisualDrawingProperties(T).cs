@@ -10,7 +10,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Id))]
- public UInt32? Id { get => _Id; set => UpdateField(ref _Id, value); }
+ public UInt32? Id
+ {
+   get => GetProperty(ref _Id, GetBackstageElement(),"Id");
+   set => UpdateField(ref _Id, value);
+ }
  private UInt32? _Id;
 
  /// <summary>
@@ -18,7 +22,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Name))]
- public string? Name { get => _Name; set => UpdateField(ref _Name, value); }
+ public string? Name
+ {
+   get => GetProperty(ref _Name, GetBackstageElement(),"Name");
+   set => UpdateField(ref _Name, value);
+ }
  private string? _Name;
 
  /// <summary>
@@ -26,7 +34,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Description))]
- public string? Description { get => _Description; set => UpdateField(ref _Description, value); }
+ public string? Description
+ {
+   get => GetProperty(ref _Description, GetBackstageElement(),"Description");
+   set => UpdateField(ref _Description, value);
+ }
  private string? _Description;
 
  /// <summary>
@@ -34,7 +46,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Hidden))]
- public bool? Hidden { get => _Hidden; set => UpdateField(ref _Hidden, value); }
+ public bool? Hidden
+ {
+   get => GetProperty(ref _Hidden, GetBackstageElement(),"Hidden");
+   set => UpdateField(ref _Hidden, value);
+ }
  private bool? _Hidden;
 
  /// <summary>
@@ -42,7 +58,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.Title))]
- public string? Title { get => _Title; set => UpdateField(ref _Title, value); }
+ public string? Title
+ {
+   get => GetProperty(ref _Title, GetBackstageElement(),"Title");
+   set => UpdateField(ref _Title, value);
+ }
  private string? _Title;
 
  /// <summary>
@@ -50,7 +70,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.HyperlinkOnClick))]
- public HyperlinkOnClick? HyperlinkOnClick { get => _HyperlinkOnClick; set => UpdateField(ref _HyperlinkOnClick, value); }
+ public HyperlinkOnClick? HyperlinkOnClick
+ {
+   get => GetProperty(ref _HyperlinkOnClick, GetBackstageElement(),"HyperlinkOnClick");
+   set => UpdateField(ref _HyperlinkOnClick, value);
+ }
  private HyperlinkOnClick? _HyperlinkOnClick;
 
  /// <summary>
@@ -58,7 +82,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.HyperlinkOnHover))]
- public HyperlinkOnHover? HyperlinkOnHover { get => _HyperlinkOnHover; set => UpdateField(ref _HyperlinkOnHover, value); }
+ public HyperlinkOnHover? HyperlinkOnHover
+ {
+   get => GetProperty(ref _HyperlinkOnHover, GetBackstageElement(),"HyperlinkOnHover");
+   set => UpdateField(ref _HyperlinkOnHover, value);
+ }
  private HyperlinkOnHover? _HyperlinkOnHover;
 
  /// <summary>
@@ -66,7 +94,11 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingProperties.NonVisualDrawingPropertiesExtensionList))]
- public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList { get => _NonVisualDrawingPropertiesExtensionList; set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value); }
+ public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
+ {
+   get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList, GetBackstageElement(),"NonVisualDrawingPropertiesExtensionList");
+   set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value);
+ }
  private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }
 

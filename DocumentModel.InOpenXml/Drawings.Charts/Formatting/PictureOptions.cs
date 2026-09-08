@@ -19,7 +19,6 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
     get => GetProperty<bool>(ref _ApplyToFront, GetBackstageElement()?.ApplyToFront);
     set => UpdateField(ref _ApplyToFront, value);
   }
-
   private bool? _ApplyToFront;
 
   /// <summary>
@@ -32,7 +31,6 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
     get => GetProperty<bool>(ref _ApplyToSides, GetBackstageElement()?.ApplyToSides);
     set => UpdateField(ref _ApplyToSides, value);
   }
-
   private bool? _ApplyToSides;
 
   /// <summary>
@@ -45,7 +43,6 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
     get => GetProperty<bool>(ref _ApplyToEnd, GetBackstageElement()?.ApplyToEnd);
     set => UpdateField(ref _ApplyToEnd, value);
   }
-
   private bool? _ApplyToEnd;
 
   /// <summary>
@@ -58,7 +55,6 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
     get => GetProperty<PictureFormat>(ref _PictureFormat, GetBackstageElement()?.PictureFormat);
     set => UpdateField(ref _PictureFormat, value);
   }
-
   private PictureFormat? _PictureFormat;
 
   /// <summary>
@@ -71,6 +67,5 @@ public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
     get => GetProperty<Double>(ref _PictureStackUnit, GetBackstageElement()?.PictureStackUnit);
     set => UpdateField(ref _PictureStackUnit, value);
   }
-
   private Double? _PictureStackUnit;
 }

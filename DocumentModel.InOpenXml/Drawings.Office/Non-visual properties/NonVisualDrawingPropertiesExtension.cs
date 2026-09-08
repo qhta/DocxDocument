@@ -13,6 +13,10 @@ public partial class NonVisualDrawingPropertiesExtension : NonVisualDrawingPrope
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingPropertiesExtension.Uri))]
-  public UriString? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
+  public UriString? Uri
+  {
+    get => GetProperty(ref _Uri, GetBackstageElement()?.Uri);
+    set => UpdateField(ref _Uri, value);
+  }
   private UriString? _Uri;
 }

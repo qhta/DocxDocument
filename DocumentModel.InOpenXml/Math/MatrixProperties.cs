@@ -15,7 +15,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.BaseJustification))]
- public VertAlignmentType? BaseJustification { get => _BaseJustification; set => UpdateField(ref _BaseJustification, value); }
+ public VertAlignmentType? BaseJustification
+ {
+   get => GetProperty(ref _BaseJustification, GetBackstageElement()?.BaseJustification);
+   set => UpdateField(ref _BaseJustification, value);
+ }
  private VertAlignmentType? _BaseJustification;
 
  /// <summary>
@@ -23,7 +27,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.HidePlaceholder))]
- public bool? HidePlaceholder { get => _HidePlaceholder; set => UpdateField(ref _HidePlaceholder, value); }
+ public bool? HidePlaceholder
+ {
+   get => GetProperty(ref _HidePlaceholder, GetBackstageElement()?.HidePlaceholder);
+   set => UpdateField(ref _HidePlaceholder, value);
+ }
  private bool? _HidePlaceholder;
 
  /// <summary>
@@ -31,7 +39,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.RowSpacing))]
- public RowSpacing? RowSpacing { get => _RowSpacing; set => UpdateField(ref _RowSpacing, value); }
+ public RowSpacing? RowSpacing
+ {
+   get => GetProperty(ref _RowSpacing, GetBackstageElement()?.RowSpacing);
+   set => UpdateField(ref _RowSpacing, value);
+ }
  private RowSpacing? _RowSpacing;
 
  /// <summary>
@@ -39,7 +51,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnGapRule))]
- public Int64? ColumnGapRule { get => _ColumnGapRule; set => UpdateField(ref _ColumnGapRule, value); }
+ public Int64? ColumnGapRule
+ {
+   get => GetProperty(ref _ColumnGapRule, GetBackstageElement()?.ColumnGapRule);
+   set => UpdateField(ref _ColumnGapRule, value);
+ }
  private Int64? _ColumnGapRule;
 
  /// <summary>
@@ -47,7 +63,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnSpacing))]
- public UInt32? ColumnSpacing { get => _ColumnSpacing; set => UpdateField(ref _ColumnSpacing, value); }
+ public UInt32? ColumnSpacing
+ {
+   get => GetProperty(ref _ColumnSpacing, GetBackstageElement()?.ColumnSpacing);
+   set => UpdateField(ref _ColumnSpacing, value);
+ }
  private UInt32? _ColumnSpacing;
 
  /// <summary>
@@ -55,7 +75,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ColumnGap))]
- public UInt16? ColumnGap { get => _ColumnGap; set => UpdateField(ref _ColumnGap, value); }
+ public UInt16? ColumnGap
+ {
+   get => GetProperty(ref _ColumnGap, GetBackstageElement()?.ColumnGap);
+   set => UpdateField(ref _ColumnGap, value);
+ }
  private UInt16? _ColumnGap;
 
  /// <summary>
@@ -63,7 +87,11 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.MatrixColumns))]
- public MatrixColumns? MatrixColumns { get => _MatrixColumns; set => UpdateField(ref _MatrixColumns, value); }
+ public MatrixColumns? MatrixColumns
+ {
+   get => GetProperty(ref _MatrixColumns, GetBackstageElement()?.MatrixColumns);
+   set => UpdateField(ref _MatrixColumns, value);
+ }
  private MatrixColumns? _MatrixColumns;
 
  /// <summary>
@@ -71,6 +99,10 @@ public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXM.MatrixProperties.ControlProperties))]
- public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
+ public ControlProperties? ControlProperties
+ {
+   get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
+   set => UpdateField(ref _ControlProperties, value);
+ }
  private ControlProperties? _ControlProperties;
 }

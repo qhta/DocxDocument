@@ -18,6 +18,5 @@ public partial class GridColumn: ModelElement<DXW.GridColumn>
     get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
     set => UpdateField(ref _Width, value);
   }
-
   private Twips? _Width;
 }

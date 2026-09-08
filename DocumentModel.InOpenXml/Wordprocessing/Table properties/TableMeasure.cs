@@ -29,7 +29,11 @@ public sealed partial class TableMeasure : UniversalMeasure, IComparable<TableMe
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public Int64? Value { get => (Int64?)value; set => base.value = value; }
+  public Int64? Value
+  {
+    get => (Int64?)value;
+    set => base.value = value;
+  }
 
   /// <summary>
   /// Represents the type of the TableMeasure value, which can be absolute (in TableMeasure), relative (in fiftieth of percent),
@@ -38,8 +42,13 @@ public sealed partial class TableMeasure : UniversalMeasure, IComparable<TableMe
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public TableMeasureType Type { get => _type; set => _type = value; }
+  public TableMeasureType Type
+  {
+    get => _type;
+    set => _type = value;
+  }
   private TableMeasureType _type;
+
   #region Constructors
   /// <summary>
   /// Default constructor. Creates an empty instance.

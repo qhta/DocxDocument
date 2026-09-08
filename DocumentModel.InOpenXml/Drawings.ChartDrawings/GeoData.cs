@@ -38,7 +38,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
     set => UpdateField(ref _EntityName, value);
   }
-
   private string? _EntityName;
 
   /// <summary>
@@ -51,7 +50,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
     set => UpdateField(ref _EntityId, value);
   }
-
   private string? _EntityId;
 
   /// <summary>
@@ -64,7 +62,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<Double>(ref _East, GetBackstageElement()?.East);
     set => UpdateField(ref _East, value);
   }
-
   private Double? _East;
 
   /// <summary>
@@ -77,7 +74,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<Double>(ref _West, GetBackstageElement()?.West);
     set => UpdateField(ref _West, value);
   }
-
   private Double? _West;
 
   /// <summary>
@@ -90,7 +86,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<Double>(ref _North, GetBackstageElement()?.North);
     set => UpdateField(ref _North, value);
   }
-
   private Double? _North;
 
   /// <summary>
@@ -103,7 +98,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<Double>(ref _South, GetBackstageElement()?.South);
     set => UpdateField(ref _South, value);
   }
-
   private Double? _South;
 
   /// <summary>
@@ -116,7 +110,6 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<GeoPolygons>(ref _GeoPolygons, GetBackstageElement()?.GeoPolygons);
     set => UpdateField(ref _GeoPolygons, value);
   }
-
   private GeoPolygons? _GeoPolygons;
 
   /// <summary>
@@ -129,6 +122,5 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
     get => GetProperty<Copyrights>(ref _Copyrights, GetBackstageElement()?.Copyrights);
     set => UpdateField(ref _Copyrights, value);
   }
-
   private Copyrights? _Copyrights;
 }

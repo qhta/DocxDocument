@@ -18,6 +18,5 @@ public partial class MatrixColumn: ModelElement<DXM.MatrixColumn>
     get => GetProperty<MatrixColumnProperties>(ref _MatrixColumnProperties, GetBackstageElement()?.MatrixColumnProperties);
     set => UpdateField(ref _MatrixColumnProperties, value);
   }
-
   private MatrixColumnProperties? _MatrixColumnProperties;
 }

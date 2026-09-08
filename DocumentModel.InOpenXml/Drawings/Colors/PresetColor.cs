@@ -30,7 +30,10 @@ public partial class PresetColor : DrawingsColorBase<DXD.PresetColor>, ISchemeBa
   /// </remarks>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetColor.Val))]
-  public PresetColors? Index { get => _index; set => UpdateField(ref _index, value); }
+  public PresetColors? Index
+  {
+    get => GetProperty(ref _index, GetBackstageElement()?.Val);
+    set => UpdateField(ref _index, value);
+  }
   private PresetColors? _index;
-
 }

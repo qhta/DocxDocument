@@ -14,8 +14,11 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVW.BorderType.Type))]
-  public BorderType? Type { get => _Type; set => UpdateField(ref _Type, value); }
-
+  public BorderType? Type
+  {
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+    set => UpdateField(ref _Type, value);
+  }
   private BorderType? _Type;
 
   /// <summary>
@@ -23,8 +26,11 @@ public partial class Border: ModelElement<DXVW.BorderType>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXVW.BorderType.Width))]
-  public Int64? Width { get => _Width; set => UpdateField(ref _Width, value); }
-
+  public Int64? Width
+  {
+    get => GetProperty(ref _Width, GetBackstageElement()?.Width);
+    set => UpdateField(ref _Width, value);
+  }
   private Int64? _Width;
 
   /// <summary>
@@ -37,6 +43,5 @@ public partial class Border: ModelElement<DXVW.BorderType>
     get => GetProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
     set => UpdateField(ref _Shadow, value);
   }
-
   private bool? _Shadow;
 }

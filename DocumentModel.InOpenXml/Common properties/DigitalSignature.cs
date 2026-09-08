@@ -1,6 +1,5 @@
 ﻿namespace DocumentModel;
 
-
 /// <summary>
 /// Represents a DigitalSignature, typically used for document property metadata.
 /// </summary>

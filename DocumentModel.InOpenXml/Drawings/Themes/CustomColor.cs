@@ -18,7 +18,6 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
-
   private string? _Name;
 
   /// <summary>
@@ -101,8 +100,11 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
   [OpenXmlElement(typeof(DXD.ColorType))]
-  public new ColorType? Color { get => _color; set => UpdateField(ref _color, value); }
-
+  public new ColorType? Color
+  {
+    get => GetElement<ColorType?, DXD.ColorType>(ref _color, GetBackstageElement());
+    set => UpdateField(ref _color, value);
+  }
   private ColorType? _color;
 
   /// <summary>
@@ -133,5 +135,9 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// Sets the color value of the scheme color definition by determining the type of the provided color value and assigning it to the corresponding color property. The method checks the type of the input color value and updates the appropriate color property (RGB Color Model - Percentage Variant, RGB Color Model - Hex Variant, Hue, Saturation, Luminance Color Model, System Color, or Preset Color) based on the type of the input color. This allows for setting the color value of the scheme color definition using a single property while internally managing multiple color types.
   /// </para>
   /// </summary>
-  public ColorType? ColorType { get => Color; set => Color = value; }
+  public ColorType? ColorType
+  {
+    get => Color;
+    set => Color = value;
+  }
 }

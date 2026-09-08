@@ -13,6 +13,10 @@ public partial class PreSubSuperProperties : ModelElement<DXM.PreSubSuperPropert
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXM.PreSubSuperProperties.ControlProperties))]
-  public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
+  public ControlProperties? ControlProperties
+  {
+    get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
+    set => UpdateField(ref _ControlProperties, value);
+  }
   private ControlProperties? _ControlProperties;
 }

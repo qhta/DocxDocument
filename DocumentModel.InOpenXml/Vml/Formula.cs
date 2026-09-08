@@ -18,6 +18,5 @@ public partial class Formula: ModelElement<DXV.Formula>
     get => GetProperty(ref _Equation, GetBackstageElement()?.Equation);
     set => UpdateField(ref _Equation, value);
   }
-
   private string? _Equation;
 }

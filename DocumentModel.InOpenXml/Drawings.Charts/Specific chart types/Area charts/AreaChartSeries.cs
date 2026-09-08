@@ -35,7 +35,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
     set => UpdateField(ref _Index, value);
   }
-
   private uint? _Index;
 
   /// <summary>
@@ -48,7 +47,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
     set => UpdateField(ref _Order, value);
   }
-
   private uint? _Order;
 
   /// <summary>
@@ -61,7 +59,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
     set => UpdateField(ref _SeriesText, value);
   }
-
   private SeriesText? _SeriesText;
 
   /// <summary>
@@ -74,7 +71,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetElement<Collection<DataPoint>?, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
     set => UpdateField(ref _DataPoints, value);
   }
-
   private Collection<DataPoint>? _DataPoints;
 
   /// <summary>
@@ -87,7 +83,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
     set => UpdateField(ref _DataLabels, value);
   }
-
   private DataLabels? _DataLabels;
 
   /// <summary>
@@ -100,7 +95,6 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetElement<ShapeProperties, DXDC.ChartShapeProperties>(ref _ShapeProperties, GetBackstageElement());
     set => UpdateField(ref _ShapeProperties, value);
   }
-
   private ShapeProperties? _ShapeProperties;
 
   /// <summary>
@@ -113,6 +107,5 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
     get => GetElement<AreaSerExtensionList, DXDC.AreaSerExtensionList>(ref _AreaSerExtensionList, GetBackstageElement());
     set => UpdateField(ref _AreaSerExtensionList, value);
   }
-
   private AreaSerExtensionList? _AreaSerExtensionList;
 }

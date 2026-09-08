@@ -18,7 +18,6 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
     get => GetProperty<Int64>(ref _Cx, GetBackstageElement()?.Cx);
     set => UpdateField(ref _Cx, value);
   }
-
   private Int64? _Cx;
 
   /// <summary>
@@ -31,6 +30,5 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
     get => GetProperty<Int64>(ref _Cy, GetBackstageElement()?.Cy);
     set => UpdateField(ref _Cy, value);
   }
-
   private Int64? _Cy;
 }

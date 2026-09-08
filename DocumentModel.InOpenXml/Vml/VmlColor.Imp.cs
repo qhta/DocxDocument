@@ -137,7 +137,6 @@ public partial class VmlColor : IColor, INamedColor
     }
   }
 
-
   /// <summary>
   /// Name of the color. It may be used to specify a color by name.
   /// If the color is not found in the PresetColors enumeration, the exception is raised.

@@ -41,7 +41,6 @@ public partial class BaseBuiltInProperties : ModelElement<DX.OpenXmlElement>
   public void Add(BuiltInProperty item)
     => _propertiesCollection.Add(item);
 
-
   /// <summary>
   ///  Clears all property values in this instance by setting them to null. 
   /// </summary>
