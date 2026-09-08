@@ -145,7 +145,7 @@ public abstract partial class ModelElement
 
 
   /// <summary>
-  /// Convert an object of the OpenXmlElement property to ModelType.
+  /// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
@@ -168,13 +168,13 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
-  /// Convert an object of the OpenXmlElement property to ModelType.
+  /// Gets a string property of the specified name from the specified OpenXmlElement. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to a string and stored in the field.
   /// </summary>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
   /// <param name="propertyName">The name of the property associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected string? GetStringProperty(ref String? field, DX.OpenXmlElement? openXmlElement, string propertyName)
+  protected string? GetProperty(ref String? field, DX.OpenXmlElement? openXmlElement, string propertyName)
   {
     if (openXmlElement == null)
       return null;
@@ -184,12 +184,12 @@ public abstract partial class ModelElement
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetProperty(ref field, valValue);
+        return GetProperty<string>(ref field, valValue);
     }
     return null;
   }
   /// <summary>
-  /// Convert a value of the OpenXml value to ModelType.
+  /// Gets a property value from an OpenXml value, converting it if necessary. If the field is already set, its value is returned directly. If the OpenXml value is null, null is returned. Otherwise, the OpenXml value is converted to the specified ModelType and stored in the field.
   /// </summary>
   /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
@@ -212,7 +212,7 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
-  /// Convert a value of the OpenXmlElement property to ModelType.
+  /// Gets a property value of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
@@ -238,7 +238,7 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
-  /// Convert a value of the OpenXml value to ModelType.
+  /// Gets a value property from an OpenXml value, converting it if necessary. If the field is already set, its value is returned directly. If the OpenXml value is null, null is returned. Otherwise, the OpenXml value is converted to the specified ModelType and stored in the field.
   /// </summary>
   /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
@@ -257,12 +257,12 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
-  /// Convert a value of the OpenXml value to ModelType.
+  /// Gets a string property value from an OpenXml value, converting it if necessary. If the field is already set, its value is returned directly. If the OpenXml value is null, null is returned. Otherwise, the OpenXml value is converted to a string and stored in the field.
   /// </summary>
   /// <param name="field">The field to be updated with the converted value.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected string? GetStringProperty(ref string? field, object? openXmlValue)
+  protected string? GetProperty(ref string? field, object? openXmlValue)
   {
     if (field != null)
       return field;
@@ -276,6 +276,7 @@ public abstract partial class ModelElement
 
   /// <summary>
   /// Updates the specified field with a new value and raises a property change notification if the value has changed.
+  /// If the model element is not currently loading, the method also attempts to update the corresponding property in the underlying OpenXml element, if available.
   /// </summary>
   /// <remarks>This method is typically used in property setters to implement the INotifyPropertyChanged
   /// pattern. The property change notification is only raised if the field value actually changes.</remarks>

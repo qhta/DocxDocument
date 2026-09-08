@@ -119,7 +119,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   [OpenXmlProperty(nameof(DXVO.Diagram.ConstrainBounds))]
   public string? ConstrainBounds
   {
-    get => GetStringProperty(ref _ConstrainBounds, GetBackstageElement()?.ConstrainBounds);
+    get => GetProperty(ref _ConstrainBounds, GetBackstageElement()?.ConstrainBounds);
     set => UpdateField(ref _ConstrainBounds, value);
   }
 

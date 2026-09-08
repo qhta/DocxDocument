@@ -15,7 +15,7 @@ public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategor
   [OpenXmlProperty(nameof(DXDD.StyleDisplayCategory.Type))]
   public string? Type
   {
-    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

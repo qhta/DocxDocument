@@ -17,7 +17,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -65,7 +65,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -89,7 +89,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -101,7 +101,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.Image))]
   public String? Image
   {
-    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value);
   }
   private String? _Image;
@@ -113,7 +113,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.ImageMso))]
   public String? ImageMso
   {
-    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -125,7 +125,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetImage))]
   public String? GetImage
   {
-    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
+    get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -137,7 +137,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.AltText))]
   public String? AltText
   {
-    get => GetStringProperty(ref _AltText, GetBackstageElement()?.AltText);
+    get => GetProperty(ref _AltText, GetBackstageElement()?.AltText);
     set => UpdateField(ref _AltText, value);
   }
   private String? _AltText;
@@ -149,7 +149,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   [OpenXmlProperty(nameof(DXO10CUI.ImageControl.GetAltText))]
   public String? GetAltText
   {
-    get => GetStringProperty(ref _GetAltText, GetBackstageElement()?.GetAltText);
+    get => GetProperty(ref _GetAltText, GetBackstageElement()?.GetAltText);
     set => UpdateField(ref _GetAltText, value);
   }
   private String? _GetAltText;

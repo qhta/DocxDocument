@@ -16,7 +16,7 @@ public partial class SdtDocPartType: ModelElement<DXW.SdtDocPartType>
   [OpenXmlProperty(nameof(DXW.SdtDocPartType.DocPartGallery))]
   public string? DocPartGallery
   {
-    get => GetStringProperty(ref _DocPartGallery, GetBackstageElement()?.DocPartGallery);
+    get => GetProperty(ref _DocPartGallery, GetBackstageElement()?.DocPartGallery);
     set => UpdateField(ref _DocPartGallery, value);
   }
 
@@ -29,7 +29,7 @@ public partial class SdtDocPartType: ModelElement<DXW.SdtDocPartType>
   [OpenXmlProperty(nameof(DXW.SdtDocPartType.DocPartCategory))]
   public string? DocPartCategory
   {
-    get => GetStringProperty(ref _DocPartCategory, GetBackstageElement()?.DocPartCategory);
+    get => GetProperty(ref _DocPartCategory, GetBackstageElement()?.DocPartCategory);
     set => UpdateField(ref _DocPartCategory, value);
   }
 

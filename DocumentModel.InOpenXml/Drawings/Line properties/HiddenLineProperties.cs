@@ -71,6 +71,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the preset dash style for the line.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetDash))]
   public PresetLineDash? PresetDash
   {
@@ -99,6 +100,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Indicates that an angle (bevel) joint is used to connect lines.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.LineJoinBevel))]
   public bool? LineJoinBevel
   {
@@ -135,6 +137,7 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// <summary>
   /// Specifies the extension list for additional line properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.LinePropertiesExtensionList))]
   public LinePropertiesExtensionList? LinePropertiesExtensionList
   {

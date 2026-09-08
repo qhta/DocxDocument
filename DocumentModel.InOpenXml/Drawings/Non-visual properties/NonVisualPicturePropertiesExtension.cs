@@ -21,6 +21,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Signature line information for the picture, supporting digital signatures and approval workflows.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
@@ -33,6 +34,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Object properties for the picture, providing additional metadata and configuration for embedded or linked objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13D.ObjectProperties))]
   public ObjectProperties? ObjectProperties
   {
@@ -45,6 +47,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Live feed properties for the picture, enabling integration with live video or dynamic content sources.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO21DL.LiveFeedProperties))]
   public LiveFeedProperties? LiveFeedProperties
   {

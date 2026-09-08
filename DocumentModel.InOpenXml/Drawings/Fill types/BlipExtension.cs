@@ -15,6 +15,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the image properties associated with the blip extension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10D.ImageProperties))]
   public ImageProperties? ImageProperties
   {
@@ -35,6 +36,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the web video property, which provides metadata for embedded web videos.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13WD.WebVideoProperty))]
   public WebVideoProperty? WebVideoProperty
   {
@@ -55,6 +57,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the picture attribution source URL, which provides attribution information for the image.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO19D.PictureAttributionSourceURL))]
   public PictureAttributionSourceURL? PictureAttributionSourceURL
   {
@@ -75,6 +78,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the shared OEmbed data, which provides shared embedded content information.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXODY21OE.OEmbedShared))]
   public OEmbedShared? OEmbedShared
   {

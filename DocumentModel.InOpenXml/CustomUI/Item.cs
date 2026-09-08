@@ -17,7 +17,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
   private String? _Label;
@@ -41,7 +41,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Image))]
   public String? Image
   {
-    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value);
   }
   private String? _Image;
@@ -53,7 +53,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.ImageMso))]
   public String? ImageMso
   {
-    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -65,7 +65,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Screentip))]
   public String? Screentip
   {
-    get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -77,7 +77,7 @@ public partial class Item : ModelElement<DXO10CUI.Item>
   [OpenXmlProperty(nameof(DXO10CUI.Item.Supertip))]
   public String? Supertip
   {
-    get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value);
   }
   private String? _Supertip;

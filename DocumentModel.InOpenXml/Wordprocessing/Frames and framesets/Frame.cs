@@ -29,7 +29,7 @@ public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
   [OpenXmlProperty(nameof(DXW.Frame.FrameName))]
   public string? FrameName
   {
-    get => GetStringProperty(ref _FrameName, GetBackstageElement()?.FrameName);
+    get => GetProperty(ref _FrameName, GetBackstageElement()?.FrameName);
     set => UpdateField(ref _FrameName, value);
   }
 

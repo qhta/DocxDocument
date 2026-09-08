@@ -17,7 +17,7 @@ public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExte
   [XmlAttribute("name")]
   public string? Name 
   { 
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name); 
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name); 
     set => UpdateField(ref _Name, value);
   }
   private string? _Name;

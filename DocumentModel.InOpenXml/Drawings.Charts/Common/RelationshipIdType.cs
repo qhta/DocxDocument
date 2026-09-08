@@ -15,7 +15,7 @@ public partial class RelationshipIdType : ModelElement<DXDC.RelationshipIdType>
   [OpenXmlProperty(nameof(DXDC.RelationshipIdType.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private string? _Id;

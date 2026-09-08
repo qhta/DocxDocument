@@ -24,7 +24,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.OnAction))]
   public String? OnAction
   {
-    get => GetStringProperty(ref _OnAction, GetBackstageElement()?.OnAction);
+    get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
     set => UpdateField(ref _OnAction, value);
   }
 
@@ -50,7 +50,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
 
@@ -63,7 +63,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Image))]
   public String? Image
   {
-    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value);
   }
 
@@ -76,7 +76,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.ImageMso))]
   public String? ImageMso
   {
-    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value);
   }
 
@@ -89,7 +89,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetImage))]
   public String? GetImage
   {
-    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
+    get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value);
   }
 
@@ -115,7 +115,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemCount))]
   public String? GetItemCount
   {
-    get => GetStringProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
+    get => GetProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
     set => UpdateField(ref _GetItemCount, value);
   }
 
@@ -128,7 +128,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemLabel))]
   public String? GetItemLabel
   {
-    get => GetStringProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
+    get => GetProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
     set => UpdateField(ref _GetItemLabel, value);
   }
 
@@ -141,7 +141,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemScreentip))]
   public String? GetItemScreentip
   {
-    get => GetStringProperty(ref _GetItemScreentip, GetBackstageElement()?.GetItemScreentip);
+    get => GetProperty(ref _GetItemScreentip, GetBackstageElement()?.GetItemScreentip);
     set => UpdateField(ref _GetItemScreentip, value);
   }
 
@@ -154,7 +154,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemSupertip))]
   public String? GetItemSupertip
   {
-    get => GetStringProperty(ref _GetItemSupertip, GetBackstageElement()?.GetItemSupertip);
+    get => GetProperty(ref _GetItemSupertip, GetBackstageElement()?.GetItemSupertip);
     set => UpdateField(ref _GetItemSupertip, value);
   }
 
@@ -167,7 +167,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemImage))]
   public String? GetItemImage
   {
-    get => GetStringProperty(ref _GetItemImage, GetBackstageElement()?.GetItemImage);
+    get => GetProperty(ref _GetItemImage, GetBackstageElement()?.GetItemImage);
     set => UpdateField(ref _GetItemImage, value);
   }
 
@@ -180,7 +180,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetItemID))]
   public String? GetItemID
   {
-    get => GetStringProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
+    get => GetProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
     set => UpdateField(ref _GetItemID, value);
   }
 
@@ -193,7 +193,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.SizeString))]
   public String? SizeString
   {
-    get => GetStringProperty(ref _SizeString, GetBackstageElement()?.SizeString);
+    get => GetProperty(ref _SizeString, GetBackstageElement()?.SizeString);
     set => UpdateField(ref _SizeString, value);
   }
 
@@ -206,7 +206,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSelectedItemID))]
   public String? GetSelectedItemID
   {
-    get => GetStringProperty(ref _GetSelectedItemID, GetBackstageElement()?.GetSelectedItemID);
+    get => GetProperty(ref _GetSelectedItemID, GetBackstageElement()?.GetSelectedItemID);
     set => UpdateField(ref _GetSelectedItemID, value);
   }
 
@@ -219,7 +219,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSelectedItemIndex))]
   public String? GetSelectedItemIndex
   {
-    get => GetStringProperty(ref _GetSelectedItemIndex, GetBackstageElement()?.GetSelectedItemIndex);
+    get => GetProperty(ref _GetSelectedItemIndex, GetBackstageElement()?.GetSelectedItemIndex);
     set => UpdateField(ref _GetSelectedItemIndex, value);
   }
 
@@ -245,7 +245,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -258,7 +258,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
 
@@ -271,7 +271,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
 
@@ -284,7 +284,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.IdMso))]
   public String? IdMso
   {
-    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value);
   }
 
@@ -297,7 +297,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Screentip))]
   public String? Screentip
   {
-    get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value);
   }
 
@@ -310,7 +310,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value);
   }
 
@@ -323,7 +323,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Supertip))]
   public String? Supertip
   {
-    get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value);
   }
 
@@ -336,7 +336,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value);
   }
 
@@ -349,7 +349,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
 
@@ -362,7 +362,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetLabel))]
   public String? GetLabel
   {
-    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
 
@@ -375,7 +375,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value);
   }
 
@@ -388,7 +388,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value);
   }
 
@@ -401,7 +401,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
 
@@ -414,7 +414,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
 
@@ -440,7 +440,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
 
@@ -453,7 +453,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.Keytip))]
   public String? Keytip
   {
-    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value);
   }
 
@@ -466,7 +466,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value);
   }
 
@@ -492,7 +492,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value);
   }
 
@@ -518,7 +518,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   [OpenXmlProperty(nameof(DXO10CUI.DropDownRegular.GetShowImage))]
   public String? GetShowImage
   {
-    get => GetStringProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
     set => UpdateField(ref _GetShowImage, value);
   }
 

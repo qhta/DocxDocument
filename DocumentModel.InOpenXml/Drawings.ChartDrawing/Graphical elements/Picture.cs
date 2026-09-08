@@ -24,7 +24,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Macro))]
   public string? Macro
   {
-    get => GetStringProperty(ref _Macro, GetBackstageElement()?.Macro);
+    get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
     set => UpdateField(ref _Macro, value);
   }
 

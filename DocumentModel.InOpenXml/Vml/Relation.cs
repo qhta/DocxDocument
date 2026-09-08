@@ -28,7 +28,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   [OpenXmlProperty(nameof(DXVO.Relation.SourceId))]
   public string? SourceId
   {
-    get => GetStringProperty(ref _SourceId, GetBackstageElement()?.SourceId);
+    get => GetProperty(ref _SourceId, GetBackstageElement()?.SourceId);
     set => UpdateField(ref _SourceId, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   [OpenXmlProperty(nameof(DXVO.Relation.DestinationId))]
   public string? DestinationId
   {
-    get => GetStringProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
+    get => GetProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
     set => UpdateField(ref _DestinationId, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Relation: ModelElement<DXVO.Relation>
   [OpenXmlProperty(nameof(DXVO.Relation.CenterShapeId))]
   public string? CenterShapeId
   {
-    get => GetStringProperty(ref _CenterShapeId, GetBackstageElement()?.CenterShapeId);
+    get => GetProperty(ref _CenterShapeId, GetBackstageElement()?.CenterShapeId);
     set => UpdateField(ref _CenterShapeId, value);
   }
 

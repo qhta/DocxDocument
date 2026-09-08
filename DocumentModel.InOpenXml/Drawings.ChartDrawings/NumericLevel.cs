@@ -28,7 +28,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.FormatCode))]
   public string? FormatCode
   {
-    get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
+    get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value);
   }
 
@@ -41,7 +41,7 @@ public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
   [OpenXmlProperty(nameof(DXO16DCD.NumericLevel.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 

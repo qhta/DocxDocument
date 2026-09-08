@@ -25,7 +25,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 
@@ -38,7 +38,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Val))]
   public string? Val
   {
-    get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 

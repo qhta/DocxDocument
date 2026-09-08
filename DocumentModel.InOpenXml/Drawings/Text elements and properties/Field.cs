@@ -19,7 +19,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -32,7 +32,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Type))]
   public string? Type
   {
-    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -71,7 +71,7 @@ public partial class Field: ModelElement<DXD.Field>
   [OpenXmlProperty(nameof(DXD.Field.Text))]
   public string? Text
   {
-    get => GetStringProperty(ref _Text, GetBackstageElement()?.Text);
+    get => GetProperty(ref _Text, GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value);
   }
 

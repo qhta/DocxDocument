@@ -18,7 +18,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.OptionalString))]
   public string? OptionalString
   {
-    get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
+    get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value);
   }
 
@@ -369,7 +369,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
+    get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value);
   }
 
@@ -551,7 +551,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -564,7 +564,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Style))]
   public string? Style
   {
-    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
 
@@ -577,7 +577,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Href))]
   public string? Href
   {
-    get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
+    get => GetProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value);
   }
 
@@ -590,7 +590,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Target))]
   public string? Target
   {
-    get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
+    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value);
   }
 
@@ -603,7 +603,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Title))]
   public string? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
 
@@ -616,7 +616,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Alternate))]
   public string? Alternate
   {
-    get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
+    get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value);
   }
 
@@ -629,7 +629,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value);
   }
 
@@ -642,7 +642,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
+    get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value);
   }
 
@@ -655,7 +655,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Arc.Wrapcoords))]
   public string? WrapCoords
   {
-    get => GetStringProperty(ref _wrapCoords, GetBackstageElement()?.Wrapcoords);
+    get => GetProperty(ref _wrapCoords, GetBackstageElement()?.Wrapcoords);
     set => UpdateField(ref _wrapCoords, value);
   }
 
@@ -819,6 +819,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Represents signature line metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.SignatureLine))]
   public SignatureLine? SignatureLine
   {
@@ -855,6 +856,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the bottom border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BottomBorder))]
   public BorderType? BottomBorder
   {
@@ -875,6 +877,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the right border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.RightBorder))]
   public BorderType? RightBorder
   {

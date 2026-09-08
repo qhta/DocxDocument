@@ -12,6 +12,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   /// <summary>
   ///   Theme family information associated with the extension, describing the family or category of the theme for compatibility and grouping.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13T.ThemeFamily))]
   public ThemeFamily? ThemeFamily
   {

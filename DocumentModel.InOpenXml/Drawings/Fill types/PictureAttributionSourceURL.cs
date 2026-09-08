@@ -15,7 +15,7 @@ public partial class PictureAttributionSourceURL: ModelElement<DXO19D.PictureAtt
   [OpenXmlProperty(nameof(DXO19D.PictureAttributionSourceURL.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 

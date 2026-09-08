@@ -15,7 +15,7 @@ public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStri
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringReference.Formula))]
   public string? Formula
   {
-    get => GetStringProperty(ref _Formula, GetBackstageElement()?.Formula);
+    get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value);
   }
 

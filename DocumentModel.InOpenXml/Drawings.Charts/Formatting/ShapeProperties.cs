@@ -11,6 +11,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   ///   Black and White Mode
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXDC.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
@@ -23,6 +24,7 @@ public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
   /// <summary>
   ///   2D Transform for Individual Objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Transform2D))]
   public Transform2D? Transform2D
   {

@@ -56,7 +56,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlProperty(nameof(DXO16DCD.Series.UniqueId))]
   public string? UniqueId
   {
-    get => GetStringProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
+    get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value);
   }
 
@@ -154,6 +154,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the series layout properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.SeriesLayoutProperties))]
   public SeriesLayoutProperties? SeriesLayoutProperties
   {
@@ -174,6 +175,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

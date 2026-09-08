@@ -54,7 +54,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Language))]
   public string? Language
   {
-    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
+    get => GetProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value);
   }
 
@@ -67,7 +67,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
-    get => GetStringProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
+    get => GetProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
     set => UpdateField(ref _AlternativeLanguage, value);
   }
 
@@ -275,7 +275,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
-    get => GetStringProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
+    get => GetProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
     set => UpdateField(ref _Bookmark, value);
   }
 

@@ -15,7 +15,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   [OpenXmlProperty(nameof(DXDD.ForEach.Reference))]
   public string? Reference
   {
-    get => GetStringProperty(ref _Reference, GetBackstageElement()?.Reference);
+    get => GetProperty(ref _Reference, GetBackstageElement()?.Reference);
     set => UpdateField(ref _Reference, value);
   }
   private string? _Reference;

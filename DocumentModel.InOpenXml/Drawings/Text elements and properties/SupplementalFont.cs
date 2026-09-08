@@ -16,7 +16,7 @@ public partial class SupplementalFont: ModelElement<DXD.SupplementalFont>
   [XmlAttribute("script")]
   public string? Script
   {
-    get => GetStringProperty(ref _Script, GetBackstageElement()?.Script);
+    get => GetProperty(ref _Script, GetBackstageElement()?.Script);
     set => UpdateField(ref _Script, value);
   }
 
@@ -30,7 +30,7 @@ public partial class SupplementalFont: ModelElement<DXD.SupplementalFont>
   [XmlAttribute("typeface")]
   public string? Typeface
   {
-    get => GetStringProperty(ref _Typeface, GetBackstageElement()?.Typeface);
+    get => GetProperty(ref _Typeface, GetBackstageElement()?.Typeface);
     set => UpdateField(ref _Typeface, value);
   }
 

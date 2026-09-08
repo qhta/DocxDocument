@@ -15,7 +15,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 

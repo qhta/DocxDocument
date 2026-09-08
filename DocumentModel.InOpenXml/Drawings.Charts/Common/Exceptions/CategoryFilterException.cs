@@ -15,7 +15,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   [OpenXmlProperty(nameof(DXO13DC.CategoryFilterException.SequenceOfReferences))]
   public string? SequenceOfReferences
   {
-    get => GetStringProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
+    get => GetProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
     set => UpdateField(ref _SequenceOfReferences, value);
   }
 

@@ -63,7 +63,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureLanguage))]
   public string? CultureLanguage
   {
-    get => GetStringProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
+    get => GetProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
     set => UpdateField(ref _CultureLanguage, value);
   }
 
@@ -76,7 +76,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureRegion))]
   public string? CultureRegion
   {
-    get => GetStringProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
+    get => GetProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
     set => UpdateField(ref _CultureRegion, value);
   }
 
@@ -89,7 +89,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.Attribution))]
   public string? Attribution
   {
-    get => GetStringProperty(ref _Attribution, GetBackstageElement()?.Attribution);
+    get => GetProperty(ref _Attribution, GetBackstageElement()?.Attribution);
     set => UpdateField(ref _Attribution, value);
   }
 

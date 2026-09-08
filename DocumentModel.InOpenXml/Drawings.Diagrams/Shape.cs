@@ -28,7 +28,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Type))]
   public string? Type
   {
-    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   [OpenXmlProperty(nameof(DXDD.Shape.Blip))]
   public string? Blip
   {
-    get => GetStringProperty(ref _Blip, GetBackstageElement()?.Blip);
+    get => GetProperty(ref _Blip, GetBackstageElement()?.Blip);
     set => UpdateField(ref _Blip, value);
   }
 

@@ -15,7 +15,7 @@ public partial class ColorTransformDescription: ModelElement<DXDD.ColorTransform
   [OpenXmlProperty(nameof(DXDD.ColorTransformDescription.Language))]
   public string? Language
   {
-    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
+    get => GetProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value);
   }
 
@@ -28,7 +28,7 @@ public partial class ColorTransformDescription: ModelElement<DXDD.ColorTransform
   [OpenXmlProperty(nameof(DXDD.ColorTransformDescription.Val))]
   public string? Val
   {
-    get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 

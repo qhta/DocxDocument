@@ -26,7 +26,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -38,7 +38,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -50,7 +50,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -62,7 +62,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
   private String? _Label;
@@ -74,7 +74,7 @@ public partial class BackstageMenuGroup: ModelElement<DXO10CUI.BackstageMenuGrou
   [OpenXmlProperty(nameof(DXO10CUI.BackstageMenuGroup.GetLabel))]
   public String? GetLabel
   {
-    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;

@@ -28,7 +28,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -41,7 +41,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.ProviderId))]
   public string? ProviderId
   {
-    get => GetStringProperty(ref _ProviderId, GetBackstageElement()?.ProviderId);
+    get => GetProperty(ref _ProviderId, GetBackstageElement()?.ProviderId);
     set => UpdateField(ref _ProviderId, value);
   }
 
@@ -93,7 +93,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner))]
   public string? SuggestedSigner
   {
-    get => GetStringProperty(ref _SuggestedSigner, GetBackstageElement()?.SuggestedSigner);
+    get => GetProperty(ref _SuggestedSigner, GetBackstageElement()?.SuggestedSigner);
     set => UpdateField(ref _SuggestedSigner, value);
   }
 
@@ -106,7 +106,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSigner2))]
   public string? SuggestedSigner2
   {
-    get => GetStringProperty(ref _SuggestedSigner2, GetBackstageElement()?.SuggestedSigner2);
+    get => GetProperty(ref _SuggestedSigner2, GetBackstageElement()?.SuggestedSigner2);
     set => UpdateField(ref _SuggestedSigner2, value);
   }
 
@@ -119,7 +119,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SuggestedSignerEmail))]
   public string? SuggestedSignerEmail
   {
-    get => GetStringProperty(ref _SuggestedSignerEmail, GetBackstageElement()?.SuggestedSignerEmail);
+    get => GetProperty(ref _SuggestedSignerEmail, GetBackstageElement()?.SuggestedSignerEmail);
     set => UpdateField(ref _SuggestedSignerEmail, value);
   }
 
@@ -132,7 +132,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SigningInstructions))]
   public string? SigningInstructions
   {
-    get => GetStringProperty(ref _SigningInstructions, GetBackstageElement()?.SigningInstructions);
+    get => GetProperty(ref _SigningInstructions, GetBackstageElement()?.SigningInstructions);
     set => UpdateField(ref _SigningInstructions, value);
   }
 
@@ -145,7 +145,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.AdditionalXml))]
   public string? AdditionalXml
   {
-    get => GetStringProperty(ref _AdditionalXml, GetBackstageElement()?.AdditionalXml);
+    get => GetProperty(ref _AdditionalXml, GetBackstageElement()?.AdditionalXml);
     set => UpdateField(ref _AdditionalXml, value);
   }
 
@@ -158,7 +158,7 @@ public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
   [OpenXmlProperty(nameof(DXO13D.SignatureLine.SignatureProviderUrl))]
   public string? SignatureProviderUrl
   {
-    get => GetStringProperty(ref _SignatureProviderUrl, GetBackstageElement()?.SignatureProviderUrl);
+    get => GetProperty(ref _SignatureProviderUrl, GetBackstageElement()?.SignatureProviderUrl);
     set => UpdateField(ref _SignatureProviderUrl, value);
   }
 

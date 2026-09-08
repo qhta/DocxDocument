@@ -35,6 +35,7 @@ public partial class LatentStyles:
   /// <summary>
   /// Default style locking setting, indicating whether styles are locked by default.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultLockedState))]
   public bool? DefaultLockedState
   {
@@ -46,6 +47,7 @@ public partial class LatentStyles:
   /// <summary>
   /// Default user interface priority setting, specifying the default sorting order for styles in the UI.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultUiPriority))]
   public Int32? DefaultUiPriority
   {
@@ -57,6 +59,7 @@ public partial class LatentStyles:
   /// <summary>
   /// Default semi-hidden setting, indicating whether styles are semi-hidden by default.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultSemiHidden))]
   public bool? DefaultSemiHidden
   {
@@ -68,6 +71,7 @@ public partial class LatentStyles:
   /// <summary>
   /// Default hidden until used setting, indicating whether styles are hidden until used by default.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultUnhideWhenUsed))]
   public bool? DefaultUnhideWhenUsed
   {
@@ -79,6 +83,7 @@ public partial class LatentStyles:
   /// <summary>
   /// Default primary style setting, indicating whether styles are primary by default.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.LatentStyles.DefaultPrimaryStyle))]
   public bool? DefaultPrimaryStyle
   {

@@ -15,7 +15,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Tag))]
   public string? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Title))]
   public string? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
 
@@ -74,6 +74,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets additional contributors (translators, compilers, etc.).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DMW.Contributor))]
   public Contributors? Contributors
   {
@@ -90,7 +91,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Year))]
   public string? Year
   {
-    get => GetStringProperty(ref _Year, GetBackstageElement()?.Year);
+    get => GetProperty(ref _Year, GetBackstageElement()?.Year);
     set => UpdateField(ref _Year, value);
   }
 
@@ -103,7 +104,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Month))]
   public string? Month
   {
-    get => GetStringProperty(ref _Month, GetBackstageElement()?.Month);
+    get => GetProperty(ref _Month, GetBackstageElement()?.Month);
     set => UpdateField(ref _Month, value);
   }
 
@@ -116,7 +117,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Day))]
   public string? Day
   {
-    get => GetStringProperty(ref _Day, GetBackstageElement()?.Day);
+    get => GetProperty(ref _Day, GetBackstageElement()?.Day);
     set => UpdateField(ref _Day, value);
   }
 
@@ -129,7 +130,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Publisher))]
   public string? Publisher
   {
-    get => GetStringProperty(ref _Publisher, GetBackstageElement()?.Publisher);
+    get => GetProperty(ref _Publisher, GetBackstageElement()?.Publisher);
     set => UpdateField(ref _Publisher, value);
   }
 
@@ -142,7 +143,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.City))]
   public string? City
   {
-    get => GetStringProperty(ref _City, GetBackstageElement()?.City);
+    get => GetProperty(ref _City, GetBackstageElement()?.City);
     set => UpdateField(ref _City, value);
   }
 
@@ -155,7 +156,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.StateProvince))]
   public string? StateProvince
   {
-    get => GetStringProperty(ref _StateProvince, GetBackstageElement()?.StateProvince);
+    get => GetProperty(ref _StateProvince, GetBackstageElement()?.StateProvince);
     set => UpdateField(ref _StateProvince, value);
   }
 
@@ -168,7 +169,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.CountryRegion))]
   public string? CountryRegion
   {
-    get => GetStringProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
+    get => GetProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
     set => UpdateField(ref _CountryRegion, value);
   }
 
@@ -181,7 +182,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Volume))]
   public string? Volume
   {
-    get => GetStringProperty(ref _Volume, GetBackstageElement()?.Volume);
+    get => GetProperty(ref _Volume, GetBackstageElement()?.Volume);
     set => UpdateField(ref _Volume, value);
   }
 
@@ -194,7 +195,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Issue))]
   public string? Issue
   {
-    get => GetStringProperty(ref _Issue, GetBackstageElement()?.Issue);
+    get => GetProperty(ref _Issue, GetBackstageElement()?.Issue);
     set => UpdateField(ref _Issue, value);
   }
 
@@ -207,7 +208,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Pages))]
   public string? Pages
   {
-    get => GetStringProperty(ref _Pages, GetBackstageElement()?.Pages);
+    get => GetProperty(ref _Pages, GetBackstageElement()?.Pages);
     set => UpdateField(ref _Pages, value);
   }
 
@@ -220,7 +221,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Edition))]
   public string? Edition
   {
-    get => GetStringProperty(ref _Edition, GetBackstageElement()?.Edition);
+    get => GetProperty(ref _Edition, GetBackstageElement()?.Edition);
     set => UpdateField(ref _Edition, value);
   }
 
@@ -273,7 +274,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.Comments))]
   public string? Comments
   {
-    get => GetStringProperty(ref _Comments, GetBackstageElement()?.Comments);
+    get => GetProperty(ref _Comments, GetBackstageElement()?.Comments);
     set => UpdateField(ref _Comments, value);
   }
 

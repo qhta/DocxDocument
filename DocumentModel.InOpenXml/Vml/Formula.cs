@@ -15,7 +15,7 @@ public partial class Formula: ModelElement<DXV.Formula>
   [OpenXmlProperty(nameof(DXV.Formula.Equation))]
   public string? Equation
   {
-    get => GetStringProperty(ref _Equation, GetBackstageElement()?.Equation);
+    get => GetProperty(ref _Equation, GetBackstageElement()?.Equation);
     set => UpdateField(ref _Equation, value);
   }
 

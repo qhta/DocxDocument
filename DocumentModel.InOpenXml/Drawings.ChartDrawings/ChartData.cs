@@ -43,6 +43,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

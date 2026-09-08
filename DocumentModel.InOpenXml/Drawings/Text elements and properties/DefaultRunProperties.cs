@@ -95,6 +95,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Fill properties for the underline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? UnderlineFill
   {
@@ -115,6 +116,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   TextFormat settings for East Asian text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? EastAsianFont
   {
@@ -127,6 +129,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   TextFormat settings for complex script text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? ComplexScriptFont
   {
@@ -139,6 +142,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   TextFormat settings for symbol text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? SymbolFont
   {
@@ -151,6 +155,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Hyperlink action triggered on click.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
@@ -163,6 +168,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   ///   Hyperlink action triggered on mouse over.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
@@ -184,6 +190,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   /// <summary>
   /// List of extension properties for additional or future extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

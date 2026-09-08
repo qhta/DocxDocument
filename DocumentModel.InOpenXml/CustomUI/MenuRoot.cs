@@ -31,7 +31,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.Title))]
   public String? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
   private String? _Title;
@@ -43,7 +43,7 @@ public partial class MenuRoot : ModelElement<DXO10CUI.MenuRoot>
   [OpenXmlProperty(nameof(DXO10CUI.MenuRoot.GetTitle))]
   public String? GetTitle
   {
-    get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
+    get => GetProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
     set => UpdateField(ref _GetTitle, value);
   }
   private String? _GetTitle;

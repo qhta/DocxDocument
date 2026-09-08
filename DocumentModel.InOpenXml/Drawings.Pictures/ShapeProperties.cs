@@ -38,6 +38,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Custom geometry definition for the shape, allowing for user-defined shapes and paths.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -50,6 +51,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Preset geometry definition for the shape, selecting from predefined shapes and line types.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -78,6 +80,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Gradient fill formatting for the shape, specifying a color gradient fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.GradientFill))]
   public GradientFill? GradientFill
   {
@@ -98,6 +101,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Pattern fill formatting for the shape, specifying a repeating pattern fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PatternFill))]
   public PatternFill? PatternFill
   {
@@ -142,6 +146,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   3D scene formatting for the shape, specifying camera, lighting, and perspective settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -154,6 +159,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   3D shape formatting for the shape, specifying extrusion, bevel, and contour settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -166,6 +172,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   List of extension elements for the shape properties, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {

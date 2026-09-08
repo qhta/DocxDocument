@@ -27,7 +27,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.SymbolChar.Font))]
   public string? Font
   {
-    get => GetStringProperty(ref _Font, GetBackstageElement()?.Font);
+    get => GetProperty(ref _Font, GetBackstageElement()?.Font);
     set => UpdateField(ref _Font, value);
   }
 

@@ -37,6 +37,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   /// <summary>
   /// Specifies the numeric dimension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.NumericDimension))]
   public NumericDimension? NumericDimension
   {
@@ -49,6 +50,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   /// <summary>
   /// Specifies the string dimension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.StringDimension))]
   public StringDimension? StringDimension
   {
@@ -61,6 +63,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

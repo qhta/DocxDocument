@@ -16,7 +16,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoBulletPrefix))]
   public string? AutoBulletPrefix
   {
-    get => GetStringProperty(ref _AutoBulletPrefix, GetBackstageElement()?.AutoBulletPrefix);
+    get => GetProperty(ref _AutoBulletPrefix, GetBackstageElement()?.AutoBulletPrefix);
     set => UpdateField(ref _AutoBulletPrefix, value);
   }
 

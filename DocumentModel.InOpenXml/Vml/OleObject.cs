@@ -30,7 +30,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.ProgId))]
   public string? ProgId
   {
-    get => GetStringProperty(ref _ProgId, GetBackstageElement()?.ProgId);
+    get => GetProperty(ref _ProgId, GetBackstageElement()?.ProgId);
     set => UpdateField(ref _ProgId, value);
   }
 
@@ -43,7 +43,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.ShapeId))]
   public string? ShapeId
   {
-    get => GetStringProperty(ref _ShapeId, GetBackstageElement()?.ShapeId);
+    get => GetProperty(ref _ShapeId, GetBackstageElement()?.ShapeId);
     set => UpdateField(ref _ShapeId, value);
   }
 
@@ -69,7 +69,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.ObjectId))]
   public string? ObjectId
   {
-    get => GetStringProperty(ref _ObjectId, GetBackstageElement()?.ObjectId);
+    get => GetProperty(ref _ObjectId, GetBackstageElement()?.ObjectId);
     set => UpdateField(ref _ObjectId, value);
   }
 
@@ -82,7 +82,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -108,7 +108,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.LinkType))]
   public string? LinkType
   {
-    get => GetStringProperty(ref _LinkType, GetBackstageElement()?.LinkType);
+    get => GetProperty(ref _LinkType, GetBackstageElement()?.LinkType);
     set => UpdateField(ref _LinkType, value);
   }
 
@@ -121,7 +121,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.LockedField))]
   public string? LockedField
   {
-    get => GetStringProperty(ref _LockedField, GetBackstageElement()?.LockedField);
+    get => GetProperty(ref _LockedField, GetBackstageElement()?.LockedField);
     set => UpdateField(ref _LockedField, value);
   }
 
@@ -134,7 +134,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.FieldCodes))]
   public string? FieldCodes
   {
-    get => GetStringProperty(ref _FieldCodes, GetBackstageElement()?.FieldCodes);
+    get => GetProperty(ref _FieldCodes, GetBackstageElement()?.FieldCodes);
     set => UpdateField(ref _FieldCodes, value);
   }
 

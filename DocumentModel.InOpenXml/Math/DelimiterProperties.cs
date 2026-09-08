@@ -16,7 +16,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.BeginChar))]
   public string? BeginChar
   {
-    get => GetStringProperty(ref _BeginChar, GetBackstageElement()?.BeginChar);
+    get => GetProperty(ref _BeginChar, GetBackstageElement()?.BeginChar);
     set => UpdateField(ref _BeginChar, value);
   }
 
@@ -29,7 +29,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.SeparatorChar))]
   public string? SeparatorChar
   {
-    get => GetStringProperty(ref _SeparatorChar, GetBackstageElement()?.SeparatorChar);
+    get => GetProperty(ref _SeparatorChar, GetBackstageElement()?.SeparatorChar);
     set => UpdateField(ref _SeparatorChar, value);
   }
 
@@ -42,7 +42,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   [OpenXmlProperty(nameof(DXM.DelimiterProperties.EndChar))]
   public string? EndChar
   {
-    get => GetStringProperty(ref _EndChar, GetBackstageElement()?.EndChar);
+    get => GetProperty(ref _EndChar, GetBackstageElement()?.EndChar);
     set => UpdateField(ref _EndChar, value);
   }
 

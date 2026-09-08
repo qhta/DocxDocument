@@ -15,7 +15,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => GetStringProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
+    get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
     set => UpdateField(ref _UniqueId, value);
   }
 
@@ -28,7 +28,7 @@ public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
   [OpenXmlProperty(nameof(DXDD.StyleDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => GetStringProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
+    get => GetProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
     set => UpdateField(ref _MinVersion, value);
   }
 

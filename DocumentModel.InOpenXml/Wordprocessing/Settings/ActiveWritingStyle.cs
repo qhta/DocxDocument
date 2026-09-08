@@ -17,7 +17,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.ApplicationName))]
   public string? ApplicationName
   {
-    get => GetStringProperty(ref _ApplicationName, GetBackstageElement()?.ApplicationName);
+    get => GetProperty(ref _ApplicationName, GetBackstageElement()?.ApplicationName);
     set => UpdateField(ref _ApplicationName, value);
   }
   private string? _ApplicationName;
@@ -70,7 +70,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   [OpenXmlProperty(nameof(DXW.ActiveWritingStyle.Language))]
   public string? Language
   {
-    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
+    get => GetProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value);
   }
   private string? _Language;

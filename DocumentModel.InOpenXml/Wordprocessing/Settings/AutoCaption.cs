@@ -17,7 +17,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   [OpenXmlProperty(nameof(DXW.Caption.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 
@@ -33,7 +33,7 @@ public partial class AutoCaption: ModelElement<DXW.AutoCaption>
   [OpenXmlProperty(nameof(DXW.AutoCaption.Caption))]
   public string? Caption
   {
-    get => GetStringProperty(ref _Caption, GetBackstageElement()?.Caption);
+    get => GetProperty(ref _Caption, GetBackstageElement()?.Caption);
     set => UpdateField(ref _Caption, value);
   }
 

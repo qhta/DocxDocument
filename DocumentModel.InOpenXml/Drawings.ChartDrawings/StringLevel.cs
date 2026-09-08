@@ -28,7 +28,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 

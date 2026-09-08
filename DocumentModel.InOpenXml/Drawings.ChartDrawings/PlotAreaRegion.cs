@@ -32,6 +32,7 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

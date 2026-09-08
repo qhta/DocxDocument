@@ -15,7 +15,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -28,7 +28,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.Style))]
   public string? Style
   {
-    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
 
@@ -106,7 +106,7 @@ public partial class TextPath: ModelElement<DXV.TextPath>
   [OpenXmlProperty(nameof(DXV.TextPath.String))]
   public string? String
   {
-    get => GetStringProperty(ref _String, GetBackstageElement()?.String);
+    get => GetProperty(ref _String, GetBackstageElement()?.String);
     set => UpdateField(ref _String, value);
   }
 

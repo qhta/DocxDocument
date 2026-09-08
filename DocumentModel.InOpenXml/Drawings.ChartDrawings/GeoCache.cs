@@ -33,7 +33,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   [OpenXmlProperty(nameof(DXO16DCD.GeoCache.Provider))]
   public string? Provider
   {
-    get => GetStringProperty(ref _Provider, GetBackstageElement()?.Provider);
+    get => GetProperty(ref _Provider, GetBackstageElement()?.Provider);
     set => UpdateField(ref _Provider, value);
   }
 

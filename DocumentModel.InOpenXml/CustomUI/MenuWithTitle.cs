@@ -31,7 +31,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -43,7 +43,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -55,7 +55,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -67,7 +67,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.IdMso))]
   public String? IdMso
   {
-    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -91,7 +91,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Title))]
   public String? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
   private String? _Title;
@@ -103,7 +103,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetTitle))]
   public String? GetTitle
   {
-    get => GetStringProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
+    get => GetProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
     set => UpdateField(ref _GetTitle, value);
   }
   private String? _GetTitle;
@@ -115,7 +115,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Image))]
   public String? Image
   {
-    get => GetStringProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
     set => UpdateField(ref _Image, value);
   }
   private String? _Image;
@@ -127,7 +127,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ImageMso))]
   public String? ImageMso
   {
-    get => GetStringProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
     set => UpdateField(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -139,7 +139,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetImage))]
   public String? GetImage
   {
-    get => GetStringProperty(ref _GetImage, GetBackstageElement()?.GetImage);
+    get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
     set => UpdateField(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -151,7 +151,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Screentip))]
   public String? Screentip
   {
-    get => GetStringProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
     set => UpdateField(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -163,7 +163,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetStringProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
     set => UpdateField(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -175,7 +175,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Supertip))]
   public String? Supertip
   {
-    get => GetStringProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
     set => UpdateField(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -187,7 +187,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetStringProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
     set => UpdateField(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -211,7 +211,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -223,7 +223,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
   private String? _Label;
@@ -235,7 +235,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetLabel))]
   public String? GetLabel
   {
-    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -247,7 +247,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -259,7 +259,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -271,7 +271,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -283,7 +283,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -307,7 +307,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -319,7 +319,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Keytip))]
   public String? Keytip
   {
-    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -331,7 +331,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -355,7 +355,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
@@ -379,7 +379,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.GetShowImage))]
   public String? GetShowImage
   {
-    get => GetStringProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
     set => UpdateField(ref _GetShowImage, value);
   }
   private String? _GetShowImage;

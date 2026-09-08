@@ -25,6 +25,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   /// <summary>
   /// Properties for linear shading, specifying the direction and behavior of a linear gradient fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.LinearShadeProperties))]
   public LinearShadeProperties? LinearShadeProperties
   {
@@ -37,6 +38,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   /// <summary>
   /// Properties for path shading, specifying the shape and behavior of a path-based gradient fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10W.PathShadeProperties))]
   public PathShadeProperties? PathShadeProperties
   {

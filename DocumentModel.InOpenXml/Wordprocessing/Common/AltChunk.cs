@@ -16,7 +16,7 @@ public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITabl
   [OpenXmlProperty(nameof(DXW.AltChunk.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 

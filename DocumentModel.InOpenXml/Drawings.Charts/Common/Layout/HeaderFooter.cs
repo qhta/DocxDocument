@@ -54,7 +54,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddHeader))]
   public string? OddHeader
   {
-    get => GetStringProperty(ref _OddHeader, GetBackstageElement()?.OddHeader);
+    get => GetProperty(ref _OddHeader, GetBackstageElement()?.OddHeader);
     set => UpdateField(ref _OddHeader, value);
   }
 
@@ -67,7 +67,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.OddFooter))]
   public string? OddFooter
   {
-    get => GetStringProperty(ref _OddFooter, GetBackstageElement()?.OddFooter);
+    get => GetProperty(ref _OddFooter, GetBackstageElement()?.OddFooter);
     set => UpdateField(ref _OddFooter, value);
   }
 
@@ -80,7 +80,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenHeader))]
   public string? EvenHeader
   {
-    get => GetStringProperty(ref _EvenHeader, GetBackstageElement()?.EvenHeader);
+    get => GetProperty(ref _EvenHeader, GetBackstageElement()?.EvenHeader);
     set => UpdateField(ref _EvenHeader, value);
   }
 
@@ -93,7 +93,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.EvenFooter))]
   public string? EvenFooter
   {
-    get => GetStringProperty(ref _EvenFooter, GetBackstageElement()?.EvenFooter);
+    get => GetProperty(ref _EvenFooter, GetBackstageElement()?.EvenFooter);
     set => UpdateField(ref _EvenFooter, value);
   }
 
@@ -106,7 +106,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstHeader))]
   public string? FirstHeader
   {
-    get => GetStringProperty(ref _FirstHeader, GetBackstageElement()?.FirstHeader);
+    get => GetProperty(ref _FirstHeader, GetBackstageElement()?.FirstHeader);
     set => UpdateField(ref _FirstHeader, value);
   }
 
@@ -119,7 +119,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.FirstFooter))]
   public string? FirstFooter
   {
-    get => GetStringProperty(ref _FirstFooter, GetBackstageElement()?.FirstFooter);
+    get => GetProperty(ref _FirstFooter, GetBackstageElement()?.FirstFooter);
     set => UpdateField(ref _FirstFooter, value);
   }
 

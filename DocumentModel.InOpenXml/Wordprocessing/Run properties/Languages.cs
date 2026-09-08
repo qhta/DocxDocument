@@ -37,7 +37,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   [OpenXmlProperty(nameof(DXW.Languages.Val))]
   public string? Val
   {
-    get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 
@@ -50,7 +50,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   [OpenXmlProperty(nameof(DXW.Languages.Bidi))]
   public string? Bidi
   {
-    get => GetStringProperty(ref _Bidi, GetBackstageElement()?.Bidi);
+    get => GetProperty(ref _Bidi, GetBackstageElement()?.Bidi);
     set => UpdateField(ref _Bidi, value);
   }
 
@@ -63,7 +63,7 @@ public partial class Languages: ModelElement<DXW.Languages>
   [OpenXmlProperty(nameof(DXW.Languages.EastAsia))]
   public string? EastAsia
   {
-    get => GetStringProperty(ref _EastAsia, GetBackstageElement()?.EastAsia);
+    get => GetProperty(ref _EastAsia, GetBackstageElement()?.EastAsia);
     set => UpdateField(ref _EastAsia, value);
   }
 

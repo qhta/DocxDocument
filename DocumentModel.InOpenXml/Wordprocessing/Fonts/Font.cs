@@ -18,7 +18,7 @@ public partial class Font: ModelElement<DXW.Font>
   [OpenXmlProperty(nameof(DXW.Font.Name))]
   public string? Typeface
   {
-    get => GetStringProperty(ref _typeface, GetBackstageElement()?.Name);
+    get => GetProperty(ref _typeface, GetBackstageElement()?.Name);
     set => UpdateField(ref _typeface, value);
   }
   private string? _typeface;
@@ -50,6 +50,7 @@ public partial class Font: ModelElement<DXW.Font>
   /// <summary>
   /// Character set supported by the font, used for font substitution logic.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadCharset))]
   [OpenXmlUpdateData(nameof(UpdateCharset))]
   public HexByte? Charset

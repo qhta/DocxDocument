@@ -16,7 +16,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Font))]
   public string? Font
   {
-    get => GetStringProperty(ref _Font, GetBackstageElement()?.Font);
+    get => GetProperty(ref _Font, GetBackstageElement()?.Font);
     set => UpdateField(ref _Font, value);
   }
 

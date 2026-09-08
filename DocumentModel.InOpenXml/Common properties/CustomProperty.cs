@@ -183,6 +183,7 @@ public sealed partial class CustomProperty : DocumentProperty
   /// <summary>
   /// Value of the custom document property.
   /// </summary>
+  [DataMember]
   [OpenXmlUpdateData(nameof(UpdateValueInOpenXml))]
   [OpenXmlLoadData(nameof(LoadValueFromOpenXml))]
   [XmlIgnore]

@@ -296,6 +296,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Languages used for spell checking and grammar, supporting regular, complex, and East Asian scripts.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Languages))]
   [MultiCategory("Languages and proofing")]
   public Languages? Languages

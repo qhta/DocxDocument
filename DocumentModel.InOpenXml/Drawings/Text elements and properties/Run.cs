@@ -28,7 +28,7 @@ public partial class Run: ModelElement<DXD.Run>
   [OpenXmlProperty(nameof(DXD.Run.Text))]
   public string? Text
   {
-    get => GetStringProperty(ref _Text, GetBackstageElement()?.Text);
+    get => GetProperty(ref _Text, GetBackstageElement()?.Text);
     set => UpdateField(ref _Text, value);
   }
 

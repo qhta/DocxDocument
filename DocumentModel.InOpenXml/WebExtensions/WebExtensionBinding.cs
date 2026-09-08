@@ -15,7 +15,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.Type))]
   public string? Type
   {
-    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
   private string? _Type;
@@ -39,7 +39,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionBinding.AppReference))]
   public string? AppReference
   {
-    get => GetStringProperty(ref _AppReference, GetBackstageElement()?.AppReference);
+    get => GetProperty(ref _AppReference, GetBackstageElement()?.AppReference);
     set => UpdateField(ref _AppReference, value);
   }
   private string? _AppReference;

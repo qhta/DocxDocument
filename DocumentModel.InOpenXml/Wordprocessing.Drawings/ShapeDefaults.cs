@@ -13,6 +13,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   /// <summary>
   /// The default properties applied to child VML shapes, specifying baseline formatting and behavior for all contained shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ShapeDefaults))]
   public DocumentModel.Vml.ShapeDefaults? ChildShapeDefaults
   {
@@ -24,6 +25,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   /// <summary>
   /// The layout settings for shapes, controlling arrangement, positioning, and other layout-related properties for VML objects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ShapeLayout))]
   public ShapeLayout? ShapeLayout
   {

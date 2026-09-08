@@ -27,7 +27,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
-    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
   private string? _Style;

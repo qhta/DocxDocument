@@ -16,7 +16,7 @@ public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
   [OpenXmlProperty(nameof(DXO13W.SdtRepeatedSection.SectionTitle))]
   public string? SectionTitle
   {
-    get => GetStringProperty(ref _SectionTitle, GetBackstageElement()?.SectionTitle);
+    get => GetProperty(ref _SectionTitle, GetBackstageElement()?.SectionTitle);
     set => UpdateField(ref _SectionTitle, value);
   }
 

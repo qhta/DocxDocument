@@ -15,7 +15,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.FormatCode))]
   public string? FormatCode
   {
-    get => GetStringProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
+    get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
     set => UpdateField(ref _FormatCode, value);
   }
 

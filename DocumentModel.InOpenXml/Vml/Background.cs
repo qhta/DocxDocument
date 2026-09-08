@@ -15,7 +15,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 

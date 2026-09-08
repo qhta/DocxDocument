@@ -26,6 +26,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Custom geometry used for the sketch style, allowing for user-defined shapes and paths.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -38,6 +39,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Preset geometry used for the sketch style, selecting from predefined shapes and line types.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -50,6 +52,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Additional properties for the sketch style type, specifying rendering options and style variations.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO21DSS.LineSketchTypeProperties))]
   public LineSketchTypeProperties? LineSketchTypeProperties
   {
@@ -62,6 +65,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   Seed value for generating the sketch style, enabling randomized or unique hand-drawn effects for each instance.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO21DSS.LineSketchSeed))]
   public string? LineSketchSeed
   {
@@ -74,6 +78,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   /// <summary>
   ///   List of OfficeArt extension elements for the sketch style, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

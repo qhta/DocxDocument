@@ -15,7 +15,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Position))]
   public string? Position
   {
-    get => GetStringProperty(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty(ref _Position, GetBackstageElement()?.Position);
     set => UpdateField(ref _Position, value);
   }
 
@@ -28,7 +28,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Polar))]
   public string? Polar
   {
-    get => GetStringProperty(ref _Polar, GetBackstageElement()?.Polar);
+    get => GetProperty(ref _Polar, GetBackstageElement()?.Polar);
     set => UpdateField(ref _Polar, value);
   }
 
@@ -41,7 +41,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Map))]
   public string? Map
   {
-    get => GetStringProperty(ref _Map, GetBackstageElement()?.Map);
+    get => GetProperty(ref _Map, GetBackstageElement()?.Map);
     set => UpdateField(ref _Map, value);
   }
 
@@ -93,7 +93,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.XRange))]
   public string? XRange
   {
-    get => GetStringProperty(ref _XRange, GetBackstageElement()?.XRange);
+    get => GetProperty(ref _XRange, GetBackstageElement()?.XRange);
     set => UpdateField(ref _XRange, value);
   }
 
@@ -106,7 +106,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.YRange))]
   public string? YRange
   {
-    get => GetStringProperty(ref _YRange, GetBackstageElement()?.YRange);
+    get => GetProperty(ref _YRange, GetBackstageElement()?.YRange);
     set => UpdateField(ref _YRange, value);
   }
 
@@ -119,7 +119,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.RadiusRange))]
   public string? RadiusRange
   {
-    get => GetStringProperty(ref _RadiusRange, GetBackstageElement()?.RadiusRange);
+    get => GetProperty(ref _RadiusRange, GetBackstageElement()?.RadiusRange);
     set => UpdateField(ref _RadiusRange, value);
   }
 

@@ -15,7 +15,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseElse.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 

@@ -48,7 +48,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [OpenXmlProperty("Author")]
   public string? Author
   {
-    get => GetStringProperty(ref _Author,GetBackstageElement(), "Author"); 
+    get => GetProperty(ref _Author,GetBackstageElement(), "Author"); 
     set => UpdateField(ref _Author, value);
   }
   private string? _Author;

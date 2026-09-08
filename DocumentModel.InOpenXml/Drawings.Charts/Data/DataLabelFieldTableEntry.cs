@@ -16,7 +16,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.TextFieldGuid))]
   public string? TextFieldGuid
   {
-    get => GetStringProperty(ref _TextFieldGuid, GetBackstageElement()?.TextFieldGuid);
+    get => GetProperty(ref _TextFieldGuid, GetBackstageElement()?.TextFieldGuid);
     set => UpdateField(ref _TextFieldGuid, value);
   }
 
@@ -29,7 +29,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.Formula))]
   public string? Formula
   {
-    get => GetStringProperty(ref _Formula, GetBackstageElement()?.Formula);
+    get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
     set => UpdateField(ref _Formula, value);
   }
 

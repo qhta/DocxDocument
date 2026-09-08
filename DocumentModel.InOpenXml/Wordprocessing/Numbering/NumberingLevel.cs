@@ -88,7 +88,7 @@ public partial class NumberingLevel: ModelElement<DXW.Level>
   [OpenXmlProperty(nameof(DXW.Level.ParagraphStyleIdInLevel))]
   public string? ParagraphStyleIdInLevel
   {
-    get => GetStringProperty(ref _ParagraphStyleIdInLevel, GetBackstageElement()?.ParagraphStyleIdInLevel);
+    get => GetProperty(ref _ParagraphStyleIdInLevel, GetBackstageElement()?.ParagraphStyleIdInLevel);
     set => UpdateField(ref _ParagraphStyleIdInLevel, value);
   }
 

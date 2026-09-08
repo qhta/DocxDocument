@@ -26,7 +26,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.OnLoad))]
   public String? OnLoad
   {
-    get => GetStringProperty(ref _OnLoad, GetBackstageElement()?.OnLoad);
+    get => GetProperty(ref _OnLoad, GetBackstageElement()?.OnLoad);
     set => UpdateField(ref _OnLoad, value);
   }
   private String? _OnLoad;
@@ -38,7 +38,7 @@ public partial class CustomUI : ModelElement<DXO10CUI.CustomUI>
   [OpenXmlProperty(nameof(DXO10CUI.CustomUI.LoadImage))]
   public String? LoadImage
   {
-    get => GetStringProperty(ref _LoadImage, GetBackstageElement()?.LoadImage);
+    get => GetProperty(ref _LoadImage, GetBackstageElement()?.LoadImage);
     set => UpdateField(ref _LoadImage, value);
   }
   private String? _LoadImage;

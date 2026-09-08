@@ -15,7 +15,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   [OpenXmlProperty(nameof(DXD.CharacterBullet.Char))]
   public string? Char
   {
-    get => GetStringProperty(ref _Char, GetBackstageElement()?.Char);
+    get => GetProperty(ref _Char, GetBackstageElement()?.Char);
     set => UpdateField(ref _Char, value);
   }
 
@@ -24,6 +24,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>, IExtend
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

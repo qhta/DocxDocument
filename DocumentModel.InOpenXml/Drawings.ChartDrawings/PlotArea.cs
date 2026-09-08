@@ -32,6 +32,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -44,6 +45,7 @@ public partial class PlotArea: ModelElement<DXO16DCD.PlotArea>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

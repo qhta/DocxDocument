@@ -18,7 +18,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -31,7 +31,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Style))]
   public string? Style
   {
-    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
 
@@ -44,7 +44,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Href))]
   public string? Href
   {
-    get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
+    get => GetProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value);
   }
 
@@ -57,7 +57,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Target))]
   public string? Target
   {
-    get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
+    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value);
   }
 
@@ -70,7 +70,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Class))]
   public string? Class
   {
-    get => GetStringProperty(ref _Class, GetBackstageElement()?.Class);
+    get => GetProperty(ref _Class, GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value);
   }
 
@@ -83,7 +83,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Title))]
   public string? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
 
@@ -96,7 +96,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.Alternate))]
   public string? Alternate
   {
-    get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
+    get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value);
   }
 
@@ -109,7 +109,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value);
   }
 
@@ -122,7 +122,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
+    get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value);
   }
 
@@ -135,7 +135,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => GetStringProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
+    get => GetProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value);
   }
 
@@ -161,7 +161,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.OptionalString))]
   public string? OptionalString
   {
-    get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
+    get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value);
   }
 
@@ -512,7 +512,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
+    get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value);
   }
 
@@ -694,7 +694,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.From))]
   public string? From
   {
-    get => GetStringProperty(ref _From, GetBackstageElement()?.From);
+    get => GetProperty(ref _From, GetBackstageElement()?.From);
     set => UpdateField(ref _From, value);
   }
 
@@ -707,7 +707,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   [OpenXmlProperty(nameof(DXV.Line.To))]
   public string? To
   {
-    get => GetStringProperty(ref _To, GetBackstageElement()?.To);
+    get => GetProperty(ref _To, GetBackstageElement()?.To);
     set => UpdateField(ref _To, value);
   }
 
@@ -732,6 +732,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies available handles for interactive editing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
@@ -832,6 +833,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Represents signature line metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
@@ -868,6 +870,7 @@ public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the bottom border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? BottomBorder
   {

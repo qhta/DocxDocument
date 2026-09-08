@@ -14,6 +14,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   /// <summary>
   /// Non-visual properties for the graphic frame, including identifiers, names, and descriptive information for the frame element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -65,6 +66,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   /// <summary>
   /// List of OfficeArt extensions associated with the graphic frame, allowing for additional properties and behaviors to be defined.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

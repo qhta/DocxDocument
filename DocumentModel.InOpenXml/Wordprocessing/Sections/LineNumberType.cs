@@ -42,7 +42,7 @@ public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionP
   [OpenXmlProperty(nameof(DXW.LineNumberType.Distance))]
   public string? Distance
   {
-    get => GetStringProperty(ref _Distance, GetBackstageElement()?.Distance);
+    get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
     set => UpdateField(ref _Distance, value);
   }
 

@@ -15,7 +15,7 @@ public partial class SVGBlip: ModelElement<DXO19DS.SVGBlip>
   [OpenXmlProperty(nameof(DXO19DS.SVGBlip.Embed))]
   public string? Embed
   {
-    get => GetStringProperty(ref _Embed, GetBackstageElement()?.Embed);
+    get => GetProperty(ref _Embed, GetBackstageElement()?.Embed);
     set => UpdateField(ref _Embed, value);
   }
 
@@ -28,7 +28,7 @@ public partial class SVGBlip: ModelElement<DXO19DS.SVGBlip>
   [OpenXmlProperty(nameof(DXO19DS.SVGBlip.Link))]
   public string? Link
   {
-    get => GetStringProperty(ref _Link, GetBackstageElement()?.Link);
+    get => GetProperty(ref _Link, GetBackstageElement()?.Link);
     set => UpdateField(ref _Link, value);
   }
 

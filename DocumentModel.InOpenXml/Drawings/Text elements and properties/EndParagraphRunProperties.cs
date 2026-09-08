@@ -58,6 +58,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Indicates whether underline follows the text color.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.UnderlineFollowsText))]
   public bool? UnderlineFollowsText
   {
@@ -83,6 +84,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Indicates whether underline uses the text fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.UnderlineFillText))]
   public bool? UnderlineFillText
   {
@@ -95,6 +97,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Fill properties for the underline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? UnderlineFill
   {
@@ -115,6 +118,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   TextFormat settings for East Asian text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? EastAsianFont
   {
@@ -127,6 +131,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   TextFormat settings for complex script text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? ComplexScriptFont
   {
@@ -139,6 +144,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   TextFormat settings for symbol text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? SymbolFont
   {
@@ -151,6 +157,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Hyperlink action triggered on click.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnClick))]
   public HyperlinkOnClick? HyperlinkOnClick
   {
@@ -163,6 +170,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   ///   Hyperlink action triggered on mouse over.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.HyperlinkOnMouseOver))]
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
@@ -183,6 +191,7 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// <summary>
   /// List of extension properties for additional or future extensibility.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

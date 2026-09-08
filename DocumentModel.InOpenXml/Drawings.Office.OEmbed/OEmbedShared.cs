@@ -15,7 +15,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.SrcUrl))]
   public string? SrcUrl
   {
-    get => GetStringProperty(ref _SrcUrl, GetBackstageElement()?.SrcUrl);
+    get => GetProperty(ref _SrcUrl, GetBackstageElement()?.SrcUrl);
     set => UpdateField(ref _SrcUrl, value);
   }
 
@@ -28,7 +28,7 @@ public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
   [OpenXmlProperty(nameof(DXODY21OE.OEmbedShared.Type))]
   public string? Type
   {
-    get => GetStringProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
     set => UpdateField(ref _Type, value);
   }
 

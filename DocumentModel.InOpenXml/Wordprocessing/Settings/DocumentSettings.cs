@@ -750,6 +750,7 @@ public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
   /// <summary>
   /// Specifies the footnote properties for the document.
   /// </summary>
+  [DataMember]
   [MultiCategory("Footnotes and endnotes")]
   [ OpenXmlElement(typeof(DXW.FootnoteDocumentWideProperties), Order = 78)]
   public FootnoteDocumentWideProperties? FootnoteDocumentWideProperties

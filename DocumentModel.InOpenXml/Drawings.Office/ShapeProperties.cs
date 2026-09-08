@@ -38,6 +38,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Custom geometry definition for the shape, allowing for user-defined shapes and paths.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
@@ -50,6 +51,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   Preset geometry definition for the shape, selecting from predefined shapes and line types.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
@@ -94,6 +96,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   3D scene formatting for the shape, specifying camera, lighting, and perspective settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
@@ -106,6 +109,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   3D shape formatting for the shape, specifying extrusion, bevel, and contour settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
@@ -118,6 +122,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   /// <summary>
   ///   List of extension elements for the shape properties, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {

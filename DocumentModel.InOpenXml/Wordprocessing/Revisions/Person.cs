@@ -24,7 +24,7 @@ public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
   [OpenXmlProperty(nameof(DXO13W.Person.Author))]
   public string? Author
   {
-    get => GetStringProperty(ref _Author, GetBackstageElement()?.Author);
+    get => GetProperty(ref _Author, GetBackstageElement()?.Author);
     set => UpdateField(ref _Author, value);
   }
 

@@ -29,7 +29,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   [OpenXmlProperty(nameof(DXW.StatusText.Val))]
   public string? Val
   {
-    get => GetStringProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
     set => UpdateField(ref _Val, value);
   }
 

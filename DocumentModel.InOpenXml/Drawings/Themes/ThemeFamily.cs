@@ -24,7 +24,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 
@@ -37,7 +37,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -50,7 +50,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Vid))]
   public string? Vid
   {
-    get => GetStringProperty(ref _Vid, GetBackstageElement()?.Vid);
+    get => GetProperty(ref _Vid, GetBackstageElement()?.Vid);
     set => UpdateField(ref _Vid, value);
   }
 

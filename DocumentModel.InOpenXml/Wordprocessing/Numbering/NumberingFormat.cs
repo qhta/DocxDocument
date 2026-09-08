@@ -29,7 +29,7 @@ public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
   [OpenXmlProperty(nameof(DXW.NumberingFormat.Format))]
   public string? Custom
   {
-    get => GetStringProperty(ref _Custom, GetBackstageElement()?.Format);
+    get => GetProperty(ref _Custom, GetBackstageElement()?.Format);
     set => UpdateField(ref _Custom, value);
   }
 

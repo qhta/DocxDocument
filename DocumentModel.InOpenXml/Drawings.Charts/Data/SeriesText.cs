@@ -29,7 +29,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   [OpenXmlProperty(nameof(DXDC.SeriesText.NumericValue))]
   public string? NumericValue
   {
-    get => GetStringProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
+    get => GetProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
     set => UpdateField(ref _NumericValue, value);
   }
 

@@ -15,7 +15,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.ModelId))]
   public string? ModelId
   {
-    get => GetStringProperty(ref _ModelId, GetBackstageElement()?.ModelId);
+    get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
     set => UpdateField(ref _ModelId, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SourceId))]
   public string? SourceId
   {
-    get => GetStringProperty(ref _SourceId, GetBackstageElement()?.SourceId);
+    get => GetProperty(ref _SourceId, GetBackstageElement()?.SourceId);
     set => UpdateField(ref _SourceId, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationId))]
   public string? DestinationId
   {
-    get => GetStringProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
+    get => GetProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
     set => UpdateField(ref _DestinationId, value);
   }
 
@@ -93,7 +93,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.ParentTransitionId))]
   public string? ParentTransitionId
   {
-    get => GetStringProperty(ref _ParentTransitionId, GetBackstageElement()?.ParentTransitionId);
+    get => GetProperty(ref _ParentTransitionId, GetBackstageElement()?.ParentTransitionId);
     set => UpdateField(ref _ParentTransitionId, value);
   }
 
@@ -106,7 +106,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SiblingTransitionId))]
   public string? SiblingTransitionId
   {
-    get => GetStringProperty(ref _SiblingTransitionId, GetBackstageElement()?.SiblingTransitionId);
+    get => GetProperty(ref _SiblingTransitionId, GetBackstageElement()?.SiblingTransitionId);
     set => UpdateField(ref _SiblingTransitionId, value);
   }
 
@@ -119,7 +119,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.PresentationId))]
   public string? PresentationId
   {
-    get => GetStringProperty(ref _PresentationId, GetBackstageElement()?.PresentationId);
+    get => GetProperty(ref _PresentationId, GetBackstageElement()?.PresentationId);
     set => UpdateField(ref _PresentationId, value);
   }
 

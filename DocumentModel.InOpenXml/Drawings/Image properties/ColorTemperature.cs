@@ -24,6 +24,7 @@ public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>, IE
   /// <summary>
   /// List of extensions for the color temperature effect.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

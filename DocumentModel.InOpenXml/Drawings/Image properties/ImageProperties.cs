@@ -24,6 +24,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   /// <summary>
   /// Brightness and contrast adjustment for the image.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10D.BrightnessContrast))]
   public BrightnessContrast? BrightnessContrast
   {
@@ -36,6 +37,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   /// <summary>
   /// Image effect applied to the image.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10D.ImageEffect))]
   public ImageEffect? ImageEffect
   {
@@ -48,6 +50,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   /// <summary>
   /// List of visual effects applied to the image.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

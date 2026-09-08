@@ -17,7 +17,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -89,7 +89,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -101,7 +101,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
   private String? _Label;
@@ -113,7 +113,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetLabel))]
   public String? GetLabel
   {
-    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -137,7 +137,7 @@ public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabel
   [OpenXmlProperty(nameof(DXO10CUI.BackstageLabelControl.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;

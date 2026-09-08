@@ -18,7 +18,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -31,7 +31,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Style))]
   public string? Style
   {
-    get => GetStringProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
     set => UpdateField(ref _Style, value);
   }
 
@@ -44,7 +44,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Href))]
   public string? Href
   {
-    get => GetStringProperty(ref _Href, GetBackstageElement()?.Href);
+    get => GetProperty(ref _Href, GetBackstageElement()?.Href);
     set => UpdateField(ref _Href, value);
   }
 
@@ -57,7 +57,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Target))]
   public string? Target
   {
-    get => GetStringProperty(ref _Target, GetBackstageElement()?.Target);
+    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
     set => UpdateField(ref _Target, value);
   }
 
@@ -70,7 +70,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Class))]
   public string? Class
   {
-    get => GetStringProperty(ref _Class, GetBackstageElement()?.Class);
+    get => GetProperty(ref _Class, GetBackstageElement()?.Class);
     set => UpdateField(ref _Class, value);
   }
 
@@ -83,7 +83,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Title))]
   public string? Title
   {
-    get => GetStringProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
     set => UpdateField(ref _Title, value);
   }
 
@@ -96,7 +96,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Alternate))]
   public string? Alternate
   {
-    get => GetStringProperty(ref _Alternate, GetBackstageElement()?.Alternate);
+    get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
     set => UpdateField(ref _Alternate, value);
   }
 
@@ -109,7 +109,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetStringProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
     set => UpdateField(ref _CoordinateSize, value);
   }
 
@@ -122,7 +122,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.CoordinateOrigin))]
   public string? CoordinateOrigin
   {
-    get => GetStringProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
+    get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
     set => UpdateField(ref _CoordinateOrigin, value);
   }
 
@@ -135,7 +135,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => GetStringProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
+    get => GetProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
     set => UpdateField(ref _WrapCoordinates, value);
   }
 
@@ -161,7 +161,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.OptionalString))]
   public string? OptionalString
   {
-    get => GetStringProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
+    get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
     set => UpdateField(ref _OptionalString, value);
   }
 
@@ -356,7 +356,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.BorderTopColor))]
   public string? BorderTopColor
   {
-    get => GetStringProperty(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
+    get => GetProperty(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
     set => UpdateField(ref _BorderTopColor, value);
   }
 
@@ -369,7 +369,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.BorderLeftColor))]
   public string? BorderLeftColor
   {
-    get => GetStringProperty(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
+    get => GetProperty(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
     set => UpdateField(ref _BorderLeftColor, value);
   }
 
@@ -382,7 +382,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.BorderBottomColor))]
   public string? BorderBottomColor
   {
-    get => GetStringProperty(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
+    get => GetProperty(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
     set => UpdateField(ref _BorderBottomColor, value);
   }
 
@@ -395,7 +395,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.BorderRightColor))]
   public string? BorderRightColor
   {
-    get => GetStringProperty(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
+    get => GetProperty(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
     set => UpdateField(ref _BorderRightColor, value);
   }
 
@@ -473,7 +473,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.FillColor))]
   public string? FillColor
   {
-    get => GetStringProperty(ref _FillColor, GetBackstageElement()?.FillColor);
+    get => GetProperty(ref _FillColor, GetBackstageElement()?.FillColor);
     set => UpdateField(ref _FillColor, value);
   }
 
@@ -499,7 +499,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.StrokeColor))]
   public string? StrokeColor
   {
-    get => GetStringProperty(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
+    get => GetProperty(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
     set => UpdateField(ref _StrokeColor, value);
   }
 
@@ -512,7 +512,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => GetStringProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
+    get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
     set => UpdateField(ref _StrokeWeight, value);
   }
 
@@ -694,7 +694,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlProperty(nameof(DXV.PolyLine.Points))]
   public string? Points
   {
-    get => GetStringProperty(ref _Points, GetBackstageElement()?.Points);
+    get => GetProperty(ref _Points, GetBackstageElement()?.Points);
     set => UpdateField(ref _Points, value);
   }
 
@@ -719,6 +719,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// <summary>
   ///   Specifies available handles for interactive editing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
@@ -819,6 +820,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// <summary>
   ///   Represents signature line metadata.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
@@ -855,6 +857,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   /// <summary>
   ///   Specifies the bottom border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? BottomBorder
   {

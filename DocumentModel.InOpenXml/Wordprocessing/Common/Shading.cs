@@ -26,6 +26,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   /// <summary>
   /// The color of the pattern foreground, specifying the primary color used in the shading pattern.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadForegroundColor))]
   [OpenXmlUpdateData(nameof(UpdateForegroundColor))]
   [OpenXmlElement(typeof(DXW.Color))]
@@ -40,6 +41,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   /// <summary>
   /// The color of the pattern background, specifying the secondary color used in the shading pattern.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadBackgroundColor))]
   [OpenXmlUpdateData(nameof(UpdateBackgroundColor))]
   [OpenXmlElement(typeof(DXW.Color))]

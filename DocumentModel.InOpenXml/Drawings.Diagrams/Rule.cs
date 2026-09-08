@@ -41,7 +41,7 @@ public partial class Rule: ModelElement<DXDD.Rule>
   [OpenXmlProperty(nameof(DXDD.Rule.ForName))]
   public string? ForName
   {
-    get => GetStringProperty(ref _ForName, GetBackstageElement()?.ForName);
+    get => GetProperty(ref _ForName, GetBackstageElement()?.ForName);
     set => UpdateField(ref _ForName, value);
   }
 

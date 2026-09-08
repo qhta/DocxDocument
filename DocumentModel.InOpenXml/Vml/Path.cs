@@ -15,7 +15,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -28,7 +28,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Value))]
   public string? Value
   {
-    get => GetStringProperty(ref _Value, GetBackstageElement()?.Value);
+    get => GetProperty(ref _Value, GetBackstageElement()?.Value);
     set => UpdateField(ref _Value, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.Limo))]
   public string? Limo
   {
-    get => GetStringProperty(ref _Limo, GetBackstageElement()?.Limo);
+    get => GetProperty(ref _Limo, GetBackstageElement()?.Limo);
     set => UpdateField(ref _Limo, value);
   }
 
@@ -54,7 +54,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.TextboxRectangle))]
   public string? TextboxRectangle
   {
-    get => GetStringProperty(ref _TextboxRectangle, GetBackstageElement()?.TextboxRectangle);
+    get => GetProperty(ref _TextboxRectangle, GetBackstageElement()?.TextboxRectangle);
     set => UpdateField(ref _TextboxRectangle, value);
   }
 
@@ -171,7 +171,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectionPoints))]
   public string? ConnectionPoints
   {
-    get => GetStringProperty(ref _ConnectionPoints, GetBackstageElement()?.ConnectionPoints);
+    get => GetProperty(ref _ConnectionPoints, GetBackstageElement()?.ConnectionPoints);
     set => UpdateField(ref _ConnectionPoints, value);
   }
 
@@ -184,7 +184,7 @@ public partial class Path: ModelElement<DXV.Path>
   [OpenXmlProperty(nameof(DXV.Path.ConnectAngles))]
   public string? ConnectAngles
   {
-    get => GetStringProperty(ref _ConnectAngles, GetBackstageElement()?.ConnectAngles);
+    get => GetProperty(ref _ConnectAngles, GetBackstageElement()?.ConnectAngles);
     set => UpdateField(ref _ConnectAngles, value);
   }
 

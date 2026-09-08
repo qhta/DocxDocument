@@ -40,7 +40,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   [OpenXmlProperty(nameof(DXW.WebSettings.WebPageEncoding))]
   public string? WebPageEncoding
   {
-    get => GetStringProperty(ref _WebPageEncoding, GetBackstageElement()?.WebPageEncoding);
+    get => GetProperty(ref _WebPageEncoding, GetBackstageElement()?.WebPageEncoding);
     set => UpdateField(ref _WebPageEncoding, value);
   }
   private string? _WebPageEncoding;

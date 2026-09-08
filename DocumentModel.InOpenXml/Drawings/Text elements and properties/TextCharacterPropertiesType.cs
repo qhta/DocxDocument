@@ -28,7 +28,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Language))]
   public string? Language
   {
-    get => GetStringProperty(ref _Language, GetBackstageElement()?.Language);
+    get => GetProperty(ref _Language, GetBackstageElement()?.Language);
     set => UpdateField(ref _Language, value);
   }
   private string? _Language;
@@ -40,7 +40,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.AlternativeLanguage))]
   public string? AlternativeLanguage
   {
-    get => GetStringProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
+    get => GetProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
     set => UpdateField(ref _AlternativeLanguage, value);
   }
   private string? _AlternativeLanguage;
@@ -232,7 +232,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Bookmark))]
   public string? Bookmark
   {
-    get => GetStringProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
+    get => GetProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
     set => UpdateField(ref _Bookmark, value);
   }
   private string? _Bookmark;

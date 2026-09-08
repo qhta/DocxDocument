@@ -37,7 +37,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.GetSize))]
   public String? GetSize
   {
-    get => GetStringProperty(ref _GetSize, GetBackstageElement()?.GetSize);
+    get => GetProperty(ref _GetSize, GetBackstageElement()?.GetSize);
     set => UpdateField(ref _GetSize, value);
   }
   private String? _GetSize;
@@ -61,7 +61,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetStringProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
     set => UpdateField(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -73,7 +73,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -85,7 +85,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -97,7 +97,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -109,7 +109,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.IdMso))]
   public String? IdMso
   {
-    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -121,7 +121,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetStringProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
     set => UpdateField(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -133,7 +133,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetStringProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
     set => UpdateField(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -145,7 +145,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetStringProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
     set => UpdateField(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -157,7 +157,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetStringProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
     set => UpdateField(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -181,7 +181,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -193,7 +193,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.Keytip))]
   public String? Keytip
   {
-    get => GetStringProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
     set => UpdateField(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -205,7 +205,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetStringProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
     set => UpdateField(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -229,7 +229,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   [OpenXmlProperty(nameof(DXO10CUI.SplitButton.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;

@@ -70,7 +70,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.ConnectString))]
   public string? ConnectString
   {
-    get => GetStringProperty(ref _ConnectString, GetBackstageElement()?.ConnectString);
+    get => GetProperty(ref _ConnectString, GetBackstageElement()?.ConnectString);
     set => UpdateField(ref _ConnectString, value);
   }
 
@@ -83,7 +83,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.Query))]
   public string? Query
   {
-    get => GetStringProperty(ref _Query, GetBackstageElement()?.Query);
+    get => GetProperty(ref _Query, GetBackstageElement()?.Query);
     set => UpdateField(ref _Query, value);
   }
 
@@ -148,7 +148,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.AddressFieldName))]
   public string? AddressFieldName
   {
-    get => GetStringProperty(ref _AddressFieldName, GetBackstageElement()?.AddressFieldName);
+    get => GetProperty(ref _AddressFieldName, GetBackstageElement()?.AddressFieldName);
     set => UpdateField(ref _AddressFieldName, value);
   }
 
@@ -161,7 +161,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.MailSubject))]
   public string? MailSubject
   {
-    get => GetStringProperty(ref _MailSubject, GetBackstageElement()?.MailSubject);
+    get => GetProperty(ref _MailSubject, GetBackstageElement()?.MailSubject);
     set => UpdateField(ref _MailSubject, value);
   }
 

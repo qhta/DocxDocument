@@ -28,7 +28,7 @@ public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
   [OpenXmlProperty(nameof(DXVO.ShapeIdMap.Data))]
   public string? Data
   {
-    get => GetStringProperty(ref _Data, GetBackstageElement()?.Data);
+    get => GetProperty(ref _Data, GetBackstageElement()?.Data);
     set => UpdateField(ref _Data, value);
   }
 

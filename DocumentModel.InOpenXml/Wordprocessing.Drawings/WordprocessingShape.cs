@@ -25,6 +25,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Additional text box information, such as advanced text formatting and layout options.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.TextBoxInfo2))]
   public TextBoxInfo2? TextBoxInfo2
   {
@@ -37,6 +38,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Linked text box information, enabling chaining of text across multiple shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.LinkedTextBox))]
   public LinkedTextBox? LinkedTextBox
   {
@@ -49,6 +51,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Indicates whether normal East Asian text flow is applied to the shape's content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.WordprocessingShape.NormalEastAsianFlow))]
   public bool? NormalEastAsianFlow
   {
@@ -74,6 +77,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Properties for the text body within the shape, including text layout and formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.TextBodyProperties))]
   public TextBodyProperties? TextBodyProperties
   {
@@ -86,6 +90,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Non-visual properties for the drawing element, including identifiers, names, and descriptive information.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
@@ -98,6 +103,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Non-visual properties specific to drawing shapes, such as text box configuration and shape locks.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.NonVisualDrawingShapeProperties))]
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {
@@ -110,6 +116,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// Non-visual properties for connector shapes, including connection locks and connection points.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.NonVisualConnectorProperties))]
   public NonVisualConnectorProperties? NonVisualConnectorProperties
   {
@@ -122,6 +129,7 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// <summary>
   /// List of OfficeArt extensions associated with the shape, allowing for additional properties and behaviors to be defined.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

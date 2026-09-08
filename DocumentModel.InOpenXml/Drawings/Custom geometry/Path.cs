@@ -113,6 +113,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Quadratic Bďż˝zier curve-to command for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.QuadraticBezierCurveTo))]
   public QuadraticBezierCurveTo? QuadraticBezierCurveTo
   {
@@ -125,6 +126,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Cubic Bďż˝zier curve-to command for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.CubicBezierCurveTo))]
   public CubicBezierCurveTo? CubicBezierCurveTo
   {

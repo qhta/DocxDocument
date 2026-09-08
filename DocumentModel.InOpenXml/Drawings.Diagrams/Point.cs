@@ -15,7 +15,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.ModelId))]
   public string? ModelId
   {
-    get => GetStringProperty(ref _ModelId, GetBackstageElement()?.ModelId);
+    get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
     set => UpdateField(ref _ModelId, value);
   }
 
@@ -41,7 +41,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.ConnectionId))]
   public string? ConnectionId
   {
-    get => GetStringProperty(ref _ConnectionId, GetBackstageElement()?.ConnectionId);
+    get => GetProperty(ref _ConnectionId, GetBackstageElement()?.ConnectionId);
     set => UpdateField(ref _ConnectionId, value);
   }
 

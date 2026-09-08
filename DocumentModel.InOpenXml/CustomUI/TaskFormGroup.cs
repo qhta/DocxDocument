@@ -23,7 +23,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Id))]
   public String? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
   private String? _Id;
@@ -35,7 +35,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetStringProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
     set => UpdateField(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -47,7 +47,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Tag))]
   public String? Tag
   {
-    get => GetStringProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
     set => UpdateField(ref _Tag, value);
   }
   private String? _Tag;
@@ -59,7 +59,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.IdMso))]
   public String? IdMso
   {
-    get => GetStringProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
     set => UpdateField(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -71,7 +71,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Label))]
   public String? Label
   {
-    get => GetStringProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
     set => UpdateField(ref _Label, value);
   }
   private String? _Label;
@@ -83,7 +83,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetLabel))]
   public String? GetLabel
   {
-    get => GetStringProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
     set => UpdateField(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -107,7 +107,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetVisible))]
   public String? GetVisible
   {
-    get => GetStringProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
     set => UpdateField(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -119,7 +119,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.HelperText))]
   public String? HelperText
   {
-    get => GetStringProperty(ref _HelperText, GetBackstageElement()?.HelperText);
+    get => GetProperty(ref _HelperText, GetBackstageElement()?.HelperText);
     set => UpdateField(ref _HelperText, value);
   }
   private String? _HelperText;
@@ -131,7 +131,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetHelperText))]
   public String? GetHelperText
   {
-    get => GetStringProperty(ref _GetHelperText, GetBackstageElement()?.GetHelperText);
+    get => GetProperty(ref _GetHelperText, GetBackstageElement()?.GetHelperText);
     set => UpdateField(ref _GetHelperText, value);
   }
   private String? _GetHelperText;
@@ -155,7 +155,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetStringProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
     set => UpdateField(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;

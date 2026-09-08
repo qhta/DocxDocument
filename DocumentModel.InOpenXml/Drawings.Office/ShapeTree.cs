@@ -54,6 +54,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   /// <summary>
   ///   List of OfficeArt extension elements for the shape tree, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {

@@ -15,7 +15,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -41,7 +41,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.LinkType))]
   public string? LinkType
   {
-    get => GetStringProperty(ref _LinkType, GetBackstageElement()?.LinkType);
+    get => GetProperty(ref _LinkType, GetBackstageElement()?.LinkType);
     set => UpdateField(ref _LinkType, value);
   }
 

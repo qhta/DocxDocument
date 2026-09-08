@@ -52,7 +52,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldData))]
   public string? FieldData
   {
-    get => GetStringProperty(ref _FieldData, GetBackstageElement()?.FieldData);
+    get => GetProperty(ref _FieldData, GetBackstageElement()?.FieldData);
     set => UpdateField(ref _FieldData, value);
   }
   private string? _FieldData;

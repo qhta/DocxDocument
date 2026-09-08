@@ -45,6 +45,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the category axis scaling.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.CategoryAxisScaling))]
   public CategoryAxisScaling? CategoryAxisScaling
   {
@@ -57,6 +58,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the value axis scaling.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ValueAxisScaling))]
   public ValueAxisScaling? ValueAxisScaling
   {
@@ -85,6 +87,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the major gridlines gridlines.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.MajorGridlinesGridlines))]
   public MajorGridlinesGridlines? MajorGridlinesGridlines
   {
@@ -97,6 +100,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the minor gridlines gridlines.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.MinorGridlinesGridlines))]
   public MinorGridlinesGridlines? MinorGridlinesGridlines
   {
@@ -109,6 +113,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the major tick marks tick marks.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.MajorTickMarksTickMarks))]
   public MajorTickMarksTickMarks? MajorTickMarksTickMarks
   {
@@ -121,6 +126,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the minor tick marks tick marks.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.MinorTickMarksTickMarks))]
   public MinorTickMarksTickMarks? MinorTickMarksTickMarks
   {
@@ -141,6 +147,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the number format.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.NumberFormat))]
   public NumberFormat? NumberFormat
   {
@@ -153,6 +160,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
@@ -165,6 +173,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
@@ -177,6 +186,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {

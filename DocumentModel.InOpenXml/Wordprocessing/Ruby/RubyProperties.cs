@@ -68,7 +68,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
-    get => GetStringProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
+    get => GetProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
     set => UpdateField(ref _LanguageId, value);
   }
 

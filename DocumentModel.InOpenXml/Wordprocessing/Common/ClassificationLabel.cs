@@ -15,7 +15,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Id))]
   public string? Id
   {
-    get => GetStringProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
     set => UpdateField(ref _Id, value);
   }
 
@@ -41,7 +41,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SetDate))]
   public string? SetDate
   {
-    get => GetStringProperty(ref _SetDate, GetBackstageElement()?.SetDate);
+    get => GetProperty(ref _SetDate, GetBackstageElement()?.SetDate);
     set => UpdateField(ref _SetDate, value);
   }
 
@@ -54,7 +54,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Method))]
   public string? Method
   {
-    get => GetStringProperty(ref _Method, GetBackstageElement()?.Method);
+    get => GetProperty(ref _Method, GetBackstageElement()?.Method);
     set => UpdateField(ref _Method, value);
   }
 
@@ -67,7 +67,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Name))]
   public string? Name
   {
-    get => GetStringProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
     set => UpdateField(ref _Name, value);
   }
 
@@ -80,7 +80,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SiteId))]
   public string? SiteId
   {
-    get => GetStringProperty(ref _SiteId, GetBackstageElement()?.SiteId);
+    get => GetProperty(ref _SiteId, GetBackstageElement()?.SiteId);
     set => UpdateField(ref _SiteId, value);
   }
 
@@ -93,7 +93,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ActionId))]
   public string? ActionId
   {
-    get => GetStringProperty(ref _ActionId, GetBackstageElement()?.ActionId);
+    get => GetProperty(ref _ActionId, GetBackstageElement()?.ActionId);
     set => UpdateField(ref _ActionId, value);
   }
 
