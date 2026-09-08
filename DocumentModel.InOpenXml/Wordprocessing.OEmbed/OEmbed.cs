@@ -11,6 +11,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// The URL used for oEmbed, referencing the external media resource to be embedded in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.OEmbedUrl))]
   public string? OEmbedUrl { get => _OEmbedUrl; set => UpdateField(ref _OEmbedUrl, value); }
   private string? _OEmbedUrl;
@@ -18,6 +19,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// The media type of the embedded content, such as image, video, or rich media.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.MediaType))]
   public string? MediaType { get => _MediaType; set => UpdateField(ref _MediaType, value); }
   private string? _MediaType;
@@ -25,6 +27,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   /// <summary>
   /// Indicates whether picture locking is automatically applied for oEmbed content, controlling edit restrictions on the embedded media.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXOWY20OE.OEmbed.PicLocksAutoForOEmbed))]
   public bool? PicLocksAutoForOEmbed { get => _PicLocksAutoForOEmbed; set => UpdateField(ref _PicLocksAutoForOEmbed, value); }
   private bool? _PicLocksAutoForOEmbed;

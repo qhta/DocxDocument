@@ -12,6 +12,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   /// <summary>
   /// Specifies the type.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.NumericDimension.Type))]
   public NumericDimensionType? Type { get => _Type; set => UpdateField(ref _Type, value); }
 
@@ -19,6 +20,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   /// <summary>
   /// Specifies the formula.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Formula))]
   public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
 
@@ -26,6 +28,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   /// <summary>
   /// Specifies the nf formula.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.NfFormula))]
   public OpenXmlFormulaElement? NfFormula { get => _NfFormula; set => UpdateField(ref _NfFormula, value); }
 
@@ -33,6 +36,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   /// <summary>
   /// Specifies the numeric level.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.NumericLevel))]
   public NumericLevel? NumericLevel { get => _NumericLevel; set => UpdateField(ref _NumericLevel, value); }
 

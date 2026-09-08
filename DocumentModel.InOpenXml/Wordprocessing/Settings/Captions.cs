@@ -10,6 +10,7 @@ public partial class Captions : ModelElement<DXW.Captions>
   /// <summary>
   /// Contains the collection of caption format definitions for different object types.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadCaptionsInOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateCaptionDefinitionsInOpenXml))]
   public CaptionDefinitions? CaptionDefinitions { get => _CaptionDefinitions; set => UpdateField(ref _CaptionDefinitions, value); }
@@ -60,6 +61,7 @@ public partial class Captions : ModelElement<DXW.Captions>
   /// <summary>
   /// Contains the collection of automatic captioning rules for objects in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadAutoCaptionsInOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateAutoCaptionsInOpenXml))]
   public AutoCaptions? AutoCaptions { get => _AutoCaptions; set => UpdateField(ref _AutoCaptions, value); }

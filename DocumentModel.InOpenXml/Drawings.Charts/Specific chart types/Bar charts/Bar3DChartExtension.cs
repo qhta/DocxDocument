@@ -10,6 +10,7 @@ public partial class Bar3DChartExtension : Extension<DXDC.Bar3DChartExtension>
   /// <summary>
   ///   Filtered bar series for the chart extension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13DC.FilteredBarSeries))]
   public FilteredBarSeries? FilteredBarSeries { get => _FilteredBarSeries; set => UpdateField(ref _FilteredBarSeries, value); }
   private FilteredBarSeries? _FilteredBarSeries;

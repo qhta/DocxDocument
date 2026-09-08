@@ -28,6 +28,7 @@ public partial class Underline: ModelElement<DXW.Underline>
 
   //[OpenXmlProperties(nameof(DXW.Underline.Color), nameof(DXW.Underline.ThemeColor), 
   //  nameof(DXW.Underline.ThemeTint), nameof(DXW.Underline.ThemeShade))]
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadColor))]
   [OpenXmlUpdateData(nameof(UpdateColor))]
   [OpenXmlProperty(nameof(DXW.Underline.Color))]

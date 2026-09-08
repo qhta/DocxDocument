@@ -10,6 +10,7 @@ public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
   /// <summary>
   ///   Preset wrap shape for the text wrap.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetTextWarp.Preset))]
   public TextShape? Preset { get => _Preset; set => UpdateField(ref _Preset, value); }
   private TextShape? _Preset;
@@ -17,6 +18,7 @@ public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
   /// <summary>
   ///   List of adjustment values for the preset text wrap.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.PresetTextWarp.AdjustValueList))]
   public AdjustValueList? AdjustValueList { get => _AdjustValueList; set => UpdateField(ref _AdjustValueList, value); }
   private AdjustValueList? _AdjustValueList;

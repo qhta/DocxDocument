@@ -10,6 +10,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   /// <summary>
   /// Table cell borders, specifying the style and appearance of cell edges.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellBorders))]
   public TableCellBorders? TableCellBorders { get => _TableCellBorders; set => UpdateField(ref _TableCellBorders, value); }
   private TableCellBorders? _TableCellBorders;
@@ -17,6 +18,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   /// <summary>
   /// Shading applied to the table cell, specifying background and pattern formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Shading))]
   public Shading? Shading { get => _Shading; set => UpdateField(ref _Shading, value); }
   private Shading? _Shading;
@@ -24,6 +26,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   /// <summary>
   /// Indicates whether text wrapping is disabled for the cell.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.NoWrap))]
   public bool? NoWrap { get => _NoWrap; set => UpdateField(ref _NoWrap, value); }
   private bool? _NoWrap;
@@ -31,6 +34,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   /// <summary>
   /// Margins for the table cell, specifying padding on each side.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellMargin))]
   public TableCellMargin? TableCellMargin { get => _TableCellMargin; set => UpdateField(ref _TableCellMargin, value); }
   private TableCellMargin? _TableCellMargin;
@@ -38,6 +42,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   /// <summary>
   /// Vertical alignment of content within the table cell.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.TableCellVerticalAlignment))]
   public TableVerticalAlignment? TableCellVerticalAlignment { get => _TableCellVerticalAlignment; set => UpdateField(ref _TableCellVerticalAlignment, value); }
   private TableVerticalAlignment? _TableCellVerticalAlignment;

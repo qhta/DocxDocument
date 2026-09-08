@@ -51,6 +51,7 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// <summary>
   ///   Height of the frame, specified as an unsigned integer value.
   /// </summary>
+  [DataMember]
   [OpenXmlUpdateData(nameof(UpdateOpenXmlHeight))]
   [OpenXmlLoadData(nameof(LoadOpenXmlHeight))]
   public HeightMeasure? Height { get => _Height; set => UpdateField(ref _Height, value); }

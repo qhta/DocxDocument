@@ -10,6 +10,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a nested child effect container for hierarchical effect composition.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.EffectContainer))]
  public EffectContainer? ChildEffectContainer { get => _ChildEffectContainer; set => UpdateField(ref _ChildEffectContainer, value); }
  private EffectContainer? _ChildEffectContainer;
@@ -17,6 +18,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a reference to a single effect applied within this container.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Effect))]
  public Effect? Effect { get => _Effect; set => UpdateField(ref _Effect, value); }
  private Effect? _Effect;
@@ -24,6 +26,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that applies a bi-level alpha threshold.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
  public AlphaBiLevel? AlphaBiLevel { get => _AlphaBiLevel; set => UpdateField(ref _AlphaBiLevel, value); }
  private AlphaBiLevel? _AlphaBiLevel;
@@ -31,6 +34,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a flag indicating whether alpha ceiling (maximum alpha) is applied.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaCeiling))]
  public bool? AlphaCeiling { get => _AlphaCeiling; set => UpdateField(ref _AlphaCeiling, value); }
  private bool? _AlphaCeiling;
@@ -38,6 +42,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a flag indicating whether alpha floor (minimum alpha) is applied.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaFloor))]
  public bool? AlphaFloor { get => _AlphaFloor; set => UpdateField(ref _AlphaFloor, value); }
  private bool? _AlphaFloor;
@@ -45,6 +50,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that inverts the alpha channel.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaInverse))]
  public AlphaInverse? AlphaInverse { get => _AlphaInverse; set => UpdateField(ref _AlphaInverse, value); }
  private AlphaInverse? _AlphaInverse;
@@ -52,6 +58,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that modulates alpha based on another effect.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
  public AlphaModulationEffect? AlphaModulationEffect { get => _AlphaModulationEffect; set => UpdateField(ref _AlphaModulationEffect, value); }
  private AlphaModulationEffect? _AlphaModulationEffect;
@@ -59,6 +66,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that applies a fixed alpha modulation.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
  public AlphaModulationFixed? AlphaModulationFixed { get => _AlphaModulationFixed; set => UpdateField(ref _AlphaModulationFixed, value); }
  private AlphaModulationFixed? _AlphaModulationFixed;
@@ -66,6 +74,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that expands the alpha channel outward.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaOutset))]
  public AlphaOutset? AlphaOutset { get => _AlphaOutset; set => UpdateField(ref _AlphaOutset, value); }
  private AlphaOutset? _AlphaOutset;
@@ -73,6 +82,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that replaces the alpha channel.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.AlphaReplace))]
  public AlphaReplace? AlphaReplace { get => _AlphaReplace; set => UpdateField(ref _AlphaReplace, value); }
  private AlphaReplace? _AlphaReplace;
@@ -80,6 +90,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that applies a bi-level threshold to color channels.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.BiLevel))]
  public BiLevel? BiLevel { get => _BiLevel; set => UpdateField(ref _BiLevel, value); }
  private BiLevel? _BiLevel;
@@ -87,6 +98,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a blend effect that combines multiple visual elements.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Blend))]
  public Blend? Blend { get => _Blend; set => UpdateField(ref _Blend, value); }
  private Blend? _Blend;
@@ -94,6 +106,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a blur effect that softens the appearance of the object.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Blur))]
  public Blur? Blur { get => _Blur; set => UpdateField(ref _Blur, value); }
  private Blur? _Blur;
@@ -101,6 +114,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that changes colors based on specified rules.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.ColorChange))]
  public ColorChange? ColorChange { get => _ColorChange; set => UpdateField(ref _ColorChange, value); }
  private ColorChange? _ColorChange;
@@ -108,6 +122,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an effect that replaces one color with another.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.ColorReplacement))]
  public ColorReplacement? ColorReplacement { get => _ColorReplacement; set => UpdateField(ref _ColorReplacement, value); }
  private ColorReplacement? _ColorReplacement;
@@ -115,6 +130,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a duotone effect that maps colors to two tones.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Duotone))]
  public Duotone? Duotone { get => _Duotone; set => UpdateField(ref _Duotone, value); }
  private Duotone? _Duotone;
@@ -122,6 +138,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a fill effect that applies a solid or gradient fill.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Fill))]
  public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
  private Fill? _Fill;
@@ -129,6 +146,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a fill overlay effect that layers a fill over the object.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.FillOverlay))]
  public FillOverlay? FillOverlay { get => _FillOverlay; set => UpdateField(ref _FillOverlay, value); }
  private FillOverlay? _FillOverlay;
@@ -136,6 +154,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a glow effect that adds a colored halo around the object.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Glow))]
  public Glow? Glow { get => _Glow; set => UpdateField(ref _Glow, value); }
  private Glow? _Glow;
@@ -143,6 +162,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a flag indicating whether the object is rendered in grayscale.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Grayscale))]
  public Boolean? Grayscale { get => _Grayscale; set => UpdateField(ref _Grayscale, value); }
  private Boolean? _Grayscale;
@@ -150,6 +170,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an HSL (Hue, Saturation, Luminance) color effect.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Hsl))]
  public Hsl? Hsl { get => _Hsl; set => UpdateField(ref _Hsl, value); }
  private Hsl? _Hsl;
@@ -157,6 +178,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an inner shadow effect applied inside the object's edges.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.InnerShadow))]
  public InnerShadow? InnerShadow { get => _InnerShadow; set => UpdateField(ref _InnerShadow, value); }
  private InnerShadow? _InnerShadow;
@@ -164,6 +186,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a luminance effect that adjusts brightness and contrast.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.LuminanceEffect))]
  public LuminanceEffect? LuminanceEffect { get => _LuminanceEffect; set => UpdateField(ref _LuminanceEffect, value); }
  private LuminanceEffect? _LuminanceEffect;
@@ -171,6 +194,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets an outer shadow effect applied outside the object's edges.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.OuterShadow))]
  public OuterShadow? OuterShadow { get => _OuterShadow; set => UpdateField(ref _OuterShadow, value); }
  private OuterShadow? _OuterShadow;
@@ -178,6 +202,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a preset shadow effect using predefined shadow styles.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.PresetShadow))]
  public PresetShadow? PresetShadow { get => _PresetShadow; set => UpdateField(ref _PresetShadow, value); }
  private PresetShadow? _PresetShadow;
@@ -185,6 +210,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a reflection effect that creates a mirrored image below the object.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Reflection))]
  public Reflection? Reflection { get => _Reflection; set => UpdateField(ref _Reflection, value); }
  private Reflection? _Reflection;
@@ -192,6 +218,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a relative offset effect that shifts the object or its effect.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.RelativeOffset))]
  public RelativeOffset? RelativeOffset { get => _RelativeOffset; set => UpdateField(ref _RelativeOffset, value); }
  private RelativeOffset? _RelativeOffset;
@@ -199,6 +226,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a soft edge effect that feathers the object's edges.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.SoftEdge))]
  public SoftEdge? SoftEdge { get => _SoftEdge; set => UpdateField(ref _SoftEdge, value); }
  private SoftEdge? _SoftEdge;
@@ -206,6 +234,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a tint effect that applies a color tint to the object.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.TintEffect))]
  public TintEffect? TintEffect { get => _TintEffect; set => UpdateField(ref _TintEffect, value); }
  private TintEffect? _TintEffect;
@@ -213,6 +242,7 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  /// <summary>
  ///   Gets or sets a transform effect that applies geometric transformations.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.TransformEffect))]
  public TransformEffect? TransformEffect { get => _TransformEffect; set => UpdateField(ref _TransformEffect, value); }
  private TransformEffect? _TransformEffect;

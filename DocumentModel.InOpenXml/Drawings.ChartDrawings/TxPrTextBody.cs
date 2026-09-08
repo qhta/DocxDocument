@@ -37,6 +37,7 @@ public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
   /// <summary>
   /// Specifies the paragraph.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value); }
 

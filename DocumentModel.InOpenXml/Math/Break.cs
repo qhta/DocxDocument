@@ -21,6 +21,7 @@ public partial class Break : ModelElement<DXM.Break>
   ///   this attribute specifies exactly which operator shall be the target of that alignment in cases where there are multiple operators. 
   ///   If alnAt is omitted, then all runs (r tag) that follow a brk tag will align with the left margin of the first run of mathematical text.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Break.AlignAt))]
   public Int32? AlignAt { get => _AlignAt; set => UpdateField(ref _AlignAt, value); }
   private Int32? _AlignAt;
@@ -28,6 +29,7 @@ public partial class Break : ModelElement<DXM.Break>
   /// <summary>
   ///  Specifies the type of line break.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.Break.Val))]
   public Int32? Val { get => _Val; set => UpdateField(ref _Val, value); }
   private Int32? _Val;

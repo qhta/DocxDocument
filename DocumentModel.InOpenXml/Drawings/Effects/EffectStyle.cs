@@ -10,6 +10,7 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// <summary>
   /// List of effects applied to the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
   private EffectList? _EffectList;
@@ -17,6 +18,7 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// <summary>
   /// Effect directed acyclic graph, which defines the structure and relationships of effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
   private EffectDag? _EffectDag;
@@ -24,6 +26,7 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// <summary>
   /// Gets or sets the 3D scene type, specifying the 3D environment for the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType { get => _Scene3DType; set => UpdateField(ref _Scene3DType, value); }
   private Scene3DType? _Scene3DType;
@@ -31,6 +34,7 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// <summary>
   /// Gets or sets the 3D shape type, specifying the 3D geometry for the drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType { get => _Shape3DType; set => UpdateField(ref _Shape3DType, value); }
   private Shape3DType? _Shape3DType;
@@ -38,6 +42,7 @@ public partial class EffectStyle : ModelElement<DXD.EffectStyle>, IExtendableEle
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
   private ExtensionList? _ExtensionList;

@@ -24,27 +24,6 @@ namespace DocumentModel;
 [XmlRoot("AlternateContent", Namespace = "DocumentModel")]
 public partial class AlternateContent : ModelElement<DX.AlternateContent>
 {
-  /// <summary>
-  ///   Gets or sets the collection of alternate content choices, each representing a different rendering option.
-  /// </summary>
-  /// <remarks>
-  ///   The choices collection contains multiple content options, each with associated requirements that specify
-  ///   when that choice should be selected. Choices are evaluated in the order they appear in the collection,
-  ///   with the first choice meeting its requirements being selected for rendering. Each choice typically contains
-  ///   content optimized for specific application versions or features, such as new content types, advanced
-  ///   formatting, or enhanced functionality. If no choice in the collection has its requirements met, the
-  ///   application falls back to the <see cref = "Fallback"/> content. Common choice requirements include namespace
-  ///   support (indicating the application can process specific XML namespaces), feature availability (such as
-  ///   support for specific content types or rendering capabilities), or version checks. The choice mechanism
-  ///   enables documents to leverage new features when available while maintaining compatibility with older
-  ///   applications through the fallback mechanism.
-  /// </remarks>
-  public AlternateContentChoiceCollection? Choices
-  {
-    get => _Choices ??= new AlternateContentChoiceCollection(this);
-    set => UpdateField(ref _Choices, value);
-  }
-  private AlternateContentChoiceCollection? _Choices;
 
   /// <summary>
   ///   Gets or sets the fallback content to use when none of the choices can be satisfied.
@@ -62,7 +41,33 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   ///   it to be properly rendered when the document is subsequently opened in an application that supports the
   ///   advanced features.
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DX.AlternateContentFallback))]
   public AlternateContentFallback? Fallback { get => _Fallback; set => UpdateField(ref _Fallback, value); }
   private AlternateContentFallback? _Fallback;
+
+  /// <summary>
+  ///   Gets or sets the collection of alternate content choices, each representing a different rendering option.
+  /// </summary>
+  /// <remarks>
+  ///   The choices collection contains multiple content options, each with associated requirements that specify
+  ///   when that choice should be selected. Choices are evaluated in the order they appear in the collection,
+  ///   with the first choice meeting its requirements being selected for rendering. Each choice typically contains
+  ///   content optimized for specific application versions or features, such as new content types, advanced
+  ///   formatting, or enhanced functionality. If no choice in the collection has its requirements met, the
+  ///   application falls back to the <see cref = "Fallback"/> content. Common choice requirements include namespace
+  ///   support (indicating the application can process specific XML namespaces), feature availability (such as
+  ///   support for specific content types or rendering capabilities), or version checks. The choice mechanism
+  ///   enables documents to leverage new features when available while maintaining compatibility with older
+  ///   applications through the fallback mechanism.
+  /// </remarks>
+  [DataMember]
+  [OpenXmlElementCollection(typeof(DX.AlternateContentChoice))]
+  public AlternateContentChoiceCollection? Choices
+  {
+    get => _Choices ??= new AlternateContentChoiceCollection(this);
+    set => UpdateField(ref _Choices, value);
+  }
+  private AlternateContentChoiceCollection? _Choices;
+
 }

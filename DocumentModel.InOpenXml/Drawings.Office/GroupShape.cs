@@ -27,6 +27,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   /// <summary>
   ///   A single shape contained within the group shape, representing an individual graphical element.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
   private Shape? _Shape;
@@ -34,6 +35,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   /// <summary>
   ///   A nested group shape contained within this group shape, enabling hierarchical grouping of shapes.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? ChildGroupShape { get => _ChildGroupShape; set => UpdateField(ref _ChildGroupShape, value); }
   private GroupShape? _ChildGroupShape;
@@ -41,6 +43,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   /// <summary>
   ///   List of OfficeArt extension elements for the group shape, supporting extensibility and application-specific data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList { get => _OfficeArtExtensionList; set => UpdateField(ref _OfficeArtExtensionList, value); }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

@@ -50,6 +50,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the author of the source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.Author))]
   public Contributor? Author { get => _Author; set => UpdateField(ref _Author, value); }
 
@@ -58,6 +59,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the author(s) of the source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.AuthorList))]
   public Contributors? Authors { get => _Authors; set => UpdateField(ref _Authors, value); }
 
@@ -66,6 +68,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the editor(s) of the source.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.Editor))]
   public Contributors? Editors { get => _Editors; set => UpdateField(ref _Editors, value); }
 
@@ -230,6 +233,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the URL for electronic sources.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.UrlString))]
   public string? Url { get => _Url; set => UpdateField(ref _Url, value); }
 
@@ -291,6 +295,7 @@ public partial class Source: ModelElement<DXB.Source>
   /// <summary>
   ///   Gets or sets the language of the source.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXB.Source.LcId))]
   public string? Language { get => _Language; set => UpdateField(ref _Language, value); }
 

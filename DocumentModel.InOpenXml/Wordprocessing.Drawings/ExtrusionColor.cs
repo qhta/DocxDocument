@@ -12,6 +12,7 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   /// <summary>
   /// The RGB color value used for the extrusion, allowing precise color specification.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor { get => _RgbColor; set => UpdateField(ref _RgbColor, value); }
 

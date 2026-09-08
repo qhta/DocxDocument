@@ -10,6 +10,7 @@ public partial class PredecessorDrawingElementReference : ModelElement<DXO16D.Pr
   /// <summary>
   ///   Identifier of the predecessor drawing element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16D.PredecessorDrawingElementReference.Pred))]
   public string? Predecessor { get => _Predecessor; set => UpdateField(ref _Predecessor, value); }
   private string? _Predecessor;

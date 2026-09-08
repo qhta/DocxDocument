@@ -703,6 +703,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines the geometric path instructions.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path { get => _Path; set => UpdateField(ref _Path, value); }
 
@@ -711,6 +712,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Lists formula definitions used by the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas { get => _Formulas; set => UpdateField(ref _Formulas, value); }
 
@@ -731,6 +733,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Provides drawing fill settings for the arc.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
@@ -739,6 +742,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Describes stroke settings for the outline.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke { get => _Stroke; set => UpdateField(ref _Stroke, value); }
 
@@ -747,6 +751,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Contains drop shadow properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow { get => _Shadow; set => UpdateField(ref _Shadow, value); }
 
@@ -755,6 +760,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Holds text box content and formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox { get => _TextBox; set => UpdateField(ref _TextBox, value); }
 
@@ -763,6 +769,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines decorative text path rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath { get => _TextPath; set => UpdateField(ref _TextPath, value); }
 
@@ -771,6 +778,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   References embedded image data.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData { get => _ImageData; set => UpdateField(ref _ImageData, value); }
 
@@ -779,6 +787,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies skew transformation settings.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew { get => _Skew; set => UpdateField(ref _Skew, value); }
 
@@ -787,6 +796,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Configures extrusion and 3D depth properties.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion { get => _Extrusion; set => UpdateField(ref _Extrusion, value); }
 
@@ -795,6 +805,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Describes callout appearance and behavior.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout { get => _Callout; set => UpdateField(ref _Callout, value); }
 
@@ -803,6 +814,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Contains locking flags that restrict editing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
 
@@ -811,6 +823,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Stores clipping path geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
 
@@ -832,6 +845,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Defines text wrapping behavior.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
 
@@ -840,6 +854,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Indicates whether the arc anchor is locked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
 
@@ -848,6 +863,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the top border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.TopBorder))]
   public BorderType? TopBorder { get => _TopBorder; set => UpdateField(ref _TopBorder, value); }
 
@@ -869,6 +885,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   /// <summary>
   ///   Specifies the left border definition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.LeftBorder))]
   public BorderType? LeftBorder { get => _LeftBorder; set => UpdateField(ref _LeftBorder, value); }
 

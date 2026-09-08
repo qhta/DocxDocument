@@ -10,6 +10,7 @@ public partial class FilteredSurfaceSeries : ModelElement<DXDC.SurfaceChartSerie
   /// <summary>
   ///   Surface chart series associated with the filtered surface series.
   /// </summary>
+  [DataMember]
   [OpenXmlType(typeof(DXO13DC.SurfaceChartSeries))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredSurfaceSeries.SurfaceChartSeries))]
   public SurfaceChartSeries? SurfaceChartSeries { get => _SurfaceChartSeries; set => UpdateField(ref _SurfaceChartSeries, value); }

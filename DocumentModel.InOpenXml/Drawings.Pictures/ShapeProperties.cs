@@ -64,6 +64,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Indicates that the shape has no fill applied.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.NoFill))]
   public bool? NoFill { get => _NoFill; set => UpdateField(ref _NoFill, value); }
 
@@ -72,6 +73,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Solid fill formatting for the shape, specifying a single color fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.SolidFill))]
   public SolidFill? SolidFill { get => _SolidFill; set => UpdateField(ref _SolidFill, value); }
 
@@ -93,6 +95,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Blip fill formatting for the shape, specifying an image or texture fill.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXDP.BlipFill))]
   public Drawings.BlipFill? BlipFill { get => _BlipFill; set => UpdateField(ref _BlipFill, value); }
 
@@ -114,6 +117,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Indicates that the shape uses the group fill from its parent group shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.GroupFill))]
   public bool? GroupFill { get => _GroupFill; set => UpdateField(ref _GroupFill, value); }
 
@@ -122,6 +126,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Outline (stroke) formatting for the shape, specifying line color, width, and style.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
 
@@ -130,6 +135,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   List of visual effects applied to the shape, such as shadows, glows, and reflections.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
@@ -138,6 +144,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 

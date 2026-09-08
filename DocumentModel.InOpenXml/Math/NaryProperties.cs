@@ -16,6 +16,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   ///   Limits can be either centered above and below the n-ary operator
   ///   or positioned just to the right of the operator.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.LimitLocation))]
   public LimitLocation? LimitLocation { get => _LimitLocation; set => UpdateField(ref _LimitLocation, value); }
   private LimitLocation? _LimitLocation;
@@ -26,6 +27,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   ///   When 1 or true, the n-ary operator grows vertically to match its operand height. 
   ///   If this property is omitted, grow is set to 0.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.GrowOperators))]
   public bool? GrowOperators { get => _GrowOperators; set => UpdateField(ref _GrowOperators, value); }
   private bool? _GrowOperators;
@@ -34,6 +36,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   ///   Specifies the n-ary Hide Subscript property. 
   ///   When 1 or true, the lower limit does not appear. If this element is omitted, the lower limit appears.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSubArgument))]
   public bool? HideSubArgument { get => _HideSubArgument; set => UpdateField(ref _HideSubArgument, value); }
   private bool? _HideSubArgument;
@@ -42,6 +45,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   ///   Specifies the n-ary Hide Superscript property. 
   ///   When 1 or true, the upper limit does not appear. If this element is omitted, the upper limit appears.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.HideSuperArgument))]
   public bool? HideSuperArgument { get => _HideSuperArgument; set => UpdateField(ref _HideSuperArgument, value); }
   private bool? _HideSuperArgument;
@@ -49,6 +53,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   /// <summary>
   ///   Specifies formatting of n-ary object argument.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.NaryProperties.ControlProperties))]
   public ControlProperties? ControlProperties { get => _ControlProperties; set => UpdateField(ref _ControlProperties, value); }
   private ControlProperties? _ControlProperties;

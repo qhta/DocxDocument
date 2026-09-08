@@ -55,6 +55,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   /// <summary>
   /// Specifies the clear.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Clear))]
   public Clear? Clear { get => _Clear; set => UpdateField(ref _Clear, value); }
 

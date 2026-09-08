@@ -63,6 +63,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Fill formatting for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
@@ -71,6 +72,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Outline formatting for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
   public LineProperties? Outline { get => _Outline; set => UpdateField(ref _Outline, value); }
 
@@ -79,6 +81,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   List of effects applied to the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
@@ -87,6 +90,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect composition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 

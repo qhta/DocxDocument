@@ -10,6 +10,7 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  /// <summary>
  ///   Index into the style matrix for the line style.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.StyleMatrixReferenceType.Index))]
  public int? StyleMatrixIndex { get => _StyleMatrixIndex; set => UpdateField(ref _StyleMatrixIndex, value); }
  private int? _StyleMatrixIndex;
@@ -17,6 +18,7 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  /// <summary>
  ///   Distance color specified using the RGB color model with percentage values.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.ColorType))]
  public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
  private ColorType? _Color;

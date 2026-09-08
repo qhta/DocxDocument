@@ -11,6 +11,7 @@ public partial class LineJoinMiterProperties : ModelElement<DXO10W.LineJoinMiter
  /// <summary>
  /// The miter limit value, specifying the maximum allowed ratio of miter length to line width before the join is beveled.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXO10W.LineJoinMiterProperties.Limit))]
  public Int32? Limit { get => _Limit; set => UpdateField(ref _Limit, value); }
  private Int32? _Limit;

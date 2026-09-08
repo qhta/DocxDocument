@@ -8,6 +8,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   /// <summary>
   /// Specifies which interface (footnote, endnote, or annotation) is the target of this reference.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Type")]
   public ReferenceType? Type { get => _type; set => UpdateField(ref _type, value); }
   private ReferenceType? _type;
@@ -15,6 +16,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   /// <summary>
   /// Indicates whether the footnote or endnote reference mark is suppressed, allowing for custom marks to follow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("CustomMarkFollows")]
   public bool? CustomMarkFollows { get => _CustomMarkFollows; set => UpdateField(ref _CustomMarkFollows, value); }
   private bool? _CustomMarkFollows;
@@ -22,6 +24,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   /// <summary>
   /// Identifier of the referenced footnote, endnote, or annotation.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Id")]
   public long? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private long? _Id;

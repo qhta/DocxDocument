@@ -86,7 +86,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--output",
-        default="updatefield_getter_field_report.txt",
+        default="FindMissingGetPropertyReport.txt",
         help="Output report file path",
     )
     args = parser.parse_args()

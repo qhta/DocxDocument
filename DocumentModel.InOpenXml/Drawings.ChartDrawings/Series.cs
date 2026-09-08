@@ -138,6 +138,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the data labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.DataLabels))]
   public DataLabels? DataLabels { get => _DataLabels; set => UpdateField(ref _DataLabels, value); }
 
@@ -146,6 +147,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   /// <summary>
   /// Specifies the data id.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.DataId))]
   public UInt32? DataId { get => _DataId; set => UpdateField(ref _DataId, value); }
 

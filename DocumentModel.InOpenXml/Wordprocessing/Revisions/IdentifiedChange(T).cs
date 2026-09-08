@@ -8,6 +8,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   /// <summary>
   /// Identifier of the change.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Id")]
   public int? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private int? _Id;
@@ -15,6 +16,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   /// <summary>
   /// Author of the change.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Author")]
   public string? Author { get => _Author; set => UpdateField(ref _Author, value); }
   private string? _Author;
@@ -22,6 +24,7 @@ public abstract partial class IdentifiedChange<T> : ModelElement<T>, IIdentified
   /// <summary>
   /// Date of the change.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("Date")]
   public DateTime? Date { get => _Date; set => UpdateField(ref _Date, value); }
   private DateTime? _Date;

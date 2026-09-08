@@ -26,6 +26,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// <summary>
   ///   Backdrop plane for the 3-D scene.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(typeof(DXDD.Scene3D), nameof(DXDD.Scene3D.Backdrop))]
   public Backdrop? Backdrop { get => _Backdrop; set => UpdateField(ref _Backdrop, value); }
   private Backdrop? _Backdrop;
@@ -33,6 +34,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   /// <summary>
   /// List of extension elements.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(typeof(DXDD.Scene3D), nameof(DXDD.Scene3D.ExtensionList))]
   public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
   private ExtensionList? _ExtensionList;

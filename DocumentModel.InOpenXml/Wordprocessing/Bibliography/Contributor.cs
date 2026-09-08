@@ -10,6 +10,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// <summary>
   ///   Gets or sets the first name.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.First))]
  public string? First { get => _First; set => UpdateField(ref _First, value); }
  private string? _First;
@@ -17,6 +18,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// <summary>
   ///   Gets or sets the middle name or initial.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.Middle))]
  public string? Middle { get => _Middle; set => UpdateField(ref _Middle, value); }
  private string? _Middle;
@@ -24,6 +26,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   /// <summary>
   ///   Gets or sets the last name (surname).
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.Last))]
  public string? Last { get => _Last; set => UpdateField(ref _Last, value); }
  private string? _Last;

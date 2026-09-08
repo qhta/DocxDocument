@@ -10,6 +10,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
   /// <summary>
   /// Indicates whether the row is hidden from view in the table.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Hidden))]
  public bool? Hidden { get => _Hidden; set => UpdateField(ref _Hidden, value); }
  private bool? _Hidden;
@@ -17,6 +18,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// <summary>
  /// Indicates whether the row cannot be split across pages.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXW.CantSplit))]
  public bool? CantSplit { get => _CantSplit; set => UpdateField(ref _CantSplit, value); }
  private bool? _CantSplit;
@@ -24,6 +26,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// <summary>
  /// Indicates whether the row is styled as a table header row.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXW.TableHeader))]
  public bool? TableHeader { get => _TableHeader; set => UpdateField(ref _TableHeader, value); }
  private bool? _TableHeader;
@@ -31,6 +34,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// <summary>
  /// Cell spacing for the row, specifying the space between adjacent cells.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
  public TableMeasure? TableCellSpacing { get => _TableCellSpacing; set => UpdateField(ref _TableCellSpacing, value); }
  private TableMeasure? _TableCellSpacing;
@@ -38,6 +42,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  /// <summary>
  /// Table row justification, specifying horizontal alignment of the row within the table.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXW.TableJustification))]
  public TableRowAlignment? TableJustification { get => _TableJustification; set => UpdateField(ref _TableJustification, value); }
  private TableRowAlignment? _TableJustification;

@@ -10,6 +10,7 @@ public partial class DocComments : ModelElement
   /// <summary>
   /// Collection of comments, providing access to standard comment annotations in the document.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.Comments))]
   public Comments? Comments { get => _Comments; set => UpdateField(ref _Comments, value); }
   private Comments? _Comments;
@@ -17,6 +18,7 @@ public partial class DocComments : ModelElement
   /// <summary>
   /// Collection of extended comments, providing access to additional metadata and behaviors for comments.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO13W.CommentsEx))]
   public CommentsEx? CommentsEx { get => _CommentsEx; set => UpdateField(ref _CommentsEx, value); }
   private CommentsEx? _CommentsEx;
@@ -24,6 +26,7 @@ public partial class DocComments : ModelElement
   /// <summary>
   /// Collection of comment identifiers, enabling persistent and stable references to comments for tracking and synchronization.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO19WC.CommentsIds))]
   public CommentsIds? CommentsIds { get => _CommentsIds; set => UpdateField(ref _CommentsIds, value); }
   private CommentsIds? _CommentsIds;
@@ -31,6 +34,7 @@ public partial class DocComments : ModelElement
   /// <summary>
   /// Collection of extensible comments, supporting advanced extensibility and custom metadata for comments.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO21WCE.CommentsExtensible))]
   public CommentsExtensible? CommentsExtensible { get => _CommentsExtensible; set => UpdateField(ref _CommentsExtensible, value); }
   private CommentsExtensible? _CommentsExtensible;

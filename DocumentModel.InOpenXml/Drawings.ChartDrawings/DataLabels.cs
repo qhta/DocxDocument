@@ -25,6 +25,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the pos.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.Pos))]
   public DataLabelPos? Pos { get => _Pos; set => UpdateField(ref _Pos, value); }
 
@@ -32,6 +33,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the number format.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.NumberFormat))]
   public NumberFormat? NumberFormat { get => _NumberFormat; set => UpdateField(ref _NumberFormat, value); }
 
@@ -39,6 +41,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the shape properties.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.ShapeProperties))]
   public ShapeProperties? ShapeProperties { get => _ShapeProperties; set => UpdateField(ref _ShapeProperties, value); }
 
@@ -46,6 +49,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the tx pr text body.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody { get => _TxPrTextBody; set => UpdateField(ref _TxPrTextBody, value); }
 
@@ -53,6 +57,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the data label visibilities.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.DataLabelVisibilities))]
   public DataLabelVisibilities? DataLabelVisibilities { get => _DataLabelVisibilities; set => UpdateField(ref _DataLabelVisibilities, value); }
 
@@ -60,6 +65,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the separator.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.SeparatorXsdstring))]
   public string? Separator { get => _Separator; set => UpdateField(ref _Separator, value); }
 
@@ -74,6 +80,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   /// <summary>
   /// Specifies the extension list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public IExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
 

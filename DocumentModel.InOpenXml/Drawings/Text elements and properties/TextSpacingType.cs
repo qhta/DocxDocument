@@ -10,6 +10,7 @@ public partial class TextSpacingType : ModelElement<DXD.TextSpacingType>
   /// <summary>
   ///   Spacing value specified as a percentage.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextSpacingType.SpacingPercent))]
   public Int32? SpacingPercent { get => _SpacingPercent; set => UpdateField(ref _SpacingPercent, value); }
   private Int32? _SpacingPercent;
@@ -17,6 +18,7 @@ public partial class TextSpacingType : ModelElement<DXD.TextSpacingType>
   /// <summary>
   ///   Spacing value specified in points.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.TextSpacingType.SpacingPoints))]
   public Int32? SpacingPoints { get => _SpacingPoints; set => UpdateField(ref _SpacingPoints, value); }
   private Int32? _SpacingPoints;

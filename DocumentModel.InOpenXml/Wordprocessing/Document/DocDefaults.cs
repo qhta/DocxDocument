@@ -28,6 +28,7 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  /// <summary>
  ///   Default run properties, specifying the default character-level formatting for text runs.
  /// </summary>
+ [DataMember]
  [OpenXmlUpdateData(nameof(UpdateDefaultRunPropertiesInOpenXml))]
  [OpenXmlLoadData(nameof(LoadDefaultRunProperties))]
  public BaseRunProperties? DefaultRunProperties { get => _defaultRunProperties; set => UpdateField(ref _defaultRunProperties, value); }
@@ -36,6 +37,7 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  /// <summary>
  ///   Default paragraph properties, specifying the default paragraph-level formatting for paragraphs.
  /// </summary>
+ [DataMember]
  [OpenXmlUpdateData(nameof(UpdateDefaultParagraphPropertiesInOpenXml))]
  [OpenXmlLoadData(nameof(LoadDefaultParagraphProperties))]
  public BaseParagraphProperties? DefaultParagraphProperties { get => _defaultParagraphProperties; set => UpdateField(ref _defaultParagraphProperties, value); }

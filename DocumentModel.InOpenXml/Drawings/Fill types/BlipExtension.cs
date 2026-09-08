@@ -28,6 +28,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets a value indicating whether to use the local DPI (dots per inch) setting for image rendering.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10D.UseLocalDpi))]
   public bool? UseLocalDpi { get => _UseLocalDpi; set => UpdateField(ref _UseLocalDpi, value); }
 
@@ -49,6 +50,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the SVG blip, which contains SVG image data for the extension.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO19DS.SVGBlip))]
   public SVGBlip? SVGBlip { get => _SVGBlip; set => UpdateField(ref _SVGBlip, value); }
 
@@ -70,6 +72,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// <summary>
   /// Gets or sets the OEmbed data, which provides embedded content information using the OEmbed standard.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXOWY20OE.OEmbed))]
   public OEmbed? OEmbed { get => _OEmbed; set => UpdateField(ref _OEmbed, value); }
 

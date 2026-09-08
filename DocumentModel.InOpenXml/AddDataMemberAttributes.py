@@ -34,8 +34,6 @@ def is_property_declaration(lines: list[str], index: int) -> bool:
 				return False
 		if SKIP_DECL_RE.search(line):
 				return False
-		if "(" in line:
-				return False
 		if ";" in line and "{" not in line:
 				return False
 

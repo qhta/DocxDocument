@@ -10,6 +10,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   /// <summary>
   /// XML namespace prefix mappings, specifying the prefixes used in XPath expressions for XML data binding.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("PrefixMappings")]
   public string? PrefixMappings { get => _PrefixMappings; set => UpdateField(ref _PrefixMappings, value); }
   private string? _PrefixMappings;
@@ -17,6 +18,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   /// <summary>
   /// XPath expression used to locate the XML element for data binding.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("XPath")]
   public string? XPath { get => _XPath; set => UpdateField(ref _XPath, value); }
   private string? _XPath;
@@ -24,6 +26,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   /// <summary>
   /// Custom XML data storage ID, identifying the XML data part to which the SDT is bound.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("StoreItemId")]
   public string? StoreItemId { get => _StoreItemId; set => UpdateField(ref _StoreItemId, value); }
   private string? _StoreItemId;

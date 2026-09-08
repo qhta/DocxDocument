@@ -10,6 +10,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   /// <summary>
   ///   Matrix IColumn Count.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MatrixColumnProperties.MatrixColumnCount))]
   public Int32? MatrixColumnCount { get => _MatrixColumnCount; set => UpdateField(ref _MatrixColumnCount, value); }
   private Int32? _MatrixColumnCount;
@@ -17,6 +18,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   /// <summary>
   ///   Matrix IColumn Justification.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXM.MatrixColumnProperties.MatrixColumnJustification))]
   public HorizontalAlignment? MatrixColumnJustification { get => _MatrixColumnJustification; set => UpdateField(ref _MatrixColumnJustification, value); }
   private HorizontalAlignment? _MatrixColumnJustification;

@@ -18,6 +18,7 @@ public partial class Bibliography : ModelElement
   ///   Sources represent the bibliographic references that can be cited in the document.
   ///   Each source contains metadata such as author, title, year, publisher, etc.
   /// </remarks>
+  [DataMember]
   [OpenXmlElement(typeof(DXB.Sources))]
   public Sources? Sources { get => _Sources; set => UpdateField(ref _Sources, value); }
   private Sources? _Sources;

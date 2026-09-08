@@ -87,6 +87,7 @@ public partial class Style : ModelElement<DXW.Style>
   /// <summary>
   /// Indicates whether the style is hidden in the user interface, preventing it from being displayed in style galleries or lists.
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadStyleHide))]
   [OpenXmlUpdateData(nameof(UpdateStyleHide))]
   public StyleHide? IsHidden { get => _IsHidden; set => UpdateField(ref _IsHidden, value); }

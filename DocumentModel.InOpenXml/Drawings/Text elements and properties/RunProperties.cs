@@ -24,6 +24,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Fill properties for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
@@ -32,6 +33,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   List of effects applied to the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
 
@@ -40,6 +42,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Effect DAG (Directed Acyclic Graph) for advanced effect composition.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
 
@@ -48,6 +51,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Highlight effect for the text run.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Highlight))]
   public Highlight? Highlight { get => _Highlight; set => UpdateField(ref _Highlight, value); }
 
@@ -108,6 +112,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   TextFormat settings for Latin text.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.TextFontType))]
   public TextFontType? LatinFont { get => _LatinFont; set => UpdateField(ref _LatinFont, value); }
 
@@ -181,6 +186,7 @@ public partial class RunProperties: ModelElement<DXD.RunProperties>, IExtendable
   /// <summary>
   ///   Indicates whether the text direction is right-to-left.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.RightToLeft))]
   public bool? RightToLeft { get => _RightToLeft; set => UpdateField(ref _RightToLeft, value); }
 

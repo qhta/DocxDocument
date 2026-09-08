@@ -12,6 +12,7 @@ public partial class AttachedSchema : ModelElement<DXW.AttachedSchema>
   /// <summary>
   ///   The URI of the attached XML schema associated with the document.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.AttachedSchema.Val))]
   public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }
   private string? _Uri;

@@ -13,6 +13,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   /// <summary>
   ///   Camera tool settings associated with the picture, enabling advanced camera and perspective effects.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10D.CameraTool))]
   public CameraTool? CameraTool { get => _CameraTool; set => UpdateField(ref _CameraTool, value); }
 

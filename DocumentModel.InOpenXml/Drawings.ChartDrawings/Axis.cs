@@ -71,6 +71,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the axis title.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.AxisTitle))]
   public AxisTitle? AxisTitle { get => _AxisTitle; set => UpdateField(ref _AxisTitle, value); }
 
@@ -79,6 +80,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the axis units.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.AxisUnits))]
   public AxisUnits? AxisUnits { get => _AxisUnits; set => UpdateField(ref _AxisUnits, value); }
 
@@ -139,6 +141,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   /// <summary>
   /// Specifies the tick labels.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.TickLabels))]
   public TickLabels? TickLabels { get => _TickLabels; set => UpdateField(ref _TickLabels, value); }
 

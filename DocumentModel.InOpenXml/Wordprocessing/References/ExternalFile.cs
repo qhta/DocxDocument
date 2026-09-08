@@ -81,6 +81,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   /// <summary>
   ///   The URI string of the relationship target (external resource).
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadUriFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateUriInOpenXml))]
   public string? Uri { get => _Uri; set => UpdateField(ref _Uri, value); }

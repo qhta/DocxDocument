@@ -13,6 +13,7 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// <summary>
   /// Fill settings for the background, specifying color, gradient, or pattern fills.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
   private Fill? _Fill;
@@ -20,6 +21,7 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// <summary>
   /// List of visual effects applied to the background, such as shadows, glows, and reflections.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList { get => _EffectList; set => UpdateField(ref _EffectList, value); }
   private EffectList? _EffectList;
@@ -27,6 +29,7 @@ public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundForm
   /// <summary>
   /// Effect DAG (Directed Acyclic Graph) for advanced effect sequencing and layering on the background.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag { get => _EffectDag; set => UpdateField(ref _EffectDag, value); }
   private EffectDag? _EffectDag;

@@ -10,6 +10,7 @@ public partial class Stretch : ModelElement<DXD.Stretch>
   /// <summary>
   ///   Rectangle that defines the area to fill when stretching content.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.Stretch.FillRectangle))]
   public RelativeRectangleType? FillRectangle { get => _FillRectangle; set => UpdateField(ref _FillRectangle, value); }
   private RelativeRectangleType? _FillRectangle;

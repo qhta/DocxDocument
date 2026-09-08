@@ -10,6 +10,7 @@ public partial class OpenXmlSolidColorFillPropertiesElement : ModelElement<DXO16
   /// <summary>
   /// Color.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ColorType))]
   public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private ColorType? _Color;

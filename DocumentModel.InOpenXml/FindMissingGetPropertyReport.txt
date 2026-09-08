@@ -37,9 +37,6 @@ BackgroundFormatting (Wordprocessing.Drawings\BackgroundFormatting.cs)
 BackgroundRemoval (Drawings\Background properties\BackgroundRemoval.cs)
   - BackgroundMarks, ForegroundMarks
 
-BackstageDropDown (CustomUI\BackstageDropDown.cs)
-  - ItemBackstageItems
-
 Bar3DChartExtension (Drawings.Charts\Specific chart types\Bar charts\Bar3DChartExtension.cs)
   - FilteredBarSeries
 
@@ -59,7 +56,7 @@ BaseTableRowProperties<T> (Wordprocessing\Table properties\BaseTableRowPropertie
   - CantSplit, CellSpacing, ConditionalFormatStyle, DivId, GlyphHidden, GridAfter, GridBefore, IsHeader, RowAlignment, RowHeight, WidthAfter, WidthBefore
 
 Bibliography (Wordprocessing\Bibliography\Bibliography.cs)
-  - BibliographyStyle, CurrentList, MasterList, ShowAllSources, SortOrder, Sources
+  - Sources
 
 BidirectionalElement<T> (Wordprocessing\Common\BidirectionalElement(T).cs)
   - Type
@@ -133,9 +130,6 @@ ColorTemperature (Drawings\Image properties\ColorTemperature.cs)
 ColorType (Drawings.Diagrams\ColorType.cs)
   - HueDirection, Method
 
-Comment (Wordprocessing\Comments\Comment.cs)
-  - DurableId, ParaId
-
 CompatExtension (Drawings\Extensibility\CompatExtension.cs)
   - Uri
 
@@ -207,9 +201,6 @@ DocComments (Wordprocessing\Comments\DocComments.cs)
 
 DocDefaults (Wordprocessing\Document\DocDefaults.cs)
   - DefaultParagraphProperties, DefaultRunProperties
-
-DocPartTypes (Wordprocessing\Document\DocPartTypes.cs)
-  - DocPartType
 
 DocumentProperty (Common properties\DocumentProperty.cs)
   - LinkTarget, Name, PropertyId, Value
@@ -440,7 +431,7 @@ MultiLevelStrRefExtension (Drawings.Charts\Extensions\MultiLevelStrRefExtension.
   - FormulaReference, FullReference, LevelReference
 
 NaryProperties (Math\NaryProperties.cs)
-  - ControlProperties, GrowOperators, HideSubArgument, HideSuperArgument, LimitLocation, Operator
+  - ControlProperties, GrowOperators, HideSubArgument, HideSuperArgument, LimitLocation
 
 NonVisualDrawingProperties<T> (Drawings\Non-visual properties\NonVisualDrawingProperties(T).cs)
   - Description, Hidden, HyperlinkOnClick, HyperlinkOnHover, Id, Name, NonVisualDrawingPropertiesExtensionList, Title
@@ -470,7 +461,7 @@ NonVisualInkContentPartProperties (Wordprocessing.Drawings\Non-visual properties
   - ContentPartLocks, IsComment, OfficeArtExtensionList
 
 NonVisualPictureDrawingProperties (Drawings.Pictures\NonVisualPictureDrawingProperties.cs)
-  - NonVisualPicturePropertiesExtensionList, PictureLocks, PreferRelativeResize
+  - NonVisualPicturePropertiesExtensionList, PictureLocks
 
 NonVisualPictureProperties (Drawings.Pictures\NonVisualPictureProperties.cs)
   - NonVisualDrawingProperties, NonVisualPictureDrawingProperties
@@ -625,7 +616,7 @@ Rotation (Drawings\Effects\Rotation.cs)
 RoundRectangle (Vml\RoundRectangle.cs)
   - AnchorLock, BottomBorder, Callout, ClipPath, Extrusion, Fill, Formulas, ImageData, LeftBorder, Lock, Path, RightBorder, Shadow, ShapeHandles, SignatureLine, Skew, Stroke, TextBox, TextPath, TextWrap, TopBorder
 
-RubyElement (Wordprocessing\Abstract interfaces\RubyElement.cs)
+RubyElement (Wordprocessing\Ruby\RubyElement.cs)
   - Ruby
 
 Rule (Vml\Rule.cs)
@@ -667,9 +658,6 @@ SdtProperties (Wordprocessing\Sdt\SdtProperties.cs)
 SectionProperties (Wordprocessing\Sections\SectionProperties.cs)
   - HeaderReferences, SectionPropertiesChange
 
-SeparatorMark (Wordprocessing\Run content\SeparatorMark.cs)
-  - Continuation, Value
-
 Series (Drawings.ChartDrawings\Series.cs)
   - AxisIds, DataId, DataLabels, DataPoints, ExtensionList, SeriesLayoutProperties
 
@@ -683,10 +671,7 @@ Shadow (Wordprocessing.Drawings\Shadow.cs)
   - Alignment, BlurRadius, DirectionAngle, DistanceFromText, HorizontalScalingFactor, HorizontalSkewAngle, RgbColor, SchemeColor, VerticalScalingFactor, VerticalSkewAngle
 
 Shape (Vml\Shape.cs)
-  - AnchorLock, BottomBorder, Callout, ClipPath, Extrusion, Fill, Formulas, ImageData, Ink, InkAnnotationFlag, LeftBorder, Lock, Path, RightBorder, Shadow, ShapeHandles, SignatureLine, Skew, Stroke, TextBox, TextPath, TextWrap, TopBorder
-
-Shape (Wordprocessing.Drawings\Shape.cs)
-  - LinkedTextBox, NonVisualConnectorProperties, NonVisualDrawingProperties, NonVisualDrawingShapeProperties, NormalEastAsianFlow, OfficeArtExtensionList, TextBodyProperties, TextBoxInfo2
+  - AnchorLock, BottomBorder, Callout, ClipPath, Extrusion, Fill, Formulas, ImageData, Ink, LeftBorder, Lock, Path, RightBorder, Shadow, ShapeHandles, SignatureLine, Skew, Stroke, TextBox, TextPath, TextWrap, TopBorder
 
 ShapeProperties (Drawings.ChartDrawings\ShapeProperties.cs)
   - CustomGeometry, EffectDag, EffectList, Fill, Outline, PresetGeometry, Scene3DType, Shape3DType, ShapePropertiesExtensionList
@@ -882,3 +867,6 @@ WordprocessingGroup (Wordprocessing.Drawings\WordprocessingGroup.cs)
 
 WordprocessingGroupType<T> (Wordprocessing.Drawings\WordprocessingGroupType(T).cs)
   - GroupShapeProperties, NonVisualDrawingProperties, NonVisualGroupDrawingShapeProperties
+
+WordprocessingShape (Wordprocessing.Drawings\WordprocessingShape.cs)
+  - LinkedTextBox, NonVisualConnectorProperties, NonVisualDrawingProperties, NonVisualDrawingShapeProperties, NormalEastAsianFlow, OfficeArtExtensionList, ShapeProperties, ShapeStyle, TextBodyProperties, TextBoxInfo2

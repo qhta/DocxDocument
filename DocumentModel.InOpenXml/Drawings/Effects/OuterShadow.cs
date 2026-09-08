@@ -10,6 +10,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Blur radius of the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.BlurRadius))]
   public Int64? BlurRadius { get => _BlurRadius; set => UpdateField(ref _BlurRadius, value); }
   private Int64? _BlurRadius;
@@ -17,6 +18,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Distance to offset the shadow from the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.Distance))]
   public Int64? Distance { get => _Distance; set => UpdateField(ref _Distance, value); }
   private Int64? _Distance;
@@ -24,6 +26,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Direction angle of the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.Direction))]
   public Int32? Direction { get => _Direction; set => UpdateField(ref _Direction, value); }
   private Int32? _Direction;
@@ -31,6 +34,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Horizontal scaling factor for the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.HorizontalRatio))]
   public Int32? HorizontalRatio { get => _HorizontalRatio; set => UpdateField(ref _HorizontalRatio, value); }
   private Int32? _HorizontalRatio;
@@ -38,6 +42,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Vertical scaling factor for the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.VerticalRatio))]
   public Int32? VerticalRatio { get => _VerticalRatio; set => UpdateField(ref _VerticalRatio, value); }
   private Int32? _VerticalRatio;
@@ -45,6 +50,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Horizontal skew of the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.HorizontalSkew))]
   public Int32? HorizontalSkew { get => _HorizontalSkew; set => UpdateField(ref _HorizontalSkew, value); }
   private Int32? _HorizontalSkew;
@@ -52,6 +58,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Vertical skew of the shadow.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.VerticalSkew))]
   public Int32? VerticalSkew { get => _VerticalSkew; set => UpdateField(ref _VerticalSkew, value); }
   private Int32? _VerticalSkew;
@@ -59,6 +66,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Alignment of the shadow relative to the object.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.Alignment))]
   public RectangleAlignment? Alignment { get => _Alignment; set => UpdateField(ref _Alignment, value); }
   private RectangleAlignment? _Alignment;
@@ -66,6 +74,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Indicates whether the shadow rotates with the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXD.OuterShadow.RotateWithShape))]
   public bool? RotateWithShape { get => _RotateWithShape; set => UpdateField(ref _RotateWithShape, value); }
   private bool? _RotateWithShape;
@@ -73,6 +82,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   /// <summary>
   ///   Shadow color specified using the RGB color model with percentage values.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ColorType))]
   public ColorType? Color { get => _Color; set => UpdateField(ref _Color, value); }
   private ColorType? _Color;

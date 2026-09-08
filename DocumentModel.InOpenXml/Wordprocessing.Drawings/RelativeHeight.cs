@@ -11,6 +11,7 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
  /// <summary>
  /// The reference point used to determine the relative vertical sizing, such as margin, page, or paragraph.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXO10WD.RelativeHeight.RelativeFrom))]
  public RelativeVerticalSize? RelativeFrom { get => _RelativeFrom; set => UpdateField(ref _RelativeFrom, value); }
  private RelativeVerticalSize? _RelativeFrom;
@@ -18,6 +19,7 @@ public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
   /// <summary>
   /// The percentage value specifying the height of the drawing element relative to the reference point.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO10WD.PercentageHeight))]
  public string? PercentageHeight { get => _PercentageHeight; set => UpdateField(ref _PercentageHeight, value); }
  private string? _PercentageHeight;

@@ -9,6 +9,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Default paragraph style for the list.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? DefaultParagraphProperties { get => _DefaultParagraphProperties; set => UpdateField(ref _DefaultParagraphProperties, value); }
   private ParagraphProperties? _DefaultParagraphProperties;
@@ -16,6 +17,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 1.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level1ParagraphProperties { get => _Level1ParagraphProperties; set => UpdateField(ref _Level1ParagraphProperties, value); }
   private ParagraphProperties? _Level1ParagraphProperties;
@@ -23,6 +25,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 2.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level2ParagraphProperties { get => _Level2ParagraphProperties; set => UpdateField(ref _Level2ParagraphProperties, value); }
   private ParagraphProperties? _Level2ParagraphProperties;
@@ -30,6 +33,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 3.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level3ParagraphProperties { get => _Level3ParagraphProperties; set => UpdateField(ref _Level3ParagraphProperties, value); }
   private ParagraphProperties? _Level3ParagraphProperties;
@@ -37,6 +41,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 4.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level4ParagraphProperties { get => _Level4ParagraphProperties; set => UpdateField(ref _Level4ParagraphProperties, value); }
   private ParagraphProperties? _Level4ParagraphProperties;
@@ -44,6 +49,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 5.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level5ParagraphProperties { get => _Level5ParagraphProperties; set => UpdateField(ref _Level5ParagraphProperties, value); }
   private ParagraphProperties? _Level5ParagraphProperties;
@@ -51,6 +57,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 6.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level6ParagraphProperties { get => _Level6ParagraphProperties; set => UpdateField(ref _Level6ParagraphProperties, value); }
   private ParagraphProperties? _Level6ParagraphProperties;
@@ -58,6 +65,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 7.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level7ParagraphProperties { get => _Level7ParagraphProperties; set => UpdateField(ref _Level7ParagraphProperties, value); }
   private ParagraphProperties? _Level7ParagraphProperties;
@@ -65,6 +73,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 8.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level8ParagraphProperties { get => _Level8ParagraphProperties; set => UpdateField(ref _Level8ParagraphProperties, value); }
   private ParagraphProperties? _Level8ParagraphProperties;
@@ -72,6 +81,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   ///   Paragraph style for list level 9.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level9ParagraphProperties { get => _Level9ParagraphProperties; set => UpdateField(ref _Level9ParagraphProperties, value); }
   private ParagraphProperties? _Level9ParagraphProperties;
@@ -79,6 +89,7 @@ public partial class ListStyle : ModelElement, IExtendableElement
   /// <summary>
   /// List of extension properties for the list style, used for extensibility scenarios.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty("ExtensionList")]
   public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
   private ExtensionList? _ExtensionList;

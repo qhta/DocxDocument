@@ -10,6 +10,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Horizontal scaling ratio.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalRatio))]
  public Int32? HorizontalRatio { get => _HorizontalRatio; set => UpdateField(ref _HorizontalRatio, value); }
  private Int32? _HorizontalRatio;
@@ -17,6 +18,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Vertical scaling ratio.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalRatio))]
  public Int32? VerticalRatio { get => _VerticalRatio; set => UpdateField(ref _VerticalRatio, value); }
  private Int32? _VerticalRatio;
@@ -24,6 +26,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Horizontal skew value.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalSkew))]
  public Int32? HorizontalSkew { get => _HorizontalSkew; set => UpdateField(ref _HorizontalSkew, value); }
  private Int32? _HorizontalSkew;
@@ -31,6 +34,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Vertical skew value.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalSkew))]
  public Int32? VerticalSkew { get => _VerticalSkew; set => UpdateField(ref _VerticalSkew, value); }
  private Int32? _VerticalSkew;
@@ -38,6 +42,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Horizontal shift value.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.HorizontalShift))]
  public Int64? HorizontalShift { get => _HorizontalShift; set => UpdateField(ref _HorizontalShift, value); }
  private Int64? _HorizontalShift;
@@ -45,6 +50,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  /// <summary>
  ///   Vertical shift value.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.TransformEffect.VerticalShift))]
  public Int64? VerticalShift { get => _VerticalShift; set => UpdateField(ref _VerticalShift, value); }
  private Int64? _VerticalShift;

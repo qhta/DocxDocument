@@ -719,6 +719,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Path element for the shape, specifying the geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path { get => _Path; set => UpdateField(ref _Path, value); }
 
@@ -727,6 +728,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Formulas element for the shape, specifying calculation formulas.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas { get => _Formulas; set => UpdateField(ref _Formulas, value); }
 
@@ -748,6 +750,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Fill element for the shape, specifying fill formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill { get => _Fill; set => UpdateField(ref _Fill, value); }
 
@@ -756,6 +759,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Stroke element for the shape, specifying stroke formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke { get => _Stroke; set => UpdateField(ref _Stroke, value); }
 
@@ -764,6 +768,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Shadow element for the shape, specifying shadow formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow { get => _Shadow; set => UpdateField(ref _Shadow, value); }
 
@@ -772,6 +777,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Text box element for the shape, specifying text layout and formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox { get => _TextBox; set => UpdateField(ref _TextBox, value); }
 
@@ -780,6 +786,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Text path element for the shape, specifying text path formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath { get => _TextPath; set => UpdateField(ref _TextPath, value); }
 
@@ -788,6 +795,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Image data element for the shape, specifying embedded image content.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData { get => _ImageData; set => UpdateField(ref _ImageData, value); }
 
@@ -796,6 +804,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Skew element for the shape, specifying skew transformation.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew { get => _Skew; set => UpdateField(ref _Skew, value); }
 
@@ -804,6 +813,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Extrusion element for the shape, specifying 3D extrusion formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion { get => _Extrusion; set => UpdateField(ref _Extrusion, value); }
 
@@ -812,6 +822,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Callout element for the shape, specifying callout formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout { get => _Callout; set => UpdateField(ref _Callout, value); }
 
@@ -820,6 +831,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Lock element for the shape, specifying locking options.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
 
@@ -828,6 +840,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Clip path element for the shape, specifying a custom clipping path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
 
@@ -849,6 +862,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Text wrap element for the shape, specifying text wrapping options.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
 
@@ -857,6 +871,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Indicates whether the shape anchor is locked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
 
@@ -865,6 +880,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Top border type for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? TopBorder { get => _TopBorder; set => UpdateField(ref _TopBorder, value); }
 
@@ -886,6 +902,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Left border type for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? LeftBorder { get => _LeftBorder; set => UpdateField(ref _LeftBorder, value); }
 
@@ -894,6 +911,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Right border type for the shape.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? RightBorder { get => _RightBorder; set => UpdateField(ref _RightBorder, value); }
 
@@ -902,6 +920,7 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// <summary>
   /// Complex element for the shape, specifying advanced formatting or behavior.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Complex))]
   public Complex? Complex { get => _Complex; set => UpdateField(ref _Complex, value); }
 

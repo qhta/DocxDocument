@@ -10,6 +10,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Rotation of the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.Rotation))]
  public Int32? Rotation { get => _Rotation; set => UpdateField(ref _Rotation, value); }
  private Int32? _Rotation;
@@ -17,6 +18,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether paragraph spacing is used.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.UseParagraphSpacing))]
  public bool? UseParagraphSpacing { get => _UseParagraphSpacing; set => UpdateField(ref _UseParagraphSpacing, value); }
  private bool? _UseParagraphSpacing;
@@ -24,6 +26,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Vertical overflow behavior for text.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.VerticalOverflow))]
  public TextVerticalOverflow? VerticalOverflow { get => _VerticalOverflow; set => UpdateField(ref _VerticalOverflow, value); }
  private TextVerticalOverflow? _VerticalOverflow;
@@ -31,6 +34,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Horizontal overflow behavior for text.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.HorizontalOverflow))]
  public TextHorizontalOverflow? HorizontalOverflow { get => _HorizontalOverflow; set => UpdateField(ref _HorizontalOverflow, value); }
  private TextHorizontalOverflow? _HorizontalOverflow;
@@ -38,6 +42,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Vertical text orientation.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.Vertical))]
  public TextVertical? Vertical { get => _Vertical; set => UpdateField(ref _Vertical, value); }
  private TextVertical? _Vertical;
@@ -45,6 +50,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Text wrapping type.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.Wrap))]
  public DMW.TextWrapping? Wrap { get => _Wrap; set => UpdateField(ref _Wrap, value); }
  private DMW.TextWrapping? _Wrap;
@@ -52,6 +58,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Left inset of the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.LeftInset))]
  public Int32? LeftInset { get => _LeftInset; set => UpdateField(ref _LeftInset, value); }
  private Int32? _LeftInset;
@@ -59,6 +66,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Top inset of the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.TopInset))]
  public Int32? TopInset { get => _TopInset; set => UpdateField(ref _TopInset, value); }
  private Int32? _TopInset;
@@ -66,6 +74,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Right inset of the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.RightInset))]
  public Int32? RightInset { get => _RightInset; set => UpdateField(ref _RightInset, value); }
  private Int32? _RightInset;
@@ -73,6 +82,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Bottom inset of the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.BottomInset))]
  public Int32? BottomInset { get => _BottomInset; set => UpdateField(ref _BottomInset, value); }
  private Int32? _BottomInset;
@@ -80,6 +90,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Number of columns in the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.ColumnCount))]
  public Int32? ColumnCount { get => _ColumnCount; set => UpdateField(ref _ColumnCount, value); }
  private Int32? _ColumnCount;
@@ -87,6 +98,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Space between columns.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.ColumnSpacing))]
  public Int32? ColumnSpacing { get => _ColumnSpacing; set => UpdateField(ref _ColumnSpacing, value); }
  private Int32? _ColumnSpacing;
@@ -94,6 +106,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether columns are right-to-left.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.RightToLeftColumns))]
  public bool? RightToLeftColumns { get => _RightToLeftColumns; set => UpdateField(ref _RightToLeftColumns, value); }
  private bool? _RightToLeftColumns;
@@ -101,6 +114,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether the text body is from WordArt.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.FromWordArt))]
  public bool? FromWordArt { get => _FromWordArt; set => UpdateField(ref _FromWordArt, value); }
  private bool? _FromWordArt;
@@ -108,6 +122,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Text anchor type.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.Anchor))]
  public TextAnchoring? Anchor { get => _Anchor; set => UpdateField(ref _Anchor, value); }
  private TextAnchoring? _Anchor;
@@ -115,6 +130,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether the anchor is centered.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.AnchorCenter))]
  public bool? AnchorCenter { get => _AnchorCenter; set => UpdateField(ref _AnchorCenter, value); }
  private bool? _AnchorCenter;
@@ -122,6 +138,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether anti-aliasing is forced.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.ForceAntiAlias))]
  public bool? ForceAntiAlias { get => _ForceAntiAlias; set => UpdateField(ref _ForceAntiAlias, value); }
  private bool? _ForceAntiAlias;
@@ -129,6 +146,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether the text is upright.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.UpRight))]
  public bool? UpRight { get => _UpRight; set => UpdateField(ref _UpRight, value); }
  private bool? _UpRight;
@@ -136,6 +154,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether compatible line spacing is used.
  /// </summary>
+ [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.CompatibleLineSpacing))]
  public bool? CompatibleLineSpacing { get => _CompatibleLineSpacing; set => UpdateField(ref _CompatibleLineSpacing, value); }
  private bool? _CompatibleLineSpacing;
@@ -143,6 +162,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Preset text wrap type.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.PresetTextWarp))]
  public PresetTextWarp? PresetTextWrap { get => _PresetTextWrap; set => UpdateField(ref _PresetTextWrap, value); }
  private PresetTextWarp? _PresetTextWrap;
@@ -150,6 +170,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether auto-fit is disabled.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.NoAutoFit))]
  public bool? NoAutoFit { get => _NoAutoFit; set => UpdateField(ref _NoAutoFit, value); }
  private bool? _NoAutoFit;
@@ -157,6 +178,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Normal auto-fit settings.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.NormalAutoFit))]
  public NormalAutoFit? NormalAutoFit { get => _NormalAutoFit; set => UpdateField(ref _NormalAutoFit, value); }
  private NormalAutoFit? _NormalAutoFit;
@@ -164,6 +186,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets a value indicating whether shape auto-fit is enabled.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.ShapeAutoFit))]
  public bool? ShapeAutoFit { get => _ShapeAutoFit; set => UpdateField(ref _ShapeAutoFit, value); }
  private bool? _ShapeAutoFit;
@@ -171,6 +194,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets the 3D scene type for the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Scene3DType))]
  public Scene3DType? Scene3DType { get => _Scene3DType; set => UpdateField(ref _Scene3DType, value); }
  private Scene3DType? _Scene3DType;
@@ -178,6 +202,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Gets or sets the 3D shape type for the text body.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.Shape3DType))]
  public Shape3DType? Shape3DType { get => _Shape3DType; set => UpdateField(ref _Shape3DType, value); }
  private Shape3DType? _Shape3DType;
@@ -185,6 +210,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// Flat text properties.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.FlatText))]
  public FlatText? FlatText { get => _FlatText; set => UpdateField(ref _FlatText, value); }
  private FlatText? _FlatText;
@@ -192,6 +218,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// <summary>
  /// List of extensions for additional properties.
  /// </summary>
+ [DataMember]
  [OpenXmlElement(typeof(DXD.ExtensionList))]
  public ExtensionList? ExtensionList { get => _ExtensionList; set => UpdateField(ref _ExtensionList, value); }
  private ExtensionList? _ExtensionList;

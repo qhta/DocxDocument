@@ -97,6 +97,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   /// <item>Preset Color</item>
   /// </list>
   /// </summary>
+  [DataMember]
   [OpenXmlLoadData(nameof(LoadColorFromOpenXml))]
   [OpenXmlUpdateData(nameof(UpdateColorInOpenXml))]
   [OpenXmlElement(typeof(DXD.ColorType))]

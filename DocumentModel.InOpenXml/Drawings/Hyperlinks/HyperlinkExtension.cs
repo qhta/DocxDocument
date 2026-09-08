@@ -10,6 +10,7 @@ public partial class HyperlinkExtension : ModelElement<DXD.HyperlinkExtension>
   /// <summary>
   ///   Color type for the hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ColorType))]
   public HyperlinkColor? HyperlinkColor { get => _HyperlinkColor; set => UpdateField(ref _HyperlinkColor, value); }
   private HyperlinkColor? _HyperlinkColor;

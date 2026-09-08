@@ -38,6 +38,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   /// <summary>
   ///   The paragraph content of the text body, containing text runs, fields, and inline formatting.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph { get => _Paragraph; set => UpdateField(ref _Paragraph, value); }
 

@@ -10,6 +10,7 @@ public partial class FilteredLineSeriesExtension : Extension<DXO13DC.FilteredLin
   /// <summary>
   ///   Distance chart series associated with the filtered line series extension.
   /// </summary>
+  [DataMember]
   [OpenXmlType(typeof(DXO13DC.LineChartSeries))]
   [OpenXmlProperty(nameof(DXO13DC.FilteredLineSeriesExtension.LineChartSeries))]
   public LineChartSeries? LineChartSeries { get => _LineChartSeries; set => UpdateField(ref _LineChartSeries, value); }

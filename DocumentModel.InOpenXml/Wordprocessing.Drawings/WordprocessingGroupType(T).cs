@@ -9,6 +9,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// <summary>
   /// Non-visual properties for the group type, including identifiers, names, and descriptive information.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties { get => _NonVisualDrawingProperties; set => UpdateField(ref _NonVisualDrawingProperties, value); }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -16,6 +17,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// <summary>
   /// Non-visual properties specific to group drawing shapes, such as locking and extension settings.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.NonVisualGroupDrawingShapeProperties))]
   public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties { get => _NonVisualGroupDrawingShapeProperties; set => UpdateField(ref _NonVisualGroupDrawingShapeProperties, value); }
   private NonVisualGroupDrawingShapeProperties? _NonVisualGroupDrawingShapeProperties;
@@ -23,6 +25,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   /// <summary>
   /// Properties for the group shape, including layout, transformation, and grouping behavior.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXO10WDG.WordprocessingGroupType.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties { get => _GroupShapeProperties; set => UpdateField(ref _GroupShapeProperties, value); }
   private GroupShapeProperties? _GroupShapeProperties;

@@ -285,6 +285,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Nested group element within this group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Group))]
   public Group? ChildGroup { get => _ChildGroup; set => UpdateField(ref _ChildGroup, value); }
   private Group? _ChildGroup;
@@ -292,6 +293,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Shape element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Shape))]
   public Shape? Shape { get => _Shape; set => UpdateField(ref _Shape, value); }
   private Shape? _Shape;
@@ -299,6 +301,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Shape type definition for the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Shapetype))]
   public ShapeType? ShapeType { get => _ShapeType; set => UpdateField(ref _ShapeType, value); }
   private ShapeType? _ShapeType;
@@ -306,6 +309,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Arc element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Arc))]
   public Arc? Arc { get => _Arc; set => UpdateField(ref _Arc, value); }
   private Arc? _Arc;
@@ -313,6 +317,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Curve element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Curve))]
   public Curve? Curve { get => _Curve; set => UpdateField(ref _Curve, value); }
   private Curve? _Curve;
@@ -320,6 +325,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Image file element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.ImageFile))]
   public ImageFile? ImageFile { get => _ImageFile; set => UpdateField(ref _ImageFile, value); }
   private ImageFile? _ImageFile;
@@ -327,6 +333,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Distance element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Line))]
   public Line? Line { get => _Line; set => UpdateField(ref _Line, value); }
   private Line? _Line;
@@ -334,6 +341,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Oval element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Oval))]
   public Oval? Oval { get => _Oval; set => UpdateField(ref _Oval, value); }
   private Oval? _Oval;
@@ -341,6 +349,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Polyline element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.PolyLine))]
   public PolyLine? PolyLine { get => _PolyLine; set => UpdateField(ref _PolyLine, value); }
   private PolyLine? _PolyLine;
@@ -348,6 +357,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Rectangle element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.Rectangle))]
   public Rectangle? Rectangle { get => _Rectangle; set => UpdateField(ref _Rectangle, value); }
   private Rectangle? _Rectangle;
@@ -355,6 +365,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Rounded rectangle element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXV.RoundRectangle))]
   public RoundRectangle? RoundRectangle { get => _RoundRectangle; set => UpdateField(ref _RoundRectangle, value); }
   private RoundRectangle? _RoundRectangle;
@@ -362,6 +373,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Diagram element contained in the group.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.Diagram))]
   public Diagram? Diagram { get => _Diagram; set => UpdateField(ref _Diagram, value); }
   private Diagram? _Diagram;
@@ -369,6 +381,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Contains locking flags that restrict editing.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock { get => _Lock; set => UpdateField(ref _Lock, value); }
   private Lock? _Lock;
@@ -376,6 +389,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Stores clipping path geometry.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath { get => _ClipPath; set => UpdateField(ref _ClipPath, value); }
   private ClipPath? _ClipPath;
@@ -383,6 +397,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Defines text wrapping behavior.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap { get => _TextWrap; set => UpdateField(ref _TextWrap, value); }
   private TextWrap? _TextWrap;
@@ -390,6 +405,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   /// <summary>
   ///   Indicates whether the group anchor is locked.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock { get => _AnchorLock; set => UpdateField(ref _AnchorLock, value); }
   private bool? _AnchorLock;

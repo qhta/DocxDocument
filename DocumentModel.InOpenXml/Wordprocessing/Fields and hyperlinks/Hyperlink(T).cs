@@ -10,6 +10,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Target frame for the hyperlink, specifying where the linked content should open.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.TargetFrame))]
   public string? TargetFrame { get => _TargetFrame; set => UpdateField(ref _TargetFrame, value); }
   private string? _TargetFrame;
@@ -17,6 +18,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Tooltip text associated with the hyperlink, providing additional information to users.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Tooltip))]
   public string? Tooltip { get => _Tooltip; set => UpdateField(ref _Tooltip, value); }
   private string? _Tooltip;
@@ -24,6 +26,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Location in the target document to which the hyperlink points.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.DocLocation))]
   public string? DocLocation { get => _DocLocation; set => UpdateField(ref _DocLocation, value); }
   private string? _DocLocation;
@@ -31,6 +34,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Indicates whether the hyperlink should be added to the list of viewed hyperlinks (history).
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.History))]
   public bool? History { get => _History; set => UpdateField(ref _History, value); }
   private bool? _History;
@@ -38,6 +42,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Anchor within the target document for the hyperlink.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Anchor))]
   public string? Anchor { get => _Anchor; set => UpdateField(ref _Anchor, value); }
   private string? _Anchor;
@@ -45,6 +50,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   /// <summary>
   /// Target identifier for the hyperlink, referencing the external or internal resource.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Hyperlink.Id))]
   public string? Id { get => _Id; set => UpdateField(ref _Id, value); }
   private string? _Id;

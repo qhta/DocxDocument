@@ -10,6 +10,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// <summary>
   /// Specifies the formula.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.Formula))]
   public OpenXmlFormulaElement? Formula { get => _Formula; set => UpdateField(ref _Formula, value); }
 
@@ -17,6 +18,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   /// <summary>
   /// Specifies the v xsd string.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXO16DCD.VXsdstring))]
   public string? VXsdString { get => _VXsdString; set => UpdateField(ref _VXsdString, value); }
 

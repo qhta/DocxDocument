@@ -89,6 +89,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Move-to command for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.MoveTo))]
   public MoveTo? MoveTo { get => _MoveTo; set => UpdateField(ref _MoveTo, value); }
 
@@ -97,6 +98,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Distance-to command for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.LineTo))]
   public LineTo? LineTo { get => _LineTo; set => UpdateField(ref _LineTo, value); }
 
@@ -105,6 +107,7 @@ public partial class Path: ModelElement<DXD.Path>
   /// <summary>
   ///   Arc-to command for the path.
   /// </summary>
+  [DataMember]
   [OpenXmlElement(typeof(DXD.ArcTo))]
   public ArcTo? ArcTo { get => _ArcTo; set => UpdateField(ref _ArcTo, value); }
 

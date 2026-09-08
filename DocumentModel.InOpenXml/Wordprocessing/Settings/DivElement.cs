@@ -19,6 +19,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Indicates whether the div represents an HTML blockquote element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BlockQuote))]
   public bool? IsBlockQuote { get => _IsBlockQuote; set => UpdateField(ref _IsBlockQuote, value); }
   private bool? _IsBlockQuote;
@@ -26,6 +27,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Indicates whether the div represents an HTML body element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BodyDiv))]
   public bool? IsBody { get => _IsBody; set => UpdateField(ref _IsBody, value); }
   private bool? _IsBody;
@@ -33,6 +35,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Left margin for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.LeftMarginDiv))]
   public Twips? LeftMargin { get => _LeftMargin; set => UpdateField(ref _LeftMargin, value); }
 
@@ -41,6 +44,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Right margin for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.RightMarginDiv))]
   public Twips? RightMargin { get => _RightMargin; set => UpdateField(ref _RightMargin, value); }
   private Twips? _RightMargin;
@@ -48,6 +52,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Top margin for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.TopMarginDiv))]
   public Twips? TopMargin { get => _TopMargin; set => UpdateField(ref _TopMargin, value); }
   private Twips? _TopMargin;
@@ -55,6 +60,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   /// <summary>
   /// Bottom margin for the HTML div element.
   /// </summary>
+  [DataMember]
   [OpenXmlProperty(nameof(DXW.Div.BottomMarginDiv))]
   public Twips? BottomMargin { get => _BottomMargin; set => UpdateField(ref _BottomMargin, value); }
   private Twips? _BottomMargin;
