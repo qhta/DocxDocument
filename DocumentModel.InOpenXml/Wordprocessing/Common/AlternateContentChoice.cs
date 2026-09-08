@@ -22,7 +22,7 @@ namespace DocumentModel;
 [DataContract]
 [XmlRoot("AlternateContentChoice", Namespace = "DocumentModel")]
 public partial class
-  AlternateContentChoice : ModelElement<DX.AlternateContentChoice> //, IElementCollection<ModelElement>
+  AlternateContentChoice : ModelElementWithItems<DX.AlternateContentChoice>
 {
   /// <summary>
   ///   Gets or sets the requirement condition that must be satisfied for this choice to be selected.

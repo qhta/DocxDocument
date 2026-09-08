@@ -7,25 +7,72 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   /// <summary>
   ///   Name of the table style applied to this table.
   /// </summary>
-  public string? TableStyle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty("TableStyle")]
+  public string? TableStyle 
+  { 
+    get => GetProperty(ref _TableStyle, GetBackstageElement(), "TableStyle");
+    set => UpdateField(ref _TableStyle, value);
+  }
+  private string? _TableStyle;
+
   /// <summary>
   ///   Properties controlling the positioning of the table within the document layout.
   /// </summary>
-  public TablePositionProperties? TablePositionProperties { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.TablePositionProperties))]
+  public TablePositionProperties? TablePositionProperties
+  {
+    get => GetElement<TablePositionProperties, DXW.TablePositionProperties>(ref _TablePositionProperties, GetBackstageElement());
+    set => UpdateField(ref _TablePositionProperties, value);
+  }
+  private TablePositionProperties? _TablePositionProperties;
+
   /// <summary>
   ///   Specifies how the table interacts or overlaps with other tables or document content.
   /// </summary>
-  public TableOverlap? TableOverlap { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty("TableOverlap")]
+  public TableOverlap? TableOverlap
+  {
+    get => GetProperty(ref _TableOverlap, GetBackstageElement(), "TableOverlap");
+    set => UpdateField(ref _TableOverlap, value);
+  }
+  private TableOverlap? _TableOverlap;
+
   /// <summary>
   ///   Indicates whether the table uses bidirectional (BiDi) visual layout for right-to-left scripts.
   /// </summary>
-  public bool? BiDiVisual { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty("BiDiVisual")]
+  public bool? BiDiVisual
+  {
+    get => GetProperty(ref _BiDiVisual, GetBackstageElement(), "BiDiVisual");
+    set => UpdateField(ref _BiDiVisual, value);
+  }
+  private bool? _BiDiVisual;
+
   /// <summary>
   ///   Caption text providing a descriptive title for the table.
   /// </summary>
-  public string? TableCaption { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty("TableCaption")]
+  public string? TableCaption
+  {
+    get => GetProperty(ref _TableCaption, GetBackstageElement(), "TableCaption");
+    set => UpdateField(ref _TableCaption, value);
+  }
+  private string? _TableCaption;
+
   /// <summary>
   ///   Additional description or metadata for the table, used for accessibility or documentation.
   /// </summary>
-  public string? TableDescription { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty("TableDescription")]
+  public string? TableDescription
+  {
+    get => GetProperty(ref _TableDescription, GetBackstageElement(), "TableDescription");
+    set => UpdateField(ref _TableDescription, value);
+  }
+  private string? _TableDescription;
 }

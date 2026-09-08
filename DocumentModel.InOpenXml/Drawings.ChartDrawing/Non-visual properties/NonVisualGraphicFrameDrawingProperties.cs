@@ -3,22 +3,35 @@ namespace DocumentModel.Drawings.ChartDrawing;
 /// <summary>
 /// Describes non-visual properties for a graphic frame in chart drawings, including locking options that restrict editing or manipulation of the frame.
 /// </summary>
-[OpenXmlType(typeof(DXDCD.NonVisualGraphicFrameDrawingProperties))]
+[OpenXmlType(typeof(DXDW.NonVisualGraphicFrameDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class
   NonVisualGraphicFrameDrawingProperties: ModelElement<
-  DXDCD.NonVisualGraphicFrameDrawingProperties> //, IExtendableElement
+  DXDW.NonVisualGraphicFrameDrawingProperties> , IExtendableElement
 {
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXDCD.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
+  [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public GraphicFrameLocks? GraphicFrameLocks
   {
     get => GetProperty<GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);
     set => UpdateField(ref _GraphicFrameLocks, value);
   }
   private GraphicFrameLocks? _GraphicFrameLocks;
+
+  /// <summary>
+  ///  Specifies a list of extensions that can be used to add additional information or functionality to the graphic frame drawing properties.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.ExtensionList))]
+  public ExtensionList? ExtensionList
+  {
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    set => UpdateField(ref _ExtensionList, value);
+  }
+  private ExtensionList? _ExtensionList;
+
 }

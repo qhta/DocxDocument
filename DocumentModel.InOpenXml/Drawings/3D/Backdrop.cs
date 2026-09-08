@@ -45,7 +45,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   private Vector3DType? _UpVector;
 
   /// <summary>
-  /// L
+  /// Extension list for the backdrop, allowing for additional properties or elements to be added.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Backdrop.ExtensionList))]

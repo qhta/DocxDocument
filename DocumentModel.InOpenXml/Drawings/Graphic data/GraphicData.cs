@@ -5,8 +5,10 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.GraphicData))]
 [DataContract]
 [XmlRoot("GraphicData", Namespace = "DocumentModel.Drawings")]
-public partial class GraphicData : ModelElement<DXD.GraphicData>
+public partial class GraphicData : ModelElementWithItems<DXD.GraphicData>
 {
+  public GraphicData() { }
+
   /// <summary>
   ///   Uniform Resource Identifier for the graphic object.
   /// </summary>

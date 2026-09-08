@@ -2,12 +2,14 @@ namespace DocumentModel.Drawings.Pictures;
 /// <summary>
 ///   Picture.
 /// </summary>
-[OpenXmlType(typeof(DXDP.NonVisualDrawingProperties))]
+[OpenXmlType(typeof(DXDP.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.Pictures")]
-public partial class Picture : ModelElement<DXDP.NonVisualDrawingProperties>
+public partial class Picture : ModelElement<DXDP.Picture>
 {
- /// <summary>
+  public Picture() { }
+
+  /// <summary>
  ///   Non-Visual Picture Properties.
  /// </summary>
  [DataMember]
