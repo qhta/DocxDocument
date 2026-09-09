@@ -15,7 +15,7 @@ public partial interface IFrames : IModelObject
   /// Microsoft Learn API reference.
   /// </remarks>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.frames.add?view=word-pia"/>
-  public IFrame Add(IRange Range);
+  public Frame Add(IRange Range);
 
   /// <summary>
   /// Deletes the specified object.

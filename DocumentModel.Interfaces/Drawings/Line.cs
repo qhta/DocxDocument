@@ -40,6 +40,6 @@ public interface ILine : IModelObject
   /// Returns a rectangles collection that includes the rectangle objects in the line.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.line.rectangles?view=word-pia"/>
-  public IRectangles Rectangles { get; }
+  public Rectangles Rectangles { get; }
 
 }

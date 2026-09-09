@@ -377,8 +377,4 @@ public partial class BuiltInProperties : ModelElement, IWordprocessingDocumentAw
     return false;
   }
 
-  bool IElementCollection<DocumentProperty>.AcceptItemType(Type itemType)
-  {
-    throw new NotImplementedException();
-  }
 }

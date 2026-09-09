@@ -21,13 +21,13 @@ public enum ShapeType
   /// </summary>
   Callout = 2,
   /// <summary>
-  /// IChart.
+  /// Chart.
   /// </summary>
-  IChart = 3,
+  Chart = 3,
   /// <summary>
-  /// Ink comment.
+  /// Comment.
   /// </summary>
-  IComment = 4,
+  Comment = 4,
   /// <summary>
   /// Freeform.
   /// </summary>
@@ -45,9 +45,9 @@ public enum ShapeType
   /// </summary>
   FormControl = 8,
   /// <summary>
-  /// ILine.
+  /// Line.
   /// </summary>
-  ILine = 9,
+  Line = 9,
   /// <summary>
   /// Linked OLE object.
   /// </summary>
@@ -85,9 +85,9 @@ public enum ShapeType
   /// </summary>
   ScriptAnchor = 18,
   /// <summary>
-  /// ITable.
+  /// Table.
   /// </summary>
-  ITable = 19,
+  Table = 19,
   /// <summary>
   /// Canvas.
   /// </summary>

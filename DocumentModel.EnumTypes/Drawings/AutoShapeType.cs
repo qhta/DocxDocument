@@ -12,9 +12,9 @@ public enum AutoShapeType
   /// Return value only; indicates a combination of the other states.
   /// </summary>
   /// <summary>
-  /// IRectangle.
+  /// Rectangle.
   /// </summary>
-  IRectangle = 1,
+  Rectangle = 1,
   /// <summary>
   /// Parallelogram.
   /// </summary>
@@ -642,7 +642,7 @@ public enum AutoShapeType
   /// <summary>
   /// No description is available.
   /// </summary>
-  IFrame = 158,
+  Frame = 158,
   /// <summary>
   /// No description is available.
   /// </summary>

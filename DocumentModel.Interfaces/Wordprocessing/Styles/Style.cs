@@ -81,7 +81,7 @@ public partial interface IStyle : IModelObject
   /// Returns a Frame object that represents the frame formatting for the specified style. Read-only.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.style.frame?view=word-pia"/>
-  public IFrame Frame { get; }
+  public Frame Frame { get; }
 
   /// <summary>
   /// Returns or sets the language for the specified object. Read/write.

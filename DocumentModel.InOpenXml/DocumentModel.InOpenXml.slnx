@@ -12,7 +12,6 @@
   <Project Path="../DocumentModel.BaseTypes/DocumentModel.BaseTypes.csproj" />
   <Project Path="../DocumentModel.EnumTypes/DocumentModel.EnumTypes.csproj" Id="8b0d4c8a-7a6d-45f6-9ce6-085beff23b47" />
   <Project Path="../DocumentModel.InOpenXml.Test/DocumentModel.InOpenXml.Test.csproj" Id="edc556fe-37c9-43cf-9462-8defdeac7a4b" />
-  <Project Path="../DocumentModel.Interfaces/DocumentModel.Interfaces.csproj" />
   <Project Path="../DocumentModel.OpenXmlBridge/DocumentModel.OpenXmlBridge.csproj" Id="da1f58b9-2ddd-42b6-8ec2-5c10b37a4e6b" />
   <Project Path="../DocumentModel.TypeMapping/DocumentModel.TypeMapping.csproj" Id="c9b40185-1662-42f1-a087-faf2d62edfa1" />
   <Project Path="../DocxEditor/DocxEditor/DocxEditor.csproj" />

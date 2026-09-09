@@ -122,6 +122,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     {
       var openXmlItemType = openXmlElement.GetType();
       var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlItemType);
+      if (modelItemType == null)
+        continue;
       var constructor = modelItemType.GetConstructor([modelItemType, openXmlItemType]);
       ModelElement modelObject;
       if (constructor != null)

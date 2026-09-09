@@ -4,6 +4,6 @@ namespace DocumentModel.Wordprocessing;
 /// A collection of Frame objects in a selection, range, or document.
 /// </summary>
 /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.frames?view=word-pia"/>
-public partial interface IFrames : IModelCollection<IFrame>
+public partial interface IFrames : IModelCollection<Frame>
 {
 }

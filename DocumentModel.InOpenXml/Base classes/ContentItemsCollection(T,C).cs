@@ -1,7 +1,3 @@
-using DocumentModel;
-
-using Microsoft.EntityFrameworkCore.ChangeTracking;
-
 namespace DocumentModel;
 /// <summary>
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.

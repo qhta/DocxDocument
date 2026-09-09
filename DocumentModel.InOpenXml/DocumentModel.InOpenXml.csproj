@@ -28,6 +28,9 @@
     <Compile Remove="Base classes\INamedModelElement.cs" />
     <Compile Remove="Base classes\LazyLoadElementCollection%28T,C%29.cs" />
     <Compile Remove="Common properties\BuiltInDocumentProperties.cs" />
+    <Compile Remove="Common properties\BuiltInDocumentPropertiesWrapper.cs" />
+    <Compile Remove="Common properties\BuiltInProperties.Interface.Impl.cs" />
+    <Compile Remove="Common properties\BuiltInPropertiesWrapper.cs" />
     <Compile Remove="Common properties\CoreProperties.DocumentProperties.Impl.cs" />
     <Compile Remove="Drawings\Colors\ColorHolder%28T%29.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\ColorHolderJsonConverter.cs" />
@@ -63,6 +66,7 @@
     <Compile Remove="Wordprocessing\Colors\WordColorJsonConverter.cs" />
     <Compile Remove="Wordprocessing\Common\Color.XmlSerialization.cs" />
     <Compile Remove="Wordprocessing\Common\ColorJsonConverter.cs" />
+    <Compile Remove="Wordprocessing\Document\Document.Interface.Impl.cs" />
     <Compile Remove="Wordprocessing\Mail merge\FieldMapDataCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\ParagraphItemsCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\Paragraphs - Copy.cs" />
@@ -76,26 +80,19 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="..\NamespaceMappings\OpenXmlUsings.cs" Link="OpenXmlUsings.cs" />
-    <Compile Include="Base classes\ModelElement%28T%29.Imp.cs" />
-    <Compile Include="Base classes\ModelElement.Imp.cs" />
-    <Compile Include="Common properties\BuiltInProperty.Interface.Imp.cs" />
-    <Compile Include="Common properties\CustomProperties.Imp.cs" />
-    <Compile Include="Common properties\CustomProperty.Imp.cs" />
     <Compile Include="Drawings\Colors\DrawingsColorBase.Imp.cs" />
     <Compile Include="Drawings\Colors\HslColor.Imp.cs" />
     <Compile Include="Drawings\Colors\PresetColor.Imp.cs" />
     <Compile Include="Drawings\Colors\RgbColorModelHex.Imp.cs" />
-    <Compile Include="Colors\EffectiveColor.Imp.cs" />
     <Compile Include="Drawings\Colors\RgbColorModelPercentage.Imp.cs" />
     <Compile Include="Drawings\Colors\SchemeColor.Imp.cs" />
     <Compile Include="Drawings\Colors\SystemColor.Imp.cs" />
     <Compile Include="Vml\VmlColor.Imp.cs" />
     <Compile Include="Wordprocessing\Colors\RgbColorHex.Imp.cs" />
-    <Compile Include="Wordprocessing\Colors\WordDrawingsColorBase.Imp.cs" />
     <Compile Include="Wordprocessing\Colors\SchemeColor.Imp.cs" />
-    <Compile Include="Wordprocessing\Colors\WordColorBase.Imp.cs" />
     <Compile Include="Wordprocessing\Colors\WordColor.Imp.cs" />
-    <Compile Include="Wordprocessing\Run properties\BaseRunProperties.TextFormat.Imp.cs" />
+    <Compile Include="Wordprocessing\Colors\WordColorBase.Imp.cs" />
+    <Compile Include="Wordprocessing\Colors\WordDrawingsColorBase.Imp.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include=".github\copilot-instructions.md" />
@@ -112,7 +109,6 @@
     <ProjectReference Include="..\DocumentModel.BaseConverters\DocumentModel.BaseConverters.csproj" />
     <ProjectReference Include="..\DocumentModel.BaseTypes\DocumentModel.BaseTypes.csproj" />
     <ProjectReference Include="..\DocumentModel.EnumTypes\DocumentModel.EnumTypes.csproj" />
-    <ProjectReference Include="..\DocumentModel.Interfaces\DocumentModel.Interfaces.csproj" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />

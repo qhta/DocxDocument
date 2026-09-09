@@ -49,7 +49,7 @@ public partial interface IReplacement : IModelObject
   /// operation.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.replacement.frame?view=word-pia"/>
-  public IFrame Frame { get; }
+  public Frame Frame { get; }
 
   /// <summary>
   /// Returns or sets an East Asian language for the specified object.

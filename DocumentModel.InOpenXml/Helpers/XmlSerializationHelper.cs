@@ -24,6 +24,9 @@ public static class XmlSerializationHelper
     namespaces.Add("dw", "DocumentModel.Drawings.Wordprocessing");
     namespaces.Add("m", "DocumentModel.Math");
     namespaces.Add("pr", "DocumentModel.Properties");
+    namespaces.Add("dd", "DocumentModel.Drawings.Diagrams");
+    namespaces.Add("dp", "DocumentModel.Drawings.Pictures");
+    namespaces.Add("dc", "DocumentModel.Drawings.Charts");
     return namespaces;
   }
 

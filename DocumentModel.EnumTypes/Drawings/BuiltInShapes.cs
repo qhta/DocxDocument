@@ -1,757 +1,757 @@
 ﻿namespace DocumentModel.Drawings;
 /// <summary>
-///   Preset IShape Types
+///   Preset Shape Types
 /// </summary>
 [JsonConverter(typeof(JsonStringEnumConverter))]
 [OpenXmlEnumType(typeof(DocumentFormat.OpenXml.Drawing.Charts.ShapeValues))]
 public enum BuiltInShapeType
 {
   /// <summary>
-  ///   ILine IShape.
+  ///   Line Shape.
   /// </summary>
-  ILine,
+  Line,
   /// <summary>
-  ///   ILine Inverse IShape.
+  ///   Line Inverse Shape.
   /// </summary>
   LineInverse,
   /// <summary>
-  ///   Triangle IShape.
+  ///   Triangle Shape.
   /// </summary>
   Triangle,
   /// <summary>
-  ///   Right Triangle IShape.
+  ///   Right Triangle Shape.
   /// </summary>
   RightTriangle,
   /// <summary>
-  ///   IRectangle IShape.
+  ///   Rectangle Shape.
   /// </summary>
-  IRectangle,
+  Rectangle,
   /// <summary>
-  ///   Diamond IShape.
+  ///   Diamond Shape.
   /// </summary>
   Diamond,
   /// <summary>
-  ///   Parallelogram IShape.
+  ///   Parallelogram Shape.
   /// </summary>
   Parallelogram,
   /// <summary>
-  ///   Trapezoid IShape.
+  ///   Trapezoid Shape.
   /// </summary>
   Trapezoid,
   /// <summary>
-  ///   Non-Isosceles Trapezoid IShape.
+  ///   Non-Isosceles Trapezoid Shape.
   /// </summary>
   NonIsoscelesTrapezoid,
   /// <summary>
-  ///   Pentagon IShape.
+  ///   Pentagon Shape.
   /// </summary>
   Pentagon,
   /// <summary>
-  ///   Hexagon IShape.
+  ///   Hexagon Shape.
   /// </summary>
   Hexagon,
   /// <summary>
-  ///   Heptagon IShape.
+  ///   Heptagon Shape.
   /// </summary>
   Heptagon,
   /// <summary>
-  ///   Octagon IShape.
+  ///   Octagon Shape.
   /// </summary>
   Octagon,
   /// <summary>
-  ///   Decagon IShape.
+  ///   Decagon Shape.
   /// </summary>
   Decagon,
   /// <summary>
-  ///   Dodecagon IShape.
+  ///   Dodecagon Shape.
   /// </summary>
   Dodecagon,
   /// <summary>
-  ///   Four Pointed Star IShape.
+  ///   Four Pointed Star Shape.
   /// </summary>
   Star4,
   /// <summary>
-  ///   Five Pointed Star IShape.
+  ///   Five Pointed Star Shape.
   /// </summary>
   Star5,
   /// <summary>
-  ///   Six Pointed Star IShape.
+  ///   Six Pointed Star Shape.
   /// </summary>
   Star6,
   /// <summary>
-  ///   Seven Pointed Star IShape.
+  ///   Seven Pointed Star Shape.
   /// </summary>
   Star7,
   /// <summary>
-  ///   Eight Pointed Star IShape.
+  ///   Eight Pointed Star Shape.
   /// </summary>
   Star8,
   /// <summary>
-  ///   Ten Pointed Star IShape.
+  ///   Ten Pointed Star Shape.
   /// </summary>
   Star10,
   /// <summary>
-  ///   Twelve Pointed Star IShape.
+  ///   Twelve Pointed Star Shape.
   /// </summary>
   Star12,
   /// <summary>
-  ///   Sixteen Pointed Star IShape.
+  ///   Sixteen Pointed Star Shape.
   /// </summary>
   Star16,
   /// <summary>
-  ///   Twenty Four Pointed Star IShape.
+  ///   Twenty Four Pointed Star Shape.
   /// </summary>
   Star24,
   /// <summary>
-  ///   Thirty Two Pointed Star IShape.
+  ///   Thirty Two Pointed Star Shape.
   /// </summary>
   Star32,
   /// <summary>
-  ///   Round Corner IRectangle IShape.
+  ///   Round Corner Rectangle Shape.
   /// </summary>
   RoundRectangle,
   /// <summary>
-  ///   One Round Corner IRectangle IShape.
+  ///   One Round Corner Rectangle Shape.
   /// </summary>
   Round1Rectangle,
   /// <summary>
-  ///   Two Same-side Round Corner IRectangle IShape.
+  ///   Two Same-side Round Corner Rectangle Shape.
   /// </summary>
   Round2SameRectangle,
   /// <summary>
-  ///   Two Diagonal Round Corner IRectangle IShape.
+  ///   Two Diagonal Round Corner Rectangle Shape.
   /// </summary>
   Round2DiagonalRectangle,
   /// <summary>
-  ///   One Snip One Round Corner IRectangle IShape.
+  ///   One Snip One Round Corner Rectangle Shape.
   /// </summary>
   SnipRoundRectangle,
   /// <summary>
-  ///   One Snip Corner IRectangle IShape.
+  ///   One Snip Corner Rectangle Shape.
   /// </summary>
   Snip1Rectangle,
   /// <summary>
-  ///   Two Same-side Snip Corner IRectangle IShape.
+  ///   Two Same-side Snip Corner Rectangle Shape.
   /// </summary>
   Snip2SameRectangle,
   /// <summary>
-  ///   Two Diagonal Snip Corner IRectangle IShape.
+  ///   Two Diagonal Snip Corner Rectangle Shape.
   /// </summary>
   Snip2DiagonalRectangle,
   /// <summary>
-  ///   Plaque IShape.
+  ///   Plaque Shape.
   /// </summary>
   Plaque,
   /// <summary>
-  ///   Ellipse IShape.
+  ///   Ellipse Shape.
   /// </summary>
   Ellipse,
   /// <summary>
-  ///   Teardrop IShape.
+  ///   Teardrop Shape.
   /// </summary>
   Teardrop,
   /// <summary>
-  ///   Home Plate IShape.
+  ///   Home Plate Shape.
   /// </summary>
   HomePlate,
   /// <summary>
-  ///   Chevron IShape.
+  ///   Chevron Shape.
   /// </summary>
   Chevron,
   /// <summary>
-  ///   Pie Wedge IShape.
+  ///   Pie Wedge Shape.
   /// </summary>
   PieWedge,
   /// <summary>
-  ///   Pie IShape.
+  ///   Pie Shape.
   /// </summary>
   Pie,
   /// <summary>
-  ///   Block Arc IShape.
+  ///   Block Arc Shape.
   /// </summary>
   BlockArc,
   /// <summary>
-  ///   Donut IShape.
+  ///   Donut Shape.
   /// </summary>
   Donut,
   /// <summary>
-  ///   No Smoking IShape.
+  ///   No Smoking Shape.
   /// </summary>
   NoSmoking,
   /// <summary>
-  ///   Right Arrow IShape.
+  ///   Right Arrow Shape.
   /// </summary>
   RightArrow,
   /// <summary>
-  ///   Left Arrow IShape.
+  ///   Left Arrow Shape.
   /// </summary>
   LeftArrow,
   /// <summary>
-  ///   Up Arrow IShape.
+  ///   Up Arrow Shape.
   /// </summary>
   UpArrow,
   /// <summary>
-  ///   Down Arrow IShape.
+  ///   Down Arrow Shape.
   /// </summary>
   DownArrow,
   /// <summary>
-  ///   Striped Right Arrow IShape.
+  ///   Striped Right Arrow Shape.
   /// </summary>
   StripedRightArrow,
   /// <summary>
-  ///   Notched Right Arrow IShape.
+  ///   Notched Right Arrow Shape.
   /// </summary>
   NotchedRightArrow,
   /// <summary>
-  ///   Bent Up Arrow IShape.
+  ///   Bent Up Arrow Shape.
   /// </summary>
   BentUpArrow,
   /// <summary>
-  ///   Left Right Arrow IShape.
+  ///   Left Right Arrow Shape.
   /// </summary>
   LeftRightArrow,
   /// <summary>
-  ///   Up Down Arrow IShape.
+  ///   Up Down Arrow Shape.
   /// </summary>
   UpDownArrow,
   /// <summary>
-  ///   Left Up Arrow IShape.
+  ///   Left Up Arrow Shape.
   /// </summary>
   LeftUpArrow,
   /// <summary>
-  ///   Left Right Up Arrow IShape.
+  ///   Left Right Up Arrow Shape.
   /// </summary>
   LeftRightUpArrow,
   /// <summary>
-  ///   Quad-Arrow IShape.
+  ///   Quad-Arrow Shape.
   /// </summary>
   QuadArrow,
   /// <summary>
-  ///   Callout Left Arrow IShape.
+  ///   Callout Left Arrow Shape.
   /// </summary>
   LeftArrowCallout,
   /// <summary>
-  ///   Callout Right Arrow IShape.
+  ///   Callout Right Arrow Shape.
   /// </summary>
   RightArrowCallout,
   /// <summary>
-  ///   Callout Up Arrow IShape.
+  ///   Callout Up Arrow Shape.
   /// </summary>
   UpArrowCallout,
   /// <summary>
-  ///   Callout Down Arrow IShape.
+  ///   Callout Down Arrow Shape.
   /// </summary>
   DownArrowCallout,
   /// <summary>
-  ///   Callout Left Right Arrow IShape.
+  ///   Callout Left Right Arrow Shape.
   /// </summary>
   LeftRightArrowCallout,
   /// <summary>
-  ///   Callout Up Down Arrow IShape.
+  ///   Callout Up Down Arrow Shape.
   /// </summary>
   UpDownArrowCallout,
   /// <summary>
-  ///   Callout Quad-Arrow IShape.
+  ///   Callout Quad-Arrow Shape.
   /// </summary>
   QuadArrowCallout,
   /// <summary>
-  ///   Bent Arrow IShape.
+  ///   Bent Arrow Shape.
   /// </summary>
   BentArrow,
   /// <summary>
-  ///   U-Turn Arrow IShape.
+  ///   U-Turn Arrow Shape.
   /// </summary>
   UTurnArrow,
   /// <summary>
-  ///   Circular Arrow IShape.
+  ///   Circular Arrow Shape.
   /// </summary>
   CircularArrow,
   /// <summary>
-  ///   Left Circular Arrow IShape.
+  ///   Left Circular Arrow Shape.
   /// </summary>
   LeftCircularArrow,
   /// <summary>
-  ///   Left Right Circular Arrow IShape.
+  ///   Left Right Circular Arrow Shape.
   /// </summary>
   LeftRightCircularArrow,
   /// <summary>
-  ///   Curved Right Arrow IShape.
+  ///   Curved Right Arrow Shape.
   /// </summary>
   CurvedRightArrow,
   /// <summary>
-  ///   Curved Left Arrow IShape.
+  ///   Curved Left Arrow Shape.
   /// </summary>
   CurvedLeftArrow,
   /// <summary>
-  ///   Curved Up Arrow IShape.
+  ///   Curved Up Arrow Shape.
   /// </summary>
   CurvedUpArrow,
   /// <summary>
-  ///   Curved Down Arrow IShape.
+  ///   Curved Down Arrow Shape.
   /// </summary>
   CurvedDownArrow,
   /// <summary>
-  ///   Swoosh Arrow IShape.
+  ///   Swoosh Arrow Shape.
   /// </summary>
   SwooshArrow,
   /// <summary>
-  ///   Cube IShape.
+  ///   Cube Shape.
   /// </summary>
   Cube,
   /// <summary>
-  ///   Can IShape.
+  ///   Can Shape.
   /// </summary>
   Can,
   /// <summary>
-  ///   Lightning Bolt IShape.
+  ///   Lightning Bolt Shape.
   /// </summary>
   LightningBolt,
   /// <summary>
-  ///   Heart IShape.
+  ///   Heart Shape.
   /// </summary>
   Heart,
   /// <summary>
-  ///   Sun IShape.
+  ///   Sun Shape.
   /// </summary>
   Sun,
   /// <summary>
-  ///   Moon IShape.
+  ///   Moon Shape.
   /// </summary>
   Moon,
   /// <summary>
-  ///   Smiley Face IShape.
+  ///   Smiley Face Shape.
   /// </summary>
   SmileyFace,
   /// <summary>
-  ///   Irregular Seal 1 IShape.
+  ///   Irregular Seal 1 Shape.
   /// </summary>
   IrregularSeal1,
   /// <summary>
-  ///   Irregular Seal 2 IShape.
+  ///   Irregular Seal 2 Shape.
   /// </summary>
   IrregularSeal2,
   /// <summary>
-  ///   Folded Corner IShape.
+  ///   Folded Corner Shape.
   /// </summary>
   FoldedCorner,
   /// <summary>
-  ///   Bevel IShape.
+  ///   Bevel Shape.
   /// </summary>
   Bevel,
   /// <summary>
-  ///   IFrame IShape.
+  ///   Frame Shape.
   /// </summary>
-  IFrame,
+  Frame,
   /// <summary>
-  ///   Half IFrame IShape.
+  ///   Half Frame Shape.
   /// </summary>
   HalfFrame,
   /// <summary>
-  ///   Corner IShape.
+  ///   Corner Shape.
   /// </summary>
   Corner,
   /// <summary>
-  ///   Diagonal Stripe IShape.
+  ///   Diagonal Stripe Shape.
   /// </summary>
   DiagonalStripe,
   /// <summary>
-  ///   Chord IShape.
+  ///   Chord Shape.
   /// </summary>
   Chord,
   /// <summary>
-  ///   Curved Arc IShape.
+  ///   Curved Arc Shape.
   /// </summary>
   Arc,
   /// <summary>
-  ///   Left Bracket IShape.
+  ///   Left Bracket Shape.
   /// </summary>
   LeftBracket,
   /// <summary>
-  ///   Right Bracket IShape.
+  ///   Right Bracket Shape.
   /// </summary>
   RightBracket,
   /// <summary>
-  ///   Left Brace IShape.
+  ///   Left Brace Shape.
   /// </summary>
   LeftBrace,
   /// <summary>
-  ///   Right Brace IShape.
+  ///   Right Brace Shape.
   /// </summary>
   RightBrace,
   /// <summary>
-  ///   Bracket Pair IShape.
+  ///   Bracket Pair Shape.
   /// </summary>
   BracketPair,
   /// <summary>
-  ///   Brace Pair IShape.
+  ///   Brace Pair Shape.
   /// </summary>
   BracePair,
   /// <summary>
-  ///   Straight Connector 1 IShape.
+  ///   Straight Connector 1 Shape.
   /// </summary>
   StraightConnector1,
   /// <summary>
-  ///   Bent Connector 2 IShape.
+  ///   Bent Connector 2 Shape.
   /// </summary>
   BentConnector2,
   /// <summary>
-  ///   Bent Connector 3 IShape.
+  ///   Bent Connector 3 Shape.
   /// </summary>
   BentConnector3,
   /// <summary>
-  ///   Bent Connector 4 IShape.
+  ///   Bent Connector 4 Shape.
   /// </summary>
   BentConnector4,
   /// <summary>
-  ///   Bent Connector 5 IShape.
+  ///   Bent Connector 5 Shape.
   /// </summary>
   BentConnector5,
   /// <summary>
-  ///   Curved Connector 2 IShape.
+  ///   Curved Connector 2 Shape.
   /// </summary>
   CurvedConnector2,
   /// <summary>
-  ///   Curved Connector 3 IShape.
+  ///   Curved Connector 3 Shape.
   /// </summary>
   CurvedConnector3,
   /// <summary>
-  ///   Curved Connector 4 IShape.
+  ///   Curved Connector 4 Shape.
   /// </summary>
   CurvedConnector4,
   /// <summary>
-  ///   Curved Connector 5 IShape.
+  ///   Curved Connector 5 Shape.
   /// </summary>
   CurvedConnector5,
   /// <summary>
-  ///   Callout 1 IShape.
+  ///   Callout 1 Shape.
   /// </summary>
   Callout1,
   /// <summary>
-  ///   Callout 2 IShape.
+  ///   Callout 2 Shape.
   /// </summary>
   Callout2,
   /// <summary>
-  ///   Callout 3 IShape.
+  ///   Callout 3 Shape.
   /// </summary>
   Callout3,
   /// <summary>
-  ///   Callout 1 IShape.
+  ///   Callout 1 Shape.
   /// </summary>
   AccentCallout1,
   /// <summary>
-  ///   Callout 2 IShape.
+  ///   Callout 2 Shape.
   /// </summary>
   AccentCallout2,
   /// <summary>
-  ///   Callout 3 IShape.
+  ///   Callout 3 Shape.
   /// </summary>
   AccentCallout3,
   /// <summary>
-  ///   Callout 1 with IBorder IShape.
+  ///   Callout 1 with IBorder Shape.
   /// </summary>
   BorderCallout1,
   /// <summary>
-  ///   Callout 2 with IBorder IShape.
+  ///   Callout 2 with IBorder Shape.
   /// </summary>
   BorderCallout2,
   /// <summary>
-  ///   Callout 3 with IBorder IShape.
+  ///   Callout 3 with IBorder Shape.
   /// </summary>
   BorderCallout3,
   /// <summary>
-  ///   Callout 1 with IBorder and Accent IShape.
+  ///   Callout 1 with IBorder and Accent Shape.
   /// </summary>
   AccentBorderCallout1,
   /// <summary>
-  ///   Callout 2 with IBorder and Accent IShape.
+  ///   Callout 2 with IBorder and Accent Shape.
   /// </summary>
   AccentBorderCallout2,
   /// <summary>
-  ///   Callout 3 with IBorder and Accent IShape.
+  ///   Callout 3 with IBorder and Accent Shape.
   /// </summary>
   AccentBorderCallout3,
   /// <summary>
-  ///   Callout Wedge IRectangle IShape.
+  ///   Callout Wedge Rectangle Shape.
   /// </summary>
   WedgeRectangleCallout,
   /// <summary>
-  ///   Callout Wedge Round IRectangle IShape.
+  ///   Callout Wedge Round Rectangle Shape.
   /// </summary>
   WedgeRoundRectangleCallout,
   /// <summary>
-  ///   Callout Wedge Ellipse IShape.
+  ///   Callout Wedge Ellipse Shape.
   /// </summary>
   WedgeEllipseCallout,
   /// <summary>
-  ///   Callout Cloud IShape.
+  ///   Callout Cloud Shape.
   /// </summary>
   CloudCallout,
   /// <summary>
-  ///   Cloud IShape.
+  ///   Cloud Shape.
   /// </summary>
   Cloud,
   /// <summary>
-  ///   Ribbon IShape.
+  ///   Ribbon Shape.
   /// </summary>
   Ribbon,
   /// <summary>
-  ///   Ribbon 2 IShape.
+  ///   Ribbon 2 Shape.
   /// </summary>
   Ribbon2,
   /// <summary>
-  ///   Ellipse Ribbon IShape.
+  ///   Ellipse Ribbon Shape.
   /// </summary>
   EllipseRibbon,
   /// <summary>
-  ///   Ellipse Ribbon 2 IShape.
+  ///   Ellipse Ribbon 2 Shape.
   /// </summary>
   EllipseRibbon2,
   /// <summary>
-  ///   Left Right Ribbon IShape.
+  ///   Left Right Ribbon Shape.
   /// </summary>
   LeftRightRibbon,
   /// <summary>
-  ///   Vertical Scroll IShape.
+  ///   Vertical Scroll Shape.
   /// </summary>
   VerticalScroll,
   /// <summary>
-  ///   Horizontal Scroll IShape.
+  ///   Horizontal Scroll Shape.
   /// </summary>
   HorizontalScroll,
   /// <summary>
-  ///   Wave IShape.
+  ///   Wave Shape.
   /// </summary>
   Wave,
   /// <summary>
-  ///   Double Wave IShape.
+  ///   Double Wave Shape.
   /// </summary>
   DoubleWave,
   /// <summary>
-  ///   Plus IShape.
+  ///   Plus Shape.
   /// </summary>
   Plus,
   /// <summary>
-  ///   Process Flow IShape.
+  ///   Process Flow Shape.
   /// </summary>
   FlowChartProcess,
   /// <summary>
-  ///   Decision Flow IShape.
+  ///   Decision Flow Shape.
   /// </summary>
   FlowChartDecision,
   /// <summary>
-  ///   Input Output Flow IShape.
+  ///   Input Output Flow Shape.
   /// </summary>
   FlowChartInputOutput,
   /// <summary>
-  ///   Predefined Process Flow IShape.
+  ///   Predefined Process Flow Shape.
   /// </summary>
   FlowChartPredefinedProcess,
   /// <summary>
-  ///   Internal Storage Flow IShape.
+  ///   Internal Storage Flow Shape.
   /// </summary>
   FlowChartInternalStorage,
   /// <summary>
-  ///   IDocument Flow IShape.
+  ///   IDocument Flow Shape.
   /// </summary>
   FlowChartDocument,
   /// <summary>
-  ///   Multi-IDocument Flow IShape.
+  ///   Multi-IDocument Flow Shape.
   /// </summary>
   FlowChartMultidocument,
   /// <summary>
-  ///   Terminator Flow IShape.
+  ///   Terminator Flow Shape.
   /// </summary>
   FlowChartTerminator,
   /// <summary>
-  ///   Preparation Flow IShape.
+  ///   Preparation Flow Shape.
   /// </summary>
   FlowChartPreparation,
   /// <summary>
-  ///   Manual Input Flow IShape.
+  ///   Manual Input Flow Shape.
   /// </summary>
   FlowChartManualInput,
   /// <summary>
-  ///   Manual Operation Flow IShape.
+  ///   Manual Operation Flow Shape.
   /// </summary>
   FlowChartManualOperation,
   /// <summary>
-  ///   Connector Flow IShape.
+  ///   Connector Flow Shape.
   /// </summary>
   FlowChartConnector,
   /// <summary>
-  ///   Punched Card Flow IShape.
+  ///   Punched Card Flow Shape.
   /// </summary>
   FlowChartPunchedCard,
   /// <summary>
-  ///   Punched Tape Flow IShape.
+  ///   Punched Tape Flow Shape.
   /// </summary>
   FlowChartPunchedTape,
   /// <summary>
-  ///   Summing Junction Flow IShape.
+  ///   Summing Junction Flow Shape.
   /// </summary>
   FlowChartSummingJunction,
   /// <summary>
-  ///   Or Flow IShape.
+  ///   Or Flow Shape.
   /// </summary>
   FlowChartOr,
   /// <summary>
-  ///   Collate Flow IShape.
+  ///   Collate Flow Shape.
   /// </summary>
   FlowChartCollate,
   /// <summary>
-  ///   Sort Flow IShape.
+  ///   Sort Flow Shape.
   /// </summary>
   FlowChartSort,
   /// <summary>
-  ///   Extract Flow IShape.
+  ///   Extract Flow Shape.
   /// </summary>
   FlowChartExtract,
   /// <summary>
-  ///   Merge Flow IShape.
+  ///   Merge Flow Shape.
   /// </summary>
   FlowChartMerge,
   /// <summary>
-  ///   Offline Storage Flow IShape.
+  ///   Offline Storage Flow Shape.
   /// </summary>
   FlowChartOfflineStorage,
   /// <summary>
-  ///   Online Storage Flow IShape.
+  ///   Online Storage Flow Shape.
   /// </summary>
   FlowChartOnlineStorage,
   /// <summary>
-  ///   Magnetic Tape Flow IShape.
+  ///   Magnetic Tape Flow Shape.
   /// </summary>
   FlowChartMagneticTape,
   /// <summary>
-  ///   Magnetic Disk Flow IShape.
+  ///   Magnetic Disk Flow Shape.
   /// </summary>
   FlowChartMagneticDisk,
   /// <summary>
-  ///   Magnetic Drum Flow IShape.
+  ///   Magnetic Drum Flow Shape.
   /// </summary>
   FlowChartMagneticDrum,
   /// <summary>
-  ///   Display Flow IShape.
+  ///   Display Flow Shape.
   /// </summary>
   FlowChartDisplay,
   /// <summary>
-  ///   Delay Flow IShape.
+  ///   Delay Flow Shape.
   /// </summary>
   FlowChartDelay,
   /// <summary>
-  ///   Alternate Process Flow IShape.
+  ///   Alternate Process Flow Shape.
   /// </summary>
   FlowChartAlternateProcess,
   /// <summary>
-  ///   Off-IPage Connector Flow IShape.
+  ///   Off-IPage Connector Flow Shape.
   /// </summary>
   FlowChartOffpageConnector,
   /// <summary>
-  ///   Blank Button IShape.
+  ///   Blank Button Shape.
   /// </summary>
   ActionButtonBlank,
   /// <summary>
-  ///   Home Button IShape.
+  ///   Home Button Shape.
   /// </summary>
   ActionButtonHome,
   /// <summary>
-  ///   Help Button IShape.
+  ///   Help Button Shape.
   /// </summary>
   ActionButtonHelp,
   /// <summary>
-  ///   Information Button IShape.
+  ///   Information Button Shape.
   /// </summary>
   ActionButtonInformation,
   /// <summary>
-  ///   Forward or Next Button IShape.
+  ///   Forward or Next Button Shape.
   /// </summary>
   ActionButtonForwardNext,
   /// <summary>
-  ///   Back or Previous Button IShape.
+  ///   Back or Previous Button Shape.
   /// </summary>
   ActionButtonBackPrevious,
   /// <summary>
-  ///   End Button IShape.
+  ///   End Button Shape.
   /// </summary>
   ActionButtonEnd,
   /// <summary>
-  ///   Beginning Button IShape.
+  ///   Beginning Button Shape.
   /// </summary>
   ActionButtonBeginning,
   /// <summary>
-  ///   Return Button IShape.
+  ///   Return Button Shape.
   /// </summary>
   ActionButtonReturn,
   /// <summary>
-  ///   IDocument Button IShape.
+  ///   IDocument Button Shape.
   /// </summary>
   ActionButtonDocument,
   /// <summary>
-  ///   Sound Button IShape.
+  ///   Sound Button Shape.
   /// </summary>
   ActionButtonSound,
   /// <summary>
-  ///   Movie Button IShape.
+  ///   Movie Button Shape.
   /// </summary>
   ActionButtonMovie,
   /// <summary>
-  ///   Gear 6 IShape.
+  ///   Gear 6 Shape.
   /// </summary>
   Gear6,
   /// <summary>
-  ///   Gear 9 IShape.
+  ///   Gear 9 Shape.
   /// </summary>
   Gear9,
   /// <summary>
-  ///   Funnel IShape.
+  ///   Funnel Shape.
   /// </summary>
   Funnel,
   /// <summary>
-  ///   Plus Math IShape.
+  ///   Plus Math Shape.
   /// </summary>
   MathPlus,
   /// <summary>
-  ///   Minus Math IShape.
+  ///   Minus Math Shape.
   /// </summary>
   MathMinus,
   /// <summary>
-  ///   Multiply Math IShape.
+  ///   Multiply Math Shape.
   /// </summary>
   MathMultiply,
   /// <summary>
-  ///   Divide Math IShape.
+  ///   Divide Math Shape.
   /// </summary>
   MathDivide,
   /// <summary>
-  ///   Equal Math IShape.
+  ///   Equal Math Shape.
   /// </summary>
   MathEqual,
   /// <summary>
-  ///   Not Equal Math IShape.
+  ///   Not Equal Math Shape.
   /// </summary>
   MathNotEqual,
   /// <summary>
-  ///   Corner Tabs IShape.
+  ///   Corner Tabs Shape.
   /// </summary>
   CornerTabs,
   /// <summary>
-  ///   Square Tabs IShape.
+  ///   Square Tabs Shape.
   /// </summary>
   SquareTabs,
   /// <summary>
-  ///   Plaque Tabs IShape.
+  ///   Plaque Tabs Shape.
   /// </summary>
   PlaqueTabs,
   /// <summary>
-  ///   IChart X IShape.
+  ///   Chart X Shape.
   /// </summary>
   ChartX,
   /// <summary>
-  ///   IChart Star IShape.
+  ///   Chart Star Shape.
   /// </summary>
   ChartStar,
   /// <summary>
-  ///   IChart Plus IShape.
+  ///   Chart Plus Shape.
   /// </summary>
   ChartPlus
 }

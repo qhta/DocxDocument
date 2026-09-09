@@ -59,7 +59,7 @@ public static class OpenXmlElementMapper
   /// <param name="throwIfMultiple">Indicates whether to throw an exception if multiple model element types are found for the specified OpenXml type.</param>
   /// <returns>The corresponding model element type, or null if multiple types are found and throwIfMultiple is false.</returns>
   /// <exception cref="ApplicationException"></exception>
-  public static Type? GetModelElementType(Type openXmlType, bool throwIfMultiple = true)
+  public static Type GetModelElementType(Type openXmlType, bool throwIfMultiple = true)
   {
     if (OpenXml2ModelElementTypeMapping.TryGetValue(openXmlType, out var modelTypes))
     {
@@ -69,7 +69,7 @@ public static class OpenXmlElementMapper
         throw new ApplicationException($"Multiple model element types found for OpenXml type {openXmlType.FullName}: {string.Join(", ", modelTypes.Select(t => t.FullName))}");
       return modelTypes.First();
     }
-    return null;
+    throw new ApplicationException($"No model element type found for OpenXml type {openXmlType.FullName}");
   }
   
   /// <summary>

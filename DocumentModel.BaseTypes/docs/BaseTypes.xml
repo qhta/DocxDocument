@@ -10375,6 +10375,49 @@
             </para>
             </remarks>
         </member>
+        <member name="T:DocumentModel.IColor">
+            <summary>
+            Full color interface, supporting both RGB and theme colors.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.IColor.ARGB">
+            <summary>A value of the color as uint. The value is in the format 0xAARRGGBB,
+            where AA represents the alpha channel, RR represents the red channel, GG represents the green channel, and BB represents the blue channel.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.IColor.RGBAComponents">
+            <summary>
+            Red, green, blue, and alpha components of the color as a tuple of double values between 0 and 1.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.IColor.HSLAComponents">
+            <summary>
+            Hue, saturation, luminance, and alpha components of the color as a tuple of double values between 0 and 1.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.IColorTransformation">
+            <summary>
+            Represents a color transformation that can be applied to a color.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.IColorTransformation.Transform(DocumentModel.IColor)">
+            <summary>
+            Transforms the specified source color according to the transformation defined by the implementation of this interface.
+            </summary>
+            <param name="sourceColor">The source color to be transformed.</param>
+            <returns>The transformed color.</returns>
+        </member>
+        <member name="T:DocumentModel.INamedColor">
+            <summary>
+            Interface representing a color that can be specified by name.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.INamedColor.Name">
+            <summary>
+            Gets or sets the name of color. May be used to specify a color by name, such as "red", "blue", etc.
+            The actual interpretation of the name depends on the context in which it is used and may be mapped to a specific RGB value or theme color.
+            </summary>
+        </member>
         <member name="T:DocumentModel.IPercentage">
             <summary>
             Interface representing a percentage value, providing access to both the integer percentage and its decimal factor representation.
@@ -10397,6 +10440,51 @@
             Gets the factor in double form represented by this instance (e.g., 0.5 for 50%).
             </summary>
             <returns>The double representation of the percentage value as a factor.</returns> 
+        </member>
+        <member name="T:DocumentModel.ITintableColor">
+            <summary>
+            Interface representing a color that can be tinted or shaded, providing properties to get or set the tint and shade values of the color.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ITintableColor.Tint">
+            <summary>
+            Gets or sets the tint value of the color. The tint is a double value that represents the amount of white or black added to the color.
+            </summary>
+        </member>
+        <member name="P:DocumentModel.ITintableColor.Shade">
+            <summary>
+            Gets or sets the shade value of the color. The shade is a double value that represents the amount of black added to the color.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ITintableColor.GetEffectiveColor">
+            <summary>
+            Evaluates and returns the effective color after applying color transformations to the original color.
+            </summary>
+            <returns>The effective color after transformations.</returns>
+        </member>
+        <member name="T:DocumentModel.ITransformableColor">
+            <summary>
+            Interface representing a color that can be transformed by a collection of transformations.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.ITransformableColor.AddTransformation(DocumentModel.IColorTransformation)">
+            <summary>
+            Adds a transformation to the color.
+            </summary>
+            <param name="transformation">The transformation to add.</param>
+            <returns>True if the transformation was added successfully; otherwise, false.</returns>
+        </member>
+        <member name="M:DocumentModel.ITransformableColor.GetTransformations">
+            <summary>
+            Returns a collection of transformations applied to the color.
+            </summary>
+            <returns>A collection of transformations.</returns>
+        </member>
+        <member name="M:DocumentModel.ITransformableColor.GetEffectiveColor">
+            <summary>
+            Evaluates and returns the effective color after applying color transformations to the original color.
+            </summary>
+            <returns>The effective color after transformations.</returns>
         </member>
         <member name="T:DocumentModel.IXmlSerializableObject">
             <summary>

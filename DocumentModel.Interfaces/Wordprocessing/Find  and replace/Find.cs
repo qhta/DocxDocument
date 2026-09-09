@@ -106,7 +106,7 @@ public partial interface IFind : IModelObject
   /// Returns a <see cref="Frame"/> object that represents the frame formatting for the specified style or find-and-replace operation.
   /// </summary>
   /// <seealso cref="http://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.find.frame?view=word-pia"/>
-  public IFrame Frame { get; }
+  public Frame Frame { get; }
 
   /// <summary>
   /// Returns or sets what happens if the end or beginning of the document is reached during the search, or if the text isn't found in the specified selection or range.

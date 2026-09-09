@@ -26798,12 +26798,12 @@
             See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msoautoshapetype?view=office-pia` for Office interop details.
             </remarks>
         </member>
-        <member name="F:DocumentModel.Drawings.AutoShapeType.IRectangle">
+        <member name="F:DocumentModel.Drawings.AutoShapeType.Rectangle">
             <summary>
             Return value only; indicates a combination of the other states.
             </summary>
             <summary>
-            IRectangle.
+            Rectangle.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.AutoShapeType.Parallelogram">
@@ -27586,7 +27586,7 @@
             No description is available.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.AutoShapeType.IFrame">
+        <member name="F:DocumentModel.Drawings.AutoShapeType.Frame">
             <summary>
             No description is available.
             </summary>
@@ -28083,942 +28083,942 @@
         </member>
         <member name="T:DocumentModel.Drawings.BuiltInShapeType">
             <summary>
-              Preset IShape Types
+              Preset Shape Types
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.BuiltInShapeType.ILine">
+        <member name="F:DocumentModel.Drawings.BuiltInShapeType.Line">
             <summary>
-              ILine IShape.
+              Line Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LineInverse">
             <summary>
-              ILine Inverse IShape.
+              Line Inverse Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Triangle">
             <summary>
-              Triangle IShape.
+              Triangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RightTriangle">
             <summary>
-              Right Triangle IShape.
+              Right Triangle Shape.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.BuiltInShapeType.IRectangle">
+        <member name="F:DocumentModel.Drawings.BuiltInShapeType.Rectangle">
             <summary>
-              IRectangle IShape.
+              Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Diamond">
             <summary>
-              Diamond IShape.
+              Diamond Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Parallelogram">
             <summary>
-              Parallelogram IShape.
+              Parallelogram Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Trapezoid">
             <summary>
-              Trapezoid IShape.
+              Trapezoid Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.NonIsoscelesTrapezoid">
             <summary>
-              Non-Isosceles Trapezoid IShape.
+              Non-Isosceles Trapezoid Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Pentagon">
             <summary>
-              Pentagon IShape.
+              Pentagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Hexagon">
             <summary>
-              Hexagon IShape.
+              Hexagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Heptagon">
             <summary>
-              Heptagon IShape.
+              Heptagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Octagon">
             <summary>
-              Octagon IShape.
+              Octagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Decagon">
             <summary>
-              Decagon IShape.
+              Decagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Dodecagon">
             <summary>
-              Dodecagon IShape.
+              Dodecagon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star4">
             <summary>
-              Four Pointed Star IShape.
+              Four Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star5">
             <summary>
-              Five Pointed Star IShape.
+              Five Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star6">
             <summary>
-              Six Pointed Star IShape.
+              Six Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star7">
             <summary>
-              Seven Pointed Star IShape.
+              Seven Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star8">
             <summary>
-              Eight Pointed Star IShape.
+              Eight Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star10">
             <summary>
-              Ten Pointed Star IShape.
+              Ten Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star12">
             <summary>
-              Twelve Pointed Star IShape.
+              Twelve Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star16">
             <summary>
-              Sixteen Pointed Star IShape.
+              Sixteen Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star24">
             <summary>
-              Twenty Four Pointed Star IShape.
+              Twenty Four Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Star32">
             <summary>
-              Thirty Two Pointed Star IShape.
+              Thirty Two Pointed Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RoundRectangle">
             <summary>
-              Round Corner IRectangle IShape.
+              Round Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Round1Rectangle">
             <summary>
-              One Round Corner IRectangle IShape.
+              One Round Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Round2SameRectangle">
             <summary>
-              Two Same-side Round Corner IRectangle IShape.
+              Two Same-side Round Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Round2DiagonalRectangle">
             <summary>
-              Two Diagonal Round Corner IRectangle IShape.
+              Two Diagonal Round Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.SnipRoundRectangle">
             <summary>
-              One Snip One Round Corner IRectangle IShape.
+              One Snip One Round Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Snip1Rectangle">
             <summary>
-              One Snip Corner IRectangle IShape.
+              One Snip Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Snip2SameRectangle">
             <summary>
-              Two Same-side Snip Corner IRectangle IShape.
+              Two Same-side Snip Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Snip2DiagonalRectangle">
             <summary>
-              Two Diagonal Snip Corner IRectangle IShape.
+              Two Diagonal Snip Corner Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Plaque">
             <summary>
-              Plaque IShape.
+              Plaque Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Ellipse">
             <summary>
-              Ellipse IShape.
+              Ellipse Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Teardrop">
             <summary>
-              Teardrop IShape.
+              Teardrop Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.HomePlate">
             <summary>
-              Home Plate IShape.
+              Home Plate Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Chevron">
             <summary>
-              Chevron IShape.
+              Chevron Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.PieWedge">
             <summary>
-              Pie Wedge IShape.
+              Pie Wedge Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Pie">
             <summary>
-              Pie IShape.
+              Pie Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BlockArc">
             <summary>
-              Block Arc IShape.
+              Block Arc Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Donut">
             <summary>
-              Donut IShape.
+              Donut Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.NoSmoking">
             <summary>
-              No Smoking IShape.
+              No Smoking Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RightArrow">
             <summary>
-              Right Arrow IShape.
+              Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftArrow">
             <summary>
-              Left Arrow IShape.
+              Left Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.UpArrow">
             <summary>
-              Up Arrow IShape.
+              Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.DownArrow">
             <summary>
-              Down Arrow IShape.
+              Down Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.StripedRightArrow">
             <summary>
-              Striped Right Arrow IShape.
+              Striped Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.NotchedRightArrow">
             <summary>
-              Notched Right Arrow IShape.
+              Notched Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentUpArrow">
             <summary>
-              Bent Up Arrow IShape.
+              Bent Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftRightArrow">
             <summary>
-              Left Right Arrow IShape.
+              Left Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.UpDownArrow">
             <summary>
-              Up Down Arrow IShape.
+              Up Down Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftUpArrow">
             <summary>
-              Left Up Arrow IShape.
+              Left Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftRightUpArrow">
             <summary>
-              Left Right Up Arrow IShape.
+              Left Right Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.QuadArrow">
             <summary>
-              Quad-Arrow IShape.
+              Quad-Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftArrowCallout">
             <summary>
-              Callout Left Arrow IShape.
+              Callout Left Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RightArrowCallout">
             <summary>
-              Callout Right Arrow IShape.
+              Callout Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.UpArrowCallout">
             <summary>
-              Callout Up Arrow IShape.
+              Callout Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.DownArrowCallout">
             <summary>
-              Callout Down Arrow IShape.
+              Callout Down Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftRightArrowCallout">
             <summary>
-              Callout Left Right Arrow IShape.
+              Callout Left Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.UpDownArrowCallout">
             <summary>
-              Callout Up Down Arrow IShape.
+              Callout Up Down Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.QuadArrowCallout">
             <summary>
-              Callout Quad-Arrow IShape.
+              Callout Quad-Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentArrow">
             <summary>
-              Bent Arrow IShape.
+              Bent Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.UTurnArrow">
             <summary>
-              U-Turn Arrow IShape.
+              U-Turn Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CircularArrow">
             <summary>
-              Circular Arrow IShape.
+              Circular Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftCircularArrow">
             <summary>
-              Left Circular Arrow IShape.
+              Left Circular Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftRightCircularArrow">
             <summary>
-              Left Right Circular Arrow IShape.
+              Left Right Circular Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedRightArrow">
             <summary>
-              Curved Right Arrow IShape.
+              Curved Right Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedLeftArrow">
             <summary>
-              Curved Left Arrow IShape.
+              Curved Left Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedUpArrow">
             <summary>
-              Curved Up Arrow IShape.
+              Curved Up Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedDownArrow">
             <summary>
-              Curved Down Arrow IShape.
+              Curved Down Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.SwooshArrow">
             <summary>
-              Swoosh Arrow IShape.
+              Swoosh Arrow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Cube">
             <summary>
-              Cube IShape.
+              Cube Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Can">
             <summary>
-              Can IShape.
+              Can Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LightningBolt">
             <summary>
-              Lightning Bolt IShape.
+              Lightning Bolt Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Heart">
             <summary>
-              Heart IShape.
+              Heart Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Sun">
             <summary>
-              Sun IShape.
+              Sun Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Moon">
             <summary>
-              Moon IShape.
+              Moon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.SmileyFace">
             <summary>
-              Smiley Face IShape.
+              Smiley Face Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.IrregularSeal1">
             <summary>
-              Irregular Seal 1 IShape.
+              Irregular Seal 1 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.IrregularSeal2">
             <summary>
-              Irregular Seal 2 IShape.
+              Irregular Seal 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FoldedCorner">
             <summary>
-              Folded Corner IShape.
+              Folded Corner Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Bevel">
             <summary>
-              Bevel IShape.
+              Bevel Shape.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.BuiltInShapeType.IFrame">
+        <member name="F:DocumentModel.Drawings.BuiltInShapeType.Frame">
             <summary>
-              IFrame IShape.
+              Frame Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.HalfFrame">
             <summary>
-              Half IFrame IShape.
+              Half Frame Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Corner">
             <summary>
-              Corner IShape.
+              Corner Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.DiagonalStripe">
             <summary>
-              Diagonal Stripe IShape.
+              Diagonal Stripe Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Chord">
             <summary>
-              Chord IShape.
+              Chord Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Arc">
             <summary>
-              Curved Arc IShape.
+              Curved Arc Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftBracket">
             <summary>
-              Left Bracket IShape.
+              Left Bracket Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RightBracket">
             <summary>
-              Right Bracket IShape.
+              Right Bracket Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftBrace">
             <summary>
-              Left Brace IShape.
+              Left Brace Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.RightBrace">
             <summary>
-              Right Brace IShape.
+              Right Brace Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BracketPair">
             <summary>
-              Bracket Pair IShape.
+              Bracket Pair Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BracePair">
             <summary>
-              Brace Pair IShape.
+              Brace Pair Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.StraightConnector1">
             <summary>
-              Straight Connector 1 IShape.
+              Straight Connector 1 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentConnector2">
             <summary>
-              Bent Connector 2 IShape.
+              Bent Connector 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentConnector3">
             <summary>
-              Bent Connector 3 IShape.
+              Bent Connector 3 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentConnector4">
             <summary>
-              Bent Connector 4 IShape.
+              Bent Connector 4 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BentConnector5">
             <summary>
-              Bent Connector 5 IShape.
+              Bent Connector 5 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedConnector2">
             <summary>
-              Curved Connector 2 IShape.
+              Curved Connector 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedConnector3">
             <summary>
-              Curved Connector 3 IShape.
+              Curved Connector 3 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedConnector4">
             <summary>
-              Curved Connector 4 IShape.
+              Curved Connector 4 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CurvedConnector5">
             <summary>
-              Curved Connector 5 IShape.
+              Curved Connector 5 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Callout1">
             <summary>
-              Callout 1 IShape.
+              Callout 1 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Callout2">
             <summary>
-              Callout 2 IShape.
+              Callout 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Callout3">
             <summary>
-              Callout 3 IShape.
+              Callout 3 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentCallout1">
             <summary>
-              Callout 1 IShape.
+              Callout 1 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentCallout2">
             <summary>
-              Callout 2 IShape.
+              Callout 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentCallout3">
             <summary>
-              Callout 3 IShape.
+              Callout 3 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BorderCallout1">
             <summary>
-              Callout 1 with IBorder IShape.
+              Callout 1 with IBorder Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BorderCallout2">
             <summary>
-              Callout 2 with IBorder IShape.
+              Callout 2 with IBorder Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.BorderCallout3">
             <summary>
-              Callout 3 with IBorder IShape.
+              Callout 3 with IBorder Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentBorderCallout1">
             <summary>
-              Callout 1 with IBorder and Accent IShape.
+              Callout 1 with IBorder and Accent Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentBorderCallout2">
             <summary>
-              Callout 2 with IBorder and Accent IShape.
+              Callout 2 with IBorder and Accent Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.AccentBorderCallout3">
             <summary>
-              Callout 3 with IBorder and Accent IShape.
+              Callout 3 with IBorder and Accent Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.WedgeRectangleCallout">
             <summary>
-              Callout Wedge IRectangle IShape.
+              Callout Wedge Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.WedgeRoundRectangleCallout">
             <summary>
-              Callout Wedge Round IRectangle IShape.
+              Callout Wedge Round Rectangle Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.WedgeEllipseCallout">
             <summary>
-              Callout Wedge Ellipse IShape.
+              Callout Wedge Ellipse Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CloudCallout">
             <summary>
-              Callout Cloud IShape.
+              Callout Cloud Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Cloud">
             <summary>
-              Cloud IShape.
+              Cloud Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Ribbon">
             <summary>
-              Ribbon IShape.
+              Ribbon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Ribbon2">
             <summary>
-              Ribbon 2 IShape.
+              Ribbon 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.EllipseRibbon">
             <summary>
-              Ellipse Ribbon IShape.
+              Ellipse Ribbon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.EllipseRibbon2">
             <summary>
-              Ellipse Ribbon 2 IShape.
+              Ellipse Ribbon 2 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.LeftRightRibbon">
             <summary>
-              Left Right Ribbon IShape.
+              Left Right Ribbon Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.VerticalScroll">
             <summary>
-              Vertical Scroll IShape.
+              Vertical Scroll Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.HorizontalScroll">
             <summary>
-              Horizontal Scroll IShape.
+              Horizontal Scroll Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Wave">
             <summary>
-              Wave IShape.
+              Wave Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.DoubleWave">
             <summary>
-              Double Wave IShape.
+              Double Wave Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Plus">
             <summary>
-              Plus IShape.
+              Plus Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartProcess">
             <summary>
-              Process Flow IShape.
+              Process Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartDecision">
             <summary>
-              Decision Flow IShape.
+              Decision Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartInputOutput">
             <summary>
-              Input Output Flow IShape.
+              Input Output Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartPredefinedProcess">
             <summary>
-              Predefined Process Flow IShape.
+              Predefined Process Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartInternalStorage">
             <summary>
-              Internal Storage Flow IShape.
+              Internal Storage Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartDocument">
             <summary>
-              IDocument Flow IShape.
+              IDocument Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartMultidocument">
             <summary>
-              Multi-IDocument Flow IShape.
+              Multi-IDocument Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartTerminator">
             <summary>
-              Terminator Flow IShape.
+              Terminator Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartPreparation">
             <summary>
-              Preparation Flow IShape.
+              Preparation Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartManualInput">
             <summary>
-              Manual Input Flow IShape.
+              Manual Input Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartManualOperation">
             <summary>
-              Manual Operation Flow IShape.
+              Manual Operation Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartConnector">
             <summary>
-              Connector Flow IShape.
+              Connector Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartPunchedCard">
             <summary>
-              Punched Card Flow IShape.
+              Punched Card Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartPunchedTape">
             <summary>
-              Punched Tape Flow IShape.
+              Punched Tape Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartSummingJunction">
             <summary>
-              Summing Junction Flow IShape.
+              Summing Junction Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartOr">
             <summary>
-              Or Flow IShape.
+              Or Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartCollate">
             <summary>
-              Collate Flow IShape.
+              Collate Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartSort">
             <summary>
-              Sort Flow IShape.
+              Sort Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartExtract">
             <summary>
-              Extract Flow IShape.
+              Extract Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartMerge">
             <summary>
-              Merge Flow IShape.
+              Merge Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartOfflineStorage">
             <summary>
-              Offline Storage Flow IShape.
+              Offline Storage Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartOnlineStorage">
             <summary>
-              Online Storage Flow IShape.
+              Online Storage Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartMagneticTape">
             <summary>
-              Magnetic Tape Flow IShape.
+              Magnetic Tape Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartMagneticDisk">
             <summary>
-              Magnetic Disk Flow IShape.
+              Magnetic Disk Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartMagneticDrum">
             <summary>
-              Magnetic Drum Flow IShape.
+              Magnetic Drum Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartDisplay">
             <summary>
-              Display Flow IShape.
+              Display Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartDelay">
             <summary>
-              Delay Flow IShape.
+              Delay Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartAlternateProcess">
             <summary>
-              Alternate Process Flow IShape.
+              Alternate Process Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.FlowChartOffpageConnector">
             <summary>
-              Off-IPage Connector Flow IShape.
+              Off-IPage Connector Flow Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonBlank">
             <summary>
-              Blank Button IShape.
+              Blank Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonHome">
             <summary>
-              Home Button IShape.
+              Home Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonHelp">
             <summary>
-              Help Button IShape.
+              Help Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonInformation">
             <summary>
-              Information Button IShape.
+              Information Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonForwardNext">
             <summary>
-              Forward or Next Button IShape.
+              Forward or Next Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonBackPrevious">
             <summary>
-              Back or Previous Button IShape.
+              Back or Previous Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonEnd">
             <summary>
-              End Button IShape.
+              End Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonBeginning">
             <summary>
-              Beginning Button IShape.
+              Beginning Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonReturn">
             <summary>
-              Return Button IShape.
+              Return Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonDocument">
             <summary>
-              IDocument Button IShape.
+              IDocument Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonSound">
             <summary>
-              Sound Button IShape.
+              Sound Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ActionButtonMovie">
             <summary>
-              Movie Button IShape.
+              Movie Button Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Gear6">
             <summary>
-              Gear 6 IShape.
+              Gear 6 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Gear9">
             <summary>
-              Gear 9 IShape.
+              Gear 9 Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.Funnel">
             <summary>
-              Funnel IShape.
+              Funnel Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathPlus">
             <summary>
-              Plus Math IShape.
+              Plus Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathMinus">
             <summary>
-              Minus Math IShape.
+              Minus Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathMultiply">
             <summary>
-              Multiply Math IShape.
+              Multiply Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathDivide">
             <summary>
-              Divide Math IShape.
+              Divide Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathEqual">
             <summary>
-              Equal Math IShape.
+              Equal Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.MathNotEqual">
             <summary>
-              Not Equal Math IShape.
+              Not Equal Math Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.CornerTabs">
             <summary>
-              Corner Tabs IShape.
+              Corner Tabs Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.SquareTabs">
             <summary>
-              Square Tabs IShape.
+              Square Tabs Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.PlaqueTabs">
             <summary>
-              Plaque Tabs IShape.
+              Plaque Tabs Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ChartX">
             <summary>
-              IChart X IShape.
+              Chart X Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ChartStar">
             <summary>
-              IChart Star IShape.
+              Chart Star Shape.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.BuiltInShapeType.ChartPlus">
             <summary>
-              IChart Plus IShape.
+              Chart Plus Shape.
             </summary>
         </member>
         <member name="T:DocumentModel.Drawings.BulletType">
@@ -30832,9 +30832,9 @@
               Circle.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.PathShade.IRectangle">
+        <member name="F:DocumentModel.Drawings.PathShade.Rectangle">
             <summary>
-              IRectangle.
+              Rectangle.
             </summary>
         </member>
         <member name="T:DocumentModel.Drawings.PatternType">
@@ -33164,52 +33164,52 @@
         </member>
         <member name="T:DocumentModel.Drawings.RectangleAlignment">
             <summary>
-              IRectangle Alignments
+              Rectangle Alignments
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.TopLeft">
             <summary>
-              IRectangle Alignment Enum ( Top Left ).
+              Rectangle Alignment Enum ( Top Left ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.Top">
             <summary>
-              IRectangle Alignment Enum ( Top ).
+              Rectangle Alignment Enum ( Top ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.TopRight">
             <summary>
-              IRectangle Alignment Enum ( Top Right ).
+              Rectangle Alignment Enum ( Top Right ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.Left">
             <summary>
-              IRectangle Alignment Enum ( Left ).
+              Rectangle Alignment Enum ( Left ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.Center">
             <summary>
-              IRectangle Alignment Enum ( Center ).
+              Rectangle Alignment Enum ( Center ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.Right">
             <summary>
-              IRectangle Alignment Enum ( Right ).
+              Rectangle Alignment Enum ( Right ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.BottomLeft">
             <summary>
-              IRectangle Alignment Enum ( Bottom Left ).
+              Rectangle Alignment Enum ( Bottom Left ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.Bottom">
             <summary>
-              IRectangle Alignment Enum ( Bottom ).
+              Rectangle Alignment Enum ( Bottom ).
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.RectangleAlignment.BottomRight">
             <summary>
-              IRectangle Alignment Enum ( Bottom Right ).
+              Rectangle Alignment Enum ( Bottom Right ).
             </summary>
         </member>
         <member name="T:DocumentModel.Drawings.RectangleType">
@@ -33994,14 +33994,14 @@
             Callout.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.ShapeType.IChart">
+        <member name="F:DocumentModel.Drawings.ShapeType.Chart">
             <summary>
-            IChart.
+            Chart.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.ShapeType.IComment">
+        <member name="F:DocumentModel.Drawings.ShapeType.Comment">
             <summary>
-            Ink comment.
+            Comment.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.ShapeType.Freeform">
@@ -34024,9 +34024,9 @@
             Form control.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.ShapeType.ILine">
+        <member name="F:DocumentModel.Drawings.ShapeType.Line">
             <summary>
-            ILine.
+            Line.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.ShapeType.LinkedOLEObject">
@@ -34074,9 +34074,9 @@
             Script anchor.
             </summary>
         </member>
-        <member name="F:DocumentModel.Drawings.ShapeType.ITable">
+        <member name="F:DocumentModel.Drawings.ShapeType.Table">
             <summary>
-            ITable.
+            Table.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.ShapeType.Canvas">
@@ -34197,7 +34197,7 @@
         </member>
         <member name="F:DocumentModel.Drawings.SystemColors.WindowFrame">
             <summary>
-              IWindow IFrame System Color.
+              IWindow Frame System Color.
             </summary>
         </member>
         <member name="F:DocumentModel.Drawings.SystemColors.MenuText">

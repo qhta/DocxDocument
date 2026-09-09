@@ -601,7 +601,7 @@ public static class BooleanConverter
 
     var valProp = openXmlElement.GetType().GetProperty("Val");
     if (valProp == null)
-      throw new InvalidOperationException("The Val property is not found in " + openXmlElement.GetType().Name);
+      return true;
 
     var valValue = valProp.GetValue(openXmlElement)!;
     return ConvertFrom(valValue);

@@ -37,7 +37,7 @@ public enum SystemColors
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Drawing.SystemColorValues.Window))]
   Window,
   /// <summary>
-  ///   IWindow IFrame System Color.
+  ///   IWindow Frame System Color.
   /// </summary>
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Drawing.SystemColorValues.WindowFrame))]
   WindowFrame,

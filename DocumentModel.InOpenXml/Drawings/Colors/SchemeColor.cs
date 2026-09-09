@@ -42,7 +42,7 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   {
     DMD.ColorType? colorScheme = null;
     if (this.Index is not null)
-      colorScheme = ParentDocument?.Theme?.ThemeElements?.ColorScheme?.GetColor(this.Index.Value);
+      colorScheme = (this as ModelElement)?.ParentDocument?.Theme?.ThemeElements?.ColorScheme?.GetColor(this.Index.Value);
     return (colorScheme as IColor)?.ARGB ^ 0xFF000000;
 
   }

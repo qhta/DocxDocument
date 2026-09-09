@@ -33,7 +33,7 @@ public class ElementCollectionTest : _AbstractTestClass
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {testMethodName} ---");
     var props = CreateSampleCollection();
-    IModelCollection<DMP.ICustomProperty> modelCollection = props;
+    var modelCollection = props;
 
     var byInt = modelCollection[0];
 
@@ -56,7 +56,7 @@ public class ElementCollectionTest : _AbstractTestClass
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {testMethodName} ---");
     var props = CreateSampleCollection();
-    IModelCollection<DMP.ICustomProperty> modelCollection = props;
+    var modelCollection = props;
 
     var byString = modelCollection["Second"];
 
@@ -83,7 +83,7 @@ public class ElementCollectionTest : _AbstractTestClass
     var testMethodName = GetInvokingMethodName();
     Console.WriteLine($"--- {testMethodName} ---");
     var props = CreateSampleCollection();
-    IModelCollection<DMP.ICustomProperty> modelCollection = props;
+    var modelCollection = props;
     var replacement = new CustomProperty { Name = "Replacement", Value = "Updated" };
 
     try
@@ -120,7 +120,7 @@ public class ElementCollectionTest : _AbstractTestClass
     Console.WriteLine($"--- {testMethodName} ---");
     {
       var props = CreateSampleCollection();
-      IModelCollection<DMP.ICustomProperty> modelCollection = props;
+      var modelCollection = props;
 
       var names = new List<string?>();
       foreach (var item in modelCollection)
@@ -157,7 +157,7 @@ public class ElementCollectionTest : _AbstractTestClass
     Console.WriteLine($"--- {testMethodName} ---");
     {
       var props = CreateSampleCollection();
-      IModelCollection<DMP.ICustomProperty> modelCollection = props;
+      var modelCollection = props;
 
       try
       {
@@ -192,7 +192,7 @@ public class ElementCollectionTest : _AbstractTestClass
     Console.WriteLine($"--- {testMethodName} ---");
     {
       var props = CreateSampleCollection();
-      IModelCollection<DMP.ICustomProperty> modelCollection = props;
+      var modelCollection = props;
 
       try
       {

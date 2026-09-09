@@ -338,7 +338,7 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement to get the target model item type for.</param>
   /// <returns>The target model item type.  </returns>
-  public virtual Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
+  public virtual Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
 
   /// <summary>
   /// Checks if the specified OpenXmlElement should be accepted as a valid source item for this collection.

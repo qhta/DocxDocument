@@ -17,8 +17,8 @@ public enum PathShade
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Drawing.PathShadeValues.Circle))]
   Circle,
   /// <summary>
-  ///   IRectangle.
+  ///   Rectangle.
   /// </summary>
   [OpenXmlEnumValue(nameof(DocumentFormat.OpenXml.Drawing.PathShadeValues.Rectangle))]
-  IRectangle
+  Rectangle
 }

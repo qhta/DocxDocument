@@ -178,7 +178,12 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     {
       var nextElement = sourceCompositeElement.NextElement();
       if (nextElement != null)
-        return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, GetTargetModelItemType(nextElement));
+      {
+        var modelItemType = GetTargetModelItemType(nextElement);
+        if (modelItemType == null)
+          return null;
+        return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
+      }
     }
 
     if (Parent is IDirectAccessElement directAccessElement && directAccessElement.HasDirectAccess)

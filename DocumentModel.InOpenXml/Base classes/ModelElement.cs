@@ -41,6 +41,23 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   }
 
   /// <summary>
+  /// Returns the parent document of the current model element, if it exists. This property traverses the parent hierarchy to find the nearest ancestor that is a DocumentModel.Wordprocessing.Document instance. If no such ancestor exists, it returns null.
+  /// </summary>
+  [XmlIgnore]
+  [NonComparable]
+  public virtual DocumentModel.Wordprocessing.Document? ParentDocument
+  {
+    get
+    {
+      if (Parent is DocumentModel.Wordprocessing.Document document)
+        return document;
+      if (Parent != null)
+        return (Parent as ModelElement)?.ParentDocument;
+      return null;
+    }
+  }
+
+  /// <summary>
   /// Copy data f from the specified other instance to this instance. This method copies all public properties from the other instance to the current instance, and updates the underlying OpenXml element if applicable.
   /// </summary>
   /// <param name="otherInstance"></param>
