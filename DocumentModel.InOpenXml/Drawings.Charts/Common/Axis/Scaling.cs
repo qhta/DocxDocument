@@ -16,7 +16,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   public Double? LogBase
   {
     get => GetElement<Double?, DXDC.LogBase>(ref _LogBase, GetBackstageElement());
-    set => UpdateField(ref _LogBase, value);
+    set => SetProperty(ref _LogBase, value);
   }
   private Double? _LogBase;
 
@@ -28,7 +28,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   public Orientation? Orientation
   {
     get => GetElement<Orientation?, DXDC.Orientation>(ref _Orientation, GetBackstageElement());
-    set => UpdateField(ref _Orientation, value);
+    set => SetProperty(ref _Orientation, value);
   }
   private Orientation? _Orientation;
 
@@ -40,7 +40,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   public Double? MaxAxisValue
   {
     get => GetElement<Double?, DXDC.MaxAxisValue>(ref _MaxAxisValue, GetBackstageElement());
-    set => UpdateField(ref _MaxAxisValue, value);
+    set => SetProperty(ref _MaxAxisValue, value);
   }
   private Double? _MaxAxisValue;
 
@@ -52,7 +52,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   public Double? MinAxisValue
   {
     get => GetElement<Double?, DXDC.MinAxisValue>(ref _MinAxisValue, GetBackstageElement());
-    set => UpdateField(ref _MinAxisValue, value);
+    set => SetProperty(ref _MinAxisValue, value);
   }
   private Double? _MinAxisValue;
 
@@ -64,7 +64,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

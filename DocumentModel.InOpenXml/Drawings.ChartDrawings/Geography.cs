@@ -38,7 +38,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoProjectionType? ProjectionType
   {
     get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageElement()?.ProjectionType);
-    set => UpdateField(ref _ProjectionType, value);
+    set => SetProperty(ref _ProjectionType, value);
   }
   private GeoProjectionType? _ProjectionType;
 
@@ -50,7 +50,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoMappingLevel? ViewedRegionType
   {
     get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageElement()?.ViewedRegionType);
-    set => UpdateField(ref _ViewedRegionType, value);
+    set => SetProperty(ref _ViewedRegionType, value);
   }
   private GeoMappingLevel? _ViewedRegionType;
 
@@ -62,7 +62,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureLanguage
   {
     get => GetProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
-    set => UpdateField(ref _CultureLanguage, value);
+    set => SetProperty(ref _CultureLanguage, value);
   }
   private string? _CultureLanguage;
 
@@ -74,7 +74,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? CultureRegion
   {
     get => GetProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
-    set => UpdateField(ref _CultureRegion, value);
+    set => SetProperty(ref _CultureRegion, value);
   }
   private string? _CultureRegion;
 
@@ -86,7 +86,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public string? Attribution
   {
     get => GetProperty(ref _Attribution, GetBackstageElement()?.Attribution);
-    set => UpdateField(ref _Attribution, value);
+    set => SetProperty(ref _Attribution, value);
   }
   private string? _Attribution;
 
@@ -98,7 +98,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   public GeoCache? GeoCache
   {
     get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageElement()?.GeoCache);
-    set => UpdateField(ref _GeoCache, value);
+    set => SetProperty(ref _GeoCache, value);
   }
   private GeoCache? _GeoCache;
 }

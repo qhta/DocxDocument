@@ -16,7 +16,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public bool? AlignWithMargins
   {
     get => GetProperty<bool>(ref _AlignWithMargins, GetBackstageElement()?.AlignWithMargins);
-    set => UpdateField(ref _AlignWithMargins, value);
+    set => SetProperty(ref _AlignWithMargins, value);
   }
   private bool? _AlignWithMargins;
 
@@ -28,7 +28,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public bool? DifferentOddEven
   {
     get => GetProperty<bool>(ref _DifferentOddEven, GetBackstageElement()?.DifferentOddEven);
-    set => UpdateField(ref _DifferentOddEven, value);
+    set => SetProperty(ref _DifferentOddEven, value);
   }
   private bool? _DifferentOddEven;
 
@@ -40,7 +40,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public bool? DifferentFirst
   {
     get => GetProperty<bool>(ref _DifferentFirst, GetBackstageElement()?.DifferentFirst);
-    set => UpdateField(ref _DifferentFirst, value);
+    set => SetProperty(ref _DifferentFirst, value);
   }
   private bool? _DifferentFirst;
 
@@ -52,7 +52,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? OddHeader
   {
     get => GetProperty(ref _OddHeader, GetBackstageElement()?.OddHeader);
-    set => UpdateField(ref _OddHeader, value);
+    set => SetProperty(ref _OddHeader, value);
   }
   private string? _OddHeader;
 
@@ -64,7 +64,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? OddFooter
   {
     get => GetProperty(ref _OddFooter, GetBackstageElement()?.OddFooter);
-    set => UpdateField(ref _OddFooter, value);
+    set => SetProperty(ref _OddFooter, value);
   }
   private string? _OddFooter;
 
@@ -76,7 +76,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? EvenHeader
   {
     get => GetProperty(ref _EvenHeader, GetBackstageElement()?.EvenHeader);
-    set => UpdateField(ref _EvenHeader, value);
+    set => SetProperty(ref _EvenHeader, value);
   }
   private string? _EvenHeader;
 
@@ -88,7 +88,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? EvenFooter
   {
     get => GetProperty(ref _EvenFooter, GetBackstageElement()?.EvenFooter);
-    set => UpdateField(ref _EvenFooter, value);
+    set => SetProperty(ref _EvenFooter, value);
   }
   private string? _EvenFooter;
 
@@ -100,7 +100,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? FirstHeader
   {
     get => GetProperty(ref _FirstHeader, GetBackstageElement()?.FirstHeader);
-    set => UpdateField(ref _FirstHeader, value);
+    set => SetProperty(ref _FirstHeader, value);
   }
   private string? _FirstHeader;
 
@@ -112,7 +112,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   public string? FirstFooter
   {
     get => GetProperty(ref _FirstFooter, GetBackstageElement()?.FirstFooter);
-    set => UpdateField(ref _FirstFooter, value);
+    set => SetProperty(ref _FirstFooter, value);
   }
   private string? _FirstFooter;
 }

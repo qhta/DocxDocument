@@ -15,7 +15,7 @@ public partial class Contributor : ModelElement<DXB.Person>
  public string? First
  {
    get => GetElement<string?, DXB.First>(ref _First, GetBackstageElement());
-   set => UpdateField(ref _First, value);
+   set => SetProperty(ref _First, value);
  }
  private string? _First;
 
@@ -27,7 +27,7 @@ public partial class Contributor : ModelElement<DXB.Person>
  public string? Middle
  {
    get => GetElement<string?, DXB.Middle>(ref _Middle, GetBackstageElement());
-   set => UpdateField(ref _Middle, value);
+   set => SetProperty(ref _Middle, value);
  }
  private string? _Middle;
 
@@ -39,7 +39,7 @@ public partial class Contributor : ModelElement<DXB.Person>
  public string? Last
  {
    get => GetElement<string?, DXB.Last>(ref _Last, GetBackstageElement());
-   set => UpdateField(ref _Last, value);
+   set => SetProperty(ref _Last, value);
  }
  private string? _Last;
 
@@ -50,7 +50,7 @@ public partial class Contributor : ModelElement<DXB.Person>
  public string? Suffix
  {
    get => _Suffix;
-   set => UpdateField(ref _Suffix, value);
+   set => SetProperty(ref _Suffix, value);
  }
  private string? _Suffix;
 
@@ -61,7 +61,7 @@ public partial class Contributor : ModelElement<DXB.Person>
  public string? Corporate
  {
    get => _Corporate;
-   set => UpdateField(ref _Corporate, value);
+   set => SetProperty(ref _Corporate, value);
  }
  private string? _Corporate;
 

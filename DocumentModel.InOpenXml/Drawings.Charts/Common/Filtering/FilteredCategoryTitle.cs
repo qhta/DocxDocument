@@ -16,7 +16,7 @@ public partial class FilteredCategoryTitle : ModelElement<DXO13DC.FilteredCatego
  public AxisDataSourceType? AxisDataSourceType
  {
    get => GetProperty(ref _AxisDataSourceType, GetBackstageElement()?.AxisDataSourceType);
-   set => UpdateField(ref _AxisDataSourceType, value);
+   set => SetProperty(ref _AxisDataSourceType, value);
  }
  private AxisDataSourceType? _AxisDataSourceType;
 }

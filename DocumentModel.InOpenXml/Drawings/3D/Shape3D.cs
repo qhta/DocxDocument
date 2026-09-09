@@ -16,7 +16,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public Int64? Z
   {
     get => GetProperty<Int64>(ref _Z, GetBackstageElement()?.Z);
-    set => UpdateField(ref _Z, value);
+    set => SetProperty(ref _Z, value);
   }
   private Int64? _Z;
 
@@ -28,7 +28,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public Int64? ExtrusionHeight
   {
     get => GetProperty<Int64>(ref _ExtrusionHeight, GetBackstageElement()?.ExtrusionHeight);
-    set => UpdateField(ref _ExtrusionHeight, value);
+    set => SetProperty(ref _ExtrusionHeight, value);
   }
   private Int64? _ExtrusionHeight;
 
@@ -40,7 +40,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public Int64? ContourWidth
   {
     get => GetProperty<Int64>(ref _ContourWidth, GetBackstageElement()?.ContourWidth);
-    set => UpdateField(ref _ContourWidth, value);
+    set => SetProperty(ref _ContourWidth, value);
   }
   private Int64? _ContourWidth;
 
@@ -52,7 +52,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public PresetMaterial? PresetMaterial
   {
     get => GetProperty<PresetMaterial>(ref _PresetMaterial, GetBackstageElement()?.PresetMaterial);
-    set => UpdateField(ref _PresetMaterial, value);
+    set => SetProperty(ref _PresetMaterial, value);
   }
   private PresetMaterial? _PresetMaterial;
 
@@ -64,7 +64,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public Bevel? BevelTop
   {
     get => GetProperty<Bevel>(ref _BevelTop, GetBackstageElement()?.BevelTop);
-    set => UpdateField(ref _BevelTop, value);
+    set => SetProperty(ref _BevelTop, value);
   }
   private Bevel? _BevelTop;
 
@@ -76,7 +76,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public Bevel? BevelBottom
   {
     get => GetProperty<Bevel>(ref _BevelBottom, GetBackstageElement()?.BevelBottom);
-    set => UpdateField(ref _BevelBottom, value);
+    set => SetProperty(ref _BevelBottom, value);
   }
   private Bevel? _BevelBottom;
 
@@ -88,7 +88,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public ExtrusionColor? ExtrusionColor
   {
     get => GetProperty<ExtrusionColor>(ref _ExtrusionColor, GetBackstageElement()?.ExtrusionColor);
-    set => UpdateField(ref _ExtrusionColor, value);
+    set => SetProperty(ref _ExtrusionColor, value);
   }
   private ExtrusionColor? _ExtrusionColor;
 
@@ -100,7 +100,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public ContourColor? ContourColor
   {
     get => GetProperty<ContourColor>(ref _ContourColor, GetBackstageElement()?.ContourColor);
-    set => UpdateField(ref _ContourColor, value);
+    set => SetProperty(ref _ContourColor, value);
   }
   private ContourColor? _ContourColor;
 
@@ -112,7 +112,7 @@ public partial class Shape3D: ModelElement<DXDD.Shape3D>, IExtendableElement
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

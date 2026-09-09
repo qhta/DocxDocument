@@ -17,7 +17,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public Layout? Layout
   {
     get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageElement());
-    set => UpdateField(ref _Layout, value);
+    set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
 
@@ -29,7 +29,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public ChartText? ChartText
   {
     get => GetElement<ChartText, DXDC.ChartText>(ref _ChartText, GetBackstageElement());
-    set => UpdateField(ref _ChartText, value);
+    set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
 
@@ -41,7 +41,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public NumberingFormat? NumberingFormat
   {
     get => GetElement<NumberingFormat, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
-    set => UpdateField(ref _NumberingFormat, value);
+    set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberingFormat? _NumberingFormat;
 
@@ -53,7 +53,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 
@@ -65,7 +65,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public TextProperties? TextProperties
   {
     get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
-    set => UpdateField(ref _TextProperties, value);
+    set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
 
@@ -77,7 +77,7 @@ public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

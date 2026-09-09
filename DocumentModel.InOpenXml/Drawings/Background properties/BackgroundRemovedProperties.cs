@@ -17,7 +17,7 @@ public partial class BackgroundRemovedProperties: ModelElement<DXO21DL.Backgroun
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

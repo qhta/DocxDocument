@@ -15,7 +15,7 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   public Int32? Left
   {
     get => GetProperty(ref _Left, GetBackstageElement()?.Left);
-    set => UpdateField(ref _Left, value);
+    set => SetProperty(ref _Left, value);
   }
   private Int32? _Left;
 
@@ -27,7 +27,7 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   public Int32? Top
   {
     get => GetProperty(ref _Top, GetBackstageElement()?.Top);
-    set => UpdateField(ref _Top, value);
+    set => SetProperty(ref _Top, value);
   }
   private Int32? _Top;
 
@@ -39,7 +39,7 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   public Int32? Right
   {
     get => GetProperty(ref _Right, GetBackstageElement()?.Right);
-    set => UpdateField(ref _Right, value);
+    set => SetProperty(ref _Right, value);
   }
   private Int32? _Right;
 
@@ -51,7 +51,7 @@ public partial class RelativeRectangleType : ModelElement<DXD.RelativeRectangleT
   public Int32? Bottom
   {
     get => GetProperty(ref _Bottom, GetBackstageElement()?.Bottom);
-    set => UpdateField(ref _Bottom, value);
+    set => SetProperty(ref _Bottom, value);
   }
   private Int32? _Bottom;
 }

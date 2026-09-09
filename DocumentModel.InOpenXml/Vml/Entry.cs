@@ -16,7 +16,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   public Int32? New
   {
     get => GetProperty<int>(ref _New, GetBackstageElement()?.New);
-    set => UpdateField(ref _New, value);
+    set => SetProperty(ref _New, value);
   }
   private Int32? _New;
 
@@ -28,7 +28,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   public Int32? Old
   {
     get => GetProperty<int>(ref _Old, GetBackstageElement()?.Old);
-    set => UpdateField(ref _Old, value);
+    set => SetProperty(ref _Old, value);
   }
   private Int32? _Old;
 }

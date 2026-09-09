@@ -15,7 +15,7 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  public Int32? Hue
  {
    get => GetProperty(ref _Hue, GetBackstageElement()?.Hue);
-   set => UpdateField(ref _Hue, value);
+   set => SetProperty(ref _Hue, value);
  }
  private Int32? _Hue;
 
@@ -27,7 +27,7 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  public Int32? Amount
  {
    get => GetProperty(ref _Amount, GetBackstageElement()?.Amount);
-   set => UpdateField(ref _Amount, value);
+   set => SetProperty(ref _Amount, value);
  }
  private Int32? _Amount;
 }

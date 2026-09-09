@@ -17,7 +17,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   public NumLevel? NumberingLevelReference
   {
     get => GetProperty<NumLevel>(ref _NumberingLevelReference, GetBackstageElement()?.NumberingLevelReference);
-    set => UpdateField(ref _NumberingLevelReference, value);
+    set => SetProperty(ref _NumberingLevelReference, value);
   }
   private NumLevel? _NumberingLevelReference;
 
@@ -29,7 +29,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   public Int32? NumberingId
   {
     get => GetProperty<int>(ref _NumberingId, GetBackstageElement()?.NumberingId);
-    set => UpdateField(ref _NumberingId, value);
+    set => SetProperty(ref _NumberingId, value);
   }
   private Int32? _NumberingId;
 
@@ -41,7 +41,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   public NumberingChange? NumberingChange
   {
     get => GetProperty<NumberingChange>(ref _NumberingChange, GetBackstageElement()?.NumberingChange);
-    set => UpdateField(ref _NumberingChange, value);
+    set => SetProperty(ref _NumberingChange, value);
   }
   private NumberingChange? _NumberingChange;
 
@@ -53,7 +53,7 @@ public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
   public Inserted? Inserted
   {
     get => GetProperty<Inserted>(ref _Inserted, GetBackstageElement()?.Inserted);
-    set => UpdateField(ref _Inserted, value);
+    set => SetProperty(ref _Inserted, value);
   }
   private Inserted? _Inserted;
 }

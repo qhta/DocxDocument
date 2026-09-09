@@ -16,7 +16,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public BackgroundFormatting? BackgroundFormatting
   {
     get => GetProperty(ref _BackgroundFormatting, GetBackstageElement()?.BackgroundFormatting);
-    set => UpdateField(ref _BackgroundFormatting, value);
+    set => SetProperty(ref _BackgroundFormatting, value);
   }
   private BackgroundFormatting? _BackgroundFormatting;
 
@@ -28,7 +28,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public WholeFormatting? WholeFormatting
   {
     get => GetProperty(ref _WholeFormatting, GetBackstageElement()?.WholeFormatting);
-    set => UpdateField(ref _WholeFormatting, value);
+    set => SetProperty(ref _WholeFormatting, value);
   }
   private WholeFormatting? _WholeFormatting;
 
@@ -40,7 +40,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public WordprocessingShape? WordprocessingShape
   {
     get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
-    set => UpdateField(ref _WordprocessingShape, value);
+    set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
 
@@ -52,7 +52,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public DocumentModel.Drawings.Pictures.Picture? Picture
   {
     get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
-    set => UpdateField(ref _Picture, value);
+    set => SetProperty(ref _Picture, value);
   }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
@@ -64,7 +64,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public WordprocessingGroup? WordprocessingGroup
   {
     get => GetElement<WordprocessingGroup?, DXO10WDG.WordprocessingGroup>(ref _WordprocessingGroup, GetBackstageElement());
-    set => UpdateField(ref _WordprocessingGroup, value);
+    set => SetProperty(ref _WordprocessingGroup, value);
   }
   private WordprocessingGroup? _WordprocessingGroup;
 
@@ -76,7 +76,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public GraphicFrameType? GraphicFrameType
   {
     get => GetElement<GraphicFrameType?, DXO10WDC.GraphicFrameType>(ref _GraphicFrameType, GetBackstageElement());
-    set => UpdateField(ref _GraphicFrameType, value);
+    set => SetProperty(ref _GraphicFrameType, value);
   }
   private GraphicFrameType? _GraphicFrameType;
 
@@ -88,7 +88,7 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

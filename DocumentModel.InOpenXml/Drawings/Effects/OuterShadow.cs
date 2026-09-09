@@ -15,7 +15,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int64? BlurRadius
   {
     get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
-    set => UpdateField(ref _BlurRadius, value);
+    set => SetProperty(ref _BlurRadius, value);
   }
   private Int64? _BlurRadius;
 
@@ -27,7 +27,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int64? Distance
   {
     get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
-    set => UpdateField(ref _Distance, value);
+    set => SetProperty(ref _Distance, value);
   }
   private Int64? _Distance;
 
@@ -39,7 +39,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int32? Direction
   {
     get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
-    set => UpdateField(ref _Direction, value);
+    set => SetProperty(ref _Direction, value);
   }
   private Int32? _Direction;
 
@@ -51,7 +51,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int32? HorizontalRatio
   {
     get => GetProperty(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
-    set => UpdateField(ref _HorizontalRatio, value);
+    set => SetProperty(ref _HorizontalRatio, value);
   }
   private Int32? _HorizontalRatio;
 
@@ -63,7 +63,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int32? VerticalRatio
   {
     get => GetProperty(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
-    set => UpdateField(ref _VerticalRatio, value);
+    set => SetProperty(ref _VerticalRatio, value);
   }
   private Int32? _VerticalRatio;
 
@@ -75,7 +75,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int32? HorizontalSkew
   {
     get => GetProperty(ref _HorizontalSkew, GetBackstageElement()?.HorizontalSkew);
-    set => UpdateField(ref _HorizontalSkew, value);
+    set => SetProperty(ref _HorizontalSkew, value);
   }
   private Int32? _HorizontalSkew;
 
@@ -87,7 +87,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public Int32? VerticalSkew
   {
     get => GetProperty(ref _VerticalSkew, GetBackstageElement()?.VerticalSkew);
-    set => UpdateField(ref _VerticalSkew, value);
+    set => SetProperty(ref _VerticalSkew, value);
   }
   private Int32? _VerticalSkew;
 
@@ -99,7 +99,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public RectangleAlignment? Alignment
   {
     get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;
 
@@ -111,7 +111,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public bool? RotateWithShape
   {
     get => GetProperty(ref _RotateWithShape, GetBackstageElement()?.RotateWithShape);
-    set => UpdateField(ref _RotateWithShape, value);
+    set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
 
@@ -123,7 +123,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   public ColorType? Color
   {
     get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;
 }

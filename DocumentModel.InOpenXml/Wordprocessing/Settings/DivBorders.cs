@@ -17,7 +17,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   public Border? TopBorder
   {
     get => GetProperty<Border>(ref _TopBorder, GetBackstageElement()?.TopBorder);
-    set => UpdateField(ref _TopBorder, value);
+    set => SetProperty(ref _TopBorder, value);
   }
   private Border? _TopBorder;
 
@@ -29,7 +29,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   public Border? LeftBorder
   {
     get => GetProperty<Border>(ref _LeftBorder, GetBackstageElement()?.LeftBorder);
-    set => UpdateField(ref _LeftBorder, value);
+    set => SetProperty(ref _LeftBorder, value);
   }
   private Border? _LeftBorder;
 
@@ -41,7 +41,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   public Border? BottomBorder
   {
     get => GetProperty<Border>(ref _BottomBorder, GetBackstageElement()?.BottomBorder);
-    set => UpdateField(ref _BottomBorder, value);
+    set => SetProperty(ref _BottomBorder, value);
   }
   private Border? _BottomBorder;
 
@@ -53,7 +53,7 @@ public partial class DivBorders: ModelElement<DXW.DivBorder>
   public Border? RightBorder
   {
     get => GetProperty<Border>(ref _RightBorder, GetBackstageElement()?.RightBorder);
-    set => UpdateField(ref _RightBorder, value);
+    set => SetProperty(ref _RightBorder, value);
   }
   private Border? _RightBorder;
 }

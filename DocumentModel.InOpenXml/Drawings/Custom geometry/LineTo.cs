@@ -16,7 +16,7 @@ public partial class LineTo: ModelElement<DXD.LineTo>
   public AdjustPoint2DType? Point
   {
     get => GetProperty<AdjustPoint2DType>(ref _Point, GetBackstageElement()?.Point);
-    set => UpdateField(ref _Point, value);
+    set => SetProperty(ref _Point, value);
   }
   private AdjustPoint2DType? _Point;
 }

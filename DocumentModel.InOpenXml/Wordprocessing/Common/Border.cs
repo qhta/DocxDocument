@@ -19,7 +19,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public BorderType? Type
   {
     get => _type;
-    set => UpdateField(ref _type, value);
+    set => SetProperty(ref _type, value);
   }
   private BorderType? _type;
 
@@ -32,7 +32,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public string? ArtStyle
   {
     get => _ArtStyle;
-    set => UpdateField(ref _ArtStyle, value);
+    set => SetProperty(ref _ArtStyle, value);
   }
   private string? _ArtStyle;
 
@@ -46,7 +46,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public DMW.WordColor? Color
   {
     get => GetProperty(ref _Color, GetBackstageElement()?.Color);
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private DMW.WordColor? _Color;
 
@@ -58,7 +58,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public Twips? Width
   {
     get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Size);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
 
@@ -70,7 +70,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public Twips? Space
   {
     get => GetProperty<Twips>(ref _Space, GetBackstageElement()?.Space);
-    set => UpdateField(ref _Space, value);
+    set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
 
@@ -82,7 +82,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public bool? Shadow
   {
     get => GetProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
-    set => UpdateField(ref _Shadow, value);
+    set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;
 
@@ -94,7 +94,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   public bool? Frame
   {
     get => GetProperty<bool>(ref _Frame, GetBackstageElement()?.Frame);
-    set => UpdateField(ref _Frame, value);
+    set => SetProperty(ref _Frame, value);
   }
   private bool? _Frame;
 

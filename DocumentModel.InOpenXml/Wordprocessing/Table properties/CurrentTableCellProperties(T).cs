@@ -19,7 +19,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
     get => GetProperty(ref _ConditionalFormatStyle, GetBackstageElement(),"ConditionalFormatStyle");
-    set => UpdateField(ref _ConditionalFormatStyle, value);
+    set => SetProperty(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 
@@ -31,7 +31,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public TableMeasure? TableCellWidth
   {
     get => GetProperty(ref _TableCellWidth, GetBackstageElement(),"TableCellWidth");
-    set => UpdateField(ref _TableCellWidth, value);
+    set => SetProperty(ref _TableCellWidth, value);
   }
   private TableMeasure? _TableCellWidth;
 
@@ -43,7 +43,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public Int32? GridSpan
   {
     get => GetProperty(ref _GridSpan, GetBackstageElement(),"GridSpan");
-    set => UpdateField(ref _GridSpan, value);
+    set => SetProperty(ref _GridSpan, value);
   }
   private Int32? _GridSpan;
 
@@ -55,7 +55,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public MergedCell? HorizontalMerge
   {
     get => GetProperty(ref _HorizontalMerge, GetBackstageElement(),"HorizontalMerge");
-    set => UpdateField(ref _HorizontalMerge, value);
+    set => SetProperty(ref _HorizontalMerge, value);
   }
   private MergedCell? _HorizontalMerge;
 
@@ -67,7 +67,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public MergedCell? VerticalMerge
   {
     get => GetProperty(ref _VerticalMerge, GetBackstageElement(),"VerticalMerge");
-    set => UpdateField(ref _VerticalMerge, value);
+    set => SetProperty(ref _VerticalMerge, value);
   }
   private MergedCell? _VerticalMerge;
 
@@ -79,7 +79,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public TableCellBorders? TableCellBorders
   {
     get => GetProperty(ref _TableCellBorders, GetBackstageElement(),"TableCellBorders");
-    set => UpdateField(ref _TableCellBorders, value);
+    set => SetProperty(ref _TableCellBorders, value);
   }
   private TableCellBorders? _TableCellBorders;
 
@@ -91,7 +91,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public TextDirection? TextDirection
   {
     get => GetProperty(ref _TextDirection, GetBackstageElement(),"TextDirection");
-    set => UpdateField(ref _TextDirection, value);
+    set => SetProperty(ref _TextDirection, value);
   }
   private TextDirection? _TextDirection;
 
@@ -103,7 +103,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public bool? TableCellFitText
   {
     get => GetProperty(ref _TableCellFitText, GetBackstageElement(),"TableCellFitText");
-    set => UpdateField(ref _TableCellFitText, value);
+    set => SetProperty(ref _TableCellFitText, value);
   }
   private bool? _TableCellFitText;
 
@@ -115,7 +115,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public bool? HideMark
   {
     get => GetProperty(ref _HideMark, GetBackstageElement(),"HideMark");
-    set => UpdateField(ref _HideMark, value);
+    set => SetProperty(ref _HideMark, value);
   }
   private bool? _HideMark;
 
@@ -127,7 +127,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public CellInsertion? CellInsertion
   {
     get => GetElement<CellInsertion?, DXW.TableCellProperties>(ref _CellInsertion, GetBackstageElement());
-    set => UpdateField(ref _CellInsertion, value);
+    set => SetProperty(ref _CellInsertion, value);
   }
   private CellInsertion? _CellInsertion;
 
@@ -139,7 +139,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public CellDeletion? CellDeletion
   {
     get => GetElement<CellDeletion?, DXW.TableCellProperties>(ref _CellDeletion, GetBackstageElement());
-    set => UpdateField(ref _CellDeletion, value);
+    set => SetProperty(ref _CellDeletion, value);
   }
   private CellDeletion? _CellDeletion;
 
@@ -151,7 +151,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   public CellMerge? CellMerge
   {
     get => GetElement<CellMerge?, DXW.TableCellProperties>(ref _CellMerge, GetBackstageElement());
-    set => UpdateField(ref _CellMerge, value);
+    set => SetProperty(ref _CellMerge, value);
   }
   private CellMerge? _CellMerge;
 }

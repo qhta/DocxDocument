@@ -17,7 +17,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoGrouping
   {
     get => GetProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
-    set => UpdateField(ref _NoGrouping, value);
+    set => SetProperty(ref _NoGrouping, value);
   }
   private bool? _NoGrouping;
 
@@ -29,7 +29,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoSelection
   {
     get => GetProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
-    set => UpdateField(ref _NoSelection, value);
+    set => SetProperty(ref _NoSelection, value);
   }
   private bool? _NoSelection;
 
@@ -41,7 +41,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoRotation
   {
     get => GetProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
-    set => UpdateField(ref _NoRotation, value);
+    set => SetProperty(ref _NoRotation, value);
   }
   private bool? _NoRotation;
 
@@ -53,7 +53,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeAspect
   {
     get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
-    set => UpdateField(ref _NoChangeAspect, value);
+    set => SetProperty(ref _NoChangeAspect, value);
   }
   private bool? _NoChangeAspect;
 
@@ -65,7 +65,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoMove
   {
     get => GetProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
-    set => UpdateField(ref _NoMove, value);
+    set => SetProperty(ref _NoMove, value);
   }
   private bool? _NoMove;
 
@@ -77,7 +77,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoResize
   {
     get => GetProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
-    set => UpdateField(ref _NoResize, value);
+    set => SetProperty(ref _NoResize, value);
   }
   private bool? _NoResize;
 
@@ -89,7 +89,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoEditPoints
   {
     get => GetProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
-    set => UpdateField(ref _NoEditPoints, value);
+    set => SetProperty(ref _NoEditPoints, value);
   }
   private bool? _NoEditPoints;
 
@@ -101,7 +101,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoAdjustHandles
   {
     get => GetProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
-    set => UpdateField(ref _NoAdjustHandles, value);
+    set => SetProperty(ref _NoAdjustHandles, value);
   }
   private bool? _NoAdjustHandles;
 
@@ -113,7 +113,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeArrowheads
   {
     get => GetProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
-    set => UpdateField(ref _NoChangeArrowheads, value);
+    set => SetProperty(ref _NoChangeArrowheads, value);
   }
   private bool? _NoChangeArrowheads;
 
@@ -125,7 +125,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public bool? NoChangeShapeType
   {
     get => GetProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
-    set => UpdateField(ref _NoChangeShapeType, value);
+    set => SetProperty(ref _NoChangeShapeType, value);
   }
   private bool? _NoChangeShapeType;
 
@@ -137,7 +137,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

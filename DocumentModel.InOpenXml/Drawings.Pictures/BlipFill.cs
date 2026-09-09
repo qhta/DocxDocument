@@ -17,7 +17,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public UInt32? Dpi
   {
     get => GetProperty<uint>(ref _Dpi, GetBackstageElement()?.Dpi);
-    set => UpdateField(ref _Dpi, value);
+    set => SetProperty(ref _Dpi, value);
   }
   private UInt32? _Dpi;
 
@@ -29,7 +29,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public bool? RotateWithShape
   {
     get => GetProperty<bool>(ref _RotateWithShape, GetBackstageElement()?.RotateWithShape);
-    set => UpdateField(ref _RotateWithShape, value);
+    set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
 
@@ -41,7 +41,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public Blip? Blip
   {
     get => GetProperty<Blip>(ref _Blip, GetBackstageElement()?.Blip);
-    set => UpdateField(ref _Blip, value);
+    set => SetProperty(ref _Blip, value);
   }
   private Blip? _Blip;
 
@@ -53,7 +53,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public RelativeRectangleType? SourceRectangle
   {
     get => GetProperty<RelativeRectangleType>(ref _SourceRectangle, GetBackstageElement()?.SourceRectangle);
-    set => UpdateField(ref _SourceRectangle, value);
+    set => SetProperty(ref _SourceRectangle, value);
   }
   private RelativeRectangleType? _SourceRectangle;
 
@@ -65,7 +65,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public Tile? Tile
   {
     get => GetElement<Tile?, DXD.Tile>(ref _Tile, GetBackstageElement());
-    set => UpdateField(ref _Tile, value);
+    set => SetProperty(ref _Tile, value);
   }
   private Tile? _Tile;
 
@@ -77,7 +77,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   public Stretch? Stretch
   {
     get => GetElement<Stretch?, DXD.Stretch>(ref _Stretch, GetBackstageElement());
-    set => UpdateField(ref _Stretch, value);
+    set => SetProperty(ref _Stretch, value);
   }
   private Stretch? _Stretch;
 }

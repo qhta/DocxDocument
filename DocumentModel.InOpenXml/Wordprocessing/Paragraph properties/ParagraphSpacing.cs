@@ -25,7 +25,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   public Twips? Distance
   {
     get => _distance;
-    set => UpdateField(ref _distance, value);
+    set => SetProperty(ref _distance, value);
   }
   private Twips? _distance;
 
@@ -37,7 +37,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   public Int32? Lines
   {
     get => _Lines;
-    set => UpdateField(ref _Lines, value);
+    set => SetProperty(ref _Lines, value);
   }
   private Int32? _Lines;
 
@@ -49,7 +49,7 @@ public partial class ParagraphSpacing : ModelElement //<DXW.SpacingBeforeOrAfter
   public bool? AutoSpacing
   {
     get => _AutoSpacing;
-    set => UpdateField(ref _AutoSpacing, value);
+    set => SetProperty(ref _AutoSpacing, value);
   }
   private bool? _AutoSpacing;
 

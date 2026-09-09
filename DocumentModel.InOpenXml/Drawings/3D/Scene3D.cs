@@ -15,7 +15,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   public Camera? Camera
   {
     get => GetProperty(ref _Camera, GetBackstageElement()?.Camera);
-    set => UpdateField(ref _Camera, value);
+    set => SetProperty(ref _Camera, value);
   }
   private Camera? _Camera;
 
@@ -27,7 +27,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   public LightRig? LightRig
   {
     get => GetProperty(ref _LightRig, GetBackstageElement()?.LightRig);
-    set => UpdateField(ref _LightRig, value);
+    set => SetProperty(ref _LightRig, value);
   }
   private LightRig? _LightRig;
 
@@ -39,7 +39,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   public Backdrop? Backdrop
   {
     get => _Backdrop;
-    set => UpdateField(ref _Backdrop, value);
+    set => SetProperty(ref _Backdrop, value);
   }
   private Backdrop? _Backdrop;
 
@@ -51,7 +51,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   public ExtensionList? ExtensionList
   {
     get => _ExtensionList;
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

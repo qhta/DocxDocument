@@ -64,8 +64,7 @@ public static class OpenXmlElementConverter
     if (openXmlType == modelType)
       return openXmlElement;
 
-    if (OpenXmlModelConverter.ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out var convertDelegate)
-        || OpenXmlModelConverter.ConvertFromOpenXmlDelegates.TryGetValue(modelType, out convertDelegate))
+    if (OpenXmlModelConverter.ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out var convertDelegate))
     {
       return convertDelegate(openXmlElement, modelType)!;
     }

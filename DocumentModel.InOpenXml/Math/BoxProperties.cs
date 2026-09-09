@@ -18,7 +18,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? OperatorEmulator
   {
     get => GetProperty<bool>(ref _OperatorEmulator, GetBackstageElement()?.OperatorEmulator);
-    set => UpdateField(ref _OperatorEmulator, value);
+    set => SetProperty(ref _OperatorEmulator, value);
   }
   private bool? _OperatorEmulator;
 
@@ -30,7 +30,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? NoBreak
   {
     get => GetProperty<bool>(ref _NoBreak, GetBackstageElement()?.NoBreak);
-    set => UpdateField(ref _NoBreak, value);
+    set => SetProperty(ref _NoBreak, value);
   }
   private bool? _NoBreak;
 
@@ -42,7 +42,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? Differential
   {
     get => GetProperty<bool>(ref _Differential, GetBackstageElement()?.Differential);
-    set => UpdateField(ref _Differential, value);
+    set => SetProperty(ref _Differential, value);
   }
   private bool? _Differential;
 
@@ -54,7 +54,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public Break? Break
   {
     get => GetProperty<Break>(ref _Break, GetBackstageElement()?.Break);
-    set => UpdateField(ref _Break, value);
+    set => SetProperty(ref _Break, value);
   }
   private Break? _Break;
 
@@ -66,7 +66,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public bool? Alignment
   {
     get => GetProperty<bool>(ref _Alignment, GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private bool? _Alignment;
 
@@ -78,7 +78,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

@@ -18,7 +18,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   public DocumentModel.Vml.ShapeDefaults? ChildShapeDefaults
   {
     get => GetElement<DMV.ShapeDefaults, DXVO.ShapeDefaults>(ref _ChildShapeDefaults, GetBackstageElement());
-    set => UpdateField(ref _ChildShapeDefaults, value);
+    set => SetProperty(ref _ChildShapeDefaults, value);
   }
   private DocumentModel.Vml.ShapeDefaults? _ChildShapeDefaults;
 
@@ -30,7 +30,7 @@ public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
   public ShapeLayout? ShapeLayout
   {
     get => GetElement<ShapeLayout, DXVO.ShapeLayout>(ref _ShapeLayout, GetBackstageElement());
-    set => UpdateField(ref _ShapeLayout, value);
+    set => SetProperty(ref _ShapeLayout, value);
   }
   private ShapeLayout? _ShapeLayout;
 }

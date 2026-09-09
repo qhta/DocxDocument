@@ -16,7 +16,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   public WordprocessingShape? WordprocessingShape
   {
     get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
-    set => UpdateField(ref _WordprocessingShape, value);
+    set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
 
@@ -28,7 +28,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   public GroupShape? GroupShape
   {
     get => GetElement<GroupShape?, DXD.GroupShape>(ref _GroupShape, GetBackstageElement());
-    set => UpdateField(ref _GroupShape, value);
+    set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
 
@@ -40,7 +40,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   public GraphicFrame? GraphicFrame
   {
     get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
-    set => UpdateField(ref _GraphicFrame, value);
+    set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
 
@@ -52,7 +52,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   public DocumentModel.Drawings.Pictures.Picture? Picture
   {
     get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
-    set => UpdateField(ref _Picture, value);
+    set => SetProperty(ref _Picture, value);
   }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
@@ -64,7 +64,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

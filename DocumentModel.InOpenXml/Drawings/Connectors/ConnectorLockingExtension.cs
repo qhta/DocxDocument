@@ -16,7 +16,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   public Graphic? Graphic
   {
     get => GetElement<Graphic?, DXD.Graphic>(ref _Graphic, GetBackstageElement());
-    set => UpdateField(ref _Graphic, value);
+    set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;
 
@@ -28,7 +28,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   public UriString? Uri
   {
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }

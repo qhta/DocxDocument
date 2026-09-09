@@ -21,7 +21,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ShowPhantom
   {
     get => GetProperty<bool>(ref _ShowPhantom, GetBackstageElement()?.ShowPhantom);
-    set => UpdateField(ref _ShowPhantom, value);
+    set => SetProperty(ref _ShowPhantom, value);
   }
   private bool? _ShowPhantom;
 
@@ -38,7 +38,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroWidth
   {
     get => GetProperty<bool>(ref _ZeroWidth, GetBackstageElement()?.ZeroWidth);
-    set => UpdateField(ref _ZeroWidth, value);
+    set => SetProperty(ref _ZeroWidth, value);
   }
   private bool? _ZeroWidth;
 
@@ -55,7 +55,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroAscent
   {
     get => GetProperty<bool>(ref _ZeroAscent, GetBackstageElement()?.ZeroAscent);
-    set => UpdateField(ref _ZeroAscent, value);
+    set => SetProperty(ref _ZeroAscent, value);
   }
   private bool? _ZeroAscent;
 
@@ -72,7 +72,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? ZeroDescent
   {
     get => GetProperty<bool>(ref _ZeroDescent, GetBackstageElement()?.ZeroDescent);
-    set => UpdateField(ref _ZeroDescent, value);
+    set => SetProperty(ref _ZeroDescent, value);
   }
   private bool? _ZeroDescent;
 
@@ -92,7 +92,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public bool? Transparent
   {
     get => GetProperty<bool>(ref _Transparent, GetBackstageElement()?.Transparent);
-    set => UpdateField(ref _Transparent, value);
+    set => SetProperty(ref _Transparent, value);
   }
   private bool? _Transparent;
 
@@ -104,7 +104,7 @@ public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

@@ -40,7 +40,7 @@ public partial class LatentStyles:
   public bool? DefaultLockedState
   {
     get => GetProperty(ref _DefaultLockedState, GetBackstageElement()?.DefaultLockedState);
-    set => UpdateField(ref _DefaultLockedState, value);
+    set => SetProperty(ref _DefaultLockedState, value);
   }
   private bool? _DefaultLockedState;
 
@@ -52,7 +52,7 @@ public partial class LatentStyles:
   public Int32? DefaultUiPriority
   {
     get => GetProperty(ref _DefaultUiPriority, GetBackstageElement()?.DefaultUiPriority);
-    set => UpdateField(ref _DefaultUiPriority, value);
+    set => SetProperty(ref _DefaultUiPriority, value);
   }
   private Int32? _DefaultUiPriority;
 
@@ -64,7 +64,7 @@ public partial class LatentStyles:
   public bool? DefaultSemiHidden
   {
     get => GetProperty(ref _DefaultSemiHidden, GetBackstageElement()?.DefaultSemiHidden);
-    set => UpdateField(ref _DefaultSemiHidden, value);
+    set => SetProperty(ref _DefaultSemiHidden, value);
   }
   private bool? _DefaultSemiHidden;
 
@@ -76,7 +76,7 @@ public partial class LatentStyles:
   public bool? DefaultUnhideWhenUsed
   {
     get => GetProperty(ref _DefaultUnhideWhenUsed, GetBackstageElement()?.DefaultUnhideWhenUsed);
-    set => UpdateField(ref _DefaultUnhideWhenUsed, value);
+    set => SetProperty(ref _DefaultUnhideWhenUsed, value);
   }
   private bool? _DefaultUnhideWhenUsed;
 
@@ -88,7 +88,7 @@ public partial class LatentStyles:
   public bool? DefaultPrimaryStyle
   {
     get => GetProperty(ref _DefaultPrimaryStyle, GetBackstageElement()?.DefaultPrimaryStyle);
-    set => UpdateField(ref _DefaultPrimaryStyle, value);
+    set => SetProperty(ref _DefaultPrimaryStyle, value);
   }
   private bool? _DefaultPrimaryStyle;
 }

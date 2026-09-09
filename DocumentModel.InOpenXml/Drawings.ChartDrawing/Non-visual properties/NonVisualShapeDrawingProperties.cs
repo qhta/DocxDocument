@@ -17,7 +17,7 @@ public partial class
   public bool? TextBox
   {
     get => GetProperty<bool>(ref _TextBox, GetBackstageElement()?.TextBox);
-    set => UpdateField(ref _TextBox, value);
+    set => SetProperty(ref _TextBox, value);
   }
   private bool? _TextBox;
 
@@ -29,7 +29,7 @@ public partial class
   public ShapeLocks? ShapeLocks
   {
     get => GetProperty<ShapeLocks>(ref _ShapeLocks, GetBackstageElement()?.ShapeLocks);
-    set => UpdateField(ref _ShapeLocks, value);
+    set => SetProperty(ref _ShapeLocks, value);
   }
   private ShapeLocks? _ShapeLocks;
 }

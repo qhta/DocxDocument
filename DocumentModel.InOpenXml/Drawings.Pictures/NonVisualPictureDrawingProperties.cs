@@ -16,7 +16,7 @@ public partial class NonVisualPictureDrawingProperties : ModelElement<DXDP.NonVi
   public PictureLocks? PictureLocks
   {
     get => GetElement<PictureLocks?, DXD.PictureLocks>(ref _PictureLocks, GetBackstageElement());
-    set => UpdateField(ref _PictureLocks, value);
+    set => SetProperty(ref _PictureLocks, value);
   }
   private PictureLocks? _PictureLocks;
 
@@ -28,7 +28,7 @@ public partial class NonVisualPictureDrawingProperties : ModelElement<DXDP.NonVi
   public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   {
     get => GetElement<NonVisualPicturePropertiesExtensionList?, DXD.NonVisualPicturePropertiesExtensionList>(ref _NonVisualPicturePropertiesExtensionList, GetBackstageElement());
-    set => UpdateField(ref _NonVisualPicturePropertiesExtensionList, value);
+    set => SetProperty(ref _NonVisualPicturePropertiesExtensionList, value);
   }
   private NonVisualPicturePropertiesExtensionList? _NonVisualPicturePropertiesExtensionList;
 }

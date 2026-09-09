@@ -13,7 +13,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   public string? XPosition
   {
     get => GetElement<string?, DXDCD.XPosition>(ref _XPosition, GetBackstageElement());
-    set => UpdateField(ref _XPosition, value);
+    set => SetProperty(ref _XPosition, value);
   }
   private string? _XPosition;
 
@@ -25,7 +25,7 @@ public partial class MarkerType<T> : ModelElement<T> where T: DXDCD.MarkerType
   public string? YPosition
   {
     get => GetElement<string?, DXDCD.YPosition>(ref _YPosition, GetBackstageElement());
-    set => UpdateField(ref _YPosition, value);
+    set => SetProperty(ref _YPosition, value);
   }
   private string? _YPosition;
 }

@@ -19,7 +19,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   public Byte? Thickness
   {
     get => GetProperty<Byte>(ref _Thickness, GetBackstageElement()?.Thickness);
-    set => UpdateField(ref _Thickness, value);
+    set => SetProperty(ref _Thickness, value);
   }
   private Byte? _Thickness;
 
@@ -31,7 +31,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -43,7 +43,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   public PictureOptions? PictureOptions
   {
     get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
-    set => UpdateField(ref _PictureOptions, value);
+    set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
 
@@ -55,7 +55,7 @@ public partial class Floor: ModelElement<DXDC.Floor>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

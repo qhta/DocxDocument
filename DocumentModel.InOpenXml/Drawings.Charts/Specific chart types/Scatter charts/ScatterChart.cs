@@ -16,7 +16,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterStyle? ScatterStyle
   {
     get => GetProperty<ScatterStyle>(ref _ScatterStyle, GetBackstageElement()?.ScatterStyle);
-    set => UpdateField(ref _ScatterStyle, value);
+    set => SetProperty(ref _ScatterStyle, value);
   }
   private ScatterStyle? _ScatterStyle;
 
@@ -28,7 +28,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public bool? VaryColors
   {
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value);
+    set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
 
@@ -40,7 +40,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterChartSeriesList? ScatterChartSeries
   {
     get => GetElement<ScatterChartSeriesList, DXDC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageElement());
-    set => UpdateField(ref _ScatterChartSeries, value);
+    set => SetProperty(ref _ScatterChartSeries, value);
   }
   private ScatterChartSeriesList? _ScatterChartSeries;
 
@@ -52,7 +52,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -64,7 +64,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value);
+    set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
 
@@ -76,7 +76,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   public ScatterChartExtensionList? ScatterChartExtensionList
   {
     get => GetElement<ScatterChartExtensionList, DXDC.ScatterChartExtensionList>(ref _ScatterChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ScatterChartExtensionList, value);
+    set => SetProperty(ref _ScatterChartExtensionList, value);
   }
   private ScatterChartExtensionList? _ScatterChartExtensionList;
 }

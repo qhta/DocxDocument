@@ -14,7 +14,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => GetProperty(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
-    set => UpdateField(ref _NonVisualDrawingProperties, value);
+    set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
@@ -26,7 +26,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   public NonVisualGroupDrawingShapeProperties? NonVisualGroupDrawingShapeProperties
   {
     get => GetProperty(ref _NonVisualGroupDrawingShapeProperties, GetBackstageElement()?.NonVisualGroupDrawingShapeProperties);
-    set => UpdateField(ref _NonVisualGroupDrawingShapeProperties, value);
+    set => SetProperty(ref _NonVisualGroupDrawingShapeProperties, value);
   }
   private NonVisualGroupDrawingShapeProperties? _NonVisualGroupDrawingShapeProperties;
 
@@ -38,7 +38,7 @@ public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
-    set => UpdateField(ref _GroupShapeProperties, value);
+    set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
 }

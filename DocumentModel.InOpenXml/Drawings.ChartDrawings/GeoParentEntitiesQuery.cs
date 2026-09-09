@@ -36,7 +36,7 @@ public partial class GeoParentEntitiesQuery: ModelElement<DXO16DCD.GeoParentEnti
   public string? EntityId
   {
     get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
-    set => UpdateField(ref _EntityId, value);
+    set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;
 }

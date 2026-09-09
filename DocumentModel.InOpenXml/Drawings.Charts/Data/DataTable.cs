@@ -18,7 +18,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public bool? ShowHorizontalBorder
   {
     get => GetProperty<bool>(ref _ShowHorizontalBorder, GetBackstageElement()?.ShowHorizontalBorder);
-    set => UpdateField(ref _ShowHorizontalBorder, value);
+    set => SetProperty(ref _ShowHorizontalBorder, value);
   }
   private bool? _ShowHorizontalBorder;
 
@@ -30,7 +30,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public bool? ShowVerticalBorder
   {
     get => GetProperty<bool>(ref _ShowVerticalBorder, GetBackstageElement()?.ShowVerticalBorder);
-    set => UpdateField(ref _ShowVerticalBorder, value);
+    set => SetProperty(ref _ShowVerticalBorder, value);
   }
   private bool? _ShowVerticalBorder;
 
@@ -42,7 +42,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public bool? ShowOutlineBorder
   {
     get => GetProperty<bool>(ref _ShowOutlineBorder, GetBackstageElement()?.ShowOutlineBorder);
-    set => UpdateField(ref _ShowOutlineBorder, value);
+    set => SetProperty(ref _ShowOutlineBorder, value);
   }
   private bool? _ShowOutlineBorder;
 
@@ -54,7 +54,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public bool? ShowKeys
   {
     get => GetProperty<bool>(ref _ShowKeys, GetBackstageElement()?.ShowKeys);
-    set => UpdateField(ref _ShowKeys, value);
+    set => SetProperty(ref _ShowKeys, value);
   }
   private bool? _ShowKeys;
 
@@ -66,7 +66,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 
@@ -78,7 +78,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public TextProperties? TextProperties
   {
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
-    set => UpdateField(ref _TextProperties, value);
+    set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
 
@@ -90,7 +90,7 @@ public partial class DataTable: ModelElement<DXDC.DataTable>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

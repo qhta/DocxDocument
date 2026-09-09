@@ -18,7 +18,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public ParentLabelLayout? ParentLabelLayout
   {
     get => GetProperty<ParentLabelLayout>(ref _ParentLabelLayout, GetBackstageElement()?.ParentLabelLayout);
-    set => UpdateField(ref _ParentLabelLayout, value);
+    set => SetProperty(ref _ParentLabelLayout, value);
   }
   private ParentLabelLayout? _ParentLabelLayout;
 
@@ -30,7 +30,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public RegionLabelLayoutEnum? RegionLabelLayout
   {
     get => GetProperty<RegionLabelLayoutEnum>(ref _RegionLabelLayout, GetBackstageElement()?.RegionLabelLayout);
-    set => UpdateField(ref _RegionLabelLayout, value);
+    set => SetProperty(ref _RegionLabelLayout, value);
   }
   private RegionLabelLayoutEnum? _RegionLabelLayout;
 
@@ -42,7 +42,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public SeriesElementVisibilities? SeriesElementVisibilities
   {
     get => GetProperty<SeriesElementVisibilities>(ref _SeriesElementVisibilities, GetBackstageElement()?.SeriesElementVisibilities);
-    set => UpdateField(ref _SeriesElementVisibilities, value);
+    set => SetProperty(ref _SeriesElementVisibilities, value);
   }
   private SeriesElementVisibilities? _SeriesElementVisibilities;
 
@@ -54,7 +54,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public bool? Aggregation
   {
     get => GetElement<bool?, DXO16DCD.Aggregation>(ref _Aggregation, GetBackstageElement());
-    set => UpdateField(ref _Aggregation, value);
+    set => SetProperty(ref _Aggregation, value);
   }
   private bool? _Aggregation;
 
@@ -66,7 +66,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public Binning? Binning
   {
     get => GetElement<Binning?, DXO16DCD.Binning>(ref _Binning, GetBackstageElement());
-    set => UpdateField(ref _Binning, value);
+    set => SetProperty(ref _Binning, value);
   }
   private Binning? _Binning;
 
@@ -78,7 +78,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public Geography? Geography
   {
     get => GetElement<Geography?, DXO16DCD.Geography>(ref _Geography, GetBackstageElement());
-    set => UpdateField(ref _Geography, value);
+    set => SetProperty(ref _Geography, value);
   }
   private Geography? _Geography;
 
@@ -90,7 +90,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public Statistics? Statistics
   {
     get => GetElement<Statistics?, DXO16DCD.Statistics>(ref _Statistics, GetBackstageElement());
-    set => UpdateField(ref _Statistics, value);
+    set => SetProperty(ref _Statistics, value);
   }
   private Statistics? _Statistics;
 
@@ -102,7 +102,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public Subtotals? Subtotals
   {
     get => GetElement<Subtotals?, DXO16DCD.Subtotals>(ref _Subtotals, GetBackstageElement());
-    set => UpdateField(ref _Subtotals, value);
+    set => SetProperty(ref _Subtotals, value);
   }
   private Subtotals? _Subtotals;
 
@@ -114,7 +114,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

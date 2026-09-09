@@ -16,7 +16,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   public Int64? Dx
   {
     get => GetProperty<Int64>(ref _Dx, GetBackstageElement()?.Dx);
-    set => UpdateField(ref _Dx, value);
+    set => SetProperty(ref _Dx, value);
   }
   private Int64? _Dx;
 
@@ -28,7 +28,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   public Int64? Dy
   {
     get => GetProperty<Int64>(ref _Dy, GetBackstageElement()?.Dy);
-    set => UpdateField(ref _Dy, value);
+    set => SetProperty(ref _Dy, value);
   }
   private Int64? _Dy;
 
@@ -40,7 +40,7 @@ public partial class Vector3DType: ModelElement<DXD.Vector3DType>
   public Int64? Dz
   {
     get => GetProperty<Int64>(ref _Dz, GetBackstageElement()?.Dz);
-    set => UpdateField(ref _Dz, value);
+    set => SetProperty(ref _Dz, value);
   }
   private Int64? _Dz;
 }

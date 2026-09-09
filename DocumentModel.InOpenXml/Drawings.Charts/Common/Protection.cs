@@ -16,7 +16,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   public bool? ChartObject
   {
     get => GetProperty<bool>(ref _ChartObject, GetBackstageElement()?.ChartObject);
-    set => UpdateField(ref _ChartObject, value);
+    set => SetProperty(ref _ChartObject, value);
   }
   private bool? _ChartObject;
 
@@ -28,7 +28,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   public bool? Data
   {
     get => GetProperty<bool>(ref _Data, GetBackstageElement()?.Data);
-    set => UpdateField(ref _Data, value);
+    set => SetProperty(ref _Data, value);
   }
   private bool? _Data;
 
@@ -40,7 +40,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   public bool? Formatting
   {
     get => GetProperty<bool>(ref _Formatting, GetBackstageElement()?.Formatting);
-    set => UpdateField(ref _Formatting, value);
+    set => SetProperty(ref _Formatting, value);
   }
   private bool? _Formatting;
 
@@ -52,7 +52,7 @@ public partial class Protection: ModelElement<DXDC.Protection>
   public bool? Selection
   {
     get => GetProperty<bool>(ref _Selection, GetBackstageElement()?.Selection);
-    set => UpdateField(ref _Selection, value);
+    set => SetProperty(ref _Selection, value);
   }
   private bool? _Selection;
 }

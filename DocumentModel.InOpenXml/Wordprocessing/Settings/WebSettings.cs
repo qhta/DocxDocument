@@ -17,7 +17,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public Frameset? Frameset
   {
     get => GetProperty<Frameset>(ref _Frameset, GetBackstageElement()?.Frameset);
-    set => UpdateField(ref _Frameset, value);
+    set => SetProperty(ref _Frameset, value);
   }
   private Frameset? _Frameset;
 
@@ -26,12 +26,12 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.WebSettings.Divs))]
-  public DivElements? Divs
+  public Div? Divs
   {
-    get => GetProperty<DivElements>(ref _Divs, GetBackstageElement()?.Divs);
-    set => UpdateField(ref _Divs, value);
+    get => GetProperty<Div>(ref _Divs, GetBackstageElement()?.Divs);
+    set => SetProperty(ref _Divs, value);
   }
-  private DivElements? _Divs;
+  private Div? _Divs;
 
   /// <summary>
   /// Web page encoding, specifying the character encoding used for the web page.
@@ -41,7 +41,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public string? WebPageEncoding
   {
     get => GetProperty(ref _WebPageEncoding, GetBackstageElement()?.WebPageEncoding);
-    set => UpdateField(ref _WebPageEncoding, value);
+    set => SetProperty(ref _WebPageEncoding, value);
   }
   private string? _WebPageEncoding;
 
@@ -53,7 +53,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? OptimizeForBrowser
   {
     get => GetProperty<bool>(ref _OptimizeForBrowser, GetBackstageElement()?.OptimizeForBrowser);
-    set => UpdateField(ref _OptimizeForBrowser, value);
+    set => SetProperty(ref _OptimizeForBrowser, value);
   }
   private bool? _OptimizeForBrowser;
 
@@ -65,7 +65,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? RelyOnVML
   {
     get => GetProperty<bool>(ref _RelyOnVML, GetBackstageElement()?.RelyOnVML);
-    set => UpdateField(ref _RelyOnVML, value);
+    set => SetProperty(ref _RelyOnVML, value);
   }
   private bool? _RelyOnVML;
 
@@ -77,7 +77,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? AllowPNG
   {
     get => GetProperty<bool>(ref _AllowPNG, GetBackstageElement()?.AllowPNG);
-    set => UpdateField(ref _AllowPNG, value);
+    set => SetProperty(ref _AllowPNG, value);
   }
   private bool? _AllowPNG;
 
@@ -89,7 +89,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? DoNotRelyOnCSS
   {
     get => GetProperty<bool>(ref _DoNotRelyOnCSS, GetBackstageElement()?.DoNotRelyOnCSS);
-    set => UpdateField(ref _DoNotRelyOnCSS, value);
+    set => SetProperty(ref _DoNotRelyOnCSS, value);
   }
   private bool? _DoNotRelyOnCSS;
 
@@ -101,7 +101,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? DoNotSaveAsSingleFile
   {
     get => GetProperty<bool>(ref _DoNotSaveAsSingleFile, GetBackstageElement()?.DoNotSaveAsSingleFile);
-    set => UpdateField(ref _DoNotSaveAsSingleFile, value);
+    set => SetProperty(ref _DoNotSaveAsSingleFile, value);
   }
   private bool? _DoNotSaveAsSingleFile;
 
@@ -113,7 +113,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? DoNotOrganizeInFolder
   {
     get => GetProperty<bool>(ref _DoNotOrganizeInFolder, GetBackstageElement()?.DoNotOrganizeInFolder);
-    set => UpdateField(ref _DoNotOrganizeInFolder, value);
+    set => SetProperty(ref _DoNotOrganizeInFolder, value);
   }
   private bool? _DoNotOrganizeInFolder;
 
@@ -125,7 +125,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public bool? DoNotUseLongFileNames
   {
     get => GetProperty<bool>(ref _DoNotUseLongFileNames, GetBackstageElement()?.DoNotUseLongFileNames);
-    set => UpdateField(ref _DoNotUseLongFileNames, value);
+    set => SetProperty(ref _DoNotUseLongFileNames, value);
   }
   private bool? _DoNotUseLongFileNames;
 
@@ -137,7 +137,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public int? PixelsPerInch
   {
     get => GetProperty<int>(ref _PixelsPerInch, GetBackstageElement()?.PixelsPerInch);
-    set => UpdateField(ref _PixelsPerInch, value);
+    set => SetProperty(ref _PixelsPerInch, value);
   }
   private int? _PixelsPerInch;
 
@@ -149,7 +149,7 @@ public partial class WebSettings : ModelElement<DXW.WebSettings>
   public TargetScreenSize? TargetScreenSize
   {
     get => GetProperty<TargetScreenSize>(ref _TargetScreenSize, GetBackstageElement()?.TargetScreenSize);
-    set => UpdateField(ref _TargetScreenSize, value);
+    set => SetProperty(ref _TargetScreenSize, value);
   }
   private TargetScreenSize? _TargetScreenSize;
 }

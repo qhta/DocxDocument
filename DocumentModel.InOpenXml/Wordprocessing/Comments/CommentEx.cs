@@ -17,7 +17,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   public HexInt? ParaId
   {
     get => GetProperty<HexInt>(ref _ParaId, GetBackstageElement()?.ParaId);
-    set => UpdateField(ref _ParaId, value);
+    set => SetProperty(ref _ParaId, value);
   }
   private HexInt? _ParaId;
 
@@ -29,7 +29,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   public HexInt? ParaIdParent
   {
     get => GetProperty<HexInt>(ref _ParaIdParent, GetBackstageElement()?.ParaIdParent);
-    set => UpdateField(ref _ParaIdParent, value);
+    set => SetProperty(ref _ParaIdParent, value);
   }
   private HexInt? _ParaIdParent;
 
@@ -41,7 +41,7 @@ public partial class CommentEx: ModelElement<DXO13W.CommentEx>
   public bool? Done
   {
     get => GetProperty<bool>(ref _Done, GetBackstageElement()?.Done);
-    set => UpdateField(ref _Done, value);
+    set => SetProperty(ref _Done, value);
   }
   private bool? _Done;
 }

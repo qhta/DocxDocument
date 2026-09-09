@@ -17,7 +17,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   public ProofingState? Spelling
   {
     get => GetProperty<ProofingState>(ref _Spelling, GetBackstageElement()?.Spelling);
-    set => UpdateField(ref _Spelling, value);
+    set => SetProperty(ref _Spelling, value);
   }
   private ProofingState? _Spelling;
 
@@ -29,7 +29,7 @@ public partial class ProofState: ModelElement<DXW.ProofState>
   public ProofingState? Grammar
   {
     get => GetProperty<ProofingState>(ref _Grammar, GetBackstageElement()?.Grammar);
-    set => UpdateField(ref _Grammar, value);
+    set => SetProperty(ref _Grammar, value);
   }
   private ProofingState? _Grammar;
 }

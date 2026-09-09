@@ -16,7 +16,7 @@ public partial class Background: ModelElement<DXDD.Background>
   public Fill? Fill
   {
     get => GetElement<Fill, DXD.NoFill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value);
+    set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
@@ -28,7 +28,7 @@ public partial class Background: ModelElement<DXDD.Background>
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value);
+    set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
 
@@ -40,7 +40,7 @@ public partial class Background: ModelElement<DXDD.Background>
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value);
+    set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
 }

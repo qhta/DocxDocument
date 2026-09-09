@@ -19,7 +19,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
     get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
-    set => UpdateField(ref _NonVisualDrawingProperties, value);
+    set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
 
@@ -31,7 +31,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
     get => GetProperty<NonVisualGraphicFrameProperties>(ref _NonVisualGraphicFrameProperties, GetBackstageElement()?.NonVisualGraphicFrameProperties);
-    set => UpdateField(ref _NonVisualGraphicFrameProperties, value);
+    set => SetProperty(ref _NonVisualGraphicFrameProperties, value);
   }
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
 
@@ -43,7 +43,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value);
+    set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
 
@@ -55,7 +55,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   public Graphic? Graphic
   {
     get => GetProperty<Graphic>(ref _Graphic, GetBackstageElement()?.Graphic);
-    set => UpdateField(ref _Graphic, value);
+    set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;
 
@@ -67,7 +67,7 @@ public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

@@ -17,7 +17,7 @@ public partial class StringDimension : ModelElementCollection<StringLevel, DXO16
   public StringDimensionType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private StringDimensionType? _Type;
 
@@ -29,7 +29,7 @@ public partial class StringDimension : ModelElementCollection<StringLevel, DXO16
   public OpenXmlFormulaElement? Formula
   {
     get => GetElement<OpenXmlFormulaElement?, DXO16DCD.Formula>(ref _Formula, GetBackstageElement());
-    set => UpdateField(ref _Formula, value);
+    set => SetProperty(ref _Formula, value);
   }
   private OpenXmlFormulaElement? _Formula;
 
@@ -41,7 +41,7 @@ public partial class StringDimension : ModelElementCollection<StringLevel, DXO16
   public OpenXmlFormulaElement? NfFormula
   {
     get => GetElement<OpenXmlFormulaElement?, DXO16DCD.NfFormula>(ref _NfFormula, GetBackstageElement());
-    set => UpdateField(ref _NfFormula, value);
+    set => SetProperty(ref _NfFormula, value);
   }
   private OpenXmlFormulaElement? _NfFormula;
 
@@ -53,7 +53,7 @@ public partial class StringDimension : ModelElementCollection<StringLevel, DXO16
   public StringLevel? StringLevel
   {
     get => GetElement<StringLevel?, DXO16DCD.StringLevel>(ref _StringLevel, GetBackstageElement());
-    set => UpdateField(ref _StringLevel, value);
+    set => SetProperty(ref _StringLevel, value);
   }
   private StringLevel? _StringLevel;
 }

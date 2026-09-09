@@ -16,7 +16,7 @@ public partial class PreSubSuperProperties : ModelElement<DXM.PreSubSuperPropert
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

@@ -16,7 +16,7 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
   public string? Name
   {
     get => _Name;
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -28,7 +28,7 @@ public partial class ColorMappingType : DMD.ColorMap<DXD.ColorMappingType>, IExt
   public ExtensionList? ExtensionList
   {
     get => GetProperty(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

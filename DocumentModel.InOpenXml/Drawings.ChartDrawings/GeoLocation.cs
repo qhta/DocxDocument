@@ -39,7 +39,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public Double? Latitude
   {
     get => GetProperty<Double>(ref _Latitude, GetBackstageElement()?.Latitude);
-    set => UpdateField(ref _Latitude, value);
+    set => SetProperty(ref _Latitude, value);
   }
   private Double? _Latitude;
 
@@ -51,7 +51,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public Double? Longitude
   {
     get => GetProperty<Double>(ref _Longitude, GetBackstageElement()?.Longitude);
-    set => UpdateField(ref _Longitude, value);
+    set => SetProperty(ref _Longitude, value);
   }
   private Double? _Longitude;
 
@@ -63,7 +63,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public string? EntityName
   {
     get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
-    set => UpdateField(ref _EntityName, value);
+    set => SetProperty(ref _EntityName, value);
   }
   private string? _EntityName;
 
@@ -75,7 +75,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public EntityTypeEnum? EntityType
   {
     get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
-    set => UpdateField(ref _EntityType, value);
+    set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;
 
@@ -87,7 +87,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   public Address? Address
   {
     get => GetProperty<Address>(ref _Address, GetBackstageElement()?.Address);
-    set => UpdateField(ref _Address, value);
+    set => SetProperty(ref _Address, value);
   }
   private Address? _Address;
 }

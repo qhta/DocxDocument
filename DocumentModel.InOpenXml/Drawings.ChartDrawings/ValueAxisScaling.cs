@@ -16,7 +16,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   public string? Max
   {
     get => GetProperty(ref _Max, GetBackstageElement()?.Max);
-    set => UpdateField(ref _Max, value);
+    set => SetProperty(ref _Max, value);
   }
   private string? _Max;
 
@@ -28,7 +28,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   public string? Min
   {
     get => GetProperty(ref _Min, GetBackstageElement()?.Min);
-    set => UpdateField(ref _Min, value);
+    set => SetProperty(ref _Min, value);
   }
   private string? _Min;
 
@@ -40,7 +40,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   public string? MajorUnit
   {
     get => GetProperty(ref _MajorUnit, GetBackstageElement()?.MajorUnit);
-    set => UpdateField(ref _MajorUnit, value);
+    set => SetProperty(ref _MajorUnit, value);
   }
   private string? _MajorUnit;
 
@@ -52,7 +52,7 @@ public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
   public string? MinorUnit
   {
     get => GetProperty(ref _MinorUnit, GetBackstageElement()?.MinorUnit);
-    set => UpdateField(ref _MinorUnit, value);
+    set => SetProperty(ref _MinorUnit, value);
   }
   private string? _MinorUnit;
 }

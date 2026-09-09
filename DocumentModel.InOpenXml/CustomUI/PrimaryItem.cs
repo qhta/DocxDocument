@@ -25,7 +25,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   public BackstageRegularButton? BackstageRegularButton
   {
     get => GetProperty<BackstageRegularButton>(ref _BackstageRegularButton, GetBackstageElement()?.BackstageRegularButton);
-    set => UpdateField(ref _BackstageRegularButton, value);
+    set => SetProperty(ref _BackstageRegularButton, value);
   }
   private BackstageRegularButton? _BackstageRegularButton;
 
@@ -37,7 +37,7 @@ public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
   public BackstagePrimaryMenu? BackstagePrimaryMenu
   {
     get => GetProperty<BackstagePrimaryMenu>(ref _BackstagePrimaryMenu, GetBackstageElement()?.BackstagePrimaryMenu);
-    set => UpdateField(ref _BackstagePrimaryMenu, value);
+    set => SetProperty(ref _BackstagePrimaryMenu, value);
   }
   private BackstagePrimaryMenu? _BackstagePrimaryMenu;
 }

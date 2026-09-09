@@ -15,7 +15,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   public Relations? Relations
   {
     get => _Relations;
-    set => UpdateField(ref _Relations, value);
+    set => SetProperty(ref _Relations, value);
   }
   private Relations? _Relations;
 
@@ -27,7 +27,7 @@ public partial class RelationTable: ModelElement<DXVO.RelationTable>
   public ExtensionHandlingBehavior? Extension
   {
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value);
+    set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
 }

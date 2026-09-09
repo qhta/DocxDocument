@@ -17,7 +17,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? Delete
   {
     get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
-    set => UpdateField(ref _Delete, value);
+    set => SetProperty(ref _Delete, value);
   }
   private bool? _Delete;
 
@@ -29,7 +29,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public NumberingFormat? NumberingFormat
   {
     get => GetElement<NumberingFormat?, DXDC.NumberingFormat>(ref _NumberingFormat, GetBackstageElement());
-    set => UpdateField(ref _NumberingFormat, value);
+    set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberingFormat? _NumberingFormat;
 
@@ -41,7 +41,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties?, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 
@@ -53,7 +53,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public TextProperties? TextProperties
   {
     get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
-    set => UpdateField(ref _TextProperties, value);
+    set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
 
@@ -65,7 +65,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public XlDataLabelPosition? DataLabelPosition
   {
     get => GetElement<XlDataLabelPosition?, DXDC.DataLabelPosition>(ref _DataLabelPosition, GetBackstageElement());
-    set => UpdateField(ref _DataLabelPosition, value);
+    set => SetProperty(ref _DataLabelPosition, value);
   }
   private XlDataLabelPosition? _DataLabelPosition;
 
@@ -77,7 +77,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowLegendKey
   {
     get => GetElement<bool?, DXDC.ShowLegendKey>(ref _ShowLegendKey, GetBackstageElement());
-    set => UpdateField(ref _ShowLegendKey, value);
+    set => SetProperty(ref _ShowLegendKey, value);
   }
   private bool? _ShowLegendKey;
 
@@ -89,7 +89,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowValue
   {
     get => GetElement<bool?, DXDC.ShowValue>(ref _ShowValue, GetBackstageElement());
-    set => UpdateField(ref _ShowValue, value);
+    set => SetProperty(ref _ShowValue, value);
   }
   private bool? _ShowValue;
 
@@ -101,7 +101,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowCategoryName
   {
     get => GetElement<bool?, DXDC.ShowCategoryName>(ref _ShowCategoryName, GetBackstageElement());
-    set => UpdateField(ref _ShowCategoryName, value);
+    set => SetProperty(ref _ShowCategoryName, value);
   }
   private bool? _ShowCategoryName;
 
@@ -113,7 +113,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowSeriesName
   {
     get => GetElement<bool?, DXDC.ShowSeriesName>(ref _ShowSeriesName, GetBackstageElement());
-    set => UpdateField(ref _ShowSeriesName, value);
+    set => SetProperty(ref _ShowSeriesName, value);
   }
   private bool? _ShowSeriesName;
 
@@ -125,7 +125,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowPercent
   {
     get => GetElement<bool?, DXDC.ShowPercent>(ref _ShowPercent, GetBackstageElement());
-    set => UpdateField(ref _ShowPercent, value);
+    set => SetProperty(ref _ShowPercent, value);
   }
   private bool? _ShowPercent;
 
@@ -137,7 +137,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowBubbleSize
   {
     get => GetElement<bool?, DXDC.ShowBubbleSize>(ref _ShowBubbleSize, GetBackstageElement());
-    set => UpdateField(ref _ShowBubbleSize, value);
+    set => SetProperty(ref _ShowBubbleSize, value);
   }
   private bool? _ShowBubbleSize;
 
@@ -149,7 +149,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public string? Separator
   {
     get => GetElement<string?, DXDC.Separator>(ref _Separator, GetBackstageElement());
-    set => UpdateField(ref _Separator, value);
+    set => SetProperty(ref _Separator, value);
   }
   private string? _Separator;
 
@@ -161,7 +161,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public bool? ShowLeaderLines
   {
     get => GetElement<bool?, DXDC.ShowLeaderLines>(ref _ShowLeaderLines, GetBackstageElement());
-    set => UpdateField(ref _ShowLeaderLines, value);
+    set => SetProperty(ref _ShowLeaderLines, value);
   }
   private bool? _ShowLeaderLines;
 
@@ -173,7 +173,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public LeaderLines? LeaderLines
   {
     get => GetElement<LeaderLines?, DXDC.LeaderLines>(ref _LeaderLines, GetBackstageElement());
-    set => UpdateField(ref _LeaderLines, value);
+    set => SetProperty(ref _LeaderLines, value);
   }
   private LeaderLines? _LeaderLines;
 
@@ -185,7 +185,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXDC.DataLab
   public DLblsExtensionList? DLblsExtensionList
   {
     get => GetElement<DLblsExtensionList?, DXDC.DLblsExtensionList>(ref _DLblsExtensionList, GetBackstageElement());
-    set => UpdateField(ref _DLblsExtensionList, value);
+    set => SetProperty(ref _DLblsExtensionList, value);
   }
   private DLblsExtensionList? _DLblsExtensionList;
 }

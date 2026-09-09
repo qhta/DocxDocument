@@ -15,7 +15,7 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   public Int64? BlurRadius
   {
     get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
-    set => UpdateField(ref _BlurRadius, value);
+    set => SetProperty(ref _BlurRadius, value);
   }
   private Int64? _BlurRadius;
 
@@ -27,7 +27,7 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   public Int64? Distance
   {
     get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
-    set => UpdateField(ref _Distance, value);
+    set => SetProperty(ref _Distance, value);
   }
   private Int64? _Distance;
 
@@ -39,7 +39,7 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   public Int32? Direction
   {
     get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
-    set => UpdateField(ref _Direction, value);
+    set => SetProperty(ref _Direction, value);
   }
   private Int32? _Direction;
 
@@ -51,7 +51,7 @@ public partial class InnerShadow : ModelElement<DXD.InnerShadow>
   public ColorType? Color
   {
     get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;
 }

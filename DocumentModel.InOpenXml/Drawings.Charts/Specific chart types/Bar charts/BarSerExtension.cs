@@ -15,7 +15,7 @@ public partial class BarSerExtension : Extension<DXDC.BarSerExtension>
  public InvertSolidFillFormat? InvertSolidFillFormat
  {
    get => GetElement<InvertSolidFillFormat?, DXO10DC.InvertSolidFillFormat>(ref _InvertSolidFillFormat, GetBackstageElement());
-   set => UpdateField(ref _InvertSolidFillFormat, value);
+   set => SetProperty(ref _InvertSolidFillFormat, value);
  }
  private InvertSolidFillFormat? _InvertSolidFillFormat;
 
@@ -27,7 +27,7 @@ public partial class BarSerExtension : Extension<DXDC.BarSerExtension>
  public FilteredSeriesTitle? FilteredSeriesTitle
  {
    get => GetElement<FilteredSeriesTitle?, DXO13DC.FilteredSeriesTitle>(ref _FilteredSeriesTitle, GetBackstageElement());
-   set => UpdateField(ref _FilteredSeriesTitle, value);
+   set => SetProperty(ref _FilteredSeriesTitle, value);
  }
  private FilteredSeriesTitle? _FilteredSeriesTitle;
 
@@ -39,7 +39,7 @@ public partial class BarSerExtension : Extension<DXDC.BarSerExtension>
  public FilteredCategoryTitle? FilteredCategoryTitle
  {
    get => GetElement<FilteredCategoryTitle?, DXO13DC.FilteredCategoryTitle>(ref _FilteredCategoryTitle, GetBackstageElement());
-   set => UpdateField(ref _FilteredCategoryTitle, value);
+   set => SetProperty(ref _FilteredCategoryTitle, value);
  }
  private FilteredCategoryTitle? _FilteredCategoryTitle;
 
@@ -51,7 +51,7 @@ public partial class BarSerExtension : Extension<DXDC.BarSerExtension>
  public DataLabelsRange? DataLabelsRange
  {
    get => GetElement<DataLabelsRange?, DXO13DC.DataLabelsRange>(ref _DataLabelsRange, GetBackstageElement());
-   set => UpdateField(ref _DataLabelsRange, value);
+   set => SetProperty(ref _DataLabelsRange, value);
  }
  private DataLabelsRange? _DataLabelsRange;
 
@@ -63,7 +63,7 @@ public partial class BarSerExtension : Extension<DXDC.BarSerExtension>
  public CategoryFilterExceptions? CategoryFilterExceptions
  {
    get => GetElement<CategoryFilterExceptions?, DXO13DC.CategoryFilterExceptions>(ref _CategoryFilterExceptions, GetBackstageElement());
-   set => UpdateField(ref _CategoryFilterExceptions, value);
+   set => SetProperty(ref _CategoryFilterExceptions, value);
  }
  private CategoryFilterExceptions? _CategoryFilterExceptions;
 }

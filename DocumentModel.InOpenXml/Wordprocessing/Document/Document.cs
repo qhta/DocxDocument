@@ -317,7 +317,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   public BuiltInProperties BuiltInProperties
   {
     get => _builtInProperties ??= new BuiltInProperties(this);
-    set => UpdateField(ref _builtInProperties, value);
+    set => SetProperty(ref _builtInProperties, value);
   }
   private BuiltInProperties? _builtInProperties;
 
@@ -328,7 +328,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   public DocumentProperties DocumentProperties
   {
     get => _DocumentProperties ??= new DocumentProperties(this);
-    set => UpdateField(ref _DocumentProperties, value);
+    set => SetProperty(ref _DocumentProperties, value);
   }
   private DocumentProperties? _DocumentProperties;
 
@@ -376,7 +376,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
       return _KnownProperties!;
     }
 
-    set => UpdateField(ref _KnownProperties, value);
+    set => SetProperty(ref _KnownProperties, value);
   }
   private KnownProperties? _KnownProperties;
 
@@ -467,7 +467,7 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   public Body Body
   {
     get => _Body ??= new Body(this, WordprocessingDocument?.GetBody());
-    set => UpdateField(ref _Body, value);
+    set => SetProperty(ref _Body, value);
   }
   private Body? _Body;
 }

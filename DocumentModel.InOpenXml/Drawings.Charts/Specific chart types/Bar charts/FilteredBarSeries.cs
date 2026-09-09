@@ -16,7 +16,7 @@ public partial class FilteredBarSeries: ModelElement<DXO13DC.FilteredBarSeries>
   public BarChartSeries? BarChartSeries
   {
     get => GetProperty<BarChartSeries>(ref _BarChartSeries, GetBackstageElement()?.BarChartSeries);
-    set => UpdateField(ref _BarChartSeries, value);
+    set => SetProperty(ref _BarChartSeries, value);
   }
   private BarChartSeries? _BarChartSeries;
 }

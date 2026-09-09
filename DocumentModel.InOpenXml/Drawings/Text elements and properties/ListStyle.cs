@@ -14,7 +14,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? DefaultParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _DefaultParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _DefaultParagraphProperties, value);
+    set => SetProperty(ref _DefaultParagraphProperties, value);
   }
   private ParagraphProperties? _DefaultParagraphProperties;
 
@@ -26,7 +26,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level1ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level1ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level1ParagraphProperties, value);
+    set => SetProperty(ref _Level1ParagraphProperties, value);
   }
   private ParagraphProperties? _Level1ParagraphProperties;
 
@@ -38,7 +38,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level2ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level2ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level2ParagraphProperties, value);
+    set => SetProperty(ref _Level2ParagraphProperties, value);
   }
   private ParagraphProperties? _Level2ParagraphProperties;
 
@@ -50,7 +50,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level3ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level3ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level3ParagraphProperties, value);
+    set => SetProperty(ref _Level3ParagraphProperties, value);
   }
   private ParagraphProperties? _Level3ParagraphProperties;
 
@@ -62,7 +62,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level4ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level4ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level4ParagraphProperties, value);
+    set => SetProperty(ref _Level4ParagraphProperties, value);
   }
   private ParagraphProperties? _Level4ParagraphProperties;
 
@@ -74,7 +74,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level5ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level5ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level5ParagraphProperties, value);
+    set => SetProperty(ref _Level5ParagraphProperties, value);
   }
   private ParagraphProperties? _Level5ParagraphProperties;
 
@@ -86,7 +86,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level6ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level6ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level6ParagraphProperties, value);
+    set => SetProperty(ref _Level6ParagraphProperties, value);
   }
   private ParagraphProperties? _Level6ParagraphProperties;
 
@@ -98,7 +98,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level7ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level7ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level7ParagraphProperties, value);
+    set => SetProperty(ref _Level7ParagraphProperties, value);
   }
   private ParagraphProperties? _Level7ParagraphProperties;
 
@@ -110,7 +110,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level8ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level8ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level8ParagraphProperties, value);
+    set => SetProperty(ref _Level8ParagraphProperties, value);
   }
   private ParagraphProperties? _Level8ParagraphProperties;
 
@@ -122,7 +122,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ParagraphProperties? Level9ParagraphProperties
   {
     get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level9ParagraphProperties, GetBackstageElement());
-    set => UpdateField(ref _Level9ParagraphProperties, value);
+    set => SetProperty(ref _Level9ParagraphProperties, value);
   }
   private ParagraphProperties? _Level9ParagraphProperties;
 
@@ -134,7 +134,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>, IExtendableElement
   public ExtensionList? ExtensionList
   {
     get => GetProperty(ref _ExtensionList, GetBackstageElement(), "ExtensionList");
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

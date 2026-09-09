@@ -18,7 +18,7 @@ public partial class
   public GraphicFrameLocks? GraphicFrameLocks
   {
     get => GetProperty<GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);
-    set => UpdateField(ref _GraphicFrameLocks, value);
+    set => SetProperty(ref _GraphicFrameLocks, value);
   }
   private GraphicFrameLocks? _GraphicFrameLocks;
 
@@ -30,7 +30,7 @@ public partial class
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 

@@ -15,7 +15,7 @@ public partial class VTClipboardData : ModelElement
  public Int32? Format
  {
    get => _Format;
-   set => UpdateField(ref _Format, value);
+   set => SetProperty(ref _Format, value);
  }
  private Int32? _Format;
 
@@ -26,7 +26,7 @@ public partial class VTClipboardData : ModelElement
   public UInt32? Size
   {
     get => _Size;
-    set => UpdateField(ref _Size, value);
+    set => SetProperty(ref _Size, value);
   }
   private UInt32? _Size;
 }

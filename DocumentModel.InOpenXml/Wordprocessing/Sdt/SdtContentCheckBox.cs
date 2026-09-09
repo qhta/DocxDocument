@@ -17,7 +17,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   public Boolean? Checked
   {
     get => GetProperty<bool>(ref _Checked, GetBackstageElement()?.Checked);
-    set => UpdateField(ref _Checked, value);
+    set => SetProperty(ref _Checked, value);
   }
   private Boolean? _Checked;
 
@@ -29,7 +29,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   public CheckBoxSymbolType? CheckedState
   {
     get => GetProperty<CheckBoxSymbolType>(ref _CheckedState, GetBackstageElement()?.CheckedState);
-    set => UpdateField(ref _CheckedState, value);
+    set => SetProperty(ref _CheckedState, value);
   }
   private CheckBoxSymbolType? _CheckedState;
 
@@ -41,7 +41,7 @@ public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
   public CheckBoxSymbolType? UncheckedState
   {
     get => GetProperty<CheckBoxSymbolType>(ref _UncheckedState, GetBackstageElement()?.UncheckedState);
-    set => UpdateField(ref _UncheckedState, value);
+    set => SetProperty(ref _UncheckedState, value);
   }
   private CheckBoxSymbolType? _UncheckedState;
 }

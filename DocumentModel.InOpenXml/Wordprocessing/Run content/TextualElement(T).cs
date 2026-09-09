@@ -14,7 +14,7 @@ public abstract partial class TextualElement<T> : ModelElement<T>, ITextualEleme
   public bool? IsDeleted
   {
     get => _IsDeleted;
-    set => UpdateField(ref _IsDeleted, value);
+    set => SetProperty(ref _IsDeleted, value);
   }
   private bool? _IsDeleted;
 

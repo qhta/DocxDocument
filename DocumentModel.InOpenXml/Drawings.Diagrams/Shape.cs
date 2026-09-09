@@ -16,7 +16,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public Double? Rotation
   {
     get => GetProperty<Double>(ref _Rotation, GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value);
+    set => SetProperty(ref _Rotation, value);
   }
   private Double? _Rotation;
 
@@ -28,7 +28,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public string? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private string? _Type;
 
@@ -40,7 +40,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public string? Blip
   {
     get => GetProperty(ref _Blip, GetBackstageElement()?.Blip);
-    set => UpdateField(ref _Blip, value);
+    set => SetProperty(ref _Blip, value);
   }
   private string? _Blip;
 
@@ -52,7 +52,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public Int32? ZOrderOffset
   {
     get => GetProperty<int>(ref _ZOrderOffset, GetBackstageElement()?.ZOrderOffset);
-    set => UpdateField(ref _ZOrderOffset, value);
+    set => SetProperty(ref _ZOrderOffset, value);
   }
   private Int32? _ZOrderOffset;
 
@@ -64,7 +64,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public bool? HideGeometry
   {
     get => GetProperty<bool>(ref _HideGeometry, GetBackstageElement()?.HideGeometry);
-    set => UpdateField(ref _HideGeometry, value);
+    set => SetProperty(ref _HideGeometry, value);
   }
   private bool? _HideGeometry;
 
@@ -76,7 +76,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public bool? LockedText
   {
     get => GetProperty<bool>(ref _LockedText, GetBackstageElement()?.LockedText);
-    set => UpdateField(ref _LockedText, value);
+    set => SetProperty(ref _LockedText, value);
   }
   private bool? _LockedText;
 
@@ -88,7 +88,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public bool? BlipPlaceholder
   {
     get => GetProperty<bool>(ref _BlipPlaceholder, GetBackstageElement()?.BlipPlaceholder);
-    set => UpdateField(ref _BlipPlaceholder, value);
+    set => SetProperty(ref _BlipPlaceholder, value);
   }
   private bool? _BlipPlaceholder;
 
@@ -100,7 +100,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public AdjustList? AdjustList
   {
     get => GetProperty<AdjustList>(ref _AdjustList, GetBackstageElement()?.AdjustList);
-    set => UpdateField(ref _AdjustList, value);
+    set => SetProperty(ref _AdjustList, value);
   }
   private AdjustList? _AdjustList;
 
@@ -112,7 +112,7 @@ public partial class Shape: ModelElement<DXDD.Shape>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

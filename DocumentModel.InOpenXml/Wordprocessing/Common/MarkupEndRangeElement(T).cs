@@ -16,7 +16,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   public int? Id
   {
     get => GetProperty<int>(ref _Id, GetBackstageElement(), "Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private int? _Id;
 
@@ -30,7 +30,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   public MarkupStartRangeElement<T1, T2>? PairedElement
   {
     get => _PairedElement;
-    set => UpdateField(ref _PairedElement, value);
+    set => SetProperty(ref _PairedElement, value);
   }
   private MarkupStartRangeElement<T1, T2>? _PairedElement;
 }

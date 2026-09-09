@@ -656,6 +656,7 @@ public static partial class OpenXmlModelConverter
     bool ok = false;
     if (TryLoadModelProperties(modelObject, modelTypeInfo, openXmlObject, modelType, openXmlType)) ok = true;
     if (TryLoadUsingItemAttribute(modelObject, modelTypeInfo, openXmlObject, modelType)) ok = true;
+    if (TryLoadUsingContentProperty(modelObject, modelTypeInfo, openXmlObject, modelType)) ok = true;
     (modelObject as ILoadable)?.SetIsLoading(false);
     return ok;
   }
@@ -706,6 +707,28 @@ public static partial class OpenXmlModelConverter
     return false;
   }
 
+  /// <summary>
+  /// Attempts to load data from an Open XML element into a model object if the model type is decorated with the
+  /// OpenXmlItemAttribute.
+  /// </summary>
+  /// <remarks>This method performs the loading operation only if the provided Open XML object is a
+  /// DX.OpenXmlElement and the model type is decorated with the OpenXmlItemAttribute. No action is taken if these
+  /// conditions are not met.</remarks>
+  /// <param name="modelObject">The model object that receives data loaded from the Open XML element.</param>
+  /// <param name="modelTypeInfo">The type information of the model object, used to assist in locating the appropriate load method.</param>
+  /// <param name="openXmlObject">The Open XML object to be loaded into the model object. Must be of type DX.OpenXmlElement.</param>
+  /// <param name="openXmlItemType">The type of the model object, used to determine if the OpenXmlItemAttribute is present.</param>
+  public static bool TryLoadUsingContentProperty(object modelObject, ModelTypeInfo modelTypeInfo, object openXmlObject, Type openXmlItemType)
+  {
+    if (openXmlObject is DX.OpenXmlCompositeElement openXmlElement &&
+        modelTypeInfo.ModelPropertiesInfo?.ContentProperty != null)
+    {
+      var contentPropertyValue = modelTypeInfo.ModelPropertiesInfo.ContentProperty.GetValue(modelObject);
+      if (contentPropertyValue != null)
+        return TryLoadCollectionChildren(contentPropertyValue, openXmlElement, openXmlItemType);
+    }
+    return false;
+  }
 
   /// <summary>
   /// Attempts to load writable properties from the specified Open XML object into the provided model object, based on
@@ -1018,8 +1041,8 @@ public static partial class OpenXmlModelConverter
       return true;
 
     var modelPropertyType = modelCollection.GetType();
-    var (modelItemType, openXmlChildType) =
-      GetCollectionLoadMetadata(modelPropertyType);
+    if (!TryGetCollectionLoadMetadata(modelPropertyType, out var modelItemType, out var openXmlChildType))
+      return false;
 
     var collectionType = modelCollection.GetType();
     var modelAddMethod = collectionType.GetMethod("Add", [modelItemType]);
@@ -1051,29 +1074,28 @@ public static partial class OpenXmlModelConverter
   /// <summary>
   /// Helper method to retrieve metadata required for loading a collection property from an Open XML element.
   /// </summary>
-  /// <param name="collectionType"></param>
-  /// <param name="fallbackOpenXmlChildType"></param>
-  /// <returns></returns>
-  /// <exception cref="InvalidOperationException"></exception>
-  public static (Type modelItemType, Type openXmlChildType)
-    GetCollectionLoadMetadata(Type collectionType, Type? fallbackOpenXmlChildType = null)
+  /// <param name="collectionType">The type of the collection for which to retrieve metadata.</param>
+  /// <param name="modelItemType">The type of the items in the model collection.</param>
+  /// <param name="openXmlChildType">The type of the child Open XML elements.</param>
+  /// <returns>True if the metadata was successfully retrieved; otherwise, false.</returns>
+  public static bool TryGetCollectionLoadMetadata(Type collectionType, out Type modelItemType, out Type openXmlChildType)
   {
+    modelItemType = null!;
+    openXmlChildType = null!;
     var collectionInterface = collectionType.GetInterfaces()
       .FirstOrDefault(i => i.IsGenericType && i.GetGenericTypeDefinition() == typeof(ICollection<>));
     if (collectionInterface == null)
-      throw new InvalidOperationException($"{collectionType} is not a collection of known type.");
+      return false;
 
-    var modelItemType = collectionInterface.GetGenericArguments().FirstOrDefault();
-    if (modelItemType == null)
-      throw new InvalidOperationException($"No item type declared in {collectionType}.");
+    var itemType = collectionInterface.GetGenericArguments().FirstOrDefault();
+    if (itemType == null)
+      return false;
+    
+    modelItemType = itemType;
 
-    var openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType) ?? fallbackOpenXmlChildType;
-    if (openXmlChildType == null)
-      throw new InvalidOperationException($"No Open XML type mapping found for type {modelItemType}");
+    openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType)?? typeof(DX.OpenXmlElement);
 
-
-
-    return (modelItemType, openXmlChildType);
+    return true;
   }
 
   /// <summary>

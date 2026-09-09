@@ -36,7 +36,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public EffectContainer? EffectContainer
  {
    get => GetElement<EffectContainer?, DXD.EffectContainer>(ref _EffectContainer, GetBackstageElement());
-   set => UpdateField(ref _EffectContainer, value);
+   set => SetProperty(ref _EffectContainer, value);
  }
  private EffectContainer? _EffectContainer;
 
@@ -48,7 +48,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Effect? Effect
  {
    get => GetElement<Effect?, DXD.Effect>(ref _Effect, GetBackstageElement());
-   set => UpdateField(ref _Effect, value);
+   set => SetProperty(ref _Effect, value);
  }
  private Effect? _Effect;
 
@@ -60,7 +60,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaBiLevel? AlphaBiLevel
  {
    get => GetElement<AlphaBiLevel?, DXD.AlphaBiLevel>(ref _AlphaBiLevel, GetBackstageElement());
-   set => UpdateField(ref _AlphaBiLevel, value);
+   set => SetProperty(ref _AlphaBiLevel, value);
  }
  private AlphaBiLevel? _AlphaBiLevel;
 
@@ -72,7 +72,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public bool? AlphaCeiling
  {
    get => GetElement<bool?, DXD.AlphaCeiling>(ref _AlphaCeiling, GetBackstageElement());
-   set => UpdateField(ref _AlphaCeiling, value);
+   set => SetProperty(ref _AlphaCeiling, value);
  }
  private bool? _AlphaCeiling;
 
@@ -84,7 +84,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public bool? AlphaFloor
  {
    get => GetElement<bool?, DXD.AlphaFloor>(ref _AlphaFloor, GetBackstageElement());
-   set => UpdateField(ref _AlphaFloor, value);
+   set => SetProperty(ref _AlphaFloor, value);
  }
  private bool? _AlphaFloor;
 
@@ -96,7 +96,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaInverse? AlphaInverse
  {
    get => GetElement<AlphaInverse?, DXD.AlphaInverse>(ref _AlphaInverse, GetBackstageElement());
-   set => UpdateField(ref _AlphaInverse, value);
+   set => SetProperty(ref _AlphaInverse, value);
  }
  private AlphaInverse? _AlphaInverse;
 
@@ -108,7 +108,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaModulationEffect? AlphaModulationEffect
  {
    get => GetElement<AlphaModulationEffect?, DXD.AlphaModulationEffect>(ref _AlphaModulationEffect, GetBackstageElement());
-   set => UpdateField(ref _AlphaModulationEffect, value);
+   set => SetProperty(ref _AlphaModulationEffect, value);
  }
  private AlphaModulationEffect? _AlphaModulationEffect;
 
@@ -120,7 +120,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaModulationFixed? AlphaModulationFixed
  {
    get => GetElement<AlphaModulationFixed?, DXD.AlphaModulationFixed>(ref _AlphaModulationFixed, GetBackstageElement());
-   set => UpdateField(ref _AlphaModulationFixed, value);
+   set => SetProperty(ref _AlphaModulationFixed, value);
  }
  private AlphaModulationFixed? _AlphaModulationFixed;
 
@@ -132,7 +132,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaOutset? AlphaOutset
  {
    get => GetElement<AlphaOutset?, DXD.AlphaOutset>(ref _AlphaOutset, GetBackstageElement());
-   set => UpdateField(ref _AlphaOutset, value);
+   set => SetProperty(ref _AlphaOutset, value);
  }
  private AlphaOutset? _AlphaOutset;
 
@@ -144,7 +144,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public AlphaReplace? AlphaReplace
  {
    get => GetElement<AlphaReplace?, DXD.AlphaReplace>(ref _AlphaReplace, GetBackstageElement());
-   set => UpdateField(ref _AlphaReplace, value);
+   set => SetProperty(ref _AlphaReplace, value);
  }
  private AlphaReplace? _AlphaReplace;
 
@@ -156,7 +156,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public BiLevel? BiLevel
  {
    get => GetElement<BiLevel?, DXD.BiLevel>(ref _BiLevel, GetBackstageElement());
-   set => UpdateField(ref _BiLevel, value);
+   set => SetProperty(ref _BiLevel, value);
  }
  private BiLevel? _BiLevel;
 
@@ -168,7 +168,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Blend? Blend
  {
    get => GetElement<Blend?, DXD.Blend>(ref _Blend, GetBackstageElement());
-   set => UpdateField(ref _Blend, value);
+   set => SetProperty(ref _Blend, value);
  }
  private Blend? _Blend;
 
@@ -180,7 +180,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Blur? Blur
  {
    get => GetElement<Blur?, DXD.Blur>(ref _Blur, GetBackstageElement());
-   set => UpdateField(ref _Blur, value);
+   set => SetProperty(ref _Blur, value);
  }
  private Blur? _Blur;
 
@@ -192,7 +192,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public ColorChange? ColorChange
  {
    get => GetElement<ColorChange?, DXD.ColorChange>(ref _ColorChange, GetBackstageElement());
-   set => UpdateField(ref _ColorChange, value);
+   set => SetProperty(ref _ColorChange, value);
  }
  private ColorChange? _ColorChange;
 
@@ -204,7 +204,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public ColorReplacement? ColorReplacement
  {
    get => GetElement<ColorReplacement?, DXD.ColorReplacement>(ref _ColorReplacement, GetBackstageElement());
-   set => UpdateField(ref _ColorReplacement, value);
+   set => SetProperty(ref _ColorReplacement, value);
  }
  private ColorReplacement? _ColorReplacement;
 
@@ -216,7 +216,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Duotone? Duotone
  {
    get => GetElement<Duotone?, DXD.Duotone>(ref _Duotone, GetBackstageElement());
-   set => UpdateField(ref _Duotone, value);
+   set => SetProperty(ref _Duotone, value);
  }
  private Duotone? _Duotone;
 
@@ -228,7 +228,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Fill? Fill
  {
    get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageElement());
-   set => UpdateField(ref _Fill, value);
+   set => SetProperty(ref _Fill, value);
  }
  private Fill? _Fill;
 
@@ -240,7 +240,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public FillOverlay? FillOverlay
  {
    get => GetElement<FillOverlay?, DXD.FillOverlay>(ref _FillOverlay, GetBackstageElement());
-   set => UpdateField(ref _FillOverlay, value);
+   set => SetProperty(ref _FillOverlay, value);
  }
  private FillOverlay? _FillOverlay;
 
@@ -252,7 +252,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Glow? Glow
  {
    get => GetElement<Glow?, DXD.Glow>(ref _Glow, GetBackstageElement());
-   set => UpdateField(ref _Glow, value);
+   set => SetProperty(ref _Glow, value);
  }
  private Glow? _Glow;
 
@@ -264,7 +264,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Boolean? Grayscale
  {
    get => GetElement<Boolean?, DXD.Grayscale>(ref _Grayscale, GetBackstageElement());
-   set => UpdateField(ref _Grayscale, value);
+   set => SetProperty(ref _Grayscale, value);
  }
  private Boolean? _Grayscale;
 
@@ -276,7 +276,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Hsl? Hsl
  {
    get => GetElement<Hsl?, DXD.Hsl>(ref _Hsl, GetBackstageElement());
-   set => UpdateField(ref _Hsl, value);
+   set => SetProperty(ref _Hsl, value);
  }
  private Hsl? _Hsl;
 
@@ -288,7 +288,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public InnerShadow? InnerShadow
  {
    get => GetElement<InnerShadow?, DXD.InnerShadow>(ref _InnerShadow, GetBackstageElement());
-   set => UpdateField(ref _InnerShadow, value);
+   set => SetProperty(ref _InnerShadow, value);
  }
  private InnerShadow? _InnerShadow;
 
@@ -300,7 +300,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public LuminanceEffect? LuminanceEffect
  {
    get => GetElement<LuminanceEffect?, DXD.LuminanceEffect>(ref _LuminanceEffect, GetBackstageElement());
-   set => UpdateField(ref _LuminanceEffect, value);
+   set => SetProperty(ref _LuminanceEffect, value);
  }
  private LuminanceEffect? _LuminanceEffect;
 
@@ -312,7 +312,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public OuterShadow? OuterShadow
  {
    get => GetElement<OuterShadow?, DXD.OuterShadow>(ref _OuterShadow, GetBackstageElement());
-   set => UpdateField(ref _OuterShadow, value);
+   set => SetProperty(ref _OuterShadow, value);
  }
  private OuterShadow? _OuterShadow;
 
@@ -324,7 +324,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public PresetShadow? PresetShadow
  {
    get => GetElement<PresetShadow?, DXD.PresetShadow>(ref _PresetShadow, GetBackstageElement());
-   set => UpdateField(ref _PresetShadow, value);
+   set => SetProperty(ref _PresetShadow, value);
  }
  private PresetShadow? _PresetShadow;
 
@@ -336,7 +336,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public Reflection? Reflection
  {
    get => GetElement<Reflection?, DXD.Reflection>(ref _Reflection, GetBackstageElement());
-   set => UpdateField(ref _Reflection, value);
+   set => SetProperty(ref _Reflection, value);
  }
  private Reflection? _Reflection;
 
@@ -348,7 +348,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public RelativeOffset? RelativeOffset
  {
    get => GetElement<RelativeOffset?, DXD.RelativeOffset>(ref _RelativeOffset, GetBackstageElement());
-   set => UpdateField(ref _RelativeOffset, value);
+   set => SetProperty(ref _RelativeOffset, value);
  }
  private RelativeOffset? _RelativeOffset;
 
@@ -360,7 +360,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public SoftEdge? SoftEdge
  {
    get => GetElement<SoftEdge?, DXD.SoftEdge>(ref _SoftEdge, GetBackstageElement());
-   set => UpdateField(ref _SoftEdge, value);
+   set => SetProperty(ref _SoftEdge, value);
  }
  private SoftEdge? _SoftEdge;
 
@@ -372,7 +372,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public TintEffect? TintEffect
  {
    get => GetElement<TintEffect?, DXD.TintEffect>(ref _TintEffect, GetBackstageElement());
-   set => UpdateField(ref _TintEffect, value);
+   set => SetProperty(ref _TintEffect, value);
  }
  private TintEffect? _TintEffect;
 
@@ -384,7 +384,7 @@ public partial class EffectDag : ModelElement<DXD.EffectDag>
  public TransformEffect? TransformEffect
  {
    get => GetElement<TransformEffect?, DXD.TransformEffect>(ref _TransformEffect, GetBackstageElement());
-   set => UpdateField(ref _TransformEffect, value);
+   set => SetProperty(ref _TransformEffect, value);
  }
  private TransformEffect? _TransformEffect;
 }

@@ -19,7 +19,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  public Shading? Shading
  {
    get => GetProperty(ref _Shading, GetBackstageElement(),"Shading");
-   set => UpdateField(ref _Shading, value);
+   set => SetProperty(ref _Shading, value);
  }
  private Shading? _Shading;
 
@@ -31,7 +31,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  public bool? NoWrap
  {
    get => GetProperty(ref _NoWrap, GetBackstageElement(),"NoWrap");
-   set => UpdateField(ref _NoWrap, value);
+   set => SetProperty(ref _NoWrap, value);
  }
  private bool? _NoWrap;
 
@@ -43,7 +43,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  public TableCellMargin? TableCellMargin
  {
    get => GetProperty(ref _TableCellMargin, GetBackstageElement(),"TableCellMargin");
-   set => UpdateField(ref _TableCellMargin, value);
+   set => SetProperty(ref _TableCellMargin, value);
  }
  private TableCellMargin? _TableCellMargin;
 
@@ -55,7 +55,7 @@ public partial class BaseTableCellProperties<T> : ModelElement<T> where T : DX.O
  public TableVerticalAlignment? TableCellVerticalAlignment
  {
    get => GetProperty(ref _TableCellVerticalAlignment, GetBackstageElement(),"TableCellVerticalAlignment");
-   set => UpdateField(ref _TableCellVerticalAlignment, value);
+   set => SetProperty(ref _TableCellVerticalAlignment, value);
  }
  private TableVerticalAlignment? _TableCellVerticalAlignment;
 }

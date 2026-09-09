@@ -16,7 +16,7 @@ public class WebExtension : Extension
  public string? Id
  {
    get => GetProperty(ref _Id, GetBackstageElement(),"Id");
-   set => UpdateField(ref _Id, value);
+   set => SetProperty(ref _Id, value);
  }
  private string? _Id;
 
@@ -28,7 +28,7 @@ public class WebExtension : Extension
  public bool? Frozen
  {
    get => GetProperty(ref _Frozen, GetBackstageElement(),"Frozen");
-   set => UpdateField(ref _Frozen, value);
+   set => SetProperty(ref _Frozen, value);
  }
  private bool? _Frozen;
 
@@ -40,7 +40,7 @@ public class WebExtension : Extension
  public WebExtensionStoreReference? WebExtensionStoreReference
  {
    get => GetProperty(ref _WebExtensionStoreReference, GetBackstageElement(),"WebExtensionStoreReference");
-   set => UpdateField(ref _WebExtensionStoreReference, value);
+   set => SetProperty(ref _WebExtensionStoreReference, value);
  }
  private WebExtensionStoreReference? _WebExtensionStoreReference;
 
@@ -52,7 +52,7 @@ public class WebExtension : Extension
  public WebExtensionReferenceList? WebExtensionReferenceList
  {
    get => GetProperty(ref _WebExtensionReferenceList, GetBackstageElement(),"WebExtensionReferenceList");
-   set => UpdateField(ref _WebExtensionReferenceList, value);
+   set => SetProperty(ref _WebExtensionReferenceList, value);
  }
  private WebExtensionReferenceList? _WebExtensionReferenceList;
 
@@ -64,7 +64,7 @@ public class WebExtension : Extension
  public WebExtensionPropertyBag? WebExtensionPropertyBag
  {
    get => GetProperty(ref _WebExtensionPropertyBag, GetBackstageElement(),"WebExtensionPropertyBag");
-   set => UpdateField(ref _WebExtensionPropertyBag, value);
+   set => SetProperty(ref _WebExtensionPropertyBag, value);
  }
  private WebExtensionPropertyBag? _WebExtensionPropertyBag;
 
@@ -76,7 +76,7 @@ public class WebExtension : Extension
  public WebExtensionBindingList? WebExtensionBindingList
  {
    get => GetProperty(ref _WebExtensionBindingList, GetBackstageElement(),"WebExtensionBindingList");
-   set => UpdateField(ref _WebExtensionBindingList, value);
+   set => SetProperty(ref _WebExtensionBindingList, value);
  }
  private WebExtensionBindingList? _WebExtensionBindingList;
 
@@ -88,7 +88,7 @@ public class WebExtension : Extension
  public Snapshot? Snapshot
  {
    get => GetProperty(ref _Snapshot, GetBackstageElement(),"Snapshot");
-   set => UpdateField(ref _Snapshot, value);
+   set => SetProperty(ref _Snapshot, value);
  }
  private Snapshot? _Snapshot;
 
@@ -100,7 +100,7 @@ public class WebExtension : Extension
  public OfficeArtExtensionList? OfficeArtExtensionList
  {
    get => GetProperty(ref _OfficeArtExtensionList, GetBackstageElement(),"OfficeArtExtensionList");
-   set => UpdateField(ref _OfficeArtExtensionList, value);
+   set => SetProperty(ref _OfficeArtExtensionList, value);
  }
  private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

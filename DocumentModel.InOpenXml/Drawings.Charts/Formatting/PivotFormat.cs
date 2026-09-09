@@ -16,7 +16,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   public UInt32? Index
   {
     get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value);
+    set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
 
@@ -28,7 +28,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -40,7 +40,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   public Marker? Marker
   {
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
-    set => UpdateField(ref _Marker, value);
+    set => SetProperty(ref _Marker, value);
   }
   private Marker? _Marker;
 
@@ -52,7 +52,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   public DataLabel? DataLabel
   {
     get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
-    set => UpdateField(ref _DataLabel, value);
+    set => SetProperty(ref _DataLabel, value);
   }
   private DataLabel? _DataLabel;
 
@@ -64,7 +64,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

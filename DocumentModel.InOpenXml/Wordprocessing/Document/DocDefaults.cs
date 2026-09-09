@@ -34,7 +34,7 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  public BaseRunProperties? DefaultRunProperties
  {
    get => _defaultRunProperties;
-   set => UpdateField(ref _defaultRunProperties, value);
+   set => SetProperty(ref _defaultRunProperties, value);
  }
  private BaseRunProperties? _defaultRunProperties;
 
@@ -47,7 +47,7 @@ public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
  public BaseParagraphProperties? DefaultParagraphProperties
  {
    get => _defaultParagraphProperties;
-   set => UpdateField(ref _defaultParagraphProperties, value);
+   set => SetProperty(ref _defaultParagraphProperties, value);
  }
  private BaseParagraphProperties? _defaultParagraphProperties;
 

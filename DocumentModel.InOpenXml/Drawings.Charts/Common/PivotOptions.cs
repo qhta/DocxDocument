@@ -16,7 +16,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   public bool? DropZoneFilter
   {
     get => GetProperty<bool>(ref _DropZoneFilter, GetBackstageElement()?.DropZoneFilter);
-    set => UpdateField(ref _DropZoneFilter, value);
+    set => SetProperty(ref _DropZoneFilter, value);
   }
   private bool? _DropZoneFilter;
 
@@ -28,7 +28,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   public bool? DropZoneCategories
   {
     get => GetProperty<bool>(ref _DropZoneCategories, GetBackstageElement()?.DropZoneCategories);
-    set => UpdateField(ref _DropZoneCategories, value);
+    set => SetProperty(ref _DropZoneCategories, value);
   }
   private bool? _DropZoneCategories;
 
@@ -40,7 +40,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   public bool? DropZoneData
   {
     get => GetProperty<bool>(ref _DropZoneData, GetBackstageElement()?.DropZoneData);
-    set => UpdateField(ref _DropZoneData, value);
+    set => SetProperty(ref _DropZoneData, value);
   }
   private bool? _DropZoneData;
 
@@ -52,7 +52,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   public bool? DropZoneSeries
   {
     get => GetProperty<bool>(ref _DropZoneSeries, GetBackstageElement()?.DropZoneSeries);
-    set => UpdateField(ref _DropZoneSeries, value);
+    set => SetProperty(ref _DropZoneSeries, value);
   }
   private bool? _DropZoneSeries;
 
@@ -64,7 +64,7 @@ public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
   public bool? DropZonesVisible
   {
     get => GetProperty<bool>(ref _DropZonesVisible, GetBackstageElement()?.DropZonesVisible);
-    set => UpdateField(ref _DropZonesVisible, value);
+    set => SetProperty(ref _DropZonesVisible, value);
   }
   private bool? _DropZonesVisible;
 }

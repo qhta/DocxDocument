@@ -17,7 +17,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   public bool? EqualWidth
   {
     get => GetProperty<bool>(ref _EqualWidth, GetBackstageElement()?.EqualWidth);
-    set => UpdateField(ref _EqualWidth, value);
+    set => SetProperty(ref _EqualWidth, value);
   }
   private bool? _EqualWidth;
 
@@ -29,7 +29,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   public Twips? Space
   {
     get => GetProperty<Twips>(ref _Space, GetBackstageElement()?.Space);
-    set => UpdateField(ref _Space, value);
+    set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
 
@@ -41,7 +41,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   public int? ColumnCount
   {
     get => GetProperty<int>(ref _ColumnCount, GetBackstageElement()?.ColumnCount);
-    set => UpdateField(ref _ColumnCount, value);
+    set => SetProperty(ref _ColumnCount, value);
   }
   private int? _ColumnCount;
 
@@ -53,7 +53,7 @@ public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesC
   public bool? Separator
   {
     get => GetProperty<bool>(ref _Separator, GetBackstageElement()?.Separator);
-    set => UpdateField(ref _Separator, value);
+    set => SetProperty(ref _Separator, value);
   }
   private bool? _Separator;
 }

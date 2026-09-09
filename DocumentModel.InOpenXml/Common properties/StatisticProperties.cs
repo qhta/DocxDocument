@@ -98,7 +98,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Pages
   {
     get => GetProperty<int>(ref _Pages, OpenXmlProperties?.Pages);
-    set => UpdateField(ref _Pages, value);
+    set => SetProperty(ref _Pages, value);
   }
   private int? _Pages;
 
@@ -111,7 +111,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Words
   {
     get => GetProperty<int>(ref _Words, OpenXmlProperties?.Words);
-    set => UpdateField(ref _Words, value);
+    set => SetProperty(ref _Words, value);
   }
   private int? _Words;
 
@@ -124,7 +124,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Characters
   {
     get => GetProperty<int>(ref _Characters, OpenXmlProperties?.Characters);
-    set => UpdateField(ref _Characters, value);
+    set => SetProperty(ref _Characters, value);
   }
   private int? _Characters;
 
@@ -137,7 +137,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Lines
   {
     get => GetProperty<int>(ref _Lines, OpenXmlProperties?.Lines);
-    set => UpdateField(ref _Lines, value);
+    set => SetProperty(ref _Lines, value);
   }
   private int? _Lines;
 
@@ -150,7 +150,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Paragraphs
   {
     get => GetProperty<int>(ref _Paragraphs, OpenXmlProperties?.Paragraphs);
-    set => UpdateField(ref _Paragraphs, value);
+    set => SetProperty(ref _Paragraphs, value);
   }
   private int? _Paragraphs;
 
@@ -163,7 +163,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? CharactersWithSpaces
   {
     get => GetProperty<int>(ref _CharactersWithSpaces, OpenXmlProperties?.CharactersWithSpaces);
-    set => UpdateField(ref _CharactersWithSpaces, value);
+    set => SetProperty(ref _CharactersWithSpaces, value);
   }
   private int? _CharactersWithSpaces;
 
@@ -176,7 +176,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Slides
   {
     get => GetProperty<int>(ref _Slides, OpenXmlProperties?.Slides);
-    set => UpdateField(ref _Slides, value);
+    set => SetProperty(ref _Slides, value);
   }
   private int? _Slides;
 
@@ -189,7 +189,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? Notes
   {
     get => GetProperty<int>(ref _Notes, OpenXmlProperties?.Notes);
-    set => UpdateField(ref _Notes, value);
+    set => SetProperty(ref _Notes, value);
   }
   private int? _Notes;
 
@@ -202,7 +202,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? HiddenSlides
   {
     get => GetProperty<int>(ref _HiddenSlides, OpenXmlProperties?.HiddenSlides);
-    set => UpdateField(ref _HiddenSlides, value);
+    set => SetProperty(ref _HiddenSlides, value);
   }
   private int? _HiddenSlides;
 
@@ -215,7 +215,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? MultimediaClips
   {
     get => GetProperty<int>(ref _MultimediaClips, OpenXmlProperties?.MultimediaClips);
-    set => UpdateField(ref _MultimediaClips, value);
+    set => SetProperty(ref _MultimediaClips, value);
   }
   private int? _MultimediaClips;
 
@@ -229,7 +229,7 @@ public sealed partial class StatisticProperties : BaseBuiltInProperties
   public int? TotalTime
   {
     get => GetProperty<int>(ref _TotalTime, OpenXmlProperties?.TotalTime);
-    set => UpdateField(ref _TotalTime, value);
+    set => SetProperty(ref _TotalTime, value);
   }
   private int? _TotalTime;
 }

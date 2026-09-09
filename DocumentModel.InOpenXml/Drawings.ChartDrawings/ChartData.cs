@@ -27,7 +27,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   public ExternalData? ExternalData
   {
     get => GetProperty<ExternalData>(ref _ExternalData, GetBackstageElement()?.ExternalData);
-    set => UpdateField(ref _ExternalData, value);
+    set => SetProperty(ref _ExternalData, value);
   }
   private ExternalData? _ExternalData;
 
@@ -39,7 +39,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   public Data? Data
   {
     get => GetElement<Data?, DXO16DCD.Data>(ref _Data, GetBackstageElement());
-    set => UpdateField(ref _Data, value);
+    set => SetProperty(ref _Data, value);
   }
   private Data? _Data;
 
@@ -51,7 +51,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

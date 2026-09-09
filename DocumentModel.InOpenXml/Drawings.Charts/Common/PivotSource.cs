@@ -16,7 +16,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   public string? PivotTableName
   {
     get => GetProperty(ref _PivotTableName, GetBackstageElement()?.PivotTableName);
-    set => UpdateField(ref _PivotTableName, value);
+    set => SetProperty(ref _PivotTableName, value);
   }
   private string? _PivotTableName;
 
@@ -28,7 +28,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   public UInt32? FormatId
   {
     get => GetProperty<uint>(ref _FormatId, GetBackstageElement()?.FormatId);
-    set => UpdateField(ref _FormatId, value);
+    set => SetProperty(ref _FormatId, value);
   }
   private UInt32? _FormatId;
 
@@ -40,7 +40,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

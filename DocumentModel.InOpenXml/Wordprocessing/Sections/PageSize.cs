@@ -17,7 +17,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   public Twips? Width
   {
     get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
 
@@ -29,7 +29,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   public Twips? Height
   {
     get => GetProperty<Twips>(ref _Height, GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value);
+    set => SetProperty(ref _Height, value);
   }
   private Twips? _Height;
 
@@ -41,7 +41,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   public PageOrientation? Orient
   {
     get => GetProperty<PageOrientation>(ref _Orient, GetBackstageElement()?.Orient);
-    set => UpdateField(ref _Orient, value);
+    set => SetProperty(ref _Orient, value);
   }
   private PageOrientation? _Orient;
 
@@ -52,7 +52,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   public PaperSize? PaperSize
   {
     get => _PaperSize;
-    set => UpdateField(ref _PaperSize, value);
+    set => SetProperty(ref _PaperSize, value);
   }
   private PaperSize? _PaperSize;
 }

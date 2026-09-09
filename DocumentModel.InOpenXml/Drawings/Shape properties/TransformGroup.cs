@@ -16,7 +16,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public Int32? Rotation
   {
     get => GetProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value);
+    set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
 
@@ -28,7 +28,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public bool? HorizontalFlip
   {
     get => GetProperty<bool>(ref _HorizontalFlip, GetBackstageElement()?.HorizontalFlip);
-    set => UpdateField(ref _HorizontalFlip, value);
+    set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
 
@@ -40,7 +40,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public bool? VerticalFlip
   {
     get => GetProperty<bool>(ref _VerticalFlip, GetBackstageElement()?.VerticalFlip);
-    set => UpdateField(ref _VerticalFlip, value);
+    set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
 
@@ -52,7 +52,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public Point2DType? Offset
   {
     get => GetProperty<Point2DType>(ref _Offset, GetBackstageElement()?.Offset);
-    set => UpdateField(ref _Offset, value);
+    set => SetProperty(ref _Offset, value);
   }
   private Point2DType? _Offset;
 
@@ -64,7 +64,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public PositiveSize2DType? Extents
   {
     get => GetProperty<PositiveSize2DType>(ref _Extents, GetBackstageElement()?.Extents);
-    set => UpdateField(ref _Extents, value);
+    set => SetProperty(ref _Extents, value);
   }
   private PositiveSize2DType? _Extents;
 
@@ -76,7 +76,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public Point2DType? ChildOffset
   {
     get => GetProperty<Point2DType>(ref _ChildOffset, GetBackstageElement()?.ChildOffset);
-    set => UpdateField(ref _ChildOffset, value);
+    set => SetProperty(ref _ChildOffset, value);
   }
   private Point2DType? _ChildOffset;
 
@@ -88,7 +88,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   public PositiveSize2DType? ChildExtents
   {
     get => GetProperty<PositiveSize2DType>(ref _ChildExtents, GetBackstageElement()?.ChildExtents);
-    set => UpdateField(ref _ChildExtents, value);
+    set => SetProperty(ref _ChildExtents, value);
   }
   private PositiveSize2DType? _ChildExtents;
 }

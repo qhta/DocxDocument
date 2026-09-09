@@ -17,7 +17,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public FieldCharType? FieldCharType
   {
     get => GetProperty<FieldCharType>(ref _FieldCharType, GetBackstageElement()?.FieldCharType);
-    set => UpdateField(ref _FieldCharType, value);
+    set => SetProperty(ref _FieldCharType, value);
   }
   private FieldCharType? _FieldCharType;
 
@@ -29,7 +29,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public bool? FieldLock
   {
     get => GetProperty<bool>(ref _FieldLock, GetBackstageElement()?.FieldLock);
-    set => UpdateField(ref _FieldLock, value);
+    set => SetProperty(ref _FieldLock, value);
   }
   private bool? _FieldLock;
 
@@ -41,7 +41,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public bool? Dirty
   {
     get => GetProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
-    set => UpdateField(ref _Dirty, value);
+    set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
 
@@ -53,7 +53,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public string? FieldData
   {
     get => GetProperty(ref _FieldData, GetBackstageElement()?.FieldData);
-    set => UpdateField(ref _FieldData, value);
+    set => SetProperty(ref _FieldData, value);
   }
   private string? _FieldData;
 
@@ -65,7 +65,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   public FormFieldData? FormFieldData
   {
     get => GetProperty<FormFieldData>(ref _FormFieldData, GetBackstageElement()?.FormFieldData);
-    set => UpdateField(ref _FormFieldData, value);
+    set => SetProperty(ref _FormFieldData, value);
   }
   private FormFieldData? _FormFieldData;
 
@@ -77,7 +77,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   //public NumberingChange? NumberingChange 
   //{
   //  get => GetProperty<NumberingChange>(ref _NumberingChange, _openXmlElement?.NumberingChange);
-  //  set => UpdateField(ref _NumberingChange, value);
+  //  set => SetProperty(ref _NumberingChange, value);
   //}
   //private NumberingChange? _NumberingChange;
 }

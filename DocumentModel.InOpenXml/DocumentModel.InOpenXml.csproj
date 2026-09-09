@@ -66,6 +66,7 @@
     <Compile Remove="Wordprocessing\Mail merge\FieldMapDataCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\ParagraphItemsCollection.cs" />
     <Compile Remove="Wordprocessing\Paragraphs\Paragraphs - Copy.cs" />
+    <Compile Remove="Wordprocessing\Settings\DivCollection.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDef.ext.cs" />
     <Compile Remove="Wordprocessing\Styles\StyleDefinition.ext.cs" />
   </ItemGroup>
@@ -114,9 +115,7 @@
     <ProjectReference Include="..\DocumentModel.Interfaces\DocumentModel.Interfaces.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj"
-                      OutputItemType="Analyzer"
-                      ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
   </ItemGroup>
   <ItemGroup>
     <None Update="Resources\Symbol.enc">

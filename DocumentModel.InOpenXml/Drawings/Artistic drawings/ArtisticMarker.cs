@@ -17,7 +17,7 @@ public partial class ArtisticMarker: ArtisticEEffectWithTransparency<DXO10D.Arti
   public Int32? Size
   {
     get => GetProperty<int>(ref _Size, GetBackstageElement()?.Size);
-    set => UpdateField(ref _Size, value);
+    set => SetProperty(ref _Size, value);
   }
   private Int32? _Size;
 }

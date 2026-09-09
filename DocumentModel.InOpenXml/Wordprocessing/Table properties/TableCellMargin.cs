@@ -24,7 +24,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? TopMargin
   {
     get => GetProperty<TableMeasure>(ref _TopMargin, GetBackstageElement()?.TopMargin);
-    set => UpdateField(ref _TopMargin, value);
+    set => SetProperty(ref _TopMargin, value);
   }
   private TableMeasure? _TopMargin;
 
@@ -36,7 +36,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? LeftMargin
   {
     get => GetProperty<TableMeasure>(ref _LeftMargin, GetBackstageElement()?.LeftMargin);
-    set => UpdateField(ref _LeftMargin, value);
+    set => SetProperty(ref _LeftMargin, value);
   }
   private TableMeasure? _LeftMargin;
 
@@ -49,7 +49,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? StartMargin
   {
     get => GetProperty<TableMeasure>(ref _StartMargin, GetBackstageElement()?.StartMargin);
-    set => UpdateField(ref _StartMargin, value);
+    set => SetProperty(ref _StartMargin, value);
   }
   private TableMeasure? _StartMargin;
 
@@ -61,7 +61,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? BottomMargin
   {
     get => GetProperty<TableMeasure>(ref _BottomMargin, GetBackstageElement()?.BottomMargin);
-    set => UpdateField(ref _BottomMargin, value);
+    set => SetProperty(ref _BottomMargin, value);
   }
   private TableMeasure? _BottomMargin;
 
@@ -73,7 +73,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? RightMargin
   {
     get => GetProperty<TableMeasure>(ref _RightMargin, GetBackstageElement()?.RightMargin);
-    set => UpdateField(ref _RightMargin, value);
+    set => SetProperty(ref _RightMargin, value);
   }
   private TableMeasure? _RightMargin;
 
@@ -86,7 +86,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   public TableMeasure? EndMargin
   {
     get => GetProperty<TableMeasure>(ref _EndMargin, GetBackstageElement()?.EndMargin);
-    set => UpdateField(ref _EndMargin, value);
+    set => SetProperty(ref _EndMargin, value);
   }
   private TableMeasure? _EndMargin;
 }

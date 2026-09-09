@@ -21,7 +21,7 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  public bool? HideDegree
  {
    get => GetProperty(ref _HideDegree, GetBackstageElement()?.HideDegree);
-   set => UpdateField(ref _HideDegree, value);
+   set => SetProperty(ref _HideDegree, value);
  }
  private bool? _HideDegree;
 
@@ -33,7 +33,7 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  public ControlProperties? ControlProperties
  {
    get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-   set => UpdateField(ref _ControlProperties, value);
+   set => SetProperty(ref _ControlProperties, value);
  }
  private ControlProperties? _ControlProperties;
 }

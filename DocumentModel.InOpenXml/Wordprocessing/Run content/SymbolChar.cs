@@ -28,7 +28,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   public string? Font
   {
     get => GetProperty(ref _Font, GetBackstageElement()?.Font);
-    set => UpdateField(ref _Font, value);
+    set => SetProperty(ref _Font, value);
   }
   private string? _Font;
 
@@ -40,7 +40,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
   public HexChar? Char
   {
     get => GetProperty<HexChar>(ref _Char, GetBackstageElement()?.Char);
-    set => UpdateField(ref _Char, value);
+    set => SetProperty(ref _Char, value);
   }
   private HexChar? _Char;
 

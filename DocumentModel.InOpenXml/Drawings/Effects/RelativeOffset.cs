@@ -15,7 +15,7 @@ public partial class RelativeOffset : ModelElement<DXD.RelativeOffset>
   public Int32? OffsetX
   {
     get => GetProperty(ref _OffsetX, GetBackstageElement()?.OffsetX);
-    set => UpdateField(ref _OffsetX, value);
+    set => SetProperty(ref _OffsetX, value);
   }
   private Int32? _OffsetX;
 
@@ -27,7 +27,7 @@ public partial class RelativeOffset : ModelElement<DXD.RelativeOffset>
   public Int32? OffsetY
   {
     get => GetProperty(ref _OffsetY, GetBackstageElement()?.OffsetY);
-    set => UpdateField(ref _OffsetY, value);
+    set => SetProperty(ref _OffsetY, value);
   }
   private Int32? _OffsetY;
 }

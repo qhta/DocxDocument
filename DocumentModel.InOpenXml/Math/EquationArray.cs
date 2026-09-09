@@ -25,7 +25,7 @@ public partial class EquationArray: ModelElement<DXM.EquationArray>, IArgumentCo
   public EquationArrayProperties? EquationArrayProperties
   {
     get => GetProperty<EquationArrayProperties>(ref _EquationArrayProperties, GetBackstageElement()?.EquationArrayProperties);
-    set => UpdateField(ref _EquationArrayProperties, value);
+    set => SetProperty(ref _EquationArrayProperties, value);
   }
   private EquationArrayProperties? _EquationArrayProperties;
 }

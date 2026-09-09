@@ -15,7 +15,7 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   public bool? LineSketchNoneEmpty
   {
     get => GetProperty(ref _LineSketchNoneEmpty, GetBackstageElement()?.LineSketchNoneEmpty);
-    set => UpdateField(ref _LineSketchNoneEmpty, value);
+    set => SetProperty(ref _LineSketchNoneEmpty, value);
   }
   private bool? _LineSketchNoneEmpty;
 
@@ -27,7 +27,7 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   public bool? LineSketchCurvedEmpty
   {
     get => GetProperty(ref _LineSketchCurvedEmpty, GetBackstageElement()?.LineSketchCurvedEmpty);
-    set => UpdateField(ref _LineSketchCurvedEmpty, value);
+    set => SetProperty(ref _LineSketchCurvedEmpty, value);
   }
   private bool? _LineSketchCurvedEmpty;
 
@@ -39,7 +39,7 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   public bool? LineSketchFreehandEmpty
   {
     get => GetProperty(ref _LineSketchFreehandEmpty, GetBackstageElement()?.LineSketchFreehandEmpty);
-    set => UpdateField(ref _LineSketchFreehandEmpty, value);
+    set => SetProperty(ref _LineSketchFreehandEmpty, value);
   }
   private bool? _LineSketchFreehandEmpty;
 
@@ -51,7 +51,7 @@ public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketch
   public bool? LineSketchScribbleEmpty
   {
     get => GetProperty(ref _LineSketchScribbleEmpty, GetBackstageElement()?.LineSketchScribbleEmpty);
-    set => UpdateField(ref _LineSketchScribbleEmpty, value);
+    set => SetProperty(ref _LineSketchScribbleEmpty, value);
   }
   private bool? _LineSketchScribbleEmpty;
 }

@@ -15,7 +15,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public Blur? Blur
  {
    get => GetProperty(ref _Blur, GetBackstageElement()?.Blur);
-   set => UpdateField(ref _Blur, value);
+   set => SetProperty(ref _Blur, value);
  }
  private Blur? _Blur;
 
@@ -27,7 +27,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public FillOverlay? FillOverlay
  {
    get => GetProperty(ref _FillOverlay, GetBackstageElement()?.FillOverlay);
-   set => UpdateField(ref _FillOverlay, value);
+   set => SetProperty(ref _FillOverlay, value);
  }
  private FillOverlay? _FillOverlay;
 
@@ -39,7 +39,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public Glow? Glow
  {
    get => GetProperty(ref _Glow, GetBackstageElement()?.Glow);
-   set => UpdateField(ref _Glow, value);
+   set => SetProperty(ref _Glow, value);
  }
  private Glow? _Glow;
 
@@ -51,7 +51,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public InnerShadow? InnerShadow
  {
    get => GetProperty(ref _InnerShadow, GetBackstageElement()?.InnerShadow);
-   set => UpdateField(ref _InnerShadow, value);
+   set => SetProperty(ref _InnerShadow, value);
  }
  private InnerShadow? _InnerShadow;
 
@@ -63,7 +63,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public OuterShadow? OuterShadow
  {
    get => GetProperty(ref _OuterShadow, GetBackstageElement()?.OuterShadow);
-   set => UpdateField(ref _OuterShadow, value);
+   set => SetProperty(ref _OuterShadow, value);
  }
  private OuterShadow? _OuterShadow;
 
@@ -75,7 +75,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public PresetShadow? PresetShadow
  {
    get => GetProperty(ref _PresetShadow, GetBackstageElement()?.PresetShadow);
-   set => UpdateField(ref _PresetShadow, value);
+   set => SetProperty(ref _PresetShadow, value);
  }
  private PresetShadow? _PresetShadow;
 
@@ -87,7 +87,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public Reflection? Reflection
  {
    get => GetProperty(ref _Reflection, GetBackstageElement()?.Reflection);
-   set => UpdateField(ref _Reflection, value);
+   set => SetProperty(ref _Reflection, value);
  }
  private Reflection? _Reflection;
 
@@ -99,7 +99,7 @@ public partial class EffectList : ModelElementCollection<Effect, DXD.EffectList,
  public SoftEdge? SoftEdge
  {
    get => GetProperty(ref _SoftEdge, GetBackstageElement()?.SoftEdge);
-   set => UpdateField(ref _SoftEdge, value);
+   set => SetProperty(ref _SoftEdge, value);
  }
  private SoftEdge? _SoftEdge;
 }

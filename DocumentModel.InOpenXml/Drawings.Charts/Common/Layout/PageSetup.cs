@@ -16,7 +16,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public UInt32? PaperSize
   {
     get => GetProperty<uint>(ref _PaperSize, GetBackstageElement()?.PaperSize);
-    set => UpdateField(ref _PaperSize, value);
+    set => SetProperty(ref _PaperSize, value);
   }
   private UInt32? _PaperSize;
 
@@ -28,7 +28,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public Int32? FirstPageNumber
   {
     get => GetProperty<int>(ref _FirstPageNumber, GetBackstageElement()?.FirstPageNumber);
-    set => UpdateField(ref _FirstPageNumber, value);
+    set => SetProperty(ref _FirstPageNumber, value);
   }
   private Int32? _FirstPageNumber;
 
@@ -40,7 +40,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public PageSetupOrientation? Orientation
   {
     get => GetProperty<PageSetupOrientation>(ref _Orientation, GetBackstageElement()?.Orientation);
-    set => UpdateField(ref _Orientation, value);
+    set => SetProperty(ref _Orientation, value);
   }
   private PageSetupOrientation? _Orientation;
 
@@ -52,7 +52,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public bool? BlackAndWhite
   {
     get => GetProperty<bool>(ref _BlackAndWhite, GetBackstageElement()?.BlackAndWhite);
-    set => UpdateField(ref _BlackAndWhite, value);
+    set => SetProperty(ref _BlackAndWhite, value);
   }
   private bool? _BlackAndWhite;
 
@@ -64,7 +64,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public bool? Draft
   {
     get => GetProperty<bool>(ref _Draft, GetBackstageElement()?.Draft);
-    set => UpdateField(ref _Draft, value);
+    set => SetProperty(ref _Draft, value);
   }
   private bool? _Draft;
 
@@ -76,7 +76,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public bool? UseFirstPageNumber
   {
     get => GetProperty<bool>(ref _UseFirstPageNumber, GetBackstageElement()?.UseFirstPageNumber);
-    set => UpdateField(ref _UseFirstPageNumber, value);
+    set => SetProperty(ref _UseFirstPageNumber, value);
   }
   private bool? _UseFirstPageNumber;
 
@@ -88,7 +88,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public Int32? HorizontalDpi
   {
     get => GetProperty<int>(ref _HorizontalDpi, GetBackstageElement()?.HorizontalDpi);
-    set => UpdateField(ref _HorizontalDpi, value);
+    set => SetProperty(ref _HorizontalDpi, value);
   }
   private Int32? _HorizontalDpi;
 
@@ -100,7 +100,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public Int32? VerticalDpi
   {
     get => GetProperty<int>(ref _VerticalDpi, GetBackstageElement()?.VerticalDpi);
-    set => UpdateField(ref _VerticalDpi, value);
+    set => SetProperty(ref _VerticalDpi, value);
   }
   private Int32? _VerticalDpi;
 
@@ -112,7 +112,7 @@ public partial class PageSetup: ModelElement<DXDC.PageSetup>
   public UInt32? Copies
   {
     get => GetProperty<uint>(ref _Copies, GetBackstageElement()?.Copies);
-    set => UpdateField(ref _Copies, value);
+    set => SetProperty(ref _Copies, value);
   }
   private UInt32? _Copies;
 }

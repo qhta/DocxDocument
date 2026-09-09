@@ -17,7 +17,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -29,7 +29,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Author
   {
     get => GetProperty(ref _Author, GetBackstageElement()?.Author);
-    set => UpdateField(ref _Author, value);
+    set => SetProperty(ref _Author, value);
   }
   private string? _Author;
 
@@ -41,7 +41,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public string? Initials
   {
     get => GetProperty(ref _Initials, GetBackstageElement()?.Initials);
-    set => UpdateField(ref _Initials, value);
+    set => SetProperty(ref _Initials, value);
   }
   private string? _Initials;
 
@@ -53,7 +53,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   public DateTime? Date
   {
     get => GetProperty<DateTime>(ref _Date, GetBackstageElement()?.Date);
-    set => UpdateField(ref _Date, value);
+    set => SetProperty(ref _Date, value);
   }
   private DateTime? _Date;
 }

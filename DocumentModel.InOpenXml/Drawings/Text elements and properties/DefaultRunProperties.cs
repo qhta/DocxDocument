@@ -16,7 +16,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public LineProperties? Outline
   {
     get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
-    set => UpdateField(ref _Outline, value);
+    set => SetProperty(ref _Outline, value);
   }
   private LineProperties? _Outline;
 
@@ -28,7 +28,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public Fill? Fill
   {
     get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value);
+    set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
@@ -40,7 +40,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public EffectList? EffectList
   {
     get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value);
+    set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
 
@@ -52,7 +52,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value);
+    set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
 
@@ -64,7 +64,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public Highlight? Highlight
   {
     get => GetElement<Highlight?, DXD.Highlight>(ref _Highlight, GetBackstageElement());
-    set => UpdateField(ref _Highlight, value);
+    set => SetProperty(ref _Highlight, value);
   }
   private Highlight? _Highlight;
 
@@ -76,7 +76,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public bool? UnderlineFollowsText
   {
     get => GetElement<bool?, DXD.UnderlineFollowsText>(ref _UnderlineFollowsText, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFollowsText, value);
+    set => SetProperty(ref _UnderlineFollowsText, value);
   }
   private bool? _UnderlineFollowsText;
 
@@ -88,7 +88,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public LineProperties? Underline
   {
     get => GetProperty<LineProperties>(ref _Underline, GetBackstageElement()?.Underline);
-    set => UpdateField(ref _Underline, value);
+    set => SetProperty(ref _Underline, value);
   }
   private LineProperties? _Underline;
 
@@ -100,7 +100,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public bool? UnderlineFillText
   {
     get => GetElement<bool?, DXD.UnderlineFillText>(ref _UnderlineFillText, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFillText, value);
+    set => SetProperty(ref _UnderlineFillText, value);
   }
   private bool? _UnderlineFillText;
 
@@ -112,7 +112,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public Fill? UnderlineFill
   {
     get => GetElement<Fill?, DXV.Fill>(ref _UnderlineFill, GetBackstageElement());
-    set => UpdateField(ref _UnderlineFill, value);
+    set => SetProperty(ref _UnderlineFill, value);
   }
   private Fill? _UnderlineFill;
 
@@ -124,7 +124,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? LatinFont
   {
     get => GetElement<TextFontType?, DXD.TextFontType>(ref _LatinFont, GetBackstageElement());
-    set => UpdateField(ref _LatinFont, value);
+    set => SetProperty(ref _LatinFont, value);
   }
   private TextFontType? _LatinFont;
 
@@ -136,7 +136,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? EastAsianFont
   {
     get => GetElement<TextFontType?, DXD.TextFontType>(ref _EastAsianFont, GetBackstageElement());
-    set => UpdateField(ref _EastAsianFont, value);
+    set => SetProperty(ref _EastAsianFont, value);
   }
   private TextFontType? _EastAsianFont;
 
@@ -148,7 +148,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? ComplexScriptFont
   {
     get => GetElement<TextFontType?, DXD.TextFontType>(ref _ComplexScriptFont, GetBackstageElement());
-    set => UpdateField(ref _ComplexScriptFont, value);
+    set => SetProperty(ref _ComplexScriptFont, value);
   }
   private TextFontType? _ComplexScriptFont;
 
@@ -160,7 +160,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public TextFontType? SymbolFont
   {
     get => GetElement<TextFontType?, DXD.TextFontType>(ref _SymbolFont, GetBackstageElement());
-    set => UpdateField(ref _SymbolFont, value);
+    set => SetProperty(ref _SymbolFont, value);
   }
   private TextFontType? _SymbolFont;
 
@@ -172,7 +172,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public HyperlinkOnClick? HyperlinkOnClick
   {
     get => GetElement<HyperlinkOnClick?, DXD.HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement());
-    set => UpdateField(ref _HyperlinkOnClick, value);
+    set => SetProperty(ref _HyperlinkOnClick, value);
   }
   private HyperlinkOnClick? _HyperlinkOnClick;
 
@@ -184,7 +184,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public HyperlinkOnMouseOver? HyperlinkOnMouseOver
   {
     get => GetElement<HyperlinkOnMouseOver?, DXD.HyperlinkOnMouseOver>(ref _HyperlinkOnMouseOver, GetBackstageElement());
-    set => UpdateField(ref _HyperlinkOnMouseOver, value);
+    set => SetProperty(ref _HyperlinkOnMouseOver, value);
   }
   private HyperlinkOnMouseOver? _HyperlinkOnMouseOver;
 
@@ -196,7 +196,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public bool? RightToLeft
   {
     get => GetElement<bool?, DXD.RightToLeft>(ref _RightToLeft, GetBackstageElement());
-    set => UpdateField(ref _RightToLeft, value);
+    set => SetProperty(ref _RightToLeft, value);
   }
   private bool? _RightToLeft;
 
@@ -208,7 +208,7 @@ public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

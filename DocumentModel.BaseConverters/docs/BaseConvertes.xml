@@ -4931,6 +4931,19 @@
             <param name="openXmlObject">The Open XML object to be loaded into the model object. Must be of type DX.OpenXmlElement.</param>
             <param name="openXmlItemType">The type of the model object, used to determine if the OpenXmlItemAttribute is present.</param>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryLoadUsingContentProperty(System.Object,DocumentModel.ModelTypeInfo,System.Object,System.Type)">
+            <summary>
+            Attempts to load data from an Open XML element into a model object if the model type is decorated with the
+            OpenXmlItemAttribute.
+            </summary>
+            <remarks>This method performs the loading operation only if the provided Open XML object is a
+            DX.OpenXmlElement and the model type is decorated with the OpenXmlItemAttribute. No action is taken if these
+            conditions are not met.</remarks>
+            <param name="modelObject">The model object that receives data loaded from the Open XML element.</param>
+            <param name="modelTypeInfo">The type information of the model object, used to assist in locating the appropriate load method.</param>
+            <param name="openXmlObject">The Open XML object to be loaded into the model object. Must be of type DX.OpenXmlElement.</param>
+            <param name="openXmlItemType">The type of the model object, used to determine if the OpenXmlItemAttribute is present.</param>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryLoadModelProperties(System.Object,System.Object,System.Type,System.Type)">
             <summary>
             Attempts to load writable properties from the specified Open XML object into the provided model object, based on
@@ -5058,14 +5071,14 @@
             <param name="openXmlItemType"></param>
             <exception cref="T:System.InvalidOperationException"></exception>
         </member>
-        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.GetCollectionLoadMetadata(System.Type,System.Type)">
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.TryGetCollectionLoadMetadata(System.Type,System.Type@,System.Type@)">
             <summary>
             Helper method to retrieve metadata required for loading a collection property from an Open XML element.
             </summary>
-            <param name="collectionType"></param>
-            <param name="fallbackOpenXmlChildType"></param>
-            <returns></returns>
-            <exception cref="T:System.InvalidOperationException"></exception>
+            <param name="collectionType">The type of the collection for which to retrieve metadata.</param>
+            <param name="modelItemType">The type of the items in the model collection.</param>
+            <param name="openXmlChildType">The type of the child Open XML elements.</param>
+            <returns>True if the metadata was successfully retrieved; otherwise, false.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.GetResolvedChildElements(DocumentFormat.OpenXml.OpenXmlElement,System.Type)">
             <summary>

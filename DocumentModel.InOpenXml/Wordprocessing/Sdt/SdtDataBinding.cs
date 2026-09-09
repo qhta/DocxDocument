@@ -15,7 +15,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   public string? PrefixMappings
   {
     get => GetProperty(ref _PrefixMappings, GetBackstageElement(), "PrefixMappings");
-    set => UpdateField(ref _PrefixMappings, value);
+    set => SetProperty(ref _PrefixMappings, value);
   }
   private string? _PrefixMappings;
 
@@ -27,7 +27,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   public string? XPath
   {
     get => GetProperty(ref _XPath, GetBackstageElement(), "XPath");
-    set => UpdateField(ref _XPath, value);
+    set => SetProperty(ref _XPath, value);
   }
   private string? _XPath;
 
@@ -39,7 +39,7 @@ public partial class SdtDataBinding : ModelElement//<DXO10W.SdtDataBinding>
   public string? StoreItemId
   {
     get => GetProperty(ref _StoreItemId, GetBackstageElement(), "StoreItemId");
-    set => UpdateField(ref _StoreItemId, value);
+    set => SetProperty(ref _StoreItemId, value);
   }
   private string? _StoreItemId;
 }

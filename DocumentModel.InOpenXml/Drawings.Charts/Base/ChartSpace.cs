@@ -16,7 +16,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public bool? Date1904
   {
     get => GetProperty<bool>(ref _Date1904, GetBackstageElement()?.Date1904);
-    set => UpdateField(ref _Date1904, value);
+    set => SetProperty(ref _Date1904, value);
   }
   private bool? _Date1904;
 
@@ -28,7 +28,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public string? EditingLanguage
   {
     get => GetProperty(ref _EditingLanguage, GetBackstageElement()?.EditingLanguage);
-    set => UpdateField(ref _EditingLanguage, value);
+    set => SetProperty(ref _EditingLanguage, value);
   }
   private string? _EditingLanguage;
 
@@ -40,7 +40,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public bool? RoundedCorners
   {
     get => GetProperty<bool>(ref _RoundedCorners, GetBackstageElement()?.RoundedCorners);
-    set => UpdateField(ref _RoundedCorners, value);
+    set => SetProperty(ref _RoundedCorners, value);
   }
   private bool? _RoundedCorners;
 
@@ -52,7 +52,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public Byte? Style
   {
     get => GetElement<Byte?, DXDC.Style>(ref _Style, GetBackstageElement());
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private Byte? _Style;
 
@@ -64,7 +64,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public ColorMapOverride? ColorMapOverride
   {
     get => GetElement<ColorMapOverride?, DXDC.ColorMapOverride>(ref _ColorMapOverride, GetBackstageElement());
-    set => UpdateField(ref _ColorMapOverride, value);
+    set => SetProperty(ref _ColorMapOverride, value);
   }
   private ColorMapOverride? _ColorMapOverride;
 
@@ -76,7 +76,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public PivotSource? PivotSource
   {
     get => GetElement<PivotSource?, DXDC.PivotSource>(ref _PivotSource, GetBackstageElement());
-    set => UpdateField(ref _PivotSource, value);
+    set => SetProperty(ref _PivotSource, value);
   }
   private PivotSource? _PivotSource;
 
@@ -88,7 +88,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public Protection? Protection
   {
     get => GetElement<Protection?, DXDC.Protection>(ref _Protection, GetBackstageElement());
-    set => UpdateField(ref _Protection, value);
+    set => SetProperty(ref _Protection, value);
   }
   private Protection? _Protection;
 
@@ -100,7 +100,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public Chart? Chart
   {
     get => GetElement<Chart?, DXDC.Chart>(ref _Chart, GetBackstageElement());
-    set => UpdateField(ref _Chart, value);
+    set => SetProperty(ref _Chart, value);
   }
   private Chart? _Chart;
 
@@ -112,7 +112,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties?, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -124,7 +124,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public TextProperties? TextProperties
   {
     get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
-    set => UpdateField(ref _TextProperties, value);
+    set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
 
@@ -136,7 +136,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public ExternalData? ExternalData
   {
     get => GetElement<ExternalData?, DXDC.ExternalData>(ref _ExternalData, GetBackstageElement());
-    set => UpdateField(ref _ExternalData, value);
+    set => SetProperty(ref _ExternalData, value);
   }
   private ExternalData? _ExternalData;
 
@@ -148,7 +148,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public PrintSettings? PrintSettings
   {
     get => GetElement<PrintSettings?, DXDC.PrintSettings>(ref _PrintSettings, GetBackstageElement());
-    set => UpdateField(ref _PrintSettings, value);
+    set => SetProperty(ref _PrintSettings, value);
   }
   private PrintSettings? _PrintSettings;
 
@@ -160,7 +160,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public RelationshipIdType? UserShapesReference
   {
     get => GetElement<RelationshipIdType?, DXDC.UserShapesReference>(ref _UserShapesReference, GetBackstageElement());
-    set => UpdateField(ref _UserShapesReference, value);
+    set => SetProperty(ref _UserShapesReference, value);
   }
   private RelationshipIdType? _UserShapesReference;
 
@@ -173,7 +173,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   {
     get => GetElement<ChartSpaceExtensionList?, DXDC.ChartSpaceExtensionList>(
       ref _ChartSpaceExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ChartSpaceExtensionList, value);
+    set => SetProperty(ref _ChartSpaceExtensionList, value);
   }
   private ChartSpaceExtensionList? _ChartSpaceExtensionList;
 }

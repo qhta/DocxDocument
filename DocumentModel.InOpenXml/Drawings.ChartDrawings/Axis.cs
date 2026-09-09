@@ -24,7 +24,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public UInt32? Id
   {
     get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
 
@@ -36,7 +36,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public bool? Hidden
   {
     get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
-    set => UpdateField(ref _Hidden, value);
+    set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
 
@@ -48,7 +48,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public CategoryAxisScaling? CategoryAxisScaling
   {
     get => GetElement<CategoryAxisScaling?, DXO16DCD.CategoryAxisScaling>(ref _CategoryAxisScaling, GetBackstageElement());
-    set => UpdateField(ref _CategoryAxisScaling, value);
+    set => SetProperty(ref _CategoryAxisScaling, value);
   }
   private CategoryAxisScaling? _CategoryAxisScaling;
 
@@ -60,7 +60,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public ValueAxisScaling? ValueAxisScaling
   {
     get => GetElement<ValueAxisScaling?, DXO16DCD.ValueAxisScaling>(ref _ValueAxisScaling, GetBackstageElement());
-    set => UpdateField(ref _ValueAxisScaling, value);
+    set => SetProperty(ref _ValueAxisScaling, value);
   }
   private ValueAxisScaling? _ValueAxisScaling;
 
@@ -72,7 +72,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public AxisTitle? AxisTitle
   {
     get => GetElement<AxisTitle?, DXO16DCD.AxisTitle>(ref _AxisTitle, GetBackstageElement());
-    set => UpdateField(ref _AxisTitle, value);
+    set => SetProperty(ref _AxisTitle, value);
   }
   private AxisTitle? _AxisTitle;
 
@@ -84,7 +84,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public AxisUnits? AxisUnits
   {
     get => GetElement<AxisUnits?, DXO16DCD.AxisUnits>(ref _AxisUnits, GetBackstageElement());
-    set => UpdateField(ref _AxisUnits, value);
+    set => SetProperty(ref _AxisUnits, value);
   }
   private AxisUnits? _AxisUnits;
 
@@ -96,7 +96,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public MajorGridlinesGridlines? MajorGridlinesGridlines
   {
     get => GetElement<MajorGridlinesGridlines?, DXO16DCD.MajorGridlinesGridlines>(ref _MajorGridlinesGridlines, GetBackstageElement());
-    set => UpdateField(ref _MajorGridlinesGridlines, value);
+    set => SetProperty(ref _MajorGridlinesGridlines, value);
   }
   private MajorGridlinesGridlines? _MajorGridlinesGridlines;
 
@@ -108,7 +108,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public MinorGridlinesGridlines? MinorGridlinesGridlines
   {
     get => GetElement<MinorGridlinesGridlines?, DXO16DCD.MinorGridlinesGridlines>(ref _MinorGridlinesGridlines, GetBackstageElement());
-    set => UpdateField(ref _MinorGridlinesGridlines, value);
+    set => SetProperty(ref _MinorGridlinesGridlines, value);
   }
   private MinorGridlinesGridlines? _MinorGridlinesGridlines;
 
@@ -120,7 +120,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public MajorTickMarksTickMarks? MajorTickMarksTickMarks
   {
     get => GetElement<MajorTickMarksTickMarks?, DXO16DCD.MajorTickMarksTickMarks>(ref _MajorTickMarksTickMarks, GetBackstageElement());
-    set => UpdateField(ref _MajorTickMarksTickMarks, value);
+    set => SetProperty(ref _MajorTickMarksTickMarks, value);
   }
   private MajorTickMarksTickMarks? _MajorTickMarksTickMarks;
 
@@ -132,7 +132,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public MinorTickMarksTickMarks? MinorTickMarksTickMarks
   {
     get => GetElement<MinorTickMarksTickMarks?, DXO16DCD.MinorTickMarksTickMarks>(ref _MinorTickMarksTickMarks, GetBackstageElement());
-    set => UpdateField(ref _MinorTickMarksTickMarks, value);
+    set => SetProperty(ref _MinorTickMarksTickMarks, value);
   }
   private MinorTickMarksTickMarks? _MinorTickMarksTickMarks;
 
@@ -144,7 +144,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public TickLabels? TickLabels
   {
     get => GetElement<TickLabels?, DXO16DCD.TickLabels>(ref _TickLabels, GetBackstageElement());
-    set => UpdateField(ref _TickLabels, value);
+    set => SetProperty(ref _TickLabels, value);
   }
   private TickLabels? _TickLabels;
 
@@ -156,7 +156,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public NumberFormat? NumberFormat
   {
     get => GetElement<NumberFormat?, DXO16DCD.NumberFormat>(ref _NumberFormat, GetBackstageElement());
-    set => UpdateField(ref _NumberFormat, value);
+    set => SetProperty(ref _NumberFormat, value);
   }
   private NumberFormat? _NumberFormat;
 
@@ -168,7 +168,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties?, DXO16DCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -180,7 +180,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public TxPrTextBody? TxPrTextBody
   {
     get => GetElement<TxPrTextBody?, DXO16DCD.TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement());
-    set => UpdateField(ref _TxPrTextBody, value);
+    set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
 
@@ -192,7 +192,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

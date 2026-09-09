@@ -16,7 +16,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public DocPartName? DocPartName
   {
     get => GetProperty<DocPartName>(ref _DocPartName, GetBackstageElement()?.DocPartName);
-    set => UpdateField(ref _DocPartName, value);
+    set => SetProperty(ref _DocPartName, value);
   }
   private DocPartName? _DocPartName;
 
@@ -28,7 +28,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public string? StyleId
   {
     get => GetProperty(ref _StyleId, GetBackstageElement()?.StyleId);
-    set => UpdateField(ref _StyleId, value);
+    set => SetProperty(ref _StyleId, value);
   }
   private string? _StyleId;
 
@@ -40,7 +40,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public Category? Category
   {
     get => GetProperty<Category>(ref _Category, GetBackstageElement()?.Category);
-    set => UpdateField(ref _Category, value);
+    set => SetProperty(ref _Category, value);
   }
   private Category? _Category;
 
@@ -52,7 +52,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public DocPartTypes? DocPartTypes
   {
     get => GetProperty<DocPartTypes>(ref _DocPartTypes, GetBackstageElement()?.DocPartTypes);
-    set => UpdateField(ref _DocPartTypes, value);
+    set => SetProperty(ref _DocPartTypes, value);
   }
   private DocPartTypes? _DocPartTypes;
 
@@ -64,7 +64,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public Behaviors? Behaviors
   {
     get => GetProperty<Behaviors>(ref _Behaviors, GetBackstageElement()?.Behaviors);
-    set => UpdateField(ref _Behaviors, value);
+    set => SetProperty(ref _Behaviors, value);
   }
   private Behaviors? _Behaviors;
 
@@ -76,7 +76,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public string? Description
   {
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateField(ref _Description, value);
+    set => SetProperty(ref _Description, value);
   }
   private string? _Description;
 
@@ -88,7 +88,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   public string? DocPartId
   {
     get => GetProperty(ref _DocPartId, GetBackstageElement()?.DocPartId);
-    set => UpdateField(ref _DocPartId, value);
+    set => SetProperty(ref _DocPartId, value);
   }
   private string? _DocPartId;
 }

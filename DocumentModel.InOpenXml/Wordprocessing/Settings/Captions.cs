@@ -16,7 +16,7 @@ public partial class Captions : ModelElement<DXW.Captions>
   public CaptionDefinitions? CaptionDefinitions
   {
     get => _CaptionDefinitions;
-    set => UpdateField(ref _CaptionDefinitions, value);
+    set => SetProperty(ref _CaptionDefinitions, value);
   }
   private CaptionDefinitions? _CaptionDefinitions;
 
@@ -71,7 +71,7 @@ public partial class Captions : ModelElement<DXW.Captions>
   public AutoCaptions? AutoCaptions
   {
     get => _AutoCaptions;
-    set => UpdateField(ref _AutoCaptions, value);
+    set => SetProperty(ref _AutoCaptions, value);
   }
   private AutoCaptions? _AutoCaptions;
 

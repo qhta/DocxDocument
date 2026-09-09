@@ -16,7 +16,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public ChartText? ChartText
   {
     get => GetProperty<ChartText>(ref _ChartText, GetBackstageElement()?.ChartText);
-    set => UpdateField(ref _ChartText, value);
+    set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
 
@@ -28,7 +28,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public Layout? Layout
   {
     get => GetProperty<Layout>(ref _Layout, GetBackstageElement()?.Layout);
-    set => UpdateField(ref _Layout, value);
+    set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
 
@@ -40,7 +40,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public bool? Overlay
   {
     get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
-    set => UpdateField(ref _Overlay, value);
+    set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
 
@@ -52,7 +52,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 
@@ -64,7 +64,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public TextProperties? TextProperties
   {
     get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
-    set => UpdateField(ref _TextProperties, value);
+    set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
 
@@ -76,7 +76,7 @@ public partial class Title: ModelElement<DXDC.Title>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

@@ -25,7 +25,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? Address1
   {
     get => GetProperty(ref _Address1, GetBackstageElement()?.Address1);
-    set => UpdateField(ref _Address1, value);
+    set => SetProperty(ref _Address1, value);
   }
   private string? _Address1;
 
@@ -37,7 +37,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? CountryRegion
   {
     get => GetProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
-    set => UpdateField(ref _CountryRegion, value);
+    set => SetProperty(ref _CountryRegion, value);
   }
   private string? _CountryRegion;
 
@@ -49,7 +49,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? AdminDistrict1
   {
     get => GetProperty(ref _AdminDistrict1, GetBackstageElement()?.AdminDistrict1);
-    set => UpdateField(ref _AdminDistrict1, value);
+    set => SetProperty(ref _AdminDistrict1, value);
   }
   private string? _AdminDistrict1;
 
@@ -61,7 +61,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? AdminDistrict2
   {
     get => GetProperty(ref _AdminDistrict2, GetBackstageElement()?.AdminDistrict2);
-    set => UpdateField(ref _AdminDistrict2, value);
+    set => SetProperty(ref _AdminDistrict2, value);
   }
   private string? _AdminDistrict2;
 
@@ -73,7 +73,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? PostalCode
   {
     get => GetProperty(ref _PostalCode, GetBackstageElement()?.PostalCode);
-    set => UpdateField(ref _PostalCode, value);
+    set => SetProperty(ref _PostalCode, value);
   }
   private string? _PostalCode;
 
@@ -85,7 +85,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? Locality
   {
     get => GetProperty(ref _Locality, GetBackstageElement()?.Locality);
-    set => UpdateField(ref _Locality, value);
+    set => SetProperty(ref _Locality, value);
   }
   private string? _Locality;
 
@@ -97,7 +97,7 @@ public partial class Address: ModelElement<DXO16DCD.Address>
   public string? IsoCountryCode
   {
     get => GetProperty(ref _IsoCountryCode, GetBackstageElement()?.IsoCountryCode);
-    set => UpdateField(ref _IsoCountryCode, value);
+    set => SetProperty(ref _IsoCountryCode, value);
   }
   private string? _IsoCountryCode;
 }

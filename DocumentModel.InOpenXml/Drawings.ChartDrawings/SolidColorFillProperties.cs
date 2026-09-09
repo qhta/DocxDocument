@@ -15,7 +15,7 @@ public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFi
   public ColorType? Color
   {
     get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;
 }

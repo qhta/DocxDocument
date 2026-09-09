@@ -16,7 +16,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -28,7 +28,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public string? Reference
   {
     get => GetProperty(ref _Reference, GetBackstageElement()?.Reference);
-    set => UpdateField(ref _Reference, value);
+    set => SetProperty(ref _Reference, value);
   }
   private string? _Reference;
 
@@ -40,7 +40,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public AxisType? Axis
   {
     get => GetProperty<AxisType>(ref _Axis, GetBackstageElement()?.Axis);
-    set => UpdateField(ref _Axis, value);
+    set => SetProperty(ref _Axis, value);
   }
   private AxisType? _Axis;
 
@@ -52,7 +52,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public ElementType? PointType
   {
     get => GetProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
-    set => UpdateField(ref _PointType, value);
+    set => SetProperty(ref _PointType, value);
   }
   private ElementType? _PointType;
 
@@ -64,7 +64,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Boolean? HideLastTrans
   {
     get => GetProperty<bool>(ref _HideLastTrans, GetBackstageElement()?.HideLastTrans);
-    set => UpdateField(ref _HideLastTrans, value);
+    set => SetProperty(ref _HideLastTrans, value);
   }
   private Boolean? _HideLastTrans;
 
@@ -76,7 +76,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Int32? Start
   {
     get => GetProperty<int>(ref _Start, GetBackstageElement()?.Start);
-    set => UpdateField(ref _Start, value);
+    set => SetProperty(ref _Start, value);
   }
   private Int32? _Start;
 
@@ -88,7 +88,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public UInt32? Count
   {
     get => GetProperty<uint>(ref _Count, GetBackstageElement()?.Count);
-    set => UpdateField(ref _Count, value);
+    set => SetProperty(ref _Count, value);
   }
   private UInt32? _Count;
 
@@ -100,7 +100,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Int32? Step
   {
     get => GetProperty<int>(ref _Step, GetBackstageElement()?.Step);
-    set => UpdateField(ref _Step, value);
+    set => SetProperty(ref _Step, value);
   }
   private Int32? _Step;
 
@@ -112,7 +112,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Algorithm? Algorithm
   {
     get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
-    set => UpdateField(ref _Algorithm, value);
+    set => SetProperty(ref _Algorithm, value);
   }
   private Algorithm? _Algorithm;
 
@@ -124,7 +124,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Shape? Shape
   {
     get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -136,7 +136,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public PresentationOf? PresentationOf
   {
     get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
-    set => UpdateField(ref _PresentationOf, value);
+    set => SetProperty(ref _PresentationOf, value);
   }
   private PresentationOf? _PresentationOf;
 
@@ -148,7 +148,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Constraints? Constraints
   {
     get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
-    set => UpdateField(ref _Constraints, value);
+    set => SetProperty(ref _Constraints, value);
   }
   private Constraints? _Constraints;
 
@@ -160,7 +160,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public RuleList? RuleList
   {
     get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
-    set => UpdateField(ref _RuleList, value);
+    set => SetProperty(ref _RuleList, value);
   }
   private RuleList? _RuleList;
 
@@ -172,7 +172,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public ForEach? ChildForEach
   {
     get => GetElement<ForEach, DXDD.ForEach>(ref _ChildForEach, GetBackstageElement());
-    set => UpdateField(ref _ChildForEach, value);
+    set => SetProperty(ref _ChildForEach, value);
   }
   private ForEach? _ChildForEach;
 
@@ -184,7 +184,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public LayoutNode? LayoutNode
   {
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
-    set => UpdateField(ref _LayoutNode, value);
+    set => SetProperty(ref _LayoutNode, value);
   }
   private LayoutNode? _LayoutNode;
 
@@ -196,7 +196,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public Choose? Choose
   {
     get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
-    set => UpdateField(ref _Choose, value);
+    set => SetProperty(ref _Choose, value);
   }
   private Choose? _Choose;
 
@@ -208,7 +208,7 @@ public partial class ForEach : ModelElement<DXDD.ForEach>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

@@ -16,7 +16,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public BarDirection? BarDirection
   {
     get => GetProperty<BarDirection>(ref _BarDirection, GetBackstageElement()?.BarDirection);
-    set => UpdateField(ref _BarDirection, value);
+    set => SetProperty(ref _BarDirection, value);
   }
   private BarDirection? _BarDirection;
 
@@ -28,7 +28,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public BarGrouping? BarGrouping
   {
     get => GetProperty<BarGrouping>(ref _BarGrouping, GetBackstageElement()?.BarGrouping);
-    set => UpdateField(ref _BarGrouping, value);
+    set => SetProperty(ref _BarGrouping, value);
   }
   private BarGrouping? _BarGrouping;
 
@@ -40,7 +40,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public bool? VaryColors
   {
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value);
+    set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
 
@@ -52,7 +52,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public BarChartSeriesList? BarChartSeries
   {
     get => GetElement<BarChartSeriesList, DXDC.BarChartSeries>(ref _BarChartSeries, GetBackstageElement());
-    set => UpdateField(ref _BarChartSeries, value);
+    set => SetProperty(ref _BarChartSeries, value);
   }
   private BarChartSeriesList? _BarChartSeries;
 
@@ -64,7 +64,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -76,7 +76,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public UInt16? GapWidth
   {
     get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageElement());
-    set => UpdateField(ref _GapWidth, value);
+    set => SetProperty(ref _GapWidth, value);
   }
   private UInt16? _GapWidth;
 
@@ -88,7 +88,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public UInt16? GapDepth
   {
     get => GetElement<UInt16?, DXDC.GapDepth>(ref _GapDepth, GetBackstageElement());
-    set => UpdateField(ref _GapDepth, value);
+    set => SetProperty(ref _GapDepth, value);
   }
   private UInt16? _GapDepth;
 
@@ -100,7 +100,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public Shape? Shape
   {
     get => GetElement<Shape?, DXDC.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -112,7 +112,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value);
+    set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
 
@@ -124,7 +124,7 @@ public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
   public Bar3DChartExtensionList? Bar3DChartExtensionList
   {
     get => GetElement<Bar3DChartExtensionList, DXDC.Bar3DChartExtensionList>(ref _Bar3DChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _Bar3DChartExtensionList, value);
+    set => SetProperty(ref _Bar3DChartExtensionList, value);
   }
   private Bar3DChartExtensionList? _Bar3DChartExtensionList;
 }

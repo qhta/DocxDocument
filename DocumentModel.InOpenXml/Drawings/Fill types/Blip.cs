@@ -15,7 +15,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public string? Embed
   {
     get => GetProperty(ref _Embed, GetBackstageElement()?.Embed);
-    set => UpdateField(ref _Embed, value);
+    set => SetProperty(ref _Embed, value);
   }
   private string? _Embed;
 
@@ -27,7 +27,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public string? Link
   {
     get => GetProperty(ref _Link, GetBackstageElement()?.Link);
-    set => UpdateField(ref _Link, value);
+    set => SetProperty(ref _Link, value);
   }
   private string? _Link;
 
@@ -39,7 +39,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public BlipCompression? CompressionState
   {
     get => GetProperty<BlipCompression>(ref _CompressionState, GetBackstageElement()?.CompressionState);
-    set => UpdateField(ref _CompressionState, value);
+    set => SetProperty(ref _CompressionState, value);
   }
   private BlipCompression? _CompressionState;
 
@@ -51,7 +51,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public AlphaBiLevel? AlphaBiLevel
   {
     get => GetElement<AlphaBiLevel?, DXD.AlphaBiLevel>(ref _AlphaBiLevel, GetBackstageElement());
-    set => UpdateField(ref _AlphaBiLevel, value);
+    set => SetProperty(ref _AlphaBiLevel, value);
   }
   private AlphaBiLevel? _AlphaBiLevel;
 
@@ -63,7 +63,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public bool? AlphaCeiling
   {
     get => GetElement<bool?, DXD.AlphaCeiling>(ref _AlphaCeiling, GetBackstageElement());
-    set => UpdateField(ref _AlphaCeiling, value);
+    set => SetProperty(ref _AlphaCeiling, value);
   }
   private bool? _AlphaCeiling;
 
@@ -75,7 +75,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public bool? AlphaFloor
   {
     get => GetElement<bool?, DXD.AlphaFloor>(ref _AlphaFloor, GetBackstageElement());
-    set => UpdateField(ref _AlphaFloor, value);
+    set => SetProperty(ref _AlphaFloor, value);
   }
   private bool? _AlphaFloor;
 
@@ -87,7 +87,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public AlphaInverse? AlphaInverse
   {
     get => GetElement<AlphaInverse?, DXD.AlphaInverse>(ref _AlphaInverse, GetBackstageElement());
-    set => UpdateField(ref _AlphaInverse, value);
+    set => SetProperty(ref _AlphaInverse, value);
   }
   private AlphaInverse? _AlphaInverse;
 
@@ -99,7 +99,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public AlphaModulationEffect? AlphaModulationEffect
   {
     get => GetElement<AlphaModulationEffect?, DXD.AlphaModulationEffect>(ref _AlphaModulationEffect, GetBackstageElement());
-    set => UpdateField(ref _AlphaModulationEffect, value);
+    set => SetProperty(ref _AlphaModulationEffect, value);
   }
   private AlphaModulationEffect? _AlphaModulationEffect;
 
@@ -111,7 +111,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public AlphaModulationFixed? AlphaModulationFixed
   {
     get => GetElement<AlphaModulationFixed?, DXD.AlphaModulationFixed>(ref _AlphaModulationFixed, GetBackstageElement());
-    set => UpdateField(ref _AlphaModulationFixed, value);
+    set => SetProperty(ref _AlphaModulationFixed, value);
   }
   private AlphaModulationFixed? _AlphaModulationFixed;
 
@@ -123,7 +123,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public AlphaReplace? AlphaReplace
   {
     get => GetElement<AlphaReplace?, DXD.AlphaReplace>(ref _AlphaReplace, GetBackstageElement());
-    set => UpdateField(ref _AlphaReplace, value);
+    set => SetProperty(ref _AlphaReplace, value);
   }
   private AlphaReplace? _AlphaReplace;
 
@@ -135,7 +135,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public BiLevel? BiLevel
   {
     get => GetElement<BiLevel?, DXD.BiLevel>(ref _BiLevel, GetBackstageElement());
-    set => UpdateField(ref _BiLevel, value);
+    set => SetProperty(ref _BiLevel, value);
   }
   private BiLevel? _BiLevel;
 
@@ -147,7 +147,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public Blur? Blur
   {
     get => GetElement<Blur?, DXD.Blur>(ref _Blur, GetBackstageElement());
-    set => UpdateField(ref _Blur, value);
+    set => SetProperty(ref _Blur, value);
   }
   private Blur? _Blur;
 
@@ -159,7 +159,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public ColorChange? ColorChange
   {
     get => GetElement<ColorChange?, DXD.ColorChange>(ref _ColorChange, GetBackstageElement());
-    set => UpdateField(ref _ColorChange, value);
+    set => SetProperty(ref _ColorChange, value);
   }
   private ColorChange? _ColorChange;
 
@@ -171,7 +171,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public ColorReplacement? ColorReplacement
   {
     get => GetElement<ColorReplacement?, DXD.ColorReplacement>(ref _ColorReplacement, GetBackstageElement());
-    set => UpdateField(ref _ColorReplacement, value);
+    set => SetProperty(ref _ColorReplacement, value);
   }
   private ColorReplacement? _ColorReplacement;
 
@@ -183,7 +183,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public Duotone? Duotone
   {
     get => GetElement<Duotone?, DXD.Duotone>(ref _Duotone, GetBackstageElement());
-    set => UpdateField(ref _Duotone, value);
+    set => SetProperty(ref _Duotone, value);
   }
   private Duotone? _Duotone;
 
@@ -195,7 +195,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public FillOverlay? FillOverlay
   {
     get => GetElement<FillOverlay?, DXD.FillOverlay>(ref _FillOverlay, GetBackstageElement());
-    set => UpdateField(ref _FillOverlay, value);
+    set => SetProperty(ref _FillOverlay, value);
   }
   private FillOverlay? _FillOverlay;
 
@@ -207,7 +207,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public Boolean? Grayscale
   {
     get => GetElement<Boolean?, DXD.Grayscale>(ref _Grayscale, GetBackstageElement());
-    set => UpdateField(ref _Grayscale, value);
+    set => SetProperty(ref _Grayscale, value);
   }
   private Boolean? _Grayscale;
 
@@ -219,7 +219,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public Hsl? Hsl
   {
     get => GetElement<Hsl?, DXD.Hsl>(ref _Hsl, GetBackstageElement());
-    set => UpdateField(ref _Hsl, value);
+    set => SetProperty(ref _Hsl, value);
   }
   private Hsl? _Hsl;
 
@@ -231,7 +231,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public LuminanceEffect? LuminanceEffect
   {
     get => GetElement<LuminanceEffect?, DXD.LuminanceEffect>(ref _LuminanceEffect, GetBackstageElement());
-    set => UpdateField(ref _LuminanceEffect, value);
+    set => SetProperty(ref _LuminanceEffect, value);
   }
   private LuminanceEffect? _LuminanceEffect;
 
@@ -243,7 +243,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public TintEffect? TintEffect
   {
     get => GetElement<TintEffect?, DXD.TintEffect>(ref _TintEffect, GetBackstageElement());
-    set => UpdateField(ref _TintEffect, value);
+    set => SetProperty(ref _TintEffect, value);
   }
   private TintEffect? _TintEffect;
 
@@ -255,7 +255,7 @@ public partial class Blip : ModelElement<DXD.Blip>, IExtendableElement
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

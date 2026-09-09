@@ -282,6 +282,12 @@
             Provides a mapping between DocumentModel element types and their corresponding OpenXML types.
             </summary>
         </member>
+        <member name="M:DocumentModel.ModelTypeMapping.Initialize(System.Reflection.Assembly)">
+            <summary>
+            Initializes the model type mapping by scanning the specified assembly for OpenXml type mappings. This method should be called once during application startup to ensure that all model types are properly mapped to their corresponding OpenXml types.
+            </summary>
+            <param name="assembly">The assembly to scan for OpenXml type mappings.</param>
+        </member>
         <member name="M:DocumentModel.ModelTypeMapping.GetModelTypeInfo(System.Type)">
             <summary>
             Gets the cached <see cref="T:DocumentModel.ModelTypeInfo"/> for the specified model type. If not present, it creates a new instance and caches it.
@@ -532,6 +538,51 @@
             <param name="type">The model type to look up.</param>
             <param name="info">The precomputed metadata, when found.</param>
             <returns><see langword="true"/> when metadata is found; otherwise <see langword="false"/>.</returns>
+        </member>
+        <member name="T:DocumentModel.OpenXmlElementMapper">
+            <summary>
+            The class that maps OpenXml elements to the corresponding model elements in the DocumentModel namespace.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXmlElementMapper.InitializeOpenXmlTypeMappings(System.Reflection.Assembly)">
+            <summary>
+            Initializes the OpenXml type mappings by scanning the provided assembly for model element types and populating the mapping dictionaries.
+            </summary>
+            <param name="assembly">The assembly to scan for model element types.</param>
+        </member>
+        <member name="M:DocumentModel.OpenXmlElementMapper.ScanModelElements(System.Type[])">
+            <summary>
+            Scans the provided list of model element types and populates the mapping dictionaries for OpenXml element types to model element types and vice versa.
+            This method uses reflection to find the OpenXmlTypeAttribute on each model type to determine the corresponding OpenXml type.
+            </summary>
+            <param name="typeList">List of model element types to scan.</param>
+        </member>
+        <member name="M:DocumentModel.OpenXmlElementMapper.GetModelElementType(System.Type,System.Boolean)">
+            <summary>
+            Gets the corresponding model element type for the specified OpenXml type. If no mapping is found, an ApplicationException is thrown.
+            </summary>
+            <param name="openXmlType">The OpenXml type to get the corresponding model element type for.</param>
+            <param name="throwIfMultiple">Indicates whether to throw an exception if multiple model element types are found for the specified OpenXml type.</param>
+            <returns>The corresponding model element type, or null if multiple types are found and throwIfMultiple is false.</returns>
+            <exception cref="T:System.ApplicationException"></exception>
+        </member>
+        <member name="M:DocumentModel.OpenXmlElementMapper.GetOpenXmlElementTypes(System.Type)">
+            <summary>
+            Gets the corresponding OpenXml element types for the specified model type. If no mapping is found, an ApplicationException is thrown.
+            </summary>
+            <param name="modelType">The model type to get the corresponding OpenXml element types for.</param>
+            <returns>The corresponding OpenXml element types.</returns>
+            <exception cref="T:System.ApplicationException"></exception>
+        </member>
+        <member name="F:DocumentModel.OpenXmlElementMapper.OpenXml2ModelElementTypeMapping">
+            <summary>
+            Static mapping from OpenXml element types to model element types. 
+            </summary>
+        </member>
+        <member name="F:DocumentModel.OpenXmlElementMapper.ModelType2OpenXmlElementMapping">
+            <summary>
+            Static mapping from OpenXml element types to model element types. 
+            </summary>
         </member>
         <member name="T:DocumentModel.OpenXmlPropertyInfo">
             <summary>

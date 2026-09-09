@@ -16,7 +16,7 @@ public partial class Run: ModelElement<DXD.Run>
   public RunProperties? RunProperties
   {
     get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
-    set => UpdateField(ref _RunProperties, value);
+    set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
 
@@ -28,7 +28,7 @@ public partial class Run: ModelElement<DXD.Run>
   public string? Text
   {
     get => GetProperty(ref _Text, GetBackstageElement()?.Text);
-    set => UpdateField(ref _Text, value);
+    set => SetProperty(ref _Text, value);
   }
   private string? _Text;
 }

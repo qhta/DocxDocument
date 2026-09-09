@@ -15,7 +15,7 @@ public partial class PieChartExtension : Extension<DXDC.PieChartExtension>
   public FilteredPieSeries? FilteredPieSeries
   {
     get => GetElement<FilteredPieSeries?, DXO13DC.FilteredPieSeries>(ref _FilteredPieSeries, GetBackstageElement());
-    set => UpdateField(ref _FilteredPieSeries, value);
+    set => SetProperty(ref _FilteredPieSeries, value);
   }
   private FilteredPieSeries? _FilteredPieSeries;
 }

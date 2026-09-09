@@ -16,7 +16,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public LayoutTarget? LayoutTarget
   {
     get => GetProperty<LayoutTarget>(ref _LayoutTarget, GetBackstageElement()?.LayoutTarget);
-    set => UpdateField(ref _LayoutTarget, value);
+    set => SetProperty(ref _LayoutTarget, value);
   }
   private LayoutTarget? _LayoutTarget;
 
@@ -28,7 +28,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public LayoutMode? LeftMode
   {
     get => GetProperty<LayoutMode>(ref _LeftMode, GetBackstageElement()?.LeftMode);
-    set => UpdateField(ref _LeftMode, value);
+    set => SetProperty(ref _LeftMode, value);
   }
   private LayoutMode? _LeftMode;
 
@@ -40,7 +40,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public LayoutMode? TopMode
   {
     get => GetProperty<LayoutMode>(ref _TopMode, GetBackstageElement()?.TopMode);
-    set => UpdateField(ref _TopMode, value);
+    set => SetProperty(ref _TopMode, value);
   }
   private LayoutMode? _TopMode;
 
@@ -52,7 +52,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public LayoutMode? WidthMode
   {
     get => GetProperty<LayoutMode>(ref _WidthMode, GetBackstageElement()?.WidthMode);
-    set => UpdateField(ref _WidthMode, value);
+    set => SetProperty(ref _WidthMode, value);
   }
   private LayoutMode? _WidthMode;
 
@@ -64,7 +64,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public LayoutMode? HeightMode
   {
     get => GetProperty<LayoutMode>(ref _HeightMode, GetBackstageElement()?.HeightMode);
-    set => UpdateField(ref _HeightMode, value);
+    set => SetProperty(ref _HeightMode, value);
   }
   private LayoutMode? _HeightMode;
 
@@ -76,7 +76,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public Double? Left
   {
     get => GetProperty<Double>(ref _Left, GetBackstageElement()?.Left);
-    set => UpdateField(ref _Left, value);
+    set => SetProperty(ref _Left, value);
   }
   private Double? _Left;
 
@@ -88,7 +88,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public Double? Top
   {
     get => GetProperty<Double>(ref _Top, GetBackstageElement()?.Top);
-    set => UpdateField(ref _Top, value);
+    set => SetProperty(ref _Top, value);
   }
   private Double? _Top;
 
@@ -100,7 +100,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public Double? Width
   {
     get => GetProperty<Double>(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private Double? _Width;
 
@@ -112,7 +112,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public Double? Height
   {
     get => GetProperty<Double>(ref _Height, GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value);
+    set => SetProperty(ref _Height, value);
   }
   private Double? _Height;
 
@@ -124,7 +124,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

@@ -16,7 +16,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   public bool? ExtremeValueColorPosition
   {
     get => GetProperty<bool>(ref _ExtremeValueColorPosition, GetBackstageElement()?.ExtremeValueColorPosition);
-    set => UpdateField(ref _ExtremeValueColorPosition, value);
+    set => SetProperty(ref _ExtremeValueColorPosition, value);
   }
   private bool? _ExtremeValueColorPosition;
 
@@ -28,7 +28,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   public Double? NumberColorPosition
   {
     get => GetProperty<Double>(ref _NumberColorPosition, GetBackstageElement()?.NumberColorPosition);
-    set => UpdateField(ref _NumberColorPosition, value);
+    set => SetProperty(ref _NumberColorPosition, value);
   }
   private Double? _NumberColorPosition;
 
@@ -40,7 +40,7 @@ public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueCol
   public Double? PercentageColorPosition
   {
     get => GetProperty<Double>(ref _PercentageColorPosition, GetBackstageElement()?.PercentageColorPosition);
-    set => UpdateField(ref _PercentageColorPosition, value);
+    set => SetProperty(ref _PercentageColorPosition, value);
   }
   private Double? _PercentageColorPosition;
 }

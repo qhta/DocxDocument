@@ -14,7 +14,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   public string? RelationshipType
   {
     get => GetProperty(ref _RelationshipType, GetBackstageElement(),"RelationshipType");
-    set => UpdateField(ref _RelationshipType, value);
+    set => SetProperty(ref _RelationshipType, value);
   }
   private string? _RelationshipType;
 
@@ -26,7 +26,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   public bool? IsExternal
   {
     get => GetProperty(ref _IsExternal, GetBackstageElement(),"IsExternal");
-    set => UpdateField(ref _IsExternal, value);
+    set => SetProperty(ref _IsExternal, value);
   }
   private bool? _IsExternal;
 
@@ -36,7 +36,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement(),"Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -46,7 +46,7 @@ public abstract partial class ReferenceRelationship<T> : ModelElement where T : 
   public string? Uri
   {
     get => GetProperty(ref _Uri, GetBackstageElement(),"Uri");
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private string? _Uri;
 }

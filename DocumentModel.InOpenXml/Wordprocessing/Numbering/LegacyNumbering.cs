@@ -16,7 +16,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   public Boolean? Use
   {
     get => GetProperty(ref _Use, GetBackstageElement()?.Legacy);
-    set => UpdateField(ref _Use, value);
+    set => SetProperty(ref _Use, value);
   }
   private Boolean? _Use;
 
@@ -28,7 +28,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   public Twips? Space
   {
     get => GetProperty(ref _Space, GetBackstageElement()?.LegacySpace);
-    set => UpdateField(ref _Space, value);
+    set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
 
@@ -40,7 +40,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   public Twips? Indent
   {
     get => GetProperty(ref _Indent, GetBackstageElement()?.LegacyIndent);
-    set => UpdateField(ref _Indent, value);
+    set => SetProperty(ref _Indent, value);
   }
   private Twips? _Indent;
 }

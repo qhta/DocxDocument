@@ -18,7 +18,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public SeriesLayout? LayoutId
   {
     get => GetProperty<SeriesLayout>(ref _LayoutId, GetBackstageElement()?.LayoutId);
-    set => UpdateField(ref _LayoutId, value);
+    set => SetProperty(ref _LayoutId, value);
   }
   private SeriesLayout? _LayoutId;
 
@@ -30,7 +30,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public bool? Hidden
   {
     get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
-    set => UpdateField(ref _Hidden, value);
+    set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
 
@@ -42,7 +42,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public UInt32? OwnerIdx
   {
     get => GetProperty<uint>(ref _OwnerIdx, GetBackstageElement()?.OwnerIdx);
-    set => UpdateField(ref _OwnerIdx, value);
+    set => SetProperty(ref _OwnerIdx, value);
   }
   private UInt32? _OwnerIdx;
 
@@ -54,7 +54,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public string? UniqueId
   {
     get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
-    set => UpdateField(ref _UniqueId, value);
+    set => SetProperty(ref _UniqueId, value);
   }
   private string? _UniqueId;
 
@@ -66,7 +66,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public UInt32? FormatIdx
   {
     get => GetProperty<uint>(ref _FormatIdx, GetBackstageElement()?.FormatIdx);
-    set => UpdateField(ref _FormatIdx, value);
+    set => SetProperty(ref _FormatIdx, value);
   }
   private UInt32? _FormatIdx;
 
@@ -78,7 +78,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public Text? Text
   {
     get => GetProperty<Text>(ref _Text, GetBackstageElement()?.Text);
-    set => UpdateField(ref _Text, value);
+    set => SetProperty(ref _Text, value);
   }
   private Text? _Text;
 
@@ -90,7 +90,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -102,7 +102,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public ValueColors? ValueColors
   {
     get => GetProperty<ValueColors>(ref _ValueColors, GetBackstageElement()?.ValueColors);
-    set => UpdateField(ref _ValueColors, value);
+    set => SetProperty(ref _ValueColors, value);
   }
   private ValueColors? _ValueColors;
 
@@ -114,7 +114,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public ValueColorPositions? ValueColorPositions
   {
     get => GetProperty<ValueColorPositions>(ref _ValueColorPositions, GetBackstageElement()?.ValueColorPositions);
-    set => UpdateField(ref _ValueColorPositions, value);
+    set => SetProperty(ref _ValueColorPositions, value);
   }
   private ValueColorPositions? _ValueColorPositions;
 
@@ -125,7 +125,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public DataPoints? DataPoints
   {
     get => _DataPoints;
-    set => UpdateField(ref _DataPoints, value);
+    set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
 
@@ -137,7 +137,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels?, DXO16DCD.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -149,7 +149,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public UInt32? DataId
   {
     get => GetElement<UInt32?, DXO16DCD.DataId>(ref _DataId, GetBackstageElement());
-    set => UpdateField(ref _DataId, value);
+    set => SetProperty(ref _DataId, value);
   }
   private UInt32? _DataId;
 
@@ -161,7 +161,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public SeriesLayoutProperties? SeriesLayoutProperties
   {
     get => GetElement<SeriesLayoutProperties?, DXO16DCD.SeriesLayoutProperties>(ref _SeriesLayoutProperties, GetBackstageElement());
-    set => UpdateField(ref _SeriesLayoutProperties, value);
+    set => SetProperty(ref _SeriesLayoutProperties, value);
   }
   private SeriesLayoutProperties? _SeriesLayoutProperties;
 
@@ -172,7 +172,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public StringList? AxisIds
   {
     get => _AxisIds;
-    set => UpdateField(ref _AxisIds, value);
+    set => SetProperty(ref _AxisIds, value);
   }
   private StringList? _AxisIds;
 
@@ -184,7 +184,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

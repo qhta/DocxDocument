@@ -16,7 +16,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private string? _Type;
 
@@ -40,7 +40,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public string? AppReference
   {
     get => GetProperty(ref _AppReference, GetBackstageElement()?.AppReference);
-    set => UpdateField(ref _AppReference, value);
+    set => SetProperty(ref _AppReference, value);
   }
   private string? _AppReference;
 
@@ -52,7 +52,7 @@ public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

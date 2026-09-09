@@ -15,7 +15,7 @@ public partial class EffectReference : DocumentModel.Drawings.EffectReference
   public StyleColor? StyleColor
   {
     get => GetElement<StyleColor?, DXO13DCS.StyleColor>(ref _StyleColor, GetBackstageElement());
-    set => UpdateField(ref _StyleColor, value);
+    set => SetProperty(ref _StyleColor, value);
   }
   private StyleColor? _StyleColor;
 }

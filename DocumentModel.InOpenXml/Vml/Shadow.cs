@@ -16,7 +16,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public bool? On
   {
     get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
-    set => UpdateField(ref _On, value);
+    set => SetProperty(ref _On, value);
   }
   private bool? _On;
 
@@ -40,7 +40,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public ShadowType? Type
   {
     get => GetProperty<ShadowType>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private ShadowType? _Type;
 
@@ -52,7 +52,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public bool? Obscured
   {
     get => GetProperty<bool>(ref _Obscured, GetBackstageElement()?.Obscured);
-    set => UpdateField(ref _Obscured, value);
+    set => SetProperty(ref _Obscured, value);
   }
   private bool? _Obscured;
 
@@ -64,7 +64,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public VmlColor? Color
   {
     get => GetProperty<VmlColor>(ref _Color, GetBackstageElement()?.Color);
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private VmlColor? _Color;
 
@@ -76,7 +76,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Opacity
   {
     get => GetProperty(ref _Opacity, GetBackstageElement()?.Opacity);
-    set => UpdateField(ref _Opacity, value);
+    set => SetProperty(ref _Opacity, value);
   }
   private string? _Opacity;
 
@@ -88,7 +88,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Offset
   {
     get => GetProperty(ref _Offset, GetBackstageElement()?.Offset);
-    set => UpdateField(ref _Offset, value);
+    set => SetProperty(ref _Offset, value);
   }
   private string? _Offset;
 
@@ -100,7 +100,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public VmlColor? Color2
   {
     get => GetProperty<VmlColor>(ref _Color2, GetBackstageElement()?.Color2);
-    set => UpdateField(ref _Color2, value);
+    set => SetProperty(ref _Color2, value);
   }
   private VmlColor? _Color2;
 
@@ -112,7 +112,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Offset2
   {
     get => GetProperty(ref _Offset2, GetBackstageElement()?.Offset2);
-    set => UpdateField(ref _Offset2, value);
+    set => SetProperty(ref _Offset2, value);
   }
   private string? _Offset2;
 
@@ -124,7 +124,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Origin
   {
     get => GetProperty(ref _Origin, GetBackstageElement()?.Origin);
-    set => UpdateField(ref _Origin, value);
+    set => SetProperty(ref _Origin, value);
   }
   private string? _Origin;
 
@@ -136,7 +136,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   public string? Matrix
   {
     get => GetProperty(ref _Matrix, GetBackstageElement()?.Matrix);
-    set => UpdateField(ref _Matrix, value);
+    set => SetProperty(ref _Matrix, value);
   }
   private string? _Matrix;
 }

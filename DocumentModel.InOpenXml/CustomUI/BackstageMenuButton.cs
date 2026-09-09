@@ -18,7 +18,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Description
   {
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateField(ref _Description, value);
+    set => SetProperty(ref _Description, value);
   }
   private String? _Description;
 
@@ -30,7 +30,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetDescription
   {
     get => GetProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
-    set => UpdateField(ref _GetDescription, value);
+    set => SetProperty(ref _GetDescription, value);
   }
   private String? _GetDescription;
 
@@ -42,7 +42,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -54,7 +54,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -66,7 +66,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -78,7 +78,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? OnAction
   {
     get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
-    set => UpdateField(ref _OnAction, value);
+    set => SetProperty(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -90,7 +90,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public Boolean? IsDefinitive
   {
     get => GetProperty<bool>(ref _IsDefinitive, GetBackstageElement()?.IsDefinitive);
-    set => UpdateField(ref _IsDefinitive, value);
+    set => SetProperty(ref _IsDefinitive, value);
   }
   private Boolean? _IsDefinitive;
 
@@ -102,7 +102,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public Boolean? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -114,7 +114,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -126,7 +126,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Label
   {
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value);
+    set => SetProperty(ref _Label, value);
   }
   private String? _Label;
 
@@ -138,7 +138,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetLabel
   {
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value);
+    set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -150,7 +150,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -162,7 +162,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -174,7 +174,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Keytip
   {
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value);
+    set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -186,7 +186,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetKeytip
   {
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value);
+    set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -198,7 +198,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? Image
   {
     get => GetProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateField(ref _Image, value);
+    set => SetProperty(ref _Image, value);
   }
   private String? _Image;
 
@@ -210,7 +210,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? ImageMso
   {
     get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateField(ref _ImageMso, value);
+    set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -222,7 +222,7 @@ public partial class BackstageMenuButton: ModelElement<DXO10CUI.BackstageMenuBut
   public String? GetImage
   {
     get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateField(ref _GetImage, value);
+    set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
 }

@@ -16,7 +16,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public string? SequenceOfReferences
   {
     get => GetProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
-    set => UpdateField(ref _SequenceOfReferences, value);
+    set => SetProperty(ref _SequenceOfReferences, value);
   }
   private string? _SequenceOfReferences;
 
@@ -29,7 +29,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -41,7 +41,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public UInt32? Explosion
   {
     get => GetProperty<uint>(ref _Explosion, GetBackstageElement()?.Explosion);
-    set => UpdateField(ref _Explosion, value);
+    set => SetProperty(ref _Explosion, value);
   }
   private UInt32? _Explosion;
 
@@ -53,7 +53,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public bool? InvertIfNegativeBoolean
   {
     get => GetProperty<bool>(ref _InvertIfNegativeBoolean, GetBackstageElement()?.InvertIfNegativeBoolean);
-    set => UpdateField(ref _InvertIfNegativeBoolean, value);
+    set => SetProperty(ref _InvertIfNegativeBoolean, value);
   }
   private bool? _InvertIfNegativeBoolean;
 
@@ -65,7 +65,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public bool? Bubble3D
   {
     get => GetProperty<bool>(ref _Bubble3D, GetBackstageElement()?.Bubble3D);
-    set => UpdateField(ref _Bubble3D, value);
+    set => SetProperty(ref _Bubble3D, value);
   }
   private bool? _Bubble3D;
 
@@ -77,7 +77,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public Marker? Marker
   {
     get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
-    set => UpdateField(ref _Marker, value);
+    set => SetProperty(ref _Marker, value);
   }
   private Marker? _Marker;
 
@@ -89,7 +89,7 @@ public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilte
   public DataLabel? DataLabel
   {
     get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
-    set => UpdateField(ref _DataLabel, value);
+    set => SetProperty(ref _DataLabel, value);
   }
   private DataLabel? _DataLabel;
 }

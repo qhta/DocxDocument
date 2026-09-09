@@ -21,7 +21,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   public int? Id
   {
     get => GetProperty<int>(ref _Id, GetBackstageElement(), "Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private int? _Id;
 
@@ -33,7 +33,7 @@ public abstract class FootnoteEndnoteReference<OpenXmlType>: ModelElement<OpenXm
   public bool? CustomMarkFollows
   {
     get => GetProperty<bool>(ref _CustomMarkFollows, GetBackstageElement(), "CustomMarkFollows");
-    set => UpdateField(ref _CustomMarkFollows, value);
+    set => SetProperty(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;
 }

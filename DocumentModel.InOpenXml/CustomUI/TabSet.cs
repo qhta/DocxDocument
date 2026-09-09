@@ -24,7 +24,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -36,7 +36,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -48,7 +48,7 @@ public partial class TabSet: ModelElement<DXO10CUI.TabSet>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 }

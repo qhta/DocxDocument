@@ -16,7 +16,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public LineChartSeriesList? LineChartSeries
   {
     get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageElement());
-    set => UpdateField(ref _LineChartSeries, value);
+    set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeriesList? _LineChartSeries;
 
@@ -28,7 +28,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -40,7 +40,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public DropLines? DropLines
   {
     get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
-    set => UpdateField(ref _DropLines, value);
+    set => SetProperty(ref _DropLines, value);
   }
   private DropLines? _DropLines;
 
@@ -52,7 +52,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public HighLowLines? HighLowLines
   {
     get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageElement());
-    set => UpdateField(ref _HighLowLines, value);
+    set => SetProperty(ref _HighLowLines, value);
   }
   private HighLowLines? _HighLowLines;
 
@@ -64,7 +64,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public UpDownBars? UpDownBars
   {
     get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageElement());
-    set => UpdateField(ref _UpDownBars, value);
+    set => SetProperty(ref _UpDownBars, value);
   }
   private UpDownBars? _UpDownBars;
 
@@ -76,7 +76,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public AxisIds? AxisIds
   {
     get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
-    set => UpdateField(ref _AxisIds, value);
+    set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
 
@@ -88,7 +88,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   public StockChartExtensionList? StockChartExtensionList
   {
     get => GetElement<StockChartExtensionList, DXDC.StockChartExtensionList>(ref _StockChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _StockChartExtensionList, value);
+    set => SetProperty(ref _StockChartExtensionList, value);
   }
   private StockChartExtensionList? _StockChartExtensionList;
 }

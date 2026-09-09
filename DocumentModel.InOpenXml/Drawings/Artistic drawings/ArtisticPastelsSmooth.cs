@@ -17,7 +17,7 @@ public partial class ArtisticPastelsSmooth: ArtisticEEffectWithTransparency<DXO1
   public Int32? BrushSize
   {
     get => GetProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
-    set => UpdateField(ref _BrushSize, value);
+    set => SetProperty(ref _BrushSize, value);
   }
   private Int32? _BrushSize;
 }

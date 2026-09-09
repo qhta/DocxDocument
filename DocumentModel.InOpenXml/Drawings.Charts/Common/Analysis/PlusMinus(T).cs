@@ -12,7 +12,7 @@ public abstract partial class PlusMinus<T> : ModelElement<T> where T : DX.OpenXm
   public NumberReference? NumberReference
   {
     get => GetElement<NumberReference?, DXDC.NumberReference>(ref _NumberReference, GetBackstageElement());
-    set => UpdateField(ref _NumberReference, value);
+    set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
 
@@ -24,7 +24,7 @@ public abstract partial class PlusMinus<T> : ModelElement<T> where T : DX.OpenXm
   public NumberLiteral? NumberLiteral
   {
     get => GetElement<NumberLiteral?, DXDC.NumberLiteral>(ref _NumberLiteral, GetBackstageElement());
-    set => UpdateField(ref _NumberLiteral, value);
+    set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;
 }

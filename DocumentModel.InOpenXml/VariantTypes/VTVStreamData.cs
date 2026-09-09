@@ -15,7 +15,7 @@ public partial class VTVStreamData : ModelElement
   public string? Version
   {
     get => _Version;
-    set => UpdateField(ref _Version, value);
+    set => SetProperty(ref _Version, value);
   }
   private string? _Version;
 }

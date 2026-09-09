@@ -5,8 +5,8 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [OpenXmlType(typeof(DXW.Div))]
 [DataContract]
-[XmlRoot("DivElement", Namespace = "DocumentModel.Wordprocessing")]
-public partial class DivElement : ModelElement<DXW.Div>
+[XmlRoot("Div", Namespace = "DocumentModel.Wordprocessing")]
+public partial class Div : ModelElementWithItems<DXW.Div>
 {
   /// <summary>
   /// Data ID for the HTML div element.
@@ -16,7 +16,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public Int32? Id
   {
     get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
 
@@ -28,7 +28,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public bool? IsBlockQuote
   {
     get => GetProperty(ref _IsBlockQuote, GetBackstageElement()?.BlockQuote);
-    set => UpdateField(ref _IsBlockQuote, value);
+    set => SetProperty(ref _IsBlockQuote, value);
   }
   private bool? _IsBlockQuote;
 
@@ -40,7 +40,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public bool? IsBody
   {
     get => GetProperty(ref _IsBody, GetBackstageElement()?.BodyDiv);
-    set => UpdateField(ref _IsBody, value);
+    set => SetProperty(ref _IsBody, value);
   }
   private bool? _IsBody;
 
@@ -52,7 +52,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public Twips? LeftMargin
   {
     get => GetProperty(ref _LeftMargin, GetBackstageElement()?.LeftMarginDiv);
-    set => UpdateField(ref _LeftMargin, value);
+    set => SetProperty(ref _LeftMargin, value);
   }
   private Twips? _LeftMargin;
 
@@ -64,7 +64,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public Twips? RightMargin
   {
     get => GetProperty(ref _RightMargin, GetBackstageElement()?.RightMarginDiv);
-    set => UpdateField(ref _RightMargin, value);
+    set => SetProperty(ref _RightMargin, value);
   }
   private Twips? _RightMargin;
 
@@ -76,7 +76,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public Twips? TopMargin
   {
     get => GetProperty(ref _TopMargin, GetBackstageElement()?.TopMarginDiv);
-    set => UpdateField(ref _TopMargin, value);
+    set => SetProperty(ref _TopMargin, value);
   }
   private Twips? _TopMargin;
 
@@ -88,7 +88,7 @@ public partial class DivElement : ModelElement<DXW.Div>
   public Twips? BottomMargin
   {
     get => GetProperty(ref _BottomMargin, GetBackstageElement()?.BottomMarginDiv);
-    set => UpdateField(ref _BottomMargin, value);
+    set => SetProperty(ref _BottomMargin, value);
   }
   private Twips? _BottomMargin;
 
@@ -100,18 +100,8 @@ public partial class DivElement : ModelElement<DXW.Div>
   public DivBorders? DivBorder
   {
     get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageElement()?.DivBorder);
-    set => UpdateField(ref _DivBorder, value);
+    set => SetProperty(ref _DivBorder, value);
   }
   private DivBorders? _DivBorder;
 
-  /// <summary>
-  /// Collection of child div elements nested within this div.
-  /// </summary>
-  [OpenXmlElementCollection(typeof(DXW.DivsChild))]
-  public DivCollection? Children
-  {
-    get => _Children;
-    set => UpdateField(ref _Children, value);
-  }
-  private DivCollection? _Children;
 }

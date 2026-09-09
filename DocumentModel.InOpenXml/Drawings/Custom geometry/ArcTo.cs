@@ -50,7 +50,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   public string? WidthRadius
   {
     get => GetProperty(ref _WidthRadius, GetBackstageElement()?.WidthRadius);
-    set => UpdateField(ref _WidthRadius, value);
+    set => SetProperty(ref _WidthRadius, value);
   }
   private string? _WidthRadius;
 
@@ -80,7 +80,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   public string? HeightRadius
   {
     get => GetProperty(ref _HeightRadius, GetBackstageElement()?.HeightRadius);
-    set => UpdateField(ref _HeightRadius, value);
+    set => SetProperty(ref _HeightRadius, value);
   }
   private string? _HeightRadius;
 
@@ -118,7 +118,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   public string? StartAngle
   {
     get => GetProperty(ref _StartAngle, GetBackstageElement()?.StartAngle);
-    set => UpdateField(ref _StartAngle, value);
+    set => SetProperty(ref _StartAngle, value);
   }
   private string? _StartAngle;
 
@@ -157,7 +157,7 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   public string? SwingAngle
   {
     get => GetProperty(ref _SwingAngle, GetBackstageElement()?.SwingAngle);
-    set => UpdateField(ref _SwingAngle, value);
+    set => SetProperty(ref _SwingAngle, value);
   }
   private string? _SwingAngle;
 }

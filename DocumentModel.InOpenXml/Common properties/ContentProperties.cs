@@ -101,7 +101,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Template
   {
     get => GetProperty(ref _Template, OpenXmlProperties?.Template);
-    set => UpdateField(ref _Template, value);
+    set => SetProperty(ref _Template, value);
   }
   private string? _Template;
 
@@ -115,7 +115,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Manager
   {
     get => GetProperty(ref _Manager, OpenXmlProperties?.Manager);
-    set => UpdateField(ref _Manager, value);
+    set => SetProperty(ref _Manager, value);
   }
   private string? _Manager;
 
@@ -129,7 +129,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Company
   {
     get => GetProperty(ref _Company, OpenXmlProperties?.Company);
-    set => UpdateField(ref _Company, value);
+    set => SetProperty(ref _Company, value);
   }
   private string? _Company;
 
@@ -144,7 +144,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? PresentationFormat
   {
     get => GetProperty(ref _PresentationFormat, OpenXmlProperties?.PresentationFormat);
-    set => UpdateField(ref _PresentationFormat, value);
+    set => SetProperty(ref _PresentationFormat, value);
   }
   private string? _PresentationFormat;
 
@@ -160,7 +160,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? ScaleCrop
   {
     get => GetProperty(ref _ScaleCrop, OpenXmlProperties?.ScaleCrop);
-    set => UpdateField(ref _ScaleCrop, value);
+    set => SetProperty(ref _ScaleCrop, value);
   }
   private bool? _ScaleCrop;
 
@@ -175,7 +175,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public HeadingPairs? HeadingPairs
   {
     get => GetProperty<HeadingPairs>(ref _HeadingPairs, OpenXmlProperties?.HeadingPairs);
-    set => UpdateField(ref _HeadingPairs, value);
+    set => SetProperty(ref _HeadingPairs, value);
   }
   private HeadingPairs? _HeadingPairs;
 
@@ -190,7 +190,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public TitlesOfParts? TitlesOfParts
   {
     get => GetProperty<TitlesOfParts>(ref _TitlesOfParts, OpenXmlProperties?.TitlesOfParts);
-    set => UpdateField(ref _TitlesOfParts, value);
+    set => SetProperty(ref _TitlesOfParts, value);
   }
   private TitlesOfParts? _TitlesOfParts;
 
@@ -205,7 +205,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? LinksUpToDate
   {
     get => GetProperty<bool>(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
-    set => UpdateField(ref _LinksUpToDate, value);
+    set => SetProperty(ref _LinksUpToDate, value);
   }
   private bool? _LinksUpToDate;
 
@@ -220,7 +220,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? SharedDocument
   {
     get => GetProperty<bool>(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
-    set => UpdateField(ref _SharedDocument, value);
+    set => SetProperty(ref _SharedDocument, value);
   }
   private bool? _SharedDocument;
 
@@ -235,7 +235,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? HyperlinkBase
   {
     get => GetProperty(ref _HyperlinkBase, OpenXmlProperties?.HyperlinkBase);
-    set => UpdateField(ref _HyperlinkBase, value);
+    set => SetProperty(ref _HyperlinkBase, value);
   }
   private string? _HyperlinkBase;
 
@@ -249,7 +249,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public HyperlinkList? HyperlinkList
   {
     get => GetProperty<HyperlinkList>(ref _HyperlinkList, OpenXmlProperties?.HyperlinkList);
-    set => UpdateField(ref _HyperlinkList, value);
+    set => SetProperty(ref _HyperlinkList, value);
   }
   private HyperlinkList? _HyperlinkList;
 
@@ -264,7 +264,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public bool? HyperlinksChanged
   {
     get => GetProperty<bool>(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
-    set => UpdateField(ref _HyperlinksChanged, value);
+    set => SetProperty(ref _HyperlinksChanged, value);
   }
   private bool? _HyperlinksChanged;
 
@@ -284,7 +284,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public DocumentSecurity? DocumentSecurity
   {
     get => GetProperty<DocumentSecurity>(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
-    set => UpdateField(ref _DocumentSecurity, value);
+    set => SetProperty(ref _DocumentSecurity, value);
   }
   private DocumentSecurity? _DocumentSecurity;
 
@@ -301,7 +301,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public DigitalSignature? DigitalSignature
   {
     get => GetProperty<DigitalSignature>(ref _DigitalSignature, OpenXmlProperties?.DigitalSignature);
-    set => UpdateField(ref _DigitalSignature, value);
+    set => SetProperty(ref _DigitalSignature, value);
   }
   private DigitalSignature? _DigitalSignature;
 
@@ -317,7 +317,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? Application
   {
     get => GetProperty(ref _Application, OpenXmlProperties?.Application);
-    set => UpdateField(ref _Application, value);
+    set => SetProperty(ref _Application, value);
   }
   private string? _Application;
 
@@ -333,7 +333,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   public string? ApplicationVersion
   {
     get => GetProperty(ref _ApplicationVersion, OpenXmlProperties?.ApplicationVersion);
-    set => UpdateField(ref _ApplicationVersion, value);
+    set => SetProperty(ref _ApplicationVersion, value);
   }
   private string? _ApplicationVersion;
 }

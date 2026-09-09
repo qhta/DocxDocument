@@ -20,7 +20,7 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   public bool? AlignScripts
   {
     get => GetProperty(ref _AlignScripts, GetBackstageElement()?.AlignScripts);
-    set => UpdateField(ref _AlignScripts, value);
+    set => SetProperty(ref _AlignScripts, value);
   }
   private bool? _AlignScripts;
 
@@ -32,7 +32,7 @@ public partial class SubSuperscriptProperties : ModelElement<DXM.SubSuperscriptP
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

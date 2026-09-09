@@ -17,7 +17,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   public DocEvents? DocEvents
   {
     get => GetProperty<DocEvents>(ref _DocEvents, GetBackstageElement()?.DocEvents);
-    set => UpdateField(ref _DocEvents, value);
+    set => SetProperty(ref _DocEvents, value);
   }
   private DocEvents? _DocEvents;
 
@@ -29,7 +29,7 @@ public class VbaSuppData: ModelElement<DXOW.VbaSuppData>
   public Mcds? Mcds
   {
     get => GetProperty<Mcds>(ref _Mcds, GetBackstageElement()?.Mcds);
-    set => UpdateField(ref _Mcds, value);
+    set => SetProperty(ref _Mcds, value);
   }
   private Mcds? _Mcds;
 }

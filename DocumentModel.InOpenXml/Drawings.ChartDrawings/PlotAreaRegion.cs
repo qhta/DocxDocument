@@ -16,7 +16,7 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   public PlotSurface? PlotSurface
   {
     get => GetProperty<PlotSurface>(ref _PlotSurface, GetBackstageElement()?.PlotSurface);
-    set => UpdateField(ref _PlotSurface, value);
+    set => SetProperty(ref _PlotSurface, value);
   }
   private PlotSurface? _PlotSurface;
 
@@ -28,7 +28,7 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   public Series? Series
   {
     get => GetElement<Series?, DXO16DCD.Series>(ref _Series, GetBackstageElement());
-    set => UpdateField(ref _Series, value);
+    set => SetProperty(ref _Series, value);
   }
   private Series? _Series;
 
@@ -40,7 +40,7 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

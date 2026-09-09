@@ -18,7 +18,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -30,7 +30,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -42,7 +42,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -54,7 +54,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public Boolean? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -66,7 +66,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -78,7 +78,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -90,7 +90,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -102,7 +102,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? Image
   {
     get => GetProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateField(ref _Image, value);
+    set => SetProperty(ref _Image, value);
   }
   private String? _Image;
 
@@ -114,7 +114,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? ImageMso
   {
     get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateField(ref _ImageMso, value);
+    set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -126,7 +126,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetImage
   {
     get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateField(ref _GetImage, value);
+    set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -138,7 +138,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? AltText
   {
     get => GetProperty(ref _AltText, GetBackstageElement()?.AltText);
-    set => UpdateField(ref _AltText, value);
+    set => SetProperty(ref _AltText, value);
   }
   private String? _AltText;
 
@@ -150,7 +150,7 @@ public partial class ImageControl: ModelElement<DXO10CUI.ImageControl>
   public String? GetAltText
   {
     get => GetProperty(ref _GetAltText, GetBackstageElement()?.GetAltText);
-    set => UpdateField(ref _GetAltText, value);
+    set => SetProperty(ref _GetAltText, value);
   }
   private String? _GetAltText;
 }

@@ -17,7 +17,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   public NumericDimensionType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private NumericDimensionType? _Type;
 
@@ -29,7 +29,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   public OpenXmlFormulaElement? Formula
   {
     get => GetElement<OpenXmlFormulaElement?, DXO16DCD.Formula>(ref _Formula, GetBackstageElement());
-    set => UpdateField(ref _Formula, value);
+    set => SetProperty(ref _Formula, value);
   }
   private OpenXmlFormulaElement? _Formula;
 
@@ -41,7 +41,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   public OpenXmlFormulaElement? NfFormula
   {
     get => GetElement<OpenXmlFormulaElement?, DXO16DCD.NfFormula>(ref _NfFormula, GetBackstageElement());
-    set => UpdateField(ref _NfFormula, value);
+    set => SetProperty(ref _NfFormula, value);
   }
   private OpenXmlFormulaElement? _NfFormula;
 
@@ -53,7 +53,7 @@ public partial class NumericDimension : ModelElementCollection<NumericLevel, DXO
   public NumericLevel? NumericLevel
   {
     get => GetElement<NumericLevel?, DXO16DCD.NumericLevel>(ref _NumericLevel, GetBackstageElement());
-    set => UpdateField(ref _NumericLevel, value);
+    set => SetProperty(ref _NumericLevel, value);
   }
   private NumericLevel? _NumericLevel;
 }

@@ -25,7 +25,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? OnAction
   {
     get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
-    set => UpdateField(ref _OnAction, value);
+    set => SetProperty(ref _OnAction, value);
   }
   private String? _OnAction;
 
@@ -37,7 +37,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -49,7 +49,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -61,7 +61,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Image
   {
     get => GetProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateField(ref _Image, value);
+    set => SetProperty(ref _Image, value);
   }
   private String? _Image;
 
@@ -73,7 +73,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? ImageMso
   {
     get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateField(ref _ImageMso, value);
+    set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
 
@@ -85,7 +85,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetImage
   {
     get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateField(ref _GetImage, value);
+    set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
 
@@ -97,7 +97,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? ShowItemImage
   {
     get => GetProperty<bool>(ref _ShowItemImage, GetBackstageElement()?.ShowItemImage);
-    set => UpdateField(ref _ShowItemImage, value);
+    set => SetProperty(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
 
@@ -109,7 +109,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemCount
   {
     get => GetProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
-    set => UpdateField(ref _GetItemCount, value);
+    set => SetProperty(ref _GetItemCount, value);
   }
   private String? _GetItemCount;
 
@@ -121,7 +121,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemLabel
   {
     get => GetProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
-    set => UpdateField(ref _GetItemLabel, value);
+    set => SetProperty(ref _GetItemLabel, value);
   }
   private String? _GetItemLabel;
 
@@ -133,7 +133,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemScreentip
   {
     get => GetProperty(ref _GetItemScreentip, GetBackstageElement()?.GetItemScreentip);
-    set => UpdateField(ref _GetItemScreentip, value);
+    set => SetProperty(ref _GetItemScreentip, value);
   }
   private String? _GetItemScreentip;
 
@@ -145,7 +145,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemSupertip
   {
     get => GetProperty(ref _GetItemSupertip, GetBackstageElement()?.GetItemSupertip);
-    set => UpdateField(ref _GetItemSupertip, value);
+    set => SetProperty(ref _GetItemSupertip, value);
   }
   private String? _GetItemSupertip;
 
@@ -157,7 +157,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemImage
   {
     get => GetProperty(ref _GetItemImage, GetBackstageElement()?.GetItemImage);
-    set => UpdateField(ref _GetItemImage, value);
+    set => SetProperty(ref _GetItemImage, value);
   }
   private String? _GetItemImage;
 
@@ -169,7 +169,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetItemID
   {
     get => GetProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
-    set => UpdateField(ref _GetItemID, value);
+    set => SetProperty(ref _GetItemID, value);
   }
   private String? _GetItemID;
 
@@ -181,7 +181,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? SizeString
   {
     get => GetProperty(ref _SizeString, GetBackstageElement()?.SizeString);
-    set => UpdateField(ref _SizeString, value);
+    set => SetProperty(ref _SizeString, value);
   }
   private String? _SizeString;
 
@@ -193,7 +193,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetSelectedItemID
   {
     get => GetProperty(ref _GetSelectedItemID, GetBackstageElement()?.GetSelectedItemID);
-    set => UpdateField(ref _GetSelectedItemID, value);
+    set => SetProperty(ref _GetSelectedItemID, value);
   }
   private String? _GetSelectedItemID;
 
@@ -205,7 +205,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetSelectedItemIndex
   {
     get => GetProperty(ref _GetSelectedItemIndex, GetBackstageElement()?.GetSelectedItemIndex);
-    set => UpdateField(ref _GetSelectedItemIndex, value);
+    set => SetProperty(ref _GetSelectedItemIndex, value);
   }
   private String? _GetSelectedItemIndex;
 
@@ -217,7 +217,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? ShowItemLabel
   {
     get => GetProperty<bool>(ref _ShowItemLabel, GetBackstageElement()?.ShowItemLabel);
-    set => UpdateField(ref _ShowItemLabel, value);
+    set => SetProperty(ref _ShowItemLabel, value);
   }
   private Boolean? _ShowItemLabel;
 
@@ -229,7 +229,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -241,7 +241,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -253,7 +253,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -265,7 +265,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -277,7 +277,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Screentip
   {
     get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
-    set => UpdateField(ref _Screentip, value);
+    set => SetProperty(ref _Screentip, value);
   }
   private String? _Screentip;
 
@@ -289,7 +289,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetScreentip
   {
     get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
-    set => UpdateField(ref _GetScreentip, value);
+    set => SetProperty(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
 
@@ -301,7 +301,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Supertip
   {
     get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
-    set => UpdateField(ref _Supertip, value);
+    set => SetProperty(ref _Supertip, value);
   }
   private String? _Supertip;
 
@@ -313,7 +313,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetSupertip
   {
     get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
-    set => UpdateField(ref _GetSupertip, value);
+    set => SetProperty(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
 
@@ -325,7 +325,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Label
   {
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value);
+    set => SetProperty(ref _Label, value);
   }
   private String? _Label;
 
@@ -337,7 +337,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetLabel
   {
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value);
+    set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -349,7 +349,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -361,7 +361,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -373,7 +373,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -385,7 +385,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -397,7 +397,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -409,7 +409,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -421,7 +421,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? Keytip
   {
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value);
+    set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -433,7 +433,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetKeytip
   {
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value);
+    set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -445,7 +445,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? ShowLabel
   {
     get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value);
+    set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
 
@@ -457,7 +457,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetShowLabel
   {
     get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateField(ref _GetShowLabel, value);
+    set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 
@@ -469,7 +469,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public Boolean? ShowImage
   {
     get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
-    set => UpdateField(ref _ShowImage, value);
+    set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
 
@@ -481,7 +481,7 @@ public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
   public String? GetShowImage
   {
     get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
-    set => UpdateField(ref _GetShowImage, value);
+    set => SetProperty(ref _GetShowImage, value);
   }
   private String? _GetShowImage;
 }

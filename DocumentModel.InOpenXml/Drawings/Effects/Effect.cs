@@ -16,7 +16,7 @@ public partial class Effect: ModelElement<DXD.Effect>
   public string? Reference
   {
     get => GetProperty(ref _Reference, GetBackstageElement()?.Reference);
-    set => UpdateField(ref _Reference, value);
+    set => SetProperty(ref _Reference, value);
   }
   private string? _Reference;
 }

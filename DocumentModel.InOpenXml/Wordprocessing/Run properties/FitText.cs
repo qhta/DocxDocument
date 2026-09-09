@@ -17,7 +17,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   public Int32? Id
   {
     get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
 
@@ -29,7 +29,7 @@ public partial class FitText: ModelElement<DXW.FitText>
   public Twips? Width
   {
     get => GetProperty<Twips>(ref _width, GetBackstageElement()?.Val);
-    set => UpdateField(ref _width, value);
+    set => SetProperty(ref _width, value);
   }
   private Twips? _width;
 }

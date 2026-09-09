@@ -15,7 +15,7 @@ public partial class SdtListItem : ModelElement
  public string? DisplayText
  {
    get => GetProperty(ref _DisplayText, GetBackstageElement(), "DisplayText");
-   set => UpdateField(ref _DisplayText, value);
+   set => SetProperty(ref _DisplayText, value);
  }
  private string? _DisplayText;
 
@@ -27,7 +27,7 @@ public partial class SdtListItem : ModelElement
  public string? Value
  {
    get => GetProperty(ref _Value, GetBackstageElement(), "Val");
-   set => UpdateField(ref _Value, value);
+   set => SetProperty(ref _Value, value);
  }
  private string? _Value;
 }

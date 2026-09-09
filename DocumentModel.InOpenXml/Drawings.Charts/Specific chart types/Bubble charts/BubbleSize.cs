@@ -15,7 +15,7 @@ public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
   public NumberReference? NumberReference
   {
     get => GetProperty(ref _NumberReference, GetBackstageElement()?.NumberReference);
-    set => UpdateField(ref _NumberReference, value);
+    set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
 
@@ -27,7 +27,7 @@ public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
   public NumberLiteral? NumberLiteral
   {
     get => GetProperty(ref _NumberLiteral, GetBackstageElement()?.NumberLiteral);
-    set => UpdateField(ref _NumberLiteral, value);
+    set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;
 }

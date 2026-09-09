@@ -16,7 +16,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public long? BlurRadius
   {
     get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
-    set => UpdateField(ref _BlurRadius, value);
+    set => SetProperty(ref _BlurRadius, value);
   }
   private long? _BlurRadius;
 
@@ -28,7 +28,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public long? DistanceFromText
   {
     get => GetProperty(ref _DistanceFromText, GetBackstageElement()?.DistanceFromText);
-    set => UpdateField(ref _DistanceFromText, value);
+    set => SetProperty(ref _DistanceFromText, value);
   }
   private long? _DistanceFromText;
 
@@ -40,7 +40,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public int? DirectionAngle
   {
     get => GetProperty(ref _DirectionAngle, GetBackstageElement()?.DirectionAngle);
-    set => UpdateField(ref _DirectionAngle, value);
+    set => SetProperty(ref _DirectionAngle, value);
   }
   private int? _DirectionAngle;
 
@@ -52,7 +52,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public int? HorizontalScalingFactor
   {
     get => GetProperty(ref _HorizontalScalingFactor, GetBackstageElement()?.HorizontalScalingFactor);
-    set => UpdateField(ref _HorizontalScalingFactor, value);
+    set => SetProperty(ref _HorizontalScalingFactor, value);
   }
   private int? _HorizontalScalingFactor;
 
@@ -64,7 +64,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public int? VerticalScalingFactor
   {
     get => GetProperty(ref _VerticalScalingFactor, GetBackstageElement()?.VerticalScalingFactor);
-    set => UpdateField(ref _VerticalScalingFactor, value);
+    set => SetProperty(ref _VerticalScalingFactor, value);
   }
   private int? _VerticalScalingFactor;
 
@@ -76,7 +76,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public int? HorizontalSkewAngle
   {
     get => GetProperty(ref _HorizontalSkewAngle, GetBackstageElement()?.HorizontalSkewAngle);
-    set => UpdateField(ref _HorizontalSkewAngle, value);
+    set => SetProperty(ref _HorizontalSkewAngle, value);
   }
   private int? _HorizontalSkewAngle;
 
@@ -88,7 +88,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public int? VerticalSkewAngle
   {
     get => GetProperty(ref _VerticalSkewAngle, GetBackstageElement()?.VerticalSkewAngle);
-    set => UpdateField(ref _VerticalSkewAngle, value);
+    set => SetProperty(ref _VerticalSkewAngle, value);
   }
   private int? _VerticalSkewAngle;
 
@@ -100,7 +100,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public DMD.RectangleAlignment? Alignment
   {
     get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private DMD.RectangleAlignment? _Alignment;
 
@@ -112,7 +112,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public RgbColorHex? RgbColor
   {
     get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageElement());
-    set => UpdateField(ref _RgbColor, value);
+    set => SetProperty(ref _RgbColor, value);
   }
   private RgbColorHex? _RgbColor;
 
@@ -124,7 +124,7 @@ public partial class Shadow : ModelElement<DXO10W.Shadow>
   public SchemeColor? SchemeColor
   {
     get => GetProperty(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
-    set => UpdateField(ref _SchemeColor, value);
+    set => SetProperty(ref _SchemeColor, value);
   }
   private SchemeColor? _SchemeColor;
 }

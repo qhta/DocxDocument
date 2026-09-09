@@ -18,7 +18,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   public ShadingPattern? Pattern
   {
     get => GetProperty<ShadingPattern>(ref _Pattern, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Pattern, value);
+    set => SetProperty(ref _Pattern, value);
   }
   private ShadingPattern? _Pattern;
 
@@ -31,7 +31,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   public DMW.WordColor? ForegroundColor
   {
     get => _ForegroundColor;
-    set => UpdateField(ref _ForegroundColor, value);
+    set => SetProperty(ref _ForegroundColor, value);
   }
   private DMW.WordColor? _ForegroundColor;
 
@@ -44,7 +44,7 @@ public partial class Shading: ModelElement<DXW.Shading>
   public DMW.WordColor? BackgroundColor
   {
     get => _BackgroundColor;
-    set => UpdateField(ref _BackgroundColor, value);
+    set => SetProperty(ref _BackgroundColor, value);
   }
   private DMW.WordColor? _BackgroundColor;
 

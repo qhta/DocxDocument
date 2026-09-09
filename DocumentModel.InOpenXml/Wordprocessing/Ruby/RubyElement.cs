@@ -13,7 +13,7 @@ public partial class RubyElement : ModelElement //<DXW.RubyElement>
   public bool? Ruby
   {
     get => _Ruby;
-    set => UpdateField(ref _Ruby, value);
+    set => SetProperty(ref _Ruby, value);
   }
   private bool? _Ruby;
 }

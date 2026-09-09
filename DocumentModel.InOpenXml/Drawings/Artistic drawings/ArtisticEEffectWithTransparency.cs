@@ -14,7 +14,7 @@ public abstract class ArtisticEEffectWithTransparency<T> : ModelElement<T> where
   public Int32? Transparency
   {
     get => GetProperty(ref _Transparency, GetBackstageElement(), "Transparancy");
-    set => UpdateField(ref _Transparency, value);
+    set => SetProperty(ref _Transparency, value);
   }
   private Int32? _Transparency;
 }

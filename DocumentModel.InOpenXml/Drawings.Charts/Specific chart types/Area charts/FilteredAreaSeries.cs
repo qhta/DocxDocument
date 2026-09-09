@@ -16,7 +16,7 @@ public partial class FilteredAreaSeries : ModelElement<DXO13DC.FilteredAreaSerie
   public AreaChartSeries? AreaChartSeries
   {
     get => GetProperty(ref _AreaChartSeries, GetBackstageElement()?.AreaChartSeries);
-    set => UpdateField(ref _AreaChartSeries, value);
+    set => SetProperty(ref _AreaChartSeries, value);
   }
   private AreaChartSeries? _AreaChartSeries;
 }

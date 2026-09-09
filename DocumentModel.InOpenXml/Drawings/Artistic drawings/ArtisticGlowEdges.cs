@@ -16,7 +16,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   public Int32? Transparency
   {
     get => GetProperty(ref _Transparency, GetBackstageElement()?.Transparancy);
-    set => UpdateField(ref _Transparency, value);
+    set => SetProperty(ref _Transparency, value);
   }
   private Int32? _Transparency;
 
@@ -28,7 +28,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   public Int32? Smoothness
   {
     get => GetProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
-    set => UpdateField(ref _Smoothness, value);
+    set => SetProperty(ref _Smoothness, value);
   }
   private Int32? _Smoothness;
 }

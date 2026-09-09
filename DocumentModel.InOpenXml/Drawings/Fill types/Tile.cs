@@ -15,7 +15,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public Int64? HorizontalOffset
   {
     get => GetProperty(ref _HorizontalOffset, GetBackstageElement()?.HorizontalOffset);
-    set => UpdateField(ref _HorizontalOffset, value);
+    set => SetProperty(ref _HorizontalOffset, value);
   }
   private Int64? _HorizontalOffset;
 
@@ -27,7 +27,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public Int64? VerticalOffset
   {
     get => GetProperty(ref _VerticalOffset, GetBackstageElement()?.VerticalOffset);
-    set => UpdateField(ref _VerticalOffset, value);
+    set => SetProperty(ref _VerticalOffset, value);
   }
   private Int64? _VerticalOffset;
 
@@ -39,7 +39,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public Int32? HorizontalRatio
   {
     get => GetProperty(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
-    set => UpdateField(ref _HorizontalRatio, value);
+    set => SetProperty(ref _HorizontalRatio, value);
   }
   private Int32? _HorizontalRatio;
 
@@ -51,7 +51,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public Int32? VerticalRatio
   {
     get => GetProperty(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
-    set => UpdateField(ref _VerticalRatio, value);
+    set => SetProperty(ref _VerticalRatio, value);
   }
   private Int32? _VerticalRatio;
 
@@ -63,7 +63,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public TileFlip? Flip
   {
     get => GetProperty(ref _Flip, GetBackstageElement()?.Flip);
-    set => UpdateField(ref _Flip, value);
+    set => SetProperty(ref _Flip, value);
   }
   private TileFlip? _Flip;
 
@@ -75,7 +75,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   public RectangleAlignment? Alignment
   {
     get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;
 }

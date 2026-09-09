@@ -46,7 +46,7 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   public AlternateContentFallback? Fallback
   {
     get => GetElement<AlternateContentFallback?, DX.AlternateContentFallback>(ref _Fallback, GetBackstageElement());
-    set => UpdateField(ref _Fallback, value);
+    set => SetProperty(ref _Fallback, value);
   }
   private AlternateContentFallback? _Fallback;
 
@@ -70,7 +70,7 @@ public partial class AlternateContent : ModelElement<DX.AlternateContent>
   public AlternateContentChoiceCollection? Choices
   {
     get => _Choices ??= new AlternateContentChoiceCollection(this);
-    set => UpdateField(ref _Choices, value);
+    set => SetProperty(ref _Choices, value);
   }
   private AlternateContentChoiceCollection? _Choices;
 }

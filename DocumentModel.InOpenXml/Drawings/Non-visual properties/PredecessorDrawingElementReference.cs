@@ -15,7 +15,7 @@ public partial class PredecessorDrawingElementReference : ModelElement<DXO16D.Pr
   public string? Predecessor
   {
     get => GetProperty(ref _Predecessor, GetBackstageElement()?.Pred);
-    set => UpdateField(ref _Predecessor, value);
+    set => SetProperty(ref _Predecessor, value);
   }
   private string? _Predecessor;
 }

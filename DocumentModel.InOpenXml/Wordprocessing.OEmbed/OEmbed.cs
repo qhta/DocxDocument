@@ -16,7 +16,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   public string? OEmbedUrl
   {
     get => GetProperty(ref _OEmbedUrl, GetBackstageElement()?.OEmbedUrl);
-    set => UpdateField(ref _OEmbedUrl, value);
+    set => SetProperty(ref _OEmbedUrl, value);
   }
   private string? _OEmbedUrl;
 
@@ -28,7 +28,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   public string? MediaType
   {
     get => GetProperty(ref _MediaType, GetBackstageElement()?.MediaType);
-    set => UpdateField(ref _MediaType, value);
+    set => SetProperty(ref _MediaType, value);
   }
   private string? _MediaType;
 
@@ -40,7 +40,7 @@ public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
   public bool? PicLocksAutoForOEmbed
   {
     get => GetProperty(ref _PicLocksAutoForOEmbed, GetBackstageElement()?.PicLocksAutoForOEmbed);
-    set => UpdateField(ref _PicLocksAutoForOEmbed, value);
+    set => SetProperty(ref _PicLocksAutoForOEmbed, value);
   }
   private bool? _PicLocksAutoForOEmbed;
 }

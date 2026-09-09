@@ -23,7 +23,7 @@ public partial class Bibliography : ModelElement<DX.OpenXmlCompositeElement>
   public Sources? Sources
   {
     get => GetElement<Sources?, DXB.Sources>(ref _Sources, GetBackstageElement());
-    set => UpdateField(ref _Sources, value);
+    set => SetProperty(ref _Sources, value);
   }
   private Sources? _Sources;
 }

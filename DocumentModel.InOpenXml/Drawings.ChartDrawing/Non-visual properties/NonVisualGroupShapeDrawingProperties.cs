@@ -16,7 +16,7 @@ public partial class NonVisualGroupShapeDrawingProperties: ModelElement<DXD.NonV
   public GroupShapeLocks? GroupShapeLocks
   {
     get => GetProperty<GroupShapeLocks>(ref _GroupShapeLocks, GetBackstageElement()?.GroupShapeLocks);
-    set => UpdateField(ref _GroupShapeLocks, value);
+    set => SetProperty(ref _GroupShapeLocks, value);
   }
   private GroupShapeLocks? _GroupShapeLocks;
 
@@ -29,7 +29,7 @@ public partial class NonVisualGroupShapeDrawingProperties: ModelElement<DXD.NonV
   {
     get => GetProperty<NonVisualGroupDrawingShapePropsExtensionList>(ref _NonVisualGroupDrawingShapePropsExtensionList, GetBackstageElement()
         ?.NonVisualGroupDrawingShapePropsExtensionList);
-    set => UpdateField(ref _NonVisualGroupDrawingShapePropsExtensionList, value);
+    set => SetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, value);
   }
   private NonVisualGroupDrawingShapePropsExtensionList? _NonVisualGroupDrawingShapePropsExtensionList;
 }

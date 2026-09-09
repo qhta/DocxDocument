@@ -15,7 +15,7 @@ public partial class WebVideoProperty : ModelElement<DXO13WD.WebVideoProperty>
   public string? EmbeddedHtml
   {
     get => GetProperty(ref _EmbeddedHtml, GetBackstageElement()?.EmbeddedHtml);
-    set => UpdateField(ref _EmbeddedHtml, value);
+    set => SetProperty(ref _EmbeddedHtml, value);
   }
   private string? _EmbeddedHtml;
 
@@ -27,7 +27,7 @@ public partial class WebVideoProperty : ModelElement<DXO13WD.WebVideoProperty>
   public UInt32? Height
   {
     get => GetProperty(ref _Height, GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value);
+    set => SetProperty(ref _Height, value);
   }
   private UInt32? _Height;
 
@@ -39,7 +39,7 @@ public partial class WebVideoProperty : ModelElement<DXO13WD.WebVideoProperty>
   public UInt32? Width
   {
     get => GetProperty(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private UInt32? _Width;
 }

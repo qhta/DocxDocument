@@ -16,7 +16,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   public ImageLayer? ImageLayer
   {
     get => GetProperty<ImageLayer>(ref _ImageLayer, GetBackstageElement()?.ImageLayer);
-    set => UpdateField(ref _ImageLayer, value);
+    set => SetProperty(ref _ImageLayer, value);
   }
   private ImageLayer? _ImageLayer;
 
@@ -28,7 +28,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   public BrightnessContrast? BrightnessContrast
   {
     get => GetElement<BrightnessContrast?, DXO10D.BrightnessContrast>(ref _BrightnessContrast, GetBackstageElement());
-    set => UpdateField(ref _BrightnessContrast, value);
+    set => SetProperty(ref _BrightnessContrast, value);
   }
   private BrightnessContrast? _BrightnessContrast;
 
@@ -40,7 +40,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   public ImageEffect? ImageEffect
   {
     get => GetElement<ImageEffect?, DXO10D.ImageEffect>(ref _ImageEffect, GetBackstageElement());
-    set => UpdateField(ref _ImageEffect, value);
+    set => SetProperty(ref _ImageEffect, value);
   }
   private ImageEffect? _ImageEffect;
 
@@ -52,7 +52,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

@@ -16,7 +16,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   public bool? VaryColors
   {
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value);
+    set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
 
@@ -28,7 +28,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   public PieChartSeriesList? PieChartSeries
   {
     get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
-    set => UpdateField(ref _PieChartSeries, value);
+    set => SetProperty(ref _PieChartSeries, value);
   }
   private PieChartSeriesList? _PieChartSeries;
 
@@ -40,7 +40,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -52,7 +52,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   public Pie3DChartExtensionList? Pie3DChartExtensionList
   {
     get => GetElement<Pie3DChartExtensionList, DXDC.Pie3DChartExtensionList>(ref _Pie3DChartExtensionList, GetBackstageElement());
-    set => UpdateField(ref _Pie3DChartExtensionList, value);
+    set => SetProperty(ref _Pie3DChartExtensionList, value);
   }
   private Pie3DChartExtensionList? _Pie3DChartExtensionList;
 }

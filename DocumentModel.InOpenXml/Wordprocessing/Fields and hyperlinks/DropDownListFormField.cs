@@ -16,7 +16,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   public Int32? DropDownListSelection
   {
     get => GetProperty<int>(ref _DropDownListSelection, GetBackstageElement()?.DropDownListSelection);
-    set => UpdateField(ref _DropDownListSelection, value);
+    set => SetProperty(ref _DropDownListSelection, value);
   }
   private Int32? _DropDownListSelection;
 
@@ -28,7 +28,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   public Int32? DefaultDropDownListItemIndex
   {
     get => GetProperty<int>(ref _DefaultDropDownListItemIndex, GetBackstageElement()?.DefaultDropDownListItemIndex);
-    set => UpdateField(ref _DefaultDropDownListItemIndex, value);
+    set => SetProperty(ref _DefaultDropDownListItemIndex, value);
   }
   private Int32? _DefaultDropDownListItemIndex;
 

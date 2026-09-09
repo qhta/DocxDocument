@@ -36,7 +36,7 @@ public partial class GeoDataPointToEntityQueryResult: ModelElement<DXO16DCD.GeoD
   public GeoDataPointQuery? GeoDataPointQuery
   {
     get => GetProperty<GeoDataPointQuery>(ref _GeoDataPointQuery, GetBackstageElement()?.GeoDataPointQuery);
-    set => UpdateField(ref _GeoDataPointQuery, value);
+    set => SetProperty(ref _GeoDataPointQuery, value);
   }
   private GeoDataPointQuery? _GeoDataPointQuery;
 
@@ -48,7 +48,7 @@ public partial class GeoDataPointToEntityQueryResult: ModelElement<DXO16DCD.GeoD
   public GeoDataPointToEntityQuery? GeoDataPointToEntityQuery
   {
     get => GetProperty<GeoDataPointToEntityQuery>(ref _GeoDataPointToEntityQuery, GetBackstageElement()?.GeoDataPointToEntityQuery);
-    set => UpdateField(ref _GeoDataPointToEntityQuery, value);
+    set => SetProperty(ref _GeoDataPointToEntityQuery, value);
   }
   private GeoDataPointToEntityQuery? _GeoDataPointToEntityQuery;
 }

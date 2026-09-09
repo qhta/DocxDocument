@@ -16,7 +16,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   public Percentage? Position
   {
     get => GetProperty<Percentage>(ref _Position, GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value);
+    set => SetProperty(ref _Position, value);
   }
   private Percentage? _Position;
 
@@ -28,7 +28,7 @@ public partial class GradientStop: ModelElement<DXD.GradientStop>
   public ColorType? Color
   {
     get => GetProperty<ColorType>(ref _color, GetBackstageElement()?.RgbColorModelPercentage);
-    set => UpdateField(ref _color, value);
+    set => SetProperty(ref _color, value);
   }
   private ColorType? _color;
 }

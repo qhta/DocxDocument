@@ -16,7 +16,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public ConstraintType? Type
   {
     get => GetProperty<ConstraintType>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private ConstraintType? _Type;
 
@@ -28,7 +28,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public ConstraintRelationship? For
   {
     get => GetProperty<ConstraintRelationship>(ref _For, GetBackstageElement()?.For);
-    set => UpdateField(ref _For, value);
+    set => SetProperty(ref _For, value);
   }
   private ConstraintRelationship? _For;
 
@@ -40,7 +40,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public string? ForName
   {
     get => GetProperty(ref _ForName, GetBackstageElement()?.ForName);
-    set => UpdateField(ref _ForName, value);
+    set => SetProperty(ref _ForName, value);
   }
   private string? _ForName;
 
@@ -52,7 +52,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public ElementType? PointType
   {
     get => GetProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
-    set => UpdateField(ref _PointType, value);
+    set => SetProperty(ref _PointType, value);
   }
   private ElementType? _PointType;
 
@@ -64,7 +64,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public Constraint? ReferenceType
   {
     get => GetProperty<Constraint>(ref _ReferenceType, GetBackstageElement()?.ReferenceType);
-    set => UpdateField(ref _ReferenceType, value);
+    set => SetProperty(ref _ReferenceType, value);
   }
   private Constraint? _ReferenceType;
 
@@ -76,7 +76,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public ConstraintRelationship? ReferenceFor
   {
     get => GetProperty<ConstraintRelationship>(ref _ReferenceFor, GetBackstageElement()?.ReferenceFor);
-    set => UpdateField(ref _ReferenceFor, value);
+    set => SetProperty(ref _ReferenceFor, value);
   }
   private ConstraintRelationship? _ReferenceFor;
 
@@ -88,7 +88,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public string? ReferenceForName
   {
     get => GetProperty(ref _ReferenceForName, GetBackstageElement()?.ReferenceForName);
-    set => UpdateField(ref _ReferenceForName, value);
+    set => SetProperty(ref _ReferenceForName, value);
   }
   private string? _ReferenceForName;
 
@@ -100,7 +100,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public ElementType? ReferencePointType
   {
     get => GetProperty<ElementType>(ref _ReferencePointType, GetBackstageElement()?.ReferencePointType);
-    set => UpdateField(ref _ReferencePointType, value);
+    set => SetProperty(ref _ReferencePointType, value);
   }
   private ElementType? _ReferencePointType;
 
@@ -112,7 +112,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public BoolOperator? Operator
   {
     get => GetProperty<BoolOperator>(ref _Operator, GetBackstageElement()?.Operator);
-    set => UpdateField(ref _Operator, value);
+    set => SetProperty(ref _Operator, value);
   }
   private BoolOperator? _Operator;
 
@@ -124,7 +124,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public Double? Val
   {
     get => GetProperty<Double>(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private Double? _Val;
 
@@ -136,7 +136,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public Double? Fact
   {
     get => GetProperty<Double>(ref _Fact, GetBackstageElement()?.Fact);
-    set => UpdateField(ref _Fact, value);
+    set => SetProperty(ref _Fact, value);
   }
   private Double? _Fact;
 
@@ -148,7 +148,7 @@ public partial class Constraint: ModelElement<DXDD.Constraint>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

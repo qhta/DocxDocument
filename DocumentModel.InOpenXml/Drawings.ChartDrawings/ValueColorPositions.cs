@@ -15,7 +15,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   public Int32? Count
   {
     get => GetProperty<int>(ref _Count, GetBackstageElement()?.Count);
-    set => UpdateField(ref _Count, value);
+    set => SetProperty(ref _Count, value);
   }
   private Int32? _Count;
 
@@ -27,7 +27,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   public MinValueColorEndPosition? MinValueColorEndPosition
   {
     get => GetProperty<MinValueColorEndPosition>(ref _MinValueColorEndPosition, GetBackstageElement()?.MinValueColorEndPosition);
-    set => UpdateField(ref _MinValueColorEndPosition, value);
+    set => SetProperty(ref _MinValueColorEndPosition, value);
   }
   private MinValueColorEndPosition? _MinValueColorEndPosition;
 
@@ -39,7 +39,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   public ValueColorMiddlePosition? ValueColorMiddlePosition
   {
     get => GetProperty<ValueColorMiddlePosition>(ref _ValueColorMiddlePosition, GetBackstageElement()?.ValueColorMiddlePosition);
-    set => UpdateField(ref _ValueColorMiddlePosition, value);
+    set => SetProperty(ref _ValueColorMiddlePosition, value);
   }
   private ValueColorMiddlePosition? _ValueColorMiddlePosition;
 
@@ -51,7 +51,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   public MaxValueColorEndPosition? MaxValueColorEndPosition
   {
     get => GetProperty<MaxValueColorEndPosition>(ref _MaxValueColorEndPosition, GetBackstageElement()?.MaxValueColorEndPosition);
-    set => UpdateField(ref _MaxValueColorEndPosition, value);
+    set => SetProperty(ref _MaxValueColorEndPosition, value);
   }
   private MaxValueColorEndPosition? _MaxValueColorEndPosition;
 }

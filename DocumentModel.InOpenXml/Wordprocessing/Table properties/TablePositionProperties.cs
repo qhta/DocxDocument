@@ -17,7 +17,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? LeftFromText
   {
     get => GetProperty<Int16>(ref _LeftFromText, GetBackstageElement()?.LeftFromText);
-    set => UpdateField(ref _LeftFromText, value);
+    set => SetProperty(ref _LeftFromText, value);
   }
   private Int16? _LeftFromText;
 
@@ -29,7 +29,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? RightFromText
   {
     get => GetProperty<Int16>(ref _RightFromText, GetBackstageElement()?.RightFromText);
-    set => UpdateField(ref _RightFromText, value);
+    set => SetProperty(ref _RightFromText, value);
   }
   private Int16? _RightFromText;
 
@@ -41,7 +41,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? TopFromText
   {
     get => GetProperty<Int16>(ref _TopFromText, GetBackstageElement()?.TopFromText);
-    set => UpdateField(ref _TopFromText, value);
+    set => SetProperty(ref _TopFromText, value);
   }
   private Int16? _TopFromText;
 
@@ -53,7 +53,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int16? BottomFromText
   {
     get => GetProperty<Int16>(ref _BottomFromText, GetBackstageElement()?.BottomFromText);
-    set => UpdateField(ref _BottomFromText, value);
+    set => SetProperty(ref _BottomFromText, value);
   }
   private Int16? _BottomFromText;
 
@@ -65,7 +65,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public VerticalAnchor? VerticalAnchor
   {
     get => GetProperty<VerticalAnchor>(ref _VerticalAnchor, GetBackstageElement()?.VerticalAnchor);
-    set => UpdateField(ref _VerticalAnchor, value);
+    set => SetProperty(ref _VerticalAnchor, value);
   }
   private VerticalAnchor? _VerticalAnchor;
 
@@ -77,7 +77,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public HorizontalAnchor? HorizontalAnchor
   {
     get => GetProperty<HorizontalAnchor>(ref _HorizontalAnchor, GetBackstageElement()?.HorizontalAnchor);
-    set => UpdateField(ref _HorizontalAnchor, value);
+    set => SetProperty(ref _HorizontalAnchor, value);
   }
   private HorizontalAnchor? _HorizontalAnchor;
 
@@ -89,7 +89,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public HorizontalAlignment? TablePositionXAlignment
   {
     get => GetProperty<HorizontalAlignment>(ref _TablePositionXAlignment, GetBackstageElement()?.TablePositionXAlignment);
-    set => UpdateField(ref _TablePositionXAlignment, value);
+    set => SetProperty(ref _TablePositionXAlignment, value);
   }
   private HorizontalAlignment? _TablePositionXAlignment;
 
@@ -101,7 +101,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int32? TablePositionX
   {
     get => GetProperty<int>(ref _TablePositionX, GetBackstageElement()?.TablePositionX);
-    set => UpdateField(ref _TablePositionX, value);
+    set => SetProperty(ref _TablePositionX, value);
   }
   private Int32? _TablePositionX;
 
@@ -113,7 +113,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public VerticalAlignment? TablePositionYAlignment
   {
     get => GetProperty<VerticalAlignment>(ref _TablePositionYAlignment, GetBackstageElement()?.TablePositionYAlignment);
-    set => UpdateField(ref _TablePositionYAlignment, value);
+    set => SetProperty(ref _TablePositionYAlignment, value);
   }
   private VerticalAlignment? _TablePositionYAlignment;
 
@@ -125,7 +125,7 @@ public partial class TablePositionProperties: ModelElement<DXW.TablePositionProp
   public Int32? TablePositionY
   {
     get => GetProperty<int>(ref _TablePositionY, GetBackstageElement()?.TablePositionY);
-    set => UpdateField(ref _TablePositionY, value);
+    set => SetProperty(ref _TablePositionY, value);
   }
   private Int32? _TablePositionY;
 }

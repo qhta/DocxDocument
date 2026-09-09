@@ -16,7 +16,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -28,7 +28,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public Algorithm? Algorithm
   {
     get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
-    set => UpdateField(ref _Algorithm, value);
+    set => SetProperty(ref _Algorithm, value);
   }
   private Algorithm? _Algorithm;
 
@@ -40,7 +40,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public Shape? Shape
   {
     get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -52,7 +52,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public PresentationOf? PresentationOf
   {
     get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
-    set => UpdateField(ref _PresentationOf, value);
+    set => SetProperty(ref _PresentationOf, value);
   }
   private PresentationOf? _PresentationOf;
 
@@ -64,7 +64,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public Constraints? Constraints
   {
     get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
-    set => UpdateField(ref _Constraints, value);
+    set => SetProperty(ref _Constraints, value);
   }
   private Constraints? _Constraints;
 
@@ -76,7 +76,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public RuleList? RuleList
   {
     get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
-    set => UpdateField(ref _RuleList, value);
+    set => SetProperty(ref _RuleList, value);
   }
   private RuleList? _RuleList;
 
@@ -88,7 +88,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public ForEach? ForEach
   {
     get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement());
-    set => UpdateField(ref _ForEach, value);
+    set => SetProperty(ref _ForEach, value);
   }
   private ForEach? _ForEach;
 
@@ -100,7 +100,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public LayoutNode? LayoutNode
   {
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
-    set => UpdateField(ref _LayoutNode, value);
+    set => SetProperty(ref _LayoutNode, value);
   }
   private LayoutNode? _LayoutNode;
 
@@ -112,7 +112,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public Choose? Choose
   {
     get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
-    set => UpdateField(ref _Choose, value);
+    set => SetProperty(ref _Choose, value);
   }
   private Choose? _Choose;
 
@@ -124,7 +124,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

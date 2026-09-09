@@ -12,7 +12,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public string? TableStyle 
   { 
     get => GetProperty(ref _TableStyle, GetBackstageElement(), "TableStyle");
-    set => UpdateField(ref _TableStyle, value);
+    set => SetProperty(ref _TableStyle, value);
   }
   private string? _TableStyle;
 
@@ -24,7 +24,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public TablePositionProperties? TablePositionProperties
   {
     get => GetElement<TablePositionProperties, DXW.TablePositionProperties>(ref _TablePositionProperties, GetBackstageElement());
-    set => UpdateField(ref _TablePositionProperties, value);
+    set => SetProperty(ref _TablePositionProperties, value);
   }
   private TablePositionProperties? _TablePositionProperties;
 
@@ -36,7 +36,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public TableOverlap? TableOverlap
   {
     get => GetProperty(ref _TableOverlap, GetBackstageElement(), "TableOverlap");
-    set => UpdateField(ref _TableOverlap, value);
+    set => SetProperty(ref _TableOverlap, value);
   }
   private TableOverlap? _TableOverlap;
 
@@ -48,7 +48,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public bool? BiDiVisual
   {
     get => GetProperty(ref _BiDiVisual, GetBackstageElement(), "BiDiVisual");
-    set => UpdateField(ref _BiDiVisual, value);
+    set => SetProperty(ref _BiDiVisual, value);
   }
   private bool? _BiDiVisual;
 
@@ -60,7 +60,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public string? TableCaption
   {
     get => GetProperty(ref _TableCaption, GetBackstageElement(), "TableCaption");
-    set => UpdateField(ref _TableCaption, value);
+    set => SetProperty(ref _TableCaption, value);
   }
   private string? _TableCaption;
 
@@ -72,7 +72,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   public string? TableDescription
   {
     get => GetProperty(ref _TableDescription, GetBackstageElement(), "TableDescription");
-    set => UpdateField(ref _TableDescription, value);
+    set => SetProperty(ref _TableDescription, value);
   }
   private string? _TableDescription;
 }

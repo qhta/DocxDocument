@@ -19,7 +19,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public EMU? DistanceFromTop
   {
     get => GetProperty(ref _DistanceFromTop, GetBackstageElement()?.DistanceFromTop);
-    set => UpdateField(ref _DistanceFromTop, value);
+    set => SetProperty(ref _DistanceFromTop, value);
   }
   private EMU? _DistanceFromTop;
 
@@ -31,7 +31,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public EMU? DistanceFromBottom
   {
     get => GetProperty(ref _DistanceFromBottom, GetBackstageElement()?.DistanceFromBottom);
-    set => UpdateField(ref _DistanceFromBottom, value);
+    set => SetProperty(ref _DistanceFromBottom, value);
   }
   private EMU? _DistanceFromBottom;
 
@@ -43,7 +43,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public EMU? DistanceFromLeft
   {
     get => GetProperty(ref _DistanceFromLeft, GetBackstageElement()?.DistanceFromLeft);
-    set => UpdateField(ref _DistanceFromLeft, value);
+    set => SetProperty(ref _DistanceFromLeft, value);
   }
   private EMU? _DistanceFromLeft;
 
@@ -55,7 +55,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public EMU? DistanceFromRight
   {
     get => GetProperty(ref _DistanceFromRight, GetBackstageElement()?.DistanceFromRight);
-    set => UpdateField(ref _DistanceFromRight, value);
+    set => SetProperty(ref _DistanceFromRight, value);
   }
   private EMU? _DistanceFromRight;
 
@@ -67,7 +67,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public HexInt? AnchorId
   {
     get => GetProperty(ref _AnchorId, GetBackstageElement()?.AnchorId);
-    set => UpdateField(ref _AnchorId, value);
+    set => SetProperty(ref _AnchorId, value);
   }
   private HexInt? _AnchorId;
 
@@ -79,7 +79,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public HexInt? EditId
   {
     get => GetProperty(ref _EditId, GetBackstageElement()?.EditId);
-    set => UpdateField(ref _EditId, value);
+    set => SetProperty(ref _EditId, value);
   }
   private HexInt? _EditId;
 
@@ -91,7 +91,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public DMD.Extent? Extent
   {
     get => GetProperty(ref _Extent, GetBackstageElement()?.Extent);
-    set => UpdateField(ref _Extent, value);
+    set => SetProperty(ref _Extent, value);
   }
   private DMD.Extent? _Extent;
 
@@ -103,7 +103,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public DMD.EffectExtent? EffectExtent
   {
     get => GetProperty(ref _EffectExtent, GetBackstageElement()?.EffectExtent);
-    set => UpdateField(ref _EffectExtent, value);
+    set => SetProperty(ref _EffectExtent, value);
   }
   private DMD.EffectExtent? _EffectExtent;
 
@@ -115,7 +115,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public DMWD.DocProperties? DocProperties
   {
     get => GetProperty(ref _DocProperties, GetBackstageElement()?.DocProperties);
-    set => UpdateField(ref _DocProperties, value);
+    set => SetProperty(ref _DocProperties, value);
   }
   private DMWD.DocProperties? _DocProperties;
 
@@ -127,7 +127,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public DMWD.NonVisualGraphicFrameDrawingProperties? NonVisualGraphicFrameDrawingProperties
   {
     get => GetProperty(ref _NonVisualGraphicFrameDrawingProperties, GetBackstageElement()?.NonVisualGraphicFrameDrawingProperties);
-    set => UpdateField(ref _NonVisualGraphicFrameDrawingProperties, value);
+    set => SetProperty(ref _NonVisualGraphicFrameDrawingProperties, value);
   }
   private DMWD.NonVisualGraphicFrameDrawingProperties? _NonVisualGraphicFrameDrawingProperties;
 
@@ -139,7 +139,7 @@ public partial class Inline : ModelElement<DXDW.Inline>
   public DMD.Graphic? Graphic
   {
     get => GetProperty(ref _Graphic, GetBackstageElement()?.Graphic);
-    set => UpdateField(ref _Graphic, value);
+    set => SetProperty(ref _Graphic, value);
   }
   private DMD.Graphic? _Graphic;
 

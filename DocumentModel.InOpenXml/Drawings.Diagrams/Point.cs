@@ -16,7 +16,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ModelId
   {
     get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
-    set => UpdateField(ref _ModelId, value);
+    set => SetProperty(ref _ModelId, value);
   }
   private string? _ModelId;
 
@@ -28,7 +28,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public Point? Type
   {
     get => GetProperty<Point>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private Point? _Type;
 
@@ -40,7 +40,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public string? ConnectionId
   {
     get => GetProperty(ref _ConnectionId, GetBackstageElement()?.ConnectionId);
-    set => UpdateField(ref _ConnectionId, value);
+    set => SetProperty(ref _ConnectionId, value);
   }
   private string? _ConnectionId;
 
@@ -52,7 +52,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public PropertySet? PropertySet
   {
     get => GetProperty<PropertySet>(ref _PropertySet, GetBackstageElement()?.PropertySet);
-    set => UpdateField(ref _PropertySet, value);
+    set => SetProperty(ref _PropertySet, value);
   }
   private PropertySet? _PropertySet;
 
@@ -64,7 +64,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -76,7 +76,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public TextBody? TextBody
   {
     get => GetProperty<TextBody>(ref _TextBody, GetBackstageElement()?.TextBody);
-    set => UpdateField(ref _TextBody, value);
+    set => SetProperty(ref _TextBody, value);
   }
   private TextBody? _TextBody;
 
@@ -88,7 +88,7 @@ public partial class Point: ModelElement<DXDD.Point>
   public PtExtensionList? PtExtensionList
   {
     get => GetProperty<PtExtensionList>(ref _PtExtensionList, GetBackstageElement()?.PtExtensionList);
-    set => UpdateField(ref _PtExtensionList, value);
+    set => SetProperty(ref _PtExtensionList, value);
   }
   private PtExtensionList? _PtExtensionList;
 }

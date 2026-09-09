@@ -17,7 +17,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   public NaryProperties? NaryProperties
   {
     get => GetProperty<NaryProperties>(ref _NaryProperties, GetBackstageElement()?.NaryProperties);
-    set => UpdateField(ref _NaryProperties, value);
+    set => SetProperty(ref _NaryProperties, value);
   }
   private NaryProperties? _NaryProperties;
 
@@ -29,7 +29,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   public SubArgument? SubArgument
   {
     get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
-    set => UpdateField(ref _SubArgument, value);
+    set => SetProperty(ref _SubArgument, value);
   }
   private SubArgument? _SubArgument;
 
@@ -41,7 +41,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   public SuperArgument? SuperArgument
   {
     get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
-    set => UpdateField(ref _SuperArgument, value);
+    set => SetProperty(ref _SuperArgument, value);
   }
   private SuperArgument? _SuperArgument;
 
@@ -53,7 +53,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   public Base? Base
   {
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
-    set => UpdateField(ref _Base, value);
+    set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
 }

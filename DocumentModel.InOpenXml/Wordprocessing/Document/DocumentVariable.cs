@@ -18,7 +18,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -31,7 +31,7 @@ public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
   public string? Value
   {
     get => GetProperty(ref _value, GetBackstageElement()?.Val);
-    set => UpdateField(ref _value, value);
+    set => SetProperty(ref _value, value);
   }
   private string? _value;
 }

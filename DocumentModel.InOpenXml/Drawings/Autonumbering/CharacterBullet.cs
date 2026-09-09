@@ -16,7 +16,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>
   public string? Char
   {
     get => GetProperty(ref _Char, GetBackstageElement()?.Char);
-    set => UpdateField(ref _Char, value);
+    set => SetProperty(ref _Char, value);
   }
   private string? _Char;
 }

@@ -15,7 +15,7 @@ public partial class StyleMatrixReferenceType : ModelElement<DXD.StyleMatrixRefe
   public UInt32? Index
   {
     get => GetProperty(ref _Index, GetBackstageElement()?.Index);
-    set => UpdateField(ref _Index, value);
+    set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
 
@@ -27,7 +27,7 @@ public partial class StyleMatrixReferenceType : ModelElement<DXD.StyleMatrixRefe
   public ColorType? Color
   {
     get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
-    set => UpdateField(ref _Color, value);
+    set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;
 }

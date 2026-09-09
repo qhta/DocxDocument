@@ -15,7 +15,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   public Int32? Latitude
   {
     get => GetProperty(ref _Latitude, GetBackstageElement()?.Latitude);
-    set => UpdateField(ref _Latitude, value);
+    set => SetProperty(ref _Latitude, value);
   }
   private Int32? _Latitude;
 
@@ -27,7 +27,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   public Int32? Longitude
   {
     get => GetProperty(ref _Longitude, GetBackstageElement()?.Longitude);
-    set => UpdateField(ref _Longitude, value);
+    set => SetProperty(ref _Longitude, value);
   }
   private Int32? _Longitude;
 
@@ -39,7 +39,7 @@ public partial class Rotation : ModelElement<DXD.Rotation>
   public Int32? Revolution
   {
     get => GetProperty(ref _Revolution, GetBackstageElement()?.Revolution);
-    set => UpdateField(ref _Revolution, value);
+    set => SetProperty(ref _Revolution, value);
   }
   private Int32? _Revolution;
 }

@@ -16,7 +16,7 @@ public partial class AlphaModulationFixed : ModelElement<DXD.AlphaModulationFixe
   public Int32? Amount
   {
     get => GetProperty<int>(ref _Amount, GetBackstageElement()?.Amount);
-    set => UpdateField(ref _Amount, value);
+    set => SetProperty(ref _Amount, value);
   }
   private Int32? _Amount;
 }

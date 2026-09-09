@@ -16,7 +16,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public AdjustValueList? AdjustValueList
   {
     get => GetProperty<AdjustValueList>(ref _AdjustValueList, GetBackstageElement()?.AdjustValueList);
-    set => UpdateField(ref _AdjustValueList, value);
+    set => SetProperty(ref _AdjustValueList, value);
   }
   private AdjustValueList? _AdjustValueList;
 
@@ -28,7 +28,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public ShapeGuideList? ShapeGuideList
   {
     get => GetProperty<ShapeGuideList>(ref _ShapeGuideList, GetBackstageElement()?.ShapeGuideList);
-    set => UpdateField(ref _ShapeGuideList, value);
+    set => SetProperty(ref _ShapeGuideList, value);
   }
   private ShapeGuideList? _ShapeGuideList;
 
@@ -40,7 +40,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public AdjustHandleList? AdjustHandleList
   {
     get => GetProperty<AdjustHandleList>(ref _AdjustHandleList, GetBackstageElement()?.AdjustHandleList);
-    set => UpdateField(ref _AdjustHandleList, value);
+    set => SetProperty(ref _AdjustHandleList, value);
   }
   private AdjustHandleList? _AdjustHandleList;
 
@@ -52,7 +52,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public ConnectionSiteList? ConnectionSiteList
   {
     get => GetProperty<ConnectionSiteList>(ref _ConnectionSiteList, GetBackstageElement()?.ConnectionSiteList);
-    set => UpdateField(ref _ConnectionSiteList, value);
+    set => SetProperty(ref _ConnectionSiteList, value);
   }
   private ConnectionSiteList? _ConnectionSiteList;
 
@@ -64,7 +64,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public Rectangle? Rectangle
   {
     get => GetProperty<Rectangle>(ref _Rectangle, GetBackstageElement()?.Rectangle);
-    set => UpdateField(ref _Rectangle, value);
+    set => SetProperty(ref _Rectangle, value);
   }
   private Rectangle? _Rectangle;
 
@@ -76,7 +76,7 @@ public partial class CustomGeometry: ModelElement<DXD.CustomGeometry>
   public PathList? PathList
   {
     get => GetProperty<PathList>(ref _PathList, GetBackstageElement()?.PathList);
-    set => UpdateField(ref _PathList, value);
+    set => SetProperty(ref _PathList, value);
   }
   private PathList? _PathList;
 }

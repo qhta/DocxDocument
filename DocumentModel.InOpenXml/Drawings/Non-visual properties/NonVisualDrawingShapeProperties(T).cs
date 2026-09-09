@@ -13,7 +13,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   public bool? TextBox
   {
     get => GetProperty(ref _TextBox, GetBackstageElement()?.TextBox);
-    set => UpdateField(ref _TextBox, value);
+    set => SetProperty(ref _TextBox, value);
   }
   private bool? _TextBox;
 
@@ -25,7 +25,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   public ShapeLocks? ShapeLocks
   {
     get => GetProperty(ref _ShapeLocks, GetBackstageElement()?.ShapeLocks);
-    set => UpdateField(ref _ShapeLocks, value);
+    set => SetProperty(ref _ShapeLocks, value);
   }
   private ShapeLocks? _ShapeLocks;
 
@@ -37,7 +37,7 @@ public abstract partial class NonVisualDrawingShapeProperties<T> : ModelElement<
   public ExtensionList? ExtensionList
   {
     get => GetProperty(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

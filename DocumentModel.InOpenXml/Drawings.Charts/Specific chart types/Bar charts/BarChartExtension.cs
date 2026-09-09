@@ -15,7 +15,7 @@ public partial class BarChartExtension : Extension<DXDC.BarChartExtension>
   public FilteredBarSeries? FilteredBarSeries
   {
     get => GetElement<FilteredBarSeries?, DXO13DC.FilteredBarSeries>(ref _FilteredBarSeries, GetBackstageElement());
-    set => UpdateField(ref _FilteredBarSeries, value);
+    set => SetProperty(ref _FilteredBarSeries, value);
   }
   private FilteredBarSeries? _FilteredBarSeries;
 }

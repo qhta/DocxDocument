@@ -15,7 +15,7 @@ public partial class PrintSettings : ModelElement<DXDC.PrintSettings>
   public HeaderFooter? HeaderFooter
   {
     get => GetProperty<HeaderFooter>(ref _HeaderFooter, GetBackstageElement()?.HeaderFooter);
-    set => UpdateField(ref _HeaderFooter, value);
+    set => SetProperty(ref _HeaderFooter, value);
   }
   private HeaderFooter? _HeaderFooter;
 
@@ -27,7 +27,7 @@ public partial class PrintSettings : ModelElement<DXDC.PrintSettings>
   public PageMargins? PageMargins
   {
     get => GetProperty<PageMargins>(ref _PageMargins, GetBackstageElement()?.PageMargins);
-    set => UpdateField(ref _PageMargins, value);
+    set => SetProperty(ref _PageMargins, value);
   }
   private PageMargins? _PageMargins;
 
@@ -39,7 +39,7 @@ public partial class PrintSettings : ModelElement<DXDC.PrintSettings>
   public PageSetup? PageSetup
   {
     get => GetProperty<PageSetup>(ref _PageSetup, GetBackstageElement()?.PageSetup);
-    set => UpdateField(ref _PageSetup, value);
+    set => SetProperty(ref _PageSetup, value);
   }
   private PageSetup? _PageSetup;
 
@@ -51,7 +51,7 @@ public partial class PrintSettings : ModelElement<DXDC.PrintSettings>
   public RelationshipIdType? LegacyDrawingHeaderFooter
   {
     get => GetProperty<RelationshipIdType>(ref _LegacyDrawingHeaderFooter, GetBackstageElement()?.LegacyDrawingHeaderFooter);
-    set => UpdateField(ref _LegacyDrawingHeaderFooter, value);
+    set => SetProperty(ref _LegacyDrawingHeaderFooter, value);
   }
   private RelationshipIdType? _LegacyDrawingHeaderFooter;
 }

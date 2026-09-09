@@ -1,4 +1,4 @@
-﻿using System.Diagnostics;
+﻿
 // ReSharper disable ConvertToExtensionBlock
 // ReSharper disable InvokeAsExtensionMember
 namespace DocumentModel;
@@ -25,6 +25,14 @@ public delegate object? ConvertToOpenXmlDelegate(object? modelValue, Type openXm
 /// </summary>
 public static class ModelTypeMapping
 {
+  /// <summary>
+  /// Initializes the model type mapping by scanning the specified assembly for OpenXml type mappings. This method should be called once during application startup to ensure that all model types are properly mapped to their corresponding OpenXml types.
+  /// </summary>
+  /// <param name="assembly">The assembly to scan for OpenXml type mappings.</param>
+  public static void Initialize(Assembly assembly)
+  {
+    OpenXmlElementMapper.InitializeOpenXmlTypeMappings(assembly);
+  }
 
   private static readonly Dictionary<Type, ModelTypeInfo> _modelTypeInfoCache = new Dictionary<Type, ModelTypeInfo>();
 
@@ -325,7 +333,8 @@ public static class ModelTypeMapping
     if (info.OpenXmlItemType is not null)
       return info.OpenXmlItemType;
 
-    var typeCandidates = Assembly.Load(nameof(DocumentFormat.OpenXml)).GetTypes().Where(t => t.Name == modelType.Name).ToList();
+    var openXmlAssembly = typeof(DocumentFormat.OpenXml.Wordprocessing.Document).Assembly;
+    var typeCandidates = openXmlAssembly.GetTypes().Where(t => t.Name == modelType.Name).ToList();
 
     if (typeCandidates.Count > 1)
       throw new InvalidOperationException($"Ambiguous OpenXML type mapping for model element type {modelType}");

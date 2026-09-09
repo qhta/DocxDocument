@@ -17,7 +17,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? BeginChar
   {
     get => GetProperty(ref _BeginChar, GetBackstageElement()?.BeginChar);
-    set => UpdateField(ref _BeginChar, value);
+    set => SetProperty(ref _BeginChar, value);
   }
   private string? _BeginChar;
 
@@ -29,7 +29,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? SeparatorChar
   {
     get => GetProperty(ref _SeparatorChar, GetBackstageElement()?.SeparatorChar);
-    set => UpdateField(ref _SeparatorChar, value);
+    set => SetProperty(ref _SeparatorChar, value);
   }
   private string? _SeparatorChar;
 
@@ -41,7 +41,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public string? EndChar
   {
     get => GetProperty(ref _EndChar, GetBackstageElement()?.EndChar);
-    set => UpdateField(ref _EndChar, value);
+    set => SetProperty(ref _EndChar, value);
   }
   private string? _EndChar;
 
@@ -53,7 +53,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public bool? GrowOperators
   {
     get => GetProperty<bool>(ref _GrowOperators, GetBackstageElement()?.GrowOperators);
-    set => UpdateField(ref _GrowOperators, value);
+    set => SetProperty(ref _GrowOperators, value);
   }
   private bool? _GrowOperators;
 
@@ -66,7 +66,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public ShapeDelimiter? Shape
   {
     get => GetProperty<ShapeDelimiter>(ref _Shape, GetBackstageElement()?.Shape);
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private ShapeDelimiter? _Shape;
 
@@ -78,7 +78,7 @@ public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

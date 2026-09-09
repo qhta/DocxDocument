@@ -17,7 +17,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? Kumimoji
   {
     get => GetProperty<bool>(ref _Kumimoji, GetBackstageElement()?.Kumimoji);
-    set => UpdateField(ref _Kumimoji, value);
+    set => SetProperty(ref _Kumimoji, value);
   }
   private bool? _Kumimoji;
 
@@ -29,7 +29,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? Language
   {
     get => GetProperty(ref _Language, GetBackstageElement()?.Language);
-    set => UpdateField(ref _Language, value);
+    set => SetProperty(ref _Language, value);
   }
   private string? _Language;
 
@@ -41,7 +41,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? AlternativeLanguage
   {
     get => GetProperty(ref _AlternativeLanguage, GetBackstageElement()?.AlternativeLanguage);
-    set => UpdateField(ref _AlternativeLanguage, value);
+    set => SetProperty(ref _AlternativeLanguage, value);
   }
   private string? _AlternativeLanguage;
 
@@ -53,7 +53,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public Int32? FontSize
   {
     get => GetProperty<int>(ref _FontSize, GetBackstageElement()?.FontSize);
-    set => UpdateField(ref _FontSize, value);
+    set => SetProperty(ref _FontSize, value);
   }
   private Int32? _FontSize;
 
@@ -65,7 +65,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? Bold
   {
     get => GetProperty<bool>(ref _Bold, GetBackstageElement()?.Bold);
-    set => UpdateField(ref _Bold, value);
+    set => SetProperty(ref _Bold, value);
   }
   private bool? _Bold;
 
@@ -77,7 +77,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? Italic
   {
     get => GetProperty<bool>(ref _Italic, GetBackstageElement()?.Italic);
-    set => UpdateField(ref _Italic, value);
+    set => SetProperty(ref _Italic, value);
   }
   private bool? _Italic;
 
@@ -89,7 +89,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public TextUnderline? Underline
   {
     get => GetProperty<TextUnderline>(ref _Underline, GetBackstageElement()?.Underline);
-    set => UpdateField(ref _Underline, value);
+    set => SetProperty(ref _Underline, value);
   }
   private TextUnderline? _Underline;
 
@@ -101,7 +101,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public TextStrike? Strike
   {
     get => GetProperty<TextStrike>(ref _Strike, GetBackstageElement()?.Strike);
-    set => UpdateField(ref _Strike, value);
+    set => SetProperty(ref _Strike, value);
   }
   private TextStrike? _Strike;
 
@@ -113,7 +113,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public Int32? Kerning
   {
     get => GetProperty<int>(ref _Kerning, GetBackstageElement()?.Kerning);
-    set => UpdateField(ref _Kerning, value);
+    set => SetProperty(ref _Kerning, value);
   }
   private Int32? _Kerning;
 
@@ -125,7 +125,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public TextCaps? Capital
   {
     get => GetProperty<TextCaps>(ref _Capital, GetBackstageElement()?.Capital);
-    set => UpdateField(ref _Capital, value);
+    set => SetProperty(ref _Capital, value);
   }
   private TextCaps? _Capital;
 
@@ -137,7 +137,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public Int32? Spacing
   {
     get => GetProperty<int>(ref _Spacing, GetBackstageElement()?.Spacing);
-    set => UpdateField(ref _Spacing, value);
+    set => SetProperty(ref _Spacing, value);
   }
   private Int32? _Spacing;
 
@@ -149,7 +149,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? NormalizeHeight
   {
     get => GetProperty<bool>(ref _NormalizeHeight, GetBackstageElement()?.NormalizeHeight);
-    set => UpdateField(ref _NormalizeHeight, value);
+    set => SetProperty(ref _NormalizeHeight, value);
   }
   private bool? _NormalizeHeight;
 
@@ -161,7 +161,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public Int32? Baseline
   {
     get => GetProperty<int>(ref _Baseline, GetBackstageElement()?.Baseline);
-    set => UpdateField(ref _Baseline, value);
+    set => SetProperty(ref _Baseline, value);
   }
   private Int32? _Baseline;
 
@@ -173,7 +173,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? NoProof
   {
     get => GetProperty<bool>(ref _NoProof, GetBackstageElement()?.NoProof);
-    set => UpdateField(ref _NoProof, value);
+    set => SetProperty(ref _NoProof, value);
   }
   private bool? _NoProof;
 
@@ -185,7 +185,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? Dirty
   {
     get => GetProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
-    set => UpdateField(ref _Dirty, value);
+    set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
 
@@ -197,7 +197,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? SpellingError
   {
     get => GetProperty<bool>(ref _SpellingError, GetBackstageElement()?.SpellingError);
-    set => UpdateField(ref _SpellingError, value);
+    set => SetProperty(ref _SpellingError, value);
   }
   private bool? _SpellingError;
 
@@ -209,7 +209,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public bool? SmartTagClean
   {
     get => GetProperty<bool>(ref _SmartTagClean, GetBackstageElement()?.SmartTagClean);
-    set => UpdateField(ref _SmartTagClean, value);
+    set => SetProperty(ref _SmartTagClean, value);
   }
   private bool? _SmartTagClean;
 
@@ -221,7 +221,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public UInt32? SmartTagId
   {
     get => GetProperty<uint>(ref _SmartTagId, GetBackstageElement()?.SmartTagId);
-    set => UpdateField(ref _SmartTagId, value);
+    set => SetProperty(ref _SmartTagId, value);
   }
   private UInt32? _SmartTagId;
 
@@ -233,7 +233,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public string? Bookmark
   {
     get => GetProperty(ref _Bookmark, GetBackstageElement()?.Bookmark);
-    set => UpdateField(ref _Bookmark, value);
+    set => SetProperty(ref _Bookmark, value);
   }
   private string? _Bookmark;
 
@@ -245,7 +245,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   public LineProperties? Outline
   {
     get => GetProperty<LineProperties>(ref _Outline, GetBackstageElement()?.Outline);
-    set => UpdateField(ref _Outline, value);
+    set => SetProperty(ref _Outline, value);
   }
   private LineProperties? _Outline;
 }

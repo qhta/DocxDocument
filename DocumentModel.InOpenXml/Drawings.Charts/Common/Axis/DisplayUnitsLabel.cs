@@ -15,7 +15,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  public Layout? Layout
  {
    get => GetProperty(ref _Layout, GetBackstageElement()?.Layout);
-   set => UpdateField(ref _Layout, value);
+   set => SetProperty(ref _Layout, value);
  }
  private Layout? _Layout;
 
@@ -27,7 +27,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  public ChartText? ChartText
  {
    get => GetProperty(ref _ChartText, GetBackstageElement()?.ChartText);
-   set => UpdateField(ref _ChartText, value);
+   set => SetProperty(ref _ChartText, value);
  }
  private ChartText? _ChartText;
 
@@ -39,7 +39,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  public ChartShapeProperties? ChartShapeProperties
  {
    get => GetProperty(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-   set => UpdateField(ref _ChartShapeProperties, value);
+   set => SetProperty(ref _ChartShapeProperties, value);
  }
  private ChartShapeProperties? _ChartShapeProperties;
 
@@ -51,7 +51,7 @@ public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
  public TextProperties? TextProperties
  {
    get => GetProperty(ref _TextProperties, GetBackstageElement()?.TextProperties);
-   set => UpdateField(ref _TextProperties, value);
+   set => SetProperty(ref _TextProperties, value);
  }
  private TextProperties? _TextProperties;
 }

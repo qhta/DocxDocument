@@ -19,7 +19,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? OptionalString
   {
     get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
-    set => UpdateField(ref _OptionalString, value);
+    set => SetProperty(ref _OptionalString, value);
   }
   private string? _OptionalString;
 
@@ -31,7 +31,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Oned
   {
     get => GetProperty<bool>(ref _Oned, GetBackstageElement()?.Oned);
-    set => UpdateField(ref _Oned, value);
+    set => SetProperty(ref _Oned, value);
   }
   private bool? _Oned;
 
@@ -43,7 +43,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Int64? RegroupId
   {
     get => GetProperty<Int64>(ref _RegroupId, GetBackstageElement()?.RegroupId);
-    set => UpdateField(ref _RegroupId, value);
+    set => SetProperty(ref _RegroupId, value);
   }
   private Int64? _RegroupId;
 
@@ -55,7 +55,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? DoubleClickNotify
   {
     get => GetProperty<bool>(ref _DoubleClickNotify, GetBackstageElement()?.DoubleClickNotify);
-    set => UpdateField(ref _DoubleClickNotify, value);
+    set => SetProperty(ref _DoubleClickNotify, value);
   }
   private bool? _DoubleClickNotify;
 
@@ -67,7 +67,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Button
   {
     get => GetProperty<bool>(ref _Button, GetBackstageElement()?.Button);
-    set => UpdateField(ref _Button, value);
+    set => SetProperty(ref _Button, value);
   }
   private bool? _Button;
 
@@ -79,7 +79,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? UserHidden
   {
     get => GetProperty<bool>(ref _UserHidden, GetBackstageElement()?.UserHidden);
-    set => UpdateField(ref _UserHidden, value);
+    set => SetProperty(ref _UserHidden, value);
   }
   private bool? _UserHidden;
 
@@ -91,7 +91,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Bullet
   {
     get => GetProperty<bool>(ref _Bullet, GetBackstageElement()?.Bullet);
-    set => UpdateField(ref _Bullet, value);
+    set => SetProperty(ref _Bullet, value);
   }
   private bool? _Bullet;
 
@@ -103,7 +103,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Horizontal
   {
     get => GetProperty<bool>(ref _Horizontal, GetBackstageElement()?.Horizontal);
-    set => UpdateField(ref _Horizontal, value);
+    set => SetProperty(ref _Horizontal, value);
   }
   private bool? _Horizontal;
 
@@ -115,7 +115,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? HorizontalStandard
   {
     get => GetProperty<bool>(ref _HorizontalStandard, GetBackstageElement()?.HorizontalStandard);
-    set => UpdateField(ref _HorizontalStandard, value);
+    set => SetProperty(ref _HorizontalStandard, value);
   }
   private bool? _HorizontalStandard;
 
@@ -127,7 +127,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? HorizontalNoShade
   {
     get => GetProperty<bool>(ref _HorizontalNoShade, GetBackstageElement()?.HorizontalNoShade);
-    set => UpdateField(ref _HorizontalNoShade, value);
+    set => SetProperty(ref _HorizontalNoShade, value);
   }
   private bool? _HorizontalNoShade;
 
@@ -139,7 +139,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Single? HorizontalPercentage
   {
     get => GetProperty<Single>(ref _HorizontalPercentage, GetBackstageElement()?.HorizontalPercentage);
-    set => UpdateField(ref _HorizontalPercentage, value);
+    set => SetProperty(ref _HorizontalPercentage, value);
   }
   private Single? _HorizontalPercentage;
 
@@ -151,7 +151,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public HorizontalRuleAlignment? HorizontalAlignment
   {
     get => GetProperty<HorizontalRuleAlignment>(ref _HorizontalAlignment, GetBackstageElement()?.HorizontalAlignment);
-    set => UpdateField(ref _HorizontalAlignment, value);
+    set => SetProperty(ref _HorizontalAlignment, value);
   }
   private HorizontalRuleAlignment? _HorizontalAlignment;
 
@@ -163,7 +163,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? AllowInCell
   {
     get => GetProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
-    set => UpdateField(ref _AllowInCell, value);
+    set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
 
@@ -175,7 +175,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? AllowOverlap
   {
     get => GetProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
-    set => UpdateField(ref _AllowOverlap, value);
+    set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
 
@@ -187,7 +187,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? UserDrawn
   {
     get => GetProperty<bool>(ref _UserDrawn, GetBackstageElement()?.UserDrawn);
-    set => UpdateField(ref _UserDrawn, value);
+    set => SetProperty(ref _UserDrawn, value);
   }
   private bool? _UserDrawn;
 
@@ -199,7 +199,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? BorderTopColor
   {
     get => GetProperty<VmlColor>(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
-    set => UpdateField(ref _BorderTopColor, value);
+    set => SetProperty(ref _BorderTopColor, value);
   }
   private VmlColor? _BorderTopColor;
 
@@ -211,7 +211,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? BorderLeftColor
   {
     get => GetProperty<VmlColor>(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
-    set => UpdateField(ref _BorderLeftColor, value);
+    set => SetProperty(ref _BorderLeftColor, value);
   }
   private VmlColor? _BorderLeftColor;
 
@@ -223,7 +223,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? BorderBottomColor
   {
     get => GetProperty<VmlColor>(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
-    set => UpdateField(ref _BorderBottomColor, value);
+    set => SetProperty(ref _BorderBottomColor, value);
   }
   private VmlColor? _BorderBottomColor;
 
@@ -235,7 +235,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? BorderRightColor
   {
     get => GetProperty<VmlColor>(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
-    set => UpdateField(ref _BorderRightColor, value);
+    set => SetProperty(ref _BorderRightColor, value);
   }
   private VmlColor? _BorderRightColor;
 
@@ -247,7 +247,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Int64? DiagramLayout
   {
     get => GetProperty<Int64>(ref _DiagramLayout, GetBackstageElement()?.DiagramLayout);
-    set => UpdateField(ref _DiagramLayout, value);
+    set => SetProperty(ref _DiagramLayout, value);
   }
   private Int64? _DiagramLayout;
 
@@ -259,7 +259,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Int64? DiagramNodeKind
   {
     get => GetProperty<Int64>(ref _DiagramNodeKind, GetBackstageElement()?.DiagramNodeKind);
-    set => UpdateField(ref _DiagramNodeKind, value);
+    set => SetProperty(ref _DiagramNodeKind, value);
   }
   private Int64? _DiagramNodeKind;
 
@@ -271,7 +271,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Int64? DiagramLayoutMostRecentUsed
   {
     get => GetProperty<Int64>(ref _DiagramLayoutMostRecentUsed, GetBackstageElement()?.DiagramLayoutMostRecentUsed);
-    set => UpdateField(ref _DiagramLayoutMostRecentUsed, value);
+    set => SetProperty(ref _DiagramLayoutMostRecentUsed, value);
   }
   private Int64? _DiagramLayoutMostRecentUsed;
 
@@ -283,7 +283,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public InsetMargin? InsetMode
   {
     get => GetProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
-    set => UpdateField(ref _InsetMode, value);
+    set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
 
@@ -295,7 +295,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Filled
   {
     get => GetProperty<bool>(ref _Filled, GetBackstageElement()?.Filled);
-    set => UpdateField(ref _Filled, value);
+    set => SetProperty(ref _Filled, value);
   }
   private bool? _Filled;
 
@@ -307,7 +307,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? FillColor
   {
     get => GetProperty<VmlColor>(ref _FillColor, GetBackstageElement()?.FillColor);
-    set => UpdateField(ref _FillColor, value);
+    set => SetProperty(ref _FillColor, value);
   }
   private VmlColor? _FillColor;
 
@@ -319,7 +319,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Stroked
   {
     get => GetProperty<bool>(ref _Stroked, GetBackstageElement()?.Stroked);
-    set => UpdateField(ref _Stroked, value);
+    set => SetProperty(ref _Stroked, value);
   }
   private bool? _Stroked;
 
@@ -331,7 +331,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public VmlColor? StrokeColor
   {
     get => GetProperty<VmlColor>(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
-    set => UpdateField(ref _StrokeColor, value);
+    set => SetProperty(ref _StrokeColor, value);
   }
   private VmlColor? _StrokeColor;
 
@@ -343,7 +343,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? StrokeWeight
   {
     get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
-    set => UpdateField(ref _StrokeWeight, value);
+    set => SetProperty(ref _StrokeWeight, value);
   }
   private string? _StrokeWeight;
 
@@ -355,7 +355,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? InsetPen
   {
     get => GetProperty<bool>(ref _InsetPen, GetBackstageElement()?.InsetPen);
-    set => UpdateField(ref _InsetPen, value);
+    set => SetProperty(ref _InsetPen, value);
   }
   private bool? _InsetPen;
 
@@ -367,7 +367,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Int32? OptionalNumber
   {
     get => GetProperty<int>(ref _OptionalNumber, GetBackstageElement()?.OptionalNumber);
-    set => UpdateField(ref _OptionalNumber, value);
+    set => SetProperty(ref _OptionalNumber, value);
   }
   private Int32? _OptionalNumber;
 
@@ -379,7 +379,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public ConnectorType? ConnectorType
   {
     get => GetProperty<ConnectorType>(ref _ConnectorType, GetBackstageElement()?.ConnectorType);
-    set => UpdateField(ref _ConnectorType, value);
+    set => SetProperty(ref _ConnectorType, value);
   }
   private ConnectorType? _ConnectorType;
 
@@ -391,7 +391,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BlackAndWhiteMode? BlackWhiteMode
   {
     get => GetProperty<BlackAndWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value);
+    set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _BlackWhiteMode;
 
@@ -403,7 +403,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
     get => GetProperty<BlackAndWhiteMode>(ref _PureBlackWhiteMode, GetBackstageElement()?.PureBlackWhiteMode);
-    set => UpdateField(ref _PureBlackWhiteMode, value);
+    set => SetProperty(ref _PureBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _PureBlackWhiteMode;
 
@@ -415,7 +415,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
     get => GetProperty<BlackAndWhiteMode>(ref _NormalBlackWhiteMode, GetBackstageElement()?.NormalBlackWhiteMode);
-    set => UpdateField(ref _NormalBlackWhiteMode, value);
+    set => SetProperty(ref _NormalBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
 
@@ -427,7 +427,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? ForceDash
   {
     get => GetProperty<bool>(ref _ForceDash, GetBackstageElement()?.ForceDash);
-    set => UpdateField(ref _ForceDash, value);
+    set => SetProperty(ref _ForceDash, value);
   }
   private bool? _ForceDash;
 
@@ -439,7 +439,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? OleIcon
   {
     get => GetProperty<bool>(ref _OleIcon, GetBackstageElement()?.OleIcon);
-    set => UpdateField(ref _OleIcon, value);
+    set => SetProperty(ref _OleIcon, value);
   }
   private bool? _OleIcon;
 
@@ -451,7 +451,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Ole
   {
     get => GetProperty<bool>(ref _Ole, GetBackstageElement()?.Ole);
-    set => UpdateField(ref _Ole, value);
+    set => SetProperty(ref _Ole, value);
   }
   private bool? _Ole;
 
@@ -463,7 +463,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? PreferRelative
   {
     get => GetProperty<bool>(ref _PreferRelative, GetBackstageElement()?.PreferRelative);
-    set => UpdateField(ref _PreferRelative, value);
+    set => SetProperty(ref _PreferRelative, value);
   }
   private bool? _PreferRelative;
 
@@ -475,7 +475,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? ClipToWrap
   {
     get => GetProperty<bool>(ref _ClipToWrap, GetBackstageElement()?.ClipToWrap);
-    set => UpdateField(ref _ClipToWrap, value);
+    set => SetProperty(ref _ClipToWrap, value);
   }
   private bool? _ClipToWrap;
 
@@ -487,7 +487,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Clip
   {
     get => GetProperty<bool>(ref _Clip, GetBackstageElement()?.Clip);
-    set => UpdateField(ref _Clip, value);
+    set => SetProperty(ref _Clip, value);
   }
   private bool? _Clip;
 
@@ -499,7 +499,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Base64Binary? GfxData
   {
     get => GetProperty<Base64Binary>(ref _GfxData, GetBackstageElement()?.Gfxdata);
-    set => UpdateField(ref _GfxData, value);
+    set => SetProperty(ref _GfxData, value);
   }
   private Base64Binary? _GfxData;
 
@@ -511,7 +511,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -523,7 +523,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Style
   {
     get => GetProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private string? _Style;
 
@@ -535,7 +535,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Href
   {
     get => GetProperty(ref _Href, GetBackstageElement()?.Href);
-    set => UpdateField(ref _Href, value);
+    set => SetProperty(ref _Href, value);
   }
   private string? _Href;
 
@@ -547,7 +547,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Target
   {
     get => GetProperty(ref _Target, GetBackstageElement()?.Target);
-    set => UpdateField(ref _Target, value);
+    set => SetProperty(ref _Target, value);
   }
   private string? _Target;
 
@@ -559,7 +559,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Title
   {
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value);
+    set => SetProperty(ref _Title, value);
   }
   private string? _Title;
 
@@ -571,7 +571,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? Alternate
   {
     get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
-    set => UpdateField(ref _Alternate, value);
+    set => SetProperty(ref _Alternate, value);
   }
   private string? _Alternate;
 
@@ -583,7 +583,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? CoordinateSize
   {
     get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
-    set => UpdateField(ref _CoordinateSize, value);
+    set => SetProperty(ref _CoordinateSize, value);
   }
   private string? _CoordinateSize;
 
@@ -595,7 +595,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? CoordinateOrigin
   {
     get => GetProperty(ref _CoordinateOrigin, GetBackstageElement()?.CoordinateOrigin);
-    set => UpdateField(ref _CoordinateOrigin, value);
+    set => SetProperty(ref _CoordinateOrigin, value);
   }
   private string? _CoordinateOrigin;
 
@@ -607,7 +607,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public string? WrapCoords
   {
     get => GetProperty(ref _wrapCoords, GetBackstageElement()?.Wrapcoords);
-    set => UpdateField(ref _wrapCoords, value);
+    set => SetProperty(ref _wrapCoords, value);
   }
   private string? _wrapCoords;
 
@@ -619,7 +619,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? Print
   {
     get => GetProperty<bool>(ref _Print, GetBackstageElement()?.Print);
-    set => UpdateField(ref _Print, value);
+    set => SetProperty(ref _Print, value);
   }
   private bool? _Print;
 
@@ -631,7 +631,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Decimal? StartAngle
   {
     get => GetProperty<Decimal>(ref _StartAngle, GetBackstageElement()?.StartAngle);
-    set => UpdateField(ref _StartAngle, value);
+    set => SetProperty(ref _StartAngle, value);
   }
   private Decimal? _StartAngle;
 
@@ -643,7 +643,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Decimal? EndAngle
   {
     get => GetProperty<Decimal>(ref _EndAngle, GetBackstageElement()?.EndAngle);
-    set => UpdateField(ref _EndAngle, value);
+    set => SetProperty(ref _EndAngle, value);
   }
   private Decimal? _EndAngle;
 
@@ -655,7 +655,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Path? Path
   {
     get => GetElement<Path?, DXV.Path>(ref _Path, GetBackstageElement());
-    set => UpdateField(ref _Path, value);
+    set => SetProperty(ref _Path, value);
   }
   private Path? _Path;
 
@@ -667,7 +667,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Formulas? Formulas
   {
     get => GetElement<Formulas?, DXV.Formulas>(ref _Formulas, GetBackstageElement());
-    set => UpdateField(ref _Formulas, value);
+    set => SetProperty(ref _Formulas, value);
   }
   private Formulas? _Formulas;
 
@@ -678,7 +678,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public ShapeHandles? ShapeHandles
   {
     get => GetElement<ShapeHandles?, DXV.ShapeHandles>(ref _ShapeHandles, GetBackstageElement());
-    set => UpdateField(ref _ShapeHandles, value);
+    set => SetProperty(ref _ShapeHandles, value);
   }
   private ShapeHandles? _ShapeHandles;
 
@@ -690,7 +690,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Fill? Fill
   {
     get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value);
+    set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
@@ -702,7 +702,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Stroke? Stroke
   {
     get => GetElement<Stroke?, DXV.Stroke>(ref _Stroke, GetBackstageElement());
-    set => UpdateField(ref _Stroke, value);
+    set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
 
@@ -714,7 +714,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Shadow? Shadow
   {
     get => GetElement<Shadow?, DXV.Shadow>(ref _Shadow, GetBackstageElement());
-    set => UpdateField(ref _Shadow, value);
+    set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
 
@@ -726,7 +726,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public TextBox? TextBox
   {
     get => GetElement<TextBox?, DXV.TextBox>(ref _TextBox, GetBackstageElement());
-    set => UpdateField(ref _TextBox, value);
+    set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
 
@@ -738,7 +738,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public TextPath? TextPath
   {
     get => GetElement<TextPath?, DXV.TextPath>(ref _TextPath, GetBackstageElement());
-    set => UpdateField(ref _TextPath, value);
+    set => SetProperty(ref _TextPath, value);
   }
   private TextPath? _TextPath;
 
@@ -750,7 +750,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public ImageData? ImageData
   {
     get => GetElement<ImageData?, DXV.ImageData>(ref _ImageData, GetBackstageElement());
-    set => UpdateField(ref _ImageData, value);
+    set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
 
@@ -762,7 +762,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Skew? Skew
   {
     get => GetElement<Skew?, DXVO.Skew>(ref _Skew, GetBackstageElement());
-    set => UpdateField(ref _Skew, value);
+    set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
 
@@ -774,7 +774,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Extrusion? Extrusion
   {
     get => GetElement<Extrusion?, DXVO.Extrusion>(ref _Extrusion, GetBackstageElement());
-    set => UpdateField(ref _Extrusion, value);
+    set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
 
@@ -786,7 +786,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Callout? Callout
   {
     get => GetElement<Callout?, DXVO.Callout>(ref _Callout, GetBackstageElement());
-    set => UpdateField(ref _Callout, value);
+    set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
 
@@ -798,7 +798,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public Lock? Lock
   {
     get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageElement());
-    set => UpdateField(ref _Lock, value);
+    set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
 
@@ -810,7 +810,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public ClipPath? ClipPath
   {
     get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageElement());
-    set => UpdateField(ref _ClipPath, value);
+    set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
 
@@ -822,7 +822,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public SignatureLine? SignatureLine
   {
     get => GetElement<SignatureLine?, DXVO.SignatureLine>(ref _SignatureLine, GetBackstageElement());
-    set => UpdateField(ref _SignatureLine, value);
+    set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
 
@@ -834,7 +834,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public TextWrap? TextWrap
   {
     get => GetElement<TextWrap, DXVW.TextWrap>(ref _TextWrap, GetBackstageElement());
-    set => UpdateField(ref _TextWrap, value);
+    set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
 
@@ -846,7 +846,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public bool? AnchorLock
   {
     get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageElement());
-    set => UpdateField(ref _AnchorLock, value);
+    set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
 
@@ -858,7 +858,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BorderType? TopBorder
   {
     get => GetElement<BorderType?, DXVW.TopBorder>(ref _TopBorder, GetBackstageElement());
-    set => UpdateField(ref _TopBorder, value);
+    set => SetProperty(ref _TopBorder, value);
   }
   private BorderType? _TopBorder;
 
@@ -870,7 +870,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BorderType? BottomBorder
   {
     get => GetElement<BorderType?, DXVW.BottomBorder>(ref _BottomBorder, GetBackstageElement());
-    set => UpdateField(ref _BottomBorder, value);
+    set => SetProperty(ref _BottomBorder, value);
   }
   private BorderType? _BottomBorder;
 
@@ -882,7 +882,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BorderType? LeftBorder
   {
     get => GetElement<BorderType?, DXVW.LeftBorder>(ref _LeftBorder, GetBackstageElement());
-    set => UpdateField(ref _LeftBorder, value);
+    set => SetProperty(ref _LeftBorder, value);
   }
   private BorderType? _LeftBorder;
 
@@ -894,7 +894,7 @@ public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
   public BorderType? RightBorder
   {
     get => GetElement<BorderType?, DXVW.RightBorder>(ref _RightBorder, GetBackstageElement());
-    set => UpdateField(ref _RightBorder, value);
+    set => SetProperty(ref _RightBorder, value);
   }
   private BorderType? _RightBorder;
 }

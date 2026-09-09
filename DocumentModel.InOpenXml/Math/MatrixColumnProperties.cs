@@ -15,7 +15,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   public Int32? MatrixColumnCount
   {
     get => GetProperty(ref _MatrixColumnCount, GetBackstageElement()?.MatrixColumnCount);
-    set => UpdateField(ref _MatrixColumnCount, value);
+    set => SetProperty(ref _MatrixColumnCount, value);
   }
   private Int32? _MatrixColumnCount;
 
@@ -27,7 +27,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   public HorizontalAlignment? MatrixColumnJustification
   {
     get => GetProperty(ref _MatrixColumnJustification, GetBackstageElement()?.MatrixColumnJustification);
-    set => UpdateField(ref _MatrixColumnJustification, value);
+    set => SetProperty(ref _MatrixColumnJustification, value);
   }
   private HorizontalAlignment? _MatrixColumnJustification;
 }

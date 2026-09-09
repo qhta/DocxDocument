@@ -15,7 +15,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public CompatExtension? CompatExtension
   {
     get => GetElement<CompatExtension?, DXO10D.CompatExtension>(ref _CompatExtension, GetBackstageElement());
-    set => UpdateField(ref _CompatExtension, value);
+    set => SetProperty(ref _CompatExtension, value);
   }
   private CompatExtension? _CompatExtension;
 
@@ -27,7 +27,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public BackgroundProperties? BackgroundProperties
   {
     get => GetElement<BackgroundProperties?, DXO13D.BackgroundProperties>(ref _BackgroundProperties, GetBackstageElement());
-    set => UpdateField(ref _BackgroundProperties, value);
+    set => SetProperty(ref _BackgroundProperties, value);
   }
   private BackgroundProperties? _BackgroundProperties;
 
@@ -39,7 +39,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public CreationId? CreationId
   {
     get => GetElement<CreationId?, DXO16D.CreationId>(ref _CreationId, GetBackstageElement());
-    set => UpdateField(ref _CreationId, value);
+    set => SetProperty(ref _CreationId, value);
   }
   private CreationId? _CreationId;
 
@@ -51,7 +51,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public PredecessorDrawingElementReference? PredecessorDrawingElementReference
   {
     get => GetElement<PredecessorDrawingElementReference?, DXO16D.PredecessorDrawingElementReference>(ref _PredecessorDrawingElementReference, GetBackstageElement());
-    set => UpdateField(ref _PredecessorDrawingElementReference, value);
+    set => SetProperty(ref _PredecessorDrawingElementReference, value);
   }
   private PredecessorDrawingElementReference? _PredecessorDrawingElementReference;
 
@@ -63,7 +63,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public bool? Decorative
   {
     get => GetElement<bool?, DXO19D.Decorative>(ref _Decorative, GetBackstageElement());
-    set => UpdateField(ref _Decorative, value);
+    set => SetProperty(ref _Decorative, value);
   }
   private bool? _Decorative;
 
@@ -75,7 +75,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public ClassificationOutcome? ClassificationOutcome
   {
     get => GetElement<ClassificationOutcome?, DXO21DDC.ClassificationOutcome>(ref _ClassificationOutcome, GetBackstageElement());
-    set => UpdateField(ref _ClassificationOutcome, value);
+    set => SetProperty(ref _ClassificationOutcome, value);
   }
   private ClassificationOutcome? _ClassificationOutcome;
 
@@ -87,7 +87,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public ScriptLink? ScriptLink
   {
     get => GetElement<ScriptLink?, DXODY21SL.ScriptLink>(ref _ScriptLink, GetBackstageElement());
-    set => UpdateField(ref _ScriptLink, value);
+    set => SetProperty(ref _ScriptLink, value);
   }
   private ScriptLink? _ScriptLink;
 
@@ -99,7 +99,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   public UriString? Uri
   {
     get => GetProperty(ref _Uri, GetBackstageElement(),"Uri");
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }

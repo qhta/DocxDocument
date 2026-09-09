@@ -15,7 +15,7 @@ public partial class SolidFill : Fill<DXD.SolidFill>
   public ColorType? Color
   {
     get => GetProperty(ref _color, GetBackstageElement(), "RgbColorModelPercentage");
-    set => UpdateField(ref _color, value);
+    set => SetProperty(ref _color, value);
   }
   private ColorType? _color;
 

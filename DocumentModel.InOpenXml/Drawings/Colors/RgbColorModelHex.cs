@@ -23,7 +23,7 @@ public partial class RgbColorModelHex : DrawingsColorBase<DXD.RgbColorModelHex>,
   public HexColor? Value
   {
     get => GetProperty(ref _value, GetBackstageElement()?.Val);
-    set => UpdateField(ref _value, value);
+    set => SetProperty(ref _value, value);
   }
   private HexColor? _value;
 }

@@ -17,7 +17,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   public string? TextFieldGuid
   {
     get => GetProperty(ref _TextFieldGuid, GetBackstageElement()?.TextFieldGuid);
-    set => UpdateField(ref _TextFieldGuid, value);
+    set => SetProperty(ref _TextFieldGuid, value);
   }
   private string? _TextFieldGuid;
 
@@ -29,7 +29,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   public string? Formula
   {
     get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
-    set => UpdateField(ref _Formula, value);
+    set => SetProperty(ref _Formula, value);
   }
   private string? _Formula;
 
@@ -41,7 +41,7 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   public DataLabelFieldTableCache? DataLabelFieldTableCache
   {
     get => GetProperty<DataLabelFieldTableCache>(ref _DataLabelFieldTableCache, GetBackstageElement()?.DataLabelFieldTableCache);
-    set => UpdateField(ref _DataLabelFieldTableCache, value);
+    set => SetProperty(ref _DataLabelFieldTableCache, value);
   }
   private DataLabelFieldTableCache? _DataLabelFieldTableCache;
 }

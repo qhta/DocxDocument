@@ -16,7 +16,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public RuleType? Type
   {
     get => GetProperty<RuleType>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private RuleType? _Type;
 
@@ -40,7 +40,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public Alignment? How
   {
     get => GetProperty<Alignment>(ref _How, GetBackstageElement()?.How);
-    set => UpdateField(ref _How, value);
+    set => SetProperty(ref _How, value);
   }
   private Alignment? _How;
 
@@ -52,7 +52,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public string? ShapeReference
   {
     get => GetProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
-    set => UpdateField(ref _ShapeReference, value);
+    set => SetProperty(ref _ShapeReference, value);
   }
   private string? _ShapeReference;
 
@@ -64,7 +64,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   public Proxies? Proxies
   {
     get => _Proxies;
-    set => UpdateField(ref _Proxies, value);
+    set => SetProperty(ref _Proxies, value);
   }
   private Proxies? _Proxies;
 }

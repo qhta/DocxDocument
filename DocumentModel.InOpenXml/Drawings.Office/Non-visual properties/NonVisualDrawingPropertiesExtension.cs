@@ -16,7 +16,7 @@ public partial class NonVisualDrawingPropertiesExtension : NonVisualDrawingPrope
   public UriString? Uri
   {
     get => GetProperty(ref _Uri, GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }

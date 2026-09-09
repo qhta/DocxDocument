@@ -9,7 +9,7 @@ namespace DocumentModel.Math;
 ///   When the element is present and the val attribute is absent, the default of the val attribute is 0 
 ///   meaning that this property’s parent structure manually breaks onto the next line and is aligned with the beginning of the previous line. 
 /// </summary>
-[OpenXmlType(typeof(DXW.Break))]
+[OpenXmlType(typeof(DXM.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Math")]
 public partial class Break : ModelElement<DXM.Break>
@@ -26,7 +26,7 @@ public partial class Break : ModelElement<DXM.Break>
   public Int32? AlignAt
   {
     get => GetProperty(ref _AlignAt, GetBackstageElement()?.AlignAt);
-    set => UpdateField(ref _AlignAt, value);
+    set => SetProperty(ref _AlignAt, value);
   }
   private Int32? _AlignAt;
 
@@ -38,7 +38,7 @@ public partial class Break : ModelElement<DXM.Break>
   public Int32? Val
   {
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private Int32? _Val;
 }

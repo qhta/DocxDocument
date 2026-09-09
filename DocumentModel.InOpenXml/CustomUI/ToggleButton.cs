@@ -18,7 +18,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public Size? Size
   {
     get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
-    set => UpdateField(ref _Size, value);
+    set => SetProperty(ref _Size, value);
   }
   private Size? _Size;
 
@@ -30,7 +30,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetSize
   {
     get => GetProperty(ref _GetSize, GetBackstageElement()?.GetSize);
-    set => UpdateField(ref _GetSize, value);
+    set => SetProperty(ref _GetSize, value);
   }
   private string? _GetSize;
 
@@ -42,7 +42,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetPressed
   {
     get => GetProperty(ref _GetPressed, GetBackstageElement()?.GetPressed);
-    set => UpdateField(ref _GetPressed, value);
+    set => SetProperty(ref _GetPressed, value);
   }
   private string? _GetPressed;
 
@@ -54,7 +54,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? OnAction
   {
     get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
-    set => UpdateField(ref _OnAction, value);
+    set => SetProperty(ref _OnAction, value);
   }
   private string? _OnAction;
 
@@ -66,7 +66,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public bool? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
 
@@ -78,7 +78,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private string? _GetEnabled;
 
@@ -90,7 +90,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Description
   {
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateField(ref _Description, value);
+    set => SetProperty(ref _Description, value);
   }
   private string? _Description;
 
@@ -102,7 +102,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetDescription
   {
     get => GetProperty(ref _GetDescription, GetBackstageElement()?.GetDescription);
-    set => UpdateField(ref _GetDescription, value);
+    set => SetProperty(ref _GetDescription, value);
   }
   private string? _GetDescription;
 
@@ -114,7 +114,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Image
   {
     get => GetProperty(ref _Image, GetBackstageElement()?.Image);
-    set => UpdateField(ref _Image, value);
+    set => SetProperty(ref _Image, value);
   }
   private string? _Image;
 
@@ -126,7 +126,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? ImageMso
   {
     get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
-    set => UpdateField(ref _ImageMso, value);
+    set => SetProperty(ref _ImageMso, value);
   }
   private string? _ImageMso;
 
@@ -138,7 +138,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetImage
   {
     get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
-    set => UpdateField(ref _GetImage, value);
+    set => SetProperty(ref _GetImage, value);
   }
   private string? _GetImage;
 
@@ -150,7 +150,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -162,7 +162,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private string? _QualifiedId;
 
@@ -174,7 +174,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private string? _Tag;
 
@@ -186,7 +186,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private string? _IdMso;
 
@@ -198,7 +198,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Screentip
   {
     get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
-    set => UpdateField(ref _Screentip, value);
+    set => SetProperty(ref _Screentip, value);
   }
   private string? _Screentip;
 
@@ -210,7 +210,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetScreentip
   {
     get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
-    set => UpdateField(ref _GetScreentip, value);
+    set => SetProperty(ref _GetScreentip, value);
   }
   private string? _GetScreentip;
 
@@ -222,7 +222,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Supertip
   {
     get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
-    set => UpdateField(ref _Supertip, value);
+    set => SetProperty(ref _Supertip, value);
   }
   private string? _Supertip;
 
@@ -234,7 +234,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetSupertip
   {
     get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
-    set => UpdateField(ref _GetSupertip, value);
+    set => SetProperty(ref _GetSupertip, value);
   }
   private string? _GetSupertip;
 
@@ -246,7 +246,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Label
   {
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value);
+    set => SetProperty(ref _Label, value);
   }
   private string? _Label;
 
@@ -258,7 +258,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetLabel
   {
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value);
+    set => SetProperty(ref _GetLabel, value);
   }
   private string? _GetLabel;
 
@@ -270,7 +270,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private string? _InsertAfterMso;
 
@@ -282,7 +282,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private string? _InsertBeforeMso;
 
@@ -294,7 +294,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private string? _InsertAfterQualifiedId;
 
@@ -306,7 +306,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private string? _InsertBeforeQualifiedId;
 
@@ -318,7 +318,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public bool? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private bool? _Visible;
 
@@ -330,7 +330,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private string? _GetVisible;
 
@@ -342,7 +342,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? Keytip
   {
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value);
+    set => SetProperty(ref _Keytip, value);
   }
   private string? _Keytip;
 
@@ -354,7 +354,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetKeytip
   {
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value);
+    set => SetProperty(ref _GetKeytip, value);
   }
   private string? _GetKeytip;
 
@@ -366,7 +366,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public bool? ShowLabel
   {
     get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value);
+    set => SetProperty(ref _ShowLabel, value);
   }
   private bool? _ShowLabel;
 
@@ -378,7 +378,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetShowLabel
   {
     get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateField(ref _GetShowLabel, value);
+    set => SetProperty(ref _GetShowLabel, value);
   }
   private string? _GetShowLabel;
 
@@ -390,7 +390,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public bool? ShowImage
   {
     get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
-    set => UpdateField(ref _ShowImage, value);
+    set => SetProperty(ref _ShowImage, value);
   }
   private bool? _ShowImage;
 
@@ -402,7 +402,7 @@ public partial class ToggleButton: ModelElement<DXO10CUI.ToggleButton>
   public string? GetShowImage
   {
     get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
-    set => UpdateField(ref _GetShowImage, value);
+    set => SetProperty(ref _GetShowImage, value);
   }
   private string? _GetShowImage;
 }

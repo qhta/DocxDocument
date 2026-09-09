@@ -17,7 +17,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   public GroupCharProperties? GroupCharProperties
   {
     get => GetProperty<GroupCharProperties>(ref _GroupCharProperties, GetBackstageElement()?.GroupCharProperties);
-    set => UpdateField(ref _GroupCharProperties, value);
+    set => SetProperty(ref _GroupCharProperties, value);
   }
   private GroupCharProperties? _GroupCharProperties;
 
@@ -29,7 +29,7 @@ public partial class GroupChar: ModelElement<DXM.GroupChar>, ICommonMathContent
   public Base? Base
   {
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
-    set => UpdateField(ref _Base, value);
+    set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
 }

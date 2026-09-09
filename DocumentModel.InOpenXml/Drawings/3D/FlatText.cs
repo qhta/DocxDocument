@@ -15,7 +15,7 @@ public partial class FlatText : ModelElement<DXD.FlatText>
  public Int64? Z
  {
    get => GetProperty<Int64>(ref _Z, GetBackstageElement()?.Z);
-   set => UpdateField(ref _Z, value);
+   set => SetProperty(ref _Z, value);
  }
  private Int64? _Z;
 }

@@ -17,7 +17,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   public InfoTextType? Type
   {
     get => GetProperty<InfoTextType>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private InfoTextType? _Type;
 
@@ -29,7 +29,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   public string? Val
   {
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private string? _Val;
 }

@@ -16,7 +16,7 @@ public partial class ArtisticFilmGrain: ArtisticEEffectWithTransparency<DXO10D.A
   public Int32? GrainSize
   {
     get => GetProperty<int>(ref _GrainSize, GetBackstageElement()?.GrainSize);
-    set => UpdateField(ref _GrainSize, value);
+    set => SetProperty(ref _GrainSize, value);
   }
   private Int32? _GrainSize;
 }

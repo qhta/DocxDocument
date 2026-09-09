@@ -22,7 +22,7 @@ public partial class RgbColorHex : WordDrawingsColorBase<DXO10W.RgbColorModelHex
   public HexColor? Value
   {
     get => GetProperty(ref _value, GetBackstageElement()?.Val);
-    set => UpdateField(ref _value, value);
+    set => SetProperty(ref _value, value);
   }
   private HexColor? _value;
 }

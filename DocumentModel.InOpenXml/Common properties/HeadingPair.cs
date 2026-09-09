@@ -21,7 +21,7 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   public string? Name
   {
     get => _Name;
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -32,7 +32,7 @@ public partial class HeadingPair : ModelElement, IEquatable<HeadingPair>, IColle
   public int? Number
   {
     get => _Number;
-    set => UpdateField(ref _Number, value);
+    set => SetProperty(ref _Number, value);
   }
   private int? _Number;
 

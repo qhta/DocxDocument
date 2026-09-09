@@ -16,7 +16,7 @@ public partial class LinePropertiesExtension: ModelElement<DXD.LinePropertiesExt
   public LineSketchStyleProperties? LineSketchStyleProperties
   {
     get => GetElement<LineSketchStyleProperties?, DXO21DSS.LineSketchStyleProperties>(ref _LineSketchStyleProperties, GetBackstageElement());
-    set => UpdateField(ref _LineSketchStyleProperties, value);
+    set => SetProperty(ref _LineSketchStyleProperties, value);
   }
   private LineSketchStyleProperties? _LineSketchStyleProperties;
 
@@ -28,7 +28,7 @@ public partial class LinePropertiesExtension: ModelElement<DXD.LinePropertiesExt
   public UriString? Uri
   {
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }

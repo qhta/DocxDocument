@@ -15,7 +15,7 @@ public partial class Surface3DChartExtensionList : ModelElementCollection<Surfac
   public Surface3DChartExtensions? Surface3DChartExtensions
   {
     get => GetElement<Surface3DChartExtensions?, DXDC.Surface3DChartExtension>(ref _Surface3DChartExtensions, GetBackstageElement());
-    set => UpdateField(ref _Surface3DChartExtensions, value);
+    set => SetProperty(ref _Surface3DChartExtensions, value);
   }
   private Surface3DChartExtensions? _Surface3DChartExtensions;
 }

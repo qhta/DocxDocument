@@ -16,7 +16,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   public BarProperties? BarProperties
   {
     get => GetProperty<BarProperties>(ref _BarProperties, GetBackstageElement()?.BarProperties);
-    set => UpdateField(ref _BarProperties, value);
+    set => SetProperty(ref _BarProperties, value);
   }
   private BarProperties? _BarProperties;
 
@@ -28,7 +28,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   public Base? Base
   {
     get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
-    set => UpdateField(ref _Base, value);
+    set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
 }

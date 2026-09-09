@@ -16,7 +16,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   public LightRigType? Rig
   {
     get => GetProperty<LightRigType>(ref _Rig, GetBackstageElement()?.Rig);
-    set => UpdateField(ref _Rig, value);
+    set => SetProperty(ref _Rig, value);
   }
   private LightRigType? _Rig;
 
@@ -28,7 +28,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   public LightRigDirection? Direction
   {
     get => GetProperty<LightRigDirection>(ref _Direction, GetBackstageElement()?.Direction);
-    set => UpdateField(ref _Direction, value);
+    set => SetProperty(ref _Direction, value);
   }
   private LightRigDirection? _Direction;
 
@@ -40,7 +40,7 @@ public partial class LightRig: ModelElement<DXD.LightRig>
   public Rotation? Rotation
   {
     get => GetProperty<Rotation>(ref _Rotation, GetBackstageElement()?.Rotation);
-    set => UpdateField(ref _Rotation, value);
+    set => SetProperty(ref _Rotation, value);
   }
   private Rotation? _Rotation;
 }

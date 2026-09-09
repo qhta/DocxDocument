@@ -16,7 +16,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   public PresetPattern? Preset
   {
     get => GetProperty<PresetPattern>(ref _Preset, GetBackstageElement()?.Preset);
-    set => UpdateField(ref _Preset, value);
+    set => SetProperty(ref _Preset, value);
   }
   private PresetPattern? _Preset;
 
@@ -28,7 +28,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   public ForegroundColor? ForegroundColor
   {
     get => GetProperty<ForegroundColor>(ref _ForegroundColor, GetBackstageElement()?.ForegroundColor);
-    set => UpdateField(ref _ForegroundColor, value);
+    set => SetProperty(ref _ForegroundColor, value);
   }
   private ForegroundColor? _ForegroundColor;
 
@@ -40,7 +40,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   public BackgroundColor? BackgroundColor
   {
     get => GetProperty<BackgroundColor>(ref _BackgroundColor, GetBackstageElement()?.BackgroundColor);
-    set => UpdateField(ref _BackgroundColor, value);
+    set => SetProperty(ref _BackgroundColor, value);
   }
   private BackgroundColor? _BackgroundColor;
 }

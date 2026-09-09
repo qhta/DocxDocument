@@ -21,7 +21,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   public LimitLocation? LimitLocation
   {
     get => GetProperty(ref _LimitLocation, GetBackstageElement()?.LimitLocation);
-    set => UpdateField(ref _LimitLocation, value);
+    set => SetProperty(ref _LimitLocation, value);
   }
   private LimitLocation? _LimitLocation;
 
@@ -36,7 +36,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   public bool? GrowOperators
   {
     get => GetProperty(ref _GrowOperators, GetBackstageElement()?.GrowOperators);
-    set => UpdateField(ref _GrowOperators, value);
+    set => SetProperty(ref _GrowOperators, value);
   }
   private bool? _GrowOperators;
 
@@ -49,7 +49,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   public bool? HideSubArgument
   {
     get => GetProperty(ref _HideSubArgument, GetBackstageElement()?.HideSubArgument);
-    set => UpdateField(ref _HideSubArgument, value);
+    set => SetProperty(ref _HideSubArgument, value);
   }
   private bool? _HideSubArgument;
 
@@ -62,7 +62,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   public bool? HideSuperArgument
   {
     get => GetProperty(ref _HideSuperArgument, GetBackstageElement()?.HideSuperArgument);
-    set => UpdateField(ref _HideSuperArgument, value);
+    set => SetProperty(ref _HideSuperArgument, value);
   }
   private bool? _HideSuperArgument;
 
@@ -74,7 +74,7 @@ public partial class NaryProperties : ModelElement<DXM.NaryProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

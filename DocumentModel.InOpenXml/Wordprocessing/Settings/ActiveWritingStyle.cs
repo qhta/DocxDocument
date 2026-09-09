@@ -18,7 +18,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public string? ApplicationName
   {
     get => GetProperty(ref _ApplicationName, GetBackstageElement()?.ApplicationName);
-    set => UpdateField(ref _ApplicationName, value);
+    set => SetProperty(ref _ApplicationName, value);
   }
   private string? _ApplicationName;
 
@@ -33,7 +33,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public bool? CheckStyle
   {
     get => GetProperty<bool>(ref _CheckStyle, GetBackstageElement()?.CheckStyle);
-    set => UpdateField(ref _CheckStyle, value);
+    set => SetProperty(ref _CheckStyle, value);
   }
   private bool? _CheckStyle;
 
@@ -46,7 +46,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public Int32? DllVersion
   {
     get => GetProperty<int>(ref _DllVersion, GetBackstageElement()?.DllVersion);
-    set => UpdateField(ref _DllVersion, value);
+    set => SetProperty(ref _DllVersion, value);
   }
   private Int32? _DllVersion;
 
@@ -59,7 +59,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public UInt16? VendorID
   {
     get => GetProperty<UInt16>(ref _VendorID, GetBackstageElement()?.VendorID);
-    set => UpdateField(ref _VendorID, value);
+    set => SetProperty(ref _VendorID, value);
   }
   private UInt16? _VendorID;
 
@@ -71,7 +71,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public string? Language
   {
     get => GetProperty(ref _Language, GetBackstageElement()?.Language);
-    set => UpdateField(ref _Language, value);
+    set => SetProperty(ref _Language, value);
   }
   private string? _Language;
 
@@ -84,7 +84,7 @@ public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
   public bool? NaturalLanguageGrammarCheck
   {
     get => GetProperty<bool>(ref _NaturalLanguageGrammarCheck, GetBackstageElement()?.NaturalLanguageGrammarCheck);
-    set => UpdateField(ref _NaturalLanguageGrammarCheck, value);
+    set => SetProperty(ref _NaturalLanguageGrammarCheck, value);
   }
   private bool? _NaturalLanguageGrammarCheck;
 }

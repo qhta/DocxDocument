@@ -16,7 +16,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public OfPie? OfPieType
   {
     get => GetProperty<OfPie>(ref _OfPieType, GetBackstageElement()?.OfPieType);
-    set => UpdateField(ref _OfPieType, value);
+    set => SetProperty(ref _OfPieType, value);
   }
   private OfPie? _OfPieType;
 
@@ -28,7 +28,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public bool? VaryColors
   {
     get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
-    set => UpdateField(ref _VaryColors, value);
+    set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
 
@@ -40,7 +40,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public PieChartSeriesList? PieChartSeries
   {
     get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
-    set => UpdateField(ref _PieChartSeries, value);
+    set => SetProperty(ref _PieChartSeries, value);
   }
   private PieChartSeriesList? _PieChartSeries;
 
@@ -52,7 +52,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public DataLabels? DataLabels
   {
     get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-    set => UpdateField(ref _DataLabels, value);
+    set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
 
@@ -64,7 +64,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public UInt16? GapWidth
   {
     get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageElement());
-    set => UpdateField(ref _GapWidth, value);
+    set => SetProperty(ref _GapWidth, value);
   }
   private UInt16? _GapWidth;
 
@@ -76,7 +76,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public Split? SplitType
   {
     get => GetElement<Split?, DXDC.SplitType>(ref _SplitType, GetBackstageElement());
-    set => UpdateField(ref _SplitType, value);
+    set => SetProperty(ref _SplitType, value);
   }
   private Split? _SplitType;
 
@@ -88,7 +88,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public Double? SplitPosition
   {
     get => GetElement<Double?, DXDC.SplitPosition>(ref _SplitPosition, GetBackstageElement());
-    set => UpdateField(ref _SplitPosition, value);
+    set => SetProperty(ref _SplitPosition, value);
   }
   private Double? _SplitPosition;
 
@@ -100,7 +100,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public CustomSplit? CustomSplit
   {
     get => GetElement<CustomSplit, DXDC.CustomSplit>(ref _CustomSplit, GetBackstageElement());
-    set => UpdateField(ref _CustomSplit, value);
+    set => SetProperty(ref _CustomSplit, value);
   }
   private CustomSplit? _CustomSplit;
 
@@ -112,7 +112,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public UInt16? SecondPieSize
   {
     get => GetElement<UInt16?, DXDC.SecondPieSize>(ref _SecondPieSize, GetBackstageElement());
-    set => UpdateField(ref _SecondPieSize, value);
+    set => SetProperty(ref _SecondPieSize, value);
   }
   private UInt16? _SecondPieSize;
 
@@ -124,7 +124,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public SeriesLinesList? SeriesLines
   {
     get => GetElement<SeriesLinesList, DXDC.SeriesLines>(ref _SeriesLines, GetBackstageElement());
-    set => UpdateField(ref _SeriesLines, value);
+    set => SetProperty(ref _SeriesLines, value);
   }
   private SeriesLinesList? _SeriesLines;
 
@@ -136,7 +136,7 @@ public partial class OfPieChart : ModelElement<DXDC.OfPieChart>, AbstractChart
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

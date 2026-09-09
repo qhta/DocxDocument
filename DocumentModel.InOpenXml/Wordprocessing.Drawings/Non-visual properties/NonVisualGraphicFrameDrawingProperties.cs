@@ -19,7 +19,7 @@ public partial class
   public DMD.GraphicFrameLocks? GraphicFrameLocks
   {
     get => GetProperty(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);
-    set => UpdateField(ref _GraphicFrameLocks, value);
+    set => SetProperty(ref _GraphicFrameLocks, value);
   }
   private DMD.GraphicFrameLocks? _GraphicFrameLocks;
 }

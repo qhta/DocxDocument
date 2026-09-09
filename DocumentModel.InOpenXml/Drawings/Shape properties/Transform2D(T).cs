@@ -12,7 +12,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   public Int32? Rotation
   {
     get => GetProperty(ref _Rotation, GetBackstageElement(),"Rotation");
-    set => UpdateField(ref _Rotation, value);
+    set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
 
@@ -24,7 +24,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   public bool? HorizontalFlip
   {
     get => GetProperty(ref _HorizontalFlip, GetBackstageElement(),"HorizontalFlip");
-    set => UpdateField(ref _HorizontalFlip, value);
+    set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
 
@@ -36,7 +36,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   public bool? VerticalFlip
   {
     get => GetProperty(ref _VerticalFlip, GetBackstageElement(),"VerticalFlip");
-    set => UpdateField(ref _VerticalFlip, value);
+    set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
 
@@ -48,7 +48,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   public Point2DType? Offset
   {
     get => GetProperty(ref _Offset, GetBackstageElement(),"Offset");
-    set => UpdateField(ref _Offset, value);
+    set => SetProperty(ref _Offset, value);
   }
   private Point2DType? _Offset;
 
@@ -60,7 +60,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   public PositiveSize2DType? Extents
   {
     get => GetProperty(ref _Extents, GetBackstageElement(),"Extents");
-    set => UpdateField(ref _Extents, value);
+    set => SetProperty(ref _Extents, value);
   }
   private PositiveSize2DType? _Extents;
 }

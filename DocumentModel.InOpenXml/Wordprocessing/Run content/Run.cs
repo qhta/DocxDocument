@@ -31,7 +31,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   public HexInt? RsidProps
   {
     get => GetProperty<HexInt>(ref _RsidProps, GetBackstageElement()?.RsidRunProperties);
-    set => UpdateField(ref _RsidProps, value);
+    set => SetProperty(ref _RsidProps, value);
   }
   private HexInt? _RsidProps;
 
@@ -43,7 +43,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   public HexInt? RsidDel
   {
     get => GetProperty<HexInt>(ref _RsidDel, GetBackstageElement()?.RsidRunDeletion);
-    set => UpdateField(ref _RsidDel, value);
+    set => SetProperty(ref _RsidDel, value);
   }
   private HexInt? _RsidDel;
 
@@ -55,7 +55,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   public HexInt? RsidAdd
   {
     get => GetProperty<HexInt>(ref _RsidAdd, GetBackstageElement()?.RsidRunAddition);
-    set => UpdateField(ref _RsidAdd, value);
+    set => SetProperty(ref _RsidAdd, value);
   }
   private HexInt? _RsidAdd;
 
@@ -69,7 +69,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   public RunProperties? RunProperties
   {
     get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
-    set => UpdateField(ref _RunProperties, value);
+    set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
 

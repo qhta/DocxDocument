@@ -17,7 +17,7 @@ public partial class DocPartTypes: ValueCollection<DocPartType, DXW.DocPartTypes
   public bool? All
   {
     get => GetProperty<bool>(ref _All, GetBackstageElement(), "All");
-    set => UpdateField(ref _All, value);
+    set => SetProperty(ref _All, value);
   }
   private bool? _All;
 }

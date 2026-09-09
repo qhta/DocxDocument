@@ -36,7 +36,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public BlackWhiteMode? BlackWhiteMode
   {
     get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
-    set => UpdateField(ref _BlackWhiteMode, value);
+    set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
 
@@ -48,7 +48,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public Transform2D? Transform2D
   {
     get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
-    set => UpdateField(ref _Transform2D, value);
+    set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
 
@@ -60,7 +60,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public CustomGeometry? CustomGeometry
   {
     get => GetElement<CustomGeometry, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageElement());
-    set => UpdateField(ref _CustomGeometry, value);
+    set => SetProperty(ref _CustomGeometry, value);
   }
   private CustomGeometry? _CustomGeometry;
 
@@ -72,7 +72,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public PresetGeometry? PresetGeometry
   {
     get => GetElement<PresetGeometry, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageElement());
-    set => UpdateField(ref _PresetGeometry, value);
+    set => SetProperty(ref _PresetGeometry, value);
   }
   private PresetGeometry? _PresetGeometry;
 
@@ -84,7 +84,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public Fill? Fill
   {
     get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageElement());
-    set => UpdateField(ref _Fill, value);
+    set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
@@ -96,7 +96,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public LineProperties? Outline
   {
     get => GetElement<LineProperties, DXD.Outline>(ref _Outline, GetBackstageElement());
-    set => UpdateField(ref _Outline, value);
+    set => SetProperty(ref _Outline, value);
   }
   private LineProperties? _Outline;
 
@@ -108,7 +108,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public EffectList? EffectList
   {
     get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageElement());
-    set => UpdateField(ref _EffectList, value);
+    set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
 
@@ -120,7 +120,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public EffectDag? EffectDag
   {
     get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
-    set => UpdateField(ref _EffectDag, value);
+    set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
 
@@ -132,7 +132,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public Scene3DType? Scene3DType
   {
     get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
-    set => UpdateField(ref _Scene3DType, value);
+    set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
 
@@ -144,7 +144,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public Shape3DType? Shape3DType
   {
     get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
-    set => UpdateField(ref _Shape3DType, value);
+    set => SetProperty(ref _Shape3DType, value);
   }
   private Shape3DType? _Shape3DType;
 
@@ -156,7 +156,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

@@ -15,7 +15,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  public CrossBetween? CrossBetween
  {
    get => GetElement<CrossBetween?, DXDC.CrossBetween>(ref _CrossBetween, GetBackstageElement());
-   set => UpdateField(ref _CrossBetween, value);
+   set => SetProperty(ref _CrossBetween, value);
  }
  private CrossBetween? _CrossBetween;
 
@@ -27,7 +27,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  public Double? MajorUnit
  {
    get => GetElement<Double?, DXDC.MajorUnit>(ref _MajorUnit, GetBackstageElement());
-   set => UpdateField(ref _MajorUnit, value);
+   set => SetProperty(ref _MajorUnit, value);
  }
  private Double? _MajorUnit;
 
@@ -39,7 +39,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  public Double? MinorUnit
  {
    get => GetElement<Double?, DXDC.MinorUnit>(ref _MinorUnit, GetBackstageElement());
-   set => UpdateField(ref _MinorUnit, value);
+   set => SetProperty(ref _MinorUnit, value);
  }
  private Double? _MinorUnit;
 
@@ -51,7 +51,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  public DisplayUnits? DisplayUnits
  {
    get => GetElement<DisplayUnits?, DXDC.DisplayUnits>(ref _DisplayUnits, GetBackstageElement());
-   set => UpdateField(ref _DisplayUnits, value);
+   set => SetProperty(ref _DisplayUnits, value);
  }
  private DisplayUnits? _DisplayUnits;
 
@@ -63,7 +63,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
  public ValAxExtensionList? ValAxExtensionList
  {
    get => GetElement<ValAxExtensionList?, DXDC.ValAxExtensionList>(ref _ValAxExtensionList, GetBackstageElement());
-   set => UpdateField(ref _ValAxExtensionList, value);
+   set => SetProperty(ref _ValAxExtensionList, value);
  }
  private ValAxExtensionList? _ValAxExtensionList;
 }

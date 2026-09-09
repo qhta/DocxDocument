@@ -15,7 +15,7 @@ public partial class ColorType : Drawings.ColorType
   public ColorApplicationMethod? Method
   {
     get => GetProperty(ref _Method, GetBackstageElement(), "Method");
-    set => UpdateField(ref _Method, value);
+    set => SetProperty(ref _Method, value);
   }
   private ColorApplicationMethod? _Method;
 
@@ -27,7 +27,7 @@ public partial class ColorType : Drawings.ColorType
   public HueDirection? HueDirection
   {
     get => GetProperty(ref _HueDirection, GetBackstageElement(), "HueDirection");
-    set => UpdateField(ref _HueDirection, value);
+    set => SetProperty(ref _HueDirection, value);
   }
   private HueDirection? _HueDirection;
 }

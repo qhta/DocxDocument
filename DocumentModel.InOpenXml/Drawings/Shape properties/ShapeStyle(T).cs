@@ -12,7 +12,7 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
  public LineReference? LineReference
  {
    get => GetProperty(ref _LineReference, GetBackstageElement(),"LineReference");
-   set => UpdateField(ref _LineReference, value);
+   set => SetProperty(ref _LineReference, value);
  }
  private LineReference? _LineReference;
 
@@ -24,7 +24,7 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
  public FillReference? FillReference
  {
    get => GetProperty(ref _FillReference, GetBackstageElement(),"FillReference");
-   set => UpdateField(ref _FillReference, value);
+   set => SetProperty(ref _FillReference, value);
  }
  private FillReference? _FillReference;
 
@@ -36,7 +36,7 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
  public EffectReference? EffectReference
  {
    get => GetProperty(ref _EffectReference, GetBackstageElement(),"EffectReference");
-   set => UpdateField(ref _EffectReference, value);
+   set => SetProperty(ref _EffectReference, value);
  }
  private EffectReference? _EffectReference;
 
@@ -48,7 +48,7 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
  public FontReference? FontReference
  {
    get => GetProperty(ref _FontReference, GetBackstageElement(),"FontReference");
-   set => UpdateField(ref _FontReference, value);
+   set => SetProperty(ref _FontReference, value);
  }
  private FontReference? _FontReference;
 }

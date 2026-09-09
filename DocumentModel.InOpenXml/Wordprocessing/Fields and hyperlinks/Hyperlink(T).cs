@@ -15,7 +15,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public string? TargetFrame
   {
     get => GetProperty(ref _TargetFrame, GetBackstageElement(),"TargetFrame");
-    set => UpdateField(ref _TargetFrame, value);
+    set => SetProperty(ref _TargetFrame, value);
   }
   private string? _TargetFrame;
 
@@ -27,7 +27,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public string? Tooltip
   {
     get => GetProperty(ref _Tooltip, GetBackstageElement(),"Tooltip");
-    set => UpdateField(ref _Tooltip, value);
+    set => SetProperty(ref _Tooltip, value);
   }
   private string? _Tooltip;
 
@@ -39,7 +39,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public string? DocLocation
   {
     get => GetProperty(ref _DocLocation, GetBackstageElement(),"DocLocation");
-    set => UpdateField(ref _DocLocation, value);
+    set => SetProperty(ref _DocLocation, value);
   }
   private string? _DocLocation;
 
@@ -51,7 +51,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public bool? History
   {
     get => GetProperty(ref _History, GetBackstageElement(),"History");
-    set => UpdateField(ref _History, value);
+    set => SetProperty(ref _History, value);
   }
   private bool? _History;
 
@@ -63,7 +63,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public string? Anchor
   {
     get => GetProperty(ref _Anchor, GetBackstageElement(),"Anchor");
-    set => UpdateField(ref _Anchor, value);
+    set => SetProperty(ref _Anchor, value);
   }
   private string? _Anchor;
 
@@ -75,7 +75,7 @@ public abstract partial class Hyperlink<T> : ModelElement<T>, IParagraphContent,
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement(),"Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 }

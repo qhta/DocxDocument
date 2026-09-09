@@ -15,7 +15,7 @@ public partial class RadarChartExtension : Extension<DXDC.RadarChartExtension>
  public FilteredRadarSeries? FilteredRadarSeries
  {
    get => GetElement<FilteredRadarSeries?, DXO13DC.FilteredRadarSeries>(ref _FilteredRadarSeries, GetBackstageElement());
-   set => UpdateField(ref _FilteredRadarSeries, value);
+   set => SetProperty(ref _FilteredRadarSeries, value);
  }
  private FilteredRadarSeries? _FilteredRadarSeries;
 }

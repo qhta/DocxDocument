@@ -15,7 +15,7 @@ public partial class ScatterChartExtension : Extension<DXDC.ScatterChartExtensio
  public FilteredScatterSeries? FilteredScatterSeries
  {
    get => GetElement<FilteredScatterSeries?, DXO13DC.FilteredScatterSeries>(ref _FilteredScatterSeries, GetBackstageElement());
-   set => UpdateField(ref _FilteredScatterSeries, value);
+   set => SetProperty(ref _FilteredScatterSeries, value);
  }
  private FilteredScatterSeries? _FilteredScatterSeries;
 }

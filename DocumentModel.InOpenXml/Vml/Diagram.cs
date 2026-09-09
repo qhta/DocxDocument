@@ -16,7 +16,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public ExtensionHandlingBehavior? Extension
   {
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value);
+    set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
 
@@ -28,7 +28,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public Int64? Style
   {
     get => GetProperty<Int64>(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private Int64? _Style;
 
@@ -40,7 +40,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public bool? AutoFormat
   {
     get => GetProperty<bool>(ref _AutoFormat, GetBackstageElement()?.AutoFormat);
-    set => UpdateField(ref _AutoFormat, value);
+    set => SetProperty(ref _AutoFormat, value);
   }
   private bool? _AutoFormat;
 
@@ -52,7 +52,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public bool? Reverse
   {
     get => GetProperty<bool>(ref _Reverse, GetBackstageElement()?.Reverse);
-    set => UpdateField(ref _Reverse, value);
+    set => SetProperty(ref _Reverse, value);
   }
   private bool? _Reverse;
 
@@ -64,7 +64,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public bool? AutoLayout
   {
     get => GetProperty<bool>(ref _AutoLayout, GetBackstageElement()?.AutoLayout);
-    set => UpdateField(ref _AutoLayout, value);
+    set => SetProperty(ref _AutoLayout, value);
   }
   private bool? _AutoLayout;
 
@@ -76,7 +76,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public Int64? ScaleX
   {
     get => GetProperty<Int64>(ref _ScaleX, GetBackstageElement()?.ScaleX);
-    set => UpdateField(ref _ScaleX, value);
+    set => SetProperty(ref _ScaleX, value);
   }
   private Int64? _ScaleX;
 
@@ -88,7 +88,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public Int64? ScaleY
   {
     get => GetProperty<Int64>(ref _ScaleY, GetBackstageElement()?.ScaleY);
-    set => UpdateField(ref _ScaleY, value);
+    set => SetProperty(ref _ScaleY, value);
   }
   private Int64? _ScaleY;
 
@@ -100,7 +100,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public Int64? FontSize
   {
     get => GetProperty<Int64>(ref _FontSize, GetBackstageElement()?.FontSize);
-    set => UpdateField(ref _FontSize, value);
+    set => SetProperty(ref _FontSize, value);
   }
   private Int64? _FontSize;
 
@@ -112,7 +112,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public string? ConstrainBounds
   {
     get => GetProperty(ref _ConstrainBounds, GetBackstageElement()?.ConstrainBounds);
-    set => UpdateField(ref _ConstrainBounds, value);
+    set => SetProperty(ref _ConstrainBounds, value);
   }
   private string? _ConstrainBounds;
 
@@ -124,7 +124,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public Int64? BaseTextScale
   {
     get => GetProperty<Int64>(ref _BaseTextScale, GetBackstageElement()?.BaseTextScale);
-    set => UpdateField(ref _BaseTextScale, value);
+    set => SetProperty(ref _BaseTextScale, value);
   }
   private Int64? _BaseTextScale;
 
@@ -136,7 +136,7 @@ public partial class Diagram: ModelElement<DXVO.Diagram>
   public RelationTable? RelationTable
   {
     get => GetProperty<RelationTable>(ref _RelationTable, GetBackstageElement()?.RelationTable);
-    set => UpdateField(ref _RelationTable, value);
+    set => SetProperty(ref _RelationTable, value);
   }
   private RelationTable? _RelationTable;
 }

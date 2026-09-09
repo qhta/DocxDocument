@@ -16,7 +16,7 @@ public partial class Graphic: ModelElement<DXD.Graphic>
   public GraphicData? GraphicData
   {
     get => GetProperty<GraphicData>(ref _GraphicData, GetBackstageElement()?.GraphicData);
-    set => UpdateField(ref _GraphicData, value);
+    set => SetProperty(ref _GraphicData, value);
   }
   private GraphicData? _GraphicData;
 }

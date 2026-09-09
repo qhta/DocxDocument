@@ -17,7 +17,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public TableStyleOverride? Type
   {
     get => GetProperty<TableStyleOverride>(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private TableStyleOverride? _Type;
 
@@ -29,7 +29,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public StyleParagraphProperties? StyleParagraphProperties
   {
     get => GetProperty<StyleParagraphProperties>(ref _StyleParagraphProperties,GetBackstageElement()?.StyleParagraphProperties);
-    set => UpdateField(ref _StyleParagraphProperties, value);
+    set => SetProperty(ref _StyleParagraphProperties, value);
   }
   private StyleParagraphProperties? _StyleParagraphProperties;
 
@@ -41,7 +41,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public TableStyleRunProperties? TableStyleRunProperties
   {
     get => GetElement<TableStyleRunProperties?, DXW.RunProperties>(ref _TableStyleRunProperties, GetBackstageElement());
-    set => UpdateField(ref _TableStyleRunProperties, value);
+    set => SetProperty(ref _TableStyleRunProperties, value);
   }
   private TableStyleRunProperties? _TableStyleRunProperties;
 
@@ -53,7 +53,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public TableStyleConditionalTableProperties? TableStyleConditionalTableProperties
   {
     get => GetElement<TableStyleConditionalTableProperties?, DXW.TableStyleConditionalFormattingTableProperties>(ref _TableStyleConditionalTableProperties, GetBackstageElement());
-    set => UpdateField(ref _TableStyleConditionalTableProperties, value);
+    set => SetProperty(ref _TableStyleConditionalTableProperties, value);
   }
   private TableStyleConditionalTableProperties? _TableStyleConditionalTableProperties;
 
@@ -65,7 +65,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public TableStyleConditionalRowProperties? TableStyleConditionalRowProperties
   {
     get => GetElement<TableStyleConditionalRowProperties?, DXW.TableStyleConditionalFormattingTableRowProperties>(ref _TableStyleConditionalRowProperties, GetBackstageElement());
-    set => UpdateField(ref _TableStyleConditionalRowProperties, value);
+    set => SetProperty(ref _TableStyleConditionalRowProperties, value);
   }
   private TableStyleConditionalRowProperties? _TableStyleConditionalRowProperties;
 
@@ -77,7 +77,7 @@ public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties
   public TableStyleConditionalCellProperties? TableStyleConditionalCellProperties
   {
     get => GetElement<TableStyleConditionalCellProperties?, DXW.TableStyleConditionalFormattingTableCellProperties>(ref _TableStyleConditionalCellProperties, GetBackstageElement());
-    set => UpdateField(ref _TableStyleConditionalCellProperties, value);
+    set => SetProperty(ref _TableStyleConditionalCellProperties, value);
   }
   private TableStyleConditionalCellProperties? _TableStyleConditionalCellProperties;
 }

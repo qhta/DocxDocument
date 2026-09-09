@@ -16,7 +16,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  public RelativeHorizontalSize? ObjectId
  {
    get => GetProperty(ref _ObjectId, GetBackstageElement()?.ObjectId);
-   set => UpdateField(ref _ObjectId, value);
+   set => SetProperty(ref _ObjectId, value);
  }
  private RelativeHorizontalSize? _ObjectId;
 
@@ -28,7 +28,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  public string? PercentageWidth
  {
    get => GetProperty(ref _PercentageWidth, GetBackstageElement()?.PercentageWidth);
-   set => UpdateField(ref _PercentageWidth, value);
+   set => SetProperty(ref _PercentageWidth, value);
  }
  private string? _PercentageWidth;
 }

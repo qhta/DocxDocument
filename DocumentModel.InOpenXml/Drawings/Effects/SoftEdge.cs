@@ -15,7 +15,7 @@ public partial class SoftEdge : ModelElement<DXD.SoftEdge>
  public Int64? Radius
  {
    get => GetProperty(ref _Radius, GetBackstageElement()?.Radius);
-   set => UpdateField(ref _Radius, value);
+   set => SetProperty(ref _Radius, value);
  }
  private Int64? _Radius;
 }

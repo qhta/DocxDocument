@@ -16,7 +16,7 @@ public abstract partial class NoteReferenceMark<T> : ModelElement<T>, IRunConten
   public ReferenceType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement(), "Type");
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private ReferenceType? _Type;
 }

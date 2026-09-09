@@ -17,7 +17,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   public BorderType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private BorderType? _Type;
 
@@ -29,7 +29,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   public Int64? Width
   {
     get => GetProperty(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private Int64? _Width;
 
@@ -41,7 +41,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   public bool? Shadow
   {
     get => GetProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
-    set => UpdateField(ref _Shadow, value);
+    set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;
 }

@@ -15,7 +15,7 @@ public partial class AdjustHandleList : ModelElement<DXD.AdjustHandleList>
   public AdjustHandleXY? AdjustHandleXY
   {
     get => GetElement<AdjustHandleXY, DXD.AdjustHandleXY>(ref _AdjustHandleXY, GetBackstageElement());
-    set => UpdateField(ref _AdjustHandleXY, value);
+    set => SetProperty(ref _AdjustHandleXY, value);
   }
   private AdjustHandleXY? _AdjustHandleXY;
 
@@ -27,7 +27,7 @@ public partial class AdjustHandleList : ModelElement<DXD.AdjustHandleList>
   public AdjustHandlePolar? AdjustHandlePolar
   {
     get => GetElement<AdjustHandlePolar, DXD.AdjustHandlePolar>(ref _AdjustHandlePolar, GetBackstageElement());
-    set => UpdateField(ref _AdjustHandlePolar, value);
+    set => SetProperty(ref _AdjustHandlePolar, value);
   }
   private AdjustHandlePolar? _AdjustHandlePolar;
 }

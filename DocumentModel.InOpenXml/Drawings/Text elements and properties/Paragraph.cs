@@ -15,7 +15,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public ParagraphProperties? ParagraphProperties
  {
    get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties);
-   set => UpdateField(ref _ParagraphProperties, value);
+   set => SetProperty(ref _ParagraphProperties, value);
  }
  private ParagraphProperties? _ParagraphProperties;
 
@@ -27,7 +27,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public Run? Run
  {
    get => GetElement<Run?, DXD.Run>(ref _Run, GetBackstageElement());
-   set => UpdateField(ref _Run, value);
+   set => SetProperty(ref _Run, value);
  }
  private Run? _Run;
 
@@ -39,7 +39,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public Break? Break
  {
    get => GetElement<Break?, DXD.Break>(ref _Break, GetBackstageElement());
-   set => UpdateField(ref _Break, value);
+   set => SetProperty(ref _Break, value);
  }
  private Break? _Break;
 
@@ -51,7 +51,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public Field? Field
  {
    get => GetElement<Field?, DXD.Field>(ref _Field, GetBackstageElement());
-   set => UpdateField(ref _Field, value);
+   set => SetProperty(ref _Field, value);
  }
  private Field? _Field;
 
@@ -63,7 +63,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public bool? TextMath
  {
    get => GetElement<bool?, DXO10D.TextMath>(ref _TextMath, GetBackstageElement());
-   set => UpdateField(ref _TextMath, value);
+   set => SetProperty(ref _TextMath, value);
  }
  private bool? _TextMath;
 
@@ -75,7 +75,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  public EndParagraphRunProperties? EndParagraphRunProperties
  {
    get => GetElement<EndParagraphRunProperties?, DXD.EndParagraphRunProperties>(ref _EndParagraphRunProperties, GetBackstageElement());
-   set => UpdateField(ref _EndParagraphRunProperties, value);
+   set => SetProperty(ref _EndParagraphRunProperties, value);
  }
  private EndParagraphRunProperties? _EndParagraphRunProperties;
 }

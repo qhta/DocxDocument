@@ -17,7 +17,7 @@ public partial class GraphicData : ModelElementWithItems<DXD.GraphicData>
   public string? UriString
   {
     get => GetProperty(ref _UriString, GetBackstageElement()?.Uri);
-    set => UpdateField(ref _UriString, value);
+    set => SetProperty(ref _UriString, value);
   }
   private string? _UriString;
 }

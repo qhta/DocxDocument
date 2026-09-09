@@ -15,7 +15,7 @@ public partial class SpaceAfter : ModelElement<DXD.SpaceAfter>
   public Int32? SpacingPercent
   {
     get => GetProperty(ref _SpacingPercent, GetBackstageElement()?.SpacingPercent);
-    set => UpdateField(ref _SpacingPercent, value);
+    set => SetProperty(ref _SpacingPercent, value);
   }
   private Int32? _SpacingPercent;
 
@@ -27,7 +27,7 @@ public partial class SpaceAfter : ModelElement<DXD.SpaceAfter>
   public Int32? SpacingPoints
   {
     get => GetProperty(ref _SpacingPoints, GetBackstageElement()?.SpacingPoints);
-    set => UpdateField(ref _SpacingPoints, value);
+    set => SetProperty(ref _SpacingPoints, value);
   }
   private Int32? _SpacingPoints;
 }

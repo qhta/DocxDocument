@@ -15,7 +15,7 @@ public partial class Area3DChartExtension : Extension<DXDC.Area3DChartExtension>
   public FilteredAreaSeries? FilteredAreaSeries
   {
     get => GetElement<FilteredAreaSeries?, DXO13DC.FilteredAreaSeries>(ref _FilteredAreaSeries, GetBackstageElement());
-    set => UpdateField(ref _FilteredAreaSeries, value);
+    set => SetProperty(ref _FilteredAreaSeries, value);
   }
   private FilteredAreaSeries? _FilteredAreaSeries;
 }

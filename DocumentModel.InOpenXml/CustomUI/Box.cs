@@ -37,7 +37,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -49,7 +49,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -61,7 +61,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -73,7 +73,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -85,7 +85,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -97,7 +97,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -109,7 +109,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -121,7 +121,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -133,7 +133,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public String? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -145,7 +145,7 @@ public partial class Box : ModelElement<DXO10CUI.Box>
   public BoxStyle? BoxStyle
   {
     get => GetProperty<BoxStyle>(ref _BoxStyle, GetBackstageElement()?.BoxStyle);
-    set => UpdateField(ref _BoxStyle, value);
+    set => SetProperty(ref _BoxStyle, value);
   }
   private BoxStyle? _BoxStyle;
 }

@@ -16,7 +16,7 @@ public partial class FilteredSeriesTitle : ModelElement<DXO13DC.FilteredSeriesTi
   public ChartText? ChartText
   {
     get => GetProperty(ref _ChartText, GetBackstageElement()?.ChartText);
-    set => UpdateField(ref _ChartText, value);
+    set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
 }

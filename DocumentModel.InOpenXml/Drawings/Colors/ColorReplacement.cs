@@ -16,7 +16,7 @@ public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>, IExte
  public ExtensionList? ExtensionList
  {
    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-   set => UpdateField(ref _ExtensionList, value);
+   set => SetProperty(ref _ExtensionList, value);
  }
  private ExtensionList? _ExtensionList;
 }

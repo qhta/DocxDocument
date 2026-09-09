@@ -16,7 +16,7 @@ public partial class FilteredLineSeriesExtension : Extension<DXO13DC.FilteredLin
   public LineChartSeries? LineChartSeries
   {
     get => GetProperty(ref _LineChartSeries, GetBackstageElement()?.LineChartSeries);
-    set => UpdateField(ref _LineChartSeries, value);
+    set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeries? _LineChartSeries;
 }

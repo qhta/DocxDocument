@@ -15,7 +15,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  public LineEndType? Type
  {
    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-   set => UpdateField(ref _Type, value);
+   set => SetProperty(ref _Type, value);
  }
  private LineEndType? _Type;
 
@@ -27,7 +27,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  public LineEndWidth? Width
  {
    get => GetProperty(ref _Width, GetBackstageElement()?.Width);
-   set => UpdateField(ref _Width, value);
+   set => SetProperty(ref _Width, value);
  }
  private LineEndWidth? _Width;
 
@@ -39,7 +39,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  public LineEndLength? Length
  {
    get => GetProperty(ref _Length, GetBackstageElement()?.Length);
-   set => UpdateField(ref _Length, value);
+   set => SetProperty(ref _Length, value);
  }
  private LineEndLength? _Length;
 }

@@ -16,7 +16,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   public UInt32? PointCount
   {
     get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
-    set => UpdateField(ref _PointCount, value);
+    set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
 
@@ -28,7 +28,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   public Levels? Levels
   {
     get => GetElement<Levels, DXDC.Level>(ref _Levels, GetBackstageElement());
-    set => UpdateField(ref _Levels, value);
+    set => SetProperty(ref _Levels, value);
   }
   private Levels? _Levels;
 
@@ -40,7 +40,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

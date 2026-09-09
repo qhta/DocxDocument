@@ -17,7 +17,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public RubyAlign? RubyAlign
   {
     get => GetProperty<RubyAlign>(ref _RubyAlign, GetBackstageElement()?.RubyAlign);
-    set => UpdateField(ref _RubyAlign, value);
+    set => SetProperty(ref _RubyAlign, value);
   }
   private RubyAlign? _RubyAlign;
 
@@ -29,7 +29,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public HPS? PhoneticGuideTextFontSize
   {
     get => GetProperty<HPS>(ref _PhoneticGuideTextFontSize, GetBackstageElement()?.PhoneticGuideTextFontSize);
-    set => UpdateField(ref _PhoneticGuideTextFontSize, value);
+    set => SetProperty(ref _PhoneticGuideTextFontSize, value);
   }
   private HPS? _PhoneticGuideTextFontSize;
 
@@ -41,7 +41,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public Int16? PhoneticGuideRaise
   {
     get => GetProperty<Int16>(ref _PhoneticGuideRaise, GetBackstageElement()?.PhoneticGuideRaise);
-    set => UpdateField(ref _PhoneticGuideRaise, value);
+    set => SetProperty(ref _PhoneticGuideRaise, value);
   }
   private Int16? _PhoneticGuideRaise;
 
@@ -53,7 +53,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public HPS? PhoneticGuideBaseTextSize
   {
     get => GetProperty<HPS>(ref _PhoneticGuideBaseTextSize, GetBackstageElement()?.PhoneticGuideBaseTextSize);
-    set => UpdateField(ref _PhoneticGuideBaseTextSize, value);
+    set => SetProperty(ref _PhoneticGuideBaseTextSize, value);
   }
   private HPS? _PhoneticGuideBaseTextSize;
 
@@ -65,7 +65,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public string? LanguageId
   {
     get => GetProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
-    set => UpdateField(ref _LanguageId, value);
+    set => SetProperty(ref _LanguageId, value);
   }
   private string? _LanguageId;
 
@@ -77,7 +77,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   public bool? Dirty
   {
     get => GetProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
-    set => UpdateField(ref _Dirty, value);
+    set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
 }

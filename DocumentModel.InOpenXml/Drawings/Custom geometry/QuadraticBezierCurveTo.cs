@@ -16,7 +16,7 @@ public partial class QuadraticBezierCurveTo : ModelElement<DXD.QuadraticBezierCu
   public AdjustPoints? Points
   {
     get => _Points;
-    set => UpdateField(ref _Points, value);
+    set => SetProperty(ref _Points, value);
   }
   private AdjustPoints? _Points;
 }

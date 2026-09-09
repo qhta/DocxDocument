@@ -16,7 +16,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? Position
   {
     get => GetProperty(ref _Position, GetBackstageElement()?.Position);
-    set => UpdateField(ref _Position, value);
+    set => SetProperty(ref _Position, value);
   }
   private string? _Position;
 
@@ -28,7 +28,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? Polar
   {
     get => GetProperty(ref _Polar, GetBackstageElement()?.Polar);
-    set => UpdateField(ref _Polar, value);
+    set => SetProperty(ref _Polar, value);
   }
   private string? _Polar;
 
@@ -40,7 +40,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? Map
   {
     get => GetProperty(ref _Map, GetBackstageElement()?.Map);
-    set => UpdateField(ref _Map, value);
+    set => SetProperty(ref _Map, value);
   }
   private string? _Map;
 
@@ -52,7 +52,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public bool? InvertX
   {
     get => GetProperty<bool>(ref _InvertX, GetBackstageElement()?.InvertX);
-    set => UpdateField(ref _InvertX, value);
+    set => SetProperty(ref _InvertX, value);
   }
   private bool? _InvertX;
 
@@ -64,7 +64,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public bool? InvertY
   {
     get => GetProperty<bool>(ref _InvertY, GetBackstageElement()?.InvertY);
-    set => UpdateField(ref _InvertY, value);
+    set => SetProperty(ref _InvertY, value);
   }
   private bool? _InvertY;
 
@@ -76,7 +76,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public bool? Switch
   {
     get => GetProperty<bool>(ref _Switch, GetBackstageElement()?.Switch);
-    set => UpdateField(ref _Switch, value);
+    set => SetProperty(ref _Switch, value);
   }
   private bool? _Switch;
 
@@ -88,7 +88,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? XRange
   {
     get => GetProperty(ref _XRange, GetBackstageElement()?.XRange);
-    set => UpdateField(ref _XRange, value);
+    set => SetProperty(ref _XRange, value);
   }
   private string? _XRange;
 
@@ -100,7 +100,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? YRange
   {
     get => GetProperty(ref _YRange, GetBackstageElement()?.YRange);
-    set => UpdateField(ref _YRange, value);
+    set => SetProperty(ref _YRange, value);
   }
   private string? _YRange;
 
@@ -112,7 +112,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   public string? RadiusRange
   {
     get => GetProperty(ref _RadiusRange, GetBackstageElement()?.RadiusRange);
-    set => UpdateField(ref _RadiusRange, value);
+    set => SetProperty(ref _RadiusRange, value);
   }
   private string? _RadiusRange;
 }

@@ -13,7 +13,7 @@ public partial class ChartLinesType<T> : ModelElement<T> where T : DXDC.ChartLin
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetProperty(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 }

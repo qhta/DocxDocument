@@ -15,7 +15,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -27,7 +27,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public string? StyleLabel
   {
     get => GetProperty(ref _StyleLabel, GetBackstageElement()?.StyleLabel);
-    set => UpdateField(ref _StyleLabel, value);
+    set => SetProperty(ref _StyleLabel, value);
   }
   private string? _StyleLabel;
 
@@ -39,7 +39,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public ChildOrder? ChildOrder
   {
     get => GetProperty<ChildOrder>(ref _ChildOrder, GetBackstageElement()?.ChildOrder);
-    set => UpdateField(ref _ChildOrder, value);
+    set => SetProperty(ref _ChildOrder, value);
   }
   private ChildOrder? _ChildOrder;
 
@@ -51,7 +51,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public string? MoveWith
   {
     get => GetProperty(ref _MoveWith, GetBackstageElement()?.MoveWith);
-    set => UpdateField(ref _MoveWith, value);
+    set => SetProperty(ref _MoveWith, value);
   }
   private string? _MoveWith;
 
@@ -63,7 +63,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public Algorithm? Algorithm
   {
     get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
-    set => UpdateField(ref _Algorithm, value);
+    set => SetProperty(ref _Algorithm, value);
   }
   private Algorithm? _Algorithm;
 
@@ -75,7 +75,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public Shape? Shape
   {
     get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -87,7 +87,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public PresentationOf? PresentationOf
   {
     get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
-    set => UpdateField(ref _PresentationOf, value);
+    set => SetProperty(ref _PresentationOf, value);
   }
   private PresentationOf? _PresentationOf;
 
@@ -99,7 +99,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public Constraints? Constraints
   {
     get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
-    set => UpdateField(ref _Constraints, value);
+    set => SetProperty(ref _Constraints, value);
   }
   private Constraints? _Constraints;
 
@@ -111,7 +111,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public RuleList? RuleList
   {
     get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
-    set => UpdateField(ref _RuleList, value);
+    set => SetProperty(ref _RuleList, value);
   }
   private RuleList? _RuleList;
 
@@ -123,7 +123,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public VariableList? VariableList
   {
     get => GetElement<VariableList, DXDD.VariableList>(ref _VariableList, GetBackstageElement());
-    set => UpdateField(ref _VariableList, value);
+    set => SetProperty(ref _VariableList, value);
   }
   private VariableList? _VariableList;
 
@@ -135,7 +135,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public ForEach? ForEach
   {
     get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement());
-    set => UpdateField(ref _ForEach, value);
+    set => SetProperty(ref _ForEach, value);
   }
   private ForEach? _ForEach;
 
@@ -147,7 +147,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public LayoutNode? ChildLayoutNode
   {
     get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _ChildLayoutNode, GetBackstageElement());
-    set => UpdateField(ref _ChildLayoutNode, value);
+    set => SetProperty(ref _ChildLayoutNode, value);
   }
   private LayoutNode? _ChildLayoutNode;
 
@@ -159,7 +159,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public Choose? Choose
   {
     get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
-    set => UpdateField(ref _Choose, value);
+    set => SetProperty(ref _Choose, value);
   }
   private Choose? _Choose;
 
@@ -171,7 +171,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   public IExtensionList? ExtensionList
   {
     get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

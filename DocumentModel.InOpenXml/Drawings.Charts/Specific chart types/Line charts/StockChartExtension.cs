@@ -15,7 +15,7 @@ public partial class StockChartExtension : Extension<DXDC.StockChartExtension>
  public FilteredLineSeriesExtension? FilteredLineSeriesExtension
  {
    get => GetElement<FilteredLineSeriesExtension?, DXO13DC.FilteredLineSeriesExtension>(ref _FilteredLineSeriesExtension, GetBackstageElement());
-   set => UpdateField(ref _FilteredLineSeriesExtension, value);
+   set => SetProperty(ref _FilteredLineSeriesExtension, value);
  }
  private FilteredLineSeriesExtension? _FilteredLineSeriesExtension;
 }

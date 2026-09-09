@@ -13,7 +13,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public bool? OrganizationChart
   {
     get => GetProperty(ref _OrganizationChart, GetBackstageElement()?.OrganizationChart);
-    set => UpdateField(ref _OrganizationChart, value);
+    set => SetProperty(ref _OrganizationChart, value);
   }
   private bool? _OrganizationChart;
 
@@ -25,7 +25,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public Int32? MaxNumberOfChildren
   {
     get => GetProperty(ref _MaxNumberOfChildren, GetBackstageElement()?.MaxNumberOfChildren);
-    set => UpdateField(ref _MaxNumberOfChildren, value);
+    set => SetProperty(ref _MaxNumberOfChildren, value);
   }
   private Int32? _MaxNumberOfChildren;
 
@@ -37,7 +37,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public Int32? PreferredNumberOfChildren
   {
     get => GetProperty(ref _PreferredNumberOfChildren, GetBackstageElement()?.PreferredNumberOfChildren);
-    set => UpdateField(ref _PreferredNumberOfChildren, value);
+    set => SetProperty(ref _PreferredNumberOfChildren, value);
   }
   private Int32? _PreferredNumberOfChildren;
 
@@ -49,7 +49,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public bool? BulletEnabled
   {
     get => GetProperty(ref _BulletEnabled, GetBackstageElement()?.BulletEnabled);
-    set => UpdateField(ref _BulletEnabled, value);
+    set => SetProperty(ref _BulletEnabled, value);
   }
   private bool? _BulletEnabled;
 
@@ -61,7 +61,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public Direction? Direction
   {
     get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
-    set => UpdateField(ref _Direction, value);
+    set => SetProperty(ref _Direction, value);
   }
   private Direction? _Direction;
 
@@ -73,7 +73,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public HierarchyBranchStyle? HierarchyBranch
   {
     get => GetProperty(ref _HierarchyBranch, GetBackstageElement()?.HierarchyBranch);
-    set => UpdateField(ref _HierarchyBranch, value);
+    set => SetProperty(ref _HierarchyBranch, value);
   }
   private HierarchyBranchStyle? _HierarchyBranch;
 
@@ -85,7 +85,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public AnimateOneByOne? AnimateOneByOne
   {
     get => GetProperty(ref _AnimateOneByOne, GetBackstageElement()?.AnimateOneByOne);
-    set => UpdateField(ref _AnimateOneByOne, value);
+    set => SetProperty(ref _AnimateOneByOne, value);
   }
   private AnimateOneByOne? _AnimateOneByOne;
 
@@ -97,7 +97,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public AnimationLevelString? AnimationLevel
   {
     get => GetProperty(ref _AnimationLevel, GetBackstageElement()?.AnimationLevel);
-    set => UpdateField(ref _AnimationLevel, value);
+    set => SetProperty(ref _AnimationLevel, value);
   }
   private AnimationLevelString? _AnimationLevel;
 
@@ -109,7 +109,7 @@ public abstract partial class LayoutVariablePropertySetType<T> : ModelElement<T>
   public ResizeHandlesString? ResizeHandles
   {
     get => GetProperty(ref _ResizeHandles, GetBackstageElement()?.ResizeHandles);
-    set => UpdateField(ref _ResizeHandles, value);
+    set => SetProperty(ref _ResizeHandles, value);
   }
   private ResizeHandlesString? _ResizeHandles;
 }

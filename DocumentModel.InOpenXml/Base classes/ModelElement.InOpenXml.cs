@@ -284,7 +284,7 @@ public abstract partial class ModelElement
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateField<FieldType>(ref FieldType? field, FieldType? value, [CallerMemberName] string propertyName = "")
+  protected void SetProperty<FieldType>(ref FieldType? field, FieldType? value, [CallerMemberName] string propertyName = "")
   {
     object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
@@ -327,7 +327,7 @@ public abstract partial class ModelElement
             wordprocessingDocumentAware.AttachAndUpdate(wordprocessingDocument);
           }
         }
-        var backstageObject = GetBackstageObject("UpdateField");
+        var backstageObject = GetBackstageObject("SetProperty");
         if (backstageObject != null)
         {
           var propertyInfo = this.GetType().GetProperty(propertyName);
@@ -355,7 +355,7 @@ public abstract partial class ModelElement
   /// a property change notification is triggered.</param>
   /// <param name = "propertyName">The name of the property associated with the field. Used to identify which property has changed when raising the
   /// notification.</param>
-  protected void UpdateField(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
+  protected void SetProperty(ref string? fieldValue, string? newValue, [CallerMemberName] string propertyName = "")
   {
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = null;

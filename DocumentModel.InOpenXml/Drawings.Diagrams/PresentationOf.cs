@@ -16,7 +16,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public AxisType? Axis
   {
     get => GetProperty<AxisType>(ref _Axis, GetBackstageElement()?.Axis);
-    set => UpdateField(ref _Axis, value);
+    set => SetProperty(ref _Axis, value);
   }
   private AxisType? _Axis;
 
@@ -28,7 +28,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public ElementType? PointType
   {
     get => GetProperty<ElementType>(ref _PointType, GetBackstageElement()?.PointType);
-    set => UpdateField(ref _PointType, value);
+    set => SetProperty(ref _PointType, value);
   }
   private ElementType? _PointType;
 
@@ -40,7 +40,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public Boolean? HideLastTrans
   {
     get => GetProperty<bool>(ref _HideLastTrans, GetBackstageElement()?.HideLastTrans);
-    set => UpdateField(ref _HideLastTrans, value);
+    set => SetProperty(ref _HideLastTrans, value);
   }
   private Boolean? _HideLastTrans;
 
@@ -52,7 +52,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public Int32? Start
   {
     get => GetProperty<int>(ref _Start, GetBackstageElement()?.Start);
-    set => UpdateField(ref _Start, value);
+    set => SetProperty(ref _Start, value);
   }
   private Int32? _Start;
 
@@ -64,7 +64,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public UInt32? Count
   {
     get => GetProperty<uint>(ref _Count, GetBackstageElement()?.Count);
-    set => UpdateField(ref _Count, value);
+    set => SetProperty(ref _Count, value);
   }
   private UInt32? _Count;
 
@@ -76,7 +76,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public Int32? Step
   {
     get => GetProperty<int>(ref _Step, GetBackstageElement()?.Step);
-    set => UpdateField(ref _Step, value);
+    set => SetProperty(ref _Step, value);
   }
   private Int32? _Step;
 
@@ -88,7 +88,7 @@ public partial class PresentationOf: ModelElement<DXDD.PresentationOf>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

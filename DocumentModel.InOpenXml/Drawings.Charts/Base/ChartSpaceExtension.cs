@@ -15,7 +15,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   public PivotOptions? PivotOptions
   {
     get => GetElement<PivotOptions?, DXO10DC.PivotOptions>(ref _PivotOptions, GetBackstageElement());
-    set => UpdateField(ref _PivotOptions, value);
+    set => SetProperty(ref _PivotOptions, value);
   }
   private PivotOptions? _PivotOptions;
 
@@ -27,7 +27,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   public SketchOptions? SketchOptions
   {
     get => GetElement<SketchOptions?, DXO10DC.SketchOptions>(ref _SketchOptions, GetBackstageElement());
-    set => UpdateField(ref _SketchOptions, value);
+    set => SetProperty(ref _SketchOptions, value);
   }
   private SketchOptions? _SketchOptions;
 
@@ -39,7 +39,7 @@ public partial class ChartSpaceExtension : Extension<DXDC.ChartSpaceExtension>
   public PivotSource? PivotSource
   {
     get => GetElement<PivotSource?, DXO13DC.PivotSource>(ref _PivotSource, GetBackstageElement());
-    set => UpdateField(ref _PivotSource, value);
+    set => SetProperty(ref _PivotSource, value);
   }
   private PivotSource? _PivotSource;
 }

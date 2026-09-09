@@ -65,7 +65,7 @@ public sealed partial class Styles : ModelElement<DXW.Styles>
       return _DocDefaults;
     }
 
-    set => UpdateField(ref _DocDefaults, value);
+    set => SetProperty(ref _DocDefaults, value);
   }
   private DocDefaults? _DocDefaults;
 

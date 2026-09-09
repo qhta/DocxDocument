@@ -17,7 +17,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Top
   {
     get => GetProperty<Twips>(ref _Top, GetBackstageElement()?.Top);
-    set => UpdateField(ref _Top, value);
+    set => SetProperty(ref _Top, value);
   }
   private Twips? _Top;
 
@@ -29,7 +29,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Right
   {
     get => GetProperty<Twips>(ref _Right, GetBackstageElement()?.Right);
-    set => UpdateField(ref _Right, value);
+    set => SetProperty(ref _Right, value);
   }
   private Twips? _Right;
 
@@ -41,7 +41,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Bottom
   {
     get => GetProperty<Twips>(ref _Bottom, GetBackstageElement()?.Bottom);
-    set => UpdateField(ref _Bottom, value);
+    set => SetProperty(ref _Bottom, value);
   }
   private Twips? _Bottom;
 
@@ -53,7 +53,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Left
   {
     get => GetProperty<Twips>(ref _Left, GetBackstageElement()?.Left);
-    set => UpdateField(ref _Left, value);
+    set => SetProperty(ref _Left, value);
   }
   private Twips? _Left;
 
@@ -65,7 +65,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Header
   {
     get => GetProperty<Twips>(ref _Header, GetBackstageElement()?.Header);
-    set => UpdateField(ref _Header, value);
+    set => SetProperty(ref _Header, value);
   }
   private Twips? _Header;
 
@@ -77,7 +77,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Footer
   {
     get => GetProperty<Twips>(ref _Footer, GetBackstageElement()?.Footer);
-    set => UpdateField(ref _Footer, value);
+    set => SetProperty(ref _Footer, value);
   }
   private Twips? _Footer;
 
@@ -89,7 +89,7 @@ public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertie
   public Twips? Gutter
   {
     get => GetProperty<Twips>(ref _Gutter, GetBackstageElement()?.Gutter);
-    set => UpdateField(ref _Gutter, value);
+    set => SetProperty(ref _Gutter, value);
   }
   private Twips? _Gutter;
 }

@@ -17,7 +17,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value);
+    set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
 
@@ -29,7 +29,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value);
+    set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
 
@@ -41,7 +41,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   public Paragraph? Paragraph
   {
     get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageElement());
-    set => UpdateField(ref _Paragraph, value);
+    set => SetProperty(ref _Paragraph, value);
   }
   private Paragraph? _Paragraph;
 }

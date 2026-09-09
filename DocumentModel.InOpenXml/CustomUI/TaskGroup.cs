@@ -24,7 +24,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -36,7 +36,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -48,7 +48,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -60,7 +60,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -72,7 +72,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -84,7 +84,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -96,7 +96,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -108,7 +108,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -120,7 +120,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? Label
   {
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value);
+    set => SetProperty(ref _Label, value);
   }
   private String? _Label;
 
@@ -132,7 +132,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? GetLabel
   {
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value);
+    set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -144,7 +144,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -156,7 +156,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -168,7 +168,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? HelperText
   {
     get => GetProperty(ref _HelperText, GetBackstageElement()?.HelperText);
-    set => UpdateField(ref _HelperText, value);
+    set => SetProperty(ref _HelperText, value);
   }
   private String? _HelperText;
 
@@ -180,7 +180,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? GetHelperText
   {
     get => GetProperty(ref _GetHelperText, GetBackstageElement()?.GetHelperText);
-    set => UpdateField(ref _GetHelperText, value);
+    set => SetProperty(ref _GetHelperText, value);
   }
   private String? _GetHelperText;
 
@@ -192,7 +192,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public Boolean? ShowLabel
   {
     get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value);
+    set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
 
@@ -204,7 +204,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public String? GetShowLabel
   {
     get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateField(ref _GetShowLabel, value);
+    set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 
@@ -216,7 +216,7 @@ public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
   public TaskSizesType? AllowedTaskSizes
   {
     get => GetProperty<TaskSizesType>(ref _AllowedTaskSizes, GetBackstageElement()?.AllowedTaskSizes);
-    set => UpdateField(ref _AllowedTaskSizes, value);
+    set => SetProperty(ref _AllowedTaskSizes, value);
   }
   private TaskSizesType? _AllowedTaskSizes;
 }

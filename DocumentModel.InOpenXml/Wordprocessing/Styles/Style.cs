@@ -19,7 +19,7 @@ public partial class Style : ModelElement<DXW.Style>
   public StyleType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private StyleType? _Type;
 
@@ -31,7 +31,7 @@ public partial class Style : ModelElement<DXW.Style>
   public string? StyleId
   {
     get => GetProperty(ref _StyleId, GetBackstageElement()?.StyleId);
-    set => UpdateField(ref _StyleId, value);
+    set => SetProperty(ref _StyleId, value);
   }
   private string? _StyleId;
 
@@ -43,7 +43,7 @@ public partial class Style : ModelElement<DXW.Style>
   public string? StyleName
   {
     get => GetProperty(ref _StyleName, GetBackstageElement()?.StyleName);
-    set => UpdateField(ref _StyleName, value);
+    set => SetProperty(ref _StyleName, value);
   }
   private string? _StyleName;
 
@@ -55,7 +55,7 @@ public partial class Style : ModelElement<DXW.Style>
   public bool? IsDefault
   {
     get => GetProperty(ref _IsDefault, GetBackstageElement()?.Default);
-    set => UpdateField(ref _IsDefault, value);
+    set => SetProperty(ref _IsDefault, value);
   }
   private bool? _IsDefault;
 
@@ -67,7 +67,7 @@ public partial class Style : ModelElement<DXW.Style>
   public bool? IsCustom
   {
     get => GetProperty(ref _IsCustom, GetBackstageElement()?.CustomStyle);
-    set => UpdateField(ref _IsCustom, value);
+    set => SetProperty(ref _IsCustom, value);
   }
   private bool? _IsCustom;
 
@@ -79,7 +79,7 @@ public partial class Style : ModelElement<DXW.Style>
   public string? BasedOn
   {
     get => GetProperty(ref _BasedOn, GetBackstageElement()?.BasedOn);
-    set => UpdateField(ref _BasedOn, value);
+    set => SetProperty(ref _BasedOn, value);
   }
   private string? _BasedOn;
 
@@ -91,7 +91,7 @@ public partial class Style : ModelElement<DXW.Style>
   public string? NextParagraphStyle
   {
     get => GetProperty(ref _NextParagraphStyle, GetBackstageElement()?.NextParagraphStyle);
-    set => UpdateField(ref _NextParagraphStyle, value);
+    set => SetProperty(ref _NextParagraphStyle, value);
   }
   private string? _NextParagraphStyle;
 
@@ -103,7 +103,7 @@ public partial class Style : ModelElement<DXW.Style>
   public string? LinkedStyle
   {
     get => GetProperty(ref _LinkedStyle, GetBackstageElement()?.LinkedStyle);
-    set => UpdateField(ref _LinkedStyle, value);
+    set => SetProperty(ref _LinkedStyle, value);
   }
   private string? _LinkedStyle;
 
@@ -116,7 +116,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsAutoRedefined
   {
     get => GetProperty(ref _IsAutoRedefined, GetBackstageElement()?.AutoRedefine);
-    set => UpdateField(ref _IsAutoRedefined, value);
+    set => SetProperty(ref _IsAutoRedefined, value);
   }
   private Boolean? _IsAutoRedefined;
 
@@ -129,7 +129,7 @@ public partial class Style : ModelElement<DXW.Style>
   public StyleHide? IsHidden
   {
     get => _IsHidden;
-    set => UpdateField(ref _IsHidden, value);
+    set => SetProperty(ref _IsHidden, value);
   }
   private StyleHide? _IsHidden;
 
@@ -196,7 +196,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Int32? UIPriority
   {
     get => GetProperty(ref _UIPriority, GetBackstageElement()?.UIPriority);
-    set => UpdateField(ref _UIPriority, value);
+    set => SetProperty(ref _UIPriority, value);
   }
   private Int32? _UIPriority;
 
@@ -209,7 +209,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsPrimary
   {
     get => GetProperty(ref _IsPrimary, GetBackstageElement()?.PrimaryStyle);
-    set => UpdateField(ref _IsPrimary, value);
+    set => SetProperty(ref _IsPrimary, value);
   }
   private Boolean? _IsPrimary;
 
@@ -222,7 +222,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsLocked
   {
     get => GetProperty(ref _IsLocked, GetBackstageElement()?.Locked);
-    set => UpdateField(ref _IsLocked, value);
+    set => SetProperty(ref _IsLocked, value);
   }
   private Boolean? _IsLocked;
 
@@ -234,7 +234,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsPersonal
   {
     get => GetProperty(ref _IsPersonal, GetBackstageElement()?.Personal);
-    set => UpdateField(ref _IsPersonal, value);
+    set => SetProperty(ref _IsPersonal, value);
   }
   private Boolean? _IsPersonal;
 
@@ -246,7 +246,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsPersonalCompose
   {
     get => GetProperty(ref _IsPersonalCompose, GetBackstageElement()?.PersonalCompose);
-    set => UpdateField(ref _IsPersonalCompose, value);
+    set => SetProperty(ref _IsPersonalCompose, value);
   }
   private Boolean? _IsPersonalCompose;
 
@@ -258,7 +258,7 @@ public partial class Style : ModelElement<DXW.Style>
   public Boolean? IsPersonalReply
   {
     get => GetProperty(ref _IsPersonalReply, GetBackstageElement()?.PersonalReply);
-    set => UpdateField(ref _IsPersonalReply, value);
+    set => SetProperty(ref _IsPersonalReply, value);
   }
   private Boolean? _IsPersonalReply;
 
@@ -270,7 +270,7 @@ public partial class Style : ModelElement<DXW.Style>
   public HexInt? Rsid
   {
     get => GetProperty(ref _Rsid, GetBackstageElement()?.Rsid);
-    set => UpdateField(ref _Rsid, value);
+    set => SetProperty(ref _Rsid, value);
   }
   private HexInt? _Rsid;
 
@@ -280,7 +280,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleParagraphProperties? StyleParagraphProperties
   //{
   //  get => _StyleParagraphProperties;
-  //  set => UpdateField(ref _StyleParagraphProperties, value);
+  //  set => SetProperty(ref _StyleParagraphProperties, value);
   //}
   //private StyleParagraphProperties? _StyleParagraphProperties;
   ///// <summary>
@@ -289,7 +289,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleRunProperties? StyleRunProperties
   //{
   //  get => _StyleRunProperties;
-  //  set => UpdateField(ref _StyleRunProperties, value);
+  //  set => SetProperty(ref _StyleRunProperties, value);
   //}
   //private StyleRunProperties? _StyleRunProperties;
   ///// <summary>
@@ -298,7 +298,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleTableProperties? StyleTableProperties
   //{
   //  get => _StyleTableProperties;
-  //  set => UpdateField(ref _StyleTableProperties, value);
+  //  set => SetProperty(ref _StyleTableProperties, value);
   //}
   //private StyleTableProperties? _StyleTableProperties;
   ///// <summary>
@@ -307,7 +307,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public TableStyleConditionalRowProperties? TableStyleConditionalFormattingTableRowProperties
   //{
   //  get => _TableStyleConditionalFormattingTableRowProperties;
-  //  set => UpdateField(ref _TableStyleConditionalFormattingTableRowProperties, value,
+  //  set => SetProperty(ref _TableStyleConditionalFormattingTableRowProperties, value,
   //    nameof(TableStyleConditionalFormattingTableRowProperties));
   //}
   //private TableStyleConditionalRowProperties? _TableStyleConditionalFormattingTableRowProperties;
@@ -317,7 +317,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public StyleTableCellProperties? StyleTableCellProperties
   //{
   //  get => _StyleTableCellProperties;
-  //  set => UpdateField(ref _StyleTableCellProperties, value);
+  //  set => SetProperty(ref _StyleTableCellProperties, value);
   //}
   //private StyleTableCellProperties? _StyleTableCellProperties;
   ///// <summary>
@@ -326,7 +326,7 @@ public partial class Style : ModelElement<DXW.Style>
   //public TableStyleConditionalProperties? TableStyleConditionalProperties
   //{
   //  get => _TableStyleConditionalProperties;
-  //  set => UpdateField(ref _TableStyleConditionalProperties, value);
+  //  set => SetProperty(ref _TableStyleConditionalProperties, value);
   //}
   //private TableStyleConditionalProperties? _TableStyleConditionalProperties;
 }

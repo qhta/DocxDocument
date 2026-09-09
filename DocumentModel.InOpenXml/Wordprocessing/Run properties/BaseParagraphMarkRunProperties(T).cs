@@ -14,7 +14,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public Inserted? Inserted
   {
     get => GetElement<Inserted, DXW.Inserted>(ref _Inserted, GetBackstageElement());
-    set => UpdateField(ref _Inserted, value);
+    set => SetProperty(ref _Inserted, value);
   }
   private Inserted? _Inserted;
 
@@ -26,7 +26,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public Deleted? Deleted
   {
     get => GetElement<Deleted, DXW.Deleted>(ref _Deleted, GetBackstageElement());
-    set => UpdateField(ref _Deleted, value);
+    set => SetProperty(ref _Deleted, value);
   }
   private Deleted? _Deleted;
 
@@ -38,7 +38,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public MoveFrom? MoveFrom
   {
     get => GetElement<MoveFrom, DXW.MoveFrom>(ref _MoveFrom, GetBackstageElement());
-    set => UpdateField(ref _MoveFrom, value);
+    set => SetProperty(ref _MoveFrom, value);
   }
   private MoveFrom? _MoveFrom;
 
@@ -50,7 +50,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public MoveTo? MoveTo
   {
     get => GetElement<MoveTo, DXW.MoveTo>(ref _MoveTo, GetBackstageElement());
-    set => UpdateField(ref _MoveTo, value);
+    set => SetProperty(ref _MoveTo, value);
   }
   private MoveTo? _MoveTo;
 
@@ -62,7 +62,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public ConflictInsertion? ConflictInsertion
   {
     get => GetElement<ConflictInsertion, DXO10W.ConflictInsertion>(ref _ConflictInsertion, GetBackstageElement());
-    set => UpdateField(ref _ConflictInsertion, value);
+    set => SetProperty(ref _ConflictInsertion, value);
   }
   private ConflictInsertion? _ConflictInsertion;
 
@@ -74,7 +74,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public ConflictDeletion? ConflictDeletion
   {
     get => GetElement<ConflictDeletion, DXO10W.ConflictDeletion>(ref _ConflictDeletion, GetBackstageElement());
-    set => UpdateField(ref _ConflictDeletion, value);
+    set => SetProperty(ref _ConflictDeletion, value);
   }
   private ConflictDeletion? _ConflictDeletion;
 
@@ -87,7 +87,7 @@ public abstract partial class BaseParagraphMarkRunProperties<T> : ExtBaseRunProp
   public bool? IsMath
   {
     get => GetElement<bool?, DXW.OfficeMath>(ref _IsMath, GetBackstageElement());
-    set => UpdateField(ref _IsMath, value);
+    set => SetProperty(ref _IsMath, value);
   }
   private bool? _IsMath;
 }

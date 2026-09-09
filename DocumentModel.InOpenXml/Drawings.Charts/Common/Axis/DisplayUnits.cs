@@ -15,7 +15,7 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  public Double? CustomDisplayUnit
  {
    get => GetElement<Double?, DXDC.CustomDisplayUnit>(ref _CustomDisplayUnit, GetBackstageElement());
-   set => UpdateField(ref _CustomDisplayUnit, value);
+   set => SetProperty(ref _CustomDisplayUnit, value);
  }
  private Double? _CustomDisplayUnit;
 
@@ -27,7 +27,7 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  public BuiltInUnit? BuiltInUnit
  {
    get => GetElement<BuiltInUnit?, DXDC.BuiltInUnit>(ref _BuiltInUnit, GetBackstageElement());
-   set => UpdateField(ref _BuiltInUnit, value);
+   set => SetProperty(ref _BuiltInUnit, value);
  }
  private BuiltInUnit? _BuiltInUnit;
 
@@ -39,7 +39,7 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  public DisplayUnitsLabel? DisplayUnitsLabel
  {
    get => GetElement<DisplayUnitsLabel?, DXDC.DisplayUnitsLabel>(ref _DisplayUnitsLabel, GetBackstageElement());
-   set => UpdateField(ref _DisplayUnitsLabel, value);
+   set => SetProperty(ref _DisplayUnitsLabel, value);
  }
  private DisplayUnitsLabel? _DisplayUnitsLabel;
 
@@ -51,7 +51,7 @@ public partial class DisplayUnits : ModelElement<DXDC.DisplayUnits>
  public IExtensionList? ExtensionList
  {
    get => GetElement<IExtensionList?, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-   set => UpdateField(ref _ExtensionList, value);
+   set => SetProperty(ref _ExtensionList, value);
  }
  private IExtensionList? _ExtensionList;
 }

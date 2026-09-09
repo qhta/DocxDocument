@@ -13,7 +13,7 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IP
   public HeaderFooterType? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement(),"Type");
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private HeaderFooterType? _Type;
 
@@ -25,7 +25,7 @@ public abstract partial class HeaderFooterReferenceType<T> : ModelElement<T>, IP
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement(),"Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 }

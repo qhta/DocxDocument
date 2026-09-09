@@ -31,11 +31,13 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// <returns>True if the item is acceptable; otherwise, false.</returns>
   public override bool AcceptSourceItem(DX.OpenXmlElement item)
   {
+    if (item.GetType().Name=="Picture")
+      Debug.Assert(true);
     try
     {
       if (item.GetType().Name.EndsWith("Properties"))
         return false;
-      OpenXmlElementMapper.GetModelElementType(item.GetType());
+      OpenXmlElementMapper.GetModelElementType(item.GetType(), false);
       return true;
     }
     catch (ApplicationException)

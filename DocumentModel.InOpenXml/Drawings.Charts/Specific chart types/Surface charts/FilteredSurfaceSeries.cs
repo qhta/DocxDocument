@@ -16,7 +16,7 @@ public partial class FilteredSurfaceSeries : ModelElement<DXO13DC.FilteredSurfac
   public SurfaceChartSeries? SurfaceChartSeries
   {
     get => GetProperty(ref _SurfaceChartSeries, GetBackstageElement()?.SurfaceChartSeries);
-    set => UpdateField(ref _SurfaceChartSeries, value);
+    set => SetProperty(ref _SurfaceChartSeries, value);
   }
   private SurfaceChartSeries? _SurfaceChartSeries;
 }

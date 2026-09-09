@@ -25,7 +25,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -37,7 +37,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -49,7 +49,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -61,7 +61,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -73,7 +73,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -85,7 +85,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -97,7 +97,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -109,7 +109,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -121,7 +121,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public Boolean? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -133,7 +133,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -145,7 +145,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? Label
   {
     get => GetProperty(ref _Label, GetBackstageElement()?.Label);
-    set => UpdateField(ref _Label, value);
+    set => SetProperty(ref _Label, value);
   }
   private String? _Label;
 
@@ -157,7 +157,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? GetLabel
   {
     get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
-    set => UpdateField(ref _GetLabel, value);
+    set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
 
@@ -169,7 +169,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -181,7 +181,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -193,7 +193,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? Keytip
   {
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value);
+    set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -205,7 +205,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? GetKeytip
   {
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value);
+    set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -217,7 +217,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? Title
   {
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value);
+    set => SetProperty(ref _Title, value);
   }
   private String? _Title;
 
@@ -229,7 +229,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public String? GetTitle
   {
     get => GetProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
-    set => UpdateField(ref _GetTitle, value);
+    set => SetProperty(ref _GetTitle, value);
   }
   private String? _GetTitle;
 
@@ -241,7 +241,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public int? ColumnWidthPercent
   {
     get => GetProperty<int>(ref _ColumnWidthPercent, GetBackstageElement()?.ColumnWidthPercent);
-    set => UpdateField(ref _ColumnWidthPercent, value);
+    set => SetProperty(ref _ColumnWidthPercent, value);
   }
   private int? _ColumnWidthPercent;
 
@@ -253,7 +253,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public int? FirstColumnMinWidth
   {
     get => GetProperty<int>(ref _FirstColumnMinWidth, GetBackstageElement()?.FirstColumnMinWidth);
-    set => UpdateField(ref _FirstColumnMinWidth, value);
+    set => SetProperty(ref _FirstColumnMinWidth, value);
   }
   private int? _FirstColumnMinWidth;
 
@@ -265,7 +265,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public int? FirstColumnMaxWidth
   {
     get => GetProperty<int>(ref _FirstColumnMaxWidth, GetBackstageElement()?.FirstColumnMaxWidth);
-    set => UpdateField(ref _FirstColumnMaxWidth, value);
+    set => SetProperty(ref _FirstColumnMaxWidth, value);
   }
   private int? _FirstColumnMaxWidth;
 
@@ -277,7 +277,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public int? SecondColumnMinWidth
   {
     get => GetProperty<int>(ref _SecondColumnMinWidth, GetBackstageElement()?.SecondColumnMinWidth);
-    set => UpdateField(ref _SecondColumnMinWidth, value);
+    set => SetProperty(ref _SecondColumnMinWidth, value);
   }
   private int? _SecondColumnMinWidth;
 
@@ -289,7 +289,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public int? SecondColumnMaxWidth
   {
     get => GetProperty<int>(ref _SecondColumnMaxWidth, GetBackstageElement()?.SecondColumnMaxWidth);
-    set => UpdateField(ref _SecondColumnMaxWidth, value);
+    set => SetProperty(ref _SecondColumnMaxWidth, value);
   }
   private int? _SecondColumnMaxWidth;
 
@@ -301,7 +301,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public BackstageGroups? BackstageGroups
   {
     get => GetProperty<BackstageGroups>(ref _BackstageGroups, GetBackstageElement()?.BackstageGroups);
-    set => UpdateField(ref _BackstageGroups, value);
+    set => SetProperty(ref _BackstageGroups, value);
   }
   private BackstageGroups? _BackstageGroups;
 
@@ -313,7 +313,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   public SimpleGroups? SimpleGroups
   {
     get => GetProperty<SimpleGroups>(ref _SimpleGroups, GetBackstageElement()?.SimpleGroups);
-    set => UpdateField(ref _SimpleGroups, value);
+    set => SetProperty(ref _SimpleGroups, value);
   }
   private SimpleGroups? _SimpleGroups;
 }

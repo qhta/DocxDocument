@@ -34,7 +34,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -46,7 +46,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -58,7 +58,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -70,7 +70,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public Expand? Align
   {
     get => GetProperty<Expand>(ref _Align, GetBackstageElement()?.Align);
-    set => UpdateField(ref _Align, value);
+    set => SetProperty(ref _Align, value);
   }
   private Expand? _Align;
 
@@ -82,7 +82,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public Expand? Expand
   {
     get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
-    set => UpdateField(ref _Expand, value);
+    set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
 
@@ -94,7 +94,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   public LayoutChildren? LayoutChildren
   {
     get => GetProperty<LayoutChildren>(ref _LayoutChildren, GetBackstageElement()?.LayoutChildren);
-    set => UpdateField(ref _LayoutChildren, value);
+    set => SetProperty(ref _LayoutChildren, value);
   }
   private LayoutChildren? _LayoutChildren;
 }

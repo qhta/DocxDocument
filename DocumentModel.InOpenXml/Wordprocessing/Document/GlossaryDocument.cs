@@ -16,7 +16,7 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   public DocumentBackground? DocumentBackground
   {
     get => GetProperty<DocumentBackground>(ref _DocumentBackground, GetBackstageElement()?.DocumentBackground);
-    set => UpdateField(ref _DocumentBackground, value);
+    set => SetProperty(ref _DocumentBackground, value);
   }
   private DocumentBackground? _DocumentBackground;
 
@@ -28,7 +28,7 @@ public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
   public DocParts? DocParts
   {
     get => GetProperty<DocParts>(ref _DocParts, GetBackstageElement()?.DocParts);
-    set => UpdateField(ref _DocParts, value);
+    set => SetProperty(ref _DocParts, value);
   }
   private DocParts? _DocParts;
 }

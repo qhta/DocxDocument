@@ -15,7 +15,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -27,7 +27,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? ChromAKey
   {
     get => GetProperty(ref _ChromAKey, GetBackstageElement()?.ChromAKey);
-    set => UpdateField(ref _ChromAKey, value);
+    set => SetProperty(ref _ChromAKey, value);
   }
   private string? _ChromAKey;
 
@@ -39,7 +39,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? CropLeft
   {
     get => GetProperty(ref _CropLeft, GetBackstageElement()?.CropLeft);
-    set => UpdateField(ref _CropLeft, value);
+    set => SetProperty(ref _CropLeft, value);
   }
   private string? _CropLeft;
 
@@ -51,7 +51,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? CropTop
   {
     get => GetProperty(ref _CropTop, GetBackstageElement()?.CropTop);
-    set => UpdateField(ref _CropTop, value);
+    set => SetProperty(ref _CropTop, value);
   }
   private string? _CropTop;
 
@@ -63,7 +63,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? CropRight
   {
     get => GetProperty(ref _CropRight, GetBackstageElement()?.CropRight);
-    set => UpdateField(ref _CropRight, value);
+    set => SetProperty(ref _CropRight, value);
   }
   private string? _CropRight;
 
@@ -75,7 +75,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? CropBottom
   {
     get => GetProperty(ref _CropBottom, GetBackstageElement()?.CropBottom);
-    set => UpdateField(ref _CropBottom, value);
+    set => SetProperty(ref _CropBottom, value);
   }
   private string? _CropBottom;
 
@@ -87,7 +87,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Gain
   {
     get => GetProperty(ref _Gain, GetBackstageElement()?.Gain);
-    set => UpdateField(ref _Gain, value);
+    set => SetProperty(ref _Gain, value);
   }
   private string? _Gain;
 
@@ -99,7 +99,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? BlackLevel
   {
     get => GetProperty(ref _BlackLevel, GetBackstageElement()?.BlackLevel);
-    set => UpdateField(ref _BlackLevel, value);
+    set => SetProperty(ref _BlackLevel, value);
   }
   private string? _BlackLevel;
 
@@ -111,7 +111,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Gamma
   {
     get => GetProperty(ref _Gamma, GetBackstageElement()?.Gamma);
-    set => UpdateField(ref _Gamma, value);
+    set => SetProperty(ref _Gamma, value);
   }
   private string? _Gamma;
 
@@ -123,7 +123,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public Boolean? Grayscale
   {
     get => GetProperty(ref _Grayscale, GetBackstageElement()?.Grayscale);
-    set => UpdateField(ref _Grayscale, value);
+    set => SetProperty(ref _Grayscale, value);
   }
   private Boolean? _Grayscale;
 
@@ -135,7 +135,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public bool? BiLevel
   {
     get => GetProperty(ref _BiLevel, GetBackstageElement()?.BiLevel);
-    set => UpdateField(ref _BiLevel, value);
+    set => SetProperty(ref _BiLevel, value);
   }
   private bool? _BiLevel;
 
@@ -147,7 +147,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public VmlColor? EmbossColor
   {
     get => GetProperty(ref _EmbossColor, GetBackstageElement()?.EmbossColor);
-    set => UpdateField(ref _EmbossColor, value);
+    set => SetProperty(ref _EmbossColor, value);
   }
   private VmlColor? _EmbossColor;
 
@@ -159,7 +159,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public VmlColor? RecolorTarget
   {
     get => GetProperty(ref _RecolorTarget, GetBackstageElement()?.RecolorTarget);
-    set => UpdateField(ref _RecolorTarget, value);
+    set => SetProperty(ref _RecolorTarget, value);
   }
   private VmlColor? _RecolorTarget;
 
@@ -171,7 +171,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Title
   {
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value);
+    set => SetProperty(ref _Title, value);
   }
   private string? _Title;
 
@@ -183,7 +183,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public bool? DetectMouseClick
   {
     get => GetProperty(ref _DetectMouseClick, GetBackstageElement()?.DetectMouseClick);
-    set => UpdateField(ref _DetectMouseClick, value);
+    set => SetProperty(ref _DetectMouseClick, value);
   }
   private bool? _DetectMouseClick;
 
@@ -195,7 +195,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? RelId
   {
     get => GetProperty(ref _RelId, GetBackstageElement()?.RelId);
-    set => UpdateField(ref _RelId, value);
+    set => SetProperty(ref _RelId, value);
   }
   private string? _RelId;
 
@@ -207,7 +207,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? RelationshipId
   {
     get => GetProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
-    set => UpdateField(ref _RelationshipId, value);
+    set => SetProperty(ref _RelationshipId, value);
   }
   private string? _RelationshipId;
 
@@ -219,7 +219,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? Picture
   {
     get => GetProperty(ref _Picture, GetBackstageElement()?.Picture);
-    set => UpdateField(ref _Picture, value);
+    set => SetProperty(ref _Picture, value);
   }
   private string? _Picture;
 
@@ -231,7 +231,7 @@ public partial class ImageData : ModelElement<DXV.ImageData>
   public string? RelHref
   {
     get => GetProperty(ref _RelHref, GetBackstageElement()?.RelHref);
-    set => UpdateField(ref _RelHref, value);
+    set => SetProperty(ref _RelHref, value);
   }
   private string? _RelHref;
 }

@@ -17,7 +17,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public HexChar? Val
   {
     get => GetProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;
 
@@ -29,7 +29,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? FirstRow
   {
     get => GetProperty<bool>(ref _FirstRow, GetBackstageElement()?.FirstRow);
-    set => UpdateField(ref _FirstRow, value);
+    set => SetProperty(ref _FirstRow, value);
   }
   private bool? _FirstRow;
 
@@ -41,7 +41,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? LastRow
   {
     get => GetProperty<bool>(ref _LastRow, GetBackstageElement()?.LastRow);
-    set => UpdateField(ref _LastRow, value);
+    set => SetProperty(ref _LastRow, value);
   }
   private bool? _LastRow;
 
@@ -53,7 +53,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? FirstColumn
   {
     get => GetProperty<bool>(ref _FirstColumn, GetBackstageElement()?.FirstColumn);
-    set => UpdateField(ref _FirstColumn, value);
+    set => SetProperty(ref _FirstColumn, value);
   }
   private bool? _FirstColumn;
 
@@ -65,7 +65,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? LastColumn
   {
     get => GetProperty<bool>(ref _LastColumn, GetBackstageElement()?.LastColumn);
-    set => UpdateField(ref _LastColumn, value);
+    set => SetProperty(ref _LastColumn, value);
   }
   private bool? _LastColumn;
 
@@ -77,7 +77,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? NoHorizontalBand
   {
     get => GetProperty<bool>(ref _NoHorizontalBand, GetBackstageElement()?.NoHorizontalBand);
-    set => UpdateField(ref _NoHorizontalBand, value);
+    set => SetProperty(ref _NoHorizontalBand, value);
   }
   private bool? _NoHorizontalBand;
 
@@ -89,7 +89,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   public bool? NoVerticalBand
   {
     get => GetProperty<bool>(ref _NoVerticalBand, GetBackstageElement()?.NoVerticalBand);
-    set => UpdateField(ref _NoVerticalBand, value);
+    set => SetProperty(ref _NoVerticalBand, value);
   }
   private bool? _NoVerticalBand;
 }

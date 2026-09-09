@@ -15,7 +15,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int32? HorizontalRatio
  {
    get => GetProperty(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
-   set => UpdateField(ref _HorizontalRatio, value);
+   set => SetProperty(ref _HorizontalRatio, value);
  }
  private Int32? _HorizontalRatio;
 
@@ -27,7 +27,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int32? VerticalRatio
  {
    get => GetProperty(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
-   set => UpdateField(ref _VerticalRatio, value);
+   set => SetProperty(ref _VerticalRatio, value);
  }
  private Int32? _VerticalRatio;
 
@@ -39,7 +39,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int32? HorizontalSkew
  {
    get => GetProperty(ref _HorizontalSkew, GetBackstageElement()?.HorizontalSkew);
-   set => UpdateField(ref _HorizontalSkew, value);
+   set => SetProperty(ref _HorizontalSkew, value);
  }
  private Int32? _HorizontalSkew;
 
@@ -51,7 +51,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int32? VerticalSkew
  {
    get => GetProperty(ref _VerticalSkew, GetBackstageElement()?.VerticalSkew);
-   set => UpdateField(ref _VerticalSkew, value);
+   set => SetProperty(ref _VerticalSkew, value);
  }
  private Int32? _VerticalSkew;
 
@@ -63,7 +63,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int64? HorizontalShift
  {
    get => GetProperty(ref _HorizontalShift, GetBackstageElement()?.HorizontalShift);
-   set => UpdateField(ref _HorizontalShift, value);
+   set => SetProperty(ref _HorizontalShift, value);
  }
  private Int64? _HorizontalShift;
 
@@ -75,7 +75,7 @@ public partial class TransformEffect : ModelElement<DXD.TransformEffect>
  public Int64? VerticalShift
  {
    get => GetProperty(ref _VerticalShift, GetBackstageElement()?.VerticalShift);
-   set => UpdateField(ref _VerticalShift, value);
+   set => SetProperty(ref _VerticalShift, value);
  }
  private Int64? _VerticalShift;
 }

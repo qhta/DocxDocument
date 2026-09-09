@@ -17,7 +17,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   public UInt32? Id
   {
     get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
 
@@ -29,7 +29,7 @@ public partial class StyleSet: ModelElement<DXO10W.StyleSet>
   public Boolean? Val
   {
     get => GetProperty<bool>(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private Boolean? _Val;
 }

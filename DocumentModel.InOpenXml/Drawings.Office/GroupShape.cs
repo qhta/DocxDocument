@@ -16,7 +16,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
     get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
-    set => UpdateField(ref _GroupShapeNonVisualProperties, value);
+    set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
 
@@ -28,7 +28,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
-    set => UpdateField(ref _GroupShapeProperties, value);
+    set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
 
@@ -40,7 +40,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   public Shape? Shape
   {
     get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -52,7 +52,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   public GroupShape? ChildGroupShape
   {
     get => GetElement<GroupShape?, DXOD.GroupShape>(ref _ChildGroupShape, GetBackstageElement());
-    set => UpdateField(ref _ChildGroupShape, value);
+    set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
 
@@ -64,7 +64,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

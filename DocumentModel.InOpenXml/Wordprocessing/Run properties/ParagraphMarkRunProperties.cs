@@ -17,7 +17,7 @@ public partial class ParagraphMarkRunProperties: BaseParagraphMarkRunProperties<
   public ParagraphMarkRunPropertiesChange? ParagraphMarkRunPropertiesChange 
   {
     get => GetElement<ParagraphMarkRunPropertiesChange?, DXW.ParagraphMarkRunProperties>(ref _ParagraphMarkRunPropertiesChange, GetBackstageElement());
-      set => UpdateField(ref _ParagraphMarkRunPropertiesChange, value);
+      set => SetProperty(ref _ParagraphMarkRunPropertiesChange, value);
     }
   private ParagraphMarkRunPropertiesChange? _ParagraphMarkRunPropertiesChange;
 }

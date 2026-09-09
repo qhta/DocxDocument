@@ -29,7 +29,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   public UInt32? Id
   {
     get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
 
@@ -41,7 +41,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   public NumericDimension? NumericDimension
   {
     get => GetElement<NumericDimension?, DXO16DCD.NumericDimension>(ref _NumericDimension, GetBackstageElement());
-    set => UpdateField(ref _NumericDimension, value);
+    set => SetProperty(ref _NumericDimension, value);
   }
   private NumericDimension? _NumericDimension;
 
@@ -53,7 +53,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   public StringDimension? StringDimension
   {
     get => GetElement<StringDimension?, DXO16DCD.StringDimension>(ref _StringDimension, GetBackstageElement());
-    set => UpdateField(ref _StringDimension, value);
+    set => SetProperty(ref _StringDimension, value);
   }
   private StringDimension? _StringDimension;
 
@@ -65,7 +65,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   public ExtensionList? ExtensionList
   {
     get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

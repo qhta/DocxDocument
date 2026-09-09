@@ -47,7 +47,7 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   public SdtProperties? SdtProperties
   {
     get => GetProperty<SdtProperties>(ref _SdtProperties, _openXmlBlock!.SdtProperties);
-    set => UpdateField(ref _SdtProperties, value);
+    set => SetProperty(ref _SdtProperties, value);
   }
   private SdtProperties? _SdtProperties;
 
@@ -59,7 +59,7 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   public SdtEndCharProperties? SdtEndCharProperties
   {
     get => GetProperty<SdtEndCharProperties>(ref _SdtEndCharProperties, _openXmlBlock!.SdtEndCharProperties);
-    set => UpdateField(ref _SdtEndCharProperties, value);
+    set => SetProperty(ref _SdtEndCharProperties, value);
   }
   private SdtEndCharProperties? _SdtEndCharProperties;
 }

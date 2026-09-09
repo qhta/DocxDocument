@@ -15,7 +15,7 @@ public partial class HyperlinkExtension : ModelElement<DXD.HyperlinkExtension>
   public HyperlinkColor? HyperlinkColor
   {
     get => GetElement<HyperlinkColor?, DXD.ColorType>(ref _HyperlinkColor, GetBackstageElement());
-    set => UpdateField(ref _HyperlinkColor, value);
+    set => SetProperty(ref _HyperlinkColor, value);
   }
   private HyperlinkColor? _HyperlinkColor;
 }

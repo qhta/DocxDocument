@@ -15,7 +15,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public bool? VaryColors
  {
    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
-   set => UpdateField(ref _VaryColors, value);
+   set => SetProperty(ref _VaryColors, value);
  }
  private bool? _VaryColors;
 
@@ -27,7 +27,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public PieChartSeriesList? PieChartSeries
  {
    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
-   set => UpdateField(ref _PieChartSeries, value);
+   set => SetProperty(ref _PieChartSeries, value);
  }
  private PieChartSeriesList? _PieChartSeries;
 
@@ -39,7 +39,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public DataLabels? DataLabels
  {
    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
-   set => UpdateField(ref _DataLabels, value);
+   set => SetProperty(ref _DataLabels, value);
  }
  private DataLabels? _DataLabels;
 
@@ -51,7 +51,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public UInt16? FirstSliceAngle
  {
    get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement());
-   set => UpdateField(ref _FirstSliceAngle, value);
+   set => SetProperty(ref _FirstSliceAngle, value);
  }
  private UInt16? _FirstSliceAngle;
 
@@ -63,7 +63,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public Byte? HoleSize
  {
    get => GetElement<Byte?, DXDC.HoleSize>(ref _HoleSize, GetBackstageElement());
-   set => UpdateField(ref _HoleSize, value);
+   set => SetProperty(ref _HoleSize, value);
  }
  private Byte? _HoleSize;
 
@@ -75,7 +75,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  public IExtensionList? ExtensionList
  {
    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
-   set => UpdateField(ref _ExtensionList, value);
+   set => SetProperty(ref _ExtensionList, value);
  }
  private IExtensionList? _ExtensionList;
 }

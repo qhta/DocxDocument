@@ -20,7 +20,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public bool? Literal
   {
     get => GetProperty<bool>(ref _Literal, GetBackstageElement()?.Literal);
-    set => UpdateField(ref _Literal, value);
+    set => SetProperty(ref _Literal, value);
   }
   private bool? _Literal;
 
@@ -33,7 +33,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public bool? NormalText
   {
     get => GetElement<bool?, DXM.NormalText>(ref _NormalText, GetBackstageElement());
-    set => UpdateField(ref _NormalText, value);
+    set => SetProperty(ref _NormalText, value);
   }
   private bool? _NormalText;
 
@@ -45,7 +45,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public RunScript? Script
   {
     get => GetElement<RunScript?, DXM.Script>(ref _Script, GetBackstageElement());
-    set => UpdateField(ref _Script, value);
+    set => SetProperty(ref _Script, value);
   }
   private RunScript? _Script;
 
@@ -57,7 +57,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public RunStyle? Style
   {
     get => GetElement<RunStyle?, DXM.Style>(ref _Style, GetBackstageElement());
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private RunStyle? _Style;
 
@@ -70,7 +70,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public Break? Break
   {
     get => GetElement<Break?, DXM.Break>(ref _Break, GetBackstageElement());
-    set => UpdateField(ref _Break, value);
+    set => SetProperty(ref _Break, value);
   }
   private Break? _Break;
 
@@ -85,7 +85,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   public bool? Alignment
   {
     get => GetElement<bool?, DXM.Alignment>(ref _Alignment, GetBackstageElement());
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private bool? _Alignment;
 }

@@ -15,7 +15,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   public string? FormatCode
   {
     get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
-    set => UpdateField(ref _FormatCode, value);
+    set => SetProperty(ref _FormatCode, value);
   }
   private string? _FormatCode;
 
@@ -27,7 +27,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   public bool? SourceLinked
   {
     get => GetProperty<bool>(ref _SourceLinked, GetBackstageElement()?.SourceLinked);
-    set => UpdateField(ref _SourceLinked, value);
+    set => SetProperty(ref _SourceLinked, value);
   }
   private bool? _SourceLinked;
 }

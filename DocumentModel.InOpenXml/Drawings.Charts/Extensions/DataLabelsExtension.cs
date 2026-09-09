@@ -16,7 +16,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public ChartText? ChartText
   {
     get => GetElement<ChartText?, DXO13DC.Layout>(ref _ChartText, GetBackstageElement());
-    set => UpdateField(ref _ChartText, value);
+    set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;
 
@@ -28,7 +28,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public DataLabelFieldTable? DataLabelFieldTable
   {
     get => GetElement<DataLabelFieldTable?, DXO13DC.DataLabelFieldTable>(ref _DataLabelFieldTable, GetBackstageElement());
-    set => UpdateField(ref _DataLabelFieldTable, value);
+    set => SetProperty(ref _DataLabelFieldTable, value);
   }
   private DataLabelFieldTable? _DataLabelFieldTable;
 
@@ -40,7 +40,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public bool? ShowDataLabelsRange
   {
     get => GetElement<bool?, DXO13DC.ShowDataLabelsRange>(ref _ShowDataLabelsRange, GetBackstageElement());
-    set => UpdateField(ref _ShowDataLabelsRange, value);
+    set => SetProperty(ref _ShowDataLabelsRange, value);
   }
   private bool? _ShowDataLabelsRange;
 
@@ -53,7 +53,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties?, DXO13DC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -66,7 +66,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public Layout? Layout
   {
     get => GetElement<Layout?, DXO13DC.Layout>(ref _Layout, GetBackstageElement());
-    set => UpdateField(ref _Layout, value);
+    set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
 
@@ -78,7 +78,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public bool? ShowLeaderLines
   {
     get => GetElement<bool?, DXO13DC.ShapeProperties>(ref _ShowLeaderLines, GetBackstageElement());
-    set => UpdateField(ref _ShowLeaderLines, value);
+    set => SetProperty(ref _ShowLeaderLines, value);
   }
   private bool? _ShowLeaderLines;
 
@@ -91,7 +91,7 @@ public partial class DataLabelsExtension : Extension<DXDC.DLblExtension>
   public ChartShapeProperties? LeaderLines
   {
     get => GetElement<ChartShapeProperties?, DXO13DC.LeaderLines>(ref _LeaderLines, GetBackstageElement());
-    set => UpdateField(ref _LeaderLines, value);
+    set => SetProperty(ref _LeaderLines, value);
   }
   private ChartShapeProperties? _LeaderLines;
 }

@@ -23,7 +23,7 @@ public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10D
   public string? Macro
   {
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
-    set => UpdateField(ref _Macro, value);
+    set => SetProperty(ref _Macro, value);
   }
   private string? _Macro;
 
@@ -35,7 +35,7 @@ public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10D
   public bool? Published
   {
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
-    set => UpdateField(ref _Published, value);
+    set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
 }

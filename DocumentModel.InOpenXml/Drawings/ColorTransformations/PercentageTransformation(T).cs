@@ -13,7 +13,7 @@ public abstract partial class PercentageTransformation<T> : ColorTransformation,
   public Percentage? Value
   {
     get => GetProperty<Percentage>(ref _Val, (GetBackstageObject("Value") as T), "Distance");
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private Percentage? _Val;
 }

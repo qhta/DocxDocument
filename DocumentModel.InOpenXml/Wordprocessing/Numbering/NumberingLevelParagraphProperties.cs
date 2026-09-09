@@ -16,7 +16,7 @@ public partial class NumberingLevelParagraphProperties : BaseParagraphProperties
   public string? ParagraphStyleId
   {
     get => GetProperty(ref _ParagraphStyleId, GetBackstageElement()?.ParagraphStyleId);
-    set => UpdateField(ref _ParagraphStyleId, value);
+    set => SetProperty(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;
 }

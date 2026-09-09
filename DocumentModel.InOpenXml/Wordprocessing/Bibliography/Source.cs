@@ -16,7 +16,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private string? _Tag;
 
@@ -28,7 +28,7 @@ public partial class Source: ModelElement<DXB.Source>
   public SourceType? SourceType
   {
     get => GetProperty<SourceType>(ref _SourceType, GetBackstageElement()?.SourceType);
-    set => UpdateField(ref _SourceType, value);
+    set => SetProperty(ref _SourceType, value);
   }
   private SourceType? _SourceType;
 
@@ -40,7 +40,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Title
   {
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value);
+    set => SetProperty(ref _Title, value);
   }
   private string? _Title;
 
@@ -52,7 +52,7 @@ public partial class Source: ModelElement<DXB.Source>
   public Contributor? Author
   {
     get => GetElement<Contributor?, DXB.Author>(ref _Author, GetBackstageElement());
-    set => UpdateField(ref _Author, value);
+    set => SetProperty(ref _Author, value);
   }
   private Contributor? _Author;
 
@@ -64,7 +64,7 @@ public partial class Source: ModelElement<DXB.Source>
   public Contributors? Authors
   {
     get => GetElement<Contributors?, DXB.AuthorList>(ref _Authors, GetBackstageElement());
-    set => UpdateField(ref _Authors, value);
+    set => SetProperty(ref _Authors, value);
   }
   private Contributors? _Authors;
 
@@ -76,7 +76,7 @@ public partial class Source: ModelElement<DXB.Source>
   public Contributors? Editors
   {
     get => GetElement<Contributors?, DXB.Editor>(ref _Editors, GetBackstageElement());
-    set => UpdateField(ref _Editors, value);
+    set => SetProperty(ref _Editors, value);
   }
   private Contributors? _Editors;
 
@@ -88,7 +88,7 @@ public partial class Source: ModelElement<DXB.Source>
   //public Contributors? Contributors
   //{
   //  get => GetElement<Contributors?, DXB.Contributors>(ref _Contributors, GetBackstageElement());
-  //  set => UpdateField(ref _Contributors, value);
+  //  set => SetProperty(ref _Contributors, value);
   //}
   //private Contributors? _Contributors;
 
@@ -100,7 +100,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Year
   {
     get => GetProperty(ref _Year, GetBackstageElement()?.Year);
-    set => UpdateField(ref _Year, value);
+    set => SetProperty(ref _Year, value);
   }
   private string? _Year;
 
@@ -112,7 +112,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Month
   {
     get => GetProperty(ref _Month, GetBackstageElement()?.Month);
-    set => UpdateField(ref _Month, value);
+    set => SetProperty(ref _Month, value);
   }
   private string? _Month;
 
@@ -124,7 +124,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Day
   {
     get => GetProperty(ref _Day, GetBackstageElement()?.Day);
-    set => UpdateField(ref _Day, value);
+    set => SetProperty(ref _Day, value);
   }
   private string? _Day;
 
@@ -136,7 +136,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Publisher
   {
     get => GetProperty(ref _Publisher, GetBackstageElement()?.Publisher);
-    set => UpdateField(ref _Publisher, value);
+    set => SetProperty(ref _Publisher, value);
   }
   private string? _Publisher;
 
@@ -148,7 +148,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? City
   {
     get => GetProperty(ref _City, GetBackstageElement()?.City);
-    set => UpdateField(ref _City, value);
+    set => SetProperty(ref _City, value);
   }
   private string? _City;
 
@@ -160,7 +160,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? StateProvince
   {
     get => GetProperty(ref _StateProvince, GetBackstageElement()?.StateProvince);
-    set => UpdateField(ref _StateProvince, value);
+    set => SetProperty(ref _StateProvince, value);
   }
   private string? _StateProvince;
 
@@ -172,7 +172,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? CountryRegion
   {
     get => GetProperty(ref _CountryRegion, GetBackstageElement()?.CountryRegion);
-    set => UpdateField(ref _CountryRegion, value);
+    set => SetProperty(ref _CountryRegion, value);
   }
   private string? _CountryRegion;
 
@@ -184,7 +184,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Volume
   {
     get => GetProperty(ref _Volume, GetBackstageElement()?.Volume);
-    set => UpdateField(ref _Volume, value);
+    set => SetProperty(ref _Volume, value);
   }
   private string? _Volume;
 
@@ -196,7 +196,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Issue
   {
     get => GetProperty(ref _Issue, GetBackstageElement()?.Issue);
-    set => UpdateField(ref _Issue, value);
+    set => SetProperty(ref _Issue, value);
   }
   private string? _Issue;
 
@@ -208,7 +208,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Pages
   {
     get => GetProperty(ref _Pages, GetBackstageElement()?.Pages);
-    set => UpdateField(ref _Pages, value);
+    set => SetProperty(ref _Pages, value);
   }
   private string? _Pages;
 
@@ -220,7 +220,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Edition
   {
     get => GetProperty(ref _Edition, GetBackstageElement()?.Edition);
-    set => UpdateField(ref _Edition, value);
+    set => SetProperty(ref _Edition, value);
   }
   private string? _Edition;
 
@@ -232,7 +232,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Url
   {
     get => GetProperty(ref _Url, GetBackstageElement()?.UrlString);
-    set => UpdateField(ref _Url, value);
+    set => SetProperty(ref _Url, value);
   }
   private string? _Url;
 
@@ -243,7 +243,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? DOI
   {
     get => _DOI;
-    set => UpdateField(ref _DOI, value);
+    set => SetProperty(ref _DOI, value);
   }
   private string? _DOI;
 
@@ -254,7 +254,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? ISBN
   {
     get => _ISBN;
-    set => UpdateField(ref _ISBN, value);
+    set => SetProperty(ref _ISBN, value);
   }
   private string? _ISBN;
 
@@ -265,7 +265,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? ISSN
   {
     get => _ISSN;
-    set => UpdateField(ref _ISSN, value);
+    set => SetProperty(ref _ISSN, value);
   }
   private string? _ISSN;
 
@@ -276,7 +276,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Abstract
   {
     get => _Abstract;
-    set => UpdateField(ref _Abstract, value);
+    set => SetProperty(ref _Abstract, value);
   }
   private string? _Abstract;
 
@@ -288,7 +288,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Comments
   {
     get => GetProperty(ref _Comments, GetBackstageElement()?.Comments);
-    set => UpdateField(ref _Comments, value);
+    set => SetProperty(ref _Comments, value);
   }
   private string? _Comments;
 
@@ -299,7 +299,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Keywords
   {
     get => _Keywords;
-    set => UpdateField(ref _Keywords, value);
+    set => SetProperty(ref _Keywords, value);
   }
   private string? _Keywords;
 
@@ -311,7 +311,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Language
   {
     get => GetProperty(ref _Language, GetBackstageElement()?.LcId);
-    set => UpdateField(ref _Language, value);
+    set => SetProperty(ref _Language, value);
   }
   private string? _Language;
 
@@ -322,7 +322,7 @@ public partial class Source: ModelElement<DXB.Source>
   public bool? IsCorporateAuthor
   {
     get => _IsCorporateAuthor;
-    set => UpdateField(ref _IsCorporateAuthor, value);
+    set => SetProperty(ref _IsCorporateAuthor, value);
   }
   private bool? _IsCorporateAuthor;
 
@@ -333,7 +333,7 @@ public partial class Source: ModelElement<DXB.Source>
   public string? Xml
   {
     get => _Xml;
-    set => UpdateField(ref _Xml, value);
+    set => SetProperty(ref _Xml, value);
   }
   private string? _Xml;
 }

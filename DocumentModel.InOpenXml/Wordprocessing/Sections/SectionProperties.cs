@@ -17,7 +17,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   public HeaderReferences? HeaderReferences
   {
     get => _HeaderReferences;
-    set => UpdateField(ref _HeaderReferences, value);
+    set => SetProperty(ref _HeaderReferences, value);
   }
   private HeaderReferences? _HeaderReferences;
 
@@ -29,7 +29,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   public FooterReferences? FooterReferences 
   { 
     get => GetElementCollection<FooterReferences, DXW.FooterReference>(ref _FooterReferences, GetBackstageElement()); 
-    set => UpdateField(ref _FooterReferences, value);
+    set => SetProperty(ref _FooterReferences, value);
   }
   private FooterReferences? _FooterReferences;
 
@@ -41,7 +41,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   public SectionPropertiesChange? SectionPropertiesChange
   {
     get => GetElement<SectionPropertiesChange?, DXW.SectionPropertiesChange>(ref _SectionPropertiesChange, GetBackstageElement());
-    set => UpdateField(ref _SectionPropertiesChange, value);
+    set => SetProperty(ref _SectionPropertiesChange, value);
   }
   private SectionPropertiesChange? _SectionPropertiesChange;
 }

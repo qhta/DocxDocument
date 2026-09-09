@@ -40,7 +40,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   public DMD.SchemeColors? Index
   {
     get => GetProperty(ref _index, GetBackstageElement()?.Val);
-    set => UpdateField(ref _index, value);
+    set => SetProperty(ref _index, value);
   }
   private DMD.SchemeColors? _index;
 
@@ -52,7 +52,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   public HexColor? LastColor
   {
     get => _LastColor;
-    set => UpdateField(ref _LastColor, value);
+    set => SetProperty(ref _LastColor, value);
   }
   private HexColor? _LastColor;
 
@@ -79,7 +79,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   public override Percentage? Tint
   {
     get => GetElement<Percentage?, DXO10W.Tint>(ref _Tint, GetBackstageElement());
-    set => UpdateField(ref _Tint, value);
+    set => SetProperty(ref _Tint, value);
   }
   private Percentage? _Tint;
 
@@ -105,7 +105,7 @@ public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
   public override Percentage? Shade
   {
     get => GetElement<Percentage?, DXO10W.Shade>(ref _Shade, GetBackstageElement());
-    set => UpdateField(ref _Shade, value);
+    set => SetProperty(ref _Shade, value);
   }
   private Percentage? _Shade;
 }

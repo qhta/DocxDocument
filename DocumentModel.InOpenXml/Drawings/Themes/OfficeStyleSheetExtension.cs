@@ -17,7 +17,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   public ThemeFamily? ThemeFamily
   {
     get => GetElement<ThemeFamily?, DXO13T.ThemeFamily>(ref _ThemeFamily, GetBackstageElement());
-    set => UpdateField(ref _ThemeFamily, value);
+    set => SetProperty(ref _ThemeFamily, value);
   }
   private ThemeFamily? _ThemeFamily;
 
@@ -29,7 +29,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   public UriString? Uri
   {
     get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }

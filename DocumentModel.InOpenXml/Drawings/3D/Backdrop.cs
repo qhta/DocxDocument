@@ -16,7 +16,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   public Anchor? Anchor
   {
     get => GetProperty<Anchor>(ref _Anchor, GetBackstageElement()?.Anchor);
-    set => UpdateField(ref _Anchor, value);
+    set => SetProperty(ref _Anchor, value);
   }
   private Anchor? _Anchor;
 
@@ -28,7 +28,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   public Vector3DType? Normal
   {
     get => GetProperty<Vector3DType>(ref _Normal, GetBackstageElement()?.Normal);
-    set => UpdateField(ref _Normal, value);
+    set => SetProperty(ref _Normal, value);
   }
   private Vector3DType? _Normal;
 
@@ -40,7 +40,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   public Vector3DType? UpVector
   {
     get => GetProperty<Vector3DType>(ref _UpVector, GetBackstageElement()?.UpVector);
-    set => UpdateField(ref _UpVector, value);
+    set => SetProperty(ref _UpVector, value);
   }
   private Vector3DType? _UpVector;
 
@@ -52,7 +52,7 @@ public partial class Backdrop: ModelElement<DXD.Backdrop>, IExtendableElement
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

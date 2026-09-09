@@ -16,7 +16,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   public ExtensionHandlingBehavior? Extension
   {
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value);
+    set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
 
@@ -28,7 +28,7 @@ public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyU
   public string? Colors
   {
     get => GetProperty(ref _Colors, GetBackstageElement()?.Colors);
-    set => UpdateField(ref _Colors, value);
+    set => SetProperty(ref _Colors, value);
   }
   private string? _Colors;
 }

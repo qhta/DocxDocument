@@ -17,7 +17,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   public Int64? Width
   {
     get => GetProperty<Int64>(ref _Width, GetBackstageElement()?.Width);
-    set => UpdateField(ref _Width, value);
+    set => SetProperty(ref _Width, value);
   }
   private Int64? _Width;
 
@@ -29,7 +29,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   public Int64? Height
   {
     get => GetProperty<Int64>(ref _Height, GetBackstageElement()?.Height);
-    set => UpdateField(ref _Height, value);
+    set => SetProperty(ref _Height, value);
   }
   private Int64? _Height;
 
@@ -41,7 +41,7 @@ public partial class BevelType: ModelElement<DXO10W.BevelType>
   public DMD.BevelPresets? PresetProfileType
   {
     get => GetProperty<DMD.BevelPresets>(ref _PresetProfileType, GetBackstageElement()?.PresetProfileType);
-    set => UpdateField(ref _PresetProfileType, value);
+    set => SetProperty(ref _PresetProfileType, value);
   }
   private DMD.BevelPresets? _PresetProfileType;
 }

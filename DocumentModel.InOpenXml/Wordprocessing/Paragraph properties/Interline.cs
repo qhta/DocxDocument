@@ -16,7 +16,7 @@ public partial class Interline : ModelElement
   public Twips? Distance
   {
     get => _distance;
-    set => UpdateField(ref _distance, value);
+    set => SetProperty(ref _distance, value);
   }
   private Twips? _distance;
 
@@ -28,7 +28,7 @@ public partial class Interline : ModelElement
   public LineSpacingRule? Rule
   {
     get => _rule;
-    set => UpdateField(ref _rule, value);
+    set => SetProperty(ref _rule, value);
   }
   private LineSpacingRule? _rule;
 

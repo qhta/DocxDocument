@@ -15,7 +15,7 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
  public string? Text
  {
    get => GetProperty(ref _Text, GetBackstageElement()?.Val);
-   set => UpdateField(ref _Text, value);
+   set => SetProperty(ref _Text, value);
  }
  private string? _Text;
 
@@ -27,7 +27,7 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
  public Boolean? IsNull
  {
    get => GetProperty(ref _IsNull, GetBackstageElement()?.Null);
-   set => UpdateField(ref _IsNull, value);
+   set => SetProperty(ref _IsNull, value);
  }
  private Boolean? _IsNull;
 }

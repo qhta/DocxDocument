@@ -35,7 +35,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   public string? PolygonId
   {
     get => GetProperty(ref _PolygonId, GetBackstageElement()?.PolygonId);
-    set => UpdateField(ref _PolygonId, value);
+    set => SetProperty(ref _PolygonId, value);
   }
   private string? _PolygonId;
 
@@ -47,7 +47,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   public Int64? NumPoints
   {
     get => GetProperty<Int64>(ref _NumPoints, GetBackstageElement()?.NumPoints);
-    set => UpdateField(ref _NumPoints, value);
+    set => SetProperty(ref _NumPoints, value);
   }
   private Int64? _NumPoints;
 
@@ -59,7 +59,7 @@ public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
   public string? PcaRings
   {
     get => GetProperty(ref _PcaRings, GetBackstageElement()?.PcaRings);
-    set => UpdateField(ref _PcaRings, value);
+    set => SetProperty(ref _PcaRings, value);
   }
   private string? _PcaRings;
 }

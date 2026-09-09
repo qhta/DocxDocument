@@ -16,7 +16,7 @@ public partial class PictureBullet: ModelElement<DXD.PictureBullet>
   public Blip? Blip
   {
     get => GetProperty<Blip>(ref _Blip, GetBackstageElement()?.Blip);
-    set => UpdateField(ref _Blip, value);
+    set => SetProperty(ref _Blip, value);
   }
   private Blip? _Blip;
 }

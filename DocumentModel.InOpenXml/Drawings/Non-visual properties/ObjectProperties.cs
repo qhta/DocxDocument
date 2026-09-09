@@ -16,7 +16,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   public bool? IsActiveX
   {
     get => GetProperty<bool>(ref _IsActiveX, GetBackstageElement()?.IsActiveX);
-    set => UpdateField(ref _IsActiveX, value);
+    set => SetProperty(ref _IsActiveX, value);
   }
   private bool? _IsActiveX;
 
@@ -40,7 +40,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   public string? LinkType
   {
     get => GetProperty(ref _LinkType, GetBackstageElement()?.LinkType);
-    set => UpdateField(ref _LinkType, value);
+    set => SetProperty(ref _LinkType, value);
   }
   private string? _LinkType;
 }

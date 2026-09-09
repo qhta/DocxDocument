@@ -16,7 +16,7 @@ public partial class MajorGridlines: ModelElement<DXDC.MajorGridlines>
   public ChartShapeProperties? ChartShapeProperties
   {
     get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ChartShapeProperties, value);
+    set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 }

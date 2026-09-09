@@ -20,7 +20,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   public string? Name
   {
     get => _name;
-    set => UpdateField(ref _name, value);
+    set => SetProperty(ref _name, value);
   }
   /// <summary>
   /// Backing field for the Name property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -37,7 +37,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   public virtual int? PropertyId
   {
     get => _propertyId;
-    set => UpdateField(ref _propertyId, value);
+    set => SetProperty(ref _propertyId, value);
   }
   /// <summary>
   /// Backing field for the PropertyId property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -55,7 +55,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
     [DebuggerStepThrough]
     get => _value;
     [DebuggerStepThrough]
-    set => UpdateField(ref _value, value);
+    set => SetProperty(ref _value, value);
   }
   /// <summary>
   /// Backing field for the Value property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -73,7 +73,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
     [DebuggerStepThrough]
     get => _expectedType ?? Value?.GetType()?.ConvertToDocumentPropertyType() ?? DMPr.DocumentPropertyType.Unknown;
     [DebuggerStepThrough]
-    set => UpdateField(ref _expectedType, value);
+    set => SetProperty(ref _expectedType, value);
   }
   /// <summary>
   /// Backing field for the ExpectedType property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -91,7 +91,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
     [DebuggerStepThrough]
     get => _valueType ?? Value?.GetType();
     [DebuggerStepThrough]
-    set => UpdateField(ref _valueType, value);
+    set => SetProperty(ref _valueType, value);
   }
   /// <summary>
   /// Backing field for the ValueType property. It must be protected to allow BuiltInProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.
@@ -120,7 +120,7 @@ public abstract partial class DocumentProperty : ModelElement, INamedObject
   public virtual string? LinkTarget
   {
     get => _linkTarget;
-    set => UpdateField(ref _linkTarget, value);
+    set => SetProperty(ref _linkTarget, value);
   }
   /// <summary>
   /// Backing field for the LinkTarget property. It must be protected to allow CustomProperty to set it directly during XML deserialization without triggering the PropertyChanged event, which could lead to unintended side effects during deserialization.

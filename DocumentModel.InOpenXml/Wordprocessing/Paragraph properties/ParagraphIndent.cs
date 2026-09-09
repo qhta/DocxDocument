@@ -26,7 +26,7 @@ public class ParagraphIndent: ModelElement
   public Twips? Distance
   {
     get => _distance;
-    set => UpdateField(ref _distance, value);
+    set => SetProperty(ref _distance, value);
   }
   private Twips? _distance;
 
@@ -38,7 +38,7 @@ public class ParagraphIndent: ModelElement
   public Int32? Chars
   {
     get => _chars;
-    set => UpdateField(ref _chars, value);
+    set => SetProperty(ref _chars, value);
   }
   private Int32? _chars;
 

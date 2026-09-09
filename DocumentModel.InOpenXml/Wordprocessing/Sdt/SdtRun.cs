@@ -18,7 +18,7 @@ public partial class SdtRun: ModelElement<DXW.SdtRun>, IParagraphContent, ISdtRu
   public SdtProperties? SdtProperties
   {
     get => GetProperty<SdtProperties>(ref _SdtProperties, GetBackstageElement()?.SdtProperties);
-    set => UpdateField(ref _SdtProperties, value);
+    set => SetProperty(ref _SdtProperties, value);
   }
   private SdtProperties? _SdtProperties;
 
@@ -30,7 +30,7 @@ public partial class SdtRun: ModelElement<DXW.SdtRun>, IParagraphContent, ISdtRu
   public SdtEndCharProperties? SdtEndCharProperties
   {
     get => GetProperty<SdtEndCharProperties>(ref _SdtEndCharProperties, GetBackstageElement()?.SdtEndCharProperties);
-    set => UpdateField(ref _SdtEndCharProperties, value);
+    set => SetProperty(ref _SdtEndCharProperties, value);
   }
   private SdtEndCharProperties? _SdtEndCharProperties;
 }

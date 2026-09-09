@@ -16,7 +16,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -28,7 +28,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Version
   {
     get => GetProperty(ref _Version, GetBackstageElement()?.Version);
-    set => UpdateField(ref _Version, value);
+    set => SetProperty(ref _Version, value);
   }
   private string? _Version;
 
@@ -40,7 +40,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? Store
   {
     get => GetProperty(ref _Store, GetBackstageElement()?.Store);
-    set => UpdateField(ref _Store, value);
+    set => SetProperty(ref _Store, value);
   }
   private string? _Store;
 
@@ -52,7 +52,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public string? StoreType
   {
     get => GetProperty(ref _StoreType, GetBackstageElement()?.StoreType);
-    set => UpdateField(ref _StoreType, value);
+    set => SetProperty(ref _StoreType, value);
   }
   private string? _StoreType;
 
@@ -64,7 +64,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

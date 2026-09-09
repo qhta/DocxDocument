@@ -16,7 +16,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Int64? MaxShapeId
   {
     get => GetProperty<Int64>(ref _MaxShapeId, GetBackstageElement()?.MaxShapeId);
-    set => UpdateField(ref _MaxShapeId, value);
+    set => SetProperty(ref _MaxShapeId, value);
   }
   private Int64? _MaxShapeId;
 
@@ -28,7 +28,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public string? Style
   {
     get => GetProperty(ref _Style, GetBackstageElement()?.Style);
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private string? _Style;
 
@@ -40,7 +40,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public bool? BeFilled
   {
     get => GetProperty<bool>(ref _BeFilled, GetBackstageElement()?.BeFilled);
-    set => UpdateField(ref _BeFilled, value);
+    set => SetProperty(ref _BeFilled, value);
   }
   private bool? _BeFilled;
 
@@ -52,7 +52,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public DMV.VmlColor? FillColor
   {
     get => GetProperty<DMV.VmlColor>(ref _FillColor, GetBackstageElement()?.FillColor);
-    set => UpdateField(ref _FillColor, value);
+    set => SetProperty(ref _FillColor, value);
   }
   private DMV.VmlColor? _FillColor;
 
@@ -64,7 +64,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public bool? IsStroke
   {
     get => GetProperty<bool>(ref _IsStroke, GetBackstageElement()?.IsStroke);
-    set => UpdateField(ref _IsStroke, value);
+    set => SetProperty(ref _IsStroke, value);
   }
   private bool? _IsStroke;
 
@@ -76,7 +76,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public DMV.VmlColor? StrokeColor
   {
     get => GetProperty<DMV.VmlColor>(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
-    set => UpdateField(ref _StrokeColor, value);
+    set => SetProperty(ref _StrokeColor, value);
   }
   private DMV.VmlColor? _StrokeColor;
 
@@ -88,7 +88,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public bool? AllowInCell
   {
     get => GetProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
-    set => UpdateField(ref _AllowInCell, value);
+    set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
 
@@ -100,7 +100,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public bool? AllowOverlap
   {
     get => GetProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
-    set => UpdateField(ref _AllowOverlap, value);
+    set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
 
@@ -112,7 +112,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public InsetMargin? InsetMode
   {
     get => GetProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
-    set => UpdateField(ref _InsetMode, value);
+    set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
 
@@ -125,7 +125,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Fill? Fill
   {
     get => GetProperty<Fill>(ref _Fill, GetBackstageElement()?.Fill);
-    set => UpdateField(ref _Fill, value);
+    set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 
@@ -137,7 +137,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public ImageData? ImageData
   {
     get => GetProperty<ImageData>(ref _ImageData, GetBackstageElement()?.ImageData);
-    set => UpdateField(ref _ImageData, value);
+    set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
 
@@ -149,7 +149,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Stroke? Stroke
   {
     get => GetProperty<Stroke>(ref _Stroke, GetBackstageElement()?.Stroke);
-    set => UpdateField(ref _Stroke, value);
+    set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
 
@@ -161,7 +161,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public TextBox? TextBox
   {
     get => GetProperty<TextBox>(ref _TextBox, GetBackstageElement()?.TextBox);
-    set => UpdateField(ref _TextBox, value);
+    set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
 
@@ -173,7 +173,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Shadow? Shadow
   {
     get => GetProperty<Shadow>(ref _Shadow, GetBackstageElement()?.Shadow);
-    set => UpdateField(ref _Shadow, value);
+    set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
 
@@ -185,7 +185,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Skew? Skew
   {
     get => GetProperty<Skew>(ref _Skew, GetBackstageElement()?.Skew);
-    set => UpdateField(ref _Skew, value);
+    set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
 
@@ -197,7 +197,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Extrusion? Extrusion
   {
     get => GetProperty<Extrusion>(ref _Extrusion, GetBackstageElement()?.Extrusion);
-    set => UpdateField(ref _Extrusion, value);
+    set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
 
@@ -209,7 +209,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Callout? Callout
   {
     get => GetProperty<Callout>(ref _Callout, GetBackstageElement()?.Callout);
-    set => UpdateField(ref _Callout, value);
+    set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
 
@@ -221,7 +221,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public Lock? Lock
   {
     get => GetProperty<Lock>(ref _Lock, GetBackstageElement()?.Lock);
-    set => UpdateField(ref _Lock, value);
+    set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
 
@@ -233,7 +233,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public ColorMostRecentlyUsed? ColorMostRecentlyUsed
   {
     get => GetProperty<ColorMostRecentlyUsed>(ref _ColorMostRecentlyUsed, GetBackstageElement()?.ColorMostRecentlyUsed);
-    set => UpdateField(ref _ColorMostRecentlyUsed, value);
+    set => SetProperty(ref _ColorMostRecentlyUsed, value);
   }
   private ColorMostRecentlyUsed? _ColorMostRecentlyUsed;
 
@@ -245,7 +245,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public ColorMenu? ColorMenu
   {
     get => GetProperty<ColorMenu>(ref _ColorMenu, GetBackstageElement()?.ColorMenu);
-    set => UpdateField(ref _ColorMenu, value);
+    set => SetProperty(ref _ColorMenu, value);
   }
   private ColorMenu? _ColorMenu;
 
@@ -257,7 +257,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   public ExtensionHandlingBehavior? Extension
   {
     get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
-    set => UpdateField(ref _Extension, value);
+    set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
 }

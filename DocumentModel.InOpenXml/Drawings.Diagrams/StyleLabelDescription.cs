@@ -16,7 +16,7 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   public string? Language
   {
     get => GetProperty(ref _Language, GetBackstageElement()?.Language);
-    set => UpdateField(ref _Language, value);
+    set => SetProperty(ref _Language, value);
   }
   private string? _Language;
 
@@ -28,7 +28,7 @@ public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescript
   public string? Val
   {
     get => GetProperty(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private string? _Val;
 }

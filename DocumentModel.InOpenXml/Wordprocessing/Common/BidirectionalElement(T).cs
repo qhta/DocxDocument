@@ -14,7 +14,7 @@ public abstract partial class BidirectionalElement<T> : ModelElement<T>, //IElem
   public Direction? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement(), "Val");
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private Direction? _Type;
 }

@@ -15,7 +15,7 @@ public partial class SurfaceChartExtension : Extension<DXDC.SurfaceChartExtensio
   public FilteredSurfaceSeries? FilteredSurfaceSeries
   {
     get => GetElement<FilteredSurfaceSeries?, DXO13DC.FilteredSurfaceSeries>(ref _FilteredSurfaceSeries, GetBackstageElement());
-    set => UpdateField(ref _FilteredSurfaceSeries, value);
+    set => SetProperty(ref _FilteredSurfaceSeries, value);
   }
   private FilteredSurfaceSeries? _FilteredSurfaceSeries;
 }

@@ -16,7 +16,7 @@ public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProp
   public Int32? Angle
   {
     get => GetProperty(ref _Angle, GetBackstageElement()?.Angle);
-    set => UpdateField(ref _Angle, value);
+    set => SetProperty(ref _Angle, value);
   }
   private Int32? _Angle;
 
@@ -28,7 +28,7 @@ public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProp
   public Boolean? Scaled
   {
     get => GetProperty(ref _Scaled, GetBackstageElement()?.Scaled);
-    set => UpdateField(ref _Scaled, value);
+    set => SetProperty(ref _Scaled, value);
   }
   private Boolean? _Scaled;
 }

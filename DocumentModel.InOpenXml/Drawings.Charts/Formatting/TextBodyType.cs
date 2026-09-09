@@ -16,7 +16,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   public BodyProperties? BodyProperties
   {
     get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
-    set => UpdateField(ref _BodyProperties, value);
+    set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
 
@@ -28,7 +28,7 @@ public partial class TextBodyType: ModelElement<DXDC.TextBodyType>
   public ListStyle? ListStyle
   {
     get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
-    set => UpdateField(ref _ListStyle, value);
+    set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
 }

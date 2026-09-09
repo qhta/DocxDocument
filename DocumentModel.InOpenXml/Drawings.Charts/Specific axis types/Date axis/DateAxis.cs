@@ -15,7 +15,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public bool? AutoLabeled
   {
     get => GetElement<bool?, DXDC.AutoLabeled>(ref _AutoLabeled, GetBackstageElement());
-    set => UpdateField(ref _AutoLabeled, value);
+    set => SetProperty(ref _AutoLabeled, value);
   }
   private bool? _AutoLabeled;
 
@@ -27,7 +27,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public UInt16? LabelOffset
   {
     get => GetElement<UInt16?, DXDC.LabelOffset>(ref _LabelOffset, GetBackstageElement());
-    set => UpdateField(ref _LabelOffset, value);
+    set => SetProperty(ref _LabelOffset, value);
   }
   private UInt16? _LabelOffset;
 
@@ -39,7 +39,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public TimeUnit? BaseTimeUnit
   {
     get => GetElement<TimeUnit?, DXDC.BaseTimeUnit>(ref _BaseTimeUnit, GetBackstageElement());
-    set => UpdateField(ref _BaseTimeUnit, value);
+    set => SetProperty(ref _BaseTimeUnit, value);
   }
   private TimeUnit? _BaseTimeUnit;
 
@@ -51,7 +51,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public Double? MajorUnit
   {
     get => GetElement<Double?, DXDC.MajorUnit>(ref _MajorUnit, GetBackstageElement());
-    set => UpdateField(ref _MajorUnit, value);
+    set => SetProperty(ref _MajorUnit, value);
   }
   private Double? _MajorUnit;
 
@@ -63,7 +63,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public TimeUnit? MajorTimeUnit
   {
     get => GetElement<TimeUnit?, DXDC.MajorTimeUnit>(ref _MajorTimeUnit, GetBackstageElement());
-    set => UpdateField(ref _MajorTimeUnit, value);
+    set => SetProperty(ref _MajorTimeUnit, value);
   }
   private TimeUnit? _MajorTimeUnit;
 
@@ -75,7 +75,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public Double? MinorUnit
   {
     get => GetElement<Double?, DXDC.MinorUnit>(ref _MinorUnit, GetBackstageElement());
-    set => UpdateField(ref _MinorUnit, value);
+    set => SetProperty(ref _MinorUnit, value);
   }
   private Double? _MinorUnit;
 
@@ -87,7 +87,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public TimeUnit? MinorTimeUnit
   {
     get => GetElement<TimeUnit?, DXDC.MinorTimeUnit>(ref _MinorTimeUnit, GetBackstageElement());
-    set => UpdateField(ref _MinorTimeUnit, value);
+    set => SetProperty(ref _MinorTimeUnit, value);
   }
   private TimeUnit? _MinorTimeUnit;
 
@@ -99,7 +99,7 @@ public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
   public DateAxExtensionList? DateAxExtensionList
   {
     get => GetElement<DateAxExtensionList?, DXDC.DateAxExtensionList>(ref _DateAxExtensionList, GetBackstageElement());
-    set => UpdateField(ref _DateAxExtensionList, value);
+    set => SetProperty(ref _DateAxExtensionList, value);
   }
   private DateAxExtensionList? _DateAxExtensionList;
 }

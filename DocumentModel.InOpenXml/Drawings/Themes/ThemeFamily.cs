@@ -25,7 +25,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -37,7 +37,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -49,7 +49,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public string? Vid
   {
     get => GetProperty(ref _Vid, GetBackstageElement()?.Vid);
-    set => UpdateField(ref _Vid, value);
+    set => SetProperty(ref _Vid, value);
   }
   private string? _Vid;
 
@@ -61,7 +61,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

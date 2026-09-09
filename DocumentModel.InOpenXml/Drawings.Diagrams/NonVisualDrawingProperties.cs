@@ -15,7 +15,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public UInt32? Id
  {
    get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
-   set => UpdateField(ref _Id, value);
+   set => SetProperty(ref _Id, value);
  }
  private UInt32? _Id;
 
@@ -27,7 +27,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public string? Name
  {
    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-   set => UpdateField(ref _Name, value);
+   set => SetProperty(ref _Name, value);
  }
  private string? _Name;
 
@@ -39,7 +39,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public string? Description
  {
    get => GetProperty(ref _Description, GetBackstageElement()?.Description);
-   set => UpdateField(ref _Description, value);
+   set => SetProperty(ref _Description, value);
  }
  private string? _Description;
 
@@ -51,7 +51,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public bool? Hidden
  {
    get => GetProperty<bool>(ref _Hidden, GetBackstageElement()?.Hidden);
-   set => UpdateField(ref _Hidden, value);
+   set => SetProperty(ref _Hidden, value);
  }
  private bool? _Hidden;
 
@@ -63,7 +63,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public string? Title
  {
    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-   set => UpdateField(ref _Title, value);
+   set => SetProperty(ref _Title, value);
  }
  private string? _Title;
 
@@ -75,7 +75,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public HyperlinkOnClick? HyperlinkOnClick
  {
    get => GetProperty<HyperlinkOnClick>(ref _HyperlinkOnClick, GetBackstageElement()?.HyperlinkOnClick);
-   set => UpdateField(ref _HyperlinkOnClick, value);
+   set => SetProperty(ref _HyperlinkOnClick, value);
  }
  private HyperlinkOnClick? _HyperlinkOnClick;
 
@@ -87,7 +87,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public HyperlinkOnHover? HyperlinkOnHover
  {
    get => GetProperty<HyperlinkOnHover>(ref _HyperlinkOnHover, GetBackstageElement()?.HyperlinkOnHover);
-   set => UpdateField(ref _HyperlinkOnHover, value);
+   set => SetProperty(ref _HyperlinkOnHover, value);
  }
  private HyperlinkOnHover? _HyperlinkOnHover;
 
@@ -99,7 +99,7 @@ public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.Op
  public NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
  {
    get => GetProperty<NonVisualDrawingPropertiesExtensionList>(ref _NonVisualDrawingPropertiesExtensionList, GetBackstageElement()?.NonVisualDrawingPropertiesExtensionList);
-   set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value);
+   set => SetProperty(ref _NonVisualDrawingPropertiesExtensionList, value);
  }
  private NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }

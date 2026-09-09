@@ -13,7 +13,7 @@ public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelEle
   public GroupShapeLocks? GroupShapeLocks
   {
     get => GetProperty(ref _GroupShapeLocks, GetBackstageElement()?.GroupShapeLocks);
-    set => UpdateField(ref _GroupShapeLocks, value);
+    set => SetProperty(ref _GroupShapeLocks, value);
   }
   private GroupShapeLocks? _GroupShapeLocks;
 
@@ -25,7 +25,7 @@ public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelEle
   public NonVisualGroupDrawingShapePropsExtensionList? NonVisualGroupDrawingShapePropsExtensionList
   {
     get => GetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, GetBackstageElement()?.NonVisualGroupDrawingShapePropsExtensionList);
-    set => UpdateField(ref _NonVisualGroupDrawingShapePropsExtensionList, value);
+    set => SetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, value);
   }
   private NonVisualGroupDrawingShapePropsExtensionList? _NonVisualGroupDrawingShapePropsExtensionList;
 }

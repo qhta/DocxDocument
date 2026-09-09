@@ -15,7 +15,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   public TableCellBorders? TableCellBorders
   {
     get => GetElement<TableCellBorders?, DXW.TableCellBorders>(ref _TableCellBorders, GetBackstageElement());
-    set => UpdateField(ref _TableCellBorders, value);
+    set => SetProperty(ref _TableCellBorders, value);
   }
   private TableCellBorders? _TableCellBorders;
 
@@ -27,7 +27,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   public Shading? Shading
   {
     get => GetElement<Shading?, DXW.Shading>(ref _Shading, GetBackstageElement());
-    set => UpdateField(ref _Shading, value);
+    set => SetProperty(ref _Shading, value);
   }
   private Shading? _Shading;
 
@@ -39,7 +39,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   public bool? NoWrap
   {
     get => GetElement<bool?, DXW.NoWrap>(ref _NoWrap, GetBackstageElement());
-    set => UpdateField(ref _NoWrap, value);
+    set => SetProperty(ref _NoWrap, value);
   }
   private bool? _NoWrap;
 
@@ -51,7 +51,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   public TableCellMargin? TableCellMargin
   {
     get => GetElement<TableCellMargin?, DXW.TableCellMargin>(ref _TableCellMargin, GetBackstageElement());
-    set => UpdateField(ref _TableCellMargin, value);
+    set => SetProperty(ref _TableCellMargin, value);
   }
   private TableCellMargin? _TableCellMargin;
 
@@ -63,7 +63,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   public TableVerticalAlignment? TableCellVerticalAlignment
   {
     get => GetElement<TableVerticalAlignment?, DXW.TableCellVerticalAlignment>(ref _TableCellVerticalAlignment, GetBackstageElement());
-    set => UpdateField(ref _TableCellVerticalAlignment, value);
+    set => SetProperty(ref _TableCellVerticalAlignment, value);
   }
   private TableVerticalAlignment? _TableCellVerticalAlignment;
 }

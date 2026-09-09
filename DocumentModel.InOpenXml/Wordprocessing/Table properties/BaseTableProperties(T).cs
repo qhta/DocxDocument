@@ -14,7 +14,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public TableRowAlignment? TableJustification
   {
     get => GetProperty(ref _TableJustification, GetBackstageElement(),"TableJustification");
-    set => UpdateField(ref _TableJustification, value);
+    set => SetProperty(ref _TableJustification, value);
   }
   private TableRowAlignment? _TableJustification;
 
@@ -26,7 +26,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public TableMeasure? TableIndentation
   {
     get => GetProperty(ref _TableIndentation, GetBackstageElement(),"TableIndentation");
-    set => UpdateField(ref _TableIndentation, value);
+    set => SetProperty(ref _TableIndentation, value);
   }
   private TableMeasure? _TableIndentation;
 
@@ -38,7 +38,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public TableCellMargin? DefaultTableCellMargin
   {
     get => GetElement<TableCellMargin?, DXW.TableCellSpacing>(ref _DefaultTableCellMargin, GetBackstageElement());
-    set => UpdateField(ref _DefaultTableCellMargin, value);
+    set => SetProperty(ref _DefaultTableCellMargin, value);
   }
   private TableCellMargin? _DefaultTableCellMargin;
 
@@ -50,7 +50,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public TableMeasure? TableCellSpacing
   {
     get => GetProperty(ref _TableCellSpacing, GetBackstageElement(),"TableCellSpacing");
-    set => UpdateField(ref _TableCellSpacing, value);
+    set => SetProperty(ref _TableCellSpacing, value);
   }
   private TableMeasure? _TableCellSpacing;
 
@@ -62,7 +62,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public TableBorders? TableBorders
   {
     get => GetProperty(ref _TableBorders, GetBackstageElement(),"TableBorders");
-    set => UpdateField(ref _TableBorders, value);
+    set => SetProperty(ref _TableBorders, value);
   }
   private TableBorders? _TableBorders;
 
@@ -74,7 +74,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   public Shading? Shading
   {
     get => GetProperty(ref _Shading, GetBackstageElement(),"Shading");
-    set => UpdateField(ref _Shading, value);
+    set => SetProperty(ref _Shading, value);
   }
   private Shading? _Shading;
 }

@@ -28,7 +28,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public SidePos? Pos
   {
     get => GetProperty<SidePos>(ref _Pos, GetBackstageElement()?.Pos);
-    set => UpdateField(ref _Pos, value);
+    set => SetProperty(ref _Pos, value);
   }
   private SidePos? _Pos;
 
@@ -40,7 +40,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public PosAlign? Align
   {
     get => GetProperty<PosAlign>(ref _Align, GetBackstageElement()?.Align);
-    set => UpdateField(ref _Align, value);
+    set => SetProperty(ref _Align, value);
   }
   private PosAlign? _Align;
 
@@ -52,7 +52,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public bool? Overlay
   {
     get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
-    set => UpdateField(ref _Overlay, value);
+    set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
 
@@ -64,7 +64,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public Text? Text
   {
     get => GetProperty<Text>(ref _Text, GetBackstageElement()?.Text);
-    set => UpdateField(ref _Text, value);
+    set => SetProperty(ref _Text, value);
   }
   private Text? _Text;
 
@@ -76,7 +76,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -88,7 +88,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public TxPrTextBody? TxPrTextBody
   {
     get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
-    set => UpdateField(ref _TxPrTextBody, value);
+    set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
 
@@ -100,7 +100,7 @@ public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

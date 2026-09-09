@@ -17,7 +17,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
     get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageElement()?.HyperlinkSound);
-    set => UpdateField(ref _HyperlinkSound, value);
+    set => SetProperty(ref _HyperlinkSound, value);
   }
   private EmbeddedWavAudioFileType? _HyperlinkSound;
 
@@ -29,7 +29,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
     get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageElement()?.HyperlinkExtensionList);
-    set => UpdateField(ref _HyperlinkExtensionList, value);
+    set => SetProperty(ref _HyperlinkExtensionList, value);
   }
   private HyperlinkExtensionList? _HyperlinkExtensionList;
 }

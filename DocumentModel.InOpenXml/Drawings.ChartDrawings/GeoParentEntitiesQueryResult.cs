@@ -38,7 +38,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   public GeoParentEntitiesQuery? GeoParentEntitiesQuery
   {
     get => GetProperty<GeoParentEntitiesQuery>(ref _GeoParentEntitiesQuery, GetBackstageElement()?.GeoParentEntitiesQuery);
-    set => UpdateField(ref _GeoParentEntitiesQuery, value);
+    set => SetProperty(ref _GeoParentEntitiesQuery, value);
   }
   private GeoParentEntitiesQuery? _GeoParentEntitiesQuery;
 
@@ -50,7 +50,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   public GeoEntity? GeoEntity
   {
     get => GetProperty<GeoEntity>(ref _GeoEntity, GetBackstageElement()?.GeoEntity);
-    set => UpdateField(ref _GeoEntity, value);
+    set => SetProperty(ref _GeoEntity, value);
   }
   private GeoEntity? _GeoEntity;
 
@@ -62,7 +62,7 @@ public partial class GeoParentEntitiesQueryResult: ModelElement<DXO16DCD.GeoPare
   public GeoParentEntity? GeoParentEntity
   {
     get => GetProperty<GeoParentEntity>(ref _GeoParentEntity, GetBackstageElement()?.GeoParentEntity);
-    set => UpdateField(ref _GeoParentEntity, value);
+    set => SetProperty(ref _GeoParentEntity, value);
   }
   private GeoParentEntity? _GeoParentEntity;
 }

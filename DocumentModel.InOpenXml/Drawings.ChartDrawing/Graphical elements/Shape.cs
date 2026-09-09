@@ -25,7 +25,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public string? Macro
   {
     get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
-    set => UpdateField(ref _Macro, value);
+    set => SetProperty(ref _Macro, value);
   }
   private string? _Macro;
 
@@ -37,7 +37,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public string? TextLink
   {
     get => GetProperty(ref _TextLink, GetBackstageElement()?.TextLink);
-    set => UpdateField(ref _TextLink, value);
+    set => SetProperty(ref _TextLink, value);
   }
   private string? _TextLink;
 
@@ -49,7 +49,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public bool? LockText
   {
     get => GetProperty<bool>(ref _LockText, GetBackstageElement()?.LockText);
-    set => UpdateField(ref _LockText, value);
+    set => SetProperty(ref _LockText, value);
   }
   private bool? _LockText;
 
@@ -61,7 +61,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public bool? Published
   {
     get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
-    set => UpdateField(ref _Published, value);
+    set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
 
@@ -74,7 +74,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   {
     get => GetElement<NonVisualShapeProperties, DXDCD.NonVisualShapeProperties>(
       ref _NonVisualShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _NonVisualShapeProperties, value);
+    set => SetProperty(ref _NonVisualShapeProperties, value);
   }
   private NonVisualShapeProperties? _NonVisualShapeProperties;
 
@@ -86,7 +86,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public ShapeProperties? ShapeProperties
   {
     get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -98,7 +98,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public Style? Style
   {
     get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
-    set => UpdateField(ref _Style, value);
+    set => SetProperty(ref _Style, value);
   }
   private Style? _Style;
 
@@ -110,7 +110,7 @@ public partial class Shape: ModelElement<DXDCD.Shape>
   public TextBody? TextBody
   {
     get => GetElement<TextBody, DXDCD.TextBody>(ref _TextBody, GetBackstageElement());
-    set => UpdateField(ref _TextBody, value);
+    set => SetProperty(ref _TextBody, value);
   }
   private TextBody? _TextBody;
 }

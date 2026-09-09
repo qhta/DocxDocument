@@ -52,7 +52,7 @@ public partial class VmlColor : ModelElement
   public HexColor? Value
   {
     get => _Value;
-    set => UpdateField(ref _Value, value);
+    set => SetProperty(ref _Value, value);
   }
   private HexColor? _Value;
 
@@ -65,7 +65,7 @@ public partial class VmlColor : ModelElement
   public string? Name
   {
     get => _Name;
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 

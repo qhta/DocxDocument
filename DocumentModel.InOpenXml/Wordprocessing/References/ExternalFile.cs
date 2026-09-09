@@ -87,7 +87,7 @@ public abstract partial class ExternalFile<T> : RelationshipType<DXW.Relationshi
   public string? Uri
   {
     get => _Uri;
-    set => UpdateField(ref _Uri, value);
+    set => SetProperty(ref _Uri, value);
   }
   private string? _Uri;
 

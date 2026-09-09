@@ -38,7 +38,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   public string? EntityName
   {
     get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
-    set => UpdateField(ref _EntityName, value);
+    set => SetProperty(ref _EntityName, value);
   }
   private string? _EntityName;
 
@@ -50,7 +50,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   public string? EntityId
   {
     get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
-    set => UpdateField(ref _EntityId, value);
+    set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;
 
@@ -62,7 +62,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   public EntityTypeEnum? EntityType
   {
     get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
-    set => UpdateField(ref _EntityType, value);
+    set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;
 }

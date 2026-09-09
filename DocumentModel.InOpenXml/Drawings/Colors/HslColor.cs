@@ -20,7 +20,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   public Degrees? Hue
   {
     get => GetProperty<Degrees>(ref _Hue, GetBackstageElement()?.HueValue);
-    set => UpdateField(ref _Hue, value);
+    set => SetProperty(ref _Hue, value);
   }
   private Degrees? _Hue;
 
@@ -36,7 +36,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   public Percentage? Saturation
   {
     get => GetProperty<Percentage>(ref _Saturation, GetBackstageElement()?.SatValue);
-    set => UpdateField(ref _Saturation, value);
+    set => SetProperty(ref _Saturation, value);
   }
   private Percentage? _Saturation;
 
@@ -52,7 +52,7 @@ public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColo
   public Percentage? Luminance
   {
     get => GetProperty<Percentage>(ref _Luminance, GetBackstageElement()?.LumValue);
-    set => UpdateField(ref _Luminance, value);
+    set => SetProperty(ref _Luminance, value);
   }
   private Percentage? _Luminance;
 }

@@ -13,7 +13,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   public ReferenceType? Type
   {
     get => GetProperty(ref _type, GetBackstageElement(), "Type");
-    set => UpdateField(ref _type, value);
+    set => SetProperty(ref _type, value);
   }
   private ReferenceType? _type;
 
@@ -25,7 +25,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   public bool? CustomMarkFollows
   {
     get => GetProperty(ref _CustomMarkFollows, GetBackstageElement(), "CustomMarkFollows");
-    set => UpdateField(ref _CustomMarkFollows, value);
+    set => SetProperty(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;
 
@@ -37,7 +37,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   public long? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement(), "Id");
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private long? _Id;
 }

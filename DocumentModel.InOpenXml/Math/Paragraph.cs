@@ -18,7 +18,7 @@ public partial class Paragraph : ModelElementWithItems<DXM.Paragraph>, ICommonMa
   public ParagraphProperties? ParagraphProperties
   {
     get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties);
-    set => UpdateField(ref _ParagraphProperties, value);
+    set => SetProperty(ref _ParagraphProperties, value);
   }
   private ParagraphProperties? _ParagraphProperties;
 }

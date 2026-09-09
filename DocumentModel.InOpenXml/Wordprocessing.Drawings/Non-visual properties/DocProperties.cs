@@ -19,7 +19,7 @@ public partial class
   public uint? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private uint? _Id;
 
@@ -31,7 +31,7 @@ public partial class
   public string? Name
   {
     get => GetProperty(ref _Name, GetBackstageElement()?.Name);
-    set => UpdateField(ref _Name, value);
+    set => SetProperty(ref _Name, value);
   }
   private string? _Name;
 
@@ -43,7 +43,7 @@ public partial class
   public string? Description
   {
     get => GetProperty(ref _Description, GetBackstageElement()?.Description);
-    set => UpdateField(ref _Description, value);
+    set => SetProperty(ref _Description, value);
   }
   private string? _Description;
 
@@ -55,7 +55,7 @@ public partial class
   public bool? Hidden
   {
     get => GetProperty(ref _Hidden, GetBackstageElement()?.Hidden);
-    set => UpdateField(ref _Hidden, value);
+    set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
 
@@ -67,7 +67,7 @@ public partial class
   public string? Title
   {
     get => GetProperty(ref _Title, GetBackstageElement()?.Title);
-    set => UpdateField(ref _Title, value);
+    set => SetProperty(ref _Title, value);
   }
   private string? _Title;
 
@@ -79,7 +79,7 @@ public partial class
   public DMD.HyperlinkOnClick? HyperlinkOnClick
   {
     get => GetProperty(ref _HyperlinkOnClick, GetBackstageElement(), "HyperlinkOnClick");
-    set => UpdateField(ref _HyperlinkOnClick, value);
+    set => SetProperty(ref _HyperlinkOnClick, value);
   }
   private DMD.HyperlinkOnClick? _HyperlinkOnClick;
 
@@ -91,7 +91,7 @@ public partial class
   public DMD.HyperlinkOnHover? HyperlinkOnHover
   {
     get => GetProperty(ref _HyperlinkOnHover, GetBackstageElement(), "HyperlinkOnHover");
-    set => UpdateField(ref _HyperlinkOnHover, value);
+    set => SetProperty(ref _HyperlinkOnHover, value);
   }
   private DMD.HyperlinkOnHover? _HyperlinkOnHover;
 
@@ -103,7 +103,7 @@ public partial class
   public DMD.NonVisualDrawingPropertiesExtensionList? NonVisualDrawingPropertiesExtensionList
   {
     get => GetProperty(ref _NonVisualDrawingPropertiesExtensionList, GetBackstageElement(), "NonVisualDrawingPropertiesExtensionList");
-    set => UpdateField(ref _NonVisualDrawingPropertiesExtensionList, value);
+    set => SetProperty(ref _NonVisualDrawingPropertiesExtensionList, value);
   }
   private DMD.NonVisualDrawingPropertiesExtensionList? _NonVisualDrawingPropertiesExtensionList;
 }   

@@ -15,7 +15,7 @@ public partial class Blend : ModelElement<DXD.Blend>
  public BlendMode? BlendMode
  {
    get => GetProperty<BlendMode>(ref _BlendMode, GetBackstageElement()?.BlendMode);
-   set => UpdateField(ref _BlendMode, value);
+   set => SetProperty(ref _BlendMode, value);
  }
  private BlendMode? _BlendMode;
 
@@ -27,7 +27,7 @@ public partial class Blend : ModelElement<DXD.Blend>
  public EffectContainer? EffectContainer
  {
    get => GetProperty<EffectContainer>(ref _EffectContainer, GetBackstageElement()?.EffectContainer);
-   set => UpdateField(ref _EffectContainer, value);
+   set => SetProperty(ref _EffectContainer, value);
  }
  private EffectContainer? _EffectContainer;
 }

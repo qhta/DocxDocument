@@ -32,7 +32,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   public UInt32? Idx
   {
     get => GetProperty<uint>(ref _Idx, GetBackstageElement()?.Idx);
-    set => UpdateField(ref _Idx, value);
+    set => SetProperty(ref _Idx, value);
   }
   private UInt32? _Idx;
 
@@ -44,7 +44,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   public ShapeProperties? ShapeProperties
   {
     get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
-    set => UpdateField(ref _ShapeProperties, value);
+    set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
 
@@ -56,7 +56,7 @@ public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
   public IExtensionList? ExtensionList
   {
     get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }

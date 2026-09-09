@@ -16,7 +16,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  public FullReference? FullReference
  {
    get => GetElement<FullReference?, DXO13DC.FullReference>(ref _FullReference, GetBackstageElement());
-   set => UpdateField(ref _FullReference, value);
+   set => SetProperty(ref _FullReference, value);
  }
  private FullReference? _FullReference;
 
@@ -28,7 +28,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  public LevelReference? LevelReference
  {
    get => GetElement<LevelReference?, DXO13DC.LevelReference>(ref _LevelReference, GetBackstageElement());
-   set => UpdateField(ref _LevelReference, value);
+   set => SetProperty(ref _LevelReference, value);
  }
  private LevelReference? _LevelReference;
 
@@ -40,7 +40,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
  public FormulaReference? FormulaReference
  {
    get => GetElement<FormulaReference?, DXO13DC.FormulaReference>(ref _FormulaReference, GetBackstageElement());
-   set => UpdateField(ref _FormulaReference, value);
+   set => SetProperty(ref _FormulaReference, value);
  }
  private FormulaReference? _FormulaReference;
 }

@@ -32,7 +32,7 @@ public partial class ContextMenu: ModelElement<DXO10CUI.ContextMenu>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 }

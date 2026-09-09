@@ -184,6 +184,8 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
       if (!AcceptSourceItem(openXmlItem))
         continue;
       var modelItemType = GetTargetModelItemType(openXmlItem);
+      if (modelItemType == null)
+        throw new ApplicationException($"Model item type unknown for {openXmlItem}");
       var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
       if (modelItem is not ItemType item)
         throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
@@ -310,6 +312,8 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
           break;
         var openXmlItem = sourceArray[i];
         var modelItemType = GetTargetModelItemType(openXmlItem);
+        if (modelItemType == null)
+          throw new ApplicationException($"Model item type unknown when converting from {openXmlItem}");
         //Debug.WriteLine($"TryLazyLoad {openXmlItem.LocalName}, {modelItemType}, {justLoading}");
         var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
         if (modelItem is ItemType item)
@@ -319,6 +323,7 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
         else
         {
           throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {modelItemType.Name}");
+
         }
       }
       SetIsLoaded(i == sourceArray.Length);
@@ -333,7 +338,7 @@ public partial class ModelElementCollection<ItemType> : ElementCollection<ItemTy
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement to get the target model item type for.</param>
   /// <returns>The target model item type.  </returns>
-  public virtual Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
+  public virtual Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
 
   /// <summary>
   /// Checks if the specified OpenXmlElement should be accepted as a valid source item for this collection.

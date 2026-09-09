@@ -15,7 +15,7 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  public int? StyleMatrixIndex
  {
    get => GetProperty(ref _StyleMatrixIndex, GetBackstageElement()?.Index);
-   set => UpdateField(ref _StyleMatrixIndex, value);
+   set => SetProperty(ref _StyleMatrixIndex, value);
  }
  private int? _StyleMatrixIndex;
 
@@ -27,7 +27,7 @@ public partial class LineReference : ModelElement<DXD.LineReference>
  public ColorType? Color
  {
    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
-   set => UpdateField(ref _Color, value);
+   set => SetProperty(ref _Color, value);
  }
  private ColorType? _Color;
 }

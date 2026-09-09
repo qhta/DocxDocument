@@ -26,7 +26,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public Size? Size
   {
     get => GetProperty<Size>(ref _Size, GetBackstageElement()?.Size);
-    set => UpdateField(ref _Size, value);
+    set => SetProperty(ref _Size, value);
   }
   private Size? _Size;
 
@@ -38,7 +38,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? GetSize
   {
     get => GetProperty(ref _GetSize, GetBackstageElement()?.GetSize);
-    set => UpdateField(ref _GetSize, value);
+    set => SetProperty(ref _GetSize, value);
   }
   private String? _GetSize;
 
@@ -50,7 +50,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public Boolean? Enabled
   {
     get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
-    set => UpdateField(ref _Enabled, value);
+    set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
 
@@ -62,7 +62,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? GetEnabled
   {
     get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
-    set => UpdateField(ref _GetEnabled, value);
+    set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
 
@@ -74,7 +74,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private String? _Id;
 
@@ -86,7 +86,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? QualifiedId
   {
     get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
-    set => UpdateField(ref _QualifiedId, value);
+    set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
 
@@ -98,7 +98,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? Tag
   {
     get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
-    set => UpdateField(ref _Tag, value);
+    set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
 
@@ -110,7 +110,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? IdMso
   {
     get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
-    set => UpdateField(ref _IdMso, value);
+    set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
 
@@ -122,7 +122,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? InsertAfterMso
   {
     get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
-    set => UpdateField(ref _InsertAfterMso, value);
+    set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
 
@@ -134,7 +134,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? InsertBeforeMso
   {
     get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
-    set => UpdateField(ref _InsertBeforeMso, value);
+    set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
 
@@ -146,7 +146,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? InsertAfterQualifiedId
   {
     get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
-    set => UpdateField(ref _InsertAfterQualifiedId, value);
+    set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
 
@@ -158,7 +158,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? InsertBeforeQualifiedId
   {
     get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
-    set => UpdateField(ref _InsertBeforeQualifiedId, value);
+    set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
 
@@ -170,7 +170,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public Boolean? Visible
   {
     get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
-    set => UpdateField(ref _Visible, value);
+    set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
 
@@ -182,7 +182,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? GetVisible
   {
     get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
-    set => UpdateField(ref _GetVisible, value);
+    set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
 
@@ -194,7 +194,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? Keytip
   {
     get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
-    set => UpdateField(ref _Keytip, value);
+    set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
 
@@ -206,7 +206,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? GetKeytip
   {
     get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
-    set => UpdateField(ref _GetKeytip, value);
+    set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
 
@@ -218,7 +218,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public Boolean? ShowLabel
   {
     get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
-    set => UpdateField(ref _ShowLabel, value);
+    set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
 
@@ -230,7 +230,7 @@ public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
   public String? GetShowLabel
   {
     get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
-    set => UpdateField(ref _GetShowLabel, value);
+    set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
 }

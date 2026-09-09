@@ -17,7 +17,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
     get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
-    set => UpdateField(ref _GroupShapeNonVisualProperties, value);
+    set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
 
@@ -29,7 +29,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
-    set => UpdateField(ref _GroupShapeProperties, value);
+    set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
 
@@ -41,7 +41,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public Shape? Shape
   {
     get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageElement());
-    set => UpdateField(ref _Shape, value);
+    set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
 
@@ -53,7 +53,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public GroupShape? GroupShape
   {
     get => GetElement<GroupShape?, DXOD.GroupShape>(ref _GroupShape, GetBackstageElement());
-    set => UpdateField(ref _GroupShape, value);
+    set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
 
@@ -65,7 +65,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

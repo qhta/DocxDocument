@@ -16,7 +16,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoGrouping
   {
     get => GetProperty<bool>(ref _NoGrouping, GetBackstageElement()?.NoGrouping);
-    set => UpdateField(ref _NoGrouping, value);
+    set => SetProperty(ref _NoGrouping, value);
   }
   private bool? _NoGrouping;
 
@@ -28,7 +28,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoSelection
   {
     get => GetProperty<bool>(ref _NoSelection, GetBackstageElement()?.NoSelection);
-    set => UpdateField(ref _NoSelection, value);
+    set => SetProperty(ref _NoSelection, value);
   }
   private bool? _NoSelection;
 
@@ -40,7 +40,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoRotation
   {
     get => GetProperty<bool>(ref _NoRotation, GetBackstageElement()?.NoRotation);
-    set => UpdateField(ref _NoRotation, value);
+    set => SetProperty(ref _NoRotation, value);
   }
   private bool? _NoRotation;
 
@@ -52,7 +52,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoChangeAspect
   {
     get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageElement()?.NoChangeAspect);
-    set => UpdateField(ref _NoChangeAspect, value);
+    set => SetProperty(ref _NoChangeAspect, value);
   }
   private bool? _NoChangeAspect;
 
@@ -64,7 +64,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoMove
   {
     get => GetProperty<bool>(ref _NoMove, GetBackstageElement()?.NoMove);
-    set => UpdateField(ref _NoMove, value);
+    set => SetProperty(ref _NoMove, value);
   }
   private bool? _NoMove;
 
@@ -76,7 +76,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoResize
   {
     get => GetProperty<bool>(ref _NoResize, GetBackstageElement()?.NoResize);
-    set => UpdateField(ref _NoResize, value);
+    set => SetProperty(ref _NoResize, value);
   }
   private bool? _NoResize;
 
@@ -88,7 +88,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoEditPoints
   {
     get => GetProperty<bool>(ref _NoEditPoints, GetBackstageElement()?.NoEditPoints);
-    set => UpdateField(ref _NoEditPoints, value);
+    set => SetProperty(ref _NoEditPoints, value);
   }
   private bool? _NoEditPoints;
 
@@ -100,7 +100,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoAdjustHandles
   {
     get => GetProperty<bool>(ref _NoAdjustHandles, GetBackstageElement()?.NoAdjustHandles);
-    set => UpdateField(ref _NoAdjustHandles, value);
+    set => SetProperty(ref _NoAdjustHandles, value);
   }
   private bool? _NoAdjustHandles;
 
@@ -112,7 +112,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoChangeArrowheads
   {
     get => GetProperty<bool>(ref _NoChangeArrowheads, GetBackstageElement()?.NoChangeArrowheads);
-    set => UpdateField(ref _NoChangeArrowheads, value);
+    set => SetProperty(ref _NoChangeArrowheads, value);
   }
   private bool? _NoChangeArrowheads;
 
@@ -124,7 +124,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoChangeShapeType
   {
     get => GetProperty<bool>(ref _NoChangeShapeType, GetBackstageElement()?.NoChangeShapeType);
-    set => UpdateField(ref _NoChangeShapeType, value);
+    set => SetProperty(ref _NoChangeShapeType, value);
   }
   private bool? _NoChangeShapeType;
 
@@ -136,7 +136,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public bool? NoTextEdit
   {
     get => GetProperty<bool>(ref _NoTextEdit, GetBackstageElement()?.NoTextEdit);
-    set => UpdateField(ref _NoTextEdit, value);
+    set => SetProperty(ref _NoTextEdit, value);
   }
   private bool? _NoTextEdit;
 
@@ -148,7 +148,7 @@ public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>, IExtendableElemen
   public ExtensionList? ExtensionList
   {
     get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
-    set => UpdateField(ref _ExtensionList, value);
+    set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }

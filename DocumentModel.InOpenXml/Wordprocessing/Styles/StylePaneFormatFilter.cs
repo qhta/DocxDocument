@@ -18,7 +18,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public HexChar? Val
   {
     get => GetProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;
 
@@ -30,7 +30,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? AllStyles
   {
     get => GetProperty<bool>(ref _AllStyles, GetBackstageElement()?.AllStyles);
-    set => UpdateField(ref _AllStyles, value);
+    set => SetProperty(ref _AllStyles, value);
   }
   private bool? _AllStyles;
 
@@ -42,7 +42,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? CustomStyles
   {
     get => GetProperty<bool>(ref _CustomStyles, GetBackstageElement()?.CustomStyles);
-    set => UpdateField(ref _CustomStyles, value);
+    set => SetProperty(ref _CustomStyles, value);
   }
   private bool? _CustomStyles;
 
@@ -54,7 +54,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? LatentStyles
   {
     get => GetProperty<bool>(ref _LatentStyles, GetBackstageElement()?.LatentStyles);
-    set => UpdateField(ref _LatentStyles, value);
+    set => SetProperty(ref _LatentStyles, value);
   }
   private bool? _LatentStyles;
 
@@ -66,7 +66,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? StylesInUse
   {
     get => GetProperty<bool>(ref _StylesInUse, GetBackstageElement()?.StylesInUse);
-    set => UpdateField(ref _StylesInUse, value);
+    set => SetProperty(ref _StylesInUse, value);
   }
   private bool? _StylesInUse;
 
@@ -78,7 +78,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? HeadingStyles
   {
     get => GetProperty<bool>(ref _HeadingStyles, GetBackstageElement()?.HeadingStyles);
-    set => UpdateField(ref _HeadingStyles, value);
+    set => SetProperty(ref _HeadingStyles, value);
   }
   private bool? _HeadingStyles;
 
@@ -90,7 +90,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? NumberingStyles
   {
     get => GetProperty<bool>(ref _NumberingStyles, GetBackstageElement()?.NumberingStyles);
-    set => UpdateField(ref _NumberingStyles, value);
+    set => SetProperty(ref _NumberingStyles, value);
   }
   private bool? _NumberingStyles;
 
@@ -102,7 +102,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? TableStyles
   {
     get => GetProperty<bool>(ref _TableStyles, GetBackstageElement()?.TableStyles);
-    set => UpdateField(ref _TableStyles, value);
+    set => SetProperty(ref _TableStyles, value);
   }
   private bool? _TableStyles;
 
@@ -114,7 +114,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? DirectFormattingOnRuns
   {
     get => GetProperty<bool>(ref _DirectFormattingOnRuns, GetBackstageElement()?.DirectFormattingOnRuns);
-    set => UpdateField(ref _DirectFormattingOnRuns, value);
+    set => SetProperty(ref _DirectFormattingOnRuns, value);
   }
   private bool? _DirectFormattingOnRuns;
 
@@ -126,7 +126,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? DirectFormattingOnParagraphs
   {
     get => GetProperty<bool>(ref _DirectFormattingOnParagraphs, GetBackstageElement()?.DirectFormattingOnParagraphs);
-    set => UpdateField(ref _DirectFormattingOnParagraphs, value);
+    set => SetProperty(ref _DirectFormattingOnParagraphs, value);
   }
   private bool? _DirectFormattingOnParagraphs;
 
@@ -138,7 +138,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? DirectFormattingOnNumbering
   {
     get => GetProperty<bool>(ref _DirectFormattingOnNumbering, GetBackstageElement()?.DirectFormattingOnNumbering);
-    set => UpdateField(ref _DirectFormattingOnNumbering, value);
+    set => SetProperty(ref _DirectFormattingOnNumbering, value);
   }
   private bool? _DirectFormattingOnNumbering;
 
@@ -150,7 +150,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? DirectFormattingOnTables
   {
     get => GetProperty<bool>(ref _DirectFormattingOnTables, GetBackstageElement()?.DirectFormattingOnTables);
-    set => UpdateField(ref _DirectFormattingOnTables, value);
+    set => SetProperty(ref _DirectFormattingOnTables, value);
   }
   private bool? _DirectFormattingOnTables;
 
@@ -162,7 +162,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? ClearFormatting
   {
     get => GetProperty<bool>(ref _ClearFormatting, GetBackstageElement()?.ClearFormatting);
-    set => UpdateField(ref _ClearFormatting, value);
+    set => SetProperty(ref _ClearFormatting, value);
   }
   private bool? _ClearFormatting;
 
@@ -174,7 +174,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? Top3HeadingStyles
   {
     get => GetProperty<bool>(ref _Top3HeadingStyles, GetBackstageElement()?.Top3HeadingStyles);
-    set => UpdateField(ref _Top3HeadingStyles, value);
+    set => SetProperty(ref _Top3HeadingStyles, value);
   }
   private bool? _Top3HeadingStyles;
 
@@ -186,7 +186,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? VisibleStyles
   {
     get => GetProperty<bool>(ref _VisibleStyles, GetBackstageElement()?.VisibleStyles);
-    set => UpdateField(ref _VisibleStyles, value);
+    set => SetProperty(ref _VisibleStyles, value);
   }
   private bool? _VisibleStyles;
 
@@ -198,7 +198,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   public bool? AlternateStyleNames
   {
     get => GetProperty<bool>(ref _AlternateStyleNames, GetBackstageElement()?.AlternateStyleNames);
-    set => UpdateField(ref _AlternateStyleNames, value);
+    set => SetProperty(ref _AlternateStyleNames, value);
   }
   private bool? _AlternateStyleNames;
 }

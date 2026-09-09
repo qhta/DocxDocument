@@ -16,7 +16,7 @@ public partial class FormulaReference: ModelElement<DXO13DC.FormulaReference>
   public string? SequenceOfReferences
   {
     get => GetProperty(ref _SequenceOfReferences, GetBackstageElement()?.SequenceOfReferences);
-    set => UpdateField(ref _SequenceOfReferences, value);
+    set => SetProperty(ref _SequenceOfReferences, value);
   }
   private string? _SequenceOfReferences;
 }

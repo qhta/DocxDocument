@@ -13,7 +13,7 @@ public abstract partial class DegreesTransformation<T> : ColorTransformation, ID
   public Degrees? Value
   {
     get => GetProperty<Degrees>(ref _Val, (GetBackstageObject("Value") as T), "Distance");
-    set => UpdateField(ref _Val, value);
+    set => SetProperty(ref _Val, value);
   }
   private Degrees? _Val;
 }

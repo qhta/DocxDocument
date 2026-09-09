@@ -20,7 +20,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public HeightMeasure? RowHeight
   {
     get => GetElement<HeightMeasure?, DXW.TableRowHeight>(ref _RowHeight, GetBackstageElement());
-    set => UpdateField(ref _RowHeight, value);
+    set => SetProperty(ref _RowHeight, value);
   }
   private HeightMeasure? _RowHeight;
 
@@ -32,7 +32,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public bool? CantSplit
   {
     get => GetElement<bool?, DXW.CantSplit>(ref _CantSplit, GetBackstageElement());
-    set => UpdateField(ref _CantSplit, value);
+    set => SetProperty(ref _CantSplit, value);
   }
   private bool? _CantSplit;
 
@@ -44,7 +44,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public bool? IsHeader
   {
     get => GetElement<bool?, DXW.TableHeader>(ref _IsHeader, GetBackstageElement());
-    set => UpdateField(ref _IsHeader, value);
+    set => SetProperty(ref _IsHeader, value);
   }
   private bool? _IsHeader;
 
@@ -56,7 +56,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public TableRowAlignment? RowAlignment
   {
     get => GetElement<TableRowAlignment?, DXW.Hidden>(ref _RowAlignment, GetBackstageElement());
-    set => UpdateField(ref _RowAlignment, value);
+    set => SetProperty(ref _RowAlignment, value);
   }
   private TableRowAlignment? _RowAlignment;
 
@@ -68,7 +68,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public TableMeasure? CellSpacing
   {
     get => GetElement<TableMeasure?, DXW.TableCellSpacing>(ref _CellSpacing, GetBackstageElement());
-    set => UpdateField(ref _CellSpacing, value);
+    set => SetProperty(ref _CellSpacing, value);
   }
   private TableMeasure? _CellSpacing;
 
@@ -80,7 +80,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public bool? GlyphHidden
   {
     get => GetElement<bool?, DXW.Hidden>(ref _GlyphHidden, GetBackstageElement());
-    set => UpdateField(ref _GlyphHidden, value);
+    set => SetProperty(ref _GlyphHidden, value);
   }
   private bool? _GlyphHidden;
 
@@ -92,7 +92,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public Int32? GridBefore
   {
     get => GetElement<Int32?, DXW.GridBefore>(ref _GridBefore, GetBackstageElement());
-    set => UpdateField(ref _GridBefore, value);
+    set => SetProperty(ref _GridBefore, value);
   }
   private Int32? _GridBefore;
 
@@ -104,7 +104,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public Int32? GridAfter
   {
     get => GetElement<Int32?, DXW.GridAfter>(ref _GridAfter, GetBackstageElement());
-    set => UpdateField(ref _GridAfter, value);
+    set => SetProperty(ref _GridAfter, value);
   }
   private Int32? _GridAfter;
 
@@ -116,7 +116,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public TableMeasure? WidthBefore
   {
     get => GetElement<TableMeasure?, DXW.WidthBeforeTableRow>(ref _WidthBefore, GetBackstageElement());
-    set => UpdateField(ref _WidthBefore, value);
+    set => SetProperty(ref _WidthBefore, value);
   }
   private TableMeasure? _WidthBefore;
 
@@ -128,7 +128,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public TableMeasure? WidthAfter
   {
     get => GetElement<TableMeasure?, DXW.WidthAfterTableRow>(ref _WidthAfter, GetBackstageElement());
-    set => UpdateField(ref _WidthAfter, value);
+    set => SetProperty(ref _WidthAfter, value);
   }
   private TableMeasure? _WidthAfter;
 
@@ -140,7 +140,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public string? DivId
   {
     get => GetElement<string?, DXW.DivId>(ref _DivId, GetBackstageElement());
-    set => UpdateField(ref _DivId, value);
+    set => SetProperty(ref _DivId, value);
   }
   private string? _DivId;
 
@@ -152,7 +152,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
     get => GetElement<ConditionalFormatFlags?, DXW.ConditionalFormatStyle>(ref _ConditionalFormatStyle, GetBackstageElement());
-    set => UpdateField(ref _ConditionalFormatStyle, value);
+    set => SetProperty(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 }

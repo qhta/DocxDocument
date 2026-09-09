@@ -17,7 +17,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public PageBorderZOrder? ZOrder
   {
     get => GetProperty<PageBorderZOrder>(ref _ZOrder, GetBackstageElement()?.ZOrder);
-    set => UpdateField(ref _ZOrder, value);
+    set => SetProperty(ref _ZOrder, value);
   }
   private PageBorderZOrder? _ZOrder;
 
@@ -29,7 +29,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public PageBorderDisplay? Display
   {
     get => GetProperty<PageBorderDisplay>(ref _Display, GetBackstageElement()?.Display);
-    set => UpdateField(ref _Display, value);
+    set => SetProperty(ref _Display, value);
   }
   private PageBorderDisplay? _Display;
 
@@ -41,7 +41,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public PageBorderOffset? OffsetFrom
   {
     get => GetProperty<PageBorderOffset>(ref _OffsetFrom, GetBackstageElement()?.OffsetFrom);
-    set => UpdateField(ref _OffsetFrom, value);
+    set => SetProperty(ref _OffsetFrom, value);
   }
   private PageBorderOffset? _OffsetFrom;
 
@@ -53,7 +53,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public Border? TopBorder
   {
     get => GetProperty<Border>(ref _TopBorder, GetBackstageElement()?.TopBorder);
-    set => UpdateField(ref _TopBorder, value);
+    set => SetProperty(ref _TopBorder, value);
   }
   private Border? _TopBorder;
 
@@ -65,7 +65,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public Border? LeftBorder
   {
     get => GetProperty<Border>(ref _LeftBorder, GetBackstageElement()?.LeftBorder);
-    set => UpdateField(ref _LeftBorder, value);
+    set => SetProperty(ref _LeftBorder, value);
   }
   private Border? _LeftBorder;
 
@@ -77,7 +77,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public Border? BottomBorder
   {
     get => GetProperty<Border>(ref _BottomBorder, GetBackstageElement()?.BottomBorder);
-    set => UpdateField(ref _BottomBorder, value);
+    set => SetProperty(ref _BottomBorder, value);
   }
   private Border? _BottomBorder;
 
@@ -89,7 +89,7 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   public Border? RightBorder
   {
     get => GetProperty<Border>(ref _RightBorder, GetBackstageElement()?.RightBorder);
-    set => UpdateField(ref _RightBorder, value);
+    set => SetProperty(ref _RightBorder, value);
   }
   private Border? _RightBorder;
 }

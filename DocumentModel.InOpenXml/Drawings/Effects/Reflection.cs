@@ -16,7 +16,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int64? BlurRadius
   {
     get => GetProperty<Int64>(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
-    set => UpdateField(ref _BlurRadius, value);
+    set => SetProperty(ref _BlurRadius, value);
   }
   private Int64? _BlurRadius;
 
@@ -28,7 +28,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? StartOpacity
   {
     get => GetProperty<int>(ref _StartOpacity, GetBackstageElement()?.StartOpacity);
-    set => UpdateField(ref _StartOpacity, value);
+    set => SetProperty(ref _StartOpacity, value);
   }
   private Int32? _StartOpacity;
 
@@ -40,7 +40,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? StartPosition
   {
     get => GetProperty<int>(ref _StartPosition, GetBackstageElement()?.StartPosition);
-    set => UpdateField(ref _StartPosition, value);
+    set => SetProperty(ref _StartPosition, value);
   }
   private Int32? _StartPosition;
 
@@ -52,7 +52,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? EndAlpha
   {
     get => GetProperty<int>(ref _EndAlpha, GetBackstageElement()?.EndAlpha);
-    set => UpdateField(ref _EndAlpha, value);
+    set => SetProperty(ref _EndAlpha, value);
   }
   private Int32? _EndAlpha;
 
@@ -64,7 +64,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? EndPosition
   {
     get => GetProperty<int>(ref _EndPosition, GetBackstageElement()?.EndPosition);
-    set => UpdateField(ref _EndPosition, value);
+    set => SetProperty(ref _EndPosition, value);
   }
   private Int32? _EndPosition;
 
@@ -76,7 +76,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int64? Distance
   {
     get => GetProperty<Int64>(ref _Distance, GetBackstageElement()?.Distance);
-    set => UpdateField(ref _Distance, value);
+    set => SetProperty(ref _Distance, value);
   }
   private Int64? _Distance;
 
@@ -88,7 +88,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? Direction
   {
     get => GetProperty<int>(ref _Direction, GetBackstageElement()?.Direction);
-    set => UpdateField(ref _Direction, value);
+    set => SetProperty(ref _Direction, value);
   }
   private Int32? _Direction;
 
@@ -100,7 +100,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? FadeDirection
   {
     get => GetProperty<int>(ref _FadeDirection, GetBackstageElement()?.FadeDirection);
-    set => UpdateField(ref _FadeDirection, value);
+    set => SetProperty(ref _FadeDirection, value);
   }
   private Int32? _FadeDirection;
 
@@ -112,7 +112,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? HorizontalRatio
   {
     get => GetProperty<int>(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
-    set => UpdateField(ref _HorizontalRatio, value);
+    set => SetProperty(ref _HorizontalRatio, value);
   }
   private Int32? _HorizontalRatio;
 
@@ -124,7 +124,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? VerticalRatio
   {
     get => GetProperty<int>(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
-    set => UpdateField(ref _VerticalRatio, value);
+    set => SetProperty(ref _VerticalRatio, value);
   }
   private Int32? _VerticalRatio;
 
@@ -136,7 +136,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? HorizontalSkew
   {
     get => GetProperty<int>(ref _HorizontalSkew, GetBackstageElement()?.HorizontalSkew);
-    set => UpdateField(ref _HorizontalSkew, value);
+    set => SetProperty(ref _HorizontalSkew, value);
   }
   private Int32? _HorizontalSkew;
 
@@ -148,7 +148,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public Int32? VerticalSkew
   {
     get => GetProperty<int>(ref _VerticalSkew, GetBackstageElement()?.VerticalSkew);
-    set => UpdateField(ref _VerticalSkew, value);
+    set => SetProperty(ref _VerticalSkew, value);
   }
   private Int32? _VerticalSkew;
 
@@ -160,7 +160,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public RectangleAlignment? Alignment
   {
     get => GetProperty<RectangleAlignment>(ref _Alignment, GetBackstageElement()?.Alignment);
-    set => UpdateField(ref _Alignment, value);
+    set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;
 
@@ -172,7 +172,7 @@ public partial class Reflection: ModelElement<DXD.Reflection>
   public bool? RotateWithShape
   {
     get => GetProperty<bool>(ref _RotateWithShape, GetBackstageElement()?.RotateWithShape);
-    set => UpdateField(ref _RotateWithShape, value);
+    set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
 }

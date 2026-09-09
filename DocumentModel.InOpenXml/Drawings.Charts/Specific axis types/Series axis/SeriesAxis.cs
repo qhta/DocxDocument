@@ -16,7 +16,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   public Int32? TickLabelSkip
   {
     get => GetElement<Int32?, DXDC.TickLabelSkip>(ref _TickLabelSkip, GetBackstageElement());
-    set => UpdateField(ref _TickLabelSkip, value);
+    set => SetProperty(ref _TickLabelSkip, value);
   }
   private Int32? _TickLabelSkip;
 
@@ -28,7 +28,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   public Int32? TickMarkSkip
   {
     get => GetElement<Int32?, DXDC.TickMarkSkip>(ref _TickMarkSkip, GetBackstageElement());
-    set => UpdateField(ref _TickMarkSkip, value);
+    set => SetProperty(ref _TickMarkSkip, value);
   }
   private Int32? _TickMarkSkip;
 
@@ -40,7 +40,7 @@ public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
   public SerAxExtensionList? SerAxExtensionList
   {
     get => GetElement<SerAxExtensionList, DXDC.SerAxExtensionList>(ref _SerAxExtensionList, GetBackstageElement());
-    set => UpdateField(ref _SerAxExtensionList, value);
+    set => SetProperty(ref _SerAxExtensionList, value);
   }
   private SerAxExtensionList? _SerAxExtensionList;
 }

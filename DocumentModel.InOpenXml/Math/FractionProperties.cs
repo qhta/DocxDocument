@@ -16,7 +16,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   public FractionType? FractionType
   {
     get => GetProperty<FractionType>(ref _FractionType, GetBackstageElement()?.FractionType);
-    set => UpdateField(ref _FractionType, value);
+    set => SetProperty(ref _FractionType, value);
   }
   private FractionType? _FractionType;
 
@@ -28,7 +28,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   public ControlProperties? ControlProperties
   {
     get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
-    set => UpdateField(ref _ControlProperties, value);
+    set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }

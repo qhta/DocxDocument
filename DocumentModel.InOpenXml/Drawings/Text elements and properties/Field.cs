@@ -20,7 +20,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 
@@ -32,7 +32,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Type
   {
     get => GetProperty(ref _Type, GetBackstageElement()?.Type);
-    set => UpdateField(ref _Type, value);
+    set => SetProperty(ref _Type, value);
   }
   private string? _Type;
 
@@ -44,7 +44,7 @@ public partial class Field: ModelElement<DXD.Field>
   public RunProperties? RunProperties
   {
     get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
-    set => UpdateField(ref _RunProperties, value);
+    set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
 
@@ -56,7 +56,7 @@ public partial class Field: ModelElement<DXD.Field>
   public ParagraphProperties? ParagraphProperties
   {
     get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageElement()?.ParagraphProperties);
-    set => UpdateField(ref _ParagraphProperties, value);
+    set => SetProperty(ref _ParagraphProperties, value);
   }
   private ParagraphProperties? _ParagraphProperties;
 
@@ -68,7 +68,7 @@ public partial class Field: ModelElement<DXD.Field>
   public string? Text
   {
     get => GetProperty(ref _Text, GetBackstageElement()?.Text);
-    set => UpdateField(ref _Text, value);
+    set => SetProperty(ref _Text, value);
   }
   private string? _Text;
 }

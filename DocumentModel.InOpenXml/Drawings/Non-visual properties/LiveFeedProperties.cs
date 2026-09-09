@@ -17,7 +17,7 @@ public partial class LiveFeedProperties: ModelElement<DXO21DL.LiveFeedProperties
   public LiveFeedBackgroundProperties? LiveFeedBackgroundProperties
   {
     get => GetProperty<LiveFeedBackgroundProperties>(ref _LiveFeedBackgroundProperties, GetBackstageElement()?.LiveFeedBackgroundProperties);
-    set => UpdateField(ref _LiveFeedBackgroundProperties, value);
+    set => SetProperty(ref _LiveFeedBackgroundProperties, value);
   }
   private LiveFeedBackgroundProperties? _LiveFeedBackgroundProperties;
 
@@ -29,7 +29,7 @@ public partial class LiveFeedProperties: ModelElement<DXO21DL.LiveFeedProperties
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
     get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
-    set => UpdateField(ref _OfficeArtExtensionList, value);
+    set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }

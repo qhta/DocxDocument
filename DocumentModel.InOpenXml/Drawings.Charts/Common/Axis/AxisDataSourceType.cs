@@ -17,7 +17,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   public MultiLevelStringReference? MultiLevelStringReference
   {
     get => GetElement<MultiLevelStringReference, DXDC.MultiLevelStringReference>(ref _MultiLevelStringReference, GetBackstageElement());
-    set => UpdateField(ref _MultiLevelStringReference, value);
+    set => SetProperty(ref _MultiLevelStringReference, value);
   }
   private MultiLevelStringReference? _MultiLevelStringReference;
 
@@ -29,7 +29,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   public NumberReference? NumberReference
   {
     get => GetElement<NumberReference, DXDC.NumberReference>(ref _NumberReference, GetBackstageElement());
-    set => UpdateField(ref _NumberReference, value);
+    set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
 
@@ -41,7 +41,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   public NumberLiteral? NumberLiteral
   {
     get => GetElement<NumberLiteral, DXDC.NumberLiteral>(ref _NumberLiteral, GetBackstageElement());
-    set => UpdateField(ref _NumberLiteral, value);
+    set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;
 
@@ -53,7 +53,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   public StringReference? StringReference
   {
     get => GetElement<StringReference, DXDC.StringReference>(ref _StringReference, GetBackstageElement());
-    set => UpdateField(ref _StringReference, value);
+    set => SetProperty(ref _StringReference, value);
   }
   private StringReference? _StringReference;
 
@@ -65,7 +65,7 @@ public partial class AxisDataSourceType: ModelElement<DXDC.AxisDataSourceType>
   public StringLiteral? StringLiteral
   {
     get => GetElement<StringLiteral, DXDC.StringLiteral>(ref _StringLiteral, GetBackstageElement());
-    set => UpdateField(ref _StringLiteral, value);
+    set => SetProperty(ref _StringLiteral, value);
   }
   private StringLiteral? _StringLiteral;
 }

@@ -16,7 +16,7 @@ public partial class CreationId: ModelElement<DXO16D.CreationId>
   public string? Id
   {
     get => GetProperty(ref _Id, GetBackstageElement()?.Id);
-    set => UpdateField(ref _Id, value);
+    set => SetProperty(ref _Id, value);
   }
   private string? _Id;
 }
