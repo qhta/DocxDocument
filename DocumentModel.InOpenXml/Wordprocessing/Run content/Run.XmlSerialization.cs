@@ -6,8 +6,8 @@ public partial class Run : IXmlSerializableObject
   [ typeof(RunText), typeof(LastRenderedPageBreak), typeof(FieldChar), typeof(FieldCode),
     typeof(TabChar), typeof(Break), typeof(SoftHyphen), typeof(NoBreakHyphen), typeof(SymbolChar),
     typeof(FootnoteReference), typeof(CommentReference),
-  //  typeof(Drawing),
-  //  typeof(AlternateContent)
+    typeof(Drawing),
+    typeof(AlternateContent),
     typeof(EmbeddedObject)
   ];
 

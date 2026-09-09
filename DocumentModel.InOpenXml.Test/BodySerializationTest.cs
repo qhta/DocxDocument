@@ -17,7 +17,7 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(bool verbose)
   {
     var t1 = DateTime.Now;
-    if (!TestBodyItemsSerialization(true)) return false;
+    if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");

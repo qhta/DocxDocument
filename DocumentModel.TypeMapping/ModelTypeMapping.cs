@@ -322,24 +322,14 @@ public static class ModelTypeMapping
   /// <returns>The OpenXML type that is mapped to the specified model element type, or null if not found.</returns>
   public static Type? GetOpenXmlTypeForModelType(Type modelType)
   {
-    if (modelType.GetCustomAttributeDiag<OpenXmlTypeAttribute>() is { } openXmlTypeAttr)
-      return openXmlTypeAttr.Type;
+    if (modelType.IsAbstract)
+      return null;
+    var typeCandidates = OpenXmlElementMapper.GetOpenXmlElementTypes(modelType);
 
-    var info = GetOrCreateModelTypeInfo(modelType);
-    EnsureOpenXmlItemInfo(modelType, info);
-    if (info.OpenXmlItemAttributeCount > 1)
-      throw new InvalidOperationException($"Multiple OpenXML item type mappings for model element type {modelType}");
-
-    if (info.OpenXmlItemType is not null)
-      return info.OpenXmlItemType;
-
-    var openXmlAssembly = typeof(DocumentFormat.OpenXml.Wordprocessing.Document).Assembly;
-    var typeCandidates = openXmlAssembly.GetTypes().Where(t => t.Name == modelType.Name).ToList();
-
-    if (typeCandidates.Count > 1)
+    if (typeCandidates.Count() > 1)
       throw new InvalidOperationException($"Ambiguous OpenXML type mapping for model element type {modelType}");
 
-    return typeCandidates.FirstOrDefault();
+    return typeCandidates.First();
   }
 
   /// <summary>
