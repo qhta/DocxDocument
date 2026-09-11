@@ -180,8 +180,6 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
       if (nextElement != null)
       {
         var modelItemType = GetTargetModelItemType(nextElement);
-        if (modelItemType == null)
-          return null;
         return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
       }
     }

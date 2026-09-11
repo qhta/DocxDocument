@@ -353,16 +353,28 @@ public static partial class OpenXmlModelConverter
 
 
       object? openXmlValue = null;
-      if (modelValue != null && !openXmlProperty.PropertyType.IsInstanceOfType(modelValue))
+      if (openXmlProperty.Name=="Tabs")
+        Debug.Assert(true);
+      if (modelValue != null)
       {
-        openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType);
+        if (modelValue is IUpdatableElement updatableValue)
+          openXmlValue = updatableValue.GetBackstageObject();
+        else
+        {
+          openXmlValue = ConvertTo(modelValue, openXmlProperty.PropertyType);
+        }
       }
-      openXmlProperty.SetValue(openXmlObject, openXmlValue);
-      if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
+      var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
+      if (openXmlValue != currentOpenXmlValue && (openXmlValue as DX.OpenXmlElement)?.Parent==null)
       {
-        updatable.SetBackstageObject(openXmlValue);
-        updatable.UpdateData(openXmlValue, null);
+        Debug.WriteLine($"{openXmlProperty}.SetValue({openXmlObject}, {openXmlValue})");
+        openXmlProperty.SetValue(openXmlObject, openXmlValue);
       }
+      //if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
+      //{
+      //  updatable.SetBackstageObject(openXmlValue);
+      //  updatable.UpdateData(openXmlValue, null);
+      //}
       return true;
     }
     return false;
@@ -408,7 +420,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    if (modelProperty.Name=="NoProof")
+    if (modelProperty.Name == "NoProof")
       Debug.Assert(true);
     if (modelProperty?.OpenXmlElementType != null)
     {
@@ -1092,10 +1104,10 @@ public static partial class OpenXmlModelConverter
     var itemType = collectionInterface.GetGenericArguments().FirstOrDefault();
     if (itemType == null)
       return false;
-    
+
     modelItemType = itemType;
 
-    openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType)?? typeof(DX.OpenXmlElement);
+    openXmlChildType = ModelTypeMapping.GetOpenXmlTypeForModelType(modelItemType) ?? typeof(DX.OpenXmlElement);
 
     return true;
   }

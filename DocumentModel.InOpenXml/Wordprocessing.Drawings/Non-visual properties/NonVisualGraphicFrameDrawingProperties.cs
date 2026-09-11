@@ -4,18 +4,18 @@
 /// <summary>
 /// Describes non-visual properties for a graphic frame in chart drawings, including locking options that restrict editing or manipulation of the frame.
 /// </summary>
-[OpenXmlType(typeof(DXDCD.NonVisualGraphicFrameDrawingProperties))]
+[OpenXmlType(typeof(DXDW.NonVisualGraphicFrameDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class
   NonVisualGraphicFrameDrawingProperties : ModelElement<
-  DXDCD.NonVisualGraphicFrameDrawingProperties> //, IExtendableElement
+  DXDW.NonVisualGraphicFrameDrawingProperties> //, IExtendableElement
 {
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXDCD.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
+  [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public DMD.GraphicFrameLocks? GraphicFrameLocks
   {
     get => GetProperty(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);

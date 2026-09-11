@@ -8,6 +8,8 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [XmlRoot("NonVisualGraphicFrameProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisualGraphicFrameProperties>
 {
+  public NonVisualGraphicFrameProperties() { }
+
   /// <summary>
   /// General non-visual properties for the graphic frame, such as identifier, name, and metadata.
   /// </summary>

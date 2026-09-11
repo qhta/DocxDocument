@@ -8,10 +8,8 @@ namespace DocumentModel.Wordprocessing;
 [XmlRoot("Tabs", Namespace= "urn:docmodel:wordprocessing")]
 public sealed class Tabs : ModelElementCollection<TabStop, DXW.Tabs, DXW.TabStop>
 {
-  /// <summary>
-  /// Default constructor
-  /// </summary>
   public Tabs() : base() { }
+
   /// <summary>
   /// Initializing constructor.
   /// </summary>

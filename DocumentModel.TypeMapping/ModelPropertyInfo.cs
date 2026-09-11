@@ -9,7 +9,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <summary>
   /// Gets the <see cref="PropertyInfo"/> of the model property.
   /// </summary>
-  public PropertyInfo PropertyInfo { get; } = propertyInfo;
+  public PropertyInfo PropertyInfo { [DebuggerStepThrough] get; } = propertyInfo;
 
   /// <summary>
   /// Returns the name of the model property.
@@ -19,62 +19,62 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <summary>
   /// Gets the type of the model property.
   /// </summary>
-  public Type PropertyType { get; } = propertyInfo.PropertyType.GetNotNullableType();
+  public Type PropertyType { [DebuggerStepThrough] get; } = propertyInfo.PropertyType.GetNotNullableType();
 
   /// <summary>
   /// Gets the type that declares the model property.
   /// </summary>
-  public Type DeclaringType { get; } = propertyInfo.DeclaringType!;
+  public Type DeclaringType { [DebuggerStepThrough] get; } = propertyInfo.DeclaringType!;
 
   /// <summary>
   /// Gets a value indicating whether the model property can be written to.
   /// </summary>    
-  public bool CanWrite { get; } = propertyInfo.CanWrite;
+  public bool CanWrite { [DebuggerStepThrough] get; } = propertyInfo.CanWrite;
 
   /// <summary>
   /// Specifies if the property has DataMember attribute specified.
   /// </summary>
-  public bool IsDataMember { get; set; }
+  public bool IsDataMember { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property is serializable.
   /// </summary>
-  public bool IsSerializable { get; set; }
+  public bool IsSerializable { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property has XmlAttribute attribute specified.
   /// </summary>
-  public bool IsXmlAttribute { get; set; }
+  public bool IsXmlAttribute { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property has XmlElement attribute specified.
   /// </summary>
-  public bool IsXmlElement { get; set; }
+  public bool IsXmlElement { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property has XmlIgnore attribute specified.
   /// </summary>
-  public bool IsXmlIgnore { get; set; }
+  public bool IsXmlIgnore { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property has XmlArray attribute specified.
   /// </summary>
-  public bool IsXmlArray { get; set; }
+  public bool IsXmlArray { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies the XML name for the property, if any, as specified in the XmlAttribute, XmlElement, or XmlArray attribute.
   /// </summary>
-  public string? XmlName { get; set; }
+  public string? XmlName { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Specifies if the property name is specified in the ContentProperty attribute of the type.
   /// </summary>
-  public bool IsContentProperty { get; set; }
+  public bool IsContentProperty { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the measure unit associated with the model property, if any.
   /// </summary>
-  public MeasureUnit? MeasureUnit { get; set; }
+  public MeasureUnit? MeasureUnit { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the load method associated with the model property.
@@ -84,42 +84,42 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <summary>
   /// Gets or sets the <see cref="MethodInfo"/> for the update method associated with the model property.
   /// </summary>
-  public MethodInfo? UpdateMethod { get; set; }
+  public MethodInfo? UpdateMethod { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets a value indicating whether the property is not mapped to any XML representation.
   /// </summary>
-  public bool IsNotMapped { get; set; }
+  public bool IsNotMapped { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the name  of the <see cref="OpenXmlPropertyAttribute"/> associated with the model property, if any.
   /// </summary>
-  public string? OpenXmlPropertyName { get; set; }
+  public string? OpenXmlPropertyName { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets a value indicating whether OpenXml property mapping should use direct access.
   /// </summary>
-  public bool OpenXmlPropertyDirectAccess { get; set; }
+  public bool OpenXmlPropertyDirectAccess { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementAttribute"/> associated with the model property, if any.
   /// </summary>
-  public Type? OpenXmlElementType { get; set; }
+  public Type? OpenXmlElementType { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementCollectionAttribute"/> associated with the model property, if any.
   /// </summary>
-  public Type? OpenXmlElementCollectionType { get; set; }
+  public Type? OpenXmlElementCollectionType { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the sort order for the model property, if any.
   /// </summary>
-  public int? SortOrder { get; set; }
+  public int? SortOrder { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlItemAttribute"/> associated with the model property, if any.
   /// </summary>
-  public Type? OpenXmlItemType { get; set; }
+  public Type? OpenXmlItemType { [DebuggerStepThrough] get; set; }
 
   ///// <summary>
   ///// Gets or sets the <see cref="OpenXmlPropertyInfo"/> associated with the model property, if any.

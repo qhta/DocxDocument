@@ -7,9 +7,10 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class
-  NonVisualGraphicFrameDrawingProperties: ModelElement<
-  DXDW.NonVisualGraphicFrameDrawingProperties> , IExtendableElement
+  NonVisualGraphicFrameDrawingProperties: ModelElement<DXDW.NonVisualGraphicFrameDrawingProperties> , IExtendableElement
 {
+  public NonVisualGraphicFrameDrawingProperties() { }
+
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
   /// </summary>
