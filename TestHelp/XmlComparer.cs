@@ -1,0 +1,276 @@
+﻿#nullable enable
+using System;
+using System.Diagnostics;
+using System.IO;
+using System.Linq;
+using System.Xml;
+using System.Xml.Linq;
+using System.Xml.XPath;
+
+namespace TestHelp;
+
+/// <summary>
+/// Provides functionality to compare two XML files and report differences.
+/// </summary>
+public class XmlComparer
+{
+
+  /// <summary>
+  /// Gets the name of the test XML file being compared.
+  /// </summary>
+  public string TestFileName { get; private set; } = null!;
+  /// <summary>
+  /// Gets the name of the valid XML file being compared.
+  /// </summary>  
+  public string ValidFileName { get; private set; } = null!;
+
+  private StreamWriter diffWriter { get; set; } = null!;
+  private XElement? TestRoot;
+  private XElement? ValidRoot;
+
+  private readonly string[] IdAttributes = ["ID", "key"];
+
+  private readonly Dictionary<XElement, string> diffEntries = new();
+
+  /// <summary>
+  /// Compares two XML files and reports differences.
+  /// </summary>
+  /// <param name="testFileName">The path to the test XML file.</param>
+  /// <param name="validFileName">The path to the valid XML file.</param>
+  /// <param name="diffFileName">The path to the diff XML file.</param>
+  /// <returns>True if the XML files are identical; otherwise, false.</returns>
+  public bool CompareXmlFiles(string testFileName, string validFileName, string? diffFileName = null)
+  {
+    TestFileName = testFileName;
+    ValidFileName = validFileName;
+
+    var testXml = XDocument.Load(testFileName);
+    var validXml = XDocument.Load(validFileName);
+    TestRoot = testXml.Document?.Root;
+    ValidRoot = validXml.Document?.Root;
+    if (TestRoot == null || ValidRoot == null)
+      return false;
+
+    var ok = true;
+    if (TestRoot.Name != ValidRoot.Name)
+    {
+      EmitDiffEntry(TestRoot, TestRoot, $"Element {TestRoot} should be a {ValidRoot}");
+      ok = false;
+    }
+    if (ok)
+      if (!CompareXmlElements(null, TestRoot, ValidRoot))
+        ok = false;
+
+    if (diffFileName != null)
+    {
+      if (!ok)
+        using (diffWriter = File.CreateText(diffFileName))
+        {
+          diffWriter.WriteLine($"--- {TestFileName} ---");
+
+          foreach (var diffEntry in diffEntries)
+          {
+            WriteDiffEntry(diffEntry.Key, diffEntry.Value);
+          }
+        }
+      else
+      {
+        if (File.Exists(diffFileName))
+          File.Delete(diffFileName);
+      }
+    }
+    return ok;
+  }
+
+  /// <summary>
+  /// Compares two XML elements and their attributes, child elements, and values recursively.
+  /// </summary>
+  /// <param name="groupElement">The name of the group to which the elements belong.</param>
+  /// <param name="testElement">The XML element from the test file.</param>
+  /// <param name="validElement">The XML element from the valid file.</param>
+  /// <returns>True if the XML elements are identical; otherwise, false.</returns>
+  private bool CompareXmlElements(XElement? groupElement, XElement testElement, XElement validElement)
+  {
+    var ok = CompareStartElements(groupElement, testElement, validElement);
+    if (!CompareChildElements(groupElement, testElement, validElement))
+      ok = false;
+    return ok;
+  }
+
+  private bool CompareStartElements(XElement? groupElement, XElement testElement, XElement validElement)
+  {
+    bool ok = true;
+    if (groupElement == null)
+      groupElement = testElement.Parent ?? testElement;
+    foreach (var validAttribute in validElement.Attributes())
+    {
+        var testAttribute = testElement.Attribute(validAttribute.Name);
+        if (testAttribute == null)
+        {
+          EmitDiffEntry(groupElement, testElement, $"Missing attribute {validAttribute}");
+          ok = false;
+        }
+        else if (testAttribute.Value != validAttribute.Value)
+        {
+          EmitDiffEntry(groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}");
+          ok = false;
+        }
+    }
+
+    foreach (var testAttribute in testElement.Attributes())
+    {
+      var validAttribute = validElement.Attribute(testAttribute.Name);
+      if (validAttribute == null)
+      {
+        EmitDiffEntry(groupElement, testElement, $"Excessive attribute {testAttribute}");
+        ok = false;
+      }
+    }
+    return ok;
+  }
+
+  private bool CompareChildElements(XElement? groupElement, XElement testElement, XElement validElement)
+  {
+
+    bool ok = true;
+    var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
+    var testElementsGrouping = testElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
+
+    foreach (var validElementGroup in validElementsGrouping)
+    {
+      var validItem = validElementGroup.Value.First();
+
+      if (!testElementsGrouping.TryGetValue(validElementGroup.Key, out var testElementsGroup))
+      {
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        EmitDiffEntry(groupElement, testElement, $"Missing element {validItem}");
+        ok = false;
+        continue;
+      }
+
+      var validElements = validElementGroup.Value.ToArray();
+      var testElements = testElementsGroup!.ToArray();
+      for (int i = 0; i < validElements.Count(); i++)
+      {
+        validItem = validElements[i];
+        if (i >= testElements.Count())
+        {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
+          EmitDiffEntry(groupElement, testElement, $"Missing element {validItem}");
+          ok = false;
+        }
+
+        var testItem = testElements[i];
+
+        foreach (var idAttrib in IdAttributes)
+        {
+          string? validID = validItem.Attribute(idAttrib)?.Value;
+          if (validID != null)
+          {
+            testItem = testElement.XPathSelectElement($"{validItem}[@{idAttrib}='{validID}']");
+            if (testItem == null)
+            {
+              if (groupElement == null)
+                groupElement = testElement.Parent ?? testElement;
+              EmitDiffEntry(groupElement, testElement, $"Missing element with ID={validID}");
+              ok = false;
+            }
+            break;
+          }
+        }
+
+        if (testItem!.NodeType != validItem.NodeType)
+        {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
+          EmitDiffEntry(groupElement, testElement, $"Different type: {testItem} should be {validItem.NodeType}");
+          ok = false;
+        }
+
+        if (testItem.Name.LocalName=="rPr")
+          Debug.Assert(true);
+        if (!CompareXmlElements(groupElement, testItem, validItem))
+        {
+          ok = false;
+        }
+      }
+      testElementsGrouping.Remove(validElementGroup.Key);
+    }
+
+    if (testElementsGrouping.Any())
+    {
+      var firstExtraElement = testElementsGrouping.FirstOrDefault().Value.FirstOrDefault();
+      if (firstExtraElement != null)
+      {
+        EmitDiffEntry(testElement, testElement, $"Excessive element {firstExtraElement}");
+        ok = false;
+      }
+    }
+
+    if (validElement.Nodes().FirstOrDefault()?.NodeType == XmlNodeType.Text && testElement.Value != validElement.Value)
+    {
+      EmitDiffEntry(testElement, testElement, $"{testElement.Name} value should be {validElement}");
+      ok = false;
+    }
+
+    return ok;
+  }
+
+  /// <summary>
+  /// Writes a difference entry to the diff file, including the test and valid XML elements, and optional messages for missing or differing items.
+  /// </summary>
+  /// <param name="groupElement">The XML element representing the group to which the elements belong.</param>
+  /// <param name="testElement">The XML element from the test file.</param>
+  /// <param name="testItemMessage">An optional message for the test item.</param>
+  private void EmitDiffEntry(XElement groupElement, XElement testElement, string? testItemMessage)
+  {
+    string testString;
+
+    if (testItemMessage != null)
+    {
+      testElement.AddBeforeSelf(new XComment(testItemMessage));
+    }
+    using (var strWriter = new StringWriter())
+    using (XmlWriter xmlWriter =
+           XmlWriter.Create(strWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+    {
+      if (TestRoot != null)
+        CopyNamespaceAttributes(TestRoot, groupElement);
+      groupElement.Save(xmlWriter);
+      xmlWriter.Flush();
+      testString = strWriter.ToString();
+    }
+
+    diffEntries[groupElement] = testString;
+  }
+
+  /// <summary>
+  /// Copies namespace attributes from the source XElement to the target XElement.
+  /// </summary>
+  /// <param name="source">The source XElement from which to copy namespace attributes.</param>
+  /// <param name="target">The target XElement to which namespace attributes will be copied.</param>
+  private void CopyNamespaceAttributes(XElement source, XElement target)
+  {
+    foreach (var attrib in source.Attributes())
+    {
+      if (attrib.IsNamespaceDeclaration)
+      {
+        target.SetAttributeValue(attrib.Name, attrib.Value);
+      }
+    }
+  }
+
+  /// <summary>
+  /// Writes a difference entry to the diff file, including the test string and a separator.
+  /// </summary>
+  /// <param name="groupElement"></param>
+  /// <param name="testString"></param>
+  private void WriteDiffEntry(XElement groupElement, string testString)
+  {
+    diffWriter.WriteLine($"{testString}");
+    diffWriter.WriteLine($"=======================");
+  }
+
+}

@@ -35,7 +35,7 @@ public class FontEmbeddingTestClass : _AbstractTestClass
       if (openXml != null)
       {
         if (verbose)
-          Console.WriteLine(openXml.FormatXmlWithLineNumbers());
+          Console.WriteLine(openXml.FormatXml(true));
       }
       FontTable testData = document.FontTable;
       var xmlSerializer = XmlSerializationHelper.CreateXmlSerializer(testData);

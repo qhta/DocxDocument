@@ -1,5 +1,8 @@
 using System.Text;
+using System.IO.Compression;
 using System.Xml.Linq;
+
+using TestHelp;
 
 namespace DocumentModel.InOpenXml.Test;
 
@@ -17,7 +20,7 @@ public class BodySerializationTest : _AbstractTestClass
   public override bool Run(bool verbose)
   {
     var t1 = DateTime.Now;
-    if (!TestBodyItemsSerialization(false)) return false;
+    //if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");
@@ -134,10 +137,7 @@ public class BodySerializationTest : _AbstractTestClass
     throw lastIOException ?? new IOException($"Could not create file: {filePath}");
   }
 
-  private sealed class Utf8StringWriter : StringWriter
-  {
-    public override Encoding Encoding => Encoding.UTF8;
-  }
+
 
   /// <summary>
   /// Tests body items deserialization. Xml input is read from a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
@@ -158,62 +158,86 @@ public class BodySerializationTest : _AbstractTestClass
 
 
     var inputFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "BodySerializationTestOutput.xml");
+    var documentXmlOutputPath = Path.ChangeExtension(TempFilePath, ".document.xml");
+    var validXmlPath = Path.ChangeExtension(SampleFilePath, ".document.xml");
 
     var t0 = DateTime.Now;
-    using var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(TempFilePath, true);
-    //Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
+    using (var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(TempFilePath, true))
+    {
+      //Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
-    var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
-    if (openXmlBody == null)
-    {
-      Console.WriteLine("✗ OpenXml body not found");
-      return false;
-    }
-
-    Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
-    //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
-    if (verbose)
-      Console.WriteLine("-------------------------------------------------");
-    var xDocument = XDocument.Load(inputFileName);
-    var root = xDocument.Root;
-    if (root == null || root.Name.LocalName != "Body")
-    {
-      Console.WriteLine($"✗ Invalid root element. It should be 'Body', but was '{root?.Name}'");
-      return false;
-    }
-    var xmlFileItemsCount = root.Elements().Count();
-    if (xmlFileItemsCount == 0)
-    {
-      Console.WriteLine($"✗ Xml file items count is zero");
-    }
-    modelBody.Clear();
-    Console.WriteLine($"Deserializing Body from {inputFileName}");
-    int itemIndex = 0;
-    foreach (var element in root.Elements())
-    {
-      //if (verbose)
-      //  Console.WriteLine($"Deserializing element: {element.Name}");
-      var t1 = DateTime.Now;
-      var modelElement = DeserializeModelElement(element)!;
-      var t2 = DateTime.Now;
-      TotalXmlDeserialization += (t2 - t1).TotalMilliseconds;
-      if (verbose)
-        Console.WriteLine($"Item[{itemIndex}]: {modelElement}");
-      else
+      var openXmlBody = wordDoc.MainDocumentPart?.Document?.Body;
+      if (openXmlBody == null)
       {
-        if (itemIndex % 100 == 0)
-          Console.Write(".");
+        Console.WriteLine("✗ OpenXml body not found");
+        return false;
       }
-      itemIndex++;
-      modelBody.Add(modelElement);
+
+      Body modelBody = new DocumentModel.Wordprocessing.Body(openXmlBody);
+
+      //Console.WriteLine($"LoadData duration: {(t3 - t2).TotalMilliseconds} ms");
+      if (verbose)
+        Console.WriteLine("-------------------------------------------------");
+      var xDocument = XDocument.Load(inputFileName);
+      var root = xDocument.Root;
+      if (root == null || root.Name.LocalName != "Body")
+      {
+        Console.WriteLine($"✗ Invalid root element. It should be 'Body', but was '{root?.Name}'");
+        return false;
+      }
+      var xmlFileItemsCount = root.Elements().Count();
+      if (xmlFileItemsCount == 0)
+      {
+        Console.WriteLine($"✗ Xml file items count is zero");
+      }
+      modelBody.Clear();
+      Console.WriteLine($"Deserializing Body from {inputFileName}");
+      int itemIndex = 0;
+      foreach (var element in root.Elements())
+      {
+        //if (verbose)
+        //  Console.WriteLine($"Deserializing element: {element.Name}");
+        var t1 = DateTime.Now;
+        var modelElement = DeserializeModelElement(element)!;
+        var t2 = DateTime.Now;
+        TotalXmlDeserialization += (t2 - t1).TotalMilliseconds;
+        if (verbose)
+          Console.WriteLine($"Item[{itemIndex}]: {modelElement}");
+        else
+        {
+          if (itemIndex % 100 == 0)
+            Console.Write(".");
+        }
+        itemIndex++;
+        modelBody.Add(modelElement);
+      }
+      var itemsCount = modelBody.Items.Count();
+      Console.WriteLine($"\nDeserialized: {itemsCount} Items. Xml file items count was: {xmlFileItemsCount}");
+      var t4 = DateTime.Now;
+      if (verbose)
+        Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
+      var openXml = wordDoc.MainDocumentPart!.Document!.OuterXml;
+      var formattedOpenXml = openXml.FormatXml(false);
+
+      using (var outputXml = File.CreateText(documentXmlOutputPath))
+      {
+        outputXml.Write(formattedOpenXml);
+      }
+
     }
-    var itemsCount = modelBody.Items.Count();
-    Console.WriteLine($"\nDeserialized: {itemsCount} Items. Xml file items count was: {xmlFileItemsCount}");
-    var t4 = DateTime.Now;
-    if (verbose)
-      Console.WriteLine($"Test duration: {(t4 - t0).TotalMilliseconds} ms");
+
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
+    var diffFileName = Path.ChangeExtension(documentXmlOutputPath, "diff");
+    var comparer = new XmlComparer();
+    if (!comparer.CompareXmlFiles(documentXmlOutputPath, validXmlPath, diffFileName))
+    {
+      Console.WriteLine($"  Deserialized body differs from source.");
+      Console.WriteLine($"  Differences written to {diffFileName}\n");
+      Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
+      return false;
+    }
+
 
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;

@@ -205,8 +205,6 @@ public static class ModelTypeMapping
     //  return list.ToArray();
     //}
 
-    if (precomputed.ModelProperties.Any(item=>item.Name=="Item"))
-      Debug.Assert(true);
     modelPropertiesInfo = new ModelPropertiesInfo
     {
       Properties = precomputed.ModelProperties

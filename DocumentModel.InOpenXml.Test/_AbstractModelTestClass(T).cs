@@ -214,7 +214,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       var openXml = GetOpenXmlFromDocument(document);
       if (openXml != null)
       {
-        var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
+        var formattedOpenXml = openXml.FormatXml(true);
         if (verbose)
           Console.WriteLine(formattedOpenXml);
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
@@ -282,7 +282,7 @@ public abstract class _AbstractModelTestClass<ModelDataType> : _AbstractTestClas
       var openXml = GetOpenXmlFromDocument(document);
       if (openXml != null)
       {
-        var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
+        var formattedOpenXml = openXml.FormatXml(true);
         if (verbose)
           Console.WriteLine(formattedOpenXml);
         var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);

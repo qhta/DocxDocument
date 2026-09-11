@@ -366,8 +366,23 @@ public abstract partial class ModelElement
       fieldValue = newValue;
       if (IsNotificationEnabled)
         NotifyPropertyChanged(propertyName, oldValue, newValue);
+      var backstageObject = GetBackstageObject("SetProperty");
+      if (backstageObject != null)
+      {
+        var propertyInfo = this.GetType().GetProperty(propertyName);
+        if (propertyInfo != null)
+        {
+          var modelPropertyInfo = this.GetType().GetModelPropertyInfo(propertyInfo.Name);
+          if (modelPropertyInfo == null)
+            return;
+          DiagnosticTools.CountDirectCall(typeof(ModelElement), "TryUpdateModelProperty", $"Updating {propertyName}");
+          OpenXmlModelConverter.TryUpdateModelProperty(this, modelPropertyInfo, backstageObject,
+            backstageObject.GetType(), newValue);
+        }
+      }
     }
   }
+
   /// <summary>
   /// Loads data into the current model element from an external source. This method is intended to be overridden in derived classes to implement specific data loading logic. The base implementation throws a NotImplementedException, indicating that derived classes must provide their own implementation.
   /// </summary>

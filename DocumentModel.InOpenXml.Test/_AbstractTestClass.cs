@@ -112,7 +112,7 @@ public abstract class _AbstractTestClass
       using var stream = part.GetStream(FileMode.Open, FileAccess.Read);
       using var reader = new StreamReader(stream, System.Text.Encoding.UTF8);
       var xml = reader.ReadToEnd();
-      var formattedXml = xml.FormatXmlWithLineNumbers();
+      var formattedXml = xml.FormatXml(true);
       return formattedXml;
     }
     return null;

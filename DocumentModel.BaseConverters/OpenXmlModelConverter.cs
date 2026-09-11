@@ -408,6 +408,8 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
+    if (modelProperty.Name=="NoProof")
+      Debug.Assert(true);
     if (modelProperty?.OpenXmlElementType != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,

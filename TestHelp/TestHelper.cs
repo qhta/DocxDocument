@@ -1,5 +1,7 @@
 ﻿using System.Runtime.Serialization;
 
+using TestHelp;
+
 namespace DocumentModel;
 
 using Qhta.DiagnosticTools;
@@ -740,13 +742,13 @@ public static class TestHelper
   //  return messages.Count > 0 ? string.Join("\n", messages) : "No inner exceptions";
   //}
 
-
   /// <summary>
-  /// Formats XML string with line numbers for easier debugging.
+  /// Formats XML string for easier debugging.
   /// </summary>
-  /// <param name="xml"></param>
-  /// <returns></returns>
-  public static string FormatXmlWithLineNumbers(this string xml)
+  /// <param name="xml">The XML string to format.</param>
+  /// <param name="addLineNumbers">Indicates whether to add line numbers to the formatted XML.</param>
+  /// <returns>The formatted XML string.</returns>
+  public static string FormatXml(this string xml, bool addLineNumbers)
   {
     var xmlDoc = new XmlDocument();
     using (var reader = XmlReader.Create(new StringReader(xml)))
@@ -762,7 +764,7 @@ public static class TestHelper
       OmitXmlDeclaration = false
     };
 
-    using var stringWriter = new StringWriter();
+    using var stringWriter = new Utf8StringWriter();
     using (var xmlWriter = XmlWriter.Create(stringWriter, writerSettings))
     {
       xmlDoc.Save(xmlWriter);
@@ -773,8 +775,11 @@ public static class TestHelper
     var builder = new StringBuilder(formattedXml.Length + lines.Length * 8);
     for (int i = 0; i < lines.Length; i++)
     {
-      builder.Append((i + 1).ToString().PadLeft(4));
-      builder.Append(": ");
+      if (addLineNumbers)
+      {
+        builder.Append((i + 1).ToString().PadLeft(4));
+        builder.Append(": ");
+      }
       builder.AppendLine(lines[i]);
     }
     return builder.ToString();

@@ -83,7 +83,7 @@
         using (var document = Document.Open(TestFileName))
         {
           var openXml = document.WordprocessingDocument!.MainDocumentPart!.NumberingDefinitionsPart!.Numbering!.OuterXml;
-          var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
+          var formattedOpenXml = openXml.FormatXml(true);
           if (verbose)
             Console.WriteLine(formattedOpenXml);
           var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);

@@ -218,7 +218,8 @@ public static class BooleanConverter
       return (DXW.OnOffType)Activator.CreateInstance(targetType, value)!;
 
     var element = (DXW.OnOffType)Activator.CreateInstance(targetType)!;
-    element.Val = value;
+    if (value == false)
+      element.Val = value;
     return element;
   }
 

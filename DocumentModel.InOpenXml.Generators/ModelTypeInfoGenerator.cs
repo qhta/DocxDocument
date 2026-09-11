@@ -73,30 +73,46 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var (openXmlItemAttributeCount, openXmlItemTypeName) = GetTypeOpenXmlItemInfo(typeSymbol);
 
       var fullyQualifiedTypeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
-      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, new Dictionary<string, GeneratedPropertyFlags>(System.StringComparer.Ordinal)");
+      source.AppendLine($"    RegisterForType(typeof({fullyQualifiedTypeName}), {ToNullableStringLiteral(xmlRootName)}, {ToNullableStringLiteral(xmlRootNamespace)}, {ToNullableStringLiteral(loadMethodName)}, {ToNullableStringLiteral(updateMethodName)}, {ToLowerInvariant(hasDirectAccess)}, {ToLowerInvariant(isLazyLoad)}, {openXmlItemAttributeCount}, {ToTypeOfLiteral(openXmlItemTypeName)}, new Dictionary<string, GeneratedPropertyFeatures>(System.StringComparer.Ordinal)");
       source.AppendLine("    {");
 
       foreach (var propertyInfo in propertyInfos)
       {
-        source.AppendLine($"      [\"{Escape(propertyInfo.Name)}\"] = new GeneratedPropertyFlags");
+        source.AppendLine($"      [\"{Escape(propertyInfo.Name)}\"] = new GeneratedPropertyFeatures");
         source.AppendLine("      {");
-        source.AppendLine($"        IsSerializable = {ToLowerInvariant(propertyInfo.IsSerializable)},");
-        source.AppendLine($"        IsDataMember = {ToLowerInvariant(propertyInfo.IsDataMember)},");
-        source.AppendLine($"        IsXmlAttribute = {ToLowerInvariant(propertyInfo.IsXmlAttribute)},");
+        if (propertyInfo.IsContentProperty)
+          source.AppendLine($"        IsSerializable = {ToLowerInvariant(propertyInfo.IsSerializable)},");
+        if (propertyInfo.IsDataMember)
+          source.AppendLine($"        IsDataMember = {ToLowerInvariant(propertyInfo.IsDataMember)},");
+        if (propertyInfo.IsXmlAttribute)
+          source.AppendLine($"        IsXmlAttribute = {ToLowerInvariant(propertyInfo.IsXmlAttribute)},");
         source.AppendLine($"        IsXmlElement = {ToLowerInvariant(propertyInfo.IsXmlElement)},");
-        source.AppendLine($"        IsXmlIgnore = {ToLowerInvariant(propertyInfo.IsXmlIgnore)},");
-        source.AppendLine($"        IsXmlArray = {ToLowerInvariant(propertyInfo.IsXmlArray)},");
-        source.AppendLine($"        IsContentProperty = {ToLowerInvariant(propertyInfo.IsContentProperty)},");
-        source.AppendLine($"        IsNotMapped = {ToLowerInvariant(propertyInfo.IsNotMapped)},");
-        source.AppendLine($"        OpenXmlPropertyName = {ToNullableStringLiteral(propertyInfo.OpenXmlPropertyName)},");
-        source.AppendLine($"        OpenXmlPropertyDirectAccess = {ToLowerInvariant(propertyInfo.OpenXmlPropertyDirectAccess)},");
-        source.AppendLine($"        OpenXmlElementType = {ToTypeOfLiteral(propertyInfo.OpenXmlElementTypeName)},");
-        source.AppendLine($"        OpenXmlElementCollectionType = {ToTypeOfLiteral(propertyInfo.OpenXmlElementCollectionTypeName)},");
-        source.AppendLine($"        OpenXmlItemType = {ToTypeOfLiteral(propertyInfo.OpenXmlItemTypeName)},");
-        source.AppendLine($"        XmlName = {ToNullableStringLiteral(propertyInfo.XmlName)},");
-        source.AppendLine($"        MeasureUnitValue = {ToNullableIntLiteral(propertyInfo.MeasureUnitValue)},");
-        source.AppendLine($"        LoadMethodName = {ToNullableStringLiteral(propertyInfo.LoadMethodName)},");
-        source.AppendLine($"        UpdateMethodName = {ToNullableStringLiteral(propertyInfo.UpdateMethodName)}");
+        if (propertyInfo.IsXmlIgnore)
+          source.AppendLine($"        IsXmlIgnore = {ToLowerInvariant(propertyInfo.IsXmlIgnore)},");
+        if (propertyInfo.IsXmlArray)
+          source.AppendLine($"        IsXmlArray = {ToLowerInvariant(propertyInfo.IsXmlArray)},");
+        if (propertyInfo.IsContentProperty)
+          source.AppendLine($"        IsContentProperty = {ToLowerInvariant(propertyInfo.IsContentProperty)},");
+        if (propertyInfo.IsNotMapped)
+          source.AppendLine($"        IsNotMapped = {ToLowerInvariant(propertyInfo.IsNotMapped)},");
+        if (propertyInfo.OpenXmlPropertyName != null)
+          source.AppendLine($"        OpenXmlPropertyName = {ToNullableStringLiteral(propertyInfo.OpenXmlPropertyName)},");
+        if (propertyInfo.OpenXmlPropertyDirectAccess)
+          source.AppendLine($"        OpenXmlPropertyDirectAccess = {ToLowerInvariant(propertyInfo.OpenXmlPropertyDirectAccess)},");
+        if (propertyInfo.OpenXmlElementTypeName != null)
+          source.AppendLine($"        OpenXmlElementTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlElementTypeName)},");
+        if (propertyInfo.OpenXmlElementCollectionTypeName != null)
+          source.AppendLine($"        OpenXmlElementCollectionTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlElementCollectionTypeName)},");
+        if (propertyInfo.OpenXmlItemTypeName != null)
+          source.AppendLine($"        OpenXmlItemTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlItemTypeName)},");
+        if (propertyInfo.XmlName != null)
+          source.AppendLine($"        XmlName = {ToNullableStringLiteral(propertyInfo.XmlName)},");
+        if (propertyInfo.MeasureUnitValue.HasValue)
+          source.AppendLine($"        MeasureUnitValue = {ToNullableIntLiteral(propertyInfo.MeasureUnitValue)},");
+        if (propertyInfo.LoadMethodName != null)
+          source.AppendLine($"        LoadMethodName = {ToNullableStringLiteral(propertyInfo.LoadMethodName)},");
+        if (propertyInfo.UpdateMethodName != null)
+          source.AppendLine($"        UpdateMethodName = {ToNullableStringLiteral(propertyInfo.UpdateMethodName)}");
         source.AppendLine("      },");
       }
 
@@ -105,7 +121,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
     source.AppendLine("  }");
     source.AppendLine();
-    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, Dictionary<string, GeneratedPropertyFlags> flagsByName)");
+    source.AppendLine("  private static void RegisterForType(global::System.Type modelType, string? xmlRootName, string? xmlRootNamespace, string? loadMethodName, string? updateMethodName, bool hasDirectAccess, bool isLazyLoad, int openXmlItemAttributeCount, global::System.Type? openXmlItemType, Dictionary<string, GeneratedPropertyFeatures> featuresByName)");
     source.AppendLine("  {");
     source.AppendLine("    var reflectionProperties = modelType.GetProperties(BindingFlags.Public | BindingFlags.Instance);");
     source.AppendLine("    var modelProperties = new List<global::DocumentModel.ModelPropertyInfo>(reflectionProperties.Length);");
@@ -114,32 +130,44 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("      if (reflectionProperty.GetIndexParameters().Length > 0)");
     source.AppendLine("        continue;");
     source.AppendLine("      var modelPropertyInfo = new global::DocumentModel.ModelPropertyInfo(reflectionProperty);");
-    source.AppendLine("      if (flagsByName.TryGetValue(reflectionProperty.Name, out var flags))");
+    source.AppendLine("      if (featuresByName.TryGetValue(reflectionProperty.Name, out var features))");
     source.AppendLine("      {");
-    source.AppendLine("        modelPropertyInfo.IsSerializable = flags.IsSerializable;");
-    source.AppendLine("        modelPropertyInfo.IsDataMember = flags.IsDataMember;");
-    source.AppendLine("        modelPropertyInfo.IsXmlAttribute = flags.IsXmlAttribute;");
-    source.AppendLine("        modelPropertyInfo.IsXmlElement = flags.IsXmlElement;");
-    source.AppendLine("        modelPropertyInfo.IsXmlIgnore = flags.IsXmlIgnore;");
-    source.AppendLine("        modelPropertyInfo.IsXmlArray = flags.IsXmlArray;");
-    source.AppendLine("        modelPropertyInfo.IsContentProperty = flags.IsContentProperty;");
-    source.AppendLine("        modelPropertyInfo.IsNotMapped = flags.IsNotMapped;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlPropertyName = flags.OpenXmlPropertyName;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlPropertyDirectAccess = flags.OpenXmlPropertyDirectAccess;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlElementType = flags.OpenXmlElementType;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlElementCollectionType = flags.OpenXmlElementCollectionType;");
-    source.AppendLine("        modelPropertyInfo.OpenXmlItemType = flags.OpenXmlItemType;");
-    source.AppendLine("        modelPropertyInfo.XmlName = flags.XmlName;");
-    source.AppendLine("        if (flags.MeasureUnitValue.HasValue)");
-    source.AppendLine("          modelPropertyInfo.MeasureUnit = (global::DocumentModel.MeasureUnit)flags.MeasureUnitValue.Value;");
-    source.AppendLine("        if (flags.LoadMethodName != null)");
+    source.AppendLine("        modelPropertyInfo.IsSerializable = features.IsSerializable;");
+    source.AppendLine("        modelPropertyInfo.IsDataMember = features.IsDataMember;");
+    source.AppendLine("        modelPropertyInfo.IsXmlAttribute = features.IsXmlAttribute;");
+    source.AppendLine("        modelPropertyInfo.IsXmlElement = features.IsXmlElement;");
+    source.AppendLine("        modelPropertyInfo.IsXmlIgnore = features.IsXmlIgnore;");
+    source.AppendLine("        modelPropertyInfo.IsXmlArray = features.IsXmlArray;");
+    source.AppendLine("        modelPropertyInfo.IsContentProperty = features.IsContentProperty;");
+    source.AppendLine("        modelPropertyInfo.IsNotMapped = features.IsNotMapped;");
+    source.AppendLine("        modelPropertyInfo.OpenXmlPropertyName = features.OpenXmlPropertyName;");
+    source.AppendLine("        modelPropertyInfo.OpenXmlPropertyDirectAccess = features.OpenXmlPropertyDirectAccess;");
+    source.AppendLine("        if (features.OpenXmlElementTypeName != null)");
     source.AppendLine("        {");
-    source.AppendLine("          modelPropertyInfo.LoadMethod = modelType.GetMethod(flags.LoadMethodName,");
+    source.AppendLine("          var openXmlElementTypeName = features.OpenXmlElementTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlElementTypeName.Substring(8) : features.OpenXmlElementTypeName;");
+    source.AppendLine("          modelPropertyInfo.OpenXmlElementType = ResolveType(openXmlElementTypeName, modelType);");
+    source.AppendLine("        }");
+    source.AppendLine("        if (features.OpenXmlElementCollectionTypeName != null)");
+    source.AppendLine("        {");
+    source.AppendLine("          var openXmlElementCollectionTypeName = features.OpenXmlElementCollectionTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlElementCollectionTypeName.Substring(8) : features.OpenXmlElementCollectionTypeName;");
+    source.AppendLine("          modelPropertyInfo.OpenXmlElementCollectionType = ResolveType(openXmlElementCollectionTypeName, modelType);");
+    source.AppendLine("        }");
+    source.AppendLine("        if (features.OpenXmlItemTypeName != null)");
+    source.AppendLine("        {");
+    source.AppendLine("          var openXmlItemTypeName = features.OpenXmlItemTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlItemTypeName.Substring(8) : features.OpenXmlItemTypeName;");
+    source.AppendLine("          modelPropertyInfo.OpenXmlItemType = ResolveType(openXmlItemTypeName, modelType);");
+    source.AppendLine("        }");
+    source.AppendLine("        modelPropertyInfo.XmlName = features.XmlName;");
+    source.AppendLine("        if (features.MeasureUnitValue.HasValue)");
+    source.AppendLine("          modelPropertyInfo.MeasureUnit = (global::DocumentModel.MeasureUnit)features.MeasureUnitValue.Value;");
+    source.AppendLine("        if (features.LoadMethodName != null)");
+    source.AppendLine("        {");
+    source.AppendLine("          modelPropertyInfo.LoadMethod = modelType.GetMethod(features.LoadMethodName,");
     source.AppendLine("            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);");
     source.AppendLine("        }");
-    source.AppendLine("        if (flags.UpdateMethodName != null)");
+    source.AppendLine("        if (features.UpdateMethodName != null)");
     source.AppendLine("        {");
-    source.AppendLine("          modelPropertyInfo.UpdateMethod = modelType.GetMethod(flags.UpdateMethodName,");
+    source.AppendLine("          modelPropertyInfo.UpdateMethod = modelType.GetMethod(features.UpdateMethodName,");
     source.AppendLine("            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);");
     source.AppendLine("        }");
     source.AppendLine("      }");
@@ -149,7 +177,37 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType);");
     source.AppendLine("  }");
     source.AppendLine();
-    source.AppendLine("  private sealed class GeneratedPropertyFlags");
+    source.AppendLine("  private static global::System.Type? ResolveType(string typeName, global::System.Type modelType)");
+    source.AppendLine("  {");
+    source.AppendLine("    var resolved = global::System.Type.GetType(typeName, throwOnError: false);");
+    source.AppendLine("    if (resolved != null)");
+    source.AppendLine("      return resolved;");
+    source.AppendLine();
+    source.AppendLine("    foreach (var assembly in global::System.AppDomain.CurrentDomain.GetAssemblies())");
+    source.AppendLine("    {");
+    source.AppendLine("      resolved = assembly.GetType(typeName, throwOnError: false, ignoreCase: false);");
+    source.AppendLine("      if (resolved != null)");
+    source.AppendLine("        return resolved;");
+    source.AppendLine("    }");
+    source.AppendLine();
+    source.AppendLine("    foreach (var assemblyName in modelType.Assembly.GetReferencedAssemblies())");
+    source.AppendLine("    {");
+    source.AppendLine("      try");
+    source.AppendLine("      {");
+    source.AppendLine("        var assembly = global::System.Reflection.Assembly.Load(assemblyName);");
+    source.AppendLine("        resolved = assembly.GetType(typeName, throwOnError: false, ignoreCase: false);");
+    source.AppendLine("        if (resolved != null)");
+    source.AppendLine("          return resolved;");
+    source.AppendLine("      }");
+    source.AppendLine("      catch");
+    source.AppendLine("      {");
+    source.AppendLine("      }");
+    source.AppendLine("    }");
+    source.AppendLine();
+    source.AppendLine("    return null;");
+    source.AppendLine("  }");
+    source.AppendLine();
+    source.AppendLine("  private sealed class GeneratedPropertyFeatures");
     source.AppendLine("  {");
     source.AppendLine("    public bool IsSerializable { get; init; }");
     source.AppendLine("    public bool IsDataMember { get; init; }");
@@ -161,9 +219,9 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public bool IsNotMapped { get; init; }");
     source.AppendLine("    public string? OpenXmlPropertyName { get; init; }");
     source.AppendLine("    public bool OpenXmlPropertyDirectAccess { get; init; }");
-    source.AppendLine("    public global::System.Type? OpenXmlElementType { get; init; }");
-    source.AppendLine("    public global::System.Type? OpenXmlElementCollectionType { get; init; }");
-    source.AppendLine("    public global::System.Type? OpenXmlItemType { get; init; }");
+    source.AppendLine("    public string? OpenXmlElementTypeName { get; init; }");
+    source.AppendLine("    public string? OpenXmlElementCollectionTypeName { get; init; }");
+    source.AppendLine("    public string? OpenXmlItemTypeName { get; init; }");
     source.AppendLine("    public string? XmlName { get; init; }");
     source.AppendLine("    public int? MeasureUnitValue { get; init; }");
     source.AppendLine("    public string? LoadMethodName { get; init; }");
@@ -201,6 +259,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
       generated.OpenXmlPropertyName = openXmlPropertyName;
       generated.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
+      generated.OpenXmlElementTypeName = GetOpenXmlElementTypeName(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
 
@@ -228,7 +287,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         {
           generated.IsXmlElement = true;
           generated.XmlName = xmlElementName;
-          generated.OpenXmlElementTypeName = GetOpenXmlElementTypeName(property);
         }
         else if (TryGetXmlArrayName(property, out var xmlArrayName))
         {

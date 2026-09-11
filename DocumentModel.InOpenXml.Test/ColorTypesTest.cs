@@ -486,7 +486,7 @@ public class ColorTypesTest : BaseThemeTest
       var openXml = document.WordprocessingDocument!.MainDocumentPart!.ThemePart!.Theme!.OuterXml;
       //openXml = openXml.Replace("http://schemas.openxmlformats.org/wordprocessingml/2006/main",
       //  "http://purl.oclc.org/ooxml/wordprocessingml/main");
-      var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
+      var formattedOpenXml = openXml.FormatXml(true);
       if (verbose)
         Console.WriteLine(formattedOpenXml);
       var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);

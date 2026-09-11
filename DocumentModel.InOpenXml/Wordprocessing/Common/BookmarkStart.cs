@@ -13,9 +13,10 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   /// Name of the bookmark. If multiple bookmarks share the same name, only the first (by document order) is maintained; subsequent bookmarks with the same name are ignored.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.BookmarkStart.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name,GetBackstageElement(), "Name");
+    get => GetProperty(ref _Name, GetBackstageElement(), "Name");
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -24,6 +25,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   /// Zero-based index of the first column in this row that is part of the bookmark.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.BookmarkStart.ColumnFirst))]
   public Int32? ColumnFirst
   {
     get => GetProperty<int>(ref _ColumnFirst, GetBackstageElement(), "ColumnFirst");
@@ -35,6 +37,7 @@ public partial class BookmarkStart: MarkupStartRangeElement<DXW.BookmarkStart, D
   /// Zero-based index of the last column in this row that is part of the bookmark.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.BookmarkStart.ColumnLast))]
   public Int32? ColumnLast
   {
     get => GetProperty<int>(ref _ColumnLast, GetBackstageElement(), "ColumnLast");

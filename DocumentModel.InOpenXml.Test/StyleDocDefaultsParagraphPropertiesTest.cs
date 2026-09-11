@@ -127,7 +127,7 @@ public class StyleDocDefaultsParagraphPropertiesTest : _AbstractModelTestClass<S
     using (var document = Document.Open(TestFileName))
     {
       var openXml = document.WordprocessingDocument!.MainDocumentPart!.StyleDefinitionsPart!.Styles!.OuterXml;
-      var formattedOpenXml = openXml.FormatXmlWithLineNumbers();
+      var formattedOpenXml = openXml.FormatXml(true);
       if (verbose)
         Console.WriteLine(formattedOpenXml);
       var validationResult = OpenXmlSchemaValidator.ValidateXml(formattedOpenXml);
