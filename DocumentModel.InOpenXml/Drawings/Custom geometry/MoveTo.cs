@@ -13,10 +13,10 @@ public partial class MoveTo: ModelElement<DXD.MoveTo>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.MoveTo.Point))]
-  public AdjustPoint2DType? Point
+  public Point? Point
   {
-    get => GetProperty<AdjustPoint2DType>(ref _Point, GetBackstageElement()?.Point);
+    get => GetProperty<Point>(ref _Point, GetBackstageElement()?.Point);
     set => SetProperty(ref _Point, value);
   }
-  private AdjustPoint2DType? _Point;
+  private Point? _Point;
 }

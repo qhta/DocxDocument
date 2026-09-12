@@ -7,22 +7,22 @@ namespace DocumentModel;
 /// <typeparam name = "OpenXmlCollectionType">Specifies the type of the OpenXml collection element being wrapped and synchronized.</typeparam>
 public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : ElementCollection<ItemType>, IWordprocessingDocumentAware where ItemType : notnull where OpenXmlCollectionType : DX.OpenXmlElement
 {
-  /// <summary>
-  /// OpenXml collection element that this model element collection wraps and synchronizes with. Can be null if not attached to an OpenXml element.
-  /// </summary>
-  protected OpenXmlCollectionType? SourceOpenXmlCompositeElement
-  {
-    get => DataSource as OpenXmlCollectionType;
-    set => DataSource = value;
-  }
+  ///// <summary>
+  ///// OpenXml collection element that this model element collection wraps and synchronizes with. Can be null if not attached to an OpenXml element.
+  ///// </summary>
+  //protected OpenXmlCollectionType? SourceOpenXmlCompositeElement
+  //{
+  //  get => DataSource as OpenXmlCollectionType;
+  //  set => DataSource = value;
+  //}
 
-  /// <summary>
-  /// Data source for lazy loading. 
-  /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  [NotMapped]
-  public object? DataSource { [DebuggerStepThrough] get; set; }
+  ///// <summary>
+  ///// Data source for lazy loading. 
+  ///// </summary>
+  //[XmlIgnore]
+  //[JsonIgnore]
+  //[NotMapped]
+  //public object? DataSource { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Source collection for lazy loading.
@@ -35,9 +35,9 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   [NotMapped]
   public virtual IEnumerable<DX.OpenXmlElement>? SourceCollection
   {
-    get => DataSource is DX.OpenXmlCompositeElement openXmlElement ? openXmlElement.Elements() :
-      DataSource as IEnumerable<DX.OpenXmlElement>;
-    set => DataSource = value;
+    get => GetBackstageObject() is DX.OpenXmlCompositeElement openXmlElement ? openXmlElement.Elements() :
+      GetBackstageObject() as IEnumerable<DX.OpenXmlElement>;
+    set => SetBackstageObject(value);
   }
   /// <summary>
   ///   The WordprocessingDocument instance to which this value collection is attached, or null if not attached.
@@ -67,9 +67,9 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// <param name = "openXmlElement">The OpenXml collection element to wrap and synchronize with.</param>
   protected ValueCollection(ModelElement parent, DX.OpenXmlElement? openXmlElement = null) : base(parent)
   {
-    DataSource = openXmlElement;
-    if (SourceOpenXmlCompositeElement != null && !ModelTypeMapping.HasDirectAccess(this.GetType()))
-      LoadData(SourceOpenXmlCompositeElement, "Create");
+    //DataSource = openXmlElement;
+    //if (SourceOpenXmlCompositeElement != null && !ModelTypeMapping.HasDirectAccess(this.GetType()))
+    //  LoadData(SourceOpenXmlCompositeElement, "Create");
     InitCollectionChangedEventHandler();
   }
 
@@ -81,12 +81,13 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
     CollectionChanged += (sender, e) =>
     {
       //Debug.WriteLine($"CollectionChanged event triggered. Action: {e.Action}, IsLoading: {IsLoading}, OpenXmlCollection: {SourceOpenXmlCompositeElement}");
-      if (IsLoading || SourceOpenXmlCompositeElement == null)
+      if (IsLoading || GetBackstageObject() == null)
         return;
       if (e.Action == NotifyCollectionChangedAction.Add || e.Action == NotifyCollectionChangedAction.Remove || e.Action == NotifyCollectionChangedAction.Replace || e.Action == NotifyCollectionChangedAction.Reset)
       {
-        //Debug.WriteLine($"Updating data for OpenXmlCollection: {SourceOpenXmlCompositeElement}");
-        UpdateData(SourceOpenXmlCompositeElement, "Init");
+        var backstageObject = GetBackstageObject();
+        if (backstageObject != null)
+          UpdateData(backstageObject, "Init");
       }
     };
   }
@@ -138,9 +139,10 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   public override bool LoadBackstageData(object? context)
   {
-    if (SourceOpenXmlCompositeElement != null)
+    var backstageObject = GetBackstageObject();
+    if (backstageObject != null)
     {
-      LoadData(SourceOpenXmlCompositeElement, context);
+      LoadData(backstageObject, context);
       return true;
     }
     return false;
@@ -151,9 +153,10 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// </summary>
   public override bool UpdateBackstageObject(object? context)
   {
-    if (SourceOpenXmlCompositeElement != null)
+    var backstageObject = GetBackstageObject();
+    if (backstageObject != null)
     {
-      UpdateData(SourceOpenXmlCompositeElement, context);
+      UpdateData(backstageObject, context);
       return true;
     }
     return false;
@@ -165,23 +168,26 @@ public abstract class ValueCollection<ItemType, OpenXmlCollectionType> : Element
   /// <returns>The OpenXml collection element instance, or null if not set.</returns>
   public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
-    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetBackstageObject(context) as OpenXmlCollectionType;
+    var backstageObject = base.GetBackstageObject(context);
+    if (backstageObject == null)
+      backstageObject = (Parent as IUpdatableElement)?.GetBackstageObject(context) as OpenXmlCollectionType;
+    return backstageObject;
   }
 
-  /// <summary>
-  ///   Assigns the wrapped OpenXml collection element instance.
-  /// </summary>
-  /// <param name = "element">The OpenXml collection element to assign.</param>
-  /// <param name="context">An optional context object for the update operation.</param>
-  public void SetBackstageObject(OpenXmlCollectionType? element, object? context = null)
-  {
-    if (element is null)
-      SourceOpenXmlCompositeElement = null;
-    else if (element is OpenXmlCollectionType openXmlCollection)
-      SourceOpenXmlCompositeElement = openXmlCollection;
-    else
-      throw new ArgumentException($"Expected an element of type {typeof(OpenXmlCollectionType).FullName}, but received {element.GetType().FullName}.");
-  }
+  ///// <summary>
+  /////   Assigns the wrapped OpenXml collection element instance.
+  ///// </summary>
+  ///// <param name = "element">The OpenXml collection element to assign.</param>
+  ///// <param name="context">An optional context object for the update operation.</param>
+  //public void SetBackstageObject(OpenXmlCollectionType? element, object? context = null)
+  //{
+  //  if (element is null)
+  //    SourceOpenXmlCompositeElement = null;
+  //  else if (element is OpenXmlCollectionType openXmlCollection)
+  //    SourceOpenXmlCompositeElement = openXmlCollection;
+  //  else
+  //    throw new ArgumentException($"Expected an element of type {typeof(OpenXmlCollectionType).FullName}, but received {element.GetType().FullName}.");
+  //}
 
   /// <summary>
   ///   Loads data from the specified OpenXml element into this value collection.

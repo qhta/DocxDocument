@@ -35091,6 +35091,21 @@
               Text Overflow Enum ( Clip ).
             </summary>
         </member>
+        <member name="T:DocumentModel.Drawings.TextWrapping">
+            <summary>
+              Defines the TextWrappingValues enumeration.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Drawings.TextWrapping.Square">
+            <summary>
+              Default Text Wrapping Around Frame.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Drawings.TextWrapping.None">
+            <summary>
+              No Text Wrapping Around Frame.
+            </summary>
+        </member>
         <member name="T:DocumentModel.Drawings.TileFlip">
             <summary>
               Tile Flip Mode

@@ -7845,17 +7845,19 @@
             Gets a value indicating whether the element has direct access to its underlying OpenXml representation.
             </summary>
         </member>
-        <member name="P:DocumentModel.IDirectAccessElement.DataSource">
+        <member name="M:DocumentModel.IDirectAccessElement.GetBackstageObject(System.String)">
             <summary>
-            Gets the underlying data source associated with the element, which may be an OpenXml element or other relevant data structure.
-            This property allows for direct interaction with the underlying data without requiring full model element instantiation.
+            Gets a backstage object that can be used for updating the state of the implementing object.
+            The returned object may be null if there is no relevant object to provide.
             </summary>
+            <param name="context">The context in which to retrieve the backstage object.</param>
         </member>
-        <member name="M:DocumentModel.IDirectAccessElement.SetDataSource(System.Object)">
+        <member name="M:DocumentModel.IDirectAccessElement.SetBackstageObject(System.Object,System.String)">
             <summary>
-             Sets the underlying data source associated with the element, which may be an OpenXml element or other relevant data structure.
+            Sets a backstage object that can be used for updating the state of the implementing object.
             </summary>
-            <param name="dataSource">The data source to set.</param>
+            <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
+            <param name="context">The context in which to set the backstage object.</param>
         </member>
         <member name="M:DocumentModel.IDirectAccessElement.GetTargetModelItemType(DocumentFormat.OpenXml.OpenXmlElement)">
             <summary>

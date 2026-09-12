@@ -348,8 +348,10 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
-      if (modelObject is IUpdatableElement updatableElement)
-        updatableElement.SetBackstageObject(openXmlObject);
+      if (modelObject.GetType().Name=="NonVisualDrawingProperties")
+        Debug.Assert(true);
+      //if (modelObject is IUpdatableElement updatableElement)
+      //  updatableElement.SetBackstageObject(openXmlObject);
 
 
       object? openXmlValue = null;
@@ -367,8 +369,8 @@ public static partial class OpenXmlModelConverter
       var currentOpenXmlValue = openXmlProperty.GetValue(openXmlObject);
       if (openXmlValue != currentOpenXmlValue && (openXmlValue as DX.OpenXmlElement)?.Parent==null)
       {
-        Debug.WriteLine($"{openXmlProperty}.SetValue({openXmlObject}, {openXmlValue})");
-        openXmlProperty.SetValue(openXmlObject, openXmlValue);
+        if (openXmlValue == null || openXmlProperty.PropertyType.IsInstanceOfType(openXmlValue))
+          openXmlProperty.SetValue(openXmlObject, openXmlValue);
       }
       //if (modelValue is IUpdatableElement updatable && openXmlValue is DX.OpenXmlElement)
       //{

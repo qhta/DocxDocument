@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDC.WordprocessingCanvas))]
 [DataContract]
 [XmlRoot("WordprocessingCanvas", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public partial class WordprocessingCanvas : ModelElement<DXO10WDC.WordprocessingCanvas>
+public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.WordprocessingCanvas>
 {
   /// <summary>
   /// Background formatting settings for the canvas, specifying fill, effects, and other background properties.
@@ -32,53 +32,53 @@ public partial class WordprocessingCanvas : ModelElement<DXO10WDC.Wordprocessing
   }
   private WholeFormatting? _WholeFormatting;
 
-  /// <summary>
-  /// A shape element contained within the canvas, representing an individual graphical object.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.Shape))]
-  public WordprocessingShape? WordprocessingShape
-  {
-    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
-    set => SetProperty(ref _WordprocessingShape, value);
-  }
-  private WordprocessingShape? _WordprocessingShape;
+  ///// <summary>
+  ///// A shape element contained within the canvas, representing an individual graphical object.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXD.Shape))]
+  //public WordprocessingShape? WordprocessingShape
+  //{
+  //  get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+  //  set => SetProperty(ref _WordprocessingShape, value);
+  //}
+  //private WordprocessingShape? _WordprocessingShape;
 
-  /// <summary>
-  /// A picture element contained within the canvas, representing an embedded image.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.Picture))]
-  public DocumentModel.Drawings.Pictures.Picture? Picture
-  {
-    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
-    set => SetProperty(ref _Picture, value);
-  }
-  private DocumentModel.Drawings.Pictures.Picture? _Picture;
+  ///// <summary>
+  ///// A picture element contained within the canvas, representing an embedded image.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXD.Picture))]
+  //public DocumentModel.Drawings.Pictures.Picture? Picture
+  //{
+  //  get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
+  //  set => SetProperty(ref _Picture, value);
+  //}
+  //private DocumentModel.Drawings.Pictures.Picture? _Picture;
 
-  /// <summary>
-  /// A group of drawing elements contained within the canvas, enabling hierarchical organization of graphical content.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXO10WDG.WordprocessingGroup))]
-  public WordprocessingGroup? WordprocessingGroup
-  {
-    get => GetElement<WordprocessingGroup?, DXO10WDG.WordprocessingGroup>(ref _WordprocessingGroup, GetBackstageElement());
-    set => SetProperty(ref _WordprocessingGroup, value);
-  }
-  private WordprocessingGroup? _WordprocessingGroup;
+  ///// <summary>
+  ///// A group of drawing elements contained within the canvas, enabling hierarchical organization of graphical content.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXO10WDG.WordprocessingGroup))]
+  //public WordprocessingGroup? WordprocessingGroup
+  //{
+  //  get => GetElement<WordprocessingGroup?, DXO10WDG.WordprocessingGroup>(ref _WordprocessingGroup, GetBackstageElement());
+  //  set => SetProperty(ref _WordprocessingGroup, value);
+  //}
+  //private WordprocessingGroup? _WordprocessingGroup;
 
-  /// <summary>
-  /// A graphic frame type element contained within the canvas, used for advanced graphical content such as images, charts, or diagrams.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXO10WDC.GraphicFrameType))]
-  public GraphicFrameType? GraphicFrameType
-  {
-    get => GetElement<GraphicFrameType?, DXO10WDC.GraphicFrameType>(ref _GraphicFrameType, GetBackstageElement());
-    set => SetProperty(ref _GraphicFrameType, value);
-  }
-  private GraphicFrameType? _GraphicFrameType;
+  ///// <summary>
+  ///// A graphic frame type element contained within the canvas, used for advanced graphical content such as images, charts, or diagrams.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXO10WDC.GraphicFrameType))]
+  //public GraphicFrameType? GraphicFrameType
+  //{
+  //  get => GetElement<GraphicFrameType?, DXO10WDC.GraphicFrameType>(ref _GraphicFrameType, GetBackstageElement());
+  //  set => SetProperty(ref _GraphicFrameType, value);
+  //}
+  //private GraphicFrameType? _GraphicFrameType;
 
   /// <summary>
   /// List of OfficeArt extensions associated with the canvas, allowing for additional metadata or custom features.

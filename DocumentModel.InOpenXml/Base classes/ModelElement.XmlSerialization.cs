@@ -69,11 +69,11 @@ public partial class ModelElement : IXmlSerializableObject
         {
           var valueType = property.PropertyType;
           var value = ObjectToStringConverter.ConvertFromString(propValue, valueType);
-          if (this is IDirectAccessElement directAccessElement)
-          {
-            if (directAccessElement.HasDirectAccess)
-              directAccessElement.SetDataSource(GetBackstageElement());
-          }
+          //if (this is IDirectAccessElement directAccessElement)
+          //{
+          //  if (directAccessElement.HasDirectAccess)
+          //    directAccessElement.SetBackstageObject(GetBackstageElement());
+          //}
           property.SetValue(this, value);
         }
       } while (reader.MoveToNextAttribute());

@@ -25,10 +25,10 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Position))]
-  public AdjustPoint2DType? Position
+  public Position? Position
   {
-    get => GetProperty<AdjustPoint2DType>(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty(ref _Position, GetBackstageElement()?.Position);
     set => SetProperty(ref _Position, value);
   }
-  private AdjustPoint2DType? _Position;
+  private Position? _Position;
 }

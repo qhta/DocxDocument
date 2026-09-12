@@ -89,8 +89,10 @@ public abstract partial class ModelElement
     if (openXmlParentElement == null)
       return default;
 
-    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>()
-      .FirstOrDefault());
+    var openXmlElement = openXmlParentElement.Elements<OpenXmlType>().FirstOrDefault();
+    if (openXmlElement == null)
+      return default;
+    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlElement);
     field = result;
     return result;
   }

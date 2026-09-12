@@ -41,8 +41,6 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   // ReSharper disable once PublicConstructorInAbstractClass
   public ModelElementCollection()
   {
-    if (!typeof(OpenXmlCollectionType).IsAbstract)
-      BackstageObject = Activator.CreateInstance<OpenXmlCollectionType>();
     InitCollectionChangedEventHandler();
   }
 

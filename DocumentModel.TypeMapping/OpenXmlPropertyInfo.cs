@@ -30,10 +30,11 @@ public class OpenXmlPropertyInfo(PropertyInfo propertyInfo)
   /// Gets the value of the OpenXml property from the given OpenXml object.
   /// </summary>
   /// <param name="openXmlObject">The instance of the OpenXml object from which to get the property value.</param>
+  /// <param name="callerName">The name of the method or property that called this method.</param>
   /// <returns>The value of the OpenXml property.</returns>
-  public object? GetValue(object openXmlObject)
+  public object? GetValue(object openXmlObject, [CallerMemberName] string callerName = "")
   {
-    return PropertyInfo.GetValueDiag(openXmlObject);
+    return PropertyInfo.GetValueDiag(openXmlObject, callerName);
   }
 
   /// <summary>
@@ -41,12 +42,13 @@ public class OpenXmlPropertyInfo(PropertyInfo propertyInfo)
   /// </summary>
   /// <param name="openXmlObject">The instance of the OpenXml object on which to set the property value.</param>
   /// <param name="value">The value to set for the property.</param>
+  /// <param name="callerName"></param>
   /// <exception cref="InvalidOperationException">Thrown if the property is read-only and cannot be set.</exception>
-  public void SetValue(object openXmlObject, object? value)
+  public void SetValue(object openXmlObject, object? value, [CallerMemberName] string callerName = "")
   {
     if (!CanWrite)
       throw new InvalidOperationException($"Property {Name} is read-only and cannot be set.");
-    PropertyInfo.SetValueDiag(openXmlObject, value);
+    PropertyInfo.SetValueDiag(openXmlObject, value, callerName);
   }
 
   /// <inheritdoc />

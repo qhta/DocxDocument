@@ -80,7 +80,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       {
         source.AppendLine($"      [\"{Escape(propertyInfo.Name)}\"] = new GeneratedPropertyFeatures");
         source.AppendLine("      {");
-        if (propertyInfo.IsContentProperty)
+        if (propertyInfo.IsSerializable)
           source.AppendLine($"        IsSerializable = {ToLowerInvariant(propertyInfo.IsSerializable)},");
         if (propertyInfo.IsDataMember)
           source.AppendLine($"        IsDataMember = {ToLowerInvariant(propertyInfo.IsDataMember)},");

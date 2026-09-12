@@ -45,9 +45,16 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   /// available.</returns>
   public override object? GetBackstageObject([CallerMemberName] string context = "")
   {
-    if (WordprocessingDocument != null)
-      BackstageObject = WordprocessingDocument.GetExtendedFileProperties(true);
-    return BackstageObject;
+    var backstageObject = base.GetBackstageObject(context);
+    if (backstageObject != null)
+    {
+      if (WordprocessingDocument != null)
+      {
+        backstageObject = WordprocessingDocument.GetExtendedFileProperties(true);
+        SetBackstageObject(backstageObject, context);
+      }
+    }
+    return backstageObject;
   }
 
   /// <summary>

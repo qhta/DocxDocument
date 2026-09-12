@@ -85,10 +85,10 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.Position))]
-  public AdjustPoint2DType? Position
+  public Point? Position
   {
-    get => GetProperty<AdjustPoint2DType>(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty<Point>(ref _Position, GetBackstageElement()?.Position);
     set => SetProperty(ref _Position, value);
   }
-  private AdjustPoint2DType? _Position;
+  private Point? _Position;
 }

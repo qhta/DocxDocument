@@ -628,7 +628,6 @@ public static class ModelTypeMapping
     if (openXmlProperty == null) return null;
 
     var result = new OpenXmlPropertyInfo(openXmlProperty);
-    //modelProperty.OpenXmlProperty = result;
     return result;  
   }
 }

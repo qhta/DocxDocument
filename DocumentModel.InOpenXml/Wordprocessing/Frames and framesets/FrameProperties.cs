@@ -111,12 +111,12 @@ public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFra
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.FrameProperties.Wrap))]
-  public TextWrapping? Wrap
+  public DMW.TextWrapping? Wrap
   {
     get => GetProperty<TextWrapping>(ref _Wrap, GetBackstageElement()?.Wrap);
     set => SetProperty(ref _Wrap, value);
   }
-  private TextWrapping? _Wrap;
+  private DMW.TextWrapping? _Wrap;
 
   /// <summary>
   ///   Horizontal positioning base for the frame, specifying the reference point for horizontal alignment.

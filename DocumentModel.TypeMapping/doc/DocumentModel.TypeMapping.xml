@@ -616,19 +616,21 @@
             Gets the type of the model property. This is determined by checking the property type and getting its underlying type if it's nullable.
             </summary>
         </member>
-        <member name="M:DocumentModel.OpenXmlPropertyInfo.GetValue(System.Object)">
+        <member name="M:DocumentModel.OpenXmlPropertyInfo.GetValue(System.Object,System.String)">
             <summary>
             Gets the value of the OpenXml property from the given OpenXml object.
             </summary>
             <param name="openXmlObject">The instance of the OpenXml object from which to get the property value.</param>
+            <param name="callerName">The name of the method or property that called this method.</param>
             <returns>The value of the OpenXml property.</returns>
         </member>
-        <member name="M:DocumentModel.OpenXmlPropertyInfo.SetValue(System.Object,System.Object)">
+        <member name="M:DocumentModel.OpenXmlPropertyInfo.SetValue(System.Object,System.Object,System.String)">
             <summary>
             Sets the value of the OpenXml property on the given OpenXml object.
             </summary>
             <param name="openXmlObject">The instance of the OpenXml object on which to set the property value.</param>
             <param name="value">The value to set for the property.</param>
+            <param name="callerName"></param>
             <exception cref="T:System.InvalidOperationException">Thrown if the property is read-only and cannot be set.</exception>
         </member>
         <member name="M:DocumentModel.OpenXmlPropertyInfo.ToString">

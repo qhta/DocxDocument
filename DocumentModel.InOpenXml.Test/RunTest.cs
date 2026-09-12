@@ -84,7 +84,8 @@ public class RunTest : _AbstractTestClass
     output.WriteLine("<Runs xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\" xmlns=\"DocumentModel.Wordprocessing\">");
     foreach (var openXmlRun in openXmlBody.Descendants<DXW.Run>().ToArray())
     {
-      var modelRun = new Run{ BackstageElement = openXmlRun};
+      var modelRun = new Run();
+      modelRun.SetBackstageObject(openXmlRun);
       var modelRunXml = SerializeToXml(modelRun);
       var line = $"{modelRunXml.Replace("<?xml version=\"1.0\" encoding=\"utf-16\"?>\r\n", "")
         .Replace(" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"", "")

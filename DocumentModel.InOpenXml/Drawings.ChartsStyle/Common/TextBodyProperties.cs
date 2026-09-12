@@ -73,12 +73,12 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextBodyProperties.Wrap))]
-  public DMW.TextWrapping? Wrap
+  public DMD.TextWrapping? Wrap
   {
-    get => GetProperty<DMW.TextWrapping>(ref _Wrap, GetBackstageElement()?.Wrap);
+    get => GetProperty<DMD.TextWrapping>(ref _Wrap, GetBackstageElement()?.Wrap);
     set => SetProperty(ref _Wrap, value);
   }
-  private DMW.TextWrapping? _Wrap;
+  private DMD.TextWrapping? _Wrap;
 
   /// <summary>
   /// Left inset distance between the text and the text box edge.

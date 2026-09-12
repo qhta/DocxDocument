@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Path))]
 [DataContract]
 [XmlRoot("Path", Namespace = "DocumentModel.Drawings")]
-public partial class Path: ModelElement<DXD.Path>
+public partial class Path: ModelElementWithItems<DXD.Path>
 {
   /// <summary>
   ///   Width of the path.
@@ -67,76 +67,4 @@ public partial class Path: ModelElement<DXD.Path>
     set => SetProperty(ref _ExtrusionOk, value);
   }
   private bool? _ExtrusionOk;
-
-  /// <summary>
-  ///   Indicates whether the path should be closed.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.CloseShapePath))]
-  public bool? CloseShapePath
-  {
-    get => GetElement<bool?, DXD.CloseShapePath>(ref _CloseShapePath, GetBackstageElement());
-    set => SetProperty(ref _CloseShapePath, value);
-  }
-  private bool? _CloseShapePath;
-
-  /// <summary>
-  ///   Move-to command for the path.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.MoveTo))]
-  public MoveTo? MoveTo
-  {
-    get => GetElement<MoveTo?, DXD.MoveTo>(ref _MoveTo, GetBackstageElement());
-    set => SetProperty(ref _MoveTo, value);
-  }
-  private MoveTo? _MoveTo;
-
-  /// <summary>
-  ///   Distance-to command for the path.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.LineTo))]
-  public LineTo? LineTo
-  {
-    get => GetElement<LineTo?, DXD.LineTo>(ref _LineTo, GetBackstageElement());
-    set => SetProperty(ref _LineTo, value);
-  }
-  private LineTo? _LineTo;
-
-  /// <summary>
-  ///   Arc-to command for the path.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.ArcTo))]
-  public ArcTo? ArcTo
-  {
-    get => GetElement<ArcTo?, DXD.ArcTo>(ref _ArcTo, GetBackstageElement());
-    set => SetProperty(ref _ArcTo, value);
-  }
-  private ArcTo? _ArcTo;
-
-  /// <summary>
-  ///   Quadratic Bďż˝zier curve-to command for the path.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.QuadraticBezierCurveTo))]
-  public QuadraticBezierCurveTo? QuadraticBezierCurveTo
-  {
-    get => GetElement<QuadraticBezierCurveTo?, DXD.QuadraticBezierCurveTo>(ref _QuadraticBezierCurveTo, GetBackstageElement());
-    set => SetProperty(ref _QuadraticBezierCurveTo, value);
-  }
-  private QuadraticBezierCurveTo? _QuadraticBezierCurveTo;
-
-  /// <summary>
-  ///   Cubic Bďż˝zier curve-to command for the path.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.CubicBezierCurveTo))]
-  public CubicBezierCurveTo? CubicBezierCurveTo
-  {
-    get => GetElement<CubicBezierCurveTo?, DXD.CubicBezierCurveTo>(ref _CubicBezierCurveTo, GetBackstageElement());
-    set => SetProperty(ref _CubicBezierCurveTo, value);
-  }
-  private CubicBezierCurveTo? _CubicBezierCurveTo;
 }

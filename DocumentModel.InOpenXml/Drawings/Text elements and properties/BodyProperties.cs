@@ -72,12 +72,12 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXD.BodyProperties.Wrap))]
- public DMW.TextWrapping? Wrap
+ public DMD.TextWrapping? Wrap
  {
    get => GetProperty(ref _Wrap, GetBackstageElement()?.Wrap);
    set => SetProperty(ref _Wrap, value);
  }
- private DMW.TextWrapping? _Wrap;
+ private DMD.TextWrapping? _Wrap;
 
  /// <summary>
  /// Left inset of the text body.

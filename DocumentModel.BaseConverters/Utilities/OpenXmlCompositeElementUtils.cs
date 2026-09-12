@@ -183,23 +183,25 @@ public static class OpenXmlCompositeElementUtils
   /// <returns>true if the element is an instance of the specified type or is an unknown element; otherwise, false.</returns>
   private static bool MatchType(this DX.OpenXmlElement element, Type type)
   {
-    if (type.IsInstanceOfType(element))
+    // ReSharper disable once CanSimplifyIsAssignableFrom
+    if (type.IsAssignableFrom(element.GetType()))
       return true;
 
-    DX.OpenXmlElement? prototype = null;
+    // Fallback: compare XML name + namespace
     try
     {
-      prototype = Activator.CreateInstance(type) as DX.OpenXmlElement;
+      if (type.IsAbstract)
+        return false;
+      if (Activator.CreateInstance(type) is DX.OpenXmlElement prototype)
+        return element.LocalName == prototype.LocalName &&
+               element.NamespaceUri == prototype.NamespaceUri;
     }
     catch
     {
-      return false;
+      // ignore and return false below
     }
 
-    if (prototype == null)
-      return false;
-
-    return element.LocalName == prototype.LocalName && element.NamespaceUri == prototype.NamespaceUri;
+    return false;
   }
 
   #endregion

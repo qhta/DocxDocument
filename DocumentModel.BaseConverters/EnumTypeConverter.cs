@@ -173,6 +173,8 @@ public static partial class EnumTypeConverter
   /// <exception cref="InvalidOperationException"></exception>
   private static BiDiDictionary<object, object> GetEnumValuesMapToEnumValuesType(Type modelEnumType, Type openXmlEnumValuesType)
   {
+    if (openXmlEnumValuesType.Name == "TextWrappingValues")
+      Debug.Assert(true);
     var openXmlEnumProperties = openXmlEnumValuesType.GetProperties(BindingFlags.Public | BindingFlags.Static)
       .ToDictionary(prop => prop.Name, prop => prop);
     if (openXmlEnumProperties.Count == 0)
@@ -189,7 +191,6 @@ public static partial class EnumTypeConverter
       {
         var attributes = modelEnumField.GetCustomAttributes<OpenXmlEnumValueAttribute>(true);
         string? mappedName = attributes?.FirstOrDefault(a => a.EnumType == null || a.EnumType == openXmlEnumValuesType)?.EnumValueName;
-        ;
         if (mappedName == null)
         {
           var openXmlPropertyAttribute = modelEnumField.CustomAttributes

@@ -55,16 +55,16 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     SetBackstageObject((OpenXmlType)openXmlElement);
   }
 
-  /// <summary>
-  ///  Gets the underlying Open XML element as a DataSource.
-  /// </summary>
-  public object? DataSource => GetBackstageObject("DataSource");
+  ///// <summary>
+  /////  Gets the underlying Open XML element as a DataSource.
+  ///// </summary>
+  //public object? DataSource => GetBackstageObject("DataSource");
 
-  /// <summary>
-  ///  Sets the underlying Open XML element as a DataSource.
-  /// </summary>
-  /// <param name="dataSource">The data source to set.</param>
-  public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource);
+  ///// <summary>
+  /////  Sets the underlying Open XML element as a DataSource.
+  ///// </summary>
+  ///// <param name="dataSource">The data source to set.</param>
+  //public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource);
 
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
@@ -77,15 +77,15 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     return OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
   }
 
-  /// <summary>
-  /// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
-  /// </summary>
-  [OpenXmlNotMapped]
-  public OpenXmlType? BackstageElement
-  {
-    get => BackstageObject as OpenXmlType;
-    set => BackstageObject = value;
-  }
+  ///// <summary>
+  ///// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
+  ///// </summary>
+  //[OpenXmlNotMapped]
+  //public OpenXmlType? BackstageElement
+  //{
+  //  get => BackstageObject as OpenXmlType;
+  //  set => BackstageObject = value;
+  //}
 
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
@@ -174,7 +174,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
       if (index >= 0 && index < list.Count - 1)
         return list[index + 1] as ModelElement;
     }
-    if (DataSource is DX.OpenXmlCompositeElement sourceCompositeElement)
+    if (GetBackstageObject() is DX.OpenXmlCompositeElement sourceCompositeElement)
     {
       var nextElement = sourceCompositeElement.NextElement();
       if (nextElement != null)
@@ -186,8 +186,8 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
 
     if (Parent is IDirectAccessElement directAccessElement && directAccessElement.HasDirectAccess)
     {
-      var dataSource = directAccessElement.DataSource;
-      if (dataSource is DX.OpenXmlCompositeElement compositeElement)
+      var backstageObject = directAccessElement.GetBackstageObject();
+      if (backstageObject is DX.OpenXmlCompositeElement compositeElement)
       {
         var nextElement = compositeElement.NextElement();
         if (nextElement != null)

@@ -15,8 +15,8 @@ namespace DocumentModel.Drawings;
 /// </remarks>
 [OpenXmlType(typeof(DXD.AdjustPoint2DType))]
 [DataContract]
-[XmlRoot("AdjustPoint2DType", Namespace = "DocumentModel.Drawings")]
-public partial class AdjustPoint2DType: ModelElement<DXD.AdjustPoint2DType>
+[XmlRoot("Point", Namespace = "DocumentModel.Drawings")]
+public partial class Point: ModelElement<DXD.AdjustPoint2DType>
 {
   /// <summary>
   /// X-coordinate of the adjustment point.

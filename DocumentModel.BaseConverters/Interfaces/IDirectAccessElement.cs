@@ -1,4 +1,6 @@
-﻿namespace DocumentModel;
+﻿using System.Runtime.CompilerServices;
+
+namespace DocumentModel;
 
 /// <summary>
 /// Interface for elements that support direct access to their underlying OpenXml representation, allowing for efficient manipulation and retrieval of OpenXml data without the need for full model element instantiation.
@@ -11,16 +13,18 @@ public interface IDirectAccessElement
   public bool HasDirectAccess { get; }
 
   /// <summary>
-  /// Gets the underlying data source associated with the element, which may be an OpenXml element or other relevant data structure.
-  /// This property allows for direct interaction with the underlying data without requiring full model element instantiation.
+  /// Gets a backstage object that can be used for updating the state of the implementing object.
+  /// The returned object may be null if there is no relevant object to provide.
   /// </summary>
-  public object? DataSource { get; }
+  /// <param name="context">The context in which to retrieve the backstage object.</param>
+  public object? GetBackstageObject([CallerMemberName] string context = "");
 
   /// <summary>
-  ///  Sets the underlying data source associated with the element, which may be an OpenXml element or other relevant data structure.
+  /// Sets a backstage object that can be used for updating the state of the implementing object.
   /// </summary>
-  /// <param name="dataSource">The data source to set.</param>
-  public void SetDataSource(object? dataSource);
+  /// <param name="element">The object to set as the backstage object. Can be null to clear the current backstage object.</param>
+  /// <param name="context">The context in which to set the backstage object.</param>
+  public void SetBackstageObject(object? element, [CallerMemberName] string context = "");
 
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element, allowing for dynamic mapping between OpenXml elements and their associated model types.

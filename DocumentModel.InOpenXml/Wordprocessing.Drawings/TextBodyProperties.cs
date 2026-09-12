@@ -75,12 +75,12 @@ public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperti
  /// </summary>
  [DataMember]
  [OpenXmlProperty(nameof(DXO10WDS.TextBodyProperties.Wrap))]
- public TextWrapping? Wrap
+ public DMD.TextWrapping? Wrap
  {
    get => GetProperty(ref _Wrap, GetBackstageElement()?.Wrap);
    set => SetProperty(ref _Wrap, value);
  }
- private TextWrapping? _Wrap;
+ private DMD.TextWrapping? _Wrap;
 
  /// <summary>
  /// The left inset distance for the text body, specifying padding from the left edge.

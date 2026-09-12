@@ -338,7 +338,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
-  public object? BackstageObject
+  private object? BackstageObject
   {
     get => _BackstageObject;
     set => _BackstageObject = value;

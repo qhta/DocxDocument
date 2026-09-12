@@ -160,6 +160,7 @@ public class XmlComparer
             groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(groupElement, testElement, $"Missing element {validItem}");
           ok = false;
+          continue;
         }
 
         var testItem = testElements[i];
@@ -187,6 +188,7 @@ public class XmlComparer
             groupElement = testElement.Parent ?? testElement;
           EmitDiffEntry(groupElement, testElement, $"Different type: {testItem} should be {validItem.NodeType}");
           ok = false;
+          continue;
         }
 
         if (testItem.Name.LocalName=="rPr")
@@ -194,6 +196,7 @@ public class XmlComparer
         if (!CompareXmlElements(groupElement, testItem, validItem))
         {
           ok = false;
+          continue;
         }
       }
       testElementsGrouping.Remove(validElementGroup.Key);
