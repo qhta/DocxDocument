@@ -26,28 +26,39 @@ public partial class ModelElement : IXmlSerializableObject
   /// <param name="reader"></param>
   public virtual void ReadXml(XmlReader reader)
   {
-    reader.MoveToContent();
+    if (reader.NodeType == XmlNodeType.None)
+      reader.Read();
+    var isElement = reader.NodeType == XmlNodeType.Element;
+    if (!isElement)
+      Debug.Assert(false);
+    var isEmptyElement = reader.IsEmptyElement;
+    var entryElement = reader.Name;
 
     var serializableProperties = this.GetType().GetModelPropertiesInfo();
 
     // Read attributes
     ReadAttributes(reader, serializableProperties);
 
-    var isEmptyElement = reader.IsEmptyElement;
     reader.ReadStartElement();
     if (isEmptyElement)
       return;
 
     reader.MoveToContent();
-
+    var localName = reader.LocalName;
     // Read child elements serialized as properties.
-    ReadProperties(reader, serializableProperties);
+    if (reader.NodeType != XmlNodeType.EndElement)
+      ReadProperties(reader, serializableProperties);
 
     // Read remaining child elements serialized as collection items.
-
-    ReadItems(reader);
-    if (reader.NodeType == XmlNodeType.EndElement)
+    if (reader.NodeType != XmlNodeType.EndElement)
+      ReadItems(reader);
+    if (isElement && !isEmptyElement)
+    { 
+      if (reader.NodeType != XmlNodeType.EndElement || reader.Name != entryElement)
+        throw new XmlException(
+          $"Unexpected XML node. Expected end element for '{entryElement}', but found '{reader.Name}'.");
       reader.ReadEndElement();
+    }
   }
 
   /// <summary>
@@ -69,11 +80,6 @@ public partial class ModelElement : IXmlSerializableObject
         {
           var valueType = property.PropertyType;
           var value = ObjectToStringConverter.ConvertFromString(propValue, valueType);
-          //if (this is IDirectAccessElement directAccessElement)
-          //{
-          //  if (directAccessElement.HasDirectAccess)
-          //    directAccessElement.SetBackstageObject(GetBackstageObject());
-          //}
           property.SetValue(this, value);
         }
       } while (reader.MoveToNextAttribute());
@@ -91,11 +97,19 @@ public partial class ModelElement : IXmlSerializableObject
   {
     while (reader.NodeType == XmlNodeType.Element)
     {
+
       var propName = reader.LocalName;
+      if (propName == "nonVisualGraphicFrameDrawingProperties")
+        Debug.Assert(true);
+      if (propName == "graphicFrameLocks")
+        Debug.Assert(true);
+      if (Char.IsUpper(propName.First()))
+        break;
       var property = modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));
       if (property == null)
         break;
 
+      var isEmptyElement = reader.IsEmptyElement;
       var propertyType = property.PropertyType.GetNotNullableType();
       if (property.CanWrite)
       {
@@ -109,6 +123,7 @@ public partial class ModelElement : IXmlSerializableObject
         {
           reader.Skip();
         }
+
       }
       else
       {
@@ -118,8 +133,13 @@ public partial class ModelElement : IXmlSerializableObject
         else
           reader.Skip();
       }
+      //if (!isEmptyElement)
+      //{
+      //  if (reader.NodeType != XmlNodeType.EndElement || reader.Name != propName)
+      //    throw new XmlException($"Unexpected XML node. Expected end element for '{propName}', but found '{reader.Name}'.");
+      //  reader.ReadEndElement();
+      //}
     }
-    reader.MoveToContent();
   }
 
   /// <summary>

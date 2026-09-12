@@ -35,7 +35,7 @@ public class ExtensionList<ModelExtensionType, ExtensionListType, OpenXmlExtensi
     => base.GetEnumerator();
 
   void ICollection<IExtension>.Add(IExtension item)
-   => base.Add((ModelExtensionType)item);
+   => base.TryAdd((ModelExtensionType)item);
 
   bool ICollection<IExtension>.Contains(IExtension item)
     => base.Contains((ModelExtensionType)item);

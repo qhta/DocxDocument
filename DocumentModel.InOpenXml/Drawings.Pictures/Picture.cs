@@ -21,17 +21,17 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  }
  private NonVisualPictureProperties? _NonVisualPictureProperties;
 
- /// <summary>
- ///   Picture Fill.
- /// </summary>
- [DataMember]
- [OpenXmlElement(typeof(DXDP.BlipFill))]
- public BlipFill? BlipFill
- {
-   get => GetElement<BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageObject());
-   set { SetProperty(ref _BlipFill, value); }
- }
- private BlipFill? _BlipFill;
+ ///// <summary>
+ /////   Picture Fill.
+ ///// </summary>
+ //[DataMember]
+ //[OpenXmlElement(typeof(DXDP.BlipFill))]
+ //public BlipFill? BlipFill
+ //{
+ //  get => GetElement<BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageObject());
+ //  set { SetProperty(ref _BlipFill, value); }
+ //}
+ //private BlipFill? _BlipFill;
 
  /// <summary>
  ///   Shape Properties.
@@ -45,17 +45,17 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  }
  private ShapeProperties? _ShapeProperties;
 
- /// <summary>
- ///   ShapeStyle.
- /// </summary>
- [DataMember]
- [OpenXmlElement(typeof(DXD.ShapeStyle))]
- public ShapeStyle? ShapeStyle
- {
-   get => GetElement<ShapeStyle?, DXD.ShapeStyle>(ref _ShapeStyle, GetBackstageObject());
-   set => SetProperty(ref _ShapeStyle, value);
- }
- private ShapeStyle? _ShapeStyle;
+ ///// <summary>
+ /////   ShapeStyle.
+ ///// </summary>
+ //[DataMember]
+ //[OpenXmlElement(typeof(DXD.ShapeStyle))]
+ //public ShapeStyle? ShapeStyle
+ //{
+ //  get => GetElement<ShapeStyle?, DXD.ShapeStyle>(ref _ShapeStyle, GetBackstageObject());
+ //  set => SetProperty(ref _ShapeStyle, value);
+ //}
+ //private ShapeStyle? _ShapeStyle;
 
  /// <summary>
  ///   OfficeArtExtensionList.
