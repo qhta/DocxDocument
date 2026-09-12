@@ -85,8 +85,6 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(propertyName))
       return null;
 
-    if (propertyName == "Items")
-      Debug.Assert(true);
     var modelTypeInfo = GetOrCreateModelTypeInfo(aType);
 
     if (modelTypeInfo.ModelPropertiesInfo == null)
@@ -234,8 +232,7 @@ public static class ModelTypeMapping
        aType.GetProperties(BindingFlags.Public | BindingFlags.Instance)
        .Where(item => !item.IsIndexer())
        .Select(item => new ModelPropertyInfo(item)).ToArray();
-    if (modelProperties.Any(item=>item.Name=="Item"))
-      Debug.Assert(true);
+
     var contentPropertyName = aType.GetCustomAttributeDiag<ContentPropertyAttribute>()?.PropertyName;
 
     foreach (var modelPropertyInfo in modelProperties)

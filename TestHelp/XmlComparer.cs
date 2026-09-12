@@ -7,6 +7,8 @@ using System.Xml;
 using System.Xml.Linq;
 using System.Xml.XPath;
 
+using DocumentFormat.OpenXml.Office2016.Drawing.Command;
+
 namespace TestHelp;
 
 /// <summary>
@@ -32,15 +34,19 @@ public class XmlComparer
 
   private readonly Dictionary<XElement, string> diffEntries = new();
 
+  private bool _verbose;
+
   /// <summary>
   /// Compares two XML files and reports differences.
   /// </summary>
   /// <param name="testFileName">The path to the test XML file.</param>
   /// <param name="validFileName">The path to the valid XML file.</param>
   /// <param name="diffFileName">The path to the diff XML file.</param>
+  /// <param name="verbose">If true, enables verbose output to console.</param>
   /// <returns>True if the XML files are identical; otherwise, false.</returns>
-  public bool CompareXmlFiles(string testFileName, string validFileName, string? diffFileName = null)
+  public bool CompareXmlFiles(string testFileName, string validFileName, string? diffFileName = null, bool verbose=false)
   {
+    _verbose = verbose;
     TestFileName = testFileName;
     ValidFileName = validFileName;
 
@@ -54,7 +60,7 @@ public class XmlComparer
     var ok = true;
     if (TestRoot.Name != ValidRoot.Name)
     {
-      EmitDiffEntry(TestRoot, TestRoot, $"Element {TestRoot} should be a {ValidRoot}");
+      EmitDiffEntry(TestRoot, TestRoot, $"Element {GetStartTag(TestRoot)} should be a {GetStartTag(ValidRoot)}");
       ok = false;
     }
     if (ok)
@@ -144,7 +150,7 @@ public class XmlComparer
       {
         if (groupElement == null)
           groupElement = testElement.Parent ?? testElement;
-        EmitDiffEntry(groupElement, testElement, $"Missing element {validItem}");
+        EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}");
         ok = false;
         continue;
       }
@@ -158,7 +164,7 @@ public class XmlComparer
         {
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(groupElement, testElement, $"Missing element {validItem}");
+          EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}");
           ok = false;
           continue;
         }
@@ -186,13 +192,11 @@ public class XmlComparer
         {
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(groupElement, testElement, $"Different type: {testItem} should be {validItem.NodeType}");
+          EmitDiffEntry(groupElement, testElement, $"Different type: {GetStartTag(testItem)} should be {validItem.NodeType}");
           ok = false;
           continue;
         }
 
-        if (testItem.Name.LocalName=="rPr")
-          Debug.Assert(true);
         if (!CompareXmlElements(groupElement, testItem, validItem))
         {
           ok = false;
@@ -214,7 +218,7 @@ public class XmlComparer
 
     if (validElement.Nodes().FirstOrDefault()?.NodeType == XmlNodeType.Text && testElement.Value != validElement.Value)
     {
-      EmitDiffEntry(testElement, testElement, $"{testElement.Name} value should be {validElement}");
+      EmitDiffEntry(testElement, testElement, $"{testElement} value should be {validElement}");
       ok = false;
     }
 
@@ -227,14 +231,14 @@ public class XmlComparer
   /// <param name="groupElement">The XML element representing the group to which the elements belong.</param>
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="testItemMessage">An optional message for the test item.</param>
-  private void EmitDiffEntry(XElement groupElement, XElement testElement, string? testItemMessage)
+  private void EmitDiffEntry(XElement groupElement, XElement testElement, string testItemMessage)
   {
     string testString;
 
-    if (testItemMessage != null)
-    {
-      testElement.AddBeforeSelf(new XComment(testItemMessage));
-    }
+    testElement.AddFirst(new XComment(testItemMessage));
+    if (_verbose)
+      Console.WriteLine(testItemMessage);
+
     using (var strWriter = new StringWriter())
     using (XmlWriter xmlWriter =
            XmlWriter.Create(strWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
@@ -247,6 +251,29 @@ public class XmlComparer
     }
 
     diffEntries[groupElement] = testString;
+  }
+
+  private static string GetStartTag(XElement element)
+  {
+    var xml = element.ToString(SaveOptions.DisableFormatting);
+    string str;
+    var endIndex = xml.IndexOf('>');
+    str = endIndex >= 0 ? xml.Substring(0, endIndex + 1) : xml;
+    string? trailing = null;
+    if (str.EndsWith("/>"))
+    {
+      str = str.Substring(0, str.Length - 2);
+      trailing = "/>";
+    }
+    else if (str.EndsWith(">"))
+    {
+      str = str.Substring(0, str.Length - 1);
+      trailing = ">"; 
+    }
+
+    var ss = str.Split(' ',StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+    ss = ss.Where(s => !s.StartsWith("xmlns") && !s.StartsWith("xml:")).ToArray();
+    return string.Join(" ", ss) + trailing;
   }
 
   /// <summary>

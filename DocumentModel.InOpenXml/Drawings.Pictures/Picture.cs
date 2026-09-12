@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings.Pictures;
 [OpenXmlType(typeof(DXDP.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.Pictures")]
-public partial class Picture : ModelElement<DXDP.Picture>
+public partial class Picture : ModelElementWithItems<DXDP.Picture>
 {
   public Picture() { }
 

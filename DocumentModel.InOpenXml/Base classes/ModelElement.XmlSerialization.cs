@@ -295,8 +295,6 @@ public partial class ModelElement : IXmlSerializableObject
     {
       foreach (var property in elementProperties)
       {
-        if (property.Name== "PageSize")
-          Debug.Assert(true);
         var value = property.GetValue(this);
         if (value != null)
         {

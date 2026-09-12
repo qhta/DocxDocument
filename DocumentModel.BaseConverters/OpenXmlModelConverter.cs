@@ -151,8 +151,7 @@ public static partial class OpenXmlModelConverter
       return result;
 
     object? modelObject = Activator.CreateInstance(modelType)!;
-    if (openXmlType.Name == "ControlProperties" && openXmlObject != null)
-      Debug.Assert(true);
+
     if (openXmlObject != null)
       LoadData(modelObject, openXmlObject);
     return (ModelElementType?)modelObject;
@@ -180,8 +179,6 @@ public static partial class OpenXmlModelConverter
 
     object? modelObject = Activator.CreateInstance(modelType)!;
 
-    if (openXmlType.Name == "FooterReferences" && openXmlObject != null)
-      Debug.Assert(true);
     if (openXmlObject != null)
       LoadData(modelObject, openXmlObject);
     return (ModelElementType?)modelObject;
@@ -348,15 +345,12 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
-      if (modelObject.GetType().Name=="NonVisualDrawingProperties")
-        Debug.Assert(true);
       //if (modelObject is IUpdatableElement updatableElement)
       //  updatableElement.SetBackstageObject(openXmlObject);
 
 
       object? openXmlValue = null;
-      if (openXmlProperty.Name=="Tabs")
-        Debug.Assert(true);
+
       if (modelValue != null)
       {
         if (modelValue is IUpdatableElement updatableValue)
@@ -422,8 +416,6 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    if (modelProperty.Name == "NoProof")
-      Debug.Assert(true);
     if (modelProperty?.OpenXmlElementType != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
@@ -838,8 +830,6 @@ public static partial class OpenXmlModelConverter
     var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(openXmlType);
     if (openXmlProperty is not null)
     {
-      if (modelProperty.Name == "Width")
-        Debug.Assert(true);
       var openXmlValue = openXmlProperty.GetValue(openXmlObject);
       if (openXmlValue != null)
       {

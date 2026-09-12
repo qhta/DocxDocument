@@ -27,8 +27,6 @@ public static class OpenXmlElementMapper
   {
     foreach (var modelType in typeList)
     {
-      if (modelType.Name == "Paragraph")
-        Debug.Assert(true);
       if (ModelType2OpenXmlElementMapping.ContainsKey(modelType))
         continue;
 

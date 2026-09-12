@@ -22,6 +22,8 @@ public class BodySerializationTest : _AbstractTestClass
     var t1 = DateTime.Now;
     //if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
+    if (!ValidateItemsDeserialization(true)) return false;
+
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");
     return true;
@@ -102,19 +104,18 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Body items count is zero");
       return false;
     }
-    //var featuresFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "Features.txt");
-    //using var featuresFile = File.CreateText(featuresFileName);
-    //foreach (var featuresEntry in ModelElement.TypeFeatures)
-    //{
-    //  foreach (var feature in featuresEntry.Value)
-    //  {
-    //    featuresFile.WriteLine($"{featuresEntry.Key},{feature.Key},{feature.Value}");
-    //  }
-    //}
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }
 
+  /// <summary>
+  /// Creates a StreamWriter for the specified file path with retry logic in case of IOException.
+  /// The method will attempt to create the file up to maxAttempts times, with an exponential backoff delay between attempts.
+  /// </summary>
+  /// <param name="filePath"></param>
+  /// <param name="maxAttempts"></param>
+  /// <param name="initialDelayMs"></param>
+  /// <returns></returns>
   private static StreamWriter CreateTextWithRetry(string filePath, int maxAttempts = 5, int initialDelayMs = 100)
   {
     int delayMs = initialDelayMs;
@@ -153,16 +154,15 @@ public class BodySerializationTest : _AbstractTestClass
       Console.WriteLine($"✗ Sample file not found: {SampleFilePath}");
       return false;
     }
-    var TempFilePath = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
-    File.Copy(SampleFilePath, TempFilePath, true);
+    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    File.Copy(SampleFilePath, tempFileName, true);
 
 
     var inputFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath)!, "BodySerializationTestOutput.xml");
-    var documentXmlOutputPath = Path.ChangeExtension(TempFilePath, ".document.xml");
-    var validXmlPath = Path.ChangeExtension(SampleFilePath, ".document.xml");
+    var testFileName = Path.ChangeExtension(tempFileName, ".document.xml");
 
     var t0 = DateTime.Now;
-    using (var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(TempFilePath, true))
+    using (var wordDoc = DocumentFormat.OpenXml.Packaging.WordprocessingDocument.Open(tempFileName, true))
     {
       //Console.WriteLine($"Open OpenXml file duration: {(t1 - t0).TotalMilliseconds} ms");
 
@@ -219,7 +219,7 @@ public class BodySerializationTest : _AbstractTestClass
       var openXml = wordDoc.MainDocumentPart!.Document!.OuterXml;
       var formattedOpenXml = openXml.FormatXml(false);
 
-      using (var outputXml = File.CreateText(documentXmlOutputPath))
+      using (var outputXml = File.CreateText(testFileName))
       {
         outputXml.Write(formattedOpenXml);
       }
@@ -228,17 +228,37 @@ public class BodySerializationTest : _AbstractTestClass
 
     if (verbose)
       Console.WriteLine("-------------------------------------------------");
-    var diffFileName = Path.ChangeExtension(documentXmlOutputPath, "diff");
+
+    Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
+    return true;
+
+  }
+
+  /// <summary>
+  /// Compares the deserialized body items with the original document body items by comparing the XML files.
+  /// </summary>
+  /// <param name="verbose"></param>
+  /// <returns></returns>
+  private bool ValidateItemsDeserialization(bool verbose)
+  {
+    var testMethodName = GetInvokingMethodName();
+    Console.WriteLine($"--- {TestName} {testMethodName} ---");
+    var tempFileName = Path.Combine(Path.GetDirectoryName(SampleFilePath) ?? string.Empty, Path.GetFileNameWithoutExtension(SampleFilePath) + "_temp" + Path.GetExtension(SampleFilePath));
+    File.Copy(SampleFilePath, tempFileName, true);
+
+    var testFileName = Path.ChangeExtension(tempFileName, ".document.xml");
+
+    var validFileName = Path.ChangeExtension(SampleFilePath, ".document.xml");
+    var diffFileName = Path.ChangeExtension(testFileName, "diff");
+
     var comparer = new XmlComparer();
-    if (!comparer.CompareXmlFiles(documentXmlOutputPath, validXmlPath, diffFileName))
+    if (!comparer.CompareXmlFiles(testFileName, validFileName, diffFileName, verbose))
     {
       Console.WriteLine($"  Deserialized body differs from source.");
       Console.WriteLine($"  Differences written to {diffFileName}\n");
       Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
       return false;
     }
-
-
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
   }

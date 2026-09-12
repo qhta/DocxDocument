@@ -530,11 +530,28 @@
             </summary>
             <returns>True if the test passes; otherwise, false.</returns>
         </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.CreateTextWithRetry(System.String,System.Int32,System.Int32)">
+            <summary>
+            Creates a StreamWriter for the specified file path with retry logic in case of IOException.
+            The method will attempt to create the file up to maxAttempts times, with an exponential backoff delay between attempts.
+            </summary>
+            <param name="filePath"></param>
+            <param name="maxAttempts"></param>
+            <param name="initialDelayMs"></param>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.TestBodyItemsDeserialization(System.Boolean)">
             <summary>
             Tests body items deserialization. Xml input is read from a file named "BodySerializationTestOutput.xml" in the same directory as the sample file.
             A temporary copy of the sample file is created with the deserialized body items.
             </summary>
+        </member>
+        <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.ValidateItemsDeserialization(System.Boolean)">
+            <summary>
+            Compares the deserialized body items with the original document body items by comparing the XML files.
+            </summary>
+            <param name="verbose"></param>
+            <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BodySerializationTest.TestBodySectionsSerialization(System.Boolean)">
             <summary>
