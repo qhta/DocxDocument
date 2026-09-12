@@ -17,6 +17,13 @@ namespace TestHelp;
 public class XmlComparer
 {
 
+  private enum WhereToAdd
+  {
+    Before,
+    FirstItem,
+    LastItem,
+    After
+  }
   /// <summary>
   /// Gets the name of the test XML file being compared.
   /// </summary>
@@ -60,7 +67,8 @@ public class XmlComparer
     var ok = true;
     if (TestRoot.Name != ValidRoot.Name)
     {
-      EmitDiffEntry(TestRoot, TestRoot, $"Element {GetStartTag(TestRoot)} should be a {GetStartTag(ValidRoot)}");
+      EmitDiffEntry(TestRoot, TestRoot, 
+        $"Element {GetStartTag(TestRoot)} should be a {GetStartTag(ValidRoot)}", WhereToAdd.Before);
       ok = false;
     }
     if (ok)
@@ -113,12 +121,12 @@ public class XmlComparer
         var testAttribute = testElement.Attribute(validAttribute.Name);
         if (testAttribute == null)
         {
-          EmitDiffEntry(groupElement, testElement, $"Missing attribute {validAttribute}");
+          EmitDiffEntry(groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
           ok = false;
         }
         else if (testAttribute.Value != validAttribute.Value)
         {
-          EmitDiffEntry(groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}");
+          EmitDiffEntry(groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
           ok = false;
         }
     }
@@ -128,7 +136,7 @@ public class XmlComparer
       var validAttribute = validElement.Attribute(testAttribute.Name);
       if (validAttribute == null)
       {
-        EmitDiffEntry(groupElement, testElement, $"Excessive attribute {testAttribute}");
+        EmitDiffEntry(groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.Before);
         ok = false;
       }
     }
@@ -150,7 +158,7 @@ public class XmlComparer
       {
         if (groupElement == null)
           groupElement = testElement.Parent ?? testElement;
-        EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}");
+        EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}", WhereToAdd.LastItem);
         ok = false;
         continue;
       }
@@ -164,11 +172,10 @@ public class XmlComparer
         {
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}");
+          EmitDiffEntry(groupElement, testElement, $"Missing element {GetStartTag(validItem)}", WhereToAdd.LastItem);
           ok = false;
           continue;
         }
-
         var testItem = testElements[i];
 
         foreach (var idAttrib in IdAttributes)
@@ -181,7 +188,7 @@ public class XmlComparer
             {
               if (groupElement == null)
                 groupElement = testElement.Parent ?? testElement;
-              EmitDiffEntry(groupElement, testElement, $"Missing element with ID={validID}");
+              EmitDiffEntry(groupElement, testElement, $"Missing element with ID={validID}", WhereToAdd.LastItem);
               ok = false;
             }
             break;
@@ -192,7 +199,8 @@ public class XmlComparer
         {
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(groupElement, testElement, $"Different type: {GetStartTag(testItem)} should be {validItem.NodeType}");
+          EmitDiffEntry(groupElement, testElement, 
+            $"Different type: {GetStartTag(testItem)} should be {validItem.NodeType}", WhereToAdd.Before);
           ok = false;
           continue;
         }
@@ -203,6 +211,15 @@ public class XmlComparer
           continue;
         }
       }
+      if (testElements.Count()>validElements.Count())
+      {
+        if (groupElement == null)
+          groupElement = testElement.Parent ?? testElement;
+        var firstExtraElement = testElements[validElements.Count()];
+
+        EmitDiffEntry(groupElement, firstExtraElement, $"Excessive element {GetStartTag(firstExtraElement)}", WhereToAdd.Before);
+        ok = false;
+      }
       testElementsGrouping.Remove(validElementGroup.Key);
     }
 
@@ -211,14 +228,14 @@ public class XmlComparer
       var firstExtraElement = testElementsGrouping.FirstOrDefault().Value.FirstOrDefault();
       if (firstExtraElement != null)
       {
-        EmitDiffEntry(testElement, testElement, $"Excessive element {firstExtraElement}");
+        EmitDiffEntry(testElement, firstExtraElement, $"Excessive element {GetStartTag(firstExtraElement)}", WhereToAdd.Before);
         ok = false;
       }
     }
 
     if (validElement.Nodes().FirstOrDefault()?.NodeType == XmlNodeType.Text && testElement.Value != validElement.Value)
     {
-      EmitDiffEntry(testElement, testElement, $"{testElement} value should be {validElement}");
+      EmitDiffEntry(testElement, testElement, $"{testElement} value should be {validElement}", WhereToAdd.Before);
       ok = false;
     }
 
@@ -231,11 +248,26 @@ public class XmlComparer
   /// <param name="groupElement">The XML element representing the group to which the elements belong.</param>
   /// <param name="testElement">The XML element from the test file.</param>
   /// <param name="testItemMessage">An optional message for the test item.</param>
-  private void EmitDiffEntry(XElement groupElement, XElement testElement, string testItemMessage)
+  /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
+  private void EmitDiffEntry(XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
     string testString;
 
-    testElement.AddFirst(new XComment(testItemMessage));
+    switch (whereToAdd)
+    {
+      case WhereToAdd.Before:
+        testElement.AddBeforeSelf(new XComment(testItemMessage));
+        break;
+      case WhereToAdd.FirstItem:
+        testElement.AddFirst(new XComment(testItemMessage));
+        break;
+      case WhereToAdd.LastItem:
+        testElement.Add(new XComment(testItemMessage));
+        break;
+      case WhereToAdd.After:
+        testElement.AddAfterSelf(new XComment(testItemMessage));
+        break;
+    }
     if (_verbose)
       Console.WriteLine(testItemMessage);
 
