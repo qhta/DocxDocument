@@ -15,7 +15,7 @@ public partial class NumberingLevelParagraphProperties : BaseParagraphProperties
   [OpenXmlProperty(nameof(DXW.PreviousParagraphProperties.ParagraphStyleId))]
   public string? ParagraphStyleId
   {
-    get => GetProperty(ref _ParagraphStyleId, GetBackstageElement()?.ParagraphStyleId);
+    get => GetProperty(ref _ParagraphStyleId, GetBackstageObject()?.ParagraphStyleId);
     set => SetProperty(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;

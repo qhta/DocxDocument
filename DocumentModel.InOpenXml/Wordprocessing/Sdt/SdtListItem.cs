@@ -14,7 +14,7 @@ public partial class SdtListItem : ModelElement
   [OpenXmlProperty("DisplayText")]
  public string? DisplayText
  {
-   get => GetProperty(ref _DisplayText, GetBackstageElement(), "DisplayText");
+   get => GetProperty(ref _DisplayText, GetBackstageObject(), "DisplayText");
    set => SetProperty(ref _DisplayText, value);
  }
  private string? _DisplayText;
@@ -26,7 +26,7 @@ public partial class SdtListItem : ModelElement
   [OpenXmlProperty("Val")]
  public string? Value
  {
-   get => GetProperty(ref _Value, GetBackstageElement(), "Val");
+   get => GetProperty(ref _Value, GetBackstageObject(), "Val");
    set => SetProperty(ref _Value, value);
  }
  private string? _Value;

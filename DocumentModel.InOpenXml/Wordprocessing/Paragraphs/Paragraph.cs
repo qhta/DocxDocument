@@ -11,7 +11,7 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
   ICustomXmlBlockContent, ICommentContent, IBidirectionalContent
 {
 
-  private DXW.Paragraph? _openXmlParagraph => GetBackstageElement();
+  private DXW.Paragraph? _openXmlParagraph => GetBackstageObject();
 
   /// <summary>
   /// Loads the paragraph data from the underlying OpenXmlCompositeElement, using the provided context if necessary.

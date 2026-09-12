@@ -15,7 +15,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.UniqueId))]
   public string? UniqueId
   {
-    get => GetProperty(ref _UniqueId, GetBackstageElement()?.UniqueId);
+    get => GetProperty(ref _UniqueId, GetBackstageObject()?.UniqueId);
     set => SetProperty(ref _UniqueId, value);
   }
   private string? _UniqueId;
@@ -27,7 +27,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlProperty(nameof(DXDD.ColorsDefinition.MinVersion))]
   public string? MinVersion
   {
-    get => GetProperty(ref _MinVersion, GetBackstageElement()?.MinVersion);
+    get => GetProperty(ref _MinVersion, GetBackstageObject()?.MinVersion);
     set => SetProperty(ref _MinVersion, value);
   }
   private string? _MinVersion;
@@ -39,7 +39,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlElement(typeof(DXDD.ColorDefinitionTitle))]
   public ColorDefinitionTitles? ColorDefinitionTitles
   {
-    get => GetElement<ColorDefinitionTitles, DXDD.ColorDefinitionTitle>(ref _ColorDefinitionTitles, GetBackstageElement());
+    get => GetElement<ColorDefinitionTitles, DXDD.ColorDefinitionTitle>(ref _ColorDefinitionTitles, GetBackstageObject());
     set => SetProperty(ref _ColorDefinitionTitles, value);
   }
   private ColorDefinitionTitles? _ColorDefinitionTitles;
@@ -51,7 +51,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlElement(typeof(DXDD.ColorTransformDescription))]
   public ColorTransformDescriptions? ColorTransformDescriptions
   {
-    get => GetElement<ColorTransformDescriptions, DXDD.ColorTransformDescription>(ref _ColorTransformDescriptions, GetBackstageElement());
+    get => GetElement<ColorTransformDescriptions, DXDD.ColorTransformDescription>(ref _ColorTransformDescriptions, GetBackstageObject());
     set => SetProperty(ref _ColorTransformDescriptions, value);
   }
   private ColorTransformDescriptions? _ColorTransformDescriptions;
@@ -63,7 +63,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlElement(typeof(DXDD.ColorTransformCategories))]
   public ColorTransformCategories? ColorTransformCategories
   {
-    get => GetElement<ColorTransformCategories, DXDD.ColorTransformCategories>(ref _ColorTransformCategories, GetBackstageElement());
+    get => GetElement<ColorTransformCategories, DXDD.ColorTransformCategories>(ref _ColorTransformCategories, GetBackstageObject());
     set => SetProperty(ref _ColorTransformCategories, value);
   }
   private ColorTransformCategories? _ColorTransformCategories;
@@ -75,7 +75,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlElement(typeof(DXDD.ColorTransformStyleLabel))]
   public ColorTransformStyleLabels? ColorTransformStyleLabels
   {
-    get => GetElement<ColorTransformStyleLabels, DXDD.ColorTransformStyleLabel>(ref _ColorTransformStyleLabels, GetBackstageElement());
+    get => GetElement<ColorTransformStyleLabels, DXDD.ColorTransformStyleLabel>(ref _ColorTransformStyleLabels, GetBackstageObject());
     set => SetProperty(ref _ColorTransformStyleLabels, value);
   }
   private ColorTransformStyleLabels? _ColorTransformStyleLabels;
@@ -87,7 +87,7 @@ public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

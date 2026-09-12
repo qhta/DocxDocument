@@ -14,7 +14,7 @@ public partial class Surface3DChartExtension : Extension<DXDC.Surface3DChartExte
   [OpenXmlElement(typeof(DXO13DC.FilteredSurfaceSeries))]
   public FilteredSurfaceSeries? FilteredSurfaceSeries
   {
-    get => GetElement<FilteredSurfaceSeries?, DXO13DC.FilteredSurfaceSeries>(ref _FilteredSurfaceSeries, GetBackstageElement());
+    get => GetElement<FilteredSurfaceSeries?, DXO13DC.FilteredSurfaceSeries>(ref _FilteredSurfaceSeries, GetBackstageObject());
     set => SetProperty(ref _FilteredSurfaceSeries, value);
   }
   private FilteredSurfaceSeries? _FilteredSurfaceSeries;

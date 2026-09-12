@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.BodyProperties))]
 [DataContract]
 [XmlRoot("BodyProperties", Namespace = "DocumentModel.Drawings")]
-public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtendableElement
+public partial class BodyProperties : ModelElement<DXD.BodyProperties>
 {
  /// <summary>
  /// Rotation of the text body.
@@ -14,7 +14,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.Rotation))]
  public Int32? Rotation
  {
-   get => GetProperty(ref _Rotation, GetBackstageElement()?.Rotation);
+   get => GetProperty(ref _Rotation, GetBackstageObject()?.Rotation);
    set => SetProperty(ref _Rotation, value);
  }
  private Int32? _Rotation;
@@ -26,7 +26,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.UseParagraphSpacing))]
  public bool? UseParagraphSpacing
  {
-   get => GetProperty(ref _UseParagraphSpacing, GetBackstageElement()?.UseParagraphSpacing);
+   get => GetProperty(ref _UseParagraphSpacing, GetBackstageObject()?.UseParagraphSpacing);
    set => SetProperty(ref _UseParagraphSpacing, value);
  }
  private bool? _UseParagraphSpacing;
@@ -38,7 +38,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.VerticalOverflow))]
  public TextVerticalOverflow? VerticalOverflow
  {
-   get => GetProperty(ref _VerticalOverflow, GetBackstageElement()?.VerticalOverflow);
+   get => GetProperty(ref _VerticalOverflow, GetBackstageObject()?.VerticalOverflow);
    set => SetProperty(ref _VerticalOverflow, value);
  }
  private TextVerticalOverflow? _VerticalOverflow;
@@ -50,7 +50,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.HorizontalOverflow))]
  public TextHorizontalOverflow? HorizontalOverflow
  {
-   get => GetProperty(ref _HorizontalOverflow, GetBackstageElement()?.HorizontalOverflow);
+   get => GetProperty(ref _HorizontalOverflow, GetBackstageObject()?.HorizontalOverflow);
    set => SetProperty(ref _HorizontalOverflow, value);
  }
  private TextHorizontalOverflow? _HorizontalOverflow;
@@ -62,7 +62,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.Vertical))]
  public TextVertical? Vertical
  {
-   get => GetProperty(ref _Vertical, GetBackstageElement()?.Vertical);
+   get => GetProperty(ref _Vertical, GetBackstageObject()?.Vertical);
    set => SetProperty(ref _Vertical, value);
  }
  private TextVertical? _Vertical;
@@ -74,7 +74,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.Wrap))]
  public DMD.TextWrapping? Wrap
  {
-   get => GetProperty(ref _Wrap, GetBackstageElement()?.Wrap);
+   get => GetProperty(ref _Wrap, GetBackstageObject()?.Wrap);
    set => SetProperty(ref _Wrap, value);
  }
  private DMD.TextWrapping? _Wrap;
@@ -86,7 +86,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.LeftInset))]
  public Int32? LeftInset
  {
-   get => GetProperty(ref _LeftInset, GetBackstageElement()?.LeftInset);
+   get => GetProperty(ref _LeftInset, GetBackstageObject()?.LeftInset);
    set => SetProperty(ref _LeftInset, value);
  }
  private Int32? _LeftInset;
@@ -98,7 +98,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.TopInset))]
  public Int32? TopInset
  {
-   get => GetProperty(ref _TopInset, GetBackstageElement()?.TopInset);
+   get => GetProperty(ref _TopInset, GetBackstageObject()?.TopInset);
    set => SetProperty(ref _TopInset, value);
  }
  private Int32? _TopInset;
@@ -110,7 +110,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.RightInset))]
  public Int32? RightInset
  {
-   get => GetProperty(ref _RightInset, GetBackstageElement()?.RightInset);
+   get => GetProperty(ref _RightInset, GetBackstageObject()?.RightInset);
    set => SetProperty(ref _RightInset, value);
  }
  private Int32? _RightInset;
@@ -122,7 +122,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.BottomInset))]
  public Int32? BottomInset
  {
-   get => GetProperty(ref _BottomInset, GetBackstageElement()?.BottomInset);
+   get => GetProperty(ref _BottomInset, GetBackstageObject()?.BottomInset);
    set => SetProperty(ref _BottomInset, value);
  }
  private Int32? _BottomInset;
@@ -134,7 +134,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.ColumnCount))]
  public Int32? ColumnCount
  {
-   get => GetProperty(ref _ColumnCount, GetBackstageElement()?.ColumnCount);
+   get => GetProperty(ref _ColumnCount, GetBackstageObject()?.ColumnCount);
    set => SetProperty(ref _ColumnCount, value);
  }
  private Int32? _ColumnCount;
@@ -146,7 +146,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.ColumnSpacing))]
  public Int32? ColumnSpacing
  {
-   get => GetProperty(ref _ColumnSpacing, GetBackstageElement()?.ColumnSpacing);
+   get => GetProperty(ref _ColumnSpacing, GetBackstageObject()?.ColumnSpacing);
    set => SetProperty(ref _ColumnSpacing, value);
  }
  private Int32? _ColumnSpacing;
@@ -158,7 +158,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.RightToLeftColumns))]
  public bool? RightToLeftColumns
  {
-   get => GetProperty(ref _RightToLeftColumns, GetBackstageElement()?.RightToLeftColumns);
+   get => GetProperty(ref _RightToLeftColumns, GetBackstageObject()?.RightToLeftColumns);
    set => SetProperty(ref _RightToLeftColumns, value);
  }
  private bool? _RightToLeftColumns;
@@ -170,7 +170,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.FromWordArt))]
  public bool? FromWordArt
  {
-   get => GetProperty(ref _FromWordArt, GetBackstageElement()?.FromWordArt);
+   get => GetProperty(ref _FromWordArt, GetBackstageObject()?.FromWordArt);
    set => SetProperty(ref _FromWordArt, value);
  }
  private bool? _FromWordArt;
@@ -182,7 +182,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.Anchor))]
  public TextAnchoring? Anchor
  {
-   get => GetProperty(ref _Anchor, GetBackstageElement()?.Anchor);
+   get => GetProperty(ref _Anchor, GetBackstageObject()?.Anchor);
    set => SetProperty(ref _Anchor, value);
  }
  private TextAnchoring? _Anchor;
@@ -194,7 +194,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.AnchorCenter))]
  public bool? AnchorCenter
  {
-   get => GetProperty(ref _AnchorCenter, GetBackstageElement()?.AnchorCenter);
+   get => GetProperty(ref _AnchorCenter, GetBackstageObject()?.AnchorCenter);
    set => SetProperty(ref _AnchorCenter, value);
  }
  private bool? _AnchorCenter;
@@ -206,7 +206,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.ForceAntiAlias))]
  public bool? ForceAntiAlias
  {
-   get => GetProperty(ref _ForceAntiAlias, GetBackstageElement()?.ForceAntiAlias);
+   get => GetProperty(ref _ForceAntiAlias, GetBackstageObject()?.ForceAntiAlias);
    set => SetProperty(ref _ForceAntiAlias, value);
  }
  private bool? _ForceAntiAlias;
@@ -218,7 +218,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.UpRight))]
  public bool? UpRight
  {
-   get => GetProperty(ref _UpRight, GetBackstageElement()?.UpRight);
+   get => GetProperty(ref _UpRight, GetBackstageObject()?.UpRight);
    set => SetProperty(ref _UpRight, value);
  }
  private bool? _UpRight;
@@ -230,7 +230,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlProperty(nameof(DXD.BodyProperties.CompatibleLineSpacing))]
  public bool? CompatibleLineSpacing
  {
-   get => GetProperty(ref _CompatibleLineSpacing, GetBackstageElement()?.CompatibleLineSpacing);
+   get => GetProperty(ref _CompatibleLineSpacing, GetBackstageObject()?.CompatibleLineSpacing);
    set => SetProperty(ref _CompatibleLineSpacing, value);
  }
  private bool? _CompatibleLineSpacing;
@@ -242,7 +242,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.PresetTextWarp))]
  public PresetTextWarp? PresetTextWrap
  {
-   get => GetElement<PresetTextWarp?, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageElement());
+   get => GetElement<PresetTextWarp?, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageObject());
    set => SetProperty(ref _PresetTextWrap, value);
  }
  private PresetTextWarp? _PresetTextWrap;
@@ -254,7 +254,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.NoAutoFit))]
  public bool? NoAutoFit
  {
-   get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageElement());
+   get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageObject());
    set => SetProperty(ref _NoAutoFit, value);
  }
  private bool? _NoAutoFit;
@@ -266,7 +266,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.NormalAutoFit))]
  public NormalAutoFit? NormalAutoFit
  {
-   get => GetElement<NormalAutoFit?, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageElement());
+   get => GetElement<NormalAutoFit?, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageObject());
    set => SetProperty(ref _NormalAutoFit, value);
  }
  private NormalAutoFit? _NormalAutoFit;
@@ -278,7 +278,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.ShapeAutoFit))]
  public bool? ShapeAutoFit
  {
-   get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageElement());
+   get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageObject());
    set => SetProperty(ref _ShapeAutoFit, value);
  }
  private bool? _ShapeAutoFit;
@@ -290,7 +290,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.Scene3DType))]
  public Scene3DType? Scene3DType
  {
-   get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
+   get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
    set => SetProperty(ref _Scene3DType, value);
  }
  private Scene3DType? _Scene3DType;
@@ -302,7 +302,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.Shape3DType))]
  public Shape3DType? Shape3DType
  {
-   get => GetElement<Shape3DType?, DXD.Shape3DType>(ref _Shape3DType, GetBackstageElement());
+   get => GetElement<Shape3DType?, DXD.Shape3DType>(ref _Shape3DType, GetBackstageObject());
    set => SetProperty(ref _Shape3DType, value);
  }
  private Shape3DType? _Shape3DType;
@@ -314,7 +314,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.FlatText))]
  public FlatText? FlatText
  {
-   get => GetElement<FlatText?, DXD.FlatText>(ref _FlatText, GetBackstageElement());
+   get => GetElement<FlatText?, DXD.FlatText>(ref _FlatText, GetBackstageObject());
    set => SetProperty(ref _FlatText, value);
  }
  private FlatText? _FlatText;
@@ -326,7 +326,7 @@ public partial class BodyProperties : ModelElement<DXD.BodyProperties>, IExtenda
  [OpenXmlElement(typeof(DXD.ExtensionList))]
  public ExtensionList? ExtensionList
  {
-   get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
    set => SetProperty(ref _ExtensionList, value);
  }
  private ExtensionList? _ExtensionList;

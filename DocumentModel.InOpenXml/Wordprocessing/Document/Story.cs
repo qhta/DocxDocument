@@ -19,12 +19,12 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   /// </summary>
   /// <param name="parent">The parent ModelElement to associate with this story. Cannot be null. </param>
   /// <param name="openXmlElement">The OpenXmlCollectionType element that provides the underlying XML data for the story.</param>
-  protected Story(ModelElement parent, DX.OpenXmlCompositeElement? openXmlElement): base(parent, openXmlElement) { }
+  protected Story(ModelElement parent, OpenXmlCollectionType? openXmlElement): base(parent, openXmlElement) { }
 
   /// <summary>
   /// Initializes a new instance of the Story class using the specified OpenXmlCollectionType element.
   /// </summary>
-  protected Story(DX.OpenXmlCompositeElement openXmlElement) : base(openXmlElement) { }
+  protected Story(OpenXmlCollectionType openXmlElement) : base(openXmlElement) { }
 
   /// <summary>
   /// Collection of items.
@@ -135,7 +135,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   {
     get
     {
-      var result = _Items ??= new StoryItemsCollection(this, GetBackstageElement());
+      var result = _Items ??= new StoryItemsCollection(this, GetBackstageObject());
       result.SetHasDirectAccess(this.HasDirectAccess);
       return result;
     }
@@ -177,7 +177,7 @@ public abstract partial class Story<OpenXmlCollectionType>: ModelElement<OpenXml
   /// </summary>
   public void Clear()
   {
-    GetBackstageElement()?.RemoveAllChildren();
+    GetBackstageObject()?.RemoveAllChildren();
     _Items = null;
     _Paragraphs = null;
     _Sections = null;

@@ -13,7 +13,7 @@ public abstract class ArtisticEEffectWithTransparency<T> : ModelElement<T> where
   [OpenXmlProperty("Transparancy")]
   public Int32? Transparency
   {
-    get => GetProperty(ref _Transparency, GetBackstageElement(), "Transparancy");
+    get => GetProperty(ref _Transparency, GetBackstageObject(), "Transparancy");
     set => SetProperty(ref _Transparency, value);
   }
   private Int32? _Transparency;

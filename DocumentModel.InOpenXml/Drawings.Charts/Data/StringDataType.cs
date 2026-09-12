@@ -15,7 +15,7 @@ public partial class StringDataType: ModelElement<DXDC.StringDataType>
   [OpenXmlProperty(nameof(DXDC.StringDataType.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
+    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;

@@ -17,7 +17,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -29,7 +29,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -41,7 +41,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Href))]
   public string? Href
   {
-    get => GetProperty(ref _Href, GetBackstageElement()?.Href);
+    get => GetProperty(ref _Href, GetBackstageObject()?.Href);
     set => SetProperty(ref _Href, value);
   }
   private string? _Href;
@@ -53,7 +53,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Target))]
   public string? Target
   {
-    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
+    get => GetProperty(ref _Target, GetBackstageObject()?.Target);
     set => SetProperty(ref _Target, value);
   }
   private string? _Target;
@@ -65,7 +65,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Class))]
   public string? Class
   {
-    get => GetProperty(ref _Class, GetBackstageElement()?.Class);
+    get => GetProperty(ref _Class, GetBackstageObject()?.Class);
     set => SetProperty(ref _Class, value);
   }
   private string? _Class;
@@ -77,7 +77,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Title))]
   public string? Title
   {
-    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
     set => SetProperty(ref _Title, value);
   }
   private string? _Title;
@@ -89,7 +89,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Alternate))]
   public string? Alternate
   {
-    get => GetProperty(ref _Alternate, GetBackstageElement()?.Alternate);
+    get => GetProperty(ref _Alternate, GetBackstageObject()?.Alternate);
     set => SetProperty(ref _Alternate, value);
   }
   private string? _Alternate;
@@ -101,7 +101,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.CoordinateSize))]
   public string? CoordinateSize
   {
-    get => GetProperty(ref _CoordinateSize, GetBackstageElement()?.CoordinateSize);
+    get => GetProperty(ref _CoordinateSize, GetBackstageObject()?.CoordinateSize);
     set => SetProperty(ref _CoordinateSize, value);
   }
   private string? _CoordinateSize;
@@ -113,7 +113,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.WrapCoordinates))]
   public string? WrapCoordinates
   {
-    get => GetProperty(ref _WrapCoordinates, GetBackstageElement()?.WrapCoordinates);
+    get => GetProperty(ref _WrapCoordinates, GetBackstageObject()?.WrapCoordinates);
     set => SetProperty(ref _WrapCoordinates, value);
   }
   private string? _WrapCoordinates;
@@ -125,7 +125,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Print))]
   public bool? Print
   {
-    get => GetProperty(ref _Print, GetBackstageElement()?.Print);
+    get => GetProperty(ref _Print, GetBackstageObject()?.Print);
     set => SetProperty(ref _Print, value);
   }
   private bool? _Print;
@@ -137,7 +137,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.OptionalString))]
   public string? OptionalString
   {
-    get => GetProperty(ref _OptionalString, GetBackstageElement()?.OptionalString);
+    get => GetProperty(ref _OptionalString, GetBackstageObject()?.OptionalString);
     set => SetProperty(ref _OptionalString, value);
   }
   private string? _OptionalString;
@@ -149,7 +149,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Oned))]
   public bool? Oned
   {
-    get => GetProperty(ref _Oned, GetBackstageElement()?.Oned);
+    get => GetProperty(ref _Oned, GetBackstageObject()?.Oned);
     set => SetProperty(ref _Oned, value);
   }
   private bool? _Oned;
@@ -161,7 +161,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.RegroupId))]
   public Int64? RegroupId
   {
-    get => GetProperty(ref _RegroupId, GetBackstageElement()?.RegroupId);
+    get => GetProperty(ref _RegroupId, GetBackstageObject()?.RegroupId);
     set => SetProperty(ref _RegroupId, value);
   }
   private Int64? _RegroupId;
@@ -173,7 +173,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.DoubleClickNotify))]
   public bool? DoubleClickNotify
   {
-    get => GetProperty(ref _DoubleClickNotify, GetBackstageElement()?.DoubleClickNotify);
+    get => GetProperty(ref _DoubleClickNotify, GetBackstageObject()?.DoubleClickNotify);
     set => SetProperty(ref _DoubleClickNotify, value);
   }
   private bool? _DoubleClickNotify;
@@ -185,7 +185,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Button))]
   public bool? Button
   {
-    get => GetProperty(ref _Button, GetBackstageElement()?.Button);
+    get => GetProperty(ref _Button, GetBackstageObject()?.Button);
     set => SetProperty(ref _Button, value);
   }
   private bool? _Button;
@@ -197,7 +197,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.UserHidden))]
   public bool? UserHidden
   {
-    get => GetProperty(ref _UserHidden, GetBackstageElement()?.UserHidden);
+    get => GetProperty(ref _UserHidden, GetBackstageObject()?.UserHidden);
     set => SetProperty(ref _UserHidden, value);
   }
   private bool? _UserHidden;
@@ -209,7 +209,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Bullet))]
   public bool? Bullet
   {
-    get => GetProperty(ref _Bullet, GetBackstageElement()?.Bullet);
+    get => GetProperty(ref _Bullet, GetBackstageObject()?.Bullet);
     set => SetProperty(ref _Bullet, value);
   }
   private bool? _Bullet;
@@ -221,7 +221,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Horizontal))]
   public bool? Horizontal
   {
-    get => GetProperty(ref _Horizontal, GetBackstageElement()?.Horizontal);
+    get => GetProperty(ref _Horizontal, GetBackstageObject()?.Horizontal);
     set => SetProperty(ref _Horizontal, value);
   }
   private bool? _Horizontal;
@@ -233,7 +233,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.HorizontalStandard))]
   public bool? HorizontalStandard
   {
-    get => GetProperty(ref _HorizontalStandard, GetBackstageElement()?.HorizontalStandard);
+    get => GetProperty(ref _HorizontalStandard, GetBackstageObject()?.HorizontalStandard);
     set => SetProperty(ref _HorizontalStandard, value);
   }
   private bool? _HorizontalStandard;
@@ -245,7 +245,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.HorizontalNoShade))]
   public bool? HorizontalNoShade
   {
-    get => GetProperty(ref _HorizontalNoShade, GetBackstageElement()?.HorizontalNoShade);
+    get => GetProperty(ref _HorizontalNoShade, GetBackstageObject()?.HorizontalNoShade);
     set => SetProperty(ref _HorizontalNoShade, value);
   }
   private bool? _HorizontalNoShade;
@@ -257,7 +257,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.HorizontalPercentage))]
   public Single? HorizontalPercentage
   {
-    get => GetProperty(ref _HorizontalPercentage, GetBackstageElement()?.HorizontalPercentage);
+    get => GetProperty(ref _HorizontalPercentage, GetBackstageObject()?.HorizontalPercentage);
     set => SetProperty(ref _HorizontalPercentage, value);
   }
   private Single? _HorizontalPercentage;
@@ -269,7 +269,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.HorizontalAlignment))]
   public HorizontalRuleAlignment? HorizontalAlignment
   {
-    get => GetProperty(ref _HorizontalAlignment, GetBackstageElement()?.HorizontalAlignment);
+    get => GetProperty(ref _HorizontalAlignment, GetBackstageObject()?.HorizontalAlignment);
     set => SetProperty(ref _HorizontalAlignment, value);
   }
   private HorizontalRuleAlignment? _HorizontalAlignment;
@@ -281,7 +281,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.AllowInCell))]
   public bool? AllowInCell
   {
-    get => GetProperty(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
+    get => GetProperty(ref _AllowInCell, GetBackstageObject()?.AllowInCell);
     set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
@@ -293,7 +293,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => GetProperty(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
+    get => GetProperty(ref _AllowOverlap, GetBackstageObject()?.AllowOverlap);
     set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
@@ -305,7 +305,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.UserDrawn))]
   public bool? UserDrawn
   {
-    get => GetProperty(ref _UserDrawn, GetBackstageElement()?.UserDrawn);
+    get => GetProperty(ref _UserDrawn, GetBackstageObject()?.UserDrawn);
     set => SetProperty(ref _UserDrawn, value);
   }
   private bool? _UserDrawn;
@@ -317,7 +317,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BorderTopColor))]
   public VmlColor? BorderTopColor
   {
-    get => GetProperty(ref _BorderTopColor, GetBackstageElement()?.BorderTopColor);
+    get => GetProperty(ref _BorderTopColor, GetBackstageObject()?.BorderTopColor);
     set => SetProperty(ref _BorderTopColor, value);
   }
   private VmlColor? _BorderTopColor;
@@ -329,7 +329,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BorderLeftColor))]
   public VmlColor? BorderLeftColor
   {
-    get => GetProperty(ref _BorderLeftColor, GetBackstageElement()?.BorderLeftColor);
+    get => GetProperty(ref _BorderLeftColor, GetBackstageObject()?.BorderLeftColor);
     set => SetProperty(ref _BorderLeftColor, value);
   }
   private VmlColor? _BorderLeftColor;
@@ -341,7 +341,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BorderBottomColor))]
   public VmlColor? BorderBottomColor
   {
-    get => GetProperty(ref _BorderBottomColor, GetBackstageElement()?.BorderBottomColor);
+    get => GetProperty(ref _BorderBottomColor, GetBackstageObject()?.BorderBottomColor);
     set => SetProperty(ref _BorderBottomColor, value);
   }
   private VmlColor? _BorderBottomColor;
@@ -353,7 +353,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BorderRightColor))]
   public VmlColor? BorderRightColor
   {
-    get => GetProperty(ref _BorderRightColor, GetBackstageElement()?.BorderRightColor);
+    get => GetProperty(ref _BorderRightColor, GetBackstageObject()?.BorderRightColor);
     set => SetProperty(ref _BorderRightColor, value);
   }
   private VmlColor? _BorderRightColor;
@@ -365,7 +365,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.DiagramLayout))]
   public Int64? DiagramLayout
   {
-    get => GetProperty(ref _DiagramLayout, GetBackstageElement()?.DiagramLayout);
+    get => GetProperty(ref _DiagramLayout, GetBackstageObject()?.DiagramLayout);
     set => SetProperty(ref _DiagramLayout, value);
   }
   private Int64? _DiagramLayout;
@@ -377,7 +377,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.DiagramNodeKind))]
   public Int64? DiagramNodeKind
   {
-    get => GetProperty(ref _DiagramNodeKind, GetBackstageElement()?.DiagramNodeKind);
+    get => GetProperty(ref _DiagramNodeKind, GetBackstageObject()?.DiagramNodeKind);
     set => SetProperty(ref _DiagramNodeKind, value);
   }
   private Int64? _DiagramNodeKind;
@@ -389,7 +389,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.DiagramLayoutMostRecentUsed))]
   public Int64? DiagramLayoutMostRecentUsed
   {
-    get => GetProperty(ref _DiagramLayoutMostRecentUsed, GetBackstageElement()?.DiagramLayoutMostRecentUsed);
+    get => GetProperty(ref _DiagramLayoutMostRecentUsed, GetBackstageObject()?.DiagramLayoutMostRecentUsed);
     set => SetProperty(ref _DiagramLayoutMostRecentUsed, value);
   }
   private Int64? _DiagramLayoutMostRecentUsed;
@@ -401,7 +401,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => GetProperty(ref _InsetMode, GetBackstageElement()?.InsetMode);
+    get => GetProperty(ref _InsetMode, GetBackstageObject()?.InsetMode);
     set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
@@ -413,7 +413,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Filled))]
   public bool? Filled
   {
-    get => GetProperty(ref _Filled, GetBackstageElement()?.Filled);
+    get => GetProperty(ref _Filled, GetBackstageObject()?.Filled);
     set => SetProperty(ref _Filled, value);
   }
   private bool? _Filled;
@@ -425,7 +425,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.FillColor))]
   public VmlColor? FillColor
   {
-    get => GetProperty(ref _FillColor, GetBackstageElement()?.FillColor);
+    get => GetProperty(ref _FillColor, GetBackstageObject()?.FillColor);
     set => SetProperty(ref _FillColor, value);
   }
   private VmlColor? _FillColor;
@@ -437,7 +437,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Stroked))]
   public bool? Stroked
   {
-    get => GetProperty(ref _Stroked, GetBackstageElement()?.Stroked);
+    get => GetProperty(ref _Stroked, GetBackstageObject()?.Stroked);
     set => SetProperty(ref _Stroked, value);
   }
   private bool? _Stroked;
@@ -449,7 +449,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.StrokeColor))]
   public VmlColor? StrokeColor
   {
-    get => GetProperty(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
+    get => GetProperty(ref _StrokeColor, GetBackstageObject()?.StrokeColor);
     set => SetProperty(ref _StrokeColor, value);
   }
   private VmlColor? _StrokeColor;
@@ -461,7 +461,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.StrokeWeight))]
   public string? StrokeWeight
   {
-    get => GetProperty(ref _StrokeWeight, GetBackstageElement()?.StrokeWeight);
+    get => GetProperty(ref _StrokeWeight, GetBackstageObject()?.StrokeWeight);
     set => SetProperty(ref _StrokeWeight, value);
   }
   private string? _StrokeWeight;
@@ -473,7 +473,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.InsetPen))]
   public bool? InsetPen
   {
-    get => GetProperty(ref _InsetPen, GetBackstageElement()?.InsetPen);
+    get => GetProperty(ref _InsetPen, GetBackstageObject()?.InsetPen);
     set => SetProperty(ref _InsetPen, value);
   }
   private bool? _InsetPen;
@@ -485,7 +485,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.OptionalNumber))]
   public Int32? OptionalNumber
   {
-    get => GetProperty(ref _OptionalNumber, GetBackstageElement()?.OptionalNumber);
+    get => GetProperty(ref _OptionalNumber, GetBackstageObject()?.OptionalNumber);
     set => SetProperty(ref _OptionalNumber, value);
   }
   private Int32? _OptionalNumber;
@@ -497,7 +497,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.ConnectorType))]
   public ConnectorType? ConnectorType
   {
-    get => GetProperty(ref _ConnectorType, GetBackstageElement()?.ConnectorType);
+    get => GetProperty(ref _ConnectorType, GetBackstageObject()?.ConnectorType);
     set => SetProperty(ref _ConnectorType, value);
   }
   private ConnectorType? _ConnectorType;
@@ -509,7 +509,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => GetProperty(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _BlackWhiteMode;
@@ -521,7 +521,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => GetProperty(ref _PureBlackWhiteMode, GetBackstageElement()?.PureBlackWhiteMode);
+    get => GetProperty(ref _PureBlackWhiteMode, GetBackstageObject()?.PureBlackWhiteMode);
     set => SetProperty(ref _PureBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _PureBlackWhiteMode;
@@ -533,7 +533,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => GetProperty(ref _NormalBlackWhiteMode, GetBackstageElement()?.NormalBlackWhiteMode);
+    get => GetProperty(ref _NormalBlackWhiteMode, GetBackstageObject()?.NormalBlackWhiteMode);
     set => SetProperty(ref _NormalBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
@@ -545,7 +545,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.ForceDash))]
   public bool? ForceDash
   {
-    get => GetProperty(ref _ForceDash, GetBackstageElement()?.ForceDash);
+    get => GetProperty(ref _ForceDash, GetBackstageObject()?.ForceDash);
     set => SetProperty(ref _ForceDash, value);
   }
   private bool? _ForceDash;
@@ -557,7 +557,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.OleIcon))]
   public bool? OleIcon
   {
-    get => GetProperty(ref _OleIcon, GetBackstageElement()?.OleIcon);
+    get => GetProperty(ref _OleIcon, GetBackstageObject()?.OleIcon);
     set => SetProperty(ref _OleIcon, value);
   }
   private bool? _OleIcon;
@@ -569,7 +569,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Ole))]
   public bool? Ole
   {
-    get => GetProperty(ref _Ole, GetBackstageElement()?.Ole);
+    get => GetProperty(ref _Ole, GetBackstageObject()?.Ole);
     set => SetProperty(ref _Ole, value);
   }
   private bool? _Ole;
@@ -581,7 +581,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.PreferRelative))]
   public bool? PreferRelative
   {
-    get => GetProperty(ref _PreferRelative, GetBackstageElement()?.PreferRelative);
+    get => GetProperty(ref _PreferRelative, GetBackstageObject()?.PreferRelative);
     set => SetProperty(ref _PreferRelative, value);
   }
   private bool? _PreferRelative;
@@ -593,7 +593,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.ClipToWrap))]
   public bool? ClipToWrap
   {
-    get => GetProperty(ref _ClipToWrap, GetBackstageElement()?.ClipToWrap);
+    get => GetProperty(ref _ClipToWrap, GetBackstageObject()?.ClipToWrap);
     set => SetProperty(ref _ClipToWrap, value);
   }
   private bool? _ClipToWrap;
@@ -605,7 +605,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Clip))]
   public bool? Clip
   {
-    get => GetProperty(ref _Clip, GetBackstageElement()?.Clip);
+    get => GetProperty(ref _Clip, GetBackstageObject()?.Clip);
     set => SetProperty(ref _Clip, value);
   }
   private bool? _Clip;
@@ -617,7 +617,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Source))]
   public string? Source
   {
-    get => GetProperty(ref _Source, GetBackstageElement()?.Source);
+    get => GetProperty(ref _Source, GetBackstageObject()?.Source);
     set => SetProperty(ref _Source, value);
   }
   private string? _Source;
@@ -629,7 +629,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.CropLeft))]
   public string? CropLeft
   {
-    get => GetProperty(ref _CropLeft, GetBackstageElement()?.CropLeft);
+    get => GetProperty(ref _CropLeft, GetBackstageObject()?.CropLeft);
     set => SetProperty(ref _CropLeft, value);
   }
   private string? _CropLeft;
@@ -641,7 +641,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.CropTop))]
   public string? CropTop
   {
-    get => GetProperty(ref _CropTop, GetBackstageElement()?.CropTop);
+    get => GetProperty(ref _CropTop, GetBackstageObject()?.CropTop);
     set => SetProperty(ref _CropTop, value);
   }
   private string? _CropTop;
@@ -653,7 +653,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.CropRight))]
   public string? CropRight
   {
-    get => GetProperty(ref _CropRight, GetBackstageElement()?.CropRight);
+    get => GetProperty(ref _CropRight, GetBackstageObject()?.CropRight);
     set => SetProperty(ref _CropRight, value);
   }
   private string? _CropRight;
@@ -665,7 +665,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.CropBottom))]
   public string? CropBottom
   {
-    get => GetProperty(ref _CropBottom, GetBackstageElement()?.CropBottom);
+    get => GetProperty(ref _CropBottom, GetBackstageObject()?.CropBottom);
     set => SetProperty(ref _CropBottom, value);
   }
   private string? _CropBottom;
@@ -677,7 +677,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Gain))]
   public string? Gain
   {
-    get => GetProperty(ref _Gain, GetBackstageElement()?.Gain);
+    get => GetProperty(ref _Gain, GetBackstageObject()?.Gain);
     set => SetProperty(ref _Gain, value);
   }
   private string? _Gain;
@@ -689,7 +689,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BlackLevel))]
   public string? BlackLevel
   {
-    get => GetProperty(ref _BlackLevel, GetBackstageElement()?.BlackLevel);
+    get => GetProperty(ref _BlackLevel, GetBackstageObject()?.BlackLevel);
     set => SetProperty(ref _BlackLevel, value);
   }
   private string? _BlackLevel;
@@ -701,7 +701,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Gamma))]
   public string? Gamma
   {
-    get => GetProperty(ref _Gamma, GetBackstageElement()?.Gamma);
+    get => GetProperty(ref _Gamma, GetBackstageObject()?.Gamma);
     set => SetProperty(ref _Gamma, value);
   }
   private string? _Gamma;
@@ -713,7 +713,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.GrayScale))]
   public Boolean? GrayScale
   {
-    get => GetProperty(ref _GrayScale, GetBackstageElement()?.GrayScale);
+    get => GetProperty(ref _GrayScale, GetBackstageObject()?.GrayScale);
     set => SetProperty(ref _GrayScale, value);
   }
   private Boolean? _GrayScale;
@@ -725,7 +725,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.BiLevel))]
   public bool? BiLevel
   {
-    get => GetProperty(ref _BiLevel, GetBackstageElement()?.BiLevel);
+    get => GetProperty(ref _BiLevel, GetBackstageObject()?.BiLevel);
     set => SetProperty(ref _BiLevel, value);
   }
   private bool? _BiLevel;
@@ -737,7 +737,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXV.ImageFile.Gfxdata))]
   public Base64Binary? GfxData
   {
-    get => GetProperty(ref _GfxData, GetBackstageElement()?.Gfxdata);
+    get => GetProperty(ref _GfxData, GetBackstageObject()?.Gfxdata);
     set => SetProperty(ref _GfxData, value);
   }
   private Base64Binary? _GfxData;
@@ -749,7 +749,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path
   {
-    get => GetElement<Path?, DXV.Path>(ref _Path, GetBackstageElement());
+    get => GetElement<Path?, DXV.Path>(ref _Path, GetBackstageObject());
     set => SetProperty(ref _Path, value);
   }
   private Path? _Path;
@@ -761,7 +761,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas
   {
-    get => GetElement<Formulas?, DXV.Formulas>(ref _Formulas, GetBackstageElement());
+    get => GetElement<Formulas?, DXV.Formulas>(ref _Formulas, GetBackstageObject());
     set => SetProperty(ref _Formulas, value);
   }
   private Formulas? _Formulas;
@@ -773,7 +773,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
-    get => GetElement<ShapeHandles?, DXV.ShapeHandles>(ref _ShapeHandles, GetBackstageElement());
+    get => GetElement<ShapeHandles?, DXV.ShapeHandles>(ref _ShapeHandles, GetBackstageObject());
     set => SetProperty(ref _ShapeHandles, value);
   }
   private ShapeHandles? _ShapeHandles;
@@ -785,7 +785,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageElement());
+    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageObject());
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -797,7 +797,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke
   {
-    get => GetElement<Stroke?, DXV.Stroke>(ref _Stroke, GetBackstageElement());
+    get => GetElement<Stroke?, DXV.Stroke>(ref _Stroke, GetBackstageObject());
     set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
@@ -809,7 +809,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow
   {
-    get => GetElement<Shadow?, DXV.Shadow>(ref _Shadow, GetBackstageElement());
+    get => GetElement<Shadow?, DXV.Shadow>(ref _Shadow, GetBackstageObject());
     set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
@@ -821,7 +821,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox
   {
-    get => GetElement<TextBox?, DXV.TextBox>(ref _TextBox, GetBackstageElement());
+    get => GetElement<TextBox?, DXV.TextBox>(ref _TextBox, GetBackstageObject());
     set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
@@ -833,7 +833,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath
   {
-    get => GetElement<TextPath?, DXV.TextPath>(ref _TextPath, GetBackstageElement());
+    get => GetElement<TextPath?, DXV.TextPath>(ref _TextPath, GetBackstageObject());
     set => SetProperty(ref _TextPath, value);
   }
   private TextPath? _TextPath;
@@ -845,7 +845,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData
   {
-    get => GetElement<ImageData?, DXV.ImageData>(ref _ImageData, GetBackstageElement());
+    get => GetElement<ImageData?, DXV.ImageData>(ref _ImageData, GetBackstageObject());
     set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
@@ -857,7 +857,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew
   {
-    get => GetElement<Skew?, DXVO.Skew>(ref _Skew, GetBackstageElement());
+    get => GetElement<Skew?, DXVO.Skew>(ref _Skew, GetBackstageObject());
     set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
@@ -869,7 +869,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion
   {
-    get => GetElement<Extrusion?, DXVO.Extrusion>(ref _Extrusion, GetBackstageElement());
+    get => GetElement<Extrusion?, DXVO.Extrusion>(ref _Extrusion, GetBackstageObject());
     set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
@@ -881,7 +881,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout
   {
-    get => GetElement<Callout?, DXVO.Callout>(ref _Callout, GetBackstageElement());
+    get => GetElement<Callout?, DXVO.Callout>(ref _Callout, GetBackstageObject());
     set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
@@ -893,7 +893,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock
   {
-    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageElement());
+    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageObject());
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -905,7 +905,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath
   {
-    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageElement());
+    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageObject());
     set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
@@ -917,7 +917,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageElement());
+    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageObject());
     set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
@@ -929,7 +929,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap
   {
-    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageElement());
+    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageObject());
     set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
@@ -941,7 +941,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageElement());
+    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageObject());
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
@@ -953,7 +953,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? TopBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageElement());
+    get => GetElement<Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
     set => SetProperty(ref _TopBorder, value);
   }
   private Border? _TopBorder;
@@ -965,7 +965,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? BottomBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageElement());
+    get => GetElement<Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
     set => SetProperty(ref _BottomBorder, value);
   }
   private Border? _BottomBorder;
@@ -977,7 +977,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? LeftBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageElement());
+    get => GetElement<Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
     set => SetProperty(ref _LeftBorder, value);
   }
   private Border? _LeftBorder;
@@ -989,7 +989,7 @@ public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectCon
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public Border? RightBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageElement());
+    get => GetElement<Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
     set => SetProperty(ref _RightBorder, value);
   }
   private Border? _RightBorder;

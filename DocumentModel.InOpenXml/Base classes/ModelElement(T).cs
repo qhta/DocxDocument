@@ -5,10 +5,11 @@ namespace DocumentModel;
 ///   Represents a model element that wraps an OpenXml element of the specified type, providing synchronization and data binding between the document model and OpenXml representation.
 ///   Supports loading, updating, and detaching data from WordprocessingML or other OpenXml-based elements.
 /// </summary>
-/// <typeparam name = "OpenXmlType">Specifies the type of the underlying OpenXml element being wrapped and synchronized.</typeparam>
-public abstract partial class ModelElement<OpenXmlType> : ModelElement,
+/// <typeparam name = "OpenXmlElementType">Specifies the type of the underlying OpenXml element being wrapped and synchronized.</typeparam>
+public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   IUpdatableElement, IDirectAccessElement
-  where OpenXmlType : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
+  where OpenXmlElementType: class
+  //where OpenXmlElementType : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
 {
 
   /// <summary>
@@ -16,9 +17,9 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   protected ModelElement()
   {
-    if (!typeof(OpenXmlType).IsAbstract)
+    if (!typeof(OpenXmlElementType).IsAbstract)
     {
-      var openXmlElement = Activator.CreateInstance<OpenXmlType>();
+      var openXmlElement = Activator.CreateInstance<OpenXmlElementType>();
       SetBackstageObject(openXmlElement);
     }
   }
@@ -29,9 +30,9 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if the element has no parent.</param>
   protected ModelElement(ModelElement parent) : base(parent)
   {
-    if (!typeof(OpenXmlType).IsAbstract)
+    if (!typeof(OpenXmlElementType).IsAbstract)
     {
-      var openXmlElement = Activator.CreateInstance<OpenXmlType>();
+      var openXmlElement = Activator.CreateInstance<OpenXmlElementType>();
       SetBackstageObject(openXmlElement);
     }
   }
@@ -41,30 +42,20 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
   /// </summary>
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if this is a root element.</param>
   /// <param name="openXmlElement">The OpenXmlElement that provides the underlying Open XML data for this model element. Must not be null.</param>
-  protected ModelElement(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
+  protected ModelElement(ModelElement parent, OpenXmlElementType? openXmlElement) : base(parent)
   {
-    SetBackstageObject((OpenXmlType?)openXmlElement);
+    SetBackstageObject((OpenXmlElementType?)openXmlElement);
   }
 
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElement{Format}"/> class with the specified OpenXml element.
   /// </summary>
   /// <param name = "openXmlElement">The OpenXml element to wrap and synchronize with. It can't be null</param>
-  protected ModelElement(DX.OpenXmlElement openXmlElement)
+  protected ModelElement(OpenXmlElementType openXmlElement)
   {
-    SetBackstageObject((OpenXmlType)openXmlElement);
+    SetBackstageObject((OpenXmlElementType)openXmlElement);
   }
 
-  ///// <summary>
-  /////  Gets the underlying Open XML element as a DataSource.
-  ///// </summary>
-  //public object? DataSource => GetBackstageObject("DataSource");
-
-  ///// <summary>
-  /////  Sets the underlying Open XML element as a DataSource.
-  ///// </summary>
-  ///// <param name="dataSource">The data source to set.</param>
-  //public void SetDataSource(object? dataSource) => SetBackstageObject(dataSource);
 
   /// <summary>
   /// Gets the target model item type corresponding to the specified OpenXml element type, based on the defined mapping between OpenXml element types and model element types.
@@ -77,24 +68,14 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
     return OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
   }
 
-  ///// <summary>
-  ///// Accessor for the underlying OpenXml element that this model element wraps and synchronizes with. It can be null if no OpenXml element is associated yet.
-  ///// </summary>
-  //[OpenXmlNotMapped]
-  //public OpenXmlType? BackstageElement
-  //{
-  //  get => BackstageObject as OpenXmlType;
-  //  set => BackstageObject = value;
-  //}
-
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, a new OpenXmlType element is created.
   /// </summary>
-  public override OpenXmlType? GetBackstageElement([CallerMemberName] string context = "")
+  public override OpenXmlElementType? GetBackstageObject([CallerMemberName] string context = "")
   {
-    var openXmlElement = base.GetBackstageObject(context) as OpenXmlType;
+    var openXmlElement = base.GetBackstageObject(context) as OpenXmlElementType;
     if (openXmlElement == null)
     {
       var modelItemType = this.GetType();
@@ -104,7 +85,7 @@ public abstract partial class ModelElement<OpenXmlType> : ModelElement,
       var openXmlItemType = openXmlItemTypes.First();
       if (openXmlItemType.IsAbstract)
         return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlType;
+      openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlElementType;
       base.SetBackstageObject(openXmlElement);
     }
     return openXmlElement;

@@ -16,7 +16,7 @@ public partial class TableLayout: ModelElement<DXW.TableLayout>
   [OpenXmlProperty(nameof(DXW.TableLayout.Type))]
   public TableLayoutType? Type
   {
-    get => GetProperty<TableLayoutType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<TableLayoutType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private TableLayoutType? _Type;

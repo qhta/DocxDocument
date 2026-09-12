@@ -27,7 +27,7 @@ public class AlternateContentChoiceCollection : ContentItemsCollection<Alternate
   /// Constructs a new instance of the <see cref = "AlternateContentChoiceCollection"/> class with the specified parent <see cref = "AlternateContent"/>.``
   /// </summary>
   /// <param name="parent"></param>
-  public AlternateContentChoiceCollection(AlternateContent parent) : base(parent, parent.GetBackstageElement())
+  public AlternateContentChoiceCollection(AlternateContent parent) : base(parent, parent.GetBackstageObject())
   {
   }
 

@@ -14,7 +14,7 @@ public partial class LineSerExtension : Extension<DXDC.LineSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredSeriesTitle))]
  public FilteredSeriesTitle? FilteredSeriesTitle
  {
-   get => GetElement<FilteredSeriesTitle?, DXO13DC.FilteredSeriesTitle>(ref _FilteredSeriesTitle, GetBackstageElement());
+   get => GetElement<FilteredSeriesTitle?, DXO13DC.FilteredSeriesTitle>(ref _FilteredSeriesTitle, GetBackstageObject());
    set => SetProperty(ref _FilteredSeriesTitle, value);
  }
  private FilteredSeriesTitle? _FilteredSeriesTitle;
@@ -26,7 +26,7 @@ public partial class LineSerExtension : Extension<DXDC.LineSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredCategoryTitle))]
  public FilteredCategoryTitle? FilteredCategoryTitle
  {
-   get => GetElement<FilteredCategoryTitle?, DXO13DC.FilteredCategoryTitle>(ref _FilteredCategoryTitle, GetBackstageElement());
+   get => GetElement<FilteredCategoryTitle?, DXO13DC.FilteredCategoryTitle>(ref _FilteredCategoryTitle, GetBackstageObject());
    set => SetProperty(ref _FilteredCategoryTitle, value);
  }
  private FilteredCategoryTitle? _FilteredCategoryTitle;
@@ -38,7 +38,7 @@ public partial class LineSerExtension : Extension<DXDC.LineSerExtension>
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRange))]
  public DataLabelsRange? DataLabelsRange
  {
-   get => GetElement<DataLabelsRange?, DXO13DC.DataLabelsRange>(ref _DataLabelsRange, GetBackstageElement());
+   get => GetElement<DataLabelsRange?, DXO13DC.DataLabelsRange>(ref _DataLabelsRange, GetBackstageObject());
    set => SetProperty(ref _DataLabelsRange, value);
  }
  private DataLabelsRange? _DataLabelsRange;
@@ -50,7 +50,7 @@ public partial class LineSerExtension : Extension<DXDC.LineSerExtension>
   [OpenXmlElement(typeof(DXO13DC.CategoryFilterExceptions))]
  public CategoryFilterExceptions? CategoryFilterExceptions
  {
-   get => GetElement<CategoryFilterExceptions?, DXO13DC.CategoryFilterExceptions>(ref _CategoryFilterExceptions, GetBackstageElement());
+   get => GetElement<CategoryFilterExceptions?, DXO13DC.CategoryFilterExceptions>(ref _CategoryFilterExceptions, GetBackstageObject());
    set => SetProperty(ref _CategoryFilterExceptions, value);
  }
  private CategoryFilterExceptions? _CategoryFilterExceptions;

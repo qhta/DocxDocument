@@ -11,7 +11,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty(ref _Rotation, GetBackstageElement(),"Rotation");
+    get => GetProperty(ref _Rotation, GetBackstageObject(),"Rotation");
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -23,7 +23,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty(ref _HorizontalFlip, GetBackstageElement(),"HorizontalFlip");
+    get => GetProperty(ref _HorizontalFlip, GetBackstageObject(),"HorizontalFlip");
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -35,7 +35,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty(ref _VerticalFlip, GetBackstageElement(),"VerticalFlip");
+    get => GetProperty(ref _VerticalFlip, GetBackstageObject(),"VerticalFlip");
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
@@ -47,7 +47,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Offset))]
   public Point2DType? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageElement(),"Offset");
+    get => GetProperty(ref _Offset, GetBackstageObject(),"Offset");
     set => SetProperty(ref _Offset, value);
   }
   private Point2DType? _Offset;
@@ -59,7 +59,7 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
   [OpenXmlProperty(nameof(DXD.Transform2D.Extents))]
   public PositiveSize2DType? Extents
   {
-    get => GetProperty(ref _Extents, GetBackstageElement(),"Extents");
+    get => GetProperty(ref _Extents, GetBackstageObject(),"Extents");
     set => SetProperty(ref _Extents, value);
   }
   private PositiveSize2DType? _Extents;

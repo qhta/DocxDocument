@@ -15,7 +15,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -27,7 +27,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -39,7 +39,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.Marker))]
   public Marker? Marker
   {
-    get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
+    get => GetProperty<Marker>(ref _Marker, GetBackstageObject()?.Marker);
     set => SetProperty(ref _Marker, value);
   }
   private Marker? _Marker;
@@ -51,7 +51,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.DataLabel))]
   public DataLabel? DataLabel
   {
-    get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageElement()?.DataLabel);
+    get => GetProperty<DataLabel>(ref _DataLabel, GetBackstageObject()?.DataLabel);
     set => SetProperty(ref _DataLabel, value);
   }
   private DataLabel? _DataLabel;
@@ -63,7 +63,7 @@ public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
   [OpenXmlProperty(nameof(DXDC.PivotFormat.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

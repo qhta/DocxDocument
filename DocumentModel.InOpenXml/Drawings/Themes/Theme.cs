@@ -55,7 +55,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [XmlAttribute("name")]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -68,7 +68,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [XmlAttribute("id")]
   public string? ThemeId
   {
-    get => GetProperty(ref _ThemeId, GetBackstageElement()?.ThemeId);
+    get => GetProperty(ref _ThemeId, GetBackstageObject()?.ThemeId);
     set => SetProperty(ref _ThemeId, value);
   }
   private string? _ThemeId;
@@ -80,7 +80,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [OpenXmlProperty(nameof(DXD.Theme.ThemeElements))]
   public ThemeElements? ThemeElements
   {
-    get => GetProperty(ref _ThemeElements, GetBackstageElement()?.ThemeElements);
+    get => GetProperty(ref _ThemeElements, GetBackstageObject()?.ThemeElements);
     set => SetProperty(ref _ThemeElements, value);
   }
   private ThemeElements? _ThemeElements;
@@ -92,7 +92,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [OpenXmlProperty(nameof(DXD.Theme.ObjectDefaults))]
   public ObjectDefaults? ObjectDefaults
   {
-    get => GetProperty(ref _ObjectDefaults, GetBackstageElement()?.ObjectDefaults);
+    get => GetProperty(ref _ObjectDefaults, GetBackstageObject()?.ObjectDefaults);
     set => SetProperty(ref _ObjectDefaults, value);
   }
   private ObjectDefaults? _ObjectDefaults;
@@ -104,7 +104,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [OpenXmlProperty(nameof(DXD.Theme.ExtraColorSchemeList))]
   public ExtraColorSchemeList? ExtraColorSchemeList
   {
-    get => GetProperty(ref _ExtraColorSchemeList, GetBackstageElement()?.ExtraColorSchemeList);
+    get => GetProperty(ref _ExtraColorSchemeList, GetBackstageObject()?.ExtraColorSchemeList);
     set => SetProperty(ref _ExtraColorSchemeList, value);
   }
   private ExtraColorSchemeList? _ExtraColorSchemeList;
@@ -116,7 +116,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [OpenXmlProperty(nameof(DXD.Theme.CustomColorList))]
   public CustomColorList? CustomColorList
   {
-    get => GetProperty(ref _CustomColorList, GetBackstageElement()?.CustomColorList);
+    get => GetProperty(ref _CustomColorList, GetBackstageObject()?.CustomColorList);
     set => SetProperty(ref _CustomColorList, value);
   }
   private CustomColorList? _CustomColorList;
@@ -128,7 +128,7 @@ public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetEx
   [OpenXmlProperty(nameof(DXD.Theme.OfficeStyleSheetExtensionList))]
   public OfficeStyleSheetExtensionList? OfficeStyleSheetExtensionList
   {
-    get => GetProperty(ref _OfficeStyleSheetExtensionList, GetBackstageElement()?.OfficeStyleSheetExtensionList);
+    get => GetProperty(ref _OfficeStyleSheetExtensionList, GetBackstageObject()?.OfficeStyleSheetExtensionList);
     set => SetProperty(ref _OfficeStyleSheetExtensionList, value);
   }
   private OfficeStyleSheetExtensionList? _OfficeStyleSheetExtensionList;

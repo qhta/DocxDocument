@@ -14,7 +14,7 @@ public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
   [OpenXmlProperty(nameof(DXDC.BubbleSize.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => GetProperty(ref _NumberReference, GetBackstageElement()?.NumberReference);
+    get => GetProperty(ref _NumberReference, GetBackstageObject()?.NumberReference);
     set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
@@ -26,7 +26,7 @@ public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
   [OpenXmlProperty(nameof(DXDC.BubbleSize.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => GetProperty(ref _NumberLiteral, GetBackstageElement()?.NumberLiteral);
+    get => GetProperty(ref _NumberLiteral, GetBackstageObject()?.NumberLiteral);
     set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;

@@ -7,7 +7,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.BulletColor))]
 [DataContract]
 [XmlRoot("BulletColor", Namespace = "DocumentModel.Drawings")]
-public partial class BulletColor : ColorHolder<DXD.BulletColor>, IExtendableElement
+public partial class BulletColor : ColorHolder<DXD.BulletColor>
 {
   /// <summary>
   /// List of extensions for the bullet color.
@@ -16,7 +16,7 @@ public partial class BulletColor : ColorHolder<DXD.BulletColor>, IExtendableElem
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

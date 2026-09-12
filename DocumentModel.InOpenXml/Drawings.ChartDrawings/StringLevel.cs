@@ -15,7 +15,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.PtCount))]
   public UInt32? PtCount
   {
-    get => GetProperty<uint>(ref _PtCount, GetBackstageElement()?.PtCount);
+    get => GetProperty<uint>(ref _PtCount, GetBackstageObject()?.PtCount);
     set => SetProperty(ref _PtCount, value);
   }
   private UInt32? _PtCount;
@@ -27,7 +27,7 @@ public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
   [OpenXmlProperty(nameof(DXO16DCD.StringLevel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;

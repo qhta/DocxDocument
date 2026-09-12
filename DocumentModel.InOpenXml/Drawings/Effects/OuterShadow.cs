@@ -14,7 +14,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.BlurRadius))]
   public Int64? BlurRadius
   {
-    get => GetProperty(ref _BlurRadius, GetBackstageElement()?.BlurRadius);
+    get => GetProperty(ref _BlurRadius, GetBackstageObject()?.BlurRadius);
     set => SetProperty(ref _BlurRadius, value);
   }
   private Int64? _BlurRadius;
@@ -26,7 +26,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.Distance))]
   public Int64? Distance
   {
-    get => GetProperty(ref _Distance, GetBackstageElement()?.Distance);
+    get => GetProperty(ref _Distance, GetBackstageObject()?.Distance);
     set => SetProperty(ref _Distance, value);
   }
   private Int64? _Distance;
@@ -38,7 +38,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.Direction))]
   public Int32? Direction
   {
-    get => GetProperty(ref _Direction, GetBackstageElement()?.Direction);
+    get => GetProperty(ref _Direction, GetBackstageObject()?.Direction);
     set => SetProperty(ref _Direction, value);
   }
   private Int32? _Direction;
@@ -50,7 +50,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.HorizontalRatio))]
   public Int32? HorizontalRatio
   {
-    get => GetProperty(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
+    get => GetProperty(ref _HorizontalRatio, GetBackstageObject()?.HorizontalRatio);
     set => SetProperty(ref _HorizontalRatio, value);
   }
   private Int32? _HorizontalRatio;
@@ -62,7 +62,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.VerticalRatio))]
   public Int32? VerticalRatio
   {
-    get => GetProperty(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
+    get => GetProperty(ref _VerticalRatio, GetBackstageObject()?.VerticalRatio);
     set => SetProperty(ref _VerticalRatio, value);
   }
   private Int32? _VerticalRatio;
@@ -74,7 +74,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.HorizontalSkew))]
   public Int32? HorizontalSkew
   {
-    get => GetProperty(ref _HorizontalSkew, GetBackstageElement()?.HorizontalSkew);
+    get => GetProperty(ref _HorizontalSkew, GetBackstageObject()?.HorizontalSkew);
     set => SetProperty(ref _HorizontalSkew, value);
   }
   private Int32? _HorizontalSkew;
@@ -86,7 +86,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.VerticalSkew))]
   public Int32? VerticalSkew
   {
-    get => GetProperty(ref _VerticalSkew, GetBackstageElement()?.VerticalSkew);
+    get => GetProperty(ref _VerticalSkew, GetBackstageObject()?.VerticalSkew);
     set => SetProperty(ref _VerticalSkew, value);
   }
   private Int32? _VerticalSkew;
@@ -98,7 +98,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.Alignment))]
   public RectangleAlignment? Alignment
   {
-    get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
+    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;
@@ -110,7 +110,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlProperty(nameof(DXD.OuterShadow.RotateWithShape))]
   public bool? RotateWithShape
   {
-    get => GetProperty(ref _RotateWithShape, GetBackstageElement()?.RotateWithShape);
+    get => GetProperty(ref _RotateWithShape, GetBackstageObject()?.RotateWithShape);
     set => SetProperty(ref _RotateWithShape, value);
   }
   private bool? _RotateWithShape;
@@ -122,7 +122,7 @@ public partial class OuterShadow : ModelElement<DXD.OuterShadow>
   [OpenXmlElement(typeof(DXD.ColorType))]
   public ColorType? Color
   {
-    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
+    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageObject());
     set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;

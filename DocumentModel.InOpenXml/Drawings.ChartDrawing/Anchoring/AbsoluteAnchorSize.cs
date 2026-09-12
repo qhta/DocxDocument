@@ -15,7 +15,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.FromAnchor))]
   public FromAnchor? FromAnchor
   {
-    get => GetElement<FromAnchor, DXDCD.FromAnchor>(ref _FromAnchor, GetBackstageElement());
+    get => GetElement<FromAnchor, DXDCD.FromAnchor>(ref _FromAnchor, GetBackstageObject());
     set => SetProperty(ref _FromAnchor, value);
   }
   private FromAnchor? _FromAnchor;
@@ -27,7 +27,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Extent))]
   public Extent? Extent
   {
-    get => GetElement<Extent, DXDCD.Extent>(ref _Extent, GetBackstageElement());
+    get => GetElement<Extent, DXDCD.Extent>(ref _Extent, GetBackstageObject());
     set => SetProperty(ref _Extent, value);
   }
   private Extent? _Extent;
@@ -39,7 +39,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageElement());
+    get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageObject());
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -51,7 +51,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement<GroupShape, DXDCD.GroupShape>(ref _GroupShape, GetBackstageElement());
+    get => GetElement<GroupShape, DXDCD.GroupShape>(ref _GroupShape, GetBackstageObject());
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -63,7 +63,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame, DXDCD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    get => GetElement<GraphicFrame, DXDCD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -75,7 +75,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
-    get => GetElement<ConnectionShape, DXDCD.ConnectionShape>(ref _ConnectionShape, GetBackstageElement());
+    get => GetElement<ConnectionShape, DXDCD.ConnectionShape>(ref _ConnectionShape, GetBackstageObject());
     set => SetProperty(ref _ConnectionShape, value);
   }
   private ConnectionShape? _ConnectionShape;
@@ -87,7 +87,7 @@ public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {
-    get => GetElement<Picture, DXDCD.Picture>(ref _Picture, GetBackstageElement());
+    get => GetElement<Picture, DXDCD.Picture>(ref _Picture, GetBackstageObject());
     set => SetProperty(ref _Picture, value);
   }
   private Picture? _Picture;

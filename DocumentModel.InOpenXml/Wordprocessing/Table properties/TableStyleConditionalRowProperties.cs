@@ -14,7 +14,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
   [OpenXmlElement(typeof(DXW.Hidden))]
  public bool? Hidden
  {
-   get => GetElement<bool?, DXW.Hidden>(ref _Hidden, GetBackstageElement());
+   get => GetElement<bool?, DXW.Hidden>(ref _Hidden, GetBackstageObject());
    set => SetProperty(ref _Hidden, value);
  }
  private bool? _Hidden;
@@ -26,7 +26,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.CantSplit))]
  public bool? CantSplit
  {
-   get => GetElement<bool?, DXW.CantSplit>(ref _CantSplit, GetBackstageElement());
+   get => GetElement<bool?, DXW.CantSplit>(ref _CantSplit, GetBackstageObject());
    set => SetProperty(ref _CantSplit, value);
  }
  private bool? _CantSplit;
@@ -38,7 +38,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableHeader))]
  public bool? TableHeader
  {
-   get => GetElement<bool?, DXW.TableHeader>(ref _TableHeader, GetBackstageElement());
+   get => GetElement<bool?, DXW.TableHeader>(ref _TableHeader, GetBackstageObject());
    set => SetProperty(ref _TableHeader, value);
  }
  private bool? _TableHeader;
@@ -50,7 +50,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableCellSpacing))]
  public TableMeasure? TableCellSpacing
  {
-   get => GetElement<TableMeasure?, DXW.TableCellSpacing>(ref _TableCellSpacing, GetBackstageElement());
+   get => GetElement<TableMeasure?, DXW.TableCellSpacing>(ref _TableCellSpacing, GetBackstageObject());
    set => SetProperty(ref _TableCellSpacing, value);
  }
  private TableMeasure? _TableCellSpacing;
@@ -62,7 +62,7 @@ public partial class TableStyleConditionalRowProperties : ModelElement<DXW.Table
  [OpenXmlElement(typeof(DXW.TableJustification))]
  public TableRowAlignment? TableJustification
  {
-   get => GetElement<TableRowAlignment?, DXW.TableJustification>(ref _TableJustification, GetBackstageElement());
+   get => GetElement<TableRowAlignment?, DXW.TableJustification>(ref _TableJustification, GetBackstageObject());
    set => SetProperty(ref _TableJustification, value);
  }
  private TableRowAlignment? _TableJustification;

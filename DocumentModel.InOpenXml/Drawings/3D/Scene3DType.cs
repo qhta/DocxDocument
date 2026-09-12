@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Scene3DType))]
 [DataContract]
 [XmlRoot("Scene3DType", Namespace = "DocumentModel.Drawings")]
-public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElement
+public partial class Scene3DType: ModelElement<DXD.Scene3DType>
 {
   /// <summary>
   ///   Camera settings for the 3-D scene.
@@ -15,7 +15,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Scene3DType.Camera))]
   public Camera? Camera
   {
-    get => GetProperty<Camera>(ref _Camera, GetBackstageElement()?.Camera);
+    get => GetProperty<Camera>(ref _Camera, GetBackstageObject()?.Camera);
     set => SetProperty(ref _Camera, value);
   }
   private Camera? _Camera;
@@ -27,7 +27,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Scene3DType.LightRig))]
   public LightRig? LightRig
   {
-    get => GetProperty<LightRig>(ref _LightRig, GetBackstageElement()?.LightRig);
+    get => GetProperty<LightRig>(ref _LightRig, GetBackstageObject()?.LightRig);
     set => SetProperty(ref _LightRig, value);
   }
   private LightRig? _LightRig;
@@ -39,7 +39,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Scene3DType.Backdrop))]
   public Backdrop? Backdrop
   {
-    get => GetProperty<Backdrop>(ref _Backdrop, GetBackstageElement()?.Backdrop);
+    get => GetProperty<Backdrop>(ref _Backdrop, GetBackstageObject()?.Backdrop);
     set => SetProperty(ref _Backdrop, value);
   }
   private Backdrop? _Backdrop;
@@ -51,7 +51,7 @@ public partial class Scene3DType: ModelElement<DXD.Scene3DType>, IExtendableElem
   [OpenXmlProperty(nameof(DXD.Scene3DType.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

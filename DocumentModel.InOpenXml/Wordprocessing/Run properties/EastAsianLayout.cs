@@ -16,7 +16,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Id))]
   public Int32? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<int>(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
@@ -28,7 +28,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Combine))]
   public bool? Combine
   {
-    get => GetProperty<bool>(ref _Combine, GetBackstageElement()?.Combine);
+    get => GetProperty<bool>(ref _Combine, GetBackstageObject()?.Combine);
     set => SetProperty(ref _Combine, value);
   }
   private bool? _Combine;
@@ -40,7 +40,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.CombineBrackets))]
   public CombineBracket? CombineBrackets
   {
-    get => GetProperty<CombineBracket>(ref _CombineBrackets, GetBackstageElement()?.CombineBrackets);
+    get => GetProperty<CombineBracket>(ref _CombineBrackets, GetBackstageObject()?.CombineBrackets);
     set => SetProperty(ref _CombineBrackets, value);
   }
   private CombineBracket? _CombineBrackets;
@@ -52,7 +52,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.Vertical))]
   public bool? Vertical
   {
-    get => GetProperty<bool>(ref _Vertical, GetBackstageElement()?.Vertical);
+    get => GetProperty<bool>(ref _Vertical, GetBackstageObject()?.Vertical);
     set => SetProperty(ref _Vertical, value);
   }
   private bool? _Vertical;
@@ -64,7 +64,7 @@ public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
   [OpenXmlProperty(nameof(DXW.EastAsianLayout.VerticalCompress))]
   public bool? VerticalCompress
   {
-    get => GetProperty<bool>(ref _VerticalCompress, GetBackstageElement()?.VerticalCompress);
+    get => GetProperty<bool>(ref _VerticalCompress, GetBackstageObject()?.VerticalCompress);
     set => SetProperty(ref _VerticalCompress, value);
   }
   private bool? _VerticalCompress;

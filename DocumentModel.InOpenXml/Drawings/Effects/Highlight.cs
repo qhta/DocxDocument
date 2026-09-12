@@ -14,7 +14,7 @@ public partial class Highlight : ModelElement<DXD.Highlight>
   [OpenXmlElement(typeof(DXD.Color2Type))]
   public AnyColor? Color
   {
-    get => GetElement<AnyColor?, DXD.Color2Type>(ref _Color, GetBackstageElement());
+    get => GetElement<AnyColor?, DXD.Color2Type>(ref _Color, GetBackstageObject());
     set => SetProperty(ref _Color, value);
   }
   private AnyColor? _Color;

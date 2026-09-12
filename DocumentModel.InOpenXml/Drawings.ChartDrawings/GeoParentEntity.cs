@@ -37,7 +37,7 @@ public partial class GeoParentEntity: ModelElement<DXO16DCD.GeoParentEntity>
   [OpenXmlProperty(nameof(DXO16DCD.GeoParentEntity.EntityId))]
   public string? EntityId
   {
-    get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
+    get => GetProperty(ref _EntityId, GetBackstageObject()?.EntityId);
     set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;

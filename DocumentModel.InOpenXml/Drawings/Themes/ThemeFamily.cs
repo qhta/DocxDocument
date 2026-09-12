@@ -24,7 +24,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -36,7 +36,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -48,7 +48,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.Vid))]
   public string? Vid
   {
-    get => GetProperty(ref _Vid, GetBackstageElement()?.Vid);
+    get => GetProperty(ref _Vid, GetBackstageObject()?.Vid);
     set => SetProperty(ref _Vid, value);
   }
   private string? _Vid;
@@ -60,7 +60,7 @@ public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
   [OpenXmlProperty(nameof(DXO13T.ThemeFamily.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

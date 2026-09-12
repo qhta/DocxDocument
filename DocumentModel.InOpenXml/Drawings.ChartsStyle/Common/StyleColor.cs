@@ -14,7 +14,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlProperty(nameof(DXO13DCS.StyleColor.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;
@@ -26,7 +26,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Tint))]
   public Int32? Tint
   {
-    get => GetElement<Int32?, DXD.Tint>(ref _Tint, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Tint>(ref _Tint, GetBackstageObject());
     set => SetProperty(ref _Tint, value);
   }
   private Int32? _Tint;
@@ -38,7 +38,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Shade))]
   public Int32? Shade
   {
-    get => GetElement<Int32?, DXD.Shade>(ref _Shade, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Shade>(ref _Shade, GetBackstageObject());
     set => SetProperty(ref _Shade, value);
   }
   private Int32? _Shade;
@@ -50,7 +50,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Complement))]
   public Boolean? Complement
   {
-    get => GetElement<Boolean?, DXD.Complement>(ref _Complement, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.Complement>(ref _Complement, GetBackstageObject());
     set => SetProperty(ref _Complement, value);
   }
   private Boolean? _Complement;
@@ -62,7 +62,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Inverse))]
   public Boolean? Inverse
   {
-    get => GetElement<Boolean?, DXD.Inverse>(ref _Inverse, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.Inverse>(ref _Inverse, GetBackstageObject());
     set => SetProperty(ref _Inverse, value);
   }
   private Boolean? _Inverse;
@@ -74,7 +74,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Gray))]
   public Boolean? Gray
   {
-    get => GetElement<Boolean?, DXD.Gray>(ref _Gray, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.Gray>(ref _Gray, GetBackstageObject());
     set => SetProperty(ref _Gray, value);
   }
   private Boolean? _Gray;
@@ -86,7 +86,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Alpha))]
   public Int32? Alpha
   {
-    get => GetElement<Int32?, DXD.Alpha>(ref _Alpha, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Alpha>(ref _Alpha, GetBackstageObject());
     set => SetProperty(ref _Alpha, value);
   }
   private Int32? _Alpha;
@@ -98,7 +98,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.AlphaOffset))]
   public Int32? AlphaOffset
   {
-    get => GetElement<Int32?, DXD.AlphaOffset>(ref _AlphaOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.AlphaOffset>(ref _AlphaOffset, GetBackstageObject());
     set => SetProperty(ref _AlphaOffset, value);
   }
   private Int32? _AlphaOffset;
@@ -110,7 +110,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.AlphaModulation))]
   public Int32? AlphaModulation
   {
-    get => GetElement<Int32?, DXD.AlphaModulation>(ref _AlphaModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.AlphaModulation>(ref _AlphaModulation, GetBackstageObject());
     set => SetProperty(ref _AlphaModulation, value);
   }
   private Int32? _AlphaModulation;
@@ -122,7 +122,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Hue))]
   public Int32? Hue
   {
-    get => GetElement<Int32?, DXD.Hue>(ref _Hue, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Hue>(ref _Hue, GetBackstageObject());
     set => SetProperty(ref _Hue, value);
   }
   private Int32? _Hue;
@@ -134,7 +134,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.HueOffset))]
   public Int32? HueOffset
   {
-    get => GetElement<Int32?, DXD.HueOffset>(ref _HueOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.HueOffset>(ref _HueOffset, GetBackstageObject());
     set => SetProperty(ref _HueOffset, value);
   }
   private Int32? _HueOffset;
@@ -146,7 +146,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.HueModulation))]
   public Int32? HueModulation
   {
-    get => GetElement<Int32?, DXD.HueModulation>(ref _HueModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.HueModulation>(ref _HueModulation, GetBackstageObject());
     set => SetProperty(ref _HueModulation, value);
   }
   private Int32? _HueModulation;
@@ -158,7 +158,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Saturation))]
   public Int32? Saturation
   {
-    get => GetElement<Int32?, DXD.Saturation>(ref _Saturation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Saturation>(ref _Saturation, GetBackstageObject());
     set => SetProperty(ref _Saturation, value);
   }
   private Int32? _Saturation;
@@ -170,7 +170,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.SaturationOffset))]
   public Int32? SaturationOffset
   {
-    get => GetElement<Int32?, DXD.SaturationOffset>(ref _SaturationOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.SaturationOffset>(ref _SaturationOffset, GetBackstageObject());
     set => SetProperty(ref _SaturationOffset, value);
   }
   private Int32? _SaturationOffset;
@@ -182,7 +182,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.SaturationModulation))]
   public Int32? SaturationModulation
   {
-    get => GetElement<Int32?, DXD.SaturationModulation>(ref _SaturationModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.SaturationModulation>(ref _SaturationModulation, GetBackstageObject());
     set => SetProperty(ref _SaturationModulation, value);
   }
   private Int32? _SaturationModulation;
@@ -194,7 +194,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Luminance))]
   public Int32? Luminance
   {
-    get => GetElement<Int32?, DXD.Luminance>(ref _Luminance, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Luminance>(ref _Luminance, GetBackstageObject());
     set => SetProperty(ref _Luminance, value);
   }
   private Int32? _Luminance;
@@ -206,7 +206,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.LuminanceOffset))]
   public Int32? LuminanceOffset
   {
-    get => GetElement<Int32?, DXD.LuminanceOffset>(ref _LuminanceOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.LuminanceOffset>(ref _LuminanceOffset, GetBackstageObject());
     set => SetProperty(ref _LuminanceOffset, value);
   }
   private Int32? _LuminanceOffset;
@@ -218,7 +218,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.LuminanceModulation))]
   public Int32? LuminanceModulation
   {
-    get => GetElement<Int32?, DXD.LuminanceModulation>(ref _LuminanceModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.LuminanceModulation>(ref _LuminanceModulation, GetBackstageObject());
     set => SetProperty(ref _LuminanceModulation, value);
   }
   private Int32? _LuminanceModulation;
@@ -230,7 +230,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Red))]
   public Int32? Red
   {
-    get => GetElement<Int32?, DXD.Red>(ref _Red, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Red>(ref _Red, GetBackstageObject());
     set => SetProperty(ref _Red, value);
   }
   private Int32? _Red;
@@ -242,7 +242,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.RedOffset))]
   public Int32? RedOffset
   {
-    get => GetElement<Int32?, DXD.RedOffset>(ref _RedOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.RedOffset>(ref _RedOffset, GetBackstageObject());
     set => SetProperty(ref _RedOffset, value);
   }
   private Int32? _RedOffset;
@@ -254,7 +254,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.RedModulation))]
   public Int32? RedModulation
   {
-    get => GetElement<Int32?, DXD.RedModulation>(ref _RedModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.RedModulation>(ref _RedModulation, GetBackstageObject());
     set => SetProperty(ref _RedModulation, value);
   }
   private Int32? _RedModulation;
@@ -266,7 +266,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Green))]
   public Int32? Green
   {
-    get => GetElement<Int32?, DXD.Green>(ref _Green, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Green>(ref _Green, GetBackstageObject());
     set => SetProperty(ref _Green, value);
   }
   private Int32? _Green;
@@ -278,7 +278,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.GreenOffset))]
   public Int32? GreenOffset
   {
-    get => GetElement<Int32?, DXD.GreenOffset>(ref _GreenOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.GreenOffset>(ref _GreenOffset, GetBackstageObject());
     set => SetProperty(ref _GreenOffset, value);
   }
   private Int32? _GreenOffset;
@@ -290,7 +290,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.GreenModulation))]
   public Int32? GreenModulation
   {
-    get => GetElement<Int32?, DXD.GreenModulation>(ref _GreenModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.GreenModulation>(ref _GreenModulation, GetBackstageObject());
     set => SetProperty(ref _GreenModulation, value);
   }
   private Int32? _GreenModulation;
@@ -302,7 +302,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Blue))]
   public Int32? Blue
   {
-    get => GetElement<Int32?, DXD.Blue>(ref _Blue, GetBackstageElement());
+    get => GetElement<Int32?, DXD.Blue>(ref _Blue, GetBackstageObject());
     set => SetProperty(ref _Blue, value);
   }
   private Int32? _Blue;
@@ -314,7 +314,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.BlueOffset))]
   public Int32? BlueOffset
   {
-    get => GetElement<Int32?, DXD.BlueOffset>(ref _BlueOffset, GetBackstageElement());
+    get => GetElement<Int32?, DXD.BlueOffset>(ref _BlueOffset, GetBackstageObject());
     set => SetProperty(ref _BlueOffset, value);
   }
   private Int32? _BlueOffset;
@@ -326,7 +326,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.BlueModulation))]
   public Int32? BlueModulation
   {
-    get => GetElement<Int32?, DXD.BlueModulation>(ref _BlueModulation, GetBackstageElement());
+    get => GetElement<Int32?, DXD.BlueModulation>(ref _BlueModulation, GetBackstageObject());
     set => SetProperty(ref _BlueModulation, value);
   }
   private Int32? _BlueModulation;
@@ -338,7 +338,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.Gamma))]
   public Boolean? Gamma
   {
-    get => GetElement<Boolean?, DXD.Gamma>(ref _Gamma, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.Gamma>(ref _Gamma, GetBackstageObject());
     set => SetProperty(ref _Gamma, value);
   }
   private Boolean? _Gamma;
@@ -350,7 +350,7 @@ public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
   [OpenXmlElement(typeof(DXD.InverseGamma))]
   public Boolean? InverseGamma
   {
-    get => GetElement<Boolean?, DXD.InverseGamma>(ref _InverseGamma, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.InverseGamma>(ref _InverseGamma, GetBackstageObject());
     set => SetProperty(ref _InverseGamma, value);
   }
   private Boolean? _InverseGamma;

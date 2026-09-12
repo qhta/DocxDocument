@@ -16,7 +16,7 @@ public partial class ArtisticChalkSketch: ArtisticEEffectWithTransparency<DXO10D
   [OpenXmlProperty(nameof(DXO10D.ArtisticChalkSketch.Pressure))]
   public Int32? Pressure
   {
-    get => GetProperty<int>(ref _Pressure, GetBackstageElement()?.Pressure);
+    get => GetProperty<int>(ref _Pressure, GetBackstageObject()?.Pressure);
     set => SetProperty(ref _Pressure, value);
   }
   private Int32? _Pressure;

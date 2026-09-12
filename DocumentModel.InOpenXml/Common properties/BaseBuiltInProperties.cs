@@ -4,7 +4,7 @@
 /// </summary>
 [DataContract]
 [XmlRoot("DocumentProperties", Namespace = "DocumentModel")]
-public partial class BaseBuiltInProperties : ModelElement<DX.OpenXmlElement>
+public partial class BaseBuiltInProperties : ModelElement
 {
   private BaseBuiltInPropertiesCollection _propertiesCollection;
 

@@ -15,7 +15,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cx))]
   public Int64? Cx
   {
-    get => GetProperty<Int64>(ref _Cx, GetBackstageElement()?.Cx);
+    get => GetProperty<Int64>(ref _Cx, GetBackstageObject()?.Cx);
     set => SetProperty(ref _Cx, value);
   }
   private Int64? _Cx;
@@ -27,7 +27,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cy))]
   public Int64? Cy
   {
-    get => GetProperty<Int64>(ref _Cy, GetBackstageElement()?.Cy);
+    get => GetProperty<Int64>(ref _Cy, GetBackstageObject()?.Cy);
     set => SetProperty(ref _Cy, value);
   }
   private Int64? _Cy;

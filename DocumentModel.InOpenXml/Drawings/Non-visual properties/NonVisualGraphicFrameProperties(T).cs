@@ -11,7 +11,7 @@ public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<
  [OpenXmlElement(typeof(DXD.GraphicFrameLocks))]
  public GraphicFrameLocks? GraphicFrameLocks
  {
-   get => GetElement<GraphicFrameLocks?, DXD.GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageElement());
+   get => GetElement<GraphicFrameLocks?, DXD.GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageObject());
    set => SetProperty(ref _GraphicFrameLocks, value);
  }
  private GraphicFrameLocks? _GraphicFrameLocks;
@@ -23,7 +23,7 @@ public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<
  [OpenXmlElement(typeof(DXD.ExtensionList))]
  public IExtensionList? ExtensionList
  {
-   get => GetElement<IExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   get => GetElement<IExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
    set => SetProperty(ref _ExtensionList, value);
  }
  private IExtensionList? _ExtensionList;

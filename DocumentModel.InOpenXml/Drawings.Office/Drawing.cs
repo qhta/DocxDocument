@@ -15,7 +15,7 @@ public partial class Drawing: ModelElement<DXOD.Drawing>
   [OpenXmlProperty(nameof(DXOD.Drawing.ShapeTree))]
   public ShapeTree? ShapeTree
   {
-    get => GetProperty<ShapeTree>(ref _ShapeTree, GetBackstageElement()?.ShapeTree);
+    get => GetProperty<ShapeTree>(ref _ShapeTree, GetBackstageObject()?.ShapeTree);
     set => SetProperty(ref _ShapeTree, value);
   }
   private ShapeTree? _ShapeTree;

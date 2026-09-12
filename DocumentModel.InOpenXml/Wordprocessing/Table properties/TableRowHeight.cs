@@ -15,7 +15,7 @@ public partial class TableRowHeight : ModelElement<DXW.TableRowHeight>
  [OpenXmlProperty(nameof(DXW.TableRowHeight.Val))]
  public Twips? Value
  {
-   get => GetProperty(ref _Value, GetBackstageElement()?.Val);
+   get => GetProperty(ref _Value, GetBackstageObject()?.Val);
    set => SetProperty(ref _Value, value);
  }
  private Twips? _Value;
@@ -27,7 +27,7 @@ public partial class TableRowHeight : ModelElement<DXW.TableRowHeight>
  [OpenXmlProperty(nameof(DXW.TableRowHeight.HeightType))]
  public HeightMeasureType? Type
  {
-   get => GetProperty(ref _Type, GetBackstageElement()?.HeightType);
+   get => GetProperty(ref _Type, GetBackstageObject()?.HeightType);
    set => SetProperty(ref _Type, value);
  }
  private HeightMeasureType? _Type;

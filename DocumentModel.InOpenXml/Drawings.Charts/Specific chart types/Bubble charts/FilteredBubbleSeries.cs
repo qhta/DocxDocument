@@ -15,7 +15,7 @@ public partial class FilteredBubbleSeries : ModelElement<DXO13DC.FilteredBubbleS
  [OpenXmlProperty(nameof(DXO13DC.FilteredBubbleSeries.BubbleChartSeries))]
  public BubbleChartSeries? BubbleChartSeries
  {
-   get => GetProperty(ref _BubbleChartSeries, GetBackstageElement()?.BubbleChartSeries);
+   get => GetProperty(ref _BubbleChartSeries, GetBackstageObject()?.BubbleChartSeries);
    set => SetProperty(ref _BubbleChartSeries, value);
  }
  private BubbleChartSeries? _BubbleChartSeries;

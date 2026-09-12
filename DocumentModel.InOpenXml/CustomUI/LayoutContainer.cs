@@ -33,7 +33,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -45,7 +45,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -57,7 +57,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -69,7 +69,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Align))]
   public Expand? Align
   {
-    get => GetProperty<Expand>(ref _Align, GetBackstageElement()?.Align);
+    get => GetProperty<Expand>(ref _Align, GetBackstageObject()?.Align);
     set => SetProperty(ref _Align, value);
   }
   private Expand? _Align;
@@ -81,7 +81,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -93,7 +93,7 @@ public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
   [OpenXmlProperty(nameof(DXO10CUI.LayoutContainer.LayoutChildren))]
   public LayoutChildren? LayoutChildren
   {
-    get => GetProperty<LayoutChildren>(ref _LayoutChildren, GetBackstageElement()?.LayoutChildren);
+    get => GetProperty<LayoutChildren>(ref _LayoutChildren, GetBackstageObject()?.LayoutChildren);
     set => SetProperty(ref _LayoutChildren, value);
   }
   private LayoutChildren? _LayoutChildren;

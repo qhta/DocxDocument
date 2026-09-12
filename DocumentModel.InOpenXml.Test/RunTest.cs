@@ -126,7 +126,6 @@ public class RunTest : _AbstractTestClass
         && type.BaseType != typeof(System.Attribute)
         && !type.IsSubclassOf(typeof(DocumentModel.ModelElementCollection<>))
         //&& !IsXmlAnonymousType(type) && (type.BaseType == null || !IsXmlAnonymousType(type.BaseType))
-        && type != typeof(ExtensionList)
         && type != typeof(Run)
         && type != typeof(FooterReferences)
         && type != typeof(HeaderReferences)

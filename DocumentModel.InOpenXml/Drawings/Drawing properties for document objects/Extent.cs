@@ -15,7 +15,7 @@ public partial class Extent: ModelElement<DXDW.Extent>
   [OpenXmlProperty(nameof(DXDW.Extent.Cx))]
   public EMU? Cx
   {
-    get => GetProperty<EMU>(ref _Cx, GetBackstageElement()?.Cx);
+    get => GetProperty<EMU>(ref _Cx, GetBackstageObject()?.Cx);
     set => SetProperty(ref _Cx, value);
   }
   private EMU? _Cx;
@@ -27,7 +27,7 @@ public partial class Extent: ModelElement<DXDW.Extent>
   [OpenXmlProperty(nameof(DXDW.Extent.Cy))]
   public EMU? Cy
   {
-    get => GetProperty<EMU>(ref _Cy, GetBackstageElement()?.Cy);
+    get => GetProperty<EMU>(ref _Cy, GetBackstageObject()?.Cy);
     set => SetProperty(ref _Cy, value);
   }
   private EMU? _Cy;

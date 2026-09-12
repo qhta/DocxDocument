@@ -15,7 +15,7 @@ public partial class TickLabels: ModelElement<DXO16DCD.TickLabels>
   [OpenXmlProperty(nameof(DXO16DCD.TickLabels.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

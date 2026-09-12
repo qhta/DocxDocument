@@ -15,7 +15,7 @@ public partial class ArtisticFilmGrain: ArtisticEEffectWithTransparency<DXO10D.A
   [OpenXmlProperty(nameof(DXO10D.ArtisticFilmGrain.GrainSize))]
   public Int32? GrainSize
   {
-    get => GetProperty<int>(ref _GrainSize, GetBackstageElement()?.GrainSize);
+    get => GetProperty<int>(ref _GrainSize, GetBackstageObject()?.GrainSize);
     set => SetProperty(ref _GrainSize, value);
   }
   private Int32? _GrainSize;

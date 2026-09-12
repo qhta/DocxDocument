@@ -15,7 +15,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Scene3D))]
   public Scene3D? Scene3D
   {
-    get => GetProperty<Scene3D>(ref _Scene3D, GetBackstageElement()?.Scene3D);
+    get => GetProperty<Scene3D>(ref _Scene3D, GetBackstageObject()?.Scene3D);
     set => SetProperty(ref _Scene3D, value);
   }
   private Scene3D? _Scene3D;
@@ -39,7 +39,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Shape3D))]
   public Shape3D? Shape3D
   {
-    get => GetProperty<Shape3D>(ref _Shape3D, GetBackstageElement()?.Shape3D);
+    get => GetProperty<Shape3D>(ref _Shape3D, GetBackstageObject()?.Shape3D);
     set => SetProperty(ref _Shape3D, value);
   }
   private Shape3D? _Shape3D;
@@ -51,7 +51,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageElement()?.TextProperties);
+    get => GetProperty<TextProperties>(ref _TextProperties, GetBackstageObject()?.TextProperties);
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -63,7 +63,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.Style))]
   public Style? Style
   {
-    get => GetProperty<Style>(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty<Style>(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;
@@ -75,7 +75,7 @@ public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
   [OpenXmlProperty(nameof(DXDD.StyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

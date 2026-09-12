@@ -29,7 +29,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.Pos))]
   public DataLabelPos? Pos
   {
-    get => GetProperty(ref _Pos, GetBackstageElement()?.Pos);
+    get => GetProperty(ref _Pos, GetBackstageObject()?.Pos);
     set => SetProperty(ref _Pos, value);
   }
   private DataLabelPos? _Pos;
@@ -41,7 +41,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.NumberFormat))]
   public NumberFormat? NumberFormat
   {
-    get => GetProperty(ref _NumberFormat, GetBackstageElement()?.NumberFormat);
+    get => GetProperty(ref _NumberFormat, GetBackstageObject()?.NumberFormat);
     set => SetProperty(ref _NumberFormat, value);
   }
   private NumberFormat? _NumberFormat;
@@ -53,7 +53,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -65,7 +65,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
+    get => GetProperty(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -77,7 +77,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.DataLabelVisibilities))]
   public DataLabelVisibilities? DataLabelVisibilities
   {
-    get => GetProperty(ref _DataLabelVisibilities, GetBackstageElement()?.DataLabelVisibilities);
+    get => GetProperty(ref _DataLabelVisibilities, GetBackstageObject()?.DataLabelVisibilities);
     set => SetProperty(ref _DataLabelVisibilities, value);
   }
   private DataLabelVisibilities? _DataLabelVisibilities;
@@ -89,7 +89,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlProperty(nameof(DXO16DCD.DataLabels.SeparatorXsdstring))]
   public string? Separator
   {
-    get => GetProperty(ref _Separator, GetBackstageElement()?.SeparatorXsdstring);
+    get => GetProperty(ref _Separator, GetBackstageObject()?.SeparatorXsdstring);
     set => SetProperty(ref _Separator, value);
   }
   private string? _Separator;
@@ -112,7 +112,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

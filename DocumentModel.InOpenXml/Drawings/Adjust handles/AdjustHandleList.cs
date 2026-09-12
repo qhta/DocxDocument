@@ -14,7 +14,7 @@ public partial class AdjustHandleList : ModelElement<DXD.AdjustHandleList>
   [OpenXmlElement(typeof(DXD.AdjustHandleXY))]
   public AdjustHandleXY? AdjustHandleXY
   {
-    get => GetElement<AdjustHandleXY, DXD.AdjustHandleXY>(ref _AdjustHandleXY, GetBackstageElement());
+    get => GetElement<AdjustHandleXY, DXD.AdjustHandleXY>(ref _AdjustHandleXY, GetBackstageObject());
     set => SetProperty(ref _AdjustHandleXY, value);
   }
   private AdjustHandleXY? _AdjustHandleXY;
@@ -26,7 +26,7 @@ public partial class AdjustHandleList : ModelElement<DXD.AdjustHandleList>
   [OpenXmlElement(typeof(DXD.AdjustHandlePolar))]
   public AdjustHandlePolar? AdjustHandlePolar
   {
-    get => GetElement<AdjustHandlePolar, DXD.AdjustHandlePolar>(ref _AdjustHandlePolar, GetBackstageElement());
+    get => GetElement<AdjustHandlePolar, DXD.AdjustHandlePolar>(ref _AdjustHandlePolar, GetBackstageObject());
     set => SetProperty(ref _AdjustHandlePolar, value);
   }
   private AdjustHandlePolar? _AdjustHandlePolar;

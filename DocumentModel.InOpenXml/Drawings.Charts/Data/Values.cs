@@ -16,7 +16,7 @@ public partial class Values: ModelElement<DXDC.Values>
   [OpenXmlProperty(nameof(DXDC.Values.NumberReference))]
   public NumberReference? NumberReference
   {
-    get => GetProperty<NumberReference>(ref _NumberReference, GetBackstageElement()?.NumberReference);
+    get => GetProperty<NumberReference>(ref _NumberReference, GetBackstageObject()?.NumberReference);
     set => SetProperty(ref _NumberReference, value);
   }
   private NumberReference? _NumberReference;
@@ -28,7 +28,7 @@ public partial class Values: ModelElement<DXDC.Values>
   [OpenXmlProperty(nameof(DXDC.Values.NumberLiteral))]
   public NumberLiteral? NumberLiteral
   {
-    get => GetProperty<NumberLiteral>(ref _NumberLiteral, GetBackstageElement()?.NumberLiteral);
+    get => GetProperty<NumberLiteral>(ref _NumberLiteral, GetBackstageObject()?.NumberLiteral);
     set => SetProperty(ref _NumberLiteral, value);
   }
   private NumberLiteral? _NumberLiteral;

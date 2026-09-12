@@ -15,7 +15,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.Type))]
   public RuleType? Type
   {
-    get => GetProperty<RuleType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<RuleType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private RuleType? _Type;
@@ -39,7 +39,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.How))]
   public Alignment? How
   {
-    get => GetProperty<Alignment>(ref _How, GetBackstageElement()?.How);
+    get => GetProperty<Alignment>(ref _How, GetBackstageObject()?.How);
     set => SetProperty(ref _How, value);
   }
   private Alignment? _How;
@@ -51,7 +51,7 @@ public partial class Rule: ModelElement<DXVO.Rule>
   [OpenXmlProperty(nameof(DXVO.Rule.ShapeReference))]
   public string? ShapeReference
   {
-    get => GetProperty(ref _ShapeReference, GetBackstageElement()?.ShapeReference);
+    get => GetProperty(ref _ShapeReference, GetBackstageObject()?.ShapeReference);
     set => SetProperty(ref _ShapeReference, value);
   }
   private string? _ShapeReference;

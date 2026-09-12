@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.DefaultShapeDefinitionType))]
 [DataContract]
 [XmlRoot("DefaultShapeDefinitionType", Namespace = "DocumentModel.Drawings")]
-public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDefinitionType>, IExtendableElement
+public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDefinitionType>
 {
   /// <summary>
   ///   Visual properties for the default shape.
@@ -15,7 +15,7 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
   [OpenXmlProperty(nameof(DXD.DefaultShapeDefinitionType.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -27,7 +27,7 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
   [OpenXmlProperty(nameof(DXD.DefaultShapeDefinitionType.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
+    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -39,7 +39,7 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
   [OpenXmlProperty(nameof(DXD.DefaultShapeDefinitionType.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
+    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageObject()?.ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -51,7 +51,7 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
   [OpenXmlProperty(nameof(DXD.DefaultShapeDefinitionType.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
+    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageObject()?.ShapeStyle);
     set => SetProperty(ref _ShapeStyle, value);
   }
   private ShapeStyle? _ShapeStyle;
@@ -63,7 +63,7 @@ public partial class DefaultShapeDefinitionType: ModelElement<DXD.DefaultShapeDe
   [OpenXmlProperty(nameof(DXD.DefaultShapeDefinitionType.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

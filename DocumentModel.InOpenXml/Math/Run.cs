@@ -18,7 +18,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.MathRunProperties))]
   public RunProperties? MathRunProperties
   {
-    get => GetProperty<RunProperties>(ref _MathRunProperties, GetBackstageElement()?.MathRunProperties);
+    get => GetProperty<RunProperties>(ref _MathRunProperties, GetBackstageObject()?.MathRunProperties);
     set => SetProperty(ref _MathRunProperties, value);
   }
   private RunProperties? _MathRunProperties;
@@ -30,7 +30,7 @@ public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArg
   [OpenXmlProperty(nameof(DXM.Run.RunProperties))]
   public Wordprocessing.RunProperties? RunProperties
   {
-    get => GetProperty<Wordprocessing.RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
+    get => GetProperty<Wordprocessing.RunProperties>(ref _RunProperties, GetBackstageObject()?.RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private Wordprocessing.RunProperties? _RunProperties;

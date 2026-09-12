@@ -24,7 +24,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Macro))]
   public string? Macro
   {
-    get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
+    get => GetProperty(ref _Macro, GetBackstageObject()?.Macro);
     set => SetProperty(ref _Macro, value);
   }
   private string? _Macro;
@@ -36,7 +36,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlProperty(nameof(DXDCD.Picture.Published))]
   public bool? Published
   {
-    get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
+    get => GetProperty<bool>(ref _Published, GetBackstageObject()?.Published);
     set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
@@ -48,7 +48,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
-    get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageElement());
+    get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageObject());
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;
@@ -61,7 +61,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
     get => GetElement<NonVisualPictureProperties, DXDCD.NonVisualPictureProperties>(
-      ref _NonVisualPictureProperties, GetBackstageElement());
+      ref _NonVisualPictureProperties, GetBackstageObject());
     set => SetProperty(ref _NonVisualPictureProperties, value);
   }
   private NonVisualPictureProperties? _NonVisualPictureProperties;
@@ -73,7 +73,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.BlipFill))]
   public BlipFill? BlipFill
   {
-    get => GetElement<BlipFill, DXDCD.BlipFill>(ref _BlipFill, GetBackstageElement());
+    get => GetElement<BlipFill, DXDCD.BlipFill>(ref _BlipFill, GetBackstageObject());
     set => SetProperty(ref _BlipFill, value);
   }
   private BlipFill? _BlipFill;
@@ -85,7 +85,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
+    get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;

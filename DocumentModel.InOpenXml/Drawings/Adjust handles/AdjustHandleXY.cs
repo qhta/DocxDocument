@@ -15,7 +15,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.XAdjustmentGuide))]
   public string? XAdjustmentGuide
   {
-    get => GetProperty(ref _XAdjustmentGuide, GetBackstageElement()?.XAdjustmentGuide);
+    get => GetProperty(ref _XAdjustmentGuide, GetBackstageObject()?.XAdjustmentGuide);
     set => SetProperty(ref _XAdjustmentGuide, value);
   }
   private string? _XAdjustmentGuide;
@@ -27,7 +27,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MinX))]
   public string? MinX
   {
-    get => GetProperty(ref _MinX, GetBackstageElement()?.MinX);
+    get => GetProperty(ref _MinX, GetBackstageObject()?.MinX);
     set => SetProperty(ref _MinX, value);
   }
   private string? _MinX;
@@ -39,7 +39,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MaxX))]
   public string? MaxX
   {
-    get => GetProperty(ref _MaxX, GetBackstageElement()?.MaxX);
+    get => GetProperty(ref _MaxX, GetBackstageObject()?.MaxX);
     set => SetProperty(ref _MaxX, value);
   }
   private string? _MaxX;
@@ -51,7 +51,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.YAdjustmentGuide))]
   public string? YAdjustmentGuide
   {
-    get => GetProperty(ref _YAdjustmentGuide, GetBackstageElement()?.YAdjustmentGuide);
+    get => GetProperty(ref _YAdjustmentGuide, GetBackstageObject()?.YAdjustmentGuide);
     set => SetProperty(ref _YAdjustmentGuide, value);
   }
   private string? _YAdjustmentGuide;
@@ -63,7 +63,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MinY))]
   public string? MinY
   {
-    get => GetProperty(ref _MinY, GetBackstageElement()?.MinY);
+    get => GetProperty(ref _MinY, GetBackstageObject()?.MinY);
     set => SetProperty(ref _MinY, value);
   }
   private string? _MinY;
@@ -75,7 +75,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.MaxY))]
   public string? MaxY
   {
-    get => GetProperty(ref _MaxY, GetBackstageElement()?.MaxY);
+    get => GetProperty(ref _MaxY, GetBackstageObject()?.MaxY);
     set => SetProperty(ref _MaxY, value);
   }
   private string? _MaxY;
@@ -87,7 +87,7 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.Position))]
   public Point? Position
   {
-    get => GetProperty<Point>(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty<Point>(ref _Position, GetBackstageObject()?.Position);
     set => SetProperty(ref _Position, value);
   }
   private Point? _Position;

@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.QuickTimeFromFile))]
 [DataContract]
 [XmlRoot("QuickTimeFromFile", Namespace = "DocumentModel.Drawings")]
-public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IExtendableElement
+public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>
 {
   /// <summary>
   ///   Relationship ID that links to the QuickTime video file.
@@ -15,7 +15,7 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.Link))]
   public string? Link
   {
-    get => GetProperty(ref _Link, GetBackstageElement()?.Link);
+    get => GetProperty(ref _Link, GetBackstageObject()?.Link);
     set => SetProperty(ref _Link, value);
   }
   private string? _Link;
@@ -27,7 +27,7 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>, IEx
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

@@ -15,7 +15,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.ModelId))]
   public string? ModelId
   {
-    get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
+    get => GetProperty(ref _ModelId, GetBackstageObject()?.ModelId);
     set => SetProperty(ref _ModelId, value);
   }
   private string? _ModelId;
@@ -27,7 +27,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeNonVisualProperties))]
   public ShapeNonVisualProperties? ShapeNonVisualProperties
   {
-    get => GetProperty<ShapeNonVisualProperties>(ref _ShapeNonVisualProperties, GetBackstageElement()?.ShapeNonVisualProperties);
+    get => GetProperty<ShapeNonVisualProperties>(ref _ShapeNonVisualProperties, GetBackstageObject()?.ShapeNonVisualProperties);
     set => SetProperty(ref _ShapeNonVisualProperties, value);
   }
   private ShapeNonVisualProperties? _ShapeNonVisualProperties;
@@ -39,7 +39,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -51,7 +51,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.ShapeStyle))]
   public ShapeStyle? ShapeStyle
   {
-    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageElement()?.ShapeStyle);
+    get => GetProperty<ShapeStyle>(ref _ShapeStyle, GetBackstageObject()?.ShapeStyle);
     set => SetProperty(ref _ShapeStyle, value);
   }
   private ShapeStyle? _ShapeStyle;
@@ -63,7 +63,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.TextBody))]
   public TextBody? TextBody
   {
-    get => GetProperty<TextBody>(ref _TextBody, GetBackstageElement()?.TextBody);
+    get => GetProperty<TextBody>(ref _TextBody, GetBackstageObject()?.TextBody);
     set => SetProperty(ref _TextBody, value);
   }
   private TextBody? _TextBody;
@@ -75,7 +75,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
+    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageObject()?.Transform2D);
     set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
@@ -87,7 +87,7 @@ public partial class Shape: ModelElement<DXOD.Shape>
   [OpenXmlProperty(nameof(DXOD.Shape.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

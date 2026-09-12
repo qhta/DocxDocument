@@ -13,7 +13,7 @@ public abstract partial class BidirectionalElement<T> : ModelElement<T>, //IElem
   [OpenXmlProperty("Val")]
   public Direction? Type
   {
-    get => GetProperty(ref _Type, GetBackstageElement(), "Val");
+    get => GetProperty(ref _Type, GetBackstageObject(), "Val");
     set => SetProperty(ref _Type, value);
   }
   private Direction? _Type;

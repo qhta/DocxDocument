@@ -15,7 +15,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.FillColorList))]
   public FillColor? FillColorList
   {
-    get => GetProperty<FillColor>(ref _FillColorList, GetBackstageElement()?.FillColorList);
+    get => GetProperty<FillColor>(ref _FillColorList, GetBackstageObject()?.FillColorList);
     set => SetProperty(ref _FillColorList, value);
   }
   private FillColor? _FillColorList;
@@ -39,7 +39,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.LineColorList))]
   public LineColorList? LineColorList
   {
-    get => GetProperty<LineColorList>(ref _LineColorList, GetBackstageElement()?.LineColorList);
+    get => GetProperty<LineColorList>(ref _LineColorList, GetBackstageObject()?.LineColorList);
     set => SetProperty(ref _LineColorList, value);
   }
   private LineColorList? _LineColorList;
@@ -51,7 +51,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.EffectColorList))]
   public EffectColorList? EffectColorList
   {
-    get => GetProperty<EffectColorList>(ref _EffectColorList, GetBackstageElement()?.EffectColorList);
+    get => GetProperty<EffectColorList>(ref _EffectColorList, GetBackstageObject()?.EffectColorList);
     set => SetProperty(ref _EffectColorList, value);
   }
   private EffectColorList? _EffectColorList;
@@ -63,7 +63,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextLineColorList))]
   public TextLineColorList? TextLineColorList
   {
-    get => GetProperty<TextLineColorList>(ref _TextLineColorList, GetBackstageElement()?.TextLineColorList);
+    get => GetProperty<TextLineColorList>(ref _TextLineColorList, GetBackstageObject()?.TextLineColorList);
     set => SetProperty(ref _TextLineColorList, value);
   }
   private TextLineColorList? _TextLineColorList;
@@ -75,7 +75,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextFillColorList))]
   public TextFillColorList? TextFillColorList
   {
-    get => GetProperty<TextFillColorList>(ref _TextFillColorList, GetBackstageElement()?.TextFillColorList);
+    get => GetProperty<TextFillColorList>(ref _TextFillColorList, GetBackstageObject()?.TextFillColorList);
     set => SetProperty(ref _TextFillColorList, value);
   }
   private TextFillColorList? _TextFillColorList;
@@ -87,7 +87,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.TextEffectColorList))]
   public TextEffectColorList? TextEffectColorList
   {
-    get => GetProperty<TextEffectColorList>(ref _TextEffectColorList, GetBackstageElement()?.TextEffectColorList);
+    get => GetProperty<TextEffectColorList>(ref _TextEffectColorList, GetBackstageObject()?.TextEffectColorList);
     set => SetProperty(ref _TextEffectColorList, value);
   }
   private TextEffectColorList? _TextEffectColorList;
@@ -99,7 +99,7 @@ public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformS
   [OpenXmlProperty(nameof(DXDD.ColorTransformStyleLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

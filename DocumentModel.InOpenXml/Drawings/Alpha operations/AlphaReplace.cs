@@ -15,7 +15,7 @@ public partial class AlphaReplace : ModelElement<DXD.AlphaReplace>
   [OpenXmlProperty(nameof(DXD.AlphaReplace.Alpha))]
   public Int32? Alpha
   {
-    get => GetProperty<int>(ref _Alpha, GetBackstageElement()?.Alpha);
+    get => GetProperty<int>(ref _Alpha, GetBackstageObject()?.Alpha);
     set => SetProperty(ref _Alpha, value);
   }
   private Int32? _Alpha;

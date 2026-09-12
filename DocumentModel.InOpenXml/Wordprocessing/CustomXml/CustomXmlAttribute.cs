@@ -16,7 +16,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Uri))]
   public string? UriString
   {
-    get => GetProperty(ref _UriString, GetBackstageElement()?.Uri);
+    get => GetProperty(ref _UriString, GetBackstageObject()?.Uri);
     set => SetProperty(ref _UriString, value);
   }
   private string? _UriString;
@@ -28,7 +28,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -40,7 +40,7 @@ public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
   [OpenXmlProperty(nameof(DXW.CustomXmlAttribute.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;

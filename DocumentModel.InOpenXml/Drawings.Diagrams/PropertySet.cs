@@ -15,7 +15,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationElementId))]
   public string? PresentationElementId
   {
-    get => GetProperty(ref _PresentationElementId, GetBackstageElement()?.PresentationElementId);
+    get => GetProperty(ref _PresentationElementId, GetBackstageObject()?.PresentationElementId);
     set => SetProperty(ref _PresentationElementId, value);
   }
   private string? _PresentationElementId;
@@ -27,7 +27,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationName))]
   public string? PresentationName
   {
-    get => GetProperty(ref _PresentationName, GetBackstageElement()?.PresentationName);
+    get => GetProperty(ref _PresentationName, GetBackstageObject()?.PresentationName);
     set => SetProperty(ref _PresentationName, value);
   }
   private string? _PresentationName;
@@ -39,7 +39,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleLabel))]
   public string? PresentationStyleLabel
   {
-    get => GetProperty(ref _PresentationStyleLabel, GetBackstageElement()?.PresentationStyleLabel);
+    get => GetProperty(ref _PresentationStyleLabel, GetBackstageObject()?.PresentationStyleLabel);
     set => SetProperty(ref _PresentationStyleLabel, value);
   }
   private string? _PresentationStyleLabel;
@@ -51,7 +51,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleIndex))]
   public Int32? PresentationStyleIndex
   {
-    get => GetProperty<int>(ref _PresentationStyleIndex, GetBackstageElement()?.PresentationStyleIndex);
+    get => GetProperty<int>(ref _PresentationStyleIndex, GetBackstageObject()?.PresentationStyleIndex);
     set => SetProperty(ref _PresentationStyleIndex, value);
   }
   private Int32? _PresentationStyleIndex;
@@ -63,7 +63,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationStyleCount))]
   public Int32? PresentationStyleCount
   {
-    get => GetProperty<int>(ref _PresentationStyleCount, GetBackstageElement()?.PresentationStyleCount);
+    get => GetProperty<int>(ref _PresentationStyleCount, GetBackstageObject()?.PresentationStyleCount);
     set => SetProperty(ref _PresentationStyleCount, value);
   }
   private Int32? _PresentationStyleCount;
@@ -75,7 +75,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutTypeId))]
   public string? LayoutTypeId
   {
-    get => GetProperty(ref _LayoutTypeId, GetBackstageElement()?.LayoutTypeId);
+    get => GetProperty(ref _LayoutTypeId, GetBackstageObject()?.LayoutTypeId);
     set => SetProperty(ref _LayoutTypeId, value);
   }
   private string? _LayoutTypeId;
@@ -87,7 +87,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.LayoutCategoryId))]
   public string? LayoutCategoryId
   {
-    get => GetProperty(ref _LayoutCategoryId, GetBackstageElement()?.LayoutCategoryId);
+    get => GetProperty(ref _LayoutCategoryId, GetBackstageObject()?.LayoutCategoryId);
     set => SetProperty(ref _LayoutCategoryId, value);
   }
   private string? _LayoutCategoryId;
@@ -99,7 +99,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleTypeId))]
   public string? QuickStyleTypeId
   {
-    get => GetProperty(ref _QuickStyleTypeId, GetBackstageElement()?.QuickStyleTypeId);
+    get => GetProperty(ref _QuickStyleTypeId, GetBackstageObject()?.QuickStyleTypeId);
     set => SetProperty(ref _QuickStyleTypeId, value);
   }
   private string? _QuickStyleTypeId;
@@ -111,7 +111,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.QuickStyleCategoryId))]
   public string? QuickStyleCategoryId
   {
-    get => GetProperty(ref _QuickStyleCategoryId, GetBackstageElement()?.QuickStyleCategoryId);
+    get => GetProperty(ref _QuickStyleCategoryId, GetBackstageObject()?.QuickStyleCategoryId);
     set => SetProperty(ref _QuickStyleCategoryId, value);
   }
   private string? _QuickStyleCategoryId;
@@ -123,7 +123,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorType))]
   public string? ColorType
   {
-    get => GetProperty(ref _ColorType, GetBackstageElement()?.ColorType);
+    get => GetProperty(ref _ColorType, GetBackstageObject()?.ColorType);
     set => SetProperty(ref _ColorType, value);
   }
   private string? _ColorType;
@@ -135,7 +135,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.ColorCategoryId))]
   public string? ColorCategoryId
   {
-    get => GetProperty(ref _ColorCategoryId, GetBackstageElement()?.ColorCategoryId);
+    get => GetProperty(ref _ColorCategoryId, GetBackstageObject()?.ColorCategoryId);
     set => SetProperty(ref _ColorCategoryId, value);
   }
   private string? _ColorCategoryId;
@@ -147,7 +147,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.Coherent3D))]
   public bool? Coherent3D
   {
-    get => GetProperty<bool>(ref _Coherent3D, GetBackstageElement()?.Coherent3D);
+    get => GetProperty<bool>(ref _Coherent3D, GetBackstageObject()?.Coherent3D);
     set => SetProperty(ref _Coherent3D, value);
   }
   private bool? _Coherent3D;
@@ -159,7 +159,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PlaceholderText))]
   public string? PlaceholderText
   {
-    get => GetProperty(ref _PlaceholderText, GetBackstageElement()?.PlaceholderText);
+    get => GetProperty(ref _PlaceholderText, GetBackstageObject()?.PlaceholderText);
     set => SetProperty(ref _PlaceholderText, value);
   }
   private string? _PlaceholderText;
@@ -171,7 +171,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.Placeholder))]
   public bool? Placeholder
   {
-    get => GetProperty<bool>(ref _Placeholder, GetBackstageElement()?.Placeholder);
+    get => GetProperty<bool>(ref _Placeholder, GetBackstageObject()?.Placeholder);
     set => SetProperty(ref _Placeholder, value);
   }
   private bool? _Placeholder;
@@ -183,7 +183,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty<int>(ref _Rotation, GetBackstageElement()?.Rotation);
+    get => GetProperty<int>(ref _Rotation, GetBackstageObject()?.Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -195,7 +195,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty<bool>(ref _VerticalFlip, GetBackstageElement()?.VerticalFlip);
+    get => GetProperty<bool>(ref _VerticalFlip, GetBackstageObject()?.VerticalFlip);
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;
@@ -207,7 +207,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty<bool>(ref _HorizontalFlip, GetBackstageElement()?.HorizontalFlip);
+    get => GetProperty<bool>(ref _HorizontalFlip, GetBackstageObject()?.HorizontalFlip);
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -219,7 +219,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.FixedWidthOverride))]
   public Int32? FixedWidthOverride
   {
-    get => GetProperty<int>(ref _FixedWidthOverride, GetBackstageElement()?.FixedWidthOverride);
+    get => GetProperty<int>(ref _FixedWidthOverride, GetBackstageObject()?.FixedWidthOverride);
     set => SetProperty(ref _FixedWidthOverride, value);
   }
   private Int32? _FixedWidthOverride;
@@ -231,7 +231,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.FixedHeightOverride))]
   public Int32? FixedHeightOverride
   {
-    get => GetProperty<int>(ref _FixedHeightOverride, GetBackstageElement()?.FixedHeightOverride);
+    get => GetProperty<int>(ref _FixedHeightOverride, GetBackstageObject()?.FixedHeightOverride);
     set => SetProperty(ref _FixedHeightOverride, value);
   }
   private Int32? _FixedHeightOverride;
@@ -243,7 +243,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.WidthScale))]
   public Int32? WidthScale
   {
-    get => GetProperty<int>(ref _WidthScale, GetBackstageElement()?.WidthScale);
+    get => GetProperty<int>(ref _WidthScale, GetBackstageObject()?.WidthScale);
     set => SetProperty(ref _WidthScale, value);
   }
   private Int32? _WidthScale;
@@ -255,7 +255,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlElement(typeof(DXDD.Style))]
   public Int32? HightScale
   {
-    get => GetElement<Int32?, DXDD.Style>(ref _HightScale, GetBackstageElement());
+    get => GetElement<Int32?, DXDD.Style>(ref _HightScale, GetBackstageObject());
     set => SetProperty(ref _HightScale, value);
   }
   private Int32? _HightScale;
@@ -267,7 +267,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.TextChanged))]
   public bool? TextChanged
   {
-    get => GetProperty<bool>(ref _TextChanged, GetBackstageElement()?.TextChanged);
+    get => GetProperty<bool>(ref _TextChanged, GetBackstageObject()?.TextChanged);
     set => SetProperty(ref _TextChanged, value);
   }
   private bool? _TextChanged;
@@ -279,7 +279,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.FactorWidth))]
   public Int32? FactorWidth
   {
-    get => GetProperty<int>(ref _FactorWidth, GetBackstageElement()?.FactorWidth);
+    get => GetProperty<int>(ref _FactorWidth, GetBackstageObject()?.FactorWidth);
     set => SetProperty(ref _FactorWidth, value);
   }
   private Int32? _FactorWidth;
@@ -291,7 +291,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.FactorHeight))]
   public Int32? FactorHeight
   {
-    get => GetProperty<int>(ref _FactorHeight, GetBackstageElement()?.FactorHeight);
+    get => GetProperty<int>(ref _FactorHeight, GetBackstageObject()?.FactorHeight);
     set => SetProperty(ref _FactorHeight, value);
   }
   private Int32? _FactorHeight;
@@ -303,7 +303,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.NeighborOffsetWidth))]
   public Int32? NeighborOffsetWidth
   {
-    get => GetProperty<int>(ref _NeighborOffsetWidth, GetBackstageElement()?.NeighborOffsetWidth);
+    get => GetProperty<int>(ref _NeighborOffsetWidth, GetBackstageObject()?.NeighborOffsetWidth);
     set => SetProperty(ref _NeighborOffsetWidth, value);
   }
   private Int32? _NeighborOffsetWidth;
@@ -315,7 +315,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.NeighborOffsetHeight))]
   public Int32? NeighborOffsetHeight
   {
-    get => GetProperty<int>(ref _NeighborOffsetHeight, GetBackstageElement()?.NeighborOffsetHeight);
+    get => GetProperty<int>(ref _NeighborOffsetHeight, GetBackstageObject()?.NeighborOffsetHeight);
     set => SetProperty(ref _NeighborOffsetHeight, value);
   }
   private Int32? _NeighborOffsetHeight;
@@ -327,7 +327,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.RadiusScale))]
   public Int32? RadiusScale
   {
-    get => GetProperty<int>(ref _RadiusScale, GetBackstageElement()?.RadiusScale);
+    get => GetProperty<int>(ref _RadiusScale, GetBackstageObject()?.RadiusScale);
     set => SetProperty(ref _RadiusScale, value);
   }
   private Int32? _RadiusScale;
@@ -339,7 +339,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.IncludeAngleScale))]
   public Int32? IncludeAngleScale
   {
-    get => GetProperty<int>(ref _IncludeAngleScale, GetBackstageElement()?.IncludeAngleScale);
+    get => GetProperty<int>(ref _IncludeAngleScale, GetBackstageObject()?.IncludeAngleScale);
     set => SetProperty(ref _IncludeAngleScale, value);
   }
   private Int32? _IncludeAngleScale;
@@ -351,7 +351,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.PresentationLayoutVariables))]
   public PresentationLayoutVariables? PresentationLayoutVariables
   {
-    get => GetProperty<PresentationLayoutVariables>(ref _PresentationLayoutVariables, GetBackstageElement()?.PresentationLayoutVariables);
+    get => GetProperty<PresentationLayoutVariables>(ref _PresentationLayoutVariables, GetBackstageObject()?.PresentationLayoutVariables);
     set => SetProperty(ref _PresentationLayoutVariables, value);
   }
   private PresentationLayoutVariables? _PresentationLayoutVariables;
@@ -363,7 +363,7 @@ public partial class PropertySet: ModelElement<DXDD.PropertySet>
   [OpenXmlProperty(nameof(DXDD.PropertySet.Style))]
   public Style? Style
   {
-    get => GetProperty<Style>(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty<Style>(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;

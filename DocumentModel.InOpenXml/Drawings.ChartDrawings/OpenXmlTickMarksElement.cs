@@ -17,7 +17,7 @@ public partial class OpenXmlTickMarksElement: ModelElement<DXO16DCD.OpenXmlTickM
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlTickMarksElement.Type))]
   public TickMarksType? Type
   {
-    get => GetProperty<TickMarksType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<TickMarksType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private TickMarksType? _Type;
@@ -29,7 +29,7 @@ public partial class OpenXmlTickMarksElement: ModelElement<DXO16DCD.OpenXmlTickM
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlTickMarksElement.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

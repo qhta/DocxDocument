@@ -17,7 +17,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.ParentLabelLayout))]
   public ParentLabelLayout? ParentLabelLayout
   {
-    get => GetProperty<ParentLabelLayout>(ref _ParentLabelLayout, GetBackstageElement()?.ParentLabelLayout);
+    get => GetProperty<ParentLabelLayout>(ref _ParentLabelLayout, GetBackstageObject()?.ParentLabelLayout);
     set => SetProperty(ref _ParentLabelLayout, value);
   }
   private ParentLabelLayout? _ParentLabelLayout;
@@ -29,7 +29,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.RegionLabelLayout))]
   public RegionLabelLayoutEnum? RegionLabelLayout
   {
-    get => GetProperty<RegionLabelLayoutEnum>(ref _RegionLabelLayout, GetBackstageElement()?.RegionLabelLayout);
+    get => GetProperty<RegionLabelLayoutEnum>(ref _RegionLabelLayout, GetBackstageObject()?.RegionLabelLayout);
     set => SetProperty(ref _RegionLabelLayout, value);
   }
   private RegionLabelLayoutEnum? _RegionLabelLayout;
@@ -41,7 +41,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlProperty(nameof(DXO16DCD.SeriesLayoutProperties.SeriesElementVisibilities))]
   public SeriesElementVisibilities? SeriesElementVisibilities
   {
-    get => GetProperty<SeriesElementVisibilities>(ref _SeriesElementVisibilities, GetBackstageElement()?.SeriesElementVisibilities);
+    get => GetProperty<SeriesElementVisibilities>(ref _SeriesElementVisibilities, GetBackstageObject()?.SeriesElementVisibilities);
     set => SetProperty(ref _SeriesElementVisibilities, value);
   }
   private SeriesElementVisibilities? _SeriesElementVisibilities;
@@ -53,7 +53,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.Aggregation))]
   public bool? Aggregation
   {
-    get => GetElement<bool?, DXO16DCD.Aggregation>(ref _Aggregation, GetBackstageElement());
+    get => GetElement<bool?, DXO16DCD.Aggregation>(ref _Aggregation, GetBackstageObject());
     set => SetProperty(ref _Aggregation, value);
   }
   private bool? _Aggregation;
@@ -65,7 +65,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.Binning))]
   public Binning? Binning
   {
-    get => GetElement<Binning?, DXO16DCD.Binning>(ref _Binning, GetBackstageElement());
+    get => GetElement<Binning?, DXO16DCD.Binning>(ref _Binning, GetBackstageObject());
     set => SetProperty(ref _Binning, value);
   }
   private Binning? _Binning;
@@ -77,7 +77,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.Geography))]
   public Geography? Geography
   {
-    get => GetElement<Geography?, DXO16DCD.Geography>(ref _Geography, GetBackstageElement());
+    get => GetElement<Geography?, DXO16DCD.Geography>(ref _Geography, GetBackstageObject());
     set => SetProperty(ref _Geography, value);
   }
   private Geography? _Geography;
@@ -89,7 +89,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.Statistics))]
   public Statistics? Statistics
   {
-    get => GetElement<Statistics?, DXO16DCD.Statistics>(ref _Statistics, GetBackstageElement());
+    get => GetElement<Statistics?, DXO16DCD.Statistics>(ref _Statistics, GetBackstageObject());
     set => SetProperty(ref _Statistics, value);
   }
   private Statistics? _Statistics;
@@ -101,7 +101,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.Subtotals))]
   public Subtotals? Subtotals
   {
-    get => GetElement<Subtotals?, DXO16DCD.Subtotals>(ref _Subtotals, GetBackstageElement());
+    get => GetElement<Subtotals?, DXO16DCD.Subtotals>(ref _Subtotals, GetBackstageObject());
     set => SetProperty(ref _Subtotals, value);
   }
   private Subtotals? _Subtotals;
@@ -113,7 +113,7 @@ public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutP
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

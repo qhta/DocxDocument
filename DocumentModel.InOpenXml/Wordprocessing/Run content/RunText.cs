@@ -16,7 +16,7 @@ public class RunText : TextualElement<DXW.Text>
   /// <returns>The text content of this element.</returns>
   public override string? GetText()
   {
-    return GetBackstageElement()?.Text;
+    return GetBackstageObject()?.Text;
   }
 
   /// <summary>
@@ -25,7 +25,7 @@ public class RunText : TextualElement<DXW.Text>
   /// <param name="text">The text content to set.</param>
   public override void SetText(string? text)
   {
-    var updatableElement = GetBackstageElement();
+    var updatableElement = GetBackstageObject();
     if (updatableElement != null)
     {
       var parent = updatableElement.Parent;

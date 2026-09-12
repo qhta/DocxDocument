@@ -15,7 +15,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.SurfaceChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetProperty<bool>(ref _Wireframe, GetBackstageElement()?.Wireframe);
+    get => GetProperty<bool>(ref _Wireframe, GetBackstageObject()?.Wireframe);
     set => SetProperty(ref _Wireframe, value);
   }
   private bool? _Wireframe;
@@ -27,7 +27,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
-    get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
+    get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageObject());
     set => SetProperty(ref _SurfaceChartSeries, value);
   }
   private SurfaceChartSeriesList? _SurfaceChartSeries;
@@ -39,7 +39,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
-    get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
+    get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageObject());
     set => SetProperty(ref _BandFormats, value);
   }
   private BandFormats? _BandFormats;
@@ -51,7 +51,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -63,7 +63,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlElement(typeof(DXDC.SurfaceChartExtensionList))]
   public SurfaceChartExtensionList? SurfaceChartExtensionList
   {
-    get => GetElement<SurfaceChartExtensionList, DXDC.SurfaceChartExtensionList>(ref _SurfaceChartExtensionList, GetBackstageElement());
+    get => GetElement<SurfaceChartExtensionList, DXDC.SurfaceChartExtensionList>(ref _SurfaceChartExtensionList, GetBackstageObject());
     set => SetProperty(ref _SurfaceChartExtensionList, value);
   }
   private SurfaceChartExtensionList? _SurfaceChartExtensionList;

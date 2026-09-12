@@ -26,7 +26,7 @@ public partial class ChartStringValue: ModelElement<DXO16DCD.ChartStringValue>
   [OpenXmlProperty(nameof(DXO16DCD.ChartStringValue.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;

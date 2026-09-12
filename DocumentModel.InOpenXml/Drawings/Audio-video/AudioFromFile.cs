@@ -7,7 +7,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.AudioFromFile))]
 [DataContract]
 [XmlRoot("AudioFromFile", Namespace = "DocumentModel.Drawings")]
-public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendableElement
+public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>
 {
   /// <summary>
   ///   Relationship ID that references the external audio file, linking this element to the audio resource in the package.
@@ -16,7 +16,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.AudioFromFile.Link))]
   public string? Link
   {
-    get => GetProperty(ref _Link, GetBackstageElement()?.Link);
+    get => GetProperty(ref _Link, GetBackstageObject()?.Link);
     set => SetProperty(ref _Link, value);
   }
   private string? _Link;
@@ -28,7 +28,7 @@ public partial class AudioFromFile: ModelElement<DXD.AudioFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.AudioFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

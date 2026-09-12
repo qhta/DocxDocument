@@ -15,7 +15,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseElse.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Algorithm))]
   public Algorithm? Algorithm
   {
-    get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageElement());
+    get => GetElement<Algorithm, DXDD.Algorithm>(ref _Algorithm, GetBackstageObject());
     set => SetProperty(ref _Algorithm, value);
   }
   private Algorithm? _Algorithm;
@@ -39,7 +39,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageElement());
+    get => GetElement<Shape, DXDD.Shape>(ref _Shape, GetBackstageObject());
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -51,7 +51,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.PresentationOf))]
   public PresentationOf? PresentationOf
   {
-    get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageElement());
+    get => GetElement<PresentationOf, DXDD.PresentationOf>(ref _PresentationOf, GetBackstageObject());
     set => SetProperty(ref _PresentationOf, value);
   }
   private PresentationOf? _PresentationOf;
@@ -63,7 +63,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Constraints))]
   public Constraints? Constraints
   {
-    get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageElement());
+    get => GetElement<Constraints, DXDD.Constraints>(ref _Constraints, GetBackstageObject());
     set => SetProperty(ref _Constraints, value);
   }
   private Constraints? _Constraints;
@@ -75,7 +75,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.RuleList))]
   public RuleList? RuleList
   {
-    get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageElement());
+    get => GetElement<RuleList, DXDD.RuleList>(ref _RuleList, GetBackstageObject());
     set => SetProperty(ref _RuleList, value);
   }
   private RuleList? _RuleList;
@@ -87,7 +87,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.ForEach))]
   public ForEach? ForEach
   {
-    get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageElement());
+    get => GetElement<ForEach, DXDD.ForEach>(ref _ForEach, GetBackstageObject());
     set => SetProperty(ref _ForEach, value);
   }
   private ForEach? _ForEach;
@@ -99,7 +99,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageElement());
+    get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageObject());
     set => SetProperty(ref _LayoutNode, value);
   }
   private LayoutNode? _LayoutNode;
@@ -111,7 +111,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.Choose))]
   public Choose? Choose
   {
-    get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageElement());
+    get => GetElement<Choose, DXDD.Choose>(ref _Choose, GetBackstageObject());
     set => SetProperty(ref _Choose, value);
   }
   private Choose? _Choose;
@@ -123,7 +123,7 @@ public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

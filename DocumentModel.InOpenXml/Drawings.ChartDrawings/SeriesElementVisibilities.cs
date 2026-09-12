@@ -15,7 +15,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.ConnectorLines))]
   public bool? ConnectorLines
   {
-    get => GetProperty<bool>(ref _ConnectorLines, GetBackstageElement()?.ConnectorLines);
+    get => GetProperty<bool>(ref _ConnectorLines, GetBackstageObject()?.ConnectorLines);
     set => SetProperty(ref _ConnectorLines, value);
   }
   private bool? _ConnectorLines;
@@ -27,7 +27,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanLine))]
   public bool? MeanLine
   {
-    get => GetProperty<bool>(ref _MeanLine, GetBackstageElement()?.MeanLine);
+    get => GetProperty<bool>(ref _MeanLine, GetBackstageObject()?.MeanLine);
     set => SetProperty(ref _MeanLine, value);
   }
   private bool? _MeanLine;
@@ -39,7 +39,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.MeanMarker))]
   public bool? MeanMarker
   {
-    get => GetProperty<bool>(ref _MeanMarker, GetBackstageElement()?.MeanMarker);
+    get => GetProperty<bool>(ref _MeanMarker, GetBackstageObject()?.MeanMarker);
     set => SetProperty(ref _MeanMarker, value);
   }
   private bool? _MeanMarker;
@@ -51,7 +51,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Nonoutliers))]
   public bool? Nonoutliers
   {
-    get => GetProperty<bool>(ref _Nonoutliers, GetBackstageElement()?.Nonoutliers);
+    get => GetProperty<bool>(ref _Nonoutliers, GetBackstageObject()?.Nonoutliers);
     set => SetProperty(ref _Nonoutliers, value);
   }
   private bool? _Nonoutliers;
@@ -63,7 +63,7 @@ public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElem
   [OpenXmlProperty(nameof(DXO16DCD.SeriesElementVisibilities.Outliers))]
   public bool? Outliers
   {
-    get => GetProperty<bool>(ref _Outliers, GetBackstageElement()?.Outliers);
+    get => GetProperty<bool>(ref _Outliers, GetBackstageObject()?.Outliers);
     set => SetProperty(ref _Outliers, value);
   }
   private bool? _Outliers;

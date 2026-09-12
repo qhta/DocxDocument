@@ -16,7 +16,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Background1))]
   public ColorType? Background1
   {
-    get => GetProperty<ColorType>(ref _Background1, GetBackstageElement()?.Background1);
+    get => GetProperty<ColorType>(ref _Background1, GetBackstageObject()?.Background1);
     set => SetProperty(ref _Background1, value);
   }
   private ColorType? _Background1;
@@ -28,7 +28,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Text1))]
   public ColorType? Text1
   {
-    get => GetProperty<ColorType>(ref _Text1, GetBackstageElement()?.Text1);
+    get => GetProperty<ColorType>(ref _Text1, GetBackstageObject()?.Text1);
     set => SetProperty(ref _Text1, value);
   }
   private ColorType? _Text1;
@@ -40,7 +40,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Background2))]
   public ColorType? Background2
   {
-    get => GetProperty<ColorType>(ref _Background2, GetBackstageElement()?.Background2);
+    get => GetProperty<ColorType>(ref _Background2, GetBackstageObject()?.Background2);
     set => SetProperty(ref _Background2, value);
   }
   private ColorType? _Background2;
@@ -52,7 +52,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Text2))]
   public ColorType? Text2
   {
-    get => GetProperty<ColorType>(ref _Text2, GetBackstageElement()?.Text2);
+    get => GetProperty<ColorType>(ref _Text2, GetBackstageObject()?.Text2);
     set => SetProperty(ref _Text2, value);
   }
   private ColorType? _Text2;
@@ -64,7 +64,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent1))]
   public ColorType? Accent1
   {
-    get => GetProperty<ColorType>(ref _Accent1, GetBackstageElement()?.Accent1);
+    get => GetProperty<ColorType>(ref _Accent1, GetBackstageObject()?.Accent1);
     set => SetProperty(ref _Accent1, value);
   }
   private ColorType? _Accent1;
@@ -76,7 +76,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent2))]
   public ColorType? Accent2
   {
-    get => GetProperty<ColorType>(ref _Accent2, GetBackstageElement()?.Accent2);
+    get => GetProperty<ColorType>(ref _Accent2, GetBackstageObject()?.Accent2);
     set => SetProperty(ref _Accent2, value);
   }
   private ColorType? _Accent2;
@@ -88,7 +88,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent3))]
   public ColorType? Accent3
   {
-    get => GetProperty<ColorType>(ref _Accent3, GetBackstageElement()?.Accent3);
+    get => GetProperty<ColorType>(ref _Accent3, GetBackstageObject()?.Accent3);
     set => SetProperty(ref _Accent3, value);
   }
   private ColorType? _Accent3;
@@ -100,7 +100,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent4))]
   public ColorType? Accent4
   {
-    get => GetProperty<ColorType>(ref _Accent4, GetBackstageElement()?.Accent4);
+    get => GetProperty<ColorType>(ref _Accent4, GetBackstageObject()?.Accent4);
     set => SetProperty(ref _Accent4, value);
   }
   private ColorType? _Accent4;
@@ -112,7 +112,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent5))]
   public ColorType? Accent5
   {
-    get => GetProperty<ColorType>(ref _Accent5, GetBackstageElement()?.Accent5);
+    get => GetProperty<ColorType>(ref _Accent5, GetBackstageObject()?.Accent5);
     set => SetProperty(ref _Accent5, value);
   }
   private ColorType? _Accent5;
@@ -124,7 +124,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Accent6))]
   public ColorType? Accent6
   {
-    get => GetProperty<ColorType>(ref _Accent6, GetBackstageElement()?.Accent6);
+    get => GetProperty<ColorType>(ref _Accent6, GetBackstageObject()?.Accent6);
     set => SetProperty(ref _Accent6, value);
   }
   private ColorType? _Accent6;
@@ -136,7 +136,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.Hyperlink))]
   public ColorType? Hyperlink
   {
-    get => GetProperty<ColorType>(ref _Hyperlink, GetBackstageElement()?.Hyperlink);
+    get => GetProperty<ColorType>(ref _Hyperlink, GetBackstageObject()?.Hyperlink);
     set => SetProperty(ref _Hyperlink, value);
   }
   private ColorType? _Hyperlink;
@@ -148,7 +148,7 @@ public partial class OverrideColorMapping: ModelElement<DXD.OverrideColorMapping
   [OpenXmlProperty(nameof(DXD.OverrideColorMapping.FollowedHyperlink))]
   public ColorType? FollowedHyperlink
   {
-    get => GetProperty<ColorType>(ref _FollowedHyperlink, GetBackstageElement()?.FollowedHyperlink);
+    get => GetProperty<ColorType>(ref _FollowedHyperlink, GetBackstageObject()?.FollowedHyperlink);
     set => SetProperty(ref _FollowedHyperlink, value);
   }
   private ColorType? _FollowedHyperlink;

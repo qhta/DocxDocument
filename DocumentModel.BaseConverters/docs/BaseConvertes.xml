@@ -5120,6 +5120,14 @@
             <param name="openXmlObject">The source Open XML element or other object.</param>
             <returns>true if the lazy load was successfully registered; otherwise, false.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChild(DocumentFormat.OpenXml.OpenXmlElement,DocumentFormat.OpenXml.OpenXmlElement)">
+            <summary>
+            Adds a child element to the specified parent element.
+            </summary>
+            <param name="parentElement"></param>
+            <param name="child"></param>
+            <returns></returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.OpenXmlModelConverter.AddChildUsingSchemaOrder(DocumentFormat.OpenXml.OpenXmlElement,DocumentFormat.OpenXml.OpenXmlElement)">
             <summary>
             Adds a child element to the specified parent element, inserting it in the order defined by the schema for the parent element.

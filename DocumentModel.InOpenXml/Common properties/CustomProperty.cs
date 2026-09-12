@@ -80,7 +80,7 @@ public sealed partial class CustomProperty : DocumentProperty
   [OpenXmlProperty("FormatId")]
   public Guid? FormatId
   {
-    get => GetProperty(ref _FormatId, GetBackstageElement(), "FormatId");
+    get => GetProperty(ref _FormatId, GetBackstageObject(), "FormatId");
     // ReSharper disable once ValueParameterNotUsed
     set { /* this setter is intentionally left blank */}
   }

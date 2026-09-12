@@ -15,7 +15,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -27,7 +27,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
+    get => GetProperty<uint>(ref _Order, GetBackstageObject()?.Order);
     set => SetProperty(ref _Order, value);
   }
   private UInt32? _Order;
@@ -39,7 +39,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
+    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageObject()?.SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -51,7 +51,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
+    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -63,7 +63,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageElement()?.PictureOptions);
+    get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -75,7 +75,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlProperty(nameof(DXDC.RadarChartSeries.Marker))]
   public Marker? Marker
   {
-    get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
+    get => GetProperty<Marker>(ref _Marker, GetBackstageObject()?.Marker);
     set => SetProperty(ref _Marker, value);
   }
   private Marker? _Marker;
@@ -87,7 +87,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
+    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageObject());
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -99,7 +99,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -111,7 +111,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageElement());
+    get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageObject());
     set => SetProperty(ref _CategoryAxisData, value);
   }
   private CategoryAxisData? _CategoryAxisData;
@@ -123,7 +123,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
-    get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageElement());
+    get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageObject());
     set => SetProperty(ref _Values, value);
   }
   private Values? _Values;
@@ -135,7 +135,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.RadarSerExtensionList))]
   public RadarSerExtensionList? RadarSerExtensionList
   {
-    get => GetElement<RadarSerExtensionList, DXDC.RadarSerExtensionList>(ref _RadarSerExtensionList, GetBackstageElement());
+    get => GetElement<RadarSerExtensionList, DXDC.RadarSerExtensionList>(ref _RadarSerExtensionList, GetBackstageObject());
     set => SetProperty(ref _RadarSerExtensionList, value);
   }
   private RadarSerExtensionList? _RadarSerExtensionList;

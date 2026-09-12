@@ -15,7 +15,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Enabled))]
   public bool? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -39,7 +39,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SetDate))]
   public string? SetDate
   {
-    get => GetProperty(ref _SetDate, GetBackstageElement()?.SetDate);
+    get => GetProperty(ref _SetDate, GetBackstageObject()?.SetDate);
     set => SetProperty(ref _SetDate, value);
   }
   private string? _SetDate;
@@ -51,7 +51,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Method))]
   public string? Method
   {
-    get => GetProperty(ref _Method, GetBackstageElement()?.Method);
+    get => GetProperty(ref _Method, GetBackstageObject()?.Method);
     set => SetProperty(ref _Method, value);
   }
   private string? _Method;
@@ -63,7 +63,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -75,7 +75,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.SiteId))]
   public string? SiteId
   {
-    get => GetProperty(ref _SiteId, GetBackstageElement()?.SiteId);
+    get => GetProperty(ref _SiteId, GetBackstageObject()?.SiteId);
     set => SetProperty(ref _SiteId, value);
   }
   private string? _SiteId;
@@ -87,7 +87,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ActionId))]
   public string? ActionId
   {
-    get => GetProperty(ref _ActionId, GetBackstageElement()?.ActionId);
+    get => GetProperty(ref _ActionId, GetBackstageObject()?.ActionId);
     set => SetProperty(ref _ActionId, value);
   }
   private string? _ActionId;
@@ -99,7 +99,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.ContentBits))]
   public UInt32? ContentBits
   {
-    get => GetProperty<uint>(ref _ContentBits, GetBackstageElement()?.ContentBits);
+    get => GetProperty<uint>(ref _ContentBits, GetBackstageObject()?.ContentBits);
     set => SetProperty(ref _ContentBits, value);
   }
   private UInt32? _ContentBits;
@@ -111,7 +111,7 @@ public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationL
   [OpenXmlProperty(nameof(DXO21MLMD.ClassificationLabel.Removed))]
   public bool? Removed
   {
-    get => GetProperty<bool>(ref _Removed, GetBackstageElement()?.Removed);
+    get => GetProperty<bool>(ref _Removed, GetBackstageObject()?.Removed);
     set => SetProperty(ref _Removed, value);
   }
   private bool? _Removed;

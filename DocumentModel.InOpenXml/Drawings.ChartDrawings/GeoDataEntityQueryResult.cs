@@ -36,7 +36,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQueryResult.GeoDataEntityQuery))]
   public GeoDataEntityQuery? GeoDataEntityQuery
   {
-    get => GetProperty<GeoDataEntityQuery>(ref _GeoDataEntityQuery, GetBackstageElement()?.GeoDataEntityQuery);
+    get => GetProperty<GeoDataEntityQuery>(ref _GeoDataEntityQuery, GetBackstageObject()?.GeoDataEntityQuery);
     set => SetProperty(ref _GeoDataEntityQuery, value);
   }
   private GeoDataEntityQuery? _GeoDataEntityQuery;
@@ -48,7 +48,7 @@ public partial class GeoDataEntityQueryResult: ModelElement<DXO16DCD.GeoDataEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataEntityQueryResult.GeoData))]
   public GeoData? GeoData
   {
-    get => GetProperty<GeoData>(ref _GeoData, GetBackstageElement()?.GeoData);
+    get => GetProperty<GeoData>(ref _GeoData, GetBackstageObject()?.GeoData);
     set => SetProperty(ref _GeoData, value);
   }
   private GeoData? _GeoData;

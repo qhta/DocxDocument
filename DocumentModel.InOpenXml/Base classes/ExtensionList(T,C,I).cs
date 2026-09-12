@@ -1,4 +1,5 @@
 namespace DocumentModel;
+
 /// <summary>
 /// Represents a collection of extensions specific to elements that enable future compatibility, enhanced visual features, and custom functionality for graphics, shapes, charts, and diagrams in Office Open XML documents.
 /// </summary>
@@ -8,7 +9,7 @@ namespace DocumentModel;
 /// for connectors), this ExtensionList handles general DrawingML extensions that don't fit specialized categories.
 /// </para>
 /// <para>
-/// This DrawingML ExtensionList differs from other extension mechanisms:
+/// This generic ExtensionList is the base for other extension lists:
 /// <list type="bullet">
 /// <item><description><b>DocumentModel.Drawings.ExtensionList:</b> General DrawingML extensions for shapes, effects, and visual elements</description></item>
 /// <item><description><b>BlipExtensionList:</b> Specific to image/picture data and image-specific features</description></item>
@@ -21,26 +22,29 @@ namespace DocumentModel;
 /// Each <see cref = "IExtension"/> in the collection typically contains a UriString identifier, visual properties, metadata, and version information.
 /// </para>
 /// </remarks>
-[OpenXmlType(typeof(DXD.ExtensionList))]
-[DataContract]
-[XmlRoot("ExtensionList", Namespace = "DocumentModel")]
-public class ExtensionList : ModelElementCollection<Extension, DXD.ExtensionList, DXD.Extension>, IExtensionList
+public class ExtensionList<ModelExtensionType, ExtensionListType, OpenXmlExtensionType> : 
+  ModelElementCollection<ModelExtensionType, ExtensionListType, OpenXmlExtensionType>, IExtensionList
+  where ModelExtensionType : ModelElement, IExtension
+  where ExtensionListType: DX.OpenXmlCompositeElement, new()
+  where OpenXmlExtensionType : DX.OpenXmlCompositeElement, new()
 {
   bool IElementCollection<IExtension>.TryAdd(IExtension item)
-    => base.TryAdd((Extension)item);
+    => base.TryAdd((ModelExtensionType)item);
 
   IEnumerator<IExtension> IEnumerable<IExtension>.GetEnumerator()
     => base.GetEnumerator();
 
   void ICollection<IExtension>.Add(IExtension item)
-   => base.Add((Extension)item);
+   => base.Add((ModelExtensionType)item);
 
   bool ICollection<IExtension>.Contains(IExtension item)
-    => base.Contains((Extension)item);
+    => base.Contains((ModelExtensionType)item);
 
   void ICollection<IExtension>.CopyTo(IExtension[] array, int arrayIndex)
-    => base.CopyTo((Extension[])array, arrayIndex);
+    => base.CopyTo((ModelExtensionType[])array, arrayIndex);
 
   bool ICollection<IExtension>.Remove(IExtension item)
-   => base.Remove((Extension)item);
+   => base.Remove((ModelExtensionType)item);
 }
+
+

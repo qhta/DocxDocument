@@ -16,7 +16,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Font))]
   public string? Font
   {
-    get => GetProperty(ref _Font, GetBackstageElement()?.Font);
+    get => GetProperty(ref _Font, GetBackstageObject()?.Font);
     set => SetProperty(ref _Font, value);
   }
   private string? _Font;
@@ -28,7 +28,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Val))]
   public HexChar? Val
   {
-    get => GetProperty<HexChar>(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty<HexChar>(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;

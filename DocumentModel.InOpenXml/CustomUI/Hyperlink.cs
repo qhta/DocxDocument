@@ -17,7 +17,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -53,7 +53,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
+    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageObject()?.AlignLabel);
     set => SetProperty(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -65,7 +65,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -77,7 +77,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -89,7 +89,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -101,7 +101,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -113,7 +113,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -125,7 +125,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -137,7 +137,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -149,7 +149,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -161,7 +161,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -173,7 +173,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.OnAction))]
   public String? OnAction
   {
-    get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
+    get => GetProperty(ref _OnAction, GetBackstageObject()?.OnAction);
     set => SetProperty(ref _OnAction, value);
   }
   private String? _OnAction;
@@ -185,7 +185,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Image))]
   public String? Image
   {
-    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
     set => SetProperty(ref _Image, value);
   }
   private String? _Image;
@@ -197,7 +197,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.ImageMso))]
   public String? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -209,7 +209,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetImage))]
   public String? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
+    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -221,7 +221,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Screentip))]
   public String? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -233,7 +233,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -245,7 +245,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Supertip))]
   public String? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -257,7 +257,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -269,7 +269,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.Target))]
   public String? Target
   {
-    get => GetProperty(ref _Target, GetBackstageElement()?.Target);
+    get => GetProperty(ref _Target, GetBackstageObject()?.Target);
     set => SetProperty(ref _Target, value);
   }
   private String? _Target;
@@ -281,7 +281,7 @@ public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
   [OpenXmlProperty(nameof(DXO10CUI.Hyperlink.GetTarget))]
   public String? GetTarget
   {
-    get => GetProperty(ref _GetTarget, GetBackstageElement()?.GetTarget);
+    get => GetProperty(ref _GetTarget, GetBackstageObject()?.GetTarget);
     set => SetProperty(ref _GetTarget, value);
   }
   private String? _GetTarget;

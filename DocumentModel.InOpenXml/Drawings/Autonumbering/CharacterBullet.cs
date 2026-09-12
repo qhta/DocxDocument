@@ -15,7 +15,7 @@ public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>
   [OpenXmlProperty(nameof(DXD.CharacterBullet.Char))]
   public string? Char
   {
-    get => GetProperty(ref _Char, GetBackstageElement()?.Char);
+    get => GetProperty(ref _Char, GetBackstageObject()?.Char);
     set => SetProperty(ref _Char, value);
   }
   private string? _Char;

@@ -19,7 +19,7 @@ public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingCo
   [OpenXmlProperty(nameof(DXD.SchemeColor.Val))]
   public SchemeColors? Index
   {
-    get => GetProperty(ref _index, GetBackstageElement()?.Val); 
+    get => GetProperty(ref _index, GetBackstageObject()?.Val); 
     set => SetProperty(ref _index, value);
   }
   private SchemeColors? _index;

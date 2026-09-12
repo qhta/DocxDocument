@@ -3,7 +3,7 @@ namespace DocumentModel.Drawings;
 ///   Abstract base class for fill formatting in DrawingML, representing the fill style (solid, gradient, pattern, etc.) for shapes, lines, and graphical elements.
 ///   Provides a foundation for specific fill implementations in Office Open XML documents.
 /// </summary>
-public abstract class Fill : ModelElement, IDrawingProperty
+public abstract class Fill : ModelElement<DX.OpenXmlElement>, IDrawingProperty
 {
 }
 

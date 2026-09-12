@@ -15,7 +15,7 @@ public partial class FillReference : ModelElement<DXD.FillReference>
   [OpenXmlElement(typeof(DXD.ColorType))]
   public ColorType? Color
   {
-    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageElement());
+    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageObject());
     set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;

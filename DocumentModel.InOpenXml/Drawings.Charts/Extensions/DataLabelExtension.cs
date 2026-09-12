@@ -15,7 +15,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.DataLabelFieldTable))]
  public DataLabelFieldTable? DataLabelFieldTable
  {
-   get => GetElement<DataLabelFieldTable?, DXO13DC.DataLabelFieldTable>(ref _DataLabelFieldTable, GetBackstageElement());
+   get => GetElement<DataLabelFieldTable?, DXO13DC.DataLabelFieldTable>(ref _DataLabelFieldTable, GetBackstageObject());
    set => SetProperty(ref _DataLabelFieldTable, value);
  }
  private DataLabelFieldTable? _DataLabelFieldTable;
@@ -27,7 +27,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ExceptionForSave))]
  public bool? ExceptionForSave
  {
-   get => GetElement<bool?, DXO13DC.ExceptionForSave>(ref _ExceptionForSave, GetBackstageElement());
+   get => GetElement<bool?, DXO13DC.ExceptionForSave>(ref _ExceptionForSave, GetBackstageObject());
    set => SetProperty(ref _ExceptionForSave, value);
  }
  private bool? _ExceptionForSave;
@@ -39,7 +39,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ShowDataLabelsRange))]
  public bool? ShowDataLabelsRange
  {
-   get => GetElement<bool?, DXO13DC.ShowDataLabelsRange>(ref _ShowDataLabelsRange, GetBackstageElement());
+   get => GetElement<bool?, DXO13DC.ShowDataLabelsRange>(ref _ShowDataLabelsRange, GetBackstageObject());
    set => SetProperty(ref _ShowDataLabelsRange, value);
  }
  private bool? _ShowDataLabelsRange;
@@ -51,7 +51,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
   [OpenXmlElement(typeof(DXO13DC.ShapeProperties))]
  public ShapeProperties? ShapeProperties
  {
-   get => GetElement<ShapeProperties?, DXO13DC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
+   get => GetElement<ShapeProperties?, DXO13DC.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
    set => SetProperty(ref _ShapeProperties, value);
  }
  private ShapeProperties? _ShapeProperties;
@@ -64,7 +64,7 @@ public partial class DataLabelExtension : Extension<DXDC.DLblExtension>
  [OpenXmlType(typeof(DXO13DC.Layout))]
  public Layout? Layout
  {
-   get => GetElement<Layout?, DXO13DC.Layout>(ref _Layout, GetBackstageElement());
+   get => GetElement<Layout?, DXO13DC.Layout>(ref _Layout, GetBackstageObject());
    set => SetProperty(ref _Layout, value);
  }
  private Layout? _Layout;

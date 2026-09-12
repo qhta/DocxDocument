@@ -16,7 +16,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   [OpenXmlProperty(nameof(DXW.StatusText.Type))]
   public InfoTextType? Type
   {
-    get => GetProperty<InfoTextType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<InfoTextType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private InfoTextType? _Type;
@@ -28,7 +28,7 @@ public partial class StatusText: ModelElement<DXW.StatusText>
   [OpenXmlProperty(nameof(DXW.StatusText.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;

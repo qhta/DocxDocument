@@ -9,8 +9,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.NonVisualConnectorProperties))]
 [DataContract]
 [XmlRoot("NonVisualConnectorProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisualConnectorProperties>,
-  IExtendableElement
+public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisualConnectorProperties>
 {
   /// <summary>
   ///   The set of locks applied to the connector shape, restricting certain types of modifications or interactions (e.g., moving, resizing, or editing the connector).
@@ -19,7 +18,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
-    get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageElement()?.ConnectionShapeLocks);
+    get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageObject()?.ConnectionShapeLocks);
     set => SetProperty(ref _ConnectionShapeLocks, value);
   }
   private ConnectionShapeLocks? _ConnectionShapeLocks;
@@ -31,7 +30,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
-    get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageElement()?.StartConnection);
+    get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageObject()?.StartConnection);
     set => SetProperty(ref _StartConnection, value);
   }
   private ConnectionType? _StartConnection;
@@ -43,7 +42,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.EndConnection))]
   public ConnectionType? EndConnection
   {
-    get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageElement()?.EndConnection);
+    get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageObject()?.EndConnection);
     set => SetProperty(ref _EndConnection, value);
   }
   private ConnectionType? _EndConnection;
@@ -55,7 +54,7 @@ public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisu
   [OpenXmlProperty(nameof(DXO10WDS.NonVisualConnectorProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

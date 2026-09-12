@@ -17,7 +17,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -29,7 +29,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -41,7 +41,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -53,7 +53,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Image))]
   public String? Image
   {
-    get => GetProperty(ref _Image, GetBackstageElement()?.Image);
+    get => GetProperty(ref _Image, GetBackstageObject()?.Image);
     set => SetProperty(ref _Image, value);
   }
   private String? _Image;
@@ -65,7 +65,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ImageMso))]
   public String? ImageMso
   {
-    get => GetProperty(ref _ImageMso, GetBackstageElement()?.ImageMso);
+    get => GetProperty(ref _ImageMso, GetBackstageObject()?.ImageMso);
     set => SetProperty(ref _ImageMso, value);
   }
   private String? _ImageMso;
@@ -77,7 +77,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetImage))]
   public String? GetImage
   {
-    get => GetProperty(ref _GetImage, GetBackstageElement()?.GetImage);
+    get => GetProperty(ref _GetImage, GetBackstageObject()?.GetImage);
     set => SetProperty(ref _GetImage, value);
   }
   private String? _GetImage;
@@ -89,7 +89,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Screentip))]
   public String? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private String? _Screentip;
@@ -101,7 +101,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetScreentip))]
   public String? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private String? _GetScreentip;
@@ -113,7 +113,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Supertip))]
   public String? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private String? _Supertip;
@@ -125,7 +125,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetSupertip))]
   public String? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private String? _GetSupertip;
@@ -137,7 +137,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -149,7 +149,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -161,7 +161,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -173,7 +173,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -185,7 +185,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -197,7 +197,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -209,7 +209,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -221,7 +221,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -233,7 +233,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -245,7 +245,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -257,7 +257,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -269,7 +269,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -281,7 +281,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageElement()?.ShowLabel);
+    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -293,7 +293,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetShowLabel))]
   public String? GetShowLabel
   {
-    get => GetProperty(ref _GetShowLabel, GetBackstageElement()?.GetShowLabel);
+    get => GetProperty(ref _GetShowLabel, GetBackstageObject()?.GetShowLabel);
     set => SetProperty(ref _GetShowLabel, value);
   }
   private String? _GetShowLabel;
@@ -305,7 +305,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageElement()?.ShowImage);
+    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -317,7 +317,7 @@ public partial class ControlCloneRegular: ModelElement<DXO10CUI.ControlCloneRegu
   [OpenXmlProperty(nameof(DXO10CUI.ControlCloneRegular.GetShowImage))]
   public String? GetShowImage
   {
-    get => GetProperty(ref _GetShowImage, GetBackstageElement()?.GetShowImage);
+    get => GetProperty(ref _GetShowImage, GetBackstageObject()?.GetShowImage);
     set => SetProperty(ref _GetShowImage, value);
   }
   private String? _GetShowImage;

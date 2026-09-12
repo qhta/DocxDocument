@@ -72,7 +72,7 @@ public partial class ModelElement : IXmlSerializableObject
           //if (this is IDirectAccessElement directAccessElement)
           //{
           //  if (directAccessElement.HasDirectAccess)
-          //    directAccessElement.SetBackstageObject(GetBackstageElement());
+          //    directAccessElement.SetBackstageObject(GetBackstageObject());
           //}
           property.SetValue(this, value);
         }

@@ -26,7 +26,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ChartData))]
   public ChartData? ChartData
   {
-    get => GetProperty<ChartData>(ref _ChartData, GetBackstageElement()?.ChartData);
+    get => GetProperty<ChartData>(ref _ChartData, GetBackstageObject()?.ChartData);
     set => SetProperty(ref _ChartData, value);
   }
   private ChartData? _ChartData;
@@ -38,7 +38,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.Chart))]
   public Chart? Chart
   {
-    get => GetProperty<Chart>(ref _Chart, GetBackstageElement()?.Chart);
+    get => GetProperty<Chart>(ref _Chart, GetBackstageObject()?.Chart);
     set => SetProperty(ref _Chart, value);
   }
   private Chart? _Chart;
@@ -50,7 +50,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -62,7 +62,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
+    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -74,7 +74,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ColorMappingType))]
   public ColorMappingType? ColorMappingType
   {
-    get => GetProperty<ColorMappingType>(ref _ColorMappingType, GetBackstageElement()?.ColorMappingType);
+    get => GetProperty<ColorMappingType>(ref _ColorMappingType, GetBackstageObject()?.ColorMappingType);
     set => SetProperty(ref _ColorMappingType, value);
   }
   private ColorMappingType? _ColorMappingType;
@@ -86,7 +86,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.FormatOverrides))]
   public FormatOverrides? FormatOverrides
   {
-    get => GetProperty<FormatOverrides>(ref _FormatOverrides, GetBackstageElement()?.FormatOverrides);
+    get => GetProperty<FormatOverrides>(ref _FormatOverrides, GetBackstageObject()?.FormatOverrides);
     set => SetProperty(ref _FormatOverrides, value);
   }
   private FormatOverrides? _FormatOverrides;
@@ -98,7 +98,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.PrintSettings))]
   public PrintSettings? PrintSettings
   {
-    get => GetProperty<PrintSettings>(ref _PrintSettings, GetBackstageElement()?.PrintSettings);
+    get => GetProperty<PrintSettings>(ref _PrintSettings, GetBackstageObject()?.PrintSettings);
     set => SetProperty(ref _PrintSettings, value);
   }
   private PrintSettings? _PrintSettings;
@@ -110,7 +110,7 @@ public partial class ChartSpace: ModelElement<DXO16DCD.ChartSpace>
   [OpenXmlProperty(nameof(DXO16DCD.ChartSpace.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

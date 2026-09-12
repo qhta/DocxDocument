@@ -16,7 +16,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   [OpenXmlProperty(nameof(DXDC.RichText.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageElement()?.BodyProperties);
+    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -28,7 +28,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   [OpenXmlProperty(nameof(DXDC.RichText.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageElement()?.ListStyle);
+    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageObject()?.ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -40,7 +40,7 @@ public partial class RichText : ModelElement<DXDC.RichText>
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {
-    get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageElement());
+    get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageObject());
     set => SetProperty(ref _Paragraph, value);
   }
   private Paragraph? _Paragraph;

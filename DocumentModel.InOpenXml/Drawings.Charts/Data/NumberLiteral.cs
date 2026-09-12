@@ -15,7 +15,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.FormatCode))]
   public string? FormatCode
   {
-    get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
+    get => GetProperty(ref _FormatCode, GetBackstageObject()?.FormatCode);
     set => SetProperty(ref _FormatCode, value);
   }
   private string? _FormatCode;
@@ -27,7 +27,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlProperty(nameof(DXDC.NumberLiteral.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageElement()?.PointCount);
+    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -39,7 +39,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlElement(typeof(DXDC.NumericPoint))]
   public NumericPoints? NumericPoints
   {
-    get => GetElement<NumericPoints, DXDC.NumericPoint>(ref _NumericPoints, GetBackstageElement());
+    get => GetElement<NumericPoints, DXDC.NumericPoint>(ref _NumericPoints, GetBackstageObject());
     set => SetProperty(ref _NumericPoints, value);
   }
   private NumericPoints? _NumericPoints;
@@ -51,7 +51,7 @@ public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

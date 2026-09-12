@@ -11,7 +11,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlProperty("TableStyle")]
   public string? TableStyle 
   { 
-    get => GetProperty(ref _TableStyle, GetBackstageElement(), "TableStyle");
+    get => GetProperty(ref _TableStyle, GetBackstageObject(), "TableStyle");
     set => SetProperty(ref _TableStyle, value);
   }
   private string? _TableStyle;
@@ -23,7 +23,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlElement(typeof(DXW.TablePositionProperties))]
   public TablePositionProperties? TablePositionProperties
   {
-    get => GetElement<TablePositionProperties, DXW.TablePositionProperties>(ref _TablePositionProperties, GetBackstageElement());
+    get => GetElement<TablePositionProperties, DXW.TablePositionProperties>(ref _TablePositionProperties, GetBackstageObject());
     set => SetProperty(ref _TablePositionProperties, value);
   }
   private TablePositionProperties? _TablePositionProperties;
@@ -35,7 +35,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlProperty("TableOverlap")]
   public TableOverlap? TableOverlap
   {
-    get => GetProperty(ref _TableOverlap, GetBackstageElement(), "TableOverlap");
+    get => GetProperty(ref _TableOverlap, GetBackstageObject(), "TableOverlap");
     set => SetProperty(ref _TableOverlap, value);
   }
   private TableOverlap? _TableOverlap;
@@ -47,7 +47,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlProperty("BiDiVisual")]
   public bool? BiDiVisual
   {
-    get => GetProperty(ref _BiDiVisual, GetBackstageElement(), "BiDiVisual");
+    get => GetProperty(ref _BiDiVisual, GetBackstageObject(), "BiDiVisual");
     set => SetProperty(ref _BiDiVisual, value);
   }
   private bool? _BiDiVisual;
@@ -59,7 +59,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlProperty("TableCaption")]
   public string? TableCaption
   {
-    get => GetProperty(ref _TableCaption, GetBackstageElement(), "TableCaption");
+    get => GetProperty(ref _TableCaption, GetBackstageObject(), "TableCaption");
     set => SetProperty(ref _TableCaption, value);
   }
   private string? _TableCaption;
@@ -71,7 +71,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlProperty("TableDescription")]
   public string? TableDescription
   {
-    get => GetProperty(ref _TableDescription, GetBackstageElement(), "TableDescription");
+    get => GetProperty(ref _TableDescription, GetBackstageObject(), "TableDescription");
     set => SetProperty(ref _TableDescription, value);
   }
   private string? _TableDescription;

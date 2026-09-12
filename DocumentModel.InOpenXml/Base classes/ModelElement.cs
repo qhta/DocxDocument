@@ -338,23 +338,12 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
-  private object? BackstageObject
+  public object? BackstageObject
   {
     get => _BackstageObject;
     set => _BackstageObject = value;
   }
   private object? _BackstageObject;
-
-  /// <summary>
-  /// Gets the underlying Open XML element in the specified context.
-  /// This method returns the object that represents the data source for this model,
-  /// which may be an OpenXmlElement or another type of object.
-  /// If no updatable element is associated with this model, the method returns null.
-  /// Interpretation of the context parameter is implementation-specific and may be used to determine which updatable element to return.
-  /// </summary>
-  /// <param name="context">The context in which to retrieve the updatable element.</param>
-  /// <returns></returns>
-  public virtual DX.OpenXmlElement? GetBackstageElement([CallerMemberName] string context = "") => null;
 
   /// <summary>
   /// Gets the underlying Open XML element in the specified context.

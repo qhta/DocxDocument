@@ -15,7 +15,7 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
   [OpenXmlProperty(nameof(DXD.AudioCDTimeType.Track))]
   public Byte? Track
   {
-    get => GetProperty<Byte>(ref _Track, GetBackstageElement()?.Track);
+    get => GetProperty<Byte>(ref _Track, GetBackstageObject()?.Track);
     set => SetProperty(ref _Track, value);
   }
   private Byte? _Track;
@@ -27,7 +27,7 @@ public partial class AudioCDTimeType: ModelElement<DXD.AudioCDTimeType>
   [OpenXmlProperty(nameof(DXD.AudioCDTimeType.Time))]
   public UInt32? Time
   {
-    get => GetProperty<uint>(ref _Time, GetBackstageElement()?.Time);
+    get => GetProperty<uint>(ref _Time, GetBackstageObject()?.Time);
     set => SetProperty(ref _Time, value);
   }
   private UInt32? _Time;

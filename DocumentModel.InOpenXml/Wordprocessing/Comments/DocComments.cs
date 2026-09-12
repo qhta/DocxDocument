@@ -14,7 +14,7 @@ public partial class DocComments : ModelElement<DX.OpenXmlCompositeElement>
   [OpenXmlElement(typeof(DXW.Comments))]
   public Comments? Comments
   {
-    get => GetElement<Comments?, DXW.Comments>(ref _Comments, GetBackstageElement());
+    get => GetElement<Comments?, DXW.Comments>(ref _Comments, GetBackstageObject());
     set => SetProperty(ref _Comments, value);
   }
   private Comments? _Comments;
@@ -26,7 +26,7 @@ public partial class DocComments : ModelElement<DX.OpenXmlCompositeElement>
   [OpenXmlElement(typeof(DXO13W.CommentsEx))]
   public CommentsEx? CommentsEx
   {
-    get => GetElement<CommentsEx?, DXO13W.CommentsEx>(ref _CommentsEx, GetBackstageElement());
+    get => GetElement<CommentsEx?, DXO13W.CommentsEx>(ref _CommentsEx, GetBackstageObject());
     set => SetProperty(ref _CommentsEx, value);
   }
   private CommentsEx? _CommentsEx;
@@ -38,7 +38,7 @@ public partial class DocComments : ModelElement<DX.OpenXmlCompositeElement>
   [OpenXmlElement(typeof(DXO19WC.CommentsIds))]
   public CommentsIds? CommentsIds
   {
-    get => GetElement<CommentsIds?, DXO19WC.CommentsIds>(ref _CommentsIds, GetBackstageElement());
+    get => GetElement<CommentsIds?, DXO19WC.CommentsIds>(ref _CommentsIds, GetBackstageObject());
     set => SetProperty(ref _CommentsIds, value);
   }
   private CommentsIds? _CommentsIds;
@@ -50,7 +50,7 @@ public partial class DocComments : ModelElement<DX.OpenXmlCompositeElement>
   [OpenXmlElement(typeof(DXO21WCE.CommentsExtensible))]
   public CommentsExtensible? CommentsExtensible
   {
-    get => GetElement<CommentsExtensible?, DXO21WCE.CommentsExtensible>(ref _CommentsExtensible, GetBackstageElement());
+    get => GetElement<CommentsExtensible?, DXO21WCE.CommentsExtensible>(ref _CommentsExtensible, GetBackstageObject());
     set => SetProperty(ref _CommentsExtensible, value);
   }
   private CommentsExtensible? _CommentsExtensible;

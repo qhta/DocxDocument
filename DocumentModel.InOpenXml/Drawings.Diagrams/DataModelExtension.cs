@@ -16,7 +16,7 @@ public partial class DataModelExtension : Extension<DXD.DataModelExtension>
   [OpenXmlElement(typeof(DXOD.DataModelExtensionBlock))]
   public DataModelExtensionBlock? DataModelExtensionBlock
   {
-    get => GetElement<DataModelExtensionBlock?, DXOD.DataModelExtensionBlock>(ref _DataModelExtensionBlock, GetBackstageElement());
+    get => GetElement<DataModelExtensionBlock?, DXOD.DataModelExtensionBlock>(ref _DataModelExtensionBlock, GetBackstageObject());
     set => SetProperty(ref _DataModelExtensionBlock, value);
   }
   private DataModelExtensionBlock? _DataModelExtensionBlock;
@@ -28,7 +28,7 @@ public partial class DataModelExtension : Extension<DXD.DataModelExtension>
   [OpenXmlElement(typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.RecolorImages))]
   public bool? RecolorImages
   {
-    get => GetElement<bool?, DocumentFormat.OpenXml.Office2010.Drawing.Diagram.RecolorImages>(ref _RecolorImages, GetBackstageElement());
+    get => GetElement<bool?, DocumentFormat.OpenXml.Office2010.Drawing.Diagram.RecolorImages>(ref _RecolorImages, GetBackstageObject());
     set => SetProperty(ref _RecolorImages, value);
   }
   private bool? _RecolorImages;

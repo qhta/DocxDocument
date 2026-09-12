@@ -26,7 +26,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   [OpenXmlProperty(nameof(DXO16DCD.ChartData.ExternalData))]
   public ExternalData? ExternalData
   {
-    get => GetProperty<ExternalData>(ref _ExternalData, GetBackstageElement()?.ExternalData);
+    get => GetProperty<ExternalData>(ref _ExternalData, GetBackstageObject()?.ExternalData);
     set => SetProperty(ref _ExternalData, value);
   }
   private ExternalData? _ExternalData;
@@ -38,7 +38,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   [OpenXmlElement(typeof(DXO16DCD.Data))]
   public Data? Data
   {
-    get => GetElement<Data?, DXO16DCD.Data>(ref _Data, GetBackstageElement());
+    get => GetElement<Data?, DXO16DCD.Data>(ref _Data, GetBackstageObject());
     set => SetProperty(ref _Data, value);
   }
   private Data? _Data;
@@ -50,7 +50,7 @@ public partial class ChartData: ModelElement<DXO16DCD.ChartData>
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

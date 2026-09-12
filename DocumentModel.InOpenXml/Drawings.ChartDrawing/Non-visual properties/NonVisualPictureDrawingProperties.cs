@@ -15,7 +15,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PreferRelativeResize))]
   public bool? PreferRelativeResize
   {
-    get => GetProperty<bool>(ref _PreferRelativeResize, GetBackstageElement()?.PreferRelativeResize);
+    get => GetProperty<bool>(ref _PreferRelativeResize, GetBackstageObject()?.PreferRelativeResize);
     set => SetProperty(ref _PreferRelativeResize, value);
   }
   private bool? _PreferRelativeResize;
@@ -27,7 +27,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.PictureLocks))]
   public PictureLocks? PictureLocks
   {
-    get => GetProperty<PictureLocks>(ref _PictureLocks, GetBackstageElement()?.PictureLocks);
+    get => GetProperty<PictureLocks>(ref _PictureLocks, GetBackstageObject()?.PictureLocks);
     set => SetProperty(ref _PictureLocks, value);
   }
   private PictureLocks? _PictureLocks;
@@ -39,7 +39,7 @@ public partial class NonVisualPictureDrawingProperties: ModelElement<DXDCD.NonVi
   [OpenXmlProperty(nameof(DXDCD.NonVisualPictureDrawingProperties.NonVisualPicturePropertiesExtensionList))]
   public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   {
-    get => GetProperty<NonVisualPicturePropertiesExtensionList>(ref _NonVisualPicturePropertiesExtensionList, GetBackstageElement()
+    get => GetProperty<NonVisualPicturePropertiesExtensionList>(ref _NonVisualPicturePropertiesExtensionList, GetBackstageObject()
         ?.NonVisualPicturePropertiesExtensionList);
     set => SetProperty(ref _NonVisualPicturePropertiesExtensionList, value);
   }

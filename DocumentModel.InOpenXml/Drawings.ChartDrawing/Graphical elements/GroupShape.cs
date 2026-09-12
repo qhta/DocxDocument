@@ -29,7 +29,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   public NonVisualGroupShapeProperties? NonVisualGroupShapeProperties
   {
     get => GetElement<NonVisualGroupShapeProperties, DXDCD.NonVisualGroupShapeProperties>(
-      ref _NonVisualGroupShapeProperties, GetBackstageElement());
+      ref _NonVisualGroupShapeProperties, GetBackstageObject());
     set => SetProperty(ref _NonVisualGroupShapeProperties, value);
   }
   private NonVisualGroupShapeProperties? _NonVisualGroupShapeProperties;
@@ -42,7 +42,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   public GroupShapeProperties? GroupShapeProperties
   {
     get => GetElement<GroupShapeProperties, DXDCD.GroupShapeProperties>(
-      ref _GroupShapeProperties, GetBackstageElement());
+      ref _GroupShapeProperties, GetBackstageObject());
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
@@ -54,7 +54,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   [OpenXmlElement(typeof(DXDCD.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageElement());
+    get => GetElement<Shape, DXDCD.Shape>(ref _Shape, GetBackstageObject());
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -66,7 +66,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   [OpenXmlElement(typeof(DXDCD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement<GroupShape, DXDCD.GroupShape>(ref _ChildGroupShape, GetBackstageElement());
+    get => GetElement<GroupShape, DXDCD.GroupShape>(ref _ChildGroupShape, GetBackstageObject());
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -78,7 +78,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   [OpenXmlElement(typeof(DXDCD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame, DXDCD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    get => GetElement<GraphicFrame, DXDCD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -90,7 +90,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   [OpenXmlElement(typeof(DXDCD.ConnectionShape))]
   public ConnectionShape? ConnectionShape
   {
-    get => GetElement<ConnectionShape, DXDCD.ConnectionShape>(ref _ConnectionShape, GetBackstageElement());
+    get => GetElement<ConnectionShape, DXDCD.ConnectionShape>(ref _ConnectionShape, GetBackstageObject());
     set => SetProperty(ref _ConnectionShape, value);
   }
   private ConnectionShape? _ConnectionShape;
@@ -102,7 +102,7 @@ public partial class GroupShape: ModelElement<DXDCD.GroupShape>
   [OpenXmlElement(typeof(DXDCD.Picture))]
   public Picture? Picture
   {
-    get => GetElement<Picture, DXDCD.Picture>(ref _Picture, GetBackstageElement());
+    get => GetElement<Picture, DXDCD.Picture>(ref _Picture, GetBackstageObject());
     set => SetProperty(ref _Picture, value);
   }
   private Picture? _Picture;

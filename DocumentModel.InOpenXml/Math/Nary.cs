@@ -16,7 +16,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Nary.NaryProperties))]
   public NaryProperties? NaryProperties
   {
-    get => GetProperty<NaryProperties>(ref _NaryProperties, GetBackstageElement()?.NaryProperties);
+    get => GetProperty<NaryProperties>(ref _NaryProperties, GetBackstageObject()?.NaryProperties);
     set => SetProperty(ref _NaryProperties, value);
   }
   private NaryProperties? _NaryProperties;
@@ -28,7 +28,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Nary.SubArgument))]
   public SubArgument? SubArgument
   {
-    get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
+    get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageObject()?.SubArgument);
     set => SetProperty(ref _SubArgument, value);
   }
   private SubArgument? _SubArgument;
@@ -40,7 +40,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Nary.SuperArgument))]
   public SuperArgument? SuperArgument
   {
-    get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
+    get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageObject()?.SuperArgument);
     set => SetProperty(ref _SuperArgument, value);
   }
   private SuperArgument? _SuperArgument;
@@ -52,7 +52,7 @@ public partial class Nary: ModelElement<DXM.Nary>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Nary.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;

@@ -12,7 +12,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public string? Instruction
   {
-    get => GetProperty(ref _Instruction,GetBackstageElement(), "Instruction");
+    get => GetProperty(ref _Instruction,GetBackstageObject(), "Instruction");
     set => SetProperty(ref _Instruction, value);
   }
   private string? _Instruction;
@@ -23,7 +23,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? FieldLock
   {
-    get => GetProperty<bool>(ref _FieldLock, GetBackstageElement(), "FieldLock");
+    get => GetProperty<bool>(ref _FieldLock, GetBackstageObject(), "FieldLock");
     set => SetProperty(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -34,7 +34,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageElement(), "Dirty");
+    get => GetProperty<bool>(ref _Dirty, GetBackstageObject(), "Dirty");
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -45,7 +45,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [DataMember]
   public string? FieldData
   {
-    get => GetProperty(ref _FieldData,GetBackstageElement(), "FieldData");
+    get => GetProperty(ref _FieldData,GetBackstageObject(), "FieldData");
     set => SetProperty(ref _FieldData, value);
   }
   private string? _FieldData;

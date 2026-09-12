@@ -510,7 +510,7 @@ public static partial class OpenXmlModelConverter
                                             $"for model property {modelProperty.Name} of type {modelPropertyType}");
     }
 
-    DX.OpenXmlElement openXmlChildElement;
+    DX.OpenXmlElement? openXmlChildElement = null;
     if (openXmlChildType.IsEqualOrSubclassOf(typeof(DXW.EmptyType)))
     {
       if (true.Equals(modelValue))
@@ -539,7 +539,10 @@ public static partial class OpenXmlModelConverter
     if (modelValue == null)
       return false;
 
-    openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
+    if (modelValue is IUpdatableElement updatableValue)
+      openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject()!;
+    if (openXmlChildElement == null)
+      openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
     if (openXmlChildElement is not DX.OpenXmlElement o)
       throw new InvalidOperationException($"Converted Open XML child element " +
                                           $"is not of type DX.OpenXmlElement for model property {modelProperty.Name}");

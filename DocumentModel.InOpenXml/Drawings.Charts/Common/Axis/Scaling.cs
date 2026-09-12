@@ -15,7 +15,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.LogBase))]
   public Double? LogBase
   {
-    get => GetElement<Double?, DXDC.LogBase>(ref _LogBase, GetBackstageElement());
+    get => GetElement<Double?, DXDC.LogBase>(ref _LogBase, GetBackstageObject());
     set => SetProperty(ref _LogBase, value);
   }
   private Double? _LogBase;
@@ -27,7 +27,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.Orientation))]
   public Orientation? Orientation
   {
-    get => GetElement<Orientation?, DXDC.Orientation>(ref _Orientation, GetBackstageElement());
+    get => GetElement<Orientation?, DXDC.Orientation>(ref _Orientation, GetBackstageObject());
     set => SetProperty(ref _Orientation, value);
   }
   private Orientation? _Orientation;
@@ -39,7 +39,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MaxAxisValue))]
   public Double? MaxAxisValue
   {
-    get => GetElement<Double?, DXDC.MaxAxisValue>(ref _MaxAxisValue, GetBackstageElement());
+    get => GetElement<Double?, DXDC.MaxAxisValue>(ref _MaxAxisValue, GetBackstageObject());
     set => SetProperty(ref _MaxAxisValue, value);
   }
   private Double? _MaxAxisValue;
@@ -51,7 +51,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.MinAxisValue))]
   public Double? MinAxisValue
   {
-    get => GetElement<Double?, DXDC.MinAxisValue>(ref _MinAxisValue, GetBackstageElement());
+    get => GetElement<Double?, DXDC.MinAxisValue>(ref _MinAxisValue, GetBackstageObject());
     set => SetProperty(ref _MinAxisValue, value);
   }
   private Double? _MinAxisValue;
@@ -63,7 +63,7 @@ public partial class Scaling: ModelElement<DXDC.Scaling>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

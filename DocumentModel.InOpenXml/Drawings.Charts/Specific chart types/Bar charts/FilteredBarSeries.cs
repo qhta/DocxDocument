@@ -15,7 +15,7 @@ public partial class FilteredBarSeries: ModelElement<DXO13DC.FilteredBarSeries>
   [OpenXmlProperty(nameof(DXO13DC.FilteredBarSeries.BarChartSeries))]
   public BarChartSeries? BarChartSeries
   {
-    get => GetProperty<BarChartSeries>(ref _BarChartSeries, GetBackstageElement()?.BarChartSeries);
+    get => GetProperty<BarChartSeries>(ref _BarChartSeries, GetBackstageObject()?.BarChartSeries);
     set => SetProperty(ref _BarChartSeries, value);
   }
   private BarChartSeries? _BarChartSeries;

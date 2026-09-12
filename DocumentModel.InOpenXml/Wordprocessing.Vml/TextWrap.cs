@@ -15,7 +15,7 @@ public partial class TextWrap : ModelElement<DXVW.TextWrap>
   [OpenXmlProperty(nameof(DXVW.TextWrap.Type))]
   public WrapType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private WrapType? _Type;
@@ -27,7 +27,7 @@ public partial class TextWrap : ModelElement<DXVW.TextWrap>
   [OpenXmlProperty(nameof(DXVW.TextWrap.Side))]
   public WrapSideKind? Side
   {
-    get => GetProperty(ref _Side, GetBackstageElement()?.Side);
+    get => GetProperty(ref _Side, GetBackstageObject()?.Side);
     set => SetProperty(ref _Side, value);
   }
   private WrapSideKind? _Side;
@@ -39,7 +39,7 @@ public partial class TextWrap : ModelElement<DXVW.TextWrap>
   [OpenXmlProperty(nameof(DXVW.TextWrap.AnchorX))]
   public HorizontalAnchorType? AnchorX
   {
-    get => GetProperty(ref _AnchorX, GetBackstageElement()?.AnchorX);
+    get => GetProperty(ref _AnchorX, GetBackstageObject()?.AnchorX);
     set => SetProperty(ref _AnchorX, value);
   }
   private HorizontalAnchorType? _AnchorX;
@@ -51,7 +51,7 @@ public partial class TextWrap : ModelElement<DXVW.TextWrap>
   [OpenXmlProperty(nameof(DXVW.TextWrap.AnchorY))]
   public VerticalAnchorType? AnchorY
   {
-    get => GetProperty(ref _AnchorY, GetBackstageElement()?.AnchorY);
+    get => GetProperty(ref _AnchorY, GetBackstageObject()?.AnchorY);
     set => SetProperty(ref _AnchorY, value);
   }
   private VerticalAnchorType? _AnchorY;

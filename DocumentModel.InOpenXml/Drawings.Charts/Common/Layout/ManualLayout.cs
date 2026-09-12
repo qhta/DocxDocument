@@ -15,7 +15,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LayoutTarget))]
   public LayoutTarget? LayoutTarget
   {
-    get => GetProperty<LayoutTarget>(ref _LayoutTarget, GetBackstageElement()?.LayoutTarget);
+    get => GetProperty<LayoutTarget>(ref _LayoutTarget, GetBackstageObject()?.LayoutTarget);
     set => SetProperty(ref _LayoutTarget, value);
   }
   private LayoutTarget? _LayoutTarget;
@@ -27,7 +27,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.LeftMode))]
   public LayoutMode? LeftMode
   {
-    get => GetProperty<LayoutMode>(ref _LeftMode, GetBackstageElement()?.LeftMode);
+    get => GetProperty<LayoutMode>(ref _LeftMode, GetBackstageObject()?.LeftMode);
     set => SetProperty(ref _LeftMode, value);
   }
   private LayoutMode? _LeftMode;
@@ -39,7 +39,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.TopMode))]
   public LayoutMode? TopMode
   {
-    get => GetProperty<LayoutMode>(ref _TopMode, GetBackstageElement()?.TopMode);
+    get => GetProperty<LayoutMode>(ref _TopMode, GetBackstageObject()?.TopMode);
     set => SetProperty(ref _TopMode, value);
   }
   private LayoutMode? _TopMode;
@@ -51,7 +51,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.WidthMode))]
   public LayoutMode? WidthMode
   {
-    get => GetProperty<LayoutMode>(ref _WidthMode, GetBackstageElement()?.WidthMode);
+    get => GetProperty<LayoutMode>(ref _WidthMode, GetBackstageObject()?.WidthMode);
     set => SetProperty(ref _WidthMode, value);
   }
   private LayoutMode? _WidthMode;
@@ -63,7 +63,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.HeightMode))]
   public LayoutMode? HeightMode
   {
-    get => GetProperty<LayoutMode>(ref _HeightMode, GetBackstageElement()?.HeightMode);
+    get => GetProperty<LayoutMode>(ref _HeightMode, GetBackstageObject()?.HeightMode);
     set => SetProperty(ref _HeightMode, value);
   }
   private LayoutMode? _HeightMode;
@@ -75,7 +75,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Left))]
   public Double? Left
   {
-    get => GetProperty<Double>(ref _Left, GetBackstageElement()?.Left);
+    get => GetProperty<Double>(ref _Left, GetBackstageObject()?.Left);
     set => SetProperty(ref _Left, value);
   }
   private Double? _Left;
@@ -87,7 +87,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Top))]
   public Double? Top
   {
-    get => GetProperty<Double>(ref _Top, GetBackstageElement()?.Top);
+    get => GetProperty<Double>(ref _Top, GetBackstageObject()?.Top);
     set => SetProperty(ref _Top, value);
   }
   private Double? _Top;
@@ -99,7 +99,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Width))]
   public Double? Width
   {
-    get => GetProperty<Double>(ref _Width, GetBackstageElement()?.Width);
+    get => GetProperty<Double>(ref _Width, GetBackstageObject()?.Width);
     set => SetProperty(ref _Width, value);
   }
   private Double? _Width;
@@ -111,7 +111,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.Height))]
   public Double? Height
   {
-    get => GetProperty<Double>(ref _Height, GetBackstageElement()?.Height);
+    get => GetProperty<Double>(ref _Height, GetBackstageObject()?.Height);
     set => SetProperty(ref _Height, value);
   }
   private Double? _Height;
@@ -123,7 +123,7 @@ public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
   [OpenXmlProperty(nameof(DXDC.ManualLayout.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

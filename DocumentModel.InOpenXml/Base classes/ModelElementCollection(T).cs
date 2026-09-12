@@ -7,14 +7,14 @@ namespace DocumentModel;
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
 [LazyLoad]
-public partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement
+public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement
   where ItemType : ModelElement
 {
 
   /// <summary>
   ///   Initializes a new instance of the <see cref = "ModelElementCollection{ItemType}"/> class.
   /// </summary>
-  public ModelElementCollection()
+  protected ModelElementCollection()
   {
   }
 

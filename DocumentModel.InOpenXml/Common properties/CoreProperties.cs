@@ -34,7 +34,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   /// </summary>
   /// <returns>An object representing the updatable Open XML package properties, or <see langword="null"/> if no properties are
   /// available.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")  
+  public override DXPP.IPackageProperties? GetBackstageObject([CallerMemberName] string context = "")  
   {
     if (WordprocessingDocument != null)
       return WordprocessingDocument.GetPackageProperties();

@@ -17,7 +17,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   [Required]
   public NumLevel? LevelIndex
   {
-    get => GetProperty<NumLevel>(ref _LevelIndex, GetBackstageElement()?.LevelIndex);
+    get => GetProperty<NumLevel>(ref _LevelIndex, GetBackstageObject()?.LevelIndex);
     set => SetProperty(ref _LevelIndex, value);
   }
   private NumLevel? _LevelIndex;
@@ -29,7 +29,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   [OpenXmlProperty(nameof(DXW.LevelOverride.StartOverrideNumberingValue))]
   public Int32? StartOverrideNumberingValue
   {
-    get => GetProperty<int>(ref _StartOverrideNumberingValue, GetBackstageElement()?.StartOverrideNumberingValue);
+    get => GetProperty<int>(ref _StartOverrideNumberingValue, GetBackstageObject()?.StartOverrideNumberingValue);
     set => SetProperty(ref _StartOverrideNumberingValue, value);
   }
   private Int32? _StartOverrideNumberingValue;
@@ -41,7 +41,7 @@ public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
   [OpenXmlProperty(nameof(DXW.LevelOverride.Level))]
   public NumberingLevel? Level
   {
-    get => GetProperty<NumberingLevel>(ref _Level, GetBackstageElement()?.Level);
+    get => GetProperty<NumberingLevel>(ref _Level, GetBackstageObject()?.Level);
     set => SetProperty(ref _Level, value);
   }
   private NumberingLevel? _Level;

@@ -15,7 +15,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.IsActiveX))]
   public bool? IsActiveX
   {
-    get => GetProperty<bool>(ref _IsActiveX, GetBackstageElement()?.IsActiveX);
+    get => GetProperty<bool>(ref _IsActiveX, GetBackstageObject()?.IsActiveX);
     set => SetProperty(ref _IsActiveX, value);
   }
   private bool? _IsActiveX;
@@ -39,7 +39,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.LinkType))]
   public string? LinkType
   {
-    get => GetProperty(ref _LinkType, GetBackstageElement()?.LinkType);
+    get => GetProperty(ref _LinkType, GetBackstageObject()?.LinkType);
     set => SetProperty(ref _LinkType, value);
   }
   private string? _LinkType;

@@ -15,7 +15,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   [OpenXmlProperty(nameof(DXD.Diagram.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   [OpenXmlProperty(nameof(DXD.Diagram.BuildStep))]
   public DiagramBuildStep? BuildStep
   {
-    get => GetProperty<DiagramBuildStep>(ref _BuildStep, GetBackstageElement()?.BuildStep);
+    get => GetProperty<DiagramBuildStep>(ref _BuildStep, GetBackstageObject()?.BuildStep);
     set => SetProperty(ref _BuildStep, value);
   }
   private DiagramBuildStep? _BuildStep;

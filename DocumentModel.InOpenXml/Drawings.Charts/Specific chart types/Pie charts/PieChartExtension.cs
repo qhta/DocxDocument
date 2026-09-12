@@ -14,7 +14,7 @@ public partial class PieChartExtension : Extension<DXDC.PieChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredPieSeries))]
   public FilteredPieSeries? FilteredPieSeries
   {
-    get => GetElement<FilteredPieSeries?, DXO13DC.FilteredPieSeries>(ref _FilteredPieSeries, GetBackstageElement());
+    get => GetElement<FilteredPieSeries?, DXO13DC.FilteredPieSeries>(ref _FilteredPieSeries, GetBackstageObject());
     set => SetProperty(ref _FilteredPieSeries, value);
   }
   private FilteredPieSeries? _FilteredPieSeries;

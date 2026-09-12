@@ -27,7 +27,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoLocationQueryResults))]
   public GeoLocationQueryResults? GeoLocationQueryResults
   {
-    get => GetProperty<GeoLocationQueryResults>(ref _GeoLocationQueryResults, GetBackstageElement()?.GeoLocationQueryResults);
+    get => GetProperty<GeoLocationQueryResults>(ref _GeoLocationQueryResults, GetBackstageObject()?.GeoLocationQueryResults);
     set => SetProperty(ref _GeoLocationQueryResults, value);
   }
   private GeoLocationQueryResults? _GeoLocationQueryResults;
@@ -39,7 +39,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoDataEntityQueryResults))]
   public GeoDataEntityQueryResults? GeoDataEntityQueryResults
   {
-    get => GetProperty<GeoDataEntityQueryResults>(ref _GeoDataEntityQueryResults, GetBackstageElement()?.GeoDataEntityQueryResults);
+    get => GetProperty<GeoDataEntityQueryResults>(ref _GeoDataEntityQueryResults, GetBackstageObject()?.GeoDataEntityQueryResults);
     set => SetProperty(ref _GeoDataEntityQueryResults, value);
   }
   private GeoDataEntityQueryResults? _GeoDataEntityQueryResults;
@@ -51,7 +51,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoDataPointToEntityQueryResults))]
   public GeoDataPointToEntityQueryResults? GeoDataPointToEntityQueryResults
   {
-    get => GetProperty<GeoDataPointToEntityQueryResults>(ref _GeoDataPointToEntityQueryResults, GetBackstageElement()?.GeoDataPointToEntityQueryResults);
+    get => GetProperty<GeoDataPointToEntityQueryResults>(ref _GeoDataPointToEntityQueryResults, GetBackstageObject()?.GeoDataPointToEntityQueryResults);
     set => SetProperty(ref _GeoDataPointToEntityQueryResults, value);
   }
   private GeoDataPointToEntityQueryResults? _GeoDataPointToEntityQueryResults;
@@ -63,7 +63,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoChildEntitiesQueryResults))]
   public GeoChildEntitiesQueryResults? GeoChildEntitiesQueryResults
   {
-    get => GetProperty<GeoChildEntitiesQueryResults>(ref _GeoChildEntitiesQueryResults, GetBackstageElement()?.GeoChildEntitiesQueryResults);
+    get => GetProperty<GeoChildEntitiesQueryResults>(ref _GeoChildEntitiesQueryResults, GetBackstageObject()?.GeoChildEntitiesQueryResults);
     set => SetProperty(ref _GeoChildEntitiesQueryResults, value);
   }
   private GeoChildEntitiesQueryResults? _GeoChildEntitiesQueryResults;
@@ -75,7 +75,7 @@ public partial class Clear: ModelElement<DXO16DCD.Clear>
   [OpenXmlProperty(nameof(DXO16DCD.Clear.GeoParentEntitiesQueryResults))]
   public GeoParentEntitiesQueryResults? GeoParentEntitiesQueryResults
   {
-    get => GetProperty<GeoParentEntitiesQueryResults>(ref _GeoParentEntitiesQueryResults, GetBackstageElement()?.GeoParentEntitiesQueryResults);
+    get => GetProperty<GeoParentEntitiesQueryResults>(ref _GeoParentEntitiesQueryResults, GetBackstageObject()?.GeoParentEntitiesQueryResults);
     set => SetProperty(ref _GeoParentEntitiesQueryResults, value);
   }
   private GeoParentEntitiesQueryResults? _GeoParentEntitiesQueryResults;

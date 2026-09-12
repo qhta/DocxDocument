@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.VideoFromFile))]
 [DataContract]
 [XmlRoot("VideoFromFile", Namespace = "DocumentModel.Drawings")]
-public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendableElement
+public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>
 {
   /// <summary>
   ///   Relationship ID that links to the video file.
@@ -15,7 +15,7 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.VideoFromFile.Link))]
   public string? Link
   {
-    get => GetProperty(ref _Link, GetBackstageElement()?.Link);
+    get => GetProperty(ref _Link, GetBackstageObject()?.Link);
     set => SetProperty(ref _Link, value);
   }
   private string? _Link;
@@ -27,7 +27,7 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>, IExtendable
   [OpenXmlProperty(nameof(DXD.VideoFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

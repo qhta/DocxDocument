@@ -6,6 +6,29 @@ namespace DocumentModel.OpenXml;
 public static partial class OpenXmlModelConverter
 {
   /// <summary>
+  /// Adds a child element to the specified parent element.
+  /// </summary>
+  /// <param name="parentElement"></param>
+  /// <param name="child"></param>
+  /// <returns></returns>
+  public static bool AddChild(this DX.OpenXmlElement parentElement, DX.OpenXmlElement child)
+  {
+    if (parentElement == null)
+      throw new ArgumentNullException(nameof(parentElement));
+    if (child == null)
+      throw new ArgumentNullException(nameof(child));
+
+
+    if (child.Parent != parentElement)
+    {
+      if (child.Parent!=null)
+        child.Remove();
+      parentElement.AppendChild(child);
+    }
+    return true;
+  }
+
+  /// <summary>
   /// Adds a child element to the specified parent element, inserting it in the order defined by the schema for the parent element.
   /// </summary>
   /// <remarks>If the parent element defines a specific order for its child elements, the child is inserted
@@ -26,6 +49,8 @@ public static partial class OpenXmlModelConverter
     var childOrder = WordprocessingSchema.GetChildOrder(parentElement);
     if (childOrder.Count == 0)
     {
+      if (child.Parent != null)
+        child.Remove();
       parentElement.AppendChild(child);
       return true;
     }
@@ -49,6 +74,8 @@ public static partial class OpenXmlModelConverter
     var childIndex = WordprocessingSchema.GetChildOrderIndex(childOrder, child);
     if (childIndex == WordprocessingSchema.UnknownOrder)
     {
+      if (child.Parent != null)
+        child.Remove();
       parentElement.AppendChild(child);
       return true;
     }
@@ -66,12 +93,16 @@ public static partial class OpenXmlModelConverter
         insertAfter = existing;
         continue;
       }
+      if (child.Parent != null)
+        child.Remove();
       if (insertAfter != null)
         parentElement.InsertAfter(child, insertAfter);
       else
         parentElement.InsertBefore(child, existing);
       return true;
     }
+    if (child.Parent != null)
+      child.Remove();
     if (insertAfter != null)
       parentElement.InsertAfter(child, insertAfter);
     else

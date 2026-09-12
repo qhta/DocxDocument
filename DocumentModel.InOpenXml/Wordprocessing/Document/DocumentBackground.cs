@@ -16,7 +16,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Color))]
   public WordColor? Color
   {
-    get => GetProperty<WordColor>(ref _Color, GetBackstageElement()?.Color);
+    get => GetProperty<WordColor>(ref _Color, GetBackstageObject()?.Color);
     set => SetProperty(ref _Color, value);
   }
   private WordColor? _Color;
@@ -28,7 +28,7 @@ public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
   [OpenXmlProperty(nameof(DXW.DocumentBackground.Background))]
   public DMV.Background? Background
   {
-    get => GetProperty<DMV.Background>(ref _Background, GetBackstageElement()?.Background);
+    get => GetProperty<DMV.Background>(ref _Background, GetBackstageObject()?.Background);
     set => SetProperty(ref _Background, value);
   }
   private DMV.Background? _Background;

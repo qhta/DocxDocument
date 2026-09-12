@@ -16,7 +16,7 @@ public partial class ArtisticGlass: ArtisticEEffectWithTransparency<DXO10D.Artis
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlass.Scaling))]
   public Int32? Scaling
   {
-    get => GetProperty<int>(ref _Scaling, GetBackstageElement()?.Scaling);
+    get => GetProperty<int>(ref _Scaling, GetBackstageObject()?.Scaling);
     set => SetProperty(ref _Scaling, value);
   }
   private Int32? _Scaling;

@@ -15,7 +15,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
+    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -27,7 +27,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.On))]
   public bool? On
   {
-    get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
+    get => GetProperty<bool>(ref _On, GetBackstageObject()?.On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -39,7 +39,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Type))]
   public ExtrusionType? Type
   {
-    get => GetProperty<ExtrusionType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<ExtrusionType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private ExtrusionType? _Type;
@@ -51,7 +51,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Render))]
   public ExtrusionRender? Render
   {
-    get => GetProperty<ExtrusionRender>(ref _Render, GetBackstageElement()?.Render);
+    get => GetProperty<ExtrusionRender>(ref _Render, GetBackstageObject()?.Render);
     set => SetProperty(ref _Render, value);
   }
   private ExtrusionRender? _Render;
@@ -63,7 +63,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.ViewpointOrigin))]
   public string? ViewpointOrigin
   {
-    get => GetProperty(ref _ViewpointOrigin, GetBackstageElement()?.ViewpointOrigin);
+    get => GetProperty(ref _ViewpointOrigin, GetBackstageObject()?.ViewpointOrigin);
     set => SetProperty(ref _ViewpointOrigin, value);
   }
   private string? _ViewpointOrigin;
@@ -75,7 +75,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Viewpoint))]
   public string? Viewpoint
   {
-    get => GetProperty(ref _Viewpoint, GetBackstageElement()?.Viewpoint);
+    get => GetProperty(ref _Viewpoint, GetBackstageObject()?.Viewpoint);
     set => SetProperty(ref _Viewpoint, value);
   }
   private string? _Viewpoint;
@@ -87,7 +87,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.SkewAngle))]
   public Single? SkewAngle
   {
-    get => GetProperty<Single>(ref _SkewAngle, GetBackstageElement()?.SkewAngle);
+    get => GetProperty<Single>(ref _SkewAngle, GetBackstageObject()?.SkewAngle);
     set => SetProperty(ref _SkewAngle, value);
   }
   private Single? _SkewAngle;
@@ -99,7 +99,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.SkewAmount))]
   public string? SkewAmount
   {
-    get => GetProperty(ref _SkewAmount, GetBackstageElement()?.SkewAmount);
+    get => GetProperty(ref _SkewAmount, GetBackstageObject()?.SkewAmount);
     set => SetProperty(ref _SkewAmount, value);
   }
   private string? _SkewAmount;
@@ -111,7 +111,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.ForceDepth))]
   public string? ForceDepth
   {
-    get => GetProperty(ref _ForceDepth, GetBackstageElement()?.ForceDepth);
+    get => GetProperty(ref _ForceDepth, GetBackstageObject()?.ForceDepth);
     set => SetProperty(ref _ForceDepth, value);
   }
   private string? _ForceDepth;
@@ -123,7 +123,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.BackDepth))]
   public string? BackDepth
   {
-    get => GetProperty(ref _BackDepth, GetBackstageElement()?.BackDepth);
+    get => GetProperty(ref _BackDepth, GetBackstageObject()?.BackDepth);
     set => SetProperty(ref _BackDepth, value);
   }
   private string? _BackDepth;
@@ -135,7 +135,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Orientation))]
   public string? Orientation
   {
-    get => GetProperty(ref _Orientation, GetBackstageElement()?.Orientation);
+    get => GetProperty(ref _Orientation, GetBackstageObject()?.Orientation);
     set => SetProperty(ref _Orientation, value);
   }
   private string? _Orientation;
@@ -147,7 +147,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.OrientationAngle))]
   public Single? OrientationAngle
   {
-    get => GetProperty<Single>(ref _OrientationAngle, GetBackstageElement()?.OrientationAngle);
+    get => GetProperty<Single>(ref _OrientationAngle, GetBackstageObject()?.OrientationAngle);
     set => SetProperty(ref _OrientationAngle, value);
   }
   private Single? _OrientationAngle;
@@ -159,7 +159,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LockRotationCenter))]
   public bool? LockRotationCenter
   {
-    get => GetProperty<bool>(ref _LockRotationCenter, GetBackstageElement()?.LockRotationCenter);
+    get => GetProperty<bool>(ref _LockRotationCenter, GetBackstageObject()?.LockRotationCenter);
     set => SetProperty(ref _LockRotationCenter, value);
   }
   private bool? _LockRotationCenter;
@@ -171,7 +171,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.AutoRotationCenter))]
   public bool? AutoRotationCenter
   {
-    get => GetProperty<bool>(ref _AutoRotationCenter, GetBackstageElement()?.AutoRotationCenter);
+    get => GetProperty<bool>(ref _AutoRotationCenter, GetBackstageObject()?.AutoRotationCenter);
     set => SetProperty(ref _AutoRotationCenter, value);
   }
   private bool? _AutoRotationCenter;
@@ -183,7 +183,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.RotationCenter))]
   public string? RotationCenter
   {
-    get => GetProperty(ref _RotationCenter, GetBackstageElement()?.RotationCenter);
+    get => GetProperty(ref _RotationCenter, GetBackstageObject()?.RotationCenter);
     set => SetProperty(ref _RotationCenter, value);
   }
   private string? _RotationCenter;
@@ -195,7 +195,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.RotationAngle))]
   public string? RotationAngle
   {
-    get => GetProperty(ref _RotationAngle, GetBackstageElement()?.RotationAngle);
+    get => GetProperty(ref _RotationAngle, GetBackstageObject()?.RotationAngle);
     set => SetProperty(ref _RotationAngle, value);
   }
   private string? _RotationAngle;
@@ -207,7 +207,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Color))]
   public VmlColor? Color
   {
-    get => GetProperty<VmlColor>(ref _Color, GetBackstageElement()?.Color);
+    get => GetProperty<VmlColor>(ref _Color, GetBackstageObject()?.Color);
     set => SetProperty(ref _Color, value);
   }
   private VmlColor? _Color;
@@ -219,7 +219,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Shininess))]
   public Single? Shininess
   {
-    get => GetProperty<Single>(ref _Shininess, GetBackstageElement()?.Shininess);
+    get => GetProperty<Single>(ref _Shininess, GetBackstageObject()?.Shininess);
     set => SetProperty(ref _Shininess, value);
   }
   private Single? _Shininess;
@@ -231,7 +231,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Specularity))]
   public VmlColor? Specularity
   {
-    get => GetProperty<VmlColor>(ref _Specularity, GetBackstageElement()?.Specularity);
+    get => GetProperty<VmlColor>(ref _Specularity, GetBackstageObject()?.Specularity);
     set => SetProperty(ref _Specularity, value);
   }
   private VmlColor? _Specularity;
@@ -243,7 +243,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Diffusity))]
   public string? Diffusity
   {
-    get => GetProperty(ref _Diffusity, GetBackstageElement()?.Diffusity);
+    get => GetProperty(ref _Diffusity, GetBackstageObject()?.Diffusity);
     set => SetProperty(ref _Diffusity, value);
   }
   private string? _Diffusity;
@@ -255,7 +255,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Metal))]
   public bool? Metal
   {
-    get => GetProperty<bool>(ref _Metal, GetBackstageElement()?.Metal);
+    get => GetProperty<bool>(ref _Metal, GetBackstageObject()?.Metal);
     set => SetProperty(ref _Metal, value);
   }
   private bool? _Metal;
@@ -267,7 +267,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Edge))]
   public string? Edge
   {
-    get => GetProperty(ref _Edge, GetBackstageElement()?.Edge);
+    get => GetProperty(ref _Edge, GetBackstageObject()?.Edge);
     set => SetProperty(ref _Edge, value);
   }
   private string? _Edge;
@@ -279,7 +279,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Facet))]
   public string? Facet
   {
-    get => GetProperty(ref _Facet, GetBackstageElement()?.Facet);
+    get => GetProperty(ref _Facet, GetBackstageObject()?.Facet);
     set => SetProperty(ref _Facet, value);
   }
   private string? _Facet;
@@ -291,7 +291,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightFace))]
   public bool? LightFace
   {
-    get => GetProperty<bool>(ref _LightFace, GetBackstageElement()?.LightFace);
+    get => GetProperty<bool>(ref _LightFace, GetBackstageObject()?.LightFace);
     set => SetProperty(ref _LightFace, value);
   }
   private bool? _LightFace;
@@ -303,7 +303,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.Brightness))]
   public string? Brightness
   {
-    get => GetProperty(ref _Brightness, GetBackstageElement()?.Brightness);
+    get => GetProperty(ref _Brightness, GetBackstageObject()?.Brightness);
     set => SetProperty(ref _Brightness, value);
   }
   private string? _Brightness;
@@ -315,7 +315,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightPosition))]
   public string? LightPosition
   {
-    get => GetProperty(ref _LightPosition, GetBackstageElement()?.LightPosition);
+    get => GetProperty(ref _LightPosition, GetBackstageObject()?.LightPosition);
     set => SetProperty(ref _LightPosition, value);
   }
   private string? _LightPosition;
@@ -327,7 +327,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightLevel))]
   public string? LightLevel
   {
-    get => GetProperty(ref _LightLevel, GetBackstageElement()?.LightLevel);
+    get => GetProperty(ref _LightLevel, GetBackstageObject()?.LightLevel);
     set => SetProperty(ref _LightLevel, value);
   }
   private string? _LightLevel;
@@ -339,7 +339,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightHarsh))]
   public bool? LightHarsh
   {
-    get => GetProperty<bool>(ref _LightHarsh, GetBackstageElement()?.LightHarsh);
+    get => GetProperty<bool>(ref _LightHarsh, GetBackstageObject()?.LightHarsh);
     set => SetProperty(ref _LightHarsh, value);
   }
   private bool? _LightHarsh;
@@ -351,7 +351,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightPosition2))]
   public string? LightPosition2
   {
-    get => GetProperty(ref _LightPosition2, GetBackstageElement()?.LightPosition2);
+    get => GetProperty(ref _LightPosition2, GetBackstageObject()?.LightPosition2);
     set => SetProperty(ref _LightPosition2, value);
   }
   private string? _LightPosition2;
@@ -363,7 +363,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightLevel2))]
   public string? LightLevel2
   {
-    get => GetProperty(ref _LightLevel2, GetBackstageElement()?.LightLevel2);
+    get => GetProperty(ref _LightLevel2, GetBackstageObject()?.LightLevel2);
     set => SetProperty(ref _LightLevel2, value);
   }
   private string? _LightLevel2;
@@ -375,7 +375,7 @@ public partial class Extrusion: ModelElement<DXVO.Extrusion>
   [OpenXmlProperty(nameof(DXVO.Extrusion.LightHarsh2))]
   public bool? LightHarsh2
   {
-    get => GetProperty<bool>(ref _LightHarsh2, GetBackstageElement()?.LightHarsh2);
+    get => GetProperty<bool>(ref _LightHarsh2, GetBackstageObject()?.LightHarsh2);
     set => SetProperty(ref _LightHarsh2, value);
   }
   private bool? _LightHarsh2;

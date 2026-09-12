@@ -16,7 +16,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor
   {
-    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageElement());
+    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageObject());
     set => SetProperty(ref _RgbColor, value);
   }
   private RgbColorHex? _RgbColor;
@@ -28,7 +28,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   [OpenXmlProperty(nameof(DXO10W.ContourColor.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageElement()?.SchemeColor);
+    get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageObject()?.SchemeColor);
     set => SetProperty(ref _SchemeColor, value);
   }
   private SchemeColor? _SchemeColor;

@@ -24,15 +24,15 @@ public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, ISto
   /// <param name = "parent">The parent object that will contain this SdtBlock instance. This parameter establishes the hierarchical relationship
   /// within the object model and cannot be null.</param>
   /// <param name = "openXmlElement">The OpenXmlCompositeElement that provides the XML data for the SdtBlock instance. Cannot be null.</param>
-  public SdtBlock(ModelElement parent, DX.OpenXmlCompositeElement? openXmlElement): base(parent, openXmlElement) { }
+  public SdtBlock(ModelElement parent, DXW.SdtBlock? openXmlElement): base(parent, openXmlElement) { }
 
   /// <summary>
   /// Initializes a new instance of the SdtBlock class using the specified OpenXmlCompositeElement.  
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlCompositeElement that provides the underlying XML data for the SdtBlock.</param>
-  public SdtBlock(DX.OpenXmlCompositeElement openXmlElement): base(openXmlElement) { }
+  public SdtBlock(DXW.SdtBlock openXmlElement): base(openXmlElement) { }
 
-  private DXW.SdtBlock? _openXmlBlock => GetBackstageElement();
+  private DXW.SdtBlock? _openXmlBlock => GetBackstageObject();
 
   /// <summary>
   /// Gets the hexadecimal identifier of the structured document tag, which is used to uniquely identify the SDT within the document.

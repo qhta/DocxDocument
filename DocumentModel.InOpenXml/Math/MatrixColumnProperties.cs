@@ -14,7 +14,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   [OpenXmlProperty(nameof(DXM.MatrixColumnProperties.MatrixColumnCount))]
   public Int32? MatrixColumnCount
   {
-    get => GetProperty(ref _MatrixColumnCount, GetBackstageElement()?.MatrixColumnCount);
+    get => GetProperty(ref _MatrixColumnCount, GetBackstageObject()?.MatrixColumnCount);
     set => SetProperty(ref _MatrixColumnCount, value);
   }
   private Int32? _MatrixColumnCount;
@@ -26,7 +26,7 @@ public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnPrope
   [OpenXmlProperty(nameof(DXM.MatrixColumnProperties.MatrixColumnJustification))]
   public HorizontalAlignment? MatrixColumnJustification
   {
-    get => GetProperty(ref _MatrixColumnJustification, GetBackstageElement()?.MatrixColumnJustification);
+    get => GetProperty(ref _MatrixColumnJustification, GetBackstageObject()?.MatrixColumnJustification);
     set => SetProperty(ref _MatrixColumnJustification, value);
   }
   private HorizontalAlignment? _MatrixColumnJustification;

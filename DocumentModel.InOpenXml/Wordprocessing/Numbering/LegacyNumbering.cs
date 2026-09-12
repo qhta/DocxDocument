@@ -15,7 +15,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   [OpenXmlProperty(nameof(DXW.LegacyNumbering.Legacy))]
   public Boolean? Use
   {
-    get => GetProperty(ref _Use, GetBackstageElement()?.Legacy);
+    get => GetProperty(ref _Use, GetBackstageObject()?.Legacy);
     set => SetProperty(ref _Use, value);
   }
   private Boolean? _Use;
@@ -27,7 +27,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   [OpenXmlProperty(nameof(DXW.LegacyNumbering.LegacySpace))]
   public Twips? Space
   {
-    get => GetProperty(ref _Space, GetBackstageElement()?.LegacySpace);
+    get => GetProperty(ref _Space, GetBackstageObject()?.LegacySpace);
     set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
@@ -39,7 +39,7 @@ public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
   [OpenXmlProperty(nameof(DXW.LegacyNumbering.LegacyIndent))]
   public Twips? Indent
   {
-    get => GetProperty(ref _Indent, GetBackstageElement()?.LegacyIndent);
+    get => GetProperty(ref _Indent, GetBackstageObject()?.LegacyIndent);
     set => SetProperty(ref _Indent, value);
   }
   private Twips? _Indent;

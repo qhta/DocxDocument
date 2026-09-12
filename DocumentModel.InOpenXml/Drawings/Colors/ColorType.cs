@@ -227,7 +227,7 @@ public partial class ColorType : ModelElement<DXD.ColorType>
       (InternalColor as ModelElement)!.SetParent(parent);
       if (InternalColor is IColor iColor2)
         iColor2.RGBAComponents = rgba;
-      var updatableElement = GetBackstageElement();
+      var updatableElement = GetBackstageObject();
       if (updatableElement is DX.OpenXmlElement openXmlElement)
         UpdateColorInOpenXml(openXmlElement);
     }

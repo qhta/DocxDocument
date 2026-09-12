@@ -16,7 +16,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Id))]
   public UInt16? Id
   {
-    get => GetProperty<UInt16>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<UInt16>(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt16? _Id;
@@ -28,7 +28,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.Sequence))]
   public UInt16? Sequence
   {
-    get => GetProperty<UInt16>(ref _Sequence, GetBackstageElement()?.Sequence);
+    get => GetProperty<UInt16>(ref _Sequence, GetBackstageObject()?.Sequence);
     set => SetProperty(ref _Sequence, value);
   }
   private UInt16? _Sequence;
@@ -40,7 +40,7 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

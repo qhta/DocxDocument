@@ -15,7 +15,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.Pie3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -27,7 +27,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
+    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageObject());
     set => SetProperty(ref _PieChartSeries, value);
   }
   private PieChartSeriesList? _PieChartSeries;
@@ -39,7 +39,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -51,7 +51,7 @@ public partial class Pie3DChart: ModelElement<DXDC.Pie3DChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Pie3DChartExtensionList))]
   public Pie3DChartExtensionList? Pie3DChartExtensionList
   {
-    get => GetElement<Pie3DChartExtensionList, DXDC.Pie3DChartExtensionList>(ref _Pie3DChartExtensionList, GetBackstageElement());
+    get => GetElement<Pie3DChartExtensionList, DXDC.Pie3DChartExtensionList>(ref _Pie3DChartExtensionList, GetBackstageObject());
     set => SetProperty(ref _Pie3DChartExtensionList, value);
   }
   private Pie3DChartExtensionList? _Pie3DChartExtensionList;

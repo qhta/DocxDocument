@@ -15,7 +15,7 @@ public partial class FilteredSeriesTitle : ModelElement<DXO13DC.FilteredSeriesTi
   [OpenXmlProperty(nameof(DXO13DC.FilteredSeriesTitle.ChartText))]
   public ChartText? ChartText
   {
-    get => GetProperty(ref _ChartText, GetBackstageElement()?.ChartText);
+    get => GetProperty(ref _ChartText, GetBackstageObject()?.ChartText);
     set => SetProperty(ref _ChartText, value);
   }
   private ChartText? _ChartText;

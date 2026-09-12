@@ -15,7 +15,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Bar.BarProperties))]
   public BarProperties? BarProperties
   {
-    get => GetProperty<BarProperties>(ref _BarProperties, GetBackstageElement()?.BarProperties);
+    get => GetProperty<BarProperties>(ref _BarProperties, GetBackstageObject()?.BarProperties);
     set => SetProperty(ref _BarProperties, value);
   }
   private BarProperties? _BarProperties;
@@ -27,7 +27,7 @@ public partial class Bar: ModelElement<DXM.Bar>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Bar.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;

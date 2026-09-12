@@ -17,7 +17,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Pos))]
   public SidePos? Pos
   {
-    get => GetProperty<SidePos>(ref _Pos, GetBackstageElement()?.Pos);
+    get => GetProperty<SidePos>(ref _Pos, GetBackstageObject()?.Pos);
     set => SetProperty(ref _Pos, value);
   }
   private SidePos? _Pos;
@@ -29,7 +29,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Align))]
   public PosAlign? Align
   {
-    get => GetProperty<PosAlign>(ref _Align, GetBackstageElement()?.Align);
+    get => GetProperty<PosAlign>(ref _Align, GetBackstageObject()?.Align);
     set => SetProperty(ref _Align, value);
   }
   private PosAlign? _Align;
@@ -41,7 +41,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.Overlay))]
   public bool? Overlay
   {
-    get => GetProperty<bool>(ref _Overlay, GetBackstageElement()?.Overlay);
+    get => GetProperty<bool>(ref _Overlay, GetBackstageObject()?.Overlay);
     set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
@@ -53,7 +53,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -65,7 +65,7 @@ public partial class Legend: ModelElement<DXO16DCD.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXO16DCD.Legend.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageElement()?.TxPrTextBody);
+    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;

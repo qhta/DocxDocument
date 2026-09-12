@@ -16,7 +16,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.Id))]
   public UInt16? Id
   {
-    get => GetProperty<UInt16>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<UInt16>(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt16? _Id;
@@ -28,7 +28,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.TextBoxContent))]
   public TextBoxContent? TextBoxContent
   {
-    get => GetProperty<TextBoxContent>(ref _TextBoxContent, GetBackstageElement()?.TextBoxContent);
+    get => GetProperty<TextBoxContent>(ref _TextBoxContent, GetBackstageObject()?.TextBoxContent);
     set => SetProperty(ref _TextBoxContent, value);
   }
   private TextBoxContent? _TextBoxContent;
@@ -40,7 +40,7 @@ public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOff
   [OpenXmlProperty(nameof(DXO10WDS.TextBoxInfo2.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

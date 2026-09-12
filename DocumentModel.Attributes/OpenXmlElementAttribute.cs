@@ -7,7 +7,7 @@
 /// It can be also applied to classes to indicate the order of the corresponding element in the Open Xml schema.</remarks>
 /// <param name="openXmlType">The type of Open XML element to be associated with the decorated property.
 /// If it is empty, the default element type has the same name as the decorated property name.</param>
-[AttributeUsage(AttributeTargets.Property | AttributeTargets.Class, Inherited = true, AllowMultiple = false)]
+[AttributeUsage(AttributeTargets.Property, Inherited = true, AllowMultiple = false)]
 public class OpenXmlElementAttribute(Type openXmlType) : Attribute
 {
   /// <summary>

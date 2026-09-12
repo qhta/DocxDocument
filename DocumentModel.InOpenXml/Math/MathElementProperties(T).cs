@@ -15,7 +15,7 @@ public abstract class MathElementProperties<OpenXmlType> : ModelElement<OpenXmlT
   {
     get
     {
-      var result = GetElement<ControlProperties, DXM.ControlProperties>(ref _ControlProperties, GetBackstageElement());
+      var result = GetElement<ControlProperties, DXM.ControlProperties>(ref _ControlProperties, GetBackstageObject());
       return result;
     }
     set => SetProperty(ref _ControlProperties, value);

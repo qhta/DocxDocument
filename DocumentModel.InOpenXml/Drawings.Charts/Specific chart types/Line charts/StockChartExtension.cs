@@ -14,7 +14,7 @@ public partial class StockChartExtension : Extension<DXDC.StockChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredLineSeriesExtension))]
  public FilteredLineSeriesExtension? FilteredLineSeriesExtension
  {
-   get => GetElement<FilteredLineSeriesExtension?, DXO13DC.FilteredLineSeriesExtension>(ref _FilteredLineSeriesExtension, GetBackstageElement());
+   get => GetElement<FilteredLineSeriesExtension?, DXO13DC.FilteredLineSeriesExtension>(ref _FilteredLineSeriesExtension, GetBackstageObject());
    set => SetProperty(ref _FilteredLineSeriesExtension, value);
  }
  private FilteredLineSeriesExtension? _FilteredLineSeriesExtension;

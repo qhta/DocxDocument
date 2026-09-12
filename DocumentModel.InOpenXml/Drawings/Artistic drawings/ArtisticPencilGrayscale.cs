@@ -16,7 +16,7 @@ public partial class ArtisticPencilGrayscale: ArtisticEEffectWithTransparency<DX
   [OpenXmlProperty(nameof(DXO10D.ArtisticPencilGrayscale.BrushSize))]
   public Int32? BrushSize
   {
-    get => GetProperty<int>(ref _BrushSize, GetBackstageElement()?.BrushSize);
+    get => GetProperty<int>(ref _BrushSize, GetBackstageObject()?.BrushSize);
     set => SetProperty(ref _BrushSize, value);
   }
   private Int32? _BrushSize;

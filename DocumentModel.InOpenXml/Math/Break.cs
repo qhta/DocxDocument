@@ -25,7 +25,7 @@ public partial class Break : ModelElement<DXM.Break>
   [OpenXmlProperty(nameof(DXM.Break.AlignAt))]
   public Int32? AlignAt
   {
-    get => GetProperty(ref _AlignAt, GetBackstageElement()?.AlignAt);
+    get => GetProperty(ref _AlignAt, GetBackstageObject()?.AlignAt);
     set => SetProperty(ref _AlignAt, value);
   }
   private Int32? _AlignAt;
@@ -37,7 +37,7 @@ public partial class Break : ModelElement<DXM.Break>
   [OpenXmlProperty(nameof(DXM.Break.Val))]
   public Int32? Val
   {
-    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private Int32? _Val;

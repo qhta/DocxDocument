@@ -15,7 +15,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.ModelId))]
   public string? ModelId
   {
-    get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
+    get => GetProperty(ref _ModelId, GetBackstageObject()?.ModelId);
     set => SetProperty(ref _ModelId, value);
   }
   private string? _ModelId;
@@ -27,7 +27,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.Type))]
   public Point? Type
   {
-    get => GetProperty<Point>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<Point>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private Point? _Type;
@@ -39,7 +39,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.ConnectionId))]
   public string? ConnectionId
   {
-    get => GetProperty(ref _ConnectionId, GetBackstageElement()?.ConnectionId);
+    get => GetProperty(ref _ConnectionId, GetBackstageObject()?.ConnectionId);
     set => SetProperty(ref _ConnectionId, value);
   }
   private string? _ConnectionId;
@@ -51,7 +51,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.PropertySet))]
   public PropertySet? PropertySet
   {
-    get => GetProperty<PropertySet>(ref _PropertySet, GetBackstageElement()?.PropertySet);
+    get => GetProperty<PropertySet>(ref _PropertySet, GetBackstageObject()?.PropertySet);
     set => SetProperty(ref _PropertySet, value);
   }
   private PropertySet? _PropertySet;
@@ -63,7 +63,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageElement()?.ShapeProperties);
+    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -75,7 +75,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.TextBody))]
   public TextBody? TextBody
   {
-    get => GetProperty<TextBody>(ref _TextBody, GetBackstageElement()?.TextBody);
+    get => GetProperty<TextBody>(ref _TextBody, GetBackstageObject()?.TextBody);
     set => SetProperty(ref _TextBody, value);
   }
   private TextBody? _TextBody;
@@ -87,7 +87,7 @@ public partial class Point: ModelElement<DXDD.Point>
   [OpenXmlProperty(nameof(DXDD.Point.PtExtensionList))]
   public PtExtensionList? PtExtensionList
   {
-    get => GetProperty<PtExtensionList>(ref _PtExtensionList, GetBackstageElement()?.PtExtensionList);
+    get => GetProperty<PtExtensionList>(ref _PtExtensionList, GetBackstageObject()?.PtExtensionList);
     set => SetProperty(ref _PtExtensionList, value);
   }
   private PtExtensionList? _PtExtensionList;

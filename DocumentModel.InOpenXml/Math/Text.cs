@@ -13,7 +13,7 @@ public class Text : DMW.TextualElement<DXM.Text>
   /// <returns>The text content of this element.</returns>
   public override string? GetText()
   {
-    return GetBackstageElement()?.Text;
+    return GetBackstageObject()?.Text;
   }
 
   /// <summary>
@@ -22,7 +22,7 @@ public class Text : DMW.TextualElement<DXM.Text>
   /// <param name="text">The text content to set.</param>
   public override void SetText(string? text)
   {
-    var updatableElement = GetBackstageElement();
+    var updatableElement = GetBackstageObject();
     if (updatableElement != null)
     {
       if (text != null && text.Length > 0)

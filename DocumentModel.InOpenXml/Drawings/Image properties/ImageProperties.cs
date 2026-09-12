@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ImageProperties))]
 [DataContract]
 [XmlRoot("ImageProperties", Namespace = "DocumentModel.Drawings")]
-public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExtendableElement
+public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
 {
   /// <summary>
   /// Image layer, which defines the base image and its properties.
@@ -15,7 +15,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   [OpenXmlProperty(nameof(DXO10D.ImageProperties.ImageLayer))]
   public ImageLayer? ImageLayer
   {
-    get => GetProperty<ImageLayer>(ref _ImageLayer, GetBackstageElement()?.ImageLayer);
+    get => GetProperty<ImageLayer>(ref _ImageLayer, GetBackstageObject()?.ImageLayer);
     set => SetProperty(ref _ImageLayer, value);
   }
   private ImageLayer? _ImageLayer;
@@ -27,7 +27,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   [OpenXmlElement(typeof(DXO10D.BrightnessContrast))]
   public BrightnessContrast? BrightnessContrast
   {
-    get => GetElement<BrightnessContrast?, DXO10D.BrightnessContrast>(ref _BrightnessContrast, GetBackstageElement());
+    get => GetElement<BrightnessContrast?, DXO10D.BrightnessContrast>(ref _BrightnessContrast, GetBackstageObject());
     set => SetProperty(ref _BrightnessContrast, value);
   }
   private BrightnessContrast? _BrightnessContrast;
@@ -39,7 +39,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   [OpenXmlElement(typeof(DXO10D.ImageEffect))]
   public ImageEffect? ImageEffect
   {
-    get => GetElement<ImageEffect?, DXO10D.ImageEffect>(ref _ImageEffect, GetBackstageElement());
+    get => GetElement<ImageEffect?, DXO10D.ImageEffect>(ref _ImageEffect, GetBackstageObject());
     set => SetProperty(ref _ImageEffect, value);
   }
   private ImageEffect? _ImageEffect;
@@ -51,7 +51,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>, IExt
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

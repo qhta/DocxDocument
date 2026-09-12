@@ -16,7 +16,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldCharType))]
   public FieldCharType? FieldCharType
   {
-    get => GetProperty<FieldCharType>(ref _FieldCharType, GetBackstageElement()?.FieldCharType);
+    get => GetProperty<FieldCharType>(ref _FieldCharType, GetBackstageObject()?.FieldCharType);
     set => SetProperty(ref _FieldCharType, value);
   }
   private FieldCharType? _FieldCharType;
@@ -28,7 +28,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldLock))]
   public bool? FieldLock
   {
-    get => GetProperty<bool>(ref _FieldLock, GetBackstageElement()?.FieldLock);
+    get => GetProperty<bool>(ref _FieldLock, GetBackstageObject()?.FieldLock);
     set => SetProperty(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -40,7 +40,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.Dirty))]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
+    get => GetProperty<bool>(ref _Dirty, GetBackstageObject()?.Dirty);
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -52,7 +52,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldData))]
   public string? FieldData
   {
-    get => GetProperty(ref _FieldData, GetBackstageElement()?.FieldData);
+    get => GetProperty(ref _FieldData, GetBackstageObject()?.FieldData);
     set => SetProperty(ref _FieldData, value);
   }
   private string? _FieldData;
@@ -64,7 +64,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
   [OpenXmlProperty(nameof(DXW.FieldChar.FormFieldData))]
   public FormFieldData? FormFieldData
   {
-    get => GetProperty<FormFieldData>(ref _FormFieldData, GetBackstageElement()?.FormFieldData);
+    get => GetProperty<FormFieldData>(ref _FormFieldData, GetBackstageObject()?.FormFieldData);
     set => SetProperty(ref _FormFieldData, value);
   }
   private FormFieldData? _FormFieldData;

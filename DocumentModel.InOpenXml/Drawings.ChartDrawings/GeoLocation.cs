@@ -38,7 +38,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Latitude))]
   public Double? Latitude
   {
-    get => GetProperty<Double>(ref _Latitude, GetBackstageElement()?.Latitude);
+    get => GetProperty<Double>(ref _Latitude, GetBackstageObject()?.Latitude);
     set => SetProperty(ref _Latitude, value);
   }
   private Double? _Latitude;
@@ -50,7 +50,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Longitude))]
   public Double? Longitude
   {
-    get => GetProperty<Double>(ref _Longitude, GetBackstageElement()?.Longitude);
+    get => GetProperty<Double>(ref _Longitude, GetBackstageObject()?.Longitude);
     set => SetProperty(ref _Longitude, value);
   }
   private Double? _Longitude;
@@ -62,7 +62,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityName))]
   public string? EntityName
   {
-    get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
+    get => GetProperty(ref _EntityName, GetBackstageObject()?.EntityName);
     set => SetProperty(ref _EntityName, value);
   }
   private string? _EntityName;
@@ -74,7 +74,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
+    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageObject()?.EntityType);
     set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;
@@ -86,7 +86,7 @@ public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
   [OpenXmlProperty(nameof(DXO16DCD.GeoLocation.Address))]
   public Address? Address
   {
-    get => GetProperty<Address>(ref _Address, GetBackstageElement()?.Address);
+    get => GetProperty<Address>(ref _Address, GetBackstageObject()?.Address);
     set => SetProperty(ref _Address, value);
   }
   private Address? _Address;

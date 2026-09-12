@@ -15,7 +15,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Angle))]
   public string? Angle
   {
-    get => GetProperty(ref _Angle, GetBackstageElement()?.Angle);
+    get => GetProperty(ref _Angle, GetBackstageObject()?.Angle);
     set => SetProperty(ref _Angle, value);
   }
   private string? _Angle;
@@ -27,7 +27,7 @@ public partial class ConnectionSite: ModelElement<DXD.ConnectionSite>
   [OpenXmlProperty(nameof(DXD.ConnectionSite.Position))]
   public Position? Position
   {
-    get => GetProperty(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
     set => SetProperty(ref _Position, value);
   }
   private Position? _Position;

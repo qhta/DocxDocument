@@ -18,7 +18,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
+    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
@@ -30,7 +30,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.RelationshipId))]
   public string? RelationshipId
   {
-    get => GetProperty(ref _RelationshipId, GetBackstageElement()?.RelationshipId);
+    get => GetProperty(ref _RelationshipId, GetBackstageObject()?.RelationshipId);
     set => SetProperty(ref _RelationshipId, value);
   }
   private string? _RelationshipId;
@@ -42,7 +42,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.WordNonVisualContentPartShapeProperties))]
   public WordNonVisualContentPartShapeProperties? WordNonVisualContentPartShapeProperties
   {
-    get => GetProperty<WordNonVisualContentPartShapeProperties>(ref _WordNonVisualContentPartShapeProperties, GetBackstageElement()
+    get => GetProperty<WordNonVisualContentPartShapeProperties>(ref _WordNonVisualContentPartShapeProperties, GetBackstageObject()
         ?.WordNonVisualContentPartShapeProperties);
     set => SetProperty(ref _WordNonVisualContentPartShapeProperties, value);
   }
@@ -55,7 +55,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageElement()?.Transform2D);
+    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageObject()?.Transform2D);
     set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
@@ -67,7 +67,7 @@ public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtEx
   [OpenXmlProperty(nameof(DXO10W.ContentPart.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

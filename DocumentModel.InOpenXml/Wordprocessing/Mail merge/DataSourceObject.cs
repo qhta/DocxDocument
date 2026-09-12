@@ -16,7 +16,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.UdlConnectionString))]
   public string? UdlConnectionString
   {
-    get => GetProperty(ref _UdlConnectionString, GetBackstageElement()?.UdlConnectionString);
+    get => GetProperty(ref _UdlConnectionString, GetBackstageObject()?.UdlConnectionString);
     set => SetProperty(ref _UdlConnectionString, value);
   }
   private string? _UdlConnectionString;
@@ -28,7 +28,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.DataSourceTableName))]
   public string? DataSourceTableName
   {
-    get => GetProperty(ref _DataSourceTableName, GetBackstageElement()?.DataSourceTableName);
+    get => GetProperty(ref _DataSourceTableName, GetBackstageObject()?.DataSourceTableName);
     set => SetProperty(ref _DataSourceTableName, value);
   }
   private string? _DataSourceTableName;
@@ -40,7 +40,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.SourceReference))]
   public SourceReference? SourceReference
   {
-    get => GetProperty<SourceReference>(ref _SourceReference, GetBackstageElement()?.SourceReference);
+    get => GetProperty<SourceReference>(ref _SourceReference, GetBackstageObject()?.SourceReference);
     set => SetProperty(ref _SourceReference, value);
   }
   private SourceReference? _SourceReference;
@@ -52,7 +52,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.ColumnDelimiter))]
   public UInt32? ColumnDelimiter
   {
-    get => GetProperty<uint>(ref _ColumnDelimiter, GetBackstageElement()?.ColumnDelimiter);
+    get => GetProperty<uint>(ref _ColumnDelimiter, GetBackstageObject()?.ColumnDelimiter);
     set => SetProperty(ref _ColumnDelimiter, value);
   }
   private UInt32? _ColumnDelimiter;
@@ -64,7 +64,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.MailMergeSource))]
   public MailMergeSource? MailMergeSource
   {
-    get => GetProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageElement()?.MailMergeSource);
+    get => GetProperty<MailMergeSource>(ref _MailMergeSource, GetBackstageObject()?.MailMergeSource);
     set => SetProperty(ref _MailMergeSource, value);
   }
   private MailMergeSource? _MailMergeSource;
@@ -76,7 +76,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlProperty(nameof(DXW.DataSourceObject.FirstRowHeader))]
   public bool? FirstRowHeader
   {
-    get => GetProperty<bool>(ref _FirstRowHeader, GetBackstageElement()?.FirstRowHeader);
+    get => GetProperty<bool>(ref _FirstRowHeader, GetBackstageObject()?.FirstRowHeader);
     set => SetProperty(ref _FirstRowHeader, value);
   }
   private bool? _FirstRowHeader;
@@ -88,7 +88,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlElement(typeof(DXW.FieldMapData))]
   public FieldMapData? FieldMap
   {
-    get => GetElement<FieldMapData, DXW.FieldMapData>(ref _FieldMap, GetBackstageElement());
+    get => GetElement<FieldMapData, DXW.FieldMapData>(ref _FieldMap, GetBackstageObject());
     set => SetProperty(ref _FieldMap, value);
   }
   private FieldMapData? _FieldMap;
@@ -100,7 +100,7 @@ public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
   [OpenXmlElement(typeof(DXW.RecipientDataReference))]
   public RecipientDataReference? RecipientDataReference
   {
-    get => GetElement<RecipientDataReference, DXW.RecipientDataReference>(ref _recipientDataReference, GetBackstageElement());
+    get => GetElement<RecipientDataReference, DXW.RecipientDataReference>(ref _recipientDataReference, GetBackstageObject());
     set => SetProperty(ref _recipientDataReference, value);
   }
   private RecipientDataReference? _recipientDataReference;

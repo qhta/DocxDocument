@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ObjectDefaults))]
 [DataContract]
 [XmlRoot("ObjectDefaults", Namespace = "DocumentModel.Drawings")]
-public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendableElement
+public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>
 {
   /// <summary>
   ///   Default formatting properties for shapes.
@@ -15,7 +15,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ShapeDefault))]
   public ShapeDefault? ShapeDefault
   {
-    get => GetProperty<ShapeDefault>(ref _ShapeDefault, GetBackstageElement()?.ShapeDefault);
+    get => GetProperty<ShapeDefault>(ref _ShapeDefault, GetBackstageObject()?.ShapeDefault);
     set => SetProperty(ref _ShapeDefault, value);
   }
   private ShapeDefault? _ShapeDefault;
@@ -27,7 +27,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.LineDefault))]
   public LineDefault? LineDefault
   {
-    get => GetProperty<LineDefault>(ref _LineDefault, GetBackstageElement()?.LineDefault);
+    get => GetProperty<LineDefault>(ref _LineDefault, GetBackstageObject()?.LineDefault);
     set => SetProperty(ref _LineDefault, value);
   }
   private LineDefault? _LineDefault;
@@ -39,7 +39,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.TextDefault))]
   public TextDefault? TextDefault
   {
-    get => GetProperty<TextDefault>(ref _TextDefault, GetBackstageElement()?.TextDefault);
+    get => GetProperty<TextDefault>(ref _TextDefault, GetBackstageObject()?.TextDefault);
     set => SetProperty(ref _TextDefault, value);
   }
   private TextDefault? _TextDefault;
@@ -51,7 +51,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>, IExtendab
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

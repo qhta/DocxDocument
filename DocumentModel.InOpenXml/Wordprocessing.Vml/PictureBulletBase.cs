@@ -17,7 +17,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Group))]
  public Group? Group
  {
-   get => GetElement<Group?, DXV.Group>(ref _Group, GetBackstageElement());
+   get => GetElement<Group?, DXV.Group>(ref _Group, GetBackstageObject());
    set => SetProperty(ref _Group, value);
  }
  private Group? _Group;
@@ -29,7 +29,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.ImageFile))]
  public ImageFile? ImageFile
  {
-   get => GetElement<ImageFile?, DXV.ImageFile>(ref _ImageFile, GetBackstageElement());
+   get => GetElement<ImageFile?, DXV.ImageFile>(ref _ImageFile, GetBackstageObject());
    set => SetProperty(ref _ImageFile, value);
  }
  private ImageFile? _ImageFile;
@@ -41,7 +41,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Line))]
  public Line? Line
  {
-   get => GetElement<Line?, DXV.Line>(ref _Line, GetBackstageElement());
+   get => GetElement<Line?, DXV.Line>(ref _Line, GetBackstageObject());
    set => SetProperty(ref _Line, value);
  }
  private Line? _Line;
@@ -53,7 +53,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Oval))]
  public Oval? Oval
  {
-   get => GetElement<Oval?, DXV.Oval>(ref _Oval, GetBackstageElement());
+   get => GetElement<Oval?, DXV.Oval>(ref _Oval, GetBackstageObject());
    set => SetProperty(ref _Oval, value);
  }
  private Oval? _Oval;
@@ -65,7 +65,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.PolyLine))]
  public PolyLine? PolyLine
  {
-   get => GetElement<PolyLine?, DXV.PolyLine>(ref _PolyLine, GetBackstageElement());
+   get => GetElement<PolyLine?, DXV.PolyLine>(ref _PolyLine, GetBackstageObject());
    set => SetProperty(ref _PolyLine, value);
  }
  private PolyLine? _PolyLine;
@@ -77,7 +77,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Rectangle))]
  public Rectangle? Rectangle
  {
-   get => GetElement<Rectangle?, DXV.Rectangle>(ref _Rectangle, GetBackstageElement());
+   get => GetElement<Rectangle?, DXV.Rectangle>(ref _Rectangle, GetBackstageObject());
    set => SetProperty(ref _Rectangle, value);
  }
  private Rectangle? _Rectangle;
@@ -89,7 +89,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.RoundRectangle))]
  public RoundRectangle? RoundRectangle
  {
-   get => GetElement<RoundRectangle?, DXV.RoundRectangle>(ref _RoundRectangle, GetBackstageElement());
+   get => GetElement<RoundRectangle?, DXV.RoundRectangle>(ref _RoundRectangle, GetBackstageObject());
    set => SetProperty(ref _RoundRectangle, value);
  }
  private RoundRectangle? _RoundRectangle;
@@ -101,7 +101,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Shape))]
  public Shape? Shape
  {
-   get => GetElement<Shape?, DXV.Shape>(ref _Shape, GetBackstageElement());
+   get => GetElement<Shape?, DXV.Shape>(ref _Shape, GetBackstageObject());
    set => SetProperty(ref _Shape, value);
  }
  private Shape? _Shape;
@@ -113,7 +113,7 @@ public partial class PictureBulletBase : ModelElement<DXW.PictureBulletBase>
  [OpenXmlElement(typeof(DXV.Shapetype))]
  public ShapeType? ShapeType
  {
-   get => GetElement<ShapeType?, DXV.Shapetype>(ref _ShapeType, GetBackstageElement());
+   get => GetElement<ShapeType?, DXV.Shapetype>(ref _ShapeType, GetBackstageObject());
    set => SetProperty(ref _ShapeType, value);
  }
  private ShapeType? _ShapeType;

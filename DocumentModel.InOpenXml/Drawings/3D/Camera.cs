@@ -15,7 +15,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   [OpenXmlProperty(nameof(DXD.Camera.Preset))]
   public PresetCamera? Preset
   {
-    get => GetProperty<PresetCamera>(ref _Preset, GetBackstageElement()?.Preset);
+    get => GetProperty<PresetCamera>(ref _Preset, GetBackstageObject()?.Preset);
     set => SetProperty(ref _Preset, value);
   }
   private PresetCamera? _Preset;
@@ -27,7 +27,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   [OpenXmlProperty(nameof(DXD.Camera.FieldOfView))]
   public Int32? FieldOfView
   {
-    get => GetProperty<int>(ref _FieldOfView, GetBackstageElement()?.FieldOfView);
+    get => GetProperty<int>(ref _FieldOfView, GetBackstageObject()?.FieldOfView);
     set => SetProperty(ref _FieldOfView, value);
   }
   private Int32? _FieldOfView;
@@ -39,7 +39,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   [OpenXmlProperty(nameof(DXD.Camera.Zoom))]
   public Int32? Zoom
   {
-    get => GetProperty<int>(ref _Zoom, GetBackstageElement()?.Zoom);
+    get => GetProperty<int>(ref _Zoom, GetBackstageObject()?.Zoom);
     set => SetProperty(ref _Zoom, value);
   }
   private Int32? _Zoom;
@@ -51,7 +51,7 @@ public partial class Camera: ModelElement<DXD.Camera>
   [OpenXmlProperty(nameof(DXD.Camera.Rotation))]
   public Rotation? Rotation
   {
-    get => GetProperty<Rotation>(ref _Rotation, GetBackstageElement()?.Rotation);
+    get => GetProperty<Rotation>(ref _Rotation, GetBackstageObject()?.Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Rotation? _Rotation;

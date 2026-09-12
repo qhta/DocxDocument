@@ -15,7 +15,7 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
   [OpenXmlProperty(nameof(DXOD.ShapeNonVisualProperties.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageElement()?.NonVisualDrawingProperties);
+    get => GetProperty<NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageObject()?.NonVisualDrawingProperties);
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -27,7 +27,7 @@ public partial class ShapeNonVisualProperties: ModelElement<DXOD.ShapeNonVisualP
   [OpenXmlProperty(nameof(DXOD.ShapeNonVisualProperties.NonVisualDrawingShapeProperties))]
   public NonVisualDrawingShapeProperties? NonVisualDrawingShapeProperties
   {
-    get => GetProperty<NonVisualDrawingShapeProperties>(ref _NonVisualDrawingShapeProperties, GetBackstageElement()?.NonVisualDrawingShapeProperties);
+    get => GetProperty<NonVisualDrawingShapeProperties>(ref _NonVisualDrawingShapeProperties, GetBackstageObject()?.NonVisualDrawingShapeProperties);
     set => SetProperty(ref _NonVisualDrawingShapeProperties, value);
   }
   private NonVisualDrawingShapeProperties? _NonVisualDrawingShapeProperties;

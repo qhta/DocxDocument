@@ -25,6 +25,17 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   }
 
   /// <summary>
+  /// Gets the OpenXml composite element associated with the parent model element, which serves as the data source for this collection.
+  /// </summary>
+  /// <param name="context"></param>
+  /// <returns></returns>
+  public override DX.OpenXmlCompositeElement? GetBackstageObject([CallerMemberName] string context = "")
+  {
+    var openXmlElement = DataSource as DX.OpenXmlCompositeElement;
+    return openXmlElement;
+  }
+
+  /// <summary>
   /// Checks if the specified item is acceptable for this collection.
   /// </summary>
   /// <param name="item">The item to check.</param>
@@ -34,6 +45,8 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     try
     {
       if (item.GetType().Name.EndsWith("Properties"))
+        return false;
+      if (item.GetType().Name.EndsWith("ExtensionList"))
         return false;
       OpenXmlElementMapper.GetModelElementType(item.GetType(), false);
       return true;
@@ -120,8 +133,6 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     {
       var openXmlItemType = openXmlElement.GetType();
       var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlItemType);
-      if (modelItemType == null)
-        continue;
       var constructor = modelItemType.GetConstructor([modelItemType, openXmlItemType]);
       ModelElement modelObject;
       if (constructor != null)
@@ -193,7 +204,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     var openXmlElement = (modelItem as IUpdatableElement).GetBackstageObject() as DX.OpenXmlElement;
     if (openXmlElement is null)
     {
-      openXmlElement = modelItem.GetBackstageElement();
+      openXmlElement = modelItem.GetBackstageObject() as DX.OpenXmlElement;
       if (openXmlElement is null)
         throw new ApplicationException("Backstage element of modelItem must be a OpenXmlElement");
       //Debug.WriteLine($"Created {openXmlElement.GetType().FullName} for modelItem of type {modelItem.GetType().FullName}");

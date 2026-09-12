@@ -16,7 +16,7 @@ public partial class Underline: ModelElement<DXW.Underline>
   [OpenXmlProperty(nameof(DXW.Underline.Val))]
   public UnderlineType? Type
   {
-    get => GetProperty<UnderlineType>(ref _Type, GetBackstageElement()?.Val);
+    get => GetProperty<UnderlineType>(ref _Type, GetBackstageObject()?.Val);
     set => SetProperty(ref _Type, value);
   }
   private UnderlineType? _Type;
@@ -33,7 +33,7 @@ public partial class Underline: ModelElement<DXW.Underline>
   [OpenXmlProperty(nameof(DXW.Underline.Color))]
   public DMW.WordColor? Color
   {
-    get => GetProperty(ref _Color, GetBackstageElement()?.Color);
+    get => GetProperty(ref _Color, GetBackstageObject()?.Color);
     set => SetProperty(ref _Color, value);
   }
   private DMW.WordColor? _Color;

@@ -15,7 +15,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.Shape))]
   public WordprocessingShape? WordprocessingShape
   {
-    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageObject());
     set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
@@ -27,7 +27,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement<GroupShape?, DXD.GroupShape>(ref _GroupShape, GetBackstageElement());
+    get => GetElement<GroupShape?, DXD.GroupShape>(ref _GroupShape, GetBackstageObject());
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -39,7 +39,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -51,7 +51,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.Picture))]
   public DocumentModel.Drawings.Pictures.Picture? Picture
   {
-    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageElement());
+    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageObject());
     set => SetProperty(ref _Picture, value);
   }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
@@ -63,7 +63,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

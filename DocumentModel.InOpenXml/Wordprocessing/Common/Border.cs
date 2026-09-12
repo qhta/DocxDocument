@@ -45,7 +45,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Color))]
   public DMW.WordColor? Color
   {
-    get => GetProperty(ref _Color, GetBackstageElement()?.Color);
+    get => GetProperty(ref _Color, GetBackstageObject()?.Color);
     set => SetProperty(ref _Color, value);
   }
   private DMW.WordColor? _Color;
@@ -57,7 +57,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Size))]
   public Twips? Width
   {
-    get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Size);
+    get => GetProperty<Twips>(ref _Width, GetBackstageObject()?.Size);
     set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
@@ -69,7 +69,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Space))]
   public Twips? Space
   {
-    get => GetProperty<Twips>(ref _Space, GetBackstageElement()?.Space);
+    get => GetProperty<Twips>(ref _Space, GetBackstageObject()?.Space);
     set => SetProperty(ref _Space, value);
   }
   private Twips? _Space;
@@ -81,7 +81,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => GetProperty<bool>(ref _Shadow, GetBackstageElement()?.Shadow);
+    get => GetProperty<bool>(ref _Shadow, GetBackstageObject()?.Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;
@@ -93,7 +93,7 @@ public partial class Border: ModelElement<DXW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Frame))]
   public bool? Frame
   {
-    get => GetProperty<bool>(ref _Frame, GetBackstageElement()?.Frame);
+    get => GetProperty<bool>(ref _Frame, GetBackstageObject()?.Frame);
     set => SetProperty(ref _Frame, value);
   }
   private bool? _Frame;

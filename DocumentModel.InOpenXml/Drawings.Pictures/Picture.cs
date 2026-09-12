@@ -16,7 +16,7 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  [OpenXmlElement(typeof(DXDP.NonVisualPictureProperties))]
  public NonVisualPictureProperties? NonVisualPictureProperties
  {
-   get => GetElement<NonVisualPictureProperties?, DXDP.NonVisualPictureProperties>(ref _NonVisualPictureProperties, GetBackstageElement());
+   get => GetElement<NonVisualPictureProperties?, DXDP.NonVisualPictureProperties>(ref _NonVisualPictureProperties, GetBackstageObject());
    set => SetProperty(ref _NonVisualPictureProperties, value);
  }
  private NonVisualPictureProperties? _NonVisualPictureProperties;
@@ -28,8 +28,8 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  [OpenXmlElement(typeof(DXDP.BlipFill))]
  public BlipFill? BlipFill
  {
-   get => GetElement<BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageElement());
-   set => SetProperty(ref _BlipFill, value);
+   get => GetElement<BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageObject());
+   set { SetProperty(ref _BlipFill, value); }
  }
  private BlipFill? _BlipFill;
 
@@ -40,7 +40,7 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  [OpenXmlElement(typeof(DXDP.ShapeProperties))]
  public ShapeProperties? ShapeProperties
  {
-   get => GetElement<ShapeProperties?, DXDP.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
+   get => GetElement<ShapeProperties?, DXDP.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
    set => SetProperty(ref _ShapeProperties, value);
  }
  private ShapeProperties? _ShapeProperties;
@@ -52,7 +52,7 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  [OpenXmlElement(typeof(DXD.ShapeStyle))]
  public ShapeStyle? ShapeStyle
  {
-   get => GetElement<ShapeStyle?, DXD.ShapeStyle>(ref _ShapeStyle, GetBackstageElement());
+   get => GetElement<ShapeStyle?, DXD.ShapeStyle>(ref _ShapeStyle, GetBackstageObject());
    set => SetProperty(ref _ShapeStyle, value);
  }
  private ShapeStyle? _ShapeStyle;
@@ -64,7 +64,7 @@ public partial class Picture : ModelElementWithItems<DXDP.Picture>
  [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
  public OfficeArtExtensionList? OfficeArtExtensionList
  {
-   get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+   get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
    set => SetProperty(ref _OfficeArtExtensionList, value);
  }
  private OfficeArtExtensionList? _OfficeArtExtensionList;

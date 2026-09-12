@@ -14,7 +14,7 @@ public partial class RadarChartExtension : Extension<DXDC.RadarChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredRadarSeries))]
  public FilteredRadarSeries? FilteredRadarSeries
  {
-   get => GetElement<FilteredRadarSeries?, DXO13DC.FilteredRadarSeries>(ref _FilteredRadarSeries, GetBackstageElement());
+   get => GetElement<FilteredRadarSeries?, DXO13DC.FilteredRadarSeries>(ref _FilteredRadarSeries, GetBackstageObject());
    set => SetProperty(ref _FilteredRadarSeries, value);
  }
  private FilteredRadarSeries? _FilteredRadarSeries;

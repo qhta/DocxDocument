@@ -14,7 +14,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.HorizontalOffset))]
   public Int64? HorizontalOffset
   {
-    get => GetProperty(ref _HorizontalOffset, GetBackstageElement()?.HorizontalOffset);
+    get => GetProperty(ref _HorizontalOffset, GetBackstageObject()?.HorizontalOffset);
     set => SetProperty(ref _HorizontalOffset, value);
   }
   private Int64? _HorizontalOffset;
@@ -26,7 +26,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.VerticalOffset))]
   public Int64? VerticalOffset
   {
-    get => GetProperty(ref _VerticalOffset, GetBackstageElement()?.VerticalOffset);
+    get => GetProperty(ref _VerticalOffset, GetBackstageObject()?.VerticalOffset);
     set => SetProperty(ref _VerticalOffset, value);
   }
   private Int64? _VerticalOffset;
@@ -38,7 +38,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.HorizontalRatio))]
   public Int32? HorizontalRatio
   {
-    get => GetProperty(ref _HorizontalRatio, GetBackstageElement()?.HorizontalRatio);
+    get => GetProperty(ref _HorizontalRatio, GetBackstageObject()?.HorizontalRatio);
     set => SetProperty(ref _HorizontalRatio, value);
   }
   private Int32? _HorizontalRatio;
@@ -50,7 +50,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.VerticalRatio))]
   public Int32? VerticalRatio
   {
-    get => GetProperty(ref _VerticalRatio, GetBackstageElement()?.VerticalRatio);
+    get => GetProperty(ref _VerticalRatio, GetBackstageObject()?.VerticalRatio);
     set => SetProperty(ref _VerticalRatio, value);
   }
   private Int32? _VerticalRatio;
@@ -62,7 +62,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.Flip))]
   public TileFlip? Flip
   {
-    get => GetProperty(ref _Flip, GetBackstageElement()?.Flip);
+    get => GetProperty(ref _Flip, GetBackstageObject()?.Flip);
     set => SetProperty(ref _Flip, value);
   }
   private TileFlip? _Flip;
@@ -74,7 +74,7 @@ public partial class Tile : ModelElement<DXD.Tile>
   [OpenXmlProperty(nameof(DXD.Tile.Alignment))]
   public RectangleAlignment? Alignment
   {
-    get => GetProperty(ref _Alignment, GetBackstageElement()?.Alignment);
+    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private RectangleAlignment? _Alignment;

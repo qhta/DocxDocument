@@ -14,7 +14,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   [OpenXmlProperty(nameof(DXO16DCD.NumberFormat.FormatCode))]
   public string? FormatCode
   {
-    get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
+    get => GetProperty(ref _FormatCode, GetBackstageObject()?.FormatCode);
     set => SetProperty(ref _FormatCode, value);
   }
   private string? _FormatCode;
@@ -26,7 +26,7 @@ public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
   [OpenXmlProperty(nameof(DXO16DCD.NumberFormat.SourceLinked))]
   public bool? SourceLinked
   {
-    get => GetProperty<bool>(ref _SourceLinked, GetBackstageElement()?.SourceLinked);
+    get => GetProperty<bool>(ref _SourceLinked, GetBackstageObject()?.SourceLinked);
     set => SetProperty(ref _SourceLinked, value);
   }
   private bool? _SourceLinked;

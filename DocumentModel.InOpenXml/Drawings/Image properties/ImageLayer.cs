@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ImageLayer))]
 [DataContract]
 [XmlRoot("ImageLayer", Namespace = "DocumentModel.Drawings")]
-public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.ImageLayer, DXO10D.ImageEffect>, IExtendableElement
+public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.ImageLayer, DXO10D.ImageEffect>
 {
  /// <summary>
  /// Embedded image relationship ID.

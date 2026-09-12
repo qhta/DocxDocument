@@ -14,7 +14,7 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  [OpenXmlProperty(nameof(DXD.TintEffect.Hue))]
  public Int32? Hue
  {
-   get => GetProperty(ref _Hue, GetBackstageElement()?.Hue);
+   get => GetProperty(ref _Hue, GetBackstageObject()?.Hue);
    set => SetProperty(ref _Hue, value);
  }
  private Int32? _Hue;
@@ -26,7 +26,7 @@ public partial class TintEffect : ModelElement<DXD.TintEffect>
  [OpenXmlProperty(nameof(DXD.TintEffect.Amount))]
  public Int32? Amount
  {
-   get => GetProperty(ref _Amount, GetBackstageElement()?.Amount);
+   get => GetProperty(ref _Amount, GetBackstageObject()?.Amount);
    set => SetProperty(ref _Amount, value);
  }
  private Int32? _Amount;

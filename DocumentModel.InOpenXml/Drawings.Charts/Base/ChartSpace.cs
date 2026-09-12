@@ -15,7 +15,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.Date1904))]
   public bool? Date1904
   {
-    get => GetProperty<bool>(ref _Date1904, GetBackstageElement()?.Date1904);
+    get => GetProperty<bool>(ref _Date1904, GetBackstageObject()?.Date1904);
     set => SetProperty(ref _Date1904, value);
   }
   private bool? _Date1904;
@@ -27,7 +27,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.EditingLanguage))]
   public string? EditingLanguage
   {
-    get => GetProperty(ref _EditingLanguage, GetBackstageElement()?.EditingLanguage);
+    get => GetProperty(ref _EditingLanguage, GetBackstageObject()?.EditingLanguage);
     set => SetProperty(ref _EditingLanguage, value);
   }
   private string? _EditingLanguage;
@@ -39,7 +39,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.RoundedCorners))]
   public bool? RoundedCorners
   {
-    get => GetProperty<bool>(ref _RoundedCorners, GetBackstageElement()?.RoundedCorners);
+    get => GetProperty<bool>(ref _RoundedCorners, GetBackstageObject()?.RoundedCorners);
     set => SetProperty(ref _RoundedCorners, value);
   }
   private bool? _RoundedCorners;
@@ -51,7 +51,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Style))]
   public Byte? Style
   {
-    get => GetElement<Byte?, DXDC.Style>(ref _Style, GetBackstageElement());
+    get => GetElement<Byte?, DXDC.Style>(ref _Style, GetBackstageObject());
     set => SetProperty(ref _Style, value);
   }
   private Byte? _Style;
@@ -63,7 +63,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ColorMapOverride))]
   public ColorMapOverride? ColorMapOverride
   {
-    get => GetElement<ColorMapOverride?, DXDC.ColorMapOverride>(ref _ColorMapOverride, GetBackstageElement());
+    get => GetElement<ColorMapOverride?, DXDC.ColorMapOverride>(ref _ColorMapOverride, GetBackstageObject());
     set => SetProperty(ref _ColorMapOverride, value);
   }
   private ColorMapOverride? _ColorMapOverride;
@@ -75,7 +75,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PivotSource))]
   public PivotSource? PivotSource
   {
-    get => GetElement<PivotSource?, DXDC.PivotSource>(ref _PivotSource, GetBackstageElement());
+    get => GetElement<PivotSource?, DXDC.PivotSource>(ref _PivotSource, GetBackstageObject());
     set => SetProperty(ref _PivotSource, value);
   }
   private PivotSource? _PivotSource;
@@ -87,7 +87,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Protection))]
   public Protection? Protection
   {
-    get => GetElement<Protection?, DXDC.Protection>(ref _Protection, GetBackstageElement());
+    get => GetElement<Protection?, DXDC.Protection>(ref _Protection, GetBackstageObject());
     set => SetProperty(ref _Protection, value);
   }
   private Protection? _Protection;
@@ -99,7 +99,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.Chart))]
   public Chart? Chart
   {
-    get => GetElement<Chart?, DXDC.Chart>(ref _Chart, GetBackstageElement());
+    get => GetElement<Chart?, DXDC.Chart>(ref _Chart, GetBackstageObject());
     set => SetProperty(ref _Chart, value);
   }
   private Chart? _Chart;
@@ -111,7 +111,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties?, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageElement());
+    get => GetElement<ShapeProperties?, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -123,7 +123,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
+    get => GetElement<TextProperties?, DXDC.TextProperties>(ref _TextProperties, GetBackstageObject());
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -135,7 +135,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.ExternalData))]
   public ExternalData? ExternalData
   {
-    get => GetElement<ExternalData?, DXDC.ExternalData>(ref _ExternalData, GetBackstageElement());
+    get => GetElement<ExternalData?, DXDC.ExternalData>(ref _ExternalData, GetBackstageObject());
     set => SetProperty(ref _ExternalData, value);
   }
   private ExternalData? _ExternalData;
@@ -147,7 +147,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.PrintSettings))]
   public PrintSettings? PrintSettings
   {
-    get => GetElement<PrintSettings?, DXDC.PrintSettings>(ref _PrintSettings, GetBackstageElement());
+    get => GetElement<PrintSettings?, DXDC.PrintSettings>(ref _PrintSettings, GetBackstageObject());
     set => SetProperty(ref _PrintSettings, value);
   }
   private PrintSettings? _PrintSettings;
@@ -159,7 +159,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlElement(typeof(DXDC.UserShapesReference))]
   public RelationshipIdType? UserShapesReference
   {
-    get => GetElement<RelationshipIdType?, DXDC.UserShapesReference>(ref _UserShapesReference, GetBackstageElement());
+    get => GetElement<RelationshipIdType?, DXDC.UserShapesReference>(ref _UserShapesReference, GetBackstageObject());
     set => SetProperty(ref _UserShapesReference, value);
   }
   private RelationshipIdType? _UserShapesReference;
@@ -172,7 +172,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   public ChartSpaceExtensionList? ChartSpaceExtensionList
   {
     get => GetElement<ChartSpaceExtensionList?, DXDC.ChartSpaceExtensionList>(
-      ref _ChartSpaceExtensionList, GetBackstageElement());
+      ref _ChartSpaceExtensionList, GetBackstageObject());
     set => SetProperty(ref _ChartSpaceExtensionList, value);
   }
   private ChartSpaceExtensionList? _ChartSpaceExtensionList;

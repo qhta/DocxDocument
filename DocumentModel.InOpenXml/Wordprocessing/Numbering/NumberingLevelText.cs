@@ -14,7 +14,7 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
   [OpenXmlProperty(nameof(DXW.LevelText.Val))]
  public string? Text
  {
-   get => GetProperty(ref _Text, GetBackstageElement()?.Val);
+   get => GetProperty(ref _Text, GetBackstageObject()?.Val);
    set => SetProperty(ref _Text, value);
  }
  private string? _Text;
@@ -26,7 +26,7 @@ public partial class NumberingLevelText : ModelElement<DXW.LevelText>
   [OpenXmlProperty(nameof(DXW.LevelText.Null))]
  public Boolean? IsNull
  {
-   get => GetProperty(ref _IsNull, GetBackstageElement()?.Null);
+   get => GetProperty(ref _IsNull, GetBackstageObject()?.Null);
    set => SetProperty(ref _IsNull, value);
  }
  private Boolean? _IsNull;

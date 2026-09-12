@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.CustomColorList))]
 [DataContract]
 [XmlRoot("CustomColorList", Namespace = "DocumentModel.Drawings")]
-public partial class CustomColorList : ModelElementCollection<CustomColor, DXD.CustomColorList, DXD.CustomColor>, IExtendableElement
+public partial class CustomColorList : ModelElementCollection<CustomColor, DXD.CustomColorList, DXD.CustomColor>
 {
  /// <summary>
  ///   List of extension elements for the custom color list, allowing for future extensibility and application-specific color data.

@@ -15,7 +15,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetProperty<bool>(ref _Wireframe, GetBackstageElement()?.Wireframe);
+    get => GetProperty<bool>(ref _Wireframe, GetBackstageObject()?.Wireframe);
     set => SetProperty(ref _Wireframe, value);
   }
   private bool? _Wireframe;
@@ -27,7 +27,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -39,7 +39,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.SurfaceChartSeries))]
   public SurfaceChartSeriesList? SurfaceChartSeries
   {
-    get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageElement());
+    get => GetElement<SurfaceChartSeriesList, DXDC.SurfaceChartSeries>(ref _SurfaceChartSeries, GetBackstageObject());
     set => SetProperty(ref _SurfaceChartSeries, value);
   }
   private SurfaceChartSeriesList? _SurfaceChartSeries;
@@ -51,7 +51,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.BandFormats))]
   public BandFormats? BandFormats
   {
-    get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageElement());
+    get => GetElement<BandFormats, DXDC.BandFormats>(ref _BandFormats, GetBackstageObject());
     set => SetProperty(ref _BandFormats, value);
   }
   private BandFormats? _BandFormats;
@@ -63,7 +63,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -75,7 +75,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlElement(typeof(DXDC.Surface3DChartExtensionList))]
   public Surface3DChartExtensionList? Surface3DChartExtensionList
   {
-    get => GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(ref _Surface3DChartExtensionList, GetBackstageElement());
+    get => GetElement<Surface3DChartExtensionList, DXDC.Surface3DChartExtensionList>(ref _Surface3DChartExtensionList, GetBackstageObject());
     set => SetProperty(ref _Surface3DChartExtensionList, value);
   }
   private Surface3DChartExtensionList? _Surface3DChartExtensionList;

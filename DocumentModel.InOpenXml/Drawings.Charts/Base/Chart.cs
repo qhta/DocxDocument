@@ -15,7 +15,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Title))]
   public Title? Title
   {
-    get => GetProperty<Title>(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty<Title>(ref _Title, GetBackstageObject()?.Title);
     set => SetProperty(ref _Title, value);
   }
   private Title? _Title;
@@ -27,7 +27,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.AutoTitleDeleted))]
   public bool? AutoTitleDeleted
   {
-    get => GetProperty<bool>(ref _AutoTitleDeleted, GetBackstageElement()?.AutoTitleDeleted);
+    get => GetProperty<bool>(ref _AutoTitleDeleted, GetBackstageObject()?.AutoTitleDeleted);
     set => SetProperty(ref _AutoTitleDeleted, value);
   }
   private bool? _AutoTitleDeleted;
@@ -39,7 +39,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PivotFormats))]
   public PivotFormats? PivotFormats
   {
-    get => GetProperty<PivotFormats>(ref _PivotFormats, GetBackstageElement()?.PivotFormats);
+    get => GetProperty<PivotFormats>(ref _PivotFormats, GetBackstageObject()?.PivotFormats);
     set => SetProperty(ref _PivotFormats, value);
   }
   private PivotFormats? _PivotFormats;
@@ -51,7 +51,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.View3D))]
   public View3D? View3D
   {
-    get => GetProperty<View3D>(ref _View3D, GetBackstageElement()?.View3D);
+    get => GetProperty<View3D>(ref _View3D, GetBackstageObject()?.View3D);
     set => SetProperty(ref _View3D, value);
   }
   private View3D? _View3D;
@@ -63,7 +63,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Floor))]
   public Floor? Floor
   {
-    get => GetProperty<Floor>(ref _Floor, GetBackstageElement()?.Floor);
+    get => GetProperty<Floor>(ref _Floor, GetBackstageObject()?.Floor);
     set => SetProperty(ref _Floor, value);
   }
   private Floor? _Floor;
@@ -75,7 +75,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.SideWall))]
   public SideWall? SideWall
   {
-    get => GetProperty<SideWall>(ref _SideWall, GetBackstageElement()?.SideWall);
+    get => GetProperty<SideWall>(ref _SideWall, GetBackstageObject()?.SideWall);
     set => SetProperty(ref _SideWall, value);
   }
   private SideWall? _SideWall;
@@ -87,7 +87,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.BackWall))]
   public BackWall? BackWall
   {
-    get => GetProperty<BackWall>(ref _BackWall, GetBackstageElement()?.BackWall);
+    get => GetProperty<BackWall>(ref _BackWall, GetBackstageObject()?.BackWall);
     set => SetProperty(ref _BackWall, value);
   }
   private BackWall? _BackWall;
@@ -99,7 +99,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PlotArea))]
   public PlotArea? PlotArea
   {
-    get => GetProperty<PlotArea>(ref _PlotArea, GetBackstageElement()?.PlotArea);
+    get => GetProperty<PlotArea>(ref _PlotArea, GetBackstageObject()?.PlotArea);
     set => SetProperty(ref _PlotArea, value);
   }
   private PlotArea? _PlotArea;
@@ -111,7 +111,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.Legend))]
   public Legend? Legend
   {
-    get => GetProperty<Legend>(ref _Legend, GetBackstageElement()?.Legend);
+    get => GetProperty<Legend>(ref _Legend, GetBackstageObject()?.Legend);
     set => SetProperty(ref _Legend, value);
   }
   private Legend? _Legend;
@@ -123,7 +123,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.PlotVisibleOnly))]
   public bool? PlotVisibleOnly
   {
-    get => GetProperty<bool>(ref _PlotVisibleOnly, GetBackstageElement()?.PlotVisibleOnly);
+    get => GetProperty<bool>(ref _PlotVisibleOnly, GetBackstageObject()?.PlotVisibleOnly);
     set => SetProperty(ref _PlotVisibleOnly, value);
   }
   private bool? _PlotVisibleOnly;
@@ -135,7 +135,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.DisplayBlanksAs))]
   public DisplayBlanksAs? DisplayBlanksAs
   {
-    get => GetProperty<DisplayBlanksAs>(ref _DisplayBlanksAs, GetBackstageElement()?.DisplayBlanksAs);
+    get => GetProperty<DisplayBlanksAs>(ref _DisplayBlanksAs, GetBackstageObject()?.DisplayBlanksAs);
     set => SetProperty(ref _DisplayBlanksAs, value);
   }
   private DisplayBlanksAs? _DisplayBlanksAs;
@@ -147,7 +147,7 @@ public partial class Chart: ModelElement<DXDC.Chart>
   [OpenXmlProperty(nameof(DXDC.Chart.ShowDataLabelsOverMaximum))]
   public bool? ShowDataLabelsOverMaximum
   {
-    get => GetProperty<bool>(ref _ShowDataLabelsOverMaximum, GetBackstageElement()?.ShowDataLabelsOverMaximum);
+    get => GetProperty<bool>(ref _ShowDataLabelsOverMaximum, GetBackstageObject()?.ShowDataLabelsOverMaximum);
     set => SetProperty(ref _ShowDataLabelsOverMaximum, value);
   }
   private bool? _ShowDataLabelsOverMaximum;

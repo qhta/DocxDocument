@@ -15,7 +15,7 @@ public partial class SphereCoordinates : ModelElement<DXO10W.SphereCoordinates>
   [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Lattitude))]
   public Int32? Latitude
   {
-    get => GetProperty(ref _Latitude, GetBackstageElement()?.Lattitude);
+    get => GetProperty(ref _Latitude, GetBackstageObject()?.Lattitude);
     set => SetProperty(ref _Latitude, value);
   }
   private Int32? _Latitude;
@@ -27,7 +27,7 @@ public partial class SphereCoordinates : ModelElement<DXO10W.SphereCoordinates>
   [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Longitude))]
   public Int32? Longitude
   {
-    get => GetProperty(ref _Longitude, GetBackstageElement()?.Longitude);
+    get => GetProperty(ref _Longitude, GetBackstageObject()?.Longitude);
     set => SetProperty(ref _Longitude, value);
   }
   private Int32? _Longitude;
@@ -39,7 +39,7 @@ public partial class SphereCoordinates : ModelElement<DXO10W.SphereCoordinates>
   [OpenXmlProperty(nameof(DXO10W.SphereCoordinates.Revolution))]
   public Int32? Revolution
   {
-    get => GetProperty(ref _Revolution, GetBackstageElement()?.Revolution);
+    get => GetProperty(ref _Revolution, GetBackstageObject()?.Revolution);
     set => SetProperty(ref _Revolution, value);
   }
   private Int32? _Revolution;

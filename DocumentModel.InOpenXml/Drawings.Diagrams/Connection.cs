@@ -15,7 +15,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.ModelId))]
   public string? ModelId
   {
-    get => GetProperty(ref _ModelId, GetBackstageElement()?.ModelId);
+    get => GetProperty(ref _ModelId, GetBackstageObject()?.ModelId);
     set => SetProperty(ref _ModelId, value);
   }
   private string? _ModelId;
@@ -27,7 +27,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.Type))]
   public ConnectionType? Type
   {
-    get => GetProperty<ConnectionType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<ConnectionType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private ConnectionType? _Type;
@@ -39,7 +39,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SourceId))]
   public string? SourceId
   {
-    get => GetProperty(ref _SourceId, GetBackstageElement()?.SourceId);
+    get => GetProperty(ref _SourceId, GetBackstageObject()?.SourceId);
     set => SetProperty(ref _SourceId, value);
   }
   private string? _SourceId;
@@ -51,7 +51,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationId))]
   public string? DestinationId
   {
-    get => GetProperty(ref _DestinationId, GetBackstageElement()?.DestinationId);
+    get => GetProperty(ref _DestinationId, GetBackstageObject()?.DestinationId);
     set => SetProperty(ref _DestinationId, value);
   }
   private string? _DestinationId;
@@ -63,7 +63,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SourcePosition))]
   public UInt32? SourcePosition
   {
-    get => GetProperty<uint>(ref _SourcePosition, GetBackstageElement()?.SourcePosition);
+    get => GetProperty<uint>(ref _SourcePosition, GetBackstageObject()?.SourcePosition);
     set => SetProperty(ref _SourcePosition, value);
   }
   private UInt32? _SourcePosition;
@@ -75,7 +75,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.DestinationPosition))]
   public UInt32? DestinationPosition
   {
-    get => GetProperty<uint>(ref _DestinationPosition, GetBackstageElement()?.DestinationPosition);
+    get => GetProperty<uint>(ref _DestinationPosition, GetBackstageObject()?.DestinationPosition);
     set => SetProperty(ref _DestinationPosition, value);
   }
   private UInt32? _DestinationPosition;
@@ -87,7 +87,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.ParentTransitionId))]
   public string? ParentTransitionId
   {
-    get => GetProperty(ref _ParentTransitionId, GetBackstageElement()?.ParentTransitionId);
+    get => GetProperty(ref _ParentTransitionId, GetBackstageObject()?.ParentTransitionId);
     set => SetProperty(ref _ParentTransitionId, value);
   }
   private string? _ParentTransitionId;
@@ -99,7 +99,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.SiblingTransitionId))]
   public string? SiblingTransitionId
   {
-    get => GetProperty(ref _SiblingTransitionId, GetBackstageElement()?.SiblingTransitionId);
+    get => GetProperty(ref _SiblingTransitionId, GetBackstageObject()?.SiblingTransitionId);
     set => SetProperty(ref _SiblingTransitionId, value);
   }
   private string? _SiblingTransitionId;
@@ -111,7 +111,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.PresentationId))]
   public string? PresentationId
   {
-    get => GetProperty(ref _PresentationId, GetBackstageElement()?.PresentationId);
+    get => GetProperty(ref _PresentationId, GetBackstageObject()?.PresentationId);
     set => SetProperty(ref _PresentationId, value);
   }
   private string? _PresentationId;
@@ -123,7 +123,7 @@ public partial class Connection: ModelElement<DXDD.Connection>
   [OpenXmlProperty(nameof(DXDD.Connection.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

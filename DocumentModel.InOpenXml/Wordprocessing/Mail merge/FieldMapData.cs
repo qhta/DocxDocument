@@ -16,7 +16,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.MailMergeFieldType), Order = 1)]
   public MailMergeOdsoField? MailMergeFieldType
   {
-    get => GetElement<MailMergeOdsoField?, DXW.MailMergeFieldType>(ref _MailMergeFieldType, GetBackstageElement());
+    get => GetElement<MailMergeOdsoField?, DXW.MailMergeFieldType>(ref _MailMergeFieldType, GetBackstageObject());
     set => SetProperty(ref _MailMergeFieldType, value);
   }
   private MailMergeOdsoField? _MailMergeFieldType;
@@ -28,7 +28,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.Name), Order = 2)]
   public string? Name
   {
-    get => GetElement<string, DXW.Name>(ref _Name, GetBackstageElement());
+    get => GetElement<string, DXW.Name>(ref _Name, GetBackstageObject());
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -40,7 +40,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.MappedName), Order = 3)]
   public string? MappedName
   {
-    get => GetElement<string, DXW.MappedName>(ref _MappedName, GetBackstageElement());
+    get => GetElement<string, DXW.MappedName>(ref _MappedName, GetBackstageObject());
     set => SetProperty(ref _MappedName, value);
   }
   private string? _MappedName;
@@ -52,7 +52,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.ColumnIndex), Order = 4)]
   public UInt16? ColumnIndex
   {
-    get => GetElement<UInt16?, DXW.ColumnIndex>(ref _ColumnIndex, GetBackstageElement());
+    get => GetElement<UInt16?, DXW.ColumnIndex>(ref _ColumnIndex, GetBackstageObject());
     set => SetProperty(ref _ColumnIndex, value);
   }
   private UInt16? _ColumnIndex;
@@ -64,7 +64,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.LanguageId), Order = 5)]
   public string? LanguageId
   {
-    get => GetElement<string, DXW.LanguageId>(ref _LanguageId, GetBackstageElement());
+    get => GetElement<string, DXW.LanguageId>(ref _LanguageId, GetBackstageObject());
     set => SetProperty(ref _LanguageId, value);
   }
   private string? _LanguageId;
@@ -76,7 +76,7 @@ public partial class FieldMapData: ModelElement<DXW.FieldMapData>
   [OpenXmlElement(typeof(DXW.DynamicAddress), Order = 6)]
   public bool? DynamicAddress
   {
-    get => GetElement<bool?, DXW.DynamicAddress>(ref _DynamicAddress, GetBackstageElement());
+    get => GetElement<bool?, DXW.DynamicAddress>(ref _DynamicAddress, GetBackstageObject());
     set => SetProperty(ref _DynamicAddress, value);
   }
   private bool? _DynamicAddress;

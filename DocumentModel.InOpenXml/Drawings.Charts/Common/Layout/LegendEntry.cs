@@ -15,7 +15,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlProperty(nameof(DXDC.LegendEntry.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -27,7 +27,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.Delete))]
   public bool? Delete
   {
-    get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageElement());
+    get => GetElement<bool?, DXDC.Delete>(ref _Delete, GetBackstageObject());
     set => SetProperty(ref _Delete, value);
   }
   private bool? _Delete;
@@ -39,7 +39,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageElement());
+    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageObject());
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;
@@ -51,7 +51,7 @@ public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

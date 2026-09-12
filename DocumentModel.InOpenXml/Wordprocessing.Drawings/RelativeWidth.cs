@@ -15,7 +15,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  [OpenXmlProperty(nameof(DXO10WD.RelativeWidth.ObjectId))]
  public RelativeHorizontalSize? ObjectId
  {
-   get => GetProperty(ref _ObjectId, GetBackstageElement()?.ObjectId);
+   get => GetProperty(ref _ObjectId, GetBackstageObject()?.ObjectId);
    set => SetProperty(ref _ObjectId, value);
  }
  private RelativeHorizontalSize? _ObjectId;
@@ -27,7 +27,7 @@ public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
  [OpenXmlProperty(nameof(DXO10WD.RelativeWidth.PercentageWidth))]
  public string? PercentageWidth
  {
-   get => GetProperty(ref _PercentageWidth, GetBackstageElement()?.PercentageWidth);
+   get => GetProperty(ref _PercentageWidth, GetBackstageObject()?.PercentageWidth);
    set => SetProperty(ref _PercentageWidth, value);
  }
  private string? _PercentageWidth;

@@ -147,23 +147,28 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCollectionType>: M
   }
 
   /// <summary>
-  ///   Returns the OpenXml collection element instance for update operations, or null if not set.
-  /// </summary>
-  /// <returns>The OpenXml collection element instance, or null if not set.</returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    return SourceOpenXmlCompositeElement ?? (Parent as IUpdatableElement)?.GetBackstageObject(context);
-  }
-
-  /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// It can be an OpenXmlElement or any other object that represents the data source for this model.
   /// If null, no updates will be performed.
   /// </summary>
-  public override OpenXmlCollectionType? GetBackstageElement([CallerMemberName] string context = "")
+  public override OpenXmlCollectionType? GetBackstageObject([CallerMemberName] string context = "")
   {
-    return base.GetBackstageObject(context) as OpenXmlCollectionType;
+    var openXmlElement = base.GetBackstageObject(context) as OpenXmlCollectionType;
+    if (openXmlElement == null)
+    {
+      var modelItemType = this.GetType();
+      var openXmlItemTypes = OpenXmlElementMapper.GetOpenXmlElementTypes(modelItemType);
+      if (openXmlItemTypes.Length > 1)
+        throw new InvalidOperationException($"Multiple OpenXml element types found for model element type {modelItemType}.");
+      var openXmlItemType = openXmlItemTypes.First();
+      if (openXmlItemType.IsAbstract)
+        return null;
+      openXmlElement = Activator.CreateInstance(openXmlItemType) as OpenXmlCollectionType;
+      base.SetBackstageObject(openXmlElement);
+    }
+    return openXmlElement;
   }
+
 
   /// <summary>
   ///   Loads data from the specified OpenXml element into this model element collection.

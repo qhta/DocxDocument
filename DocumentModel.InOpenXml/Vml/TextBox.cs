@@ -15,7 +15,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -39,7 +39,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.Inset))]
   public string? Inset
   {
-    get => GetProperty(ref _Inset, GetBackstageElement()?.Inset);
+    get => GetProperty(ref _Inset, GetBackstageObject()?.Inset);
     set => SetProperty(ref _Inset, value);
   }
   private string? _Inset;
@@ -51,7 +51,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.SingleClick))]
   public bool? SingleClick
   {
-    get => GetProperty<bool>(ref _SingleClick, GetBackstageElement()?.SingleClick);
+    get => GetProperty<bool>(ref _SingleClick, GetBackstageObject()?.SingleClick);
     set => SetProperty(ref _SingleClick, value);
   }
   private bool? _SingleClick;

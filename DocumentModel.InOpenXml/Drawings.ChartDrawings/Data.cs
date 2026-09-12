@@ -28,7 +28,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlProperty(nameof(DXO16DCD.Data.Id))]
   public UInt32? Id
   {
-    get => GetProperty<uint>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<uint>(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -40,7 +40,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlElement(typeof(DXO16DCD.NumericDimension))]
   public NumericDimension? NumericDimension
   {
-    get => GetElement<NumericDimension?, DXO16DCD.NumericDimension>(ref _NumericDimension, GetBackstageElement());
+    get => GetElement<NumericDimension?, DXO16DCD.NumericDimension>(ref _NumericDimension, GetBackstageObject());
     set => SetProperty(ref _NumericDimension, value);
   }
   private NumericDimension? _NumericDimension;
@@ -52,7 +52,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlElement(typeof(DXO16DCD.StringDimension))]
   public StringDimension? StringDimension
   {
-    get => GetElement<StringDimension?, DXO16DCD.StringDimension>(ref _StringDimension, GetBackstageElement());
+    get => GetElement<StringDimension?, DXO16DCD.StringDimension>(ref _StringDimension, GetBackstageObject());
     set => SetProperty(ref _StringDimension, value);
   }
   private StringDimension? _StringDimension;
@@ -64,7 +64,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

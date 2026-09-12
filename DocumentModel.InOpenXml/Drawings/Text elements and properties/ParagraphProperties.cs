@@ -15,7 +15,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LeftMargin))]
   public Int32? LeftMargin
   {
-    get => GetProperty<int>(ref _LeftMargin, GetBackstageElement()?.LeftMargin);
+    get => GetProperty<int>(ref _LeftMargin, GetBackstageObject()?.LeftMargin);
     set => SetProperty(ref _LeftMargin, value);
   }
   private Int32? _LeftMargin;
@@ -27,7 +27,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.RightMargin))]
   public Int32? RightMargin
   {
-    get => GetProperty<int>(ref _RightMargin, GetBackstageElement()?.RightMargin);
+    get => GetProperty<int>(ref _RightMargin, GetBackstageObject()?.RightMargin);
     set => SetProperty(ref _RightMargin, value);
   }
   private Int32? _RightMargin;
@@ -39,7 +39,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Level))]
   public Int32? Level
   {
-    get => GetProperty<int>(ref _Level, GetBackstageElement()?.Level);
+    get => GetProperty<int>(ref _Level, GetBackstageObject()?.Level);
     set => SetProperty(ref _Level, value);
   }
   private Int32? _Level;
@@ -51,7 +51,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Indent))]
   public Int32? Indent
   {
-    get => GetProperty<int>(ref _Indent, GetBackstageElement()?.Indent);
+    get => GetProperty<int>(ref _Indent, GetBackstageObject()?.Indent);
     set => SetProperty(ref _Indent, value);
   }
   private Int32? _Indent;
@@ -63,7 +63,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Alignment))]
   public TextAlignment? Alignment
   {
-    get => GetProperty<TextAlignment>(ref _Alignment, GetBackstageElement()?.Alignment);
+    get => GetProperty<TextAlignment>(ref _Alignment, GetBackstageObject()?.Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private TextAlignment? _Alignment;
@@ -75,7 +75,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.DefaultTabSize))]
   public Int32? DefaultTabSize
   {
-    get => GetProperty<int>(ref _DefaultTabSize, GetBackstageElement()?.DefaultTabSize);
+    get => GetProperty<int>(ref _DefaultTabSize, GetBackstageObject()?.DefaultTabSize);
     set => SetProperty(ref _DefaultTabSize, value);
   }
   private Int32? _DefaultTabSize;
@@ -87,7 +87,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.RightToLeft))]
   public bool? RightToLeft
   {
-    get => GetProperty<bool>(ref _RightToLeft, GetBackstageElement()?.RightToLeft);
+    get => GetProperty<bool>(ref _RightToLeft, GetBackstageObject()?.RightToLeft);
     set => SetProperty(ref _RightToLeft, value);
   }
   private bool? _RightToLeft;
@@ -99,7 +99,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.EastAsianLineBreak))]
   public bool? EastAsianLineBreak
   {
-    get => GetProperty<bool>(ref _EastAsianLineBreak, GetBackstageElement()?.EastAsianLineBreak);
+    get => GetProperty<bool>(ref _EastAsianLineBreak, GetBackstageObject()?.EastAsianLineBreak);
     set => SetProperty(ref _EastAsianLineBreak, value);
   }
   private bool? _EastAsianLineBreak;
@@ -111,7 +111,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.FontAlignment))]
   public TextFontAlignment? FontAlignment
   {
-    get => GetProperty<TextFontAlignment>(ref _FontAlignment, GetBackstageElement()?.FontAlignment);
+    get => GetProperty<TextFontAlignment>(ref _FontAlignment, GetBackstageObject()?.FontAlignment);
     set => SetProperty(ref _FontAlignment, value);
   }
   private TextFontAlignment? _FontAlignment;
@@ -123,7 +123,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LatinLineBreak))]
   public bool? LatinLineBreak
   {
-    get => GetProperty<bool>(ref _LatinLineBreak, GetBackstageElement()?.LatinLineBreak);
+    get => GetProperty<bool>(ref _LatinLineBreak, GetBackstageObject()?.LatinLineBreak);
     set => SetProperty(ref _LatinLineBreak, value);
   }
   private bool? _LatinLineBreak;
@@ -135,7 +135,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.Height))]
   public bool? Height
   {
-    get => GetProperty<bool>(ref _Height, GetBackstageElement()?.Height);
+    get => GetProperty<bool>(ref _Height, GetBackstageObject()?.Height);
     set => SetProperty(ref _Height, value);
   }
   private bool? _Height;
@@ -147,7 +147,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.LineSpacing))]
   public LineSpacing? LineSpacing
   {
-    get => GetProperty<LineSpacing>(ref _LineSpacing, GetBackstageElement()?.LineSpacing);
+    get => GetProperty<LineSpacing>(ref _LineSpacing, GetBackstageObject()?.LineSpacing);
     set => SetProperty(ref _LineSpacing, value);
   }
   private LineSpacing? _LineSpacing;
@@ -159,7 +159,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceBefore))]
   public SpaceBefore? SpaceBefore
   {
-    get => GetProperty<SpaceBefore>(ref _SpaceBefore, GetBackstageElement()?.SpaceBefore);
+    get => GetProperty<SpaceBefore>(ref _SpaceBefore, GetBackstageObject()?.SpaceBefore);
     set => SetProperty(ref _SpaceBefore, value);
   }
   private SpaceBefore? _SpaceBefore;
@@ -171,7 +171,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlProperty(nameof(DXD.ParagraphProperties.SpaceAfter))]
   public SpaceAfter? SpaceAfter
   {
-    get => GetProperty<SpaceAfter>(ref _SpaceAfter, GetBackstageElement()?.SpaceAfter);
+    get => GetProperty<SpaceAfter>(ref _SpaceAfter, GetBackstageObject()?.SpaceAfter);
     set => SetProperty(ref _SpaceAfter, value);
   }
   private SpaceAfter? _SpaceAfter;
@@ -183,7 +183,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.AutoNumberedBullet))]
   public Boolean? AutoNumberedBullet
   {
-    get => GetElement<Boolean?, DXD.AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageObject());
     set => SetProperty(ref _AutoNumberedBullet, value);
   }
   private Boolean? _AutoNumberedBullet;
@@ -195,7 +195,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletColor))]
   public ColorType? BulletColor
   {
-    get => GetElement<ColorType, DXD.BulletColor>(ref _BulletColor, GetBackstageElement());
+    get => GetElement<ColorType, DXD.BulletColor>(ref _BulletColor, GetBackstageObject());
     set => SetProperty(ref _BulletColor, value);
   }
   private ColorType? _BulletColor;
@@ -207,7 +207,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletColorText))]
   public Boolean? BulletColorText
   {
-    get => GetElement<Boolean?, DXD.BulletColorText>(ref _BulletColorText, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.BulletColorText>(ref _BulletColorText, GetBackstageObject());
     set => SetProperty(ref _BulletColorText, value);
   }
   private Boolean? _BulletColorText;
@@ -219,7 +219,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletFont))]
   public string? BulletFont
   {
-    get => GetElement<string, DXD.BulletFont>(ref _BulletFont, GetBackstageElement());
+    get => GetElement<string, DXD.BulletFont>(ref _BulletFont, GetBackstageObject());
     set => SetProperty(ref _BulletFont, value);
   }
   private string? _BulletFont;
@@ -231,7 +231,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletFontText))]
   public Boolean? BulletFontText
   {
-    get => GetElement<Boolean?, DXD.BulletFontText>(ref _BulletFontText, GetBackstageElement());
+    get => GetElement<Boolean?, DXD.BulletFontText>(ref _BulletFontText, GetBackstageObject());
     set => SetProperty(ref _BulletFontText, value);
   }
   private Boolean? _BulletFontText;
@@ -243,7 +243,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletSizePercentage))]
   public Percentage? BulletSizePercentage
   {
-    get => GetElement<Percentage?, DXD.BulletSizePercentage>(ref _BulletSizePercentage, GetBackstageElement());
+    get => GetElement<Percentage?, DXD.BulletSizePercentage>(ref _BulletSizePercentage, GetBackstageObject());
     set => SetProperty(ref _BulletSizePercentage, value);
   }
   private Percentage? _BulletSizePercentage;
@@ -255,7 +255,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletSizePoints))]
   public CPS? BulletSizePoints
   {
-    get => GetElement<CPS, DXD.BulletSizePoints>(ref _BulletSizePoints, GetBackstageElement());
+    get => GetElement<CPS, DXD.BulletSizePoints>(ref _BulletSizePoints, GetBackstageObject());
     set => SetProperty(ref _BulletSizePoints, value);
   }
   private CPS? _BulletSizePoints;

@@ -14,7 +14,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO10D.CompatExtension))]
   public CompatExtension? CompatExtension
   {
-    get => GetElement<CompatExtension?, DXO10D.CompatExtension>(ref _CompatExtension, GetBackstageElement());
+    get => GetElement<CompatExtension?, DXO10D.CompatExtension>(ref _CompatExtension, GetBackstageObject());
     set => SetProperty(ref _CompatExtension, value);
   }
   private CompatExtension? _CompatExtension;
@@ -26,7 +26,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO13D.BackgroundProperties))]
   public BackgroundProperties? BackgroundProperties
   {
-    get => GetElement<BackgroundProperties?, DXO13D.BackgroundProperties>(ref _BackgroundProperties, GetBackstageElement());
+    get => GetElement<BackgroundProperties?, DXO13D.BackgroundProperties>(ref _BackgroundProperties, GetBackstageObject());
     set => SetProperty(ref _BackgroundProperties, value);
   }
   private BackgroundProperties? _BackgroundProperties;
@@ -38,7 +38,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO16D.CreationId))]
   public CreationId? CreationId
   {
-    get => GetElement<CreationId?, DXO16D.CreationId>(ref _CreationId, GetBackstageElement());
+    get => GetElement<CreationId?, DXO16D.CreationId>(ref _CreationId, GetBackstageObject());
     set => SetProperty(ref _CreationId, value);
   }
   private CreationId? _CreationId;
@@ -50,7 +50,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO16D.PredecessorDrawingElementReference))]
   public PredecessorDrawingElementReference? PredecessorDrawingElementReference
   {
-    get => GetElement<PredecessorDrawingElementReference?, DXO16D.PredecessorDrawingElementReference>(ref _PredecessorDrawingElementReference, GetBackstageElement());
+    get => GetElement<PredecessorDrawingElementReference?, DXO16D.PredecessorDrawingElementReference>(ref _PredecessorDrawingElementReference, GetBackstageObject());
     set => SetProperty(ref _PredecessorDrawingElementReference, value);
   }
   private PredecessorDrawingElementReference? _PredecessorDrawingElementReference;
@@ -62,7 +62,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO19D.Decorative))]
   public bool? Decorative
   {
-    get => GetElement<bool?, DXO19D.Decorative>(ref _Decorative, GetBackstageElement());
+    get => GetElement<bool?, DXO19D.Decorative>(ref _Decorative, GetBackstageObject());
     set => SetProperty(ref _Decorative, value);
   }
   private bool? _Decorative;
@@ -74,7 +74,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXO21DDC.ClassificationOutcome))]
   public ClassificationOutcome? ClassificationOutcome
   {
-    get => GetElement<ClassificationOutcome?, DXO21DDC.ClassificationOutcome>(ref _ClassificationOutcome, GetBackstageElement());
+    get => GetElement<ClassificationOutcome?, DXO21DDC.ClassificationOutcome>(ref _ClassificationOutcome, GetBackstageObject());
     set => SetProperty(ref _ClassificationOutcome, value);
   }
   private ClassificationOutcome? _ClassificationOutcome;
@@ -86,7 +86,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlElement(typeof(DXODY21SL.ScriptLink))]
   public ScriptLink? ScriptLink
   {
-    get => GetElement<ScriptLink?, DXODY21SL.ScriptLink>(ref _ScriptLink, GetBackstageElement());
+    get => GetElement<ScriptLink?, DXODY21SL.ScriptLink>(ref _ScriptLink, GetBackstageObject());
     set => SetProperty(ref _ScriptLink, value);
   }
   private ScriptLink? _ScriptLink;
@@ -98,7 +98,7 @@ public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, I
   [OpenXmlProperty(nameof(DXD.NonVisualDrawingPropertiesExtension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageElement(),"Uri");
+    get => GetProperty(ref _Uri, GetBackstageObject(),"Uri");
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

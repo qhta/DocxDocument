@@ -16,7 +16,7 @@ public partial class AttachedSchema : ModelElement<DXW.AttachedSchema>
   [OpenXmlProperty(nameof(DXW.AttachedSchema.Val))]
   public string? Uri
   {
-    get => GetProperty(ref _Uri, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Uri, GetBackstageObject()?.Val);
     set => SetProperty(ref _Uri, value);
   }
   private string? _Uri;

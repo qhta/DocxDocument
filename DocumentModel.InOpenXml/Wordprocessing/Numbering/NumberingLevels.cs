@@ -40,18 +40,18 @@ public class NumberingLevels : ModelElementCollection<NumberingLevel, DXW.Abstra
     set => SetParent(value);
   }
 
-  /// <summary>
-  /// Retrieves the updatable abstract numbering element associated with the current numbering instance, if available.
-  /// </summary>
-  /// <remarks>This method returns the updatable element from the underlying numbering object. Ensure that the
-  /// numbering instance is not <see langword="null"/> before calling this method to avoid unexpected <see 
-  ///langword="null"/> results.</remarks>
-  /// <returns>An instance of <see cref = "DXW.AbstractNum"/> representing the updatable abstract numbering element, or <see 
-  ///langword="null"/> if no such element exists.</returns>
-  public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    return Numbering?.GetBackstageObject(context) as DXW.AbstractNum;
-  }
+  ///// <summary>
+  ///// Retrieves the updatable abstract numbering element associated with the current numbering instance, if available.
+  ///// </summary>
+  ///// <remarks>This method returns the updatable element from the underlying numbering object. Ensure that the
+  ///// numbering instance is not <see langword="null"/> before calling this method to avoid unexpected <see 
+  /////langword="null"/> results.</remarks>
+  ///// <returns>An instance of <see cref = "DXW.AbstractNum"/> representing the updatable abstract numbering element, or <see 
+  /////langword="null"/> if no such element exists.</returns>
+  //public override DX.OpenXmlElement? GetBackstageObject([CallerMemberName] string context = "")
+  //{
+  //  return Numbering?.GetBackstageObject(context) as DXW.AbstractNum;
+  //}
 
   /// <summary>
   /// Updates the levels of the specified numbering definition by removing all existing levels and adding new levels

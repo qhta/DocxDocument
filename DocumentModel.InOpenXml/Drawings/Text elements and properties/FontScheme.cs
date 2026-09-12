@@ -6,7 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.FontScheme))]
 [DataContract]
 [XmlRoot("FontScheme", Namespace = "DocumentModel.Drawings")]
-public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElement
+public partial class FontScheme: ModelElement<DXD.FontScheme>
 {
   /// <summary>
   ///   Name of the font scheme.
@@ -16,7 +16,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   [XmlAttribute("name")]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -28,7 +28,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   [OpenXmlProperty(nameof(DXD.FontScheme.MajorFont))]
   public MajorFont? MajorFont
   {
-    get => GetProperty<MajorFont>(ref _MajorFont, GetBackstageElement()?.MajorFont);
+    get => GetProperty<MajorFont>(ref _MajorFont, GetBackstageObject()?.MajorFont);
     set => SetProperty(ref _MajorFont, value);
   }
   private MajorFont? _MajorFont;
@@ -40,7 +40,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   [OpenXmlProperty(nameof(DXD.FontScheme.MinorFont))]
   public MinorFont? MinorFont
   {
-    get => GetProperty<MinorFont>(ref _MinorFont, GetBackstageElement()?.MinorFont);
+    get => GetProperty<MinorFont>(ref _MinorFont, GetBackstageObject()?.MinorFont);
     set => SetProperty(ref _MinorFont, value);
   }
   private MinorFont? _MinorFont;
@@ -52,7 +52,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>, IExtendableElemen
   [OpenXmlProperty(nameof(DXD.FontScheme.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageElement()?.ExtensionList);
+    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

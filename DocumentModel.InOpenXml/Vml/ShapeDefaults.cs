@@ -15,7 +15,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.MaxShapeId))]
   public Int64? MaxShapeId
   {
-    get => GetProperty<Int64>(ref _MaxShapeId, GetBackstageElement()?.MaxShapeId);
+    get => GetProperty<Int64>(ref _MaxShapeId, GetBackstageObject()?.MaxShapeId);
     set => SetProperty(ref _MaxShapeId, value);
   }
   private Int64? _MaxShapeId;
@@ -27,7 +27,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Style))]
   public string? Style
   {
-    get => GetProperty(ref _Style, GetBackstageElement()?.Style);
+    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private string? _Style;
@@ -39,7 +39,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.BeFilled))]
   public bool? BeFilled
   {
-    get => GetProperty<bool>(ref _BeFilled, GetBackstageElement()?.BeFilled);
+    get => GetProperty<bool>(ref _BeFilled, GetBackstageObject()?.BeFilled);
     set => SetProperty(ref _BeFilled, value);
   }
   private bool? _BeFilled;
@@ -51,7 +51,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.FillColor))]
   public DMV.VmlColor? FillColor
   {
-    get => GetProperty<DMV.VmlColor>(ref _FillColor, GetBackstageElement()?.FillColor);
+    get => GetProperty<DMV.VmlColor>(ref _FillColor, GetBackstageObject()?.FillColor);
     set => SetProperty(ref _FillColor, value);
   }
   private DMV.VmlColor? _FillColor;
@@ -63,7 +63,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.IsStroke))]
   public bool? IsStroke
   {
-    get => GetProperty<bool>(ref _IsStroke, GetBackstageElement()?.IsStroke);
+    get => GetProperty<bool>(ref _IsStroke, GetBackstageObject()?.IsStroke);
     set => SetProperty(ref _IsStroke, value);
   }
   private bool? _IsStroke;
@@ -75,7 +75,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.StrokeColor))]
   public DMV.VmlColor? StrokeColor
   {
-    get => GetProperty<DMV.VmlColor>(ref _StrokeColor, GetBackstageElement()?.StrokeColor);
+    get => GetProperty<DMV.VmlColor>(ref _StrokeColor, GetBackstageObject()?.StrokeColor);
     set => SetProperty(ref _StrokeColor, value);
   }
   private DMV.VmlColor? _StrokeColor;
@@ -87,7 +87,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowInCell))]
   public bool? AllowInCell
   {
-    get => GetProperty<bool>(ref _AllowInCell, GetBackstageElement()?.AllowInCell);
+    get => GetProperty<bool>(ref _AllowInCell, GetBackstageObject()?.AllowInCell);
     set => SetProperty(ref _AllowInCell, value);
   }
   private bool? _AllowInCell;
@@ -99,7 +99,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.AllowOverlap))]
   public bool? AllowOverlap
   {
-    get => GetProperty<bool>(ref _AllowOverlap, GetBackstageElement()?.AllowOverlap);
+    get => GetProperty<bool>(ref _AllowOverlap, GetBackstageObject()?.AllowOverlap);
     set => SetProperty(ref _AllowOverlap, value);
   }
   private bool? _AllowOverlap;
@@ -111,7 +111,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.InsetMode))]
   public InsetMargin? InsetMode
   {
-    get => GetProperty<InsetMargin>(ref _InsetMode, GetBackstageElement()?.InsetMode);
+    get => GetProperty<InsetMargin>(ref _InsetMode, GetBackstageObject()?.InsetMode);
     set => SetProperty(ref _InsetMode, value);
   }
   private InsetMargin? _InsetMode;
@@ -124,7 +124,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Fill))]
   public Fill? Fill
   {
-    get => GetProperty<Fill>(ref _Fill, GetBackstageElement()?.Fill);
+    get => GetProperty<Fill>(ref _Fill, GetBackstageObject()?.Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -136,7 +136,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ImageData))]
   public ImageData? ImageData
   {
-    get => GetProperty<ImageData>(ref _ImageData, GetBackstageElement()?.ImageData);
+    get => GetProperty<ImageData>(ref _ImageData, GetBackstageObject()?.ImageData);
     set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
@@ -148,7 +148,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Stroke))]
   public Stroke? Stroke
   {
-    get => GetProperty<Stroke>(ref _Stroke, GetBackstageElement()?.Stroke);
+    get => GetProperty<Stroke>(ref _Stroke, GetBackstageObject()?.Stroke);
     set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
@@ -160,7 +160,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.TextBox))]
   public TextBox? TextBox
   {
-    get => GetProperty<TextBox>(ref _TextBox, GetBackstageElement()?.TextBox);
+    get => GetProperty<TextBox>(ref _TextBox, GetBackstageObject()?.TextBox);
     set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
@@ -172,7 +172,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Shadow))]
   public Shadow? Shadow
   {
-    get => GetProperty<Shadow>(ref _Shadow, GetBackstageElement()?.Shadow);
+    get => GetProperty<Shadow>(ref _Shadow, GetBackstageObject()?.Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
@@ -184,7 +184,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Skew))]
   public Skew? Skew
   {
-    get => GetProperty<Skew>(ref _Skew, GetBackstageElement()?.Skew);
+    get => GetProperty<Skew>(ref _Skew, GetBackstageObject()?.Skew);
     set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
@@ -196,7 +196,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extrusion))]
   public Extrusion? Extrusion
   {
-    get => GetProperty<Extrusion>(ref _Extrusion, GetBackstageElement()?.Extrusion);
+    get => GetProperty<Extrusion>(ref _Extrusion, GetBackstageObject()?.Extrusion);
     set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
@@ -208,7 +208,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Callout))]
   public Callout? Callout
   {
-    get => GetProperty<Callout>(ref _Callout, GetBackstageElement()?.Callout);
+    get => GetProperty<Callout>(ref _Callout, GetBackstageObject()?.Callout);
     set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
@@ -220,7 +220,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Lock))]
   public Lock? Lock
   {
-    get => GetProperty<Lock>(ref _Lock, GetBackstageElement()?.Lock);
+    get => GetProperty<Lock>(ref _Lock, GetBackstageObject()?.Lock);
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -232,7 +232,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMostRecentlyUsed))]
   public ColorMostRecentlyUsed? ColorMostRecentlyUsed
   {
-    get => GetProperty<ColorMostRecentlyUsed>(ref _ColorMostRecentlyUsed, GetBackstageElement()?.ColorMostRecentlyUsed);
+    get => GetProperty<ColorMostRecentlyUsed>(ref _ColorMostRecentlyUsed, GetBackstageObject()?.ColorMostRecentlyUsed);
     set => SetProperty(ref _ColorMostRecentlyUsed, value);
   }
   private ColorMostRecentlyUsed? _ColorMostRecentlyUsed;
@@ -244,7 +244,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.ColorMenu))]
   public ColorMenu? ColorMenu
   {
-    get => GetProperty<ColorMenu>(ref _ColorMenu, GetBackstageElement()?.ColorMenu);
+    get => GetProperty<ColorMenu>(ref _ColorMenu, GetBackstageObject()?.ColorMenu);
     set => SetProperty(ref _ColorMenu, value);
   }
   private ColorMenu? _ColorMenu;
@@ -256,7 +256,7 @@ public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
   [OpenXmlProperty(nameof(DXVO.ShapeDefaults.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
+    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;

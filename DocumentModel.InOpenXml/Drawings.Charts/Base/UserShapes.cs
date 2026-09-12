@@ -26,7 +26,7 @@ public partial class UserShapes: ModelElement<DXDC.UserShapes>
   [OpenXmlElement(typeof(DXDCD.RelativeAnchorSize))]
   public RelativeAnchorSize? RelativeAnchorSize
   {
-    get => GetElement<RelativeAnchorSize, DXDCD.RelativeAnchorSize>(ref _RelativeAnchorSize, GetBackstageElement());
+    get => GetElement<RelativeAnchorSize, DXDCD.RelativeAnchorSize>(ref _RelativeAnchorSize, GetBackstageObject());
     set => SetProperty(ref _RelativeAnchorSize, value);
   }
   private RelativeAnchorSize? _RelativeAnchorSize;
@@ -38,7 +38,7 @@ public partial class UserShapes: ModelElement<DXDC.UserShapes>
   [OpenXmlElement(typeof(DXDCD.AbsoluteAnchorSize))]
   public AbsoluteAnchorSize? AbsoluteAnchorSize
   {
-    get => GetElement<AbsoluteAnchorSize, DXDCD.AbsoluteAnchorSize>(ref _AbsoluteAnchorSize, GetBackstageElement());
+    get => GetElement<AbsoluteAnchorSize, DXDCD.AbsoluteAnchorSize>(ref _AbsoluteAnchorSize, GetBackstageObject());
     set => SetProperty(ref _AbsoluteAnchorSize, value);
   }
   private AbsoluteAnchorSize? _AbsoluteAnchorSize;

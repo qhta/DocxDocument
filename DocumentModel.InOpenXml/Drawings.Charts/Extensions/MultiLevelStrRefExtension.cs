@@ -15,7 +15,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
   [OpenXmlElement(typeof(DXO13DC.FullReference))]
  public FullReference? FullReference
  {
-   get => GetElement<FullReference?, DXO13DC.FullReference>(ref _FullReference, GetBackstageElement());
+   get => GetElement<FullReference?, DXO13DC.FullReference>(ref _FullReference, GetBackstageObject());
    set => SetProperty(ref _FullReference, value);
  }
  private FullReference? _FullReference;
@@ -27,7 +27,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
   [OpenXmlElement(typeof(DXO13DC.LevelReference))]
  public LevelReference? LevelReference
  {
-   get => GetElement<LevelReference?, DXO13DC.LevelReference>(ref _LevelReference, GetBackstageElement());
+   get => GetElement<LevelReference?, DXO13DC.LevelReference>(ref _LevelReference, GetBackstageObject());
    set => SetProperty(ref _LevelReference, value);
  }
  private LevelReference? _LevelReference;
@@ -39,7 +39,7 @@ public partial class MultiLevelStrRefExtension : Extension<DXDC.MultiLvlStrRefEx
   [OpenXmlElement(typeof(DXO13DC.FormulaReference))]
  public FormulaReference? FormulaReference
  {
-   get => GetElement<FormulaReference?, DXO13DC.FormulaReference>(ref _FormulaReference, GetBackstageElement());
+   get => GetElement<FormulaReference?, DXO13DC.FormulaReference>(ref _FormulaReference, GetBackstageObject());
    set => SetProperty(ref _FormulaReference, value);
  }
  private FormulaReference? _FormulaReference;

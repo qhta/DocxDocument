@@ -16,7 +16,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   [OpenXmlProperty(nameof(DXD.HyperlinkOnHover.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageElement()?.HyperlinkSound);
+    get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageObject()?.HyperlinkSound);
     set => SetProperty(ref _HyperlinkSound, value);
   }
   private EmbeddedWavAudioFileType? _HyperlinkSound;
@@ -28,7 +28,7 @@ public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExt
   [OpenXmlProperty(nameof(DXD.HyperlinkOnHover.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
-    get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageElement()?.HyperlinkExtensionList);
+    get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageObject()?.HyperlinkExtensionList);
     set => SetProperty(ref _HyperlinkExtensionList, value);
   }
   private HyperlinkExtensionList? _HyperlinkExtensionList;

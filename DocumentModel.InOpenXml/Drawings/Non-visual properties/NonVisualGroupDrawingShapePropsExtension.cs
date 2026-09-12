@@ -27,7 +27,7 @@ public partial class
   [OpenXmlProperty(nameof(DXD.NonVisualGroupDrawingShapePropsExtension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
+    get => GetProperty<UriString>(ref _Uri, GetBackstageObject()?.Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

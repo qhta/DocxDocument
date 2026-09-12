@@ -7,7 +7,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [DataContract]
 [XmlRoot("NonVisualConnectionShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class
-  NonVisualConnectionShapeProperties: ModelElement<DXDCD.NonVisualConnectionShapeProperties> //, IExtendableElement
+  NonVisualConnectionShapeProperties: ModelElement<DXDCD.NonVisualConnectionShapeProperties> //
 {
   /// <summary>
   /// Specifies locking options that restrict editing or manipulation of the connection shape.
@@ -16,7 +16,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.ConnectionShapeLocks))]
   public ConnectionShapeLocks? ConnectionShapeLocks
   {
-    get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageElement()?.ConnectionShapeLocks);
+    get => GetProperty<ConnectionShapeLocks>(ref _ConnectionShapeLocks, GetBackstageObject()?.ConnectionShapeLocks);
     set => SetProperty(ref _ConnectionShapeLocks, value);
   }
   private ConnectionShapeLocks? _ConnectionShapeLocks;
@@ -28,7 +28,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.StartConnection))]
   public ConnectionType? StartConnection
   {
-    get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageElement()?.StartConnection);
+    get => GetProperty<ConnectionType>(ref _StartConnection, GetBackstageObject()?.StartConnection);
     set => SetProperty(ref _StartConnection, value);
   }
   private ConnectionType? _StartConnection;
@@ -40,7 +40,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDCD.NonVisualConnectionShapeProperties.EndConnection))]
   public ConnectionType? EndConnection
   {
-    get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageElement()?.EndConnection);
+    get => GetProperty<ConnectionType>(ref _EndConnection, GetBackstageObject()?.EndConnection);
     set => SetProperty(ref _EndConnection, value);
   }
   private ConnectionType? _EndConnection;

@@ -16,7 +16,7 @@ public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITabl
   [OpenXmlProperty(nameof(DXW.AltChunk.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -28,7 +28,7 @@ public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITabl
   [OpenXmlProperty(nameof(DXW.AltChunk.AltChunkProperties))]
   public AltChunkProperties? AltChunkProperties
   {
-    get => GetProperty<AltChunkProperties>(ref _AltChunkProperties, GetBackstageElement()?.AltChunkProperties);
+    get => GetProperty<AltChunkProperties>(ref _AltChunkProperties, GetBackstageObject()?.AltChunkProperties);
     set => SetProperty(ref _AltChunkProperties, value);
   }
   private AltChunkProperties? _AltChunkProperties;

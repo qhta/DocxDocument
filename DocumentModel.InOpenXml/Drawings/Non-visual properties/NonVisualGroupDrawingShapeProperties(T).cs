@@ -12,7 +12,7 @@ public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelEle
   [OpenXmlProperty(nameof(DXOD.NonVisualGroupDrawingShapeProperties.GroupShapeLocks))]
   public GroupShapeLocks? GroupShapeLocks
   {
-    get => GetProperty(ref _GroupShapeLocks, GetBackstageElement()?.GroupShapeLocks);
+    get => GetProperty(ref _GroupShapeLocks, GetBackstageObject()?.GroupShapeLocks);
     set => SetProperty(ref _GroupShapeLocks, value);
   }
   private GroupShapeLocks? _GroupShapeLocks;
@@ -24,7 +24,7 @@ public abstract partial class NonVisualGroupDrawingShapeProperties<T> : ModelEle
   [OpenXmlProperty(nameof(DXOD.NonVisualGroupDrawingShapeProperties.NonVisualGroupDrawingShapePropsExtensionList))]
   public NonVisualGroupDrawingShapePropsExtensionList? NonVisualGroupDrawingShapePropsExtensionList
   {
-    get => GetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, GetBackstageElement()?.NonVisualGroupDrawingShapePropsExtensionList);
+    get => GetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, GetBackstageObject()?.NonVisualGroupDrawingShapePropsExtensionList);
     set => SetProperty(ref _NonVisualGroupDrawingShapePropsExtensionList, value);
   }
   private NonVisualGroupDrawingShapePropsExtensionList? _NonVisualGroupDrawingShapePropsExtensionList;

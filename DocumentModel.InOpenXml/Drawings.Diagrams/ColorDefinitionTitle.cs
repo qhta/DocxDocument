@@ -15,7 +15,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   [OpenXmlProperty(nameof(DXDD.ColorDefinitionTitle.Language))]
   public string? Language
   {
-    get => GetProperty(ref _Language, GetBackstageElement()?.Language);
+    get => GetProperty(ref _Language, GetBackstageObject()?.Language);
     set => SetProperty(ref _Language, value);
   }
   private string? _Language;
@@ -27,7 +27,7 @@ public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitl
   [OpenXmlProperty(nameof(DXDD.ColorDefinitionTitle.Val))]
   public string? Val
   {
-    get => GetProperty(ref _Val, GetBackstageElement()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private string? _Val;

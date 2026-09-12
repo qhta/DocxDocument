@@ -9,7 +9,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXOD.GroupShapeProperties))]
 [DataContract]
 [XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapeProperties>, IExtendableElement
+public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapeProperties>
 {
   /// <summary>
   /// The black and white rendering mode for the group shape, specifying how it appears when displayed or printed in monochrome.
@@ -18,7 +18,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageElement()?.BlackWhiteMode);
+    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
@@ -30,7 +30,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlProperty(nameof(DXOD.GroupShapeProperties.TransformGroup))]
   public TransformGroup? TransformGroup
   {
-    get => GetProperty<TransformGroup>(ref _TransformGroup, GetBackstageElement()?.TransformGroup);
+    get => GetProperty<TransformGroup>(ref _TransformGroup, GetBackstageObject()?.TransformGroup);
     set => SetProperty(ref _TransformGroup, value);
   }
   private TransformGroup? _TransformGroup;
@@ -42,7 +42,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageElement());
+    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageObject());
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -54,7 +54,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageElement());
+    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageObject());
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -66,7 +66,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageElement());
+    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageObject());
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
@@ -78,7 +78,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageElement());
+    get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
     set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
@@ -90,7 +90,7 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

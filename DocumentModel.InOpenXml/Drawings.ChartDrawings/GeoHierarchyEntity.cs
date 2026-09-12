@@ -37,7 +37,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityName))]
   public string? EntityName
   {
-    get => GetProperty(ref _EntityName, GetBackstageElement()?.EntityName);
+    get => GetProperty(ref _EntityName, GetBackstageObject()?.EntityName);
     set => SetProperty(ref _EntityName, value);
   }
   private string? _EntityName;
@@ -49,7 +49,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityId))]
   public string? EntityId
   {
-    get => GetProperty(ref _EntityId, GetBackstageElement()?.EntityId);
+    get => GetProperty(ref _EntityId, GetBackstageObject()?.EntityId);
     set => SetProperty(ref _EntityId, value);
   }
   private string? _EntityId;
@@ -61,7 +61,7 @@ public partial class GeoHierarchyEntity : ModelElement<DXO16DCD.GeoHierarchyEnti
   [OpenXmlProperty(nameof(DXO16DCD.GeoHierarchyEntity.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageElement()?.EntityType);
+    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageObject()?.EntityType);
     set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;

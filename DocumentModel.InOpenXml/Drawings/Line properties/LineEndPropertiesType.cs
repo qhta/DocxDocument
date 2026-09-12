@@ -14,7 +14,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Type))]
  public LineEndType? Type
  {
-   get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+   get => GetProperty(ref _Type, GetBackstageObject()?.Type);
    set => SetProperty(ref _Type, value);
  }
  private LineEndType? _Type;
@@ -26,7 +26,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Width))]
  public LineEndWidth? Width
  {
-   get => GetProperty(ref _Width, GetBackstageElement()?.Width);
+   get => GetProperty(ref _Width, GetBackstageObject()?.Width);
    set => SetProperty(ref _Width, value);
  }
  private LineEndWidth? _Width;
@@ -38,7 +38,7 @@ public partial class LineEndPropertiesType : ModelElement<DXD.LineEndPropertiesT
  [OpenXmlProperty(nameof(DXD.LineEndPropertiesType.Length))]
  public LineEndLength? Length
  {
-   get => GetProperty(ref _Length, GetBackstageElement()?.Length);
+   get => GetProperty(ref _Length, GetBackstageObject()?.Length);
    set => SetProperty(ref _Length, value);
  }
  private LineEndLength? _Length;

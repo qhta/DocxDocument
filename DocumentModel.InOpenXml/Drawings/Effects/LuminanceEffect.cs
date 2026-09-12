@@ -14,7 +14,7 @@ public partial class LuminanceEffect : ModelElement<DXD.LuminanceEffect>
   [OpenXmlProperty(nameof(DXD.LuminanceEffect.Brightness))]
   public Int32? Brightness
   {
-    get => GetProperty(ref _Brightness, GetBackstageElement()?.Brightness);
+    get => GetProperty(ref _Brightness, GetBackstageObject()?.Brightness);
     set => SetProperty(ref _Brightness, value);
   }
   private Int32? _Brightness;
@@ -26,7 +26,7 @@ public partial class LuminanceEffect : ModelElement<DXD.LuminanceEffect>
   [OpenXmlProperty(nameof(DXD.LuminanceEffect.Contrast))]
   public Int32? Contrast
   {
-    get => GetProperty(ref _Contrast, GetBackstageElement()?.Contrast);
+    get => GetProperty(ref _Contrast, GetBackstageObject()?.Contrast);
     set => SetProperty(ref _Contrast, value);
   }
   private Int32? _Contrast;

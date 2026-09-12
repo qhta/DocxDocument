@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ExtraColorSchemeList))]
 [DataContract]
 [XmlRoot("ExtraColorSchemeList", Namespace = "DocumentModel.Drawings")]
-public partial class ExtraColorSchemeList : ModelElementCollection<ExtraColorScheme, DXD.ExtraColorSchemeList, DXD.ExtraColorScheme>, IExtendableElement
+public partial class ExtraColorSchemeList : ModelElementCollection<ExtraColorScheme, DXD.ExtraColorSchemeList, DXD.ExtraColorScheme>
 {
  /// <summary>
  /// List of extensions associated with the extra color scheme list.

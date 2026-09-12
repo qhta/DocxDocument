@@ -15,7 +15,7 @@ public partial class FilteredCategoryTitle : ModelElement<DXO13DC.FilteredCatego
  [OpenXmlProperty(nameof(DXO13DC.FilteredCategoryTitle.AxisDataSourceType))]
  public AxisDataSourceType? AxisDataSourceType
  {
-   get => GetProperty(ref _AxisDataSourceType, GetBackstageElement()?.AxisDataSourceType);
+   get => GetProperty(ref _AxisDataSourceType, GetBackstageObject()?.AxisDataSourceType);
    set => SetProperty(ref _AxisDataSourceType, value);
  }
  private AxisDataSourceType? _AxisDataSourceType;

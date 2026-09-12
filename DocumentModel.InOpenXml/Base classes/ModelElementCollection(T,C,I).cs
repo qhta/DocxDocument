@@ -99,13 +99,14 @@ public abstract class ModelElementCollection<ItemType, OpenXmlCompositeElement, 
           var itemBackstage = item.GetBackstageObject();
           if (itemBackstage == null)
           {
-            itemBackstage = item.GetBackstageElement();
+            itemBackstage = item.GetBackstageObject();
             if (itemBackstage != null)
               item.UpdateData(itemBackstage, context);
           }
           if (itemBackstage is OpenXmlItemType openXmlElement)
           {
-            openXmlCompositeElement.AppendChild(openXmlElement);
+            if (openXmlElement.Parent!= openXmlCompositeElement)
+              openXmlCompositeElement.AppendChild(openXmlElement);
             itemsAdded++;
           }
         }

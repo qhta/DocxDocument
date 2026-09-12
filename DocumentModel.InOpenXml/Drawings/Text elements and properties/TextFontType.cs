@@ -16,7 +16,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [XmlAttribute("typeface")]
   public string? Typeface
   {
-    get => GetProperty(ref _typeface, GetBackstageElement()?.Typeface);
+    get => GetProperty(ref _typeface, GetBackstageObject()?.Typeface);
     set => SetProperty(ref _typeface, value);
   }
   private string? _typeface;
@@ -28,7 +28,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.Panose))]
   public HexBinary? Panose
   {
-    get => GetProperty<HexBinary>(ref _Panose, GetBackstageElement()?.Panose);
+    get => GetProperty<HexBinary>(ref _Panose, GetBackstageObject()?.Panose);
     set => SetProperty(ref _Panose, value);
   }
   private HexBinary? _Panose;
@@ -40,7 +40,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.PitchFamily))]
   public HexByte? Pitch
   {
-    get => GetProperty<HexByte>(ref _pitch, GetBackstageElement()?.PitchFamily);
+    get => GetProperty<HexByte>(ref _pitch, GetBackstageObject()?.PitchFamily);
     set => SetProperty(ref _pitch, value);
   }
   private HexByte? _pitch;
@@ -52,7 +52,7 @@ public partial class TextFontType: ModelElement<DXD.TextFontType>
   [OpenXmlProperty(nameof(DXD.TextFontType.CharacterSet))]
   public HexByte? Charset
   {
-    get => GetProperty<HexByte>(ref _charset, GetBackstageElement()?.CharacterSet);
+    get => GetProperty<HexByte>(ref _charset, GetBackstageObject()?.CharacterSet);
     set => SetProperty(ref _charset, value);
   }
   private HexByte? _charset;

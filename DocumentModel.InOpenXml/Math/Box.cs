@@ -18,7 +18,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Box.BoxProperties))]
   public BoxProperties? BoxProperties
   {
-    get => GetProperty<BoxProperties>(ref _BoxProperties, GetBackstageElement()?.BoxProperties);
+    get => GetProperty<BoxProperties>(ref _BoxProperties, GetBackstageObject()?.BoxProperties);
     set => SetProperty(ref _BoxProperties, value);
   }
   private BoxProperties? _BoxProperties;
@@ -30,7 +30,7 @@ public partial class Box: ModelElement<DXM.Box>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.Box.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;

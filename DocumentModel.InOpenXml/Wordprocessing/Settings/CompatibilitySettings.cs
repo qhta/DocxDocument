@@ -48,7 +48,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseSingleBorderForContiguousCells))]
   public bool? UseSingleBorderForContiguousCells
   {
-    get => GetElement<bool?, DXW.UseSingleBorderForContiguousCells>(ref _UseSingleBorderForContiguousCells, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseSingleBorderForContiguousCells>(ref _UseSingleBorderForContiguousCells, GetBackstageObject());
     set => SetProperty(ref _UseSingleBorderForContiguousCells, value);
   }
   private bool? _UseSingleBorderForContiguousCells;
@@ -60,7 +60,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.WordPerfectJustification))]
   public bool? WordPerfectJustification
   {
-    get => GetElement<bool?, DXW.WordPerfectJustification>(ref _WordPerfectJustification, GetBackstageElement());
+    get => GetElement<bool?, DXW.WordPerfectJustification>(ref _WordPerfectJustification, GetBackstageObject());
     set => SetProperty(ref _WordPerfectJustification, value);
   }
   private bool? _WordPerfectJustification;
@@ -72,7 +72,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.NoTabHangIndent))]
   public bool? NoTabHangIndent
   {
-    get => GetElement<bool?, DXW.NoTabHangIndent>(ref _NoTabHangIndent, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoTabHangIndent>(ref _NoTabHangIndent, GetBackstageObject());
     set => SetProperty(ref _NoTabHangIndent, value);
   }
   private bool? _NoTabHangIndent;
@@ -84,7 +84,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.NoLeading))]
   public bool? NoLeading
   {
-    get => GetElement<bool?, DXW.NoLeading>(ref _NoLeading, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoLeading>(ref _NoLeading, GetBackstageObject());
     set => SetProperty(ref _NoLeading, value);
   }
   private bool? _NoLeading;
@@ -96,7 +96,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SpaceForUnderline))]
   public bool? SpaceForUnderline
   {
-    get => GetElement<bool?, DXW.SpaceForUnderline>(ref _SpaceForUnderline, GetBackstageElement());
+    get => GetElement<bool?, DXW.SpaceForUnderline>(ref _SpaceForUnderline, GetBackstageObject());
     set => SetProperty(ref _SpaceForUnderline, value);
   }
   private bool? _SpaceForUnderline;
@@ -108,7 +108,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.NoColumnBalance))]
   public bool? NoColumnBalance
   {
-    get => GetElement<bool?, DXW.NoColumnBalance>(ref _NoColumnBalance, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoColumnBalance>(ref _NoColumnBalance, GetBackstageObject());
     set => SetProperty(ref _NoColumnBalance, value);
   }
   private bool? _NoColumnBalance;
@@ -120,7 +120,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.BalanceSingleByteDoubleByteWidth))]
   public bool? BalanceSingleByteDoubleByteWidth
   {
-    get => GetElement<bool?, DXW.BalanceSingleByteDoubleByteWidth>(ref _BalanceSingleByteDoubleByteWidth, GetBackstageElement());
+    get => GetElement<bool?, DXW.BalanceSingleByteDoubleByteWidth>(ref _BalanceSingleByteDoubleByteWidth, GetBackstageObject());
     set => SetProperty(ref _BalanceSingleByteDoubleByteWidth, value);
   }
   private bool? _BalanceSingleByteDoubleByteWidth;
@@ -132,7 +132,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.NoExtraLineSpacing))]
   public bool? NoExtraLineSpacing
   {
-    get => GetElement<bool?, DXW.NoExtraLineSpacing>(ref _NoExtraLineSpacing, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoExtraLineSpacing>(ref _NoExtraLineSpacing, GetBackstageObject());
     set => SetProperty(ref _NoExtraLineSpacing, value);
   }
   private bool? _NoExtraLineSpacing;
@@ -144,7 +144,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotLeaveBackslashAlone))]
   public bool? DoNotLeaveBackslashAlone
   {
-    get => GetElement<bool?, DXW.DoNotLeaveBackslashAlone>(ref _DoNotLeaveBackslashAlone, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotLeaveBackslashAlone>(ref _DoNotLeaveBackslashAlone, GetBackstageObject());
     set => SetProperty(ref _DoNotLeaveBackslashAlone, value);
   }
   private bool? _DoNotLeaveBackslashAlone;
@@ -156,7 +156,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UnderlineTrailingSpaces))]
   public bool? UnderlineTrailingSpaces
   {
-    get => GetElement<bool?, DXW.UnderlineTrailingSpaces>(ref _UnderlineTrailingSpaces, GetBackstageElement());
+    get => GetElement<bool?, DXW.UnderlineTrailingSpaces>(ref _UnderlineTrailingSpaces, GetBackstageObject());
     set => SetProperty(ref _UnderlineTrailingSpaces, value);
   }
   private bool? _UnderlineTrailingSpaces;
@@ -168,7 +168,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotExpandShiftReturn))]
   public bool? DoNotExpandShiftReturn
   {
-    get => GetElement<bool?, DXW.DoNotExpandShiftReturn>(ref _DoNotExpandShiftReturn, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotExpandShiftReturn>(ref _DoNotExpandShiftReturn, GetBackstageObject());
     set => SetProperty(ref _DoNotExpandShiftReturn, value);
   }
   private bool? _DoNotExpandShiftReturn;
@@ -180,7 +180,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SpacingInWholePoints))]
   public bool? SpacingInWholePoints
   {
-    get => GetElement<bool?, DXW.SpacingInWholePoints>(ref _SpacingInWholePoints, GetBackstageElement());
+    get => GetElement<bool?, DXW.SpacingInWholePoints>(ref _SpacingInWholePoints, GetBackstageObject());
     set => SetProperty(ref _SpacingInWholePoints, value);
   }
   private bool? _SpacingInWholePoints;
@@ -192,7 +192,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.LineWrapLikeWord6))]
   public bool? LineWrapLikeWord6
   {
-    get => GetElement<bool?, DXW.LineWrapLikeWord6>(ref _LineWrapLikeWord6, GetBackstageElement());
+    get => GetElement<bool?, DXW.LineWrapLikeWord6>(ref _LineWrapLikeWord6, GetBackstageObject());
     set => SetProperty(ref _LineWrapLikeWord6, value);
   }
   private bool? _LineWrapLikeWord6;
@@ -204,7 +204,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.PrintBodyTextBeforeHeader))]
   public bool? PrintBodyTextBeforeHeader
   {
-    get => GetElement<bool?, DXW.PrintBodyTextBeforeHeader>(ref _PrintBodyTextBeforeHeader, GetBackstageElement());
+    get => GetElement<bool?, DXW.PrintBodyTextBeforeHeader>(ref _PrintBodyTextBeforeHeader, GetBackstageObject());
     set => SetProperty(ref _PrintBodyTextBeforeHeader, value);
   }
   private bool? _PrintBodyTextBeforeHeader;
@@ -216,7 +216,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.PrintColorBlackWhite))]
   public bool? PrintColorBlackWhite
   {
-    get => GetElement<bool?, DXW.PrintColorBlackWhite>(ref _PrintColorBlackWhite, GetBackstageElement());
+    get => GetElement<bool?, DXW.PrintColorBlackWhite>(ref _PrintColorBlackWhite, GetBackstageObject());
     set => SetProperty(ref _PrintColorBlackWhite, value);
   }
   private bool? _PrintColorBlackWhite;
@@ -228,7 +228,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.WordPerfectSpaceWidth))]
   public bool? WordPerfectSpaceWidth
   {
-    get => GetElement<bool?, DXW.WordPerfectSpaceWidth>(ref _WordPerfectSpaceWidth, GetBackstageElement());
+    get => GetElement<bool?, DXW.WordPerfectSpaceWidth>(ref _WordPerfectSpaceWidth, GetBackstageObject());
     set => SetProperty(ref _WordPerfectSpaceWidth, value);
   }
   private bool? _WordPerfectSpaceWidth;
@@ -240,7 +240,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.ShowBreaksInFrames))]
   public bool? ShowBreaksInFrames
   {
-    get => GetElement<bool?, DXW.ShowBreaksInFrames>(ref _ShowBreaksInFrames, GetBackstageElement());
+    get => GetElement<bool?, DXW.ShowBreaksInFrames>(ref _ShowBreaksInFrames, GetBackstageObject());
     set => SetProperty(ref _ShowBreaksInFrames, value);
   }
   private bool? _ShowBreaksInFrames;
@@ -252,7 +252,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SubFontBySize))]
   public bool? SubFontBySize
   {
-    get => GetElement<bool?, DXW.SubFontBySize>(ref _SubFontBySize, GetBackstageElement());
+    get => GetElement<bool?, DXW.SubFontBySize>(ref _SubFontBySize, GetBackstageObject());
     set => SetProperty(ref _SubFontBySize, value);
   }
   private bool? _SubFontBySize;
@@ -264,7 +264,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SuppressBottomSpacing))]
   public bool? SuppressBottomSpacing
   {
-    get => GetElement<bool?, DXW.SuppressBottomSpacing>(ref _SuppressBottomSpacing, GetBackstageElement());
+    get => GetElement<bool?, DXW.SuppressBottomSpacing>(ref _SuppressBottomSpacing, GetBackstageObject());
     set => SetProperty(ref _SuppressBottomSpacing, value);
   }
   private bool? _SuppressBottomSpacing;
@@ -276,7 +276,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SuppressTopSpacing))]
   public bool? SuppressTopSpacing
   {
-    get => GetElement<bool?, DXW.SuppressTopSpacing>(ref _SuppressTopSpacing, GetBackstageElement());
+    get => GetElement<bool?, DXW.SuppressTopSpacing>(ref _SuppressTopSpacing, GetBackstageObject());
     set => SetProperty(ref _SuppressTopSpacing, value);
   }
   private bool? _SuppressTopSpacing;
@@ -288,7 +288,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SuppressSpacingAtTopOfPage))]
   public bool? SuppressSpacingAtTopOfPage
   {
-    get => GetElement<bool?, DXW.SuppressSpacingAtTopOfPage>(ref _SuppressSpacingAtTopOfPage, GetBackstageElement());
+    get => GetElement<bool?, DXW.SuppressSpacingAtTopOfPage>(ref _SuppressSpacingAtTopOfPage, GetBackstageObject());
     set => SetProperty(ref _SuppressSpacingAtTopOfPage, value);
   }
   private bool? _SuppressSpacingAtTopOfPage;
@@ -300,7 +300,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SuppressTopSpacingWordPerfect))]
   public bool? SuppressTopSpacingWordPerfect
   {
-    get => GetElement<bool?, DXW.SuppressTopSpacingWordPerfect>(ref _SuppressTopSpacingWordPerfect, GetBackstageElement());
+    get => GetElement<bool?, DXW.SuppressTopSpacingWordPerfect>(ref _SuppressTopSpacingWordPerfect, GetBackstageObject());
     set => SetProperty(ref _SuppressTopSpacingWordPerfect, value);
   }
   private bool? _SuppressTopSpacingWordPerfect;
@@ -312,7 +312,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SuppressSpacingBeforeAfterPageBreak))]
   public bool? SuppressSpacingBeforeAfterPageBreak
   {
-    get => GetElement<bool?, DXW.SuppressSpacingBeforeAfterPageBreak>(ref _SuppressSpacingBeforeAfterPageBreak, GetBackstageElement());
+    get => GetElement<bool?, DXW.SuppressSpacingBeforeAfterPageBreak>(ref _SuppressSpacingBeforeAfterPageBreak, GetBackstageObject());
     set => SetProperty(ref _SuppressSpacingBeforeAfterPageBreak, value);
   }
   private bool? _SuppressSpacingBeforeAfterPageBreak;
@@ -324,7 +324,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SwapBordersFacingPages))]
   public bool? SwapBordersFacingPages
   {
-    get => GetElement<bool?, DXW.SwapBordersFacingPages>(ref _SwapBordersFacingPages, GetBackstageElement());
+    get => GetElement<bool?, DXW.SwapBordersFacingPages>(ref _SwapBordersFacingPages, GetBackstageObject());
     set => SetProperty(ref _SwapBordersFacingPages, value);
   }
   private bool? _SwapBordersFacingPages;
@@ -336,7 +336,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.ConvertMailMergeEscape))]
   public bool? ConvertMailMergeEscape
   {
-    get => GetElement<bool?, DXW.ConvertMailMergeEscape>(ref _ConvertMailMergeEscape, GetBackstageElement());
+    get => GetElement<bool?, DXW.ConvertMailMergeEscape>(ref _ConvertMailMergeEscape, GetBackstageObject());
     set => SetProperty(ref _ConvertMailMergeEscape, value);
   }
   private bool? _ConvertMailMergeEscape;
@@ -348,7 +348,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.TruncateFontHeightsLikeWordPerfect))]
   public bool? TruncateFontHeightsLikeWordPerfect
   {
-    get => GetElement<bool?, DXW.TruncateFontHeightsLikeWordPerfect>(ref _TruncateFontHeightsLikeWordPerfect, GetBackstageElement());
+    get => GetElement<bool?, DXW.TruncateFontHeightsLikeWordPerfect>(ref _TruncateFontHeightsLikeWordPerfect, GetBackstageObject());
     set => SetProperty(ref _TruncateFontHeightsLikeWordPerfect, value);
   }
   private bool? _TruncateFontHeightsLikeWordPerfect;
@@ -360,7 +360,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.MacWordSmallCaps))]
   public bool? MacWordSmallCaps
   {
-    get => GetElement<bool?, DXW.MacWordSmallCaps>(ref _MacWordSmallCaps, GetBackstageElement());
+    get => GetElement<bool?, DXW.MacWordSmallCaps>(ref _MacWordSmallCaps, GetBackstageObject());
     set => SetProperty(ref _MacWordSmallCaps, value);
   }
   private bool? _MacWordSmallCaps;
@@ -372,7 +372,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UsePrinterMetrics))]
   public bool? UsePrinterMetrics
   {
-    get => GetElement<bool?, DXW.UsePrinterMetrics>(ref _UsePrinterMetrics, GetBackstageElement());
+    get => GetElement<bool?, DXW.UsePrinterMetrics>(ref _UsePrinterMetrics, GetBackstageObject());
     set => SetProperty(ref _UsePrinterMetrics, value);
   }
   private bool? _UsePrinterMetrics;
@@ -384,7 +384,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotSuppressParagraphBorders))]
   public bool? DoNotSuppressParagraphBorders
   {
-    get => GetElement<bool?, DXW.DoNotSuppressParagraphBorders>(ref _DoNotSuppressParagraphBorders, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotSuppressParagraphBorders>(ref _DoNotSuppressParagraphBorders, GetBackstageObject());
     set => SetProperty(ref _DoNotSuppressParagraphBorders, value);
   }
   private bool? _DoNotSuppressParagraphBorders;
@@ -396,7 +396,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.WrapTrailSpaces))]
   public bool? WrapTrailSpaces
   {
-    get => GetElement<bool?, DXW.WrapTrailSpaces>(ref _WrapTrailSpaces, GetBackstageElement());
+    get => GetElement<bool?, DXW.WrapTrailSpaces>(ref _WrapTrailSpaces, GetBackstageObject());
     set => SetProperty(ref _WrapTrailSpaces, value);
   }
   private bool? _WrapTrailSpaces;
@@ -408,7 +408,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.FootnoteLayoutLikeWord8))]
   public bool? FootnoteLayoutLikeWord8
   {
-    get => GetElement<bool?, DXW.FootnoteLayoutLikeWord8>(ref _FootnoteLayoutLikeWord8, GetBackstageElement());
+    get => GetElement<bool?, DXW.FootnoteLayoutLikeWord8>(ref _FootnoteLayoutLikeWord8, GetBackstageObject());
     set => SetProperty(ref _FootnoteLayoutLikeWord8, value);
   }
   private bool? _FootnoteLayoutLikeWord8;
@@ -420,7 +420,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.ShapeLayoutLikeWord8))]
   public bool? ShapeLayoutLikeWord8
   {
-    get => GetElement<bool?, DXW.ShapeLayoutLikeWord8>(ref _ShapeLayoutLikeWord8, GetBackstageElement());
+    get => GetElement<bool?, DXW.ShapeLayoutLikeWord8>(ref _ShapeLayoutLikeWord8, GetBackstageObject());
     set => SetProperty(ref _ShapeLayoutLikeWord8, value);
   }
   private bool? _ShapeLayoutLikeWord8;
@@ -432,7 +432,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.AlignTablesRowByRow))]
   public bool? AlignTablesRowByRow
   {
-    get => GetElement<bool?, DXW.AlignTablesRowByRow>(ref _AlignTablesRowByRow, GetBackstageElement());
+    get => GetElement<bool?, DXW.AlignTablesRowByRow>(ref _AlignTablesRowByRow, GetBackstageObject());
     set => SetProperty(ref _AlignTablesRowByRow, value);
   }
   private bool? _AlignTablesRowByRow;
@@ -444,7 +444,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.ForgetLastTabAlignment))]
   public bool? ForgetLastTabAlignment
   {
-    get => GetElement<bool?, DXW.ForgetLastTabAlignment>(ref _ForgetLastTabAlignment, GetBackstageElement());
+    get => GetElement<bool?, DXW.ForgetLastTabAlignment>(ref _ForgetLastTabAlignment, GetBackstageObject());
     set => SetProperty(ref _ForgetLastTabAlignment, value);
   }
   private bool? _ForgetLastTabAlignment;
@@ -456,7 +456,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.AdjustLineHeightInTable))]
   public bool? AdjustLineHeightInTable
   {
-    get => GetElement<bool?, DXW.AdjustLineHeightInTable>(ref _AdjustLineHeightInTable, GetBackstageElement());
+    get => GetElement<bool?, DXW.AdjustLineHeightInTable>(ref _AdjustLineHeightInTable, GetBackstageObject());
     set => SetProperty(ref _AdjustLineHeightInTable, value);
   }
   private bool? _AdjustLineHeightInTable;
@@ -468,7 +468,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.AutoSpaceLikeWord95))]
   public bool? AutoSpaceLikeWord95
   {
-    get => GetElement<bool?, DXW.AutoSpaceLikeWord95>(ref _AutoSpaceLikeWord95, GetBackstageElement());
+    get => GetElement<bool?, DXW.AutoSpaceLikeWord95>(ref _AutoSpaceLikeWord95, GetBackstageObject());
     set => SetProperty(ref _AutoSpaceLikeWord95, value);
   }
   private bool? _AutoSpaceLikeWord95;
@@ -480,7 +480,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.NoSpaceRaiseLower))]
   public bool? NoSpaceRaiseLower
   {
-    get => GetElement<bool?, DXW.NoSpaceRaiseLower>(ref _NoSpaceRaiseLower, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoSpaceRaiseLower>(ref _NoSpaceRaiseLower, GetBackstageObject());
     set => SetProperty(ref _NoSpaceRaiseLower, value);
   }
   private bool? _NoSpaceRaiseLower;
@@ -492,7 +492,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotUseHTMLParagraphAutoSpacing))]
   public bool? DoNotUseHTMLParagraphAutoSpacing
   {
-    get => GetElement<bool?, DXW.DoNotUseHTMLParagraphAutoSpacing>(ref _DoNotUseHTMLParagraphAutoSpacing, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotUseHTMLParagraphAutoSpacing>(ref _DoNotUseHTMLParagraphAutoSpacing, GetBackstageObject());
     set => SetProperty(ref _DoNotUseHTMLParagraphAutoSpacing, value);
   }
   private bool? _DoNotUseHTMLParagraphAutoSpacing;
@@ -504,7 +504,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.LayoutRawTableWidth))]
   public bool? LayoutRawTableWidth
   {
-    get => GetElement<bool?, DXW.LayoutRawTableWidth>(ref _LayoutRawTableWidth, GetBackstageElement());
+    get => GetElement<bool?, DXW.LayoutRawTableWidth>(ref _LayoutRawTableWidth, GetBackstageObject());
     set => SetProperty(ref _LayoutRawTableWidth, value);
   }
   private bool? _LayoutRawTableWidth;
@@ -516,7 +516,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.LayoutTableRowsApart))]
   public bool? LayoutTableRowsApart
   {
-    get => GetElement<bool?, DXW.LayoutTableRowsApart>(ref _LayoutTableRowsApart, GetBackstageElement());
+    get => GetElement<bool?, DXW.LayoutTableRowsApart>(ref _LayoutTableRowsApart, GetBackstageObject());
     set => SetProperty(ref _LayoutTableRowsApart, value);
   }
   private bool? _LayoutTableRowsApart;
@@ -528,7 +528,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseWord97LineBreakRules))]
   public bool? UseWord97LineBreakRules
   {
-    get => GetElement<bool?, DXW.UseWord97LineBreakRules>(ref _UseWord97LineBreakRules, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseWord97LineBreakRules>(ref _UseWord97LineBreakRules, GetBackstageObject());
     set => SetProperty(ref _UseWord97LineBreakRules, value);
   }
   private bool? _UseWord97LineBreakRules;
@@ -540,7 +540,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotBreakWrappedTables))]
   public bool? DoNotBreakWrappedTables
   {
-    get => GetElement<bool?, DXW.DoNotBreakWrappedTables>(ref _DoNotBreakWrappedTables, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotBreakWrappedTables>(ref _DoNotBreakWrappedTables, GetBackstageObject());
     set => SetProperty(ref _DoNotBreakWrappedTables, value);
   }
   private bool? _DoNotBreakWrappedTables;
@@ -552,7 +552,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotSnapToGridInCell))]
   public bool? DoNotSnapToGridInCell
   {
-    get => GetElement<bool?, DXW.DoNotSnapToGridInCell>(ref _DoNotSnapToGridInCell, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotSnapToGridInCell>(ref _DoNotSnapToGridInCell, GetBackstageObject());
     set => SetProperty(ref _DoNotSnapToGridInCell, value);
   }
   private bool? _DoNotSnapToGridInCell;
@@ -564,7 +564,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SelectFieldWithFirstOrLastChar))]
   public bool? SelectFieldWithFirstOrLastChar
   {
-    get => GetElement<bool?, DXW.SelectFieldWithFirstOrLastChar>(ref _SelectFieldWithFirstOrLastChar, GetBackstageElement());
+    get => GetElement<bool?, DXW.SelectFieldWithFirstOrLastChar>(ref _SelectFieldWithFirstOrLastChar, GetBackstageObject());
     set => SetProperty(ref _SelectFieldWithFirstOrLastChar, value);
   }
   private bool? _SelectFieldWithFirstOrLastChar;
@@ -576,7 +576,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.ApplyBreakingRules))]
   public bool? ApplyBreakingRules
   {
-    get => GetElement<bool?, DXW.ApplyBreakingRules>(ref _ApplyBreakingRules, GetBackstageElement());
+    get => GetElement<bool?, DXW.ApplyBreakingRules>(ref _ApplyBreakingRules, GetBackstageObject());
     set => SetProperty(ref _ApplyBreakingRules, value);
   }
   private bool? _ApplyBreakingRules;
@@ -588,7 +588,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotWrapTextWithPunctuation))]
   public bool? DoNotWrapTextWithPunctuation
   {
-    get => GetElement<bool?, DXW.DoNotWrapTextWithPunctuation>(ref _DoNotWrapTextWithPunctuation, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotWrapTextWithPunctuation>(ref _DoNotWrapTextWithPunctuation, GetBackstageObject());
     set => SetProperty(ref _DoNotWrapTextWithPunctuation, value);
   }
   private bool? _DoNotWrapTextWithPunctuation;
@@ -600,7 +600,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotUseEastAsianBreakRules))]
   public bool? DoNotUseEastAsianBreakRules
   {
-    get => GetElement<bool?, DXW.DoNotUseEastAsianBreakRules>(ref _DoNotUseEastAsianBreakRules, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotUseEastAsianBreakRules>(ref _DoNotUseEastAsianBreakRules, GetBackstageObject());
     set => SetProperty(ref _DoNotUseEastAsianBreakRules, value);
   }
   private bool? _DoNotUseEastAsianBreakRules;
@@ -612,7 +612,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseWord2002TableStyleRules))]
   public bool? UseWord2002TableStyleRules
   {
-    get => GetElement<bool?, DXW.UseWord2002TableStyleRules>(ref _UseWord2002TableStyleRules, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseWord2002TableStyleRules>(ref _UseWord2002TableStyleRules, GetBackstageObject());
     set => SetProperty(ref _UseWord2002TableStyleRules, value);
   }
   private bool? _UseWord2002TableStyleRules;
@@ -624,7 +624,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.GrowAutofit))]
   public bool? GrowAutofit
   {
-    get => GetElement<bool?, DXW.GrowAutofit>(ref _GrowAutofit, GetBackstageElement());
+    get => GetElement<bool?, DXW.GrowAutofit>(ref _GrowAutofit, GetBackstageObject());
     set => SetProperty(ref _GrowAutofit, value);
   }
   private bool? _GrowAutofit;
@@ -636,7 +636,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseFarEastLayout))]
   public bool? UseFarEastLayout
   {
-    get => GetElement<bool?, DXW.UseFarEastLayout>(ref _UseFarEastLayout, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseFarEastLayout>(ref _UseFarEastLayout, GetBackstageObject());
     set => SetProperty(ref _UseFarEastLayout, value);
   }
   private bool? _UseFarEastLayout;
@@ -648,7 +648,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseNormalStyleForList))]
   public bool? UseNormalStyleForList
   {
-    get => GetElement<bool?, DXW.UseNormalStyleForList>(ref _UseNormalStyleForList, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseNormalStyleForList>(ref _UseNormalStyleForList, GetBackstageObject());
     set => SetProperty(ref _UseNormalStyleForList, value);
   }
   private bool? _UseNormalStyleForList;
@@ -660,7 +660,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotUseIndentAsNumberingTabStop))]
   public bool? DoNotUseIndentAsNumberingTabStop
   {
-    get => GetElement<bool?, DXW.DoNotUseIndentAsNumberingTabStop>(ref _DoNotUseIndentAsNumberingTabStop, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotUseIndentAsNumberingTabStop>(ref _DoNotUseIndentAsNumberingTabStop, GetBackstageObject());
     set => SetProperty(ref _DoNotUseIndentAsNumberingTabStop, value);
   }
   private bool? _DoNotUseIndentAsNumberingTabStop;
@@ -672,7 +672,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseAltKinsokuLineBreakRules))]
   public bool? UseAltKinsokuLineBreakRules
   {
-    get => GetElement<bool?, DXW.UseAltKinsokuLineBreakRules>(ref _UseAltKinsokuLineBreakRules, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseAltKinsokuLineBreakRules>(ref _UseAltKinsokuLineBreakRules, GetBackstageObject());
     set => SetProperty(ref _UseAltKinsokuLineBreakRules, value);
   }
   private bool? _UseAltKinsokuLineBreakRules;
@@ -684,7 +684,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.AllowSpaceOfSameStyleInTable))]
   public bool? AllowSpaceOfSameStyleInTable
   {
-    get => GetElement<bool?, DXW.AllowSpaceOfSameStyleInTable>(ref _AllowSpaceOfSameStyleInTable, GetBackstageElement());
+    get => GetElement<bool?, DXW.AllowSpaceOfSameStyleInTable>(ref _AllowSpaceOfSameStyleInTable, GetBackstageObject());
     set => SetProperty(ref _AllowSpaceOfSameStyleInTable, value);
   }
   private bool? _AllowSpaceOfSameStyleInTable;
@@ -696,7 +696,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotSuppressIndentation))]
   public bool? DoNotSuppressIndentation
   {
-    get => GetElement<bool?, DXW.DoNotSuppressIndentation>(ref _DoNotSuppressIndentation, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotSuppressIndentation>(ref _DoNotSuppressIndentation, GetBackstageObject());
     set => SetProperty(ref _DoNotSuppressIndentation, value);
   }
   private bool? _DoNotSuppressIndentation;
@@ -708,7 +708,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotAutofitConstrainedTables))]
   public bool? DoNotAutofitConstrainedTables
   {
-    get => GetElement<bool?, DXW.DoNotAutofitConstrainedTables>(ref _DoNotAutofitConstrainedTables, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotAutofitConstrainedTables>(ref _DoNotAutofitConstrainedTables, GetBackstageObject());
     set => SetProperty(ref _DoNotAutofitConstrainedTables, value);
   }
   private bool? _DoNotAutofitConstrainedTables;
@@ -720,7 +720,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.AutofitToFirstFixedWidthCell))]
   public bool? AutofitToFirstFixedWidthCell
   {
-    get => GetElement<bool?, DXW.AutofitToFirstFixedWidthCell>(ref _AutofitToFirstFixedWidthCell, GetBackstageElement());
+    get => GetElement<bool?, DXW.AutofitToFirstFixedWidthCell>(ref _AutofitToFirstFixedWidthCell, GetBackstageObject());
     set => SetProperty(ref _AutofitToFirstFixedWidthCell, value);
   }
   private bool? _AutofitToFirstFixedWidthCell;
@@ -732,7 +732,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UnderlineTabInNumberingList))]
   public bool? UnderlineTabInNumberingList
   {
-    get => GetElement<bool?, DXW.UnderlineTabInNumberingList>(ref _UnderlineTabInNumberingList, GetBackstageElement());
+    get => GetElement<bool?, DXW.UnderlineTabInNumberingList>(ref _UnderlineTabInNumberingList, GetBackstageObject());
     set => SetProperty(ref _UnderlineTabInNumberingList, value);
   }
   private bool? _UnderlineTabInNumberingList;
@@ -744,7 +744,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DisplayHangulFixedWidth))]
   public bool? DisplayHangulFixedWidth
   {
-    get => GetElement<bool?, DXW.DisplayHangulFixedWidth>(ref _DisplayHangulFixedWidth, GetBackstageElement());
+    get => GetElement<bool?, DXW.DisplayHangulFixedWidth>(ref _DisplayHangulFixedWidth, GetBackstageObject());
     set => SetProperty(ref _DisplayHangulFixedWidth, value);
   }
   private bool? _DisplayHangulFixedWidth;
@@ -756,7 +756,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.SplitPageBreakAndParagraphMark))]
   public bool? SplitPageBreakAndParagraphMark
   {
-    get => GetElement<bool?, DXW.SplitPageBreakAndParagraphMark>(ref _SplitPageBreakAndParagraphMark, GetBackstageElement());
+    get => GetElement<bool?, DXW.SplitPageBreakAndParagraphMark>(ref _SplitPageBreakAndParagraphMark, GetBackstageObject());
     set => SetProperty(ref _SplitPageBreakAndParagraphMark, value);
   }
   private bool? _SplitPageBreakAndParagraphMark;
@@ -768,7 +768,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotVerticallyAlignCellWithShape))]
   public bool? DoNotVerticallyAlignCellWithShape
   {
-    get => GetElement<bool?, DXW.DoNotVerticallyAlignCellWithShape>(ref _DoNotVerticallyAlignCellWithShape, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotVerticallyAlignCellWithShape>(ref _DoNotVerticallyAlignCellWithShape, GetBackstageObject());
     set => SetProperty(ref _DoNotVerticallyAlignCellWithShape, value);
   }
   private bool? _DoNotVerticallyAlignCellWithShape;
@@ -780,7 +780,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotBreakConstrainedForcedTable))]
   public bool? DoNotBreakConstrainedForcedTable
   {
-    get => GetElement<bool?, DXW.DoNotBreakConstrainedForcedTable>(ref _DoNotBreakConstrainedForcedTable, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotBreakConstrainedForcedTable>(ref _DoNotBreakConstrainedForcedTable, GetBackstageObject());
     set => SetProperty(ref _DoNotBreakConstrainedForcedTable, value);
   }
   private bool? _DoNotBreakConstrainedForcedTable;
@@ -792,7 +792,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.DoNotVerticallyAlignInTextBox))]
   public bool? DoNotVerticallyAlignInTextBox
   {
-    get => GetElement<bool?, DXW.DoNotVerticallyAlignInTextBox>(ref _DoNotVerticallyAlignInTextBox, GetBackstageElement());
+    get => GetElement<bool?, DXW.DoNotVerticallyAlignInTextBox>(ref _DoNotVerticallyAlignInTextBox, GetBackstageObject());
     set => SetProperty(ref _DoNotVerticallyAlignInTextBox, value);
   }
   private bool? _DoNotVerticallyAlignInTextBox;
@@ -804,7 +804,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.UseAnsiKerningPairs))]
   public bool? UseAnsiKerningPairs
   {
-    get => GetElement<bool?, DXW.UseAnsiKerningPairs>(ref _UseAnsiKerningPairs, GetBackstageElement());
+    get => GetElement<bool?, DXW.UseAnsiKerningPairs>(ref _UseAnsiKerningPairs, GetBackstageObject());
     set => SetProperty(ref _UseAnsiKerningPairs, value);
   }
   private bool? _UseAnsiKerningPairs;
@@ -816,7 +816,7 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   [OpenXmlElement(typeof(DXW.CachedColumnBalance))]
   public bool? CachedColumnBalance
   {
-    get => GetElement<bool?, DXW.CachedColumnBalance>(ref _CachedColumnBalance, GetBackstageElement());
+    get => GetElement<bool?, DXW.CachedColumnBalance>(ref _CachedColumnBalance, GetBackstageObject());
     set => SetProperty(ref _CachedColumnBalance, value);
   }
   private bool? _CachedColumnBalance;
@@ -824,6 +824,6 @@ public sealed partial class CompatibilitySettings : ModelElement<DXW.Compatibili
   /// <summary>
   /// Compatibility settings collection for additional options.
   /// </summary>
-  public OtherSettings OtherSettings { get => _OtherSettings ??= new OtherSettings(this, GetBackstageElement()); }
+  public OtherSettings OtherSettings { get => _OtherSettings ??= new OtherSettings(this, GetBackstageObject()); }
   private OtherSettings? _OtherSettings;
 }

@@ -15,7 +15,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   [OpenXmlProperty(nameof(DXO10D.ArtisticChalkSketch.Transparancy))]
   public Int32? Transparency
   {
-    get => GetProperty(ref _Transparency, GetBackstageElement()?.Transparancy);
+    get => GetProperty(ref _Transparency, GetBackstageObject()?.Transparancy);
     set => SetProperty(ref _Transparency, value);
   }
   private Int32? _Transparency;
@@ -27,7 +27,7 @@ public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
   [OpenXmlProperty(nameof(DXO10D.ArtisticGlowEdges.Smoothness))]
   public Int32? Smoothness
   {
-    get => GetProperty<int>(ref _Smoothness, GetBackstageElement()?.Smoothness);
+    get => GetProperty<int>(ref _Smoothness, GetBackstageObject()?.Smoothness);
     set => SetProperty(ref _Smoothness, value);
   }
   private Int32? _Smoothness;

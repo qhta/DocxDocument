@@ -15,7 +15,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.Shape))]
   public WordprocessingShape? WordprocessingShape
   {
-    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageElement());
+    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageObject());
     set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
@@ -27,7 +27,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement<GroupShape?, DXD.GroupShape>(ref _ChildGroupShape, GetBackstageElement());
+    get => GetElement<GroupShape?, DXD.GroupShape>(ref _ChildGroupShape, GetBackstageObject());
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -39,7 +39,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageElement());
+    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -51,7 +51,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

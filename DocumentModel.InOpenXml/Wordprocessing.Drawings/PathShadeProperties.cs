@@ -16,7 +16,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.Path))]
   public DMD.PathShade? Path
   {
-    get => GetProperty<DMD.PathShade>(ref _Path, GetBackstageElement()?.Path);
+    get => GetProperty<DMD.PathShade>(ref _Path, GetBackstageObject()?.Path);
     set => SetProperty(ref _Path, value);
   }
   private DMD.PathShade? _Path;
@@ -28,7 +28,7 @@ public partial class PathShadeProperties: ModelElement<DXO10W.PathShadePropertie
   [OpenXmlProperty(nameof(DXO10W.PathShadeProperties.FillToRectangle))]
   public FillToRectangle? FillToRectangle
   {
-    get => GetProperty<FillToRectangle>(ref _FillToRectangle, GetBackstageElement()?.FillToRectangle);
+    get => GetProperty<FillToRectangle>(ref _FillToRectangle, GetBackstageObject()?.FillToRectangle);
     set => SetProperty(ref _FillToRectangle, value);
   }
   private FillToRectangle? _FillToRectangle;

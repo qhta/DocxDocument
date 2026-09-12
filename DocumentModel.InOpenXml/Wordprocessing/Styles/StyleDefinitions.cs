@@ -33,16 +33,16 @@ public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles
   [NotMapped]
   public Styles? Styles => Parent as Styles;
 
-  /// <summary>
-  /// Gets updatable element for this collection of defined styles,
-  /// which is the <see cref = "DXW.Styles"/> element that contains the individual <see cref = "DXW.Style"/> elements
-  /// representing each defined style.
-  /// </summary>
-  /// <returns></returns>
-  public override object? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    return Styles?.GetBackstageObject(context) as DXW.Styles;
-  }
+  ///// <summary>
+  ///// Gets updatable element for this collection of defined styles,
+  ///// which is the <see cref = "DXW.Styles"/> element that contains the individual <see cref = "DXW.Style"/> elements
+  ///// representing each defined style.
+  ///// </summary>
+  ///// <returns></returns>
+  //public override object? GetBackstageObject([CallerMemberName] string context = "")
+  //{
+  //  return Styles?.GetBackstageObject(context) as DXW.Styles;
+  //}
 
   /// <summary>
   /// Updates the styles in the specified OpenXml element by removing all existing styles and adding new styles defined

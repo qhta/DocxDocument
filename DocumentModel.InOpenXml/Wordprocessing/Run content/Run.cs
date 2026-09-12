@@ -30,7 +30,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunProperties))]
   public HexInt? RsidProps
   {
-    get => GetProperty<HexInt>(ref _RsidProps, GetBackstageElement()?.RsidRunProperties);
+    get => GetProperty<HexInt>(ref _RsidProps, GetBackstageObject()?.RsidRunProperties);
     set => SetProperty(ref _RsidProps, value);
   }
   private HexInt? _RsidProps;
@@ -42,7 +42,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunDeletion))]
   public HexInt? RsidDel
   {
-    get => GetProperty<HexInt>(ref _RsidDel, GetBackstageElement()?.RsidRunDeletion);
+    get => GetProperty<HexInt>(ref _RsidDel, GetBackstageObject()?.RsidRunDeletion);
     set => SetProperty(ref _RsidDel, value);
   }
   private HexInt? _RsidDel;
@@ -54,7 +54,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RsidRunAddition))]
   public HexInt? RsidAdd
   {
-    get => GetProperty<HexInt>(ref _RsidAdd, GetBackstageElement()?.RsidRunAddition);
+    get => GetProperty<HexInt>(ref _RsidAdd, GetBackstageObject()?.RsidRunAddition);
     set => SetProperty(ref _RsidAdd, value);
   }
   private HexInt? _RsidAdd;
@@ -68,7 +68,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   [OpenXmlProperty(nameof(DXW.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageElement()?.RunProperties);
+    get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageObject()?.RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
@@ -90,7 +90,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   /// excluding any elements that are not accepted by the AcceptSourceItem method.
   /// </summary>
   private IEnumerable<DX.OpenXmlElement> SourceElements =>
-    GetBackstageElement()!.Elements().Where(AcceptSourceItem);
+    GetBackstageObject()!.Elements().Where(AcceptSourceItem);
 
   /// <summary>
   /// Mapping of specific OpenXml element types to their corresponding character representations.
@@ -200,7 +200,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
   /// <param name="value">The text content to set</param>
   public void SetText(string? value)
   {
-    if (GetBackstageElement() is null)
+    if (GetBackstageObject() is null)
       throw new ApplicationException("The run element can't set textas it has no updatable element.");
 
     value ??= string.Empty;
@@ -349,7 +349,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IPara
     }
     else
     {
-      var updatableElement = GetBackstageElement()!;
+      var updatableElement = GetBackstageObject()!;
       foreach (var element in textElement)
       {
         // Assuming there's a method to append elements at the end of the parent

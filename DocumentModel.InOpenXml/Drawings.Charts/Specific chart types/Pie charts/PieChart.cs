@@ -15,7 +15,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.PieChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -27,7 +27,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartSeries))]
   public PieChartSeriesList? PieChartSeries
   {
-    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageElement());
+    get => GetElement<PieChartSeriesList, DXDC.PieChartSeries>(ref _PieChartSeries, GetBackstageObject());
     set => SetProperty(ref _PieChartSeries, value);
   }
   private PieChartSeriesList? _PieChartSeries;
@@ -39,7 +39,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -51,7 +51,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.FirstSliceAngle))]
   public UInt16? FirstSliceAngle
   {
-    get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageElement());
+    get => GetElement<UInt16?, DXDC.FirstSliceAngle>(ref _FirstSliceAngle, GetBackstageObject());
     set => SetProperty(ref _FirstSliceAngle, value);
   }
   private UInt16? _FirstSliceAngle;
@@ -63,7 +63,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.PieChartExtensionList))]
   public PieChartExtensionList? PieChartExtensionList
   {
-    get => GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(ref _PieChartExtensionList, GetBackstageElement());
+    get => GetElement<PieChartExtensionList, DXDC.PieChartExtensionList>(ref _PieChartExtensionList, GetBackstageObject());
     set => SetProperty(ref _PieChartExtensionList, value);
   }
   private PieChartExtensionList? _PieChartExtensionList;

@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ColorReplacement))]
 [DataContract]
 [XmlRoot("ColorReplacement", Namespace = "DocumentModel.Drawings")]
-public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>, IExtendableElement
+public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>
 {
 
  /// <summary>
@@ -15,7 +15,7 @@ public partial class ColorReplacement : ColorHolder<DXD.ColorReplacement>, IExte
  [OpenXmlElement(typeof(DXD.ExtensionList))]
  public ExtensionList? ExtensionList
  {
-   get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+   get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
    set => SetProperty(ref _ExtensionList, value);
  }
  private ExtensionList? _ExtensionList;

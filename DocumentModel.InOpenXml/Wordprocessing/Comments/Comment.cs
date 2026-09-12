@@ -16,7 +16,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -28,7 +28,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Author))]
   public string? Author
   {
-    get => GetProperty(ref _Author, GetBackstageElement()?.Author);
+    get => GetProperty(ref _Author, GetBackstageObject()?.Author);
     set => SetProperty(ref _Author, value);
   }
   private string? _Author;
@@ -40,7 +40,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Initials))]
   public string? Initials
   {
-    get => GetProperty(ref _Initials, GetBackstageElement()?.Initials);
+    get => GetProperty(ref _Initials, GetBackstageObject()?.Initials);
     set => SetProperty(ref _Initials, value);
   }
   private string? _Initials;
@@ -52,7 +52,7 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Date))]
   public DateTime? Date
   {
-    get => GetProperty<DateTime>(ref _Date, GetBackstageElement()?.Date);
+    get => GetProperty<DateTime>(ref _Date, GetBackstageObject()?.Date);
     set => SetProperty(ref _Date, value);
   }
   private DateTime? _Date;

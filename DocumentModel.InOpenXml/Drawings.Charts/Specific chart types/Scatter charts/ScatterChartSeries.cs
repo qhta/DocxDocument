@@ -15,7 +15,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -27,7 +27,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetProperty<uint>(ref _Order, GetBackstageElement()?.Order);
+    get => GetProperty<uint>(ref _Order, GetBackstageObject()?.Order);
     set => SetProperty(ref _Order, value);
   }
   private UInt32? _Order;
@@ -39,7 +39,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageElement()?.SeriesText);
+    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageObject()?.SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -51,7 +51,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageElement()?.ChartShapeProperties);
+    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -63,7 +63,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlProperty(nameof(DXDC.ScatterChartSeries.Marker))]
   public Marker? Marker
   {
-    get => GetProperty<Marker>(ref _Marker, GetBackstageElement()?.Marker);
+    get => GetProperty<Marker>(ref _Marker, GetBackstageObject()?.Marker);
     set => SetProperty(ref _Marker, value);
   }
   private Marker? _Marker;
@@ -75,7 +75,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageElement());
+    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageObject());
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -87,7 +87,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -99,7 +99,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.Trendline))]
   public Trendline? Trendline
   {
-    get => GetElement<Trendline, DXDC.Trendline>(ref _Trendline, GetBackstageElement());
+    get => GetElement<Trendline, DXDC.Trendline>(ref _Trendline, GetBackstageObject());
     set => SetProperty(ref _Trendline, value);
   }
   private Trendline? _Trendline;
@@ -111,7 +111,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.ErrorBars))]
   public ErrorBars? ErrorBars
   {
-    get => GetElement<ErrorBars, DXDC.ErrorBars>(ref _ErrorBars, GetBackstageElement());
+    get => GetElement<ErrorBars, DXDC.ErrorBars>(ref _ErrorBars, GetBackstageObject());
     set => SetProperty(ref _ErrorBars, value);
   }
   private ErrorBars? _ErrorBars;
@@ -123,7 +123,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.XValues))]
   public XValues? XValues
   {
-    get => GetElement<XValues, DXDC.XValues>(ref _XValues, GetBackstageElement());
+    get => GetElement<XValues, DXDC.XValues>(ref _XValues, GetBackstageObject());
     set => SetProperty(ref _XValues, value);
   }
   private XValues? _XValues;
@@ -135,7 +135,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.YValues))]
   public YValues? YValues
   {
-    get => GetElement<YValues, DXDC.YValues>(ref _YValues, GetBackstageElement());
+    get => GetElement<YValues, DXDC.YValues>(ref _YValues, GetBackstageObject());
     set => SetProperty(ref _YValues, value);
   }
   private YValues? _YValues;
@@ -147,7 +147,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
-    get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
+    get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageObject());
     set => SetProperty(ref _Smooth, value);
   }
   private bool? _Smooth;
@@ -159,7 +159,7 @@ public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
   [OpenXmlElement(typeof(DXDC.ScatterSerExtensionList))]
   public ScatterSerExtensionList? ScatterSerExtensionList
   {
-    get => GetElement<ScatterSerExtensionList, DXDC.ScatterSerExtensionList>(ref _ScatterSerExtensionList, GetBackstageElement());
+    get => GetElement<ScatterSerExtensionList, DXDC.ScatterSerExtensionList>(ref _ScatterSerExtensionList, GetBackstageObject());
     set => SetProperty(ref _ScatterSerExtensionList, value);
   }
   private ScatterSerExtensionList? _ScatterSerExtensionList;

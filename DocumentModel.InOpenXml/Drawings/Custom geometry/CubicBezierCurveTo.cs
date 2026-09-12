@@ -16,7 +16,7 @@ public partial class CubicBezierCurveTo : ModelElement<DXD.CubicBezierCurveTo>
  [OpenXmlElement(typeof(DXD.AdjustPoint2DType))]
  public AdjustPoints? Points
  {
-   get => GetElement<AdjustPoints?, DXD.AdjustPoint2DType>(ref _Points, GetBackstageElement());
+   get => GetElement<AdjustPoints?, DXD.AdjustPoint2DType>(ref _Points, GetBackstageObject());
    set => SetProperty(ref _Points, value);
  }
  private AdjustPoints? _Points;

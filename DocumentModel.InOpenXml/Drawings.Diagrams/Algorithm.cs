@@ -15,7 +15,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlProperty(nameof(DXDD.Algorithm.Type))]
   public AlgorithmType? Type
   {
-    get => GetProperty<AlgorithmType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<AlgorithmType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private AlgorithmType? _Type;
@@ -27,7 +27,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlProperty(nameof(DXDD.Algorithm.Revision))]
   public UInt32? Revision
   {
-    get => GetProperty<uint>(ref _Revision, GetBackstageElement()?.Revision);
+    get => GetProperty<uint>(ref _Revision, GetBackstageObject()?.Revision);
     set => SetProperty(ref _Revision, value);
   }
   private UInt32? _Revision;
@@ -39,7 +39,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.Parameter))]
   public Parameters? Parameters
   {
-    get => GetElement<Parameters, DXDD.Parameter>(ref _Parameters, GetBackstageElement());
+    get => GetElement<Parameters, DXDD.Parameter>(ref _Parameters, GetBackstageObject());
     set => SetProperty(ref _Parameters, value);
   }
   private Parameters? _Parameters;
@@ -51,7 +51,7 @@ public partial class Algorithm: ModelElement<DXDD.Algorithm>
   [OpenXmlElement(typeof(DXDD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageElement());
+    get => GetElement<IExtensionList, DXDD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

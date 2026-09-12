@@ -15,7 +15,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.Grouping))]
   public Grouping? Grouping
   {
-    get => GetProperty<Grouping>(ref _Grouping, GetBackstageElement()?.Grouping);
+    get => GetProperty<Grouping>(ref _Grouping, GetBackstageObject()?.Grouping);
     set => SetProperty(ref _Grouping, value);
   }
   private Grouping? _Grouping;
@@ -27,7 +27,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.LineChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageElement()?.VaryColors);
+    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -39,7 +39,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
-    get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageElement());
+    get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageObject());
     set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeriesList? _LineChartSeries;
@@ -51,7 +51,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageElement());
+    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -63,7 +63,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageElement());
+    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageObject());
     set => SetProperty(ref _DropLines, value);
   }
   private DropLines? _DropLines;
@@ -75,7 +75,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
-    get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageElement());
+    get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageObject());
     set => SetProperty(ref _HighLowLines, value);
   }
   private HighLowLines? _HighLowLines;
@@ -87,7 +87,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
-    get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageElement());
+    get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageObject());
     set => SetProperty(ref _UpDownBars, value);
   }
   private UpDownBars? _UpDownBars;
@@ -99,7 +99,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.ShowMarker))]
   public bool? ShowMarker
   {
-    get => GetElement<bool?, DXDC.ShowMarker>(ref _ShowMarker, GetBackstageElement());
+    get => GetElement<bool?, DXDC.ShowMarker>(ref _ShowMarker, GetBackstageObject());
     set => SetProperty(ref _ShowMarker, value);
   }
   private bool? _ShowMarker;
@@ -111,7 +111,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
-    get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageElement());
+    get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageObject());
     set => SetProperty(ref _Smooth, value);
   }
   private bool? _Smooth;
@@ -123,7 +123,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageElement());
+    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -135,7 +135,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.LineChartExtensionList))]
   public LineChartExtensionList? LineChartExtensionList
   {
-    get => GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(ref _LineChartExtensionList, GetBackstageElement());
+    get => GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(ref _LineChartExtensionList, GetBackstageObject());
     set => SetProperty(ref _LineChartExtensionList, value);
   }
   private LineChartExtensionList? _LineChartExtensionList;

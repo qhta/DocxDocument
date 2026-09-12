@@ -23,7 +23,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Macro))]
   public string? Macro
   {
-    get => GetProperty(ref _Macro, GetBackstageElement()?.Macro);
+    get => GetProperty(ref _Macro, GetBackstageObject()?.Macro);
     set => SetProperty(ref _Macro, value);
   }
   private string? _Macro;
@@ -35,7 +35,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlProperty(nameof(DXDCD.GraphicFrame.Published))]
   public bool? Published
   {
-    get => GetProperty<bool>(ref _Published, GetBackstageElement()?.Published);
+    get => GetProperty<bool>(ref _Published, GetBackstageObject()?.Published);
     set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
@@ -48,7 +48,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
     get => GetElement<NonVisualGraphicFrameProperties, DXDCD.NonVisualGraphicFrameProperties>(
-      ref _NonVisualGraphicFrameProperties, GetBackstageElement());
+      ref _NonVisualGraphicFrameProperties, GetBackstageObject());
     set => SetProperty(ref _NonVisualGraphicFrameProperties, value);
   }
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
@@ -60,7 +60,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXDCD.Transform))]
   public Transform? Transform
   {
-    get => GetElement<Transform, DXDCD.Transform>(ref _Transform, GetBackstageElement());
+    get => GetElement<Transform, DXDCD.Transform>(ref _Transform, GetBackstageObject());
     set => SetProperty(ref _Transform, value);
   }
   private Transform? _Transform;
@@ -72,7 +72,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic
   {
-    get => GetElement<Graphic, DXD.Graphic>(ref _Graphic, GetBackstageElement());
+    get => GetElement<Graphic, DXD.Graphic>(ref _Graphic, GetBackstageObject());
     set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;

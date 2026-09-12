@@ -14,7 +14,7 @@ public partial class SolidFill : Fill<DXD.SolidFill>
   [OpenXmlProperty(nameof(DXD.SolidFill.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => GetProperty(ref _color, GetBackstageElement(), "RgbColorModelPercentage");
+    get => GetProperty(ref _color, GetBackstageObject(), "RgbColorModelPercentage");
     set => SetProperty(ref _color, value);
   }
   private ColorType? _color;

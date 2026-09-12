@@ -15,7 +15,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.QualifiedId))]
   public string? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private string? _QualifiedId;
@@ -39,7 +39,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Tag))]
   public string? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private string? _Tag;
@@ -51,7 +51,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
+    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageObject()?.AlignLabel);
     set => SetProperty(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -63,7 +63,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -75,7 +75,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Enabled))]
   public bool? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -87,7 +87,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetEnabled))]
   public string? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private string? _GetEnabled;
@@ -99,7 +99,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Label))]
   public string? Label
   {
-    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
     set => SetProperty(ref _Label, value);
   }
   private string? _Label;
@@ -111,7 +111,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetLabel))]
   public string? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private string? _GetLabel;
@@ -123,7 +123,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Visible))]
   public bool? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private bool? _Visible;
@@ -135,7 +135,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetVisible))]
   public string? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private string? _GetVisible;
@@ -147,7 +147,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.OnAction))]
   public string? OnAction
   {
-    get => GetProperty(ref _OnAction, GetBackstageElement()?.OnAction);
+    get => GetProperty(ref _OnAction, GetBackstageObject()?.OnAction);
     set => SetProperty(ref _OnAction, value);
   }
   private string? _OnAction;
@@ -159,7 +159,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Screentip))]
   public string? Screentip
   {
-    get => GetProperty(ref _Screentip, GetBackstageElement()?.Screentip);
+    get => GetProperty(ref _Screentip, GetBackstageObject()?.Screentip);
     set => SetProperty(ref _Screentip, value);
   }
   private string? _Screentip;
@@ -171,7 +171,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetScreentip))]
   public string? GetScreentip
   {
-    get => GetProperty(ref _GetScreentip, GetBackstageElement()?.GetScreentip);
+    get => GetProperty(ref _GetScreentip, GetBackstageObject()?.GetScreentip);
     set => SetProperty(ref _GetScreentip, value);
   }
   private string? _GetScreentip;
@@ -183,7 +183,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Supertip))]
   public string? Supertip
   {
-    get => GetProperty(ref _Supertip, GetBackstageElement()?.Supertip);
+    get => GetProperty(ref _Supertip, GetBackstageObject()?.Supertip);
     set => SetProperty(ref _Supertip, value);
   }
   private string? _Supertip;
@@ -195,7 +195,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetSupertip))]
   public string? GetSupertip
   {
-    get => GetProperty(ref _GetSupertip, GetBackstageElement()?.GetSupertip);
+    get => GetProperty(ref _GetSupertip, GetBackstageObject()?.GetSupertip);
     set => SetProperty(ref _GetSupertip, value);
   }
   private string? _GetSupertip;
@@ -207,7 +207,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.Keytip))]
   public string? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private string? _Keytip;
@@ -219,7 +219,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetKeytip))]
   public string? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private string? _GetKeytip;
@@ -231,7 +231,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetSelectedItemIndex))]
   public string? GetSelectedItemIndex
   {
-    get => GetProperty(ref _GetSelectedItemIndex, GetBackstageElement()?.GetSelectedItemIndex);
+    get => GetProperty(ref _GetSelectedItemIndex, GetBackstageObject()?.GetSelectedItemIndex);
     set => SetProperty(ref _GetSelectedItemIndex, value);
   }
   private string? _GetSelectedItemIndex;
@@ -243,7 +243,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.SizeString))]
   public string? SizeString
   {
-    get => GetProperty(ref _SizeString, GetBackstageElement()?.SizeString);
+    get => GetProperty(ref _SizeString, GetBackstageObject()?.SizeString);
     set => SetProperty(ref _SizeString, value);
   }
   private string? _SizeString;
@@ -255,7 +255,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemCount))]
   public string? GetItemCount
   {
-    get => GetProperty(ref _GetItemCount, GetBackstageElement()?.GetItemCount);
+    get => GetProperty(ref _GetItemCount, GetBackstageObject()?.GetItemCount);
     set => SetProperty(ref _GetItemCount, value);
   }
   private string? _GetItemCount;
@@ -267,7 +267,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemLabel))]
   public string? GetItemLabel
   {
-    get => GetProperty(ref _GetItemLabel, GetBackstageElement()?.GetItemLabel);
+    get => GetProperty(ref _GetItemLabel, GetBackstageObject()?.GetItemLabel);
     set => SetProperty(ref _GetItemLabel, value);
   }
   private string? _GetItemLabel;
@@ -279,7 +279,7 @@ public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.Backstag
   [OpenXmlProperty(nameof(DXO10CUI.BackstageDropDown.GetItemID))]
   public string? GetItemID
   {
-    get => GetProperty(ref _GetItemID, GetBackstageElement()?.GetItemID);
+    get => GetProperty(ref _GetItemID, GetBackstageObject()?.GetItemID);
     set => SetProperty(ref _GetItemID, value);
   }
   private string? _GetItemID;

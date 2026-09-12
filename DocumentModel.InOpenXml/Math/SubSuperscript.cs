@@ -15,7 +15,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SubSuperscriptProperties))]
   public SubSuperscriptProperties? SubSuperscriptProperties
   {
-    get => GetProperty<SubSuperscriptProperties>(ref _SubSuperscriptProperties, GetBackstageElement()?.SubSuperscriptProperties);
+    get => GetProperty<SubSuperscriptProperties>(ref _SubSuperscriptProperties, GetBackstageObject()?.SubSuperscriptProperties);
     set => SetProperty(ref _SubSuperscriptProperties, value);
   }
   private SubSuperscriptProperties? _SubSuperscriptProperties;
@@ -27,7 +27,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   [OpenXmlProperty(nameof(DXM.SubSuperscript.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
@@ -39,7 +39,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SubArgument))]
   public SubArgument? SubArgument
   {
-    get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageElement()?.SubArgument);
+    get => GetProperty<SubArgument>(ref _SubArgument, GetBackstageObject()?.SubArgument);
     set => SetProperty(ref _SubArgument, value);
   }
   private SubArgument? _SubArgument;
@@ -51,7 +51,7 @@ public partial class SubSuperscript: ModelElement<DXM.SubSuperscript>, ICommonMa
   [OpenXmlProperty(nameof(DXM.SubSuperscript.SuperArgument))]
   public SuperArgument? SuperArgument
   {
-    get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageElement()?.SuperArgument);
+    get => GetProperty<SuperArgument>(ref _SuperArgument, GetBackstageObject()?.SuperArgument);
     set => SetProperty(ref _SuperArgument, value);
   }
   private SuperArgument? _SuperArgument;

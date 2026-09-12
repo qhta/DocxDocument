@@ -14,7 +14,7 @@ public partial class Position: ModelElement<DXD.Position>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Position.X))]
-  public string? X { get => GetProperty(ref _X, GetBackstageElement()?.X); set => SetProperty(ref _X, value); }
+  public string? X { get => GetProperty(ref _X, GetBackstageObject()?.X); set => SetProperty(ref _X, value); }
 
   private string? _X;
 
@@ -23,7 +23,7 @@ public partial class Position: ModelElement<DXD.Position>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.Position.Y))]
-  public string? Y { get => GetProperty(ref _Y, GetBackstageElement()?.Y); set => SetProperty(ref _Y, value); }
+  public string? Y { get => GetProperty(ref _Y, GetBackstageObject()?.Y); set => SetProperty(ref _Y, value); }
 
   private string? _Y;
 }

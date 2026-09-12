@@ -37,7 +37,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ProjectionType))]
   public GeoProjectionType? ProjectionType
   {
-    get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageElement()?.ProjectionType);
+    get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageObject()?.ProjectionType);
     set => SetProperty(ref _ProjectionType, value);
   }
   private GeoProjectionType? _ProjectionType;
@@ -49,7 +49,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ViewedRegionType))]
   public GeoMappingLevel? ViewedRegionType
   {
-    get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageElement()?.ViewedRegionType);
+    get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageObject()?.ViewedRegionType);
     set => SetProperty(ref _ViewedRegionType, value);
   }
   private GeoMappingLevel? _ViewedRegionType;
@@ -61,7 +61,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureLanguage))]
   public string? CultureLanguage
   {
-    get => GetProperty(ref _CultureLanguage, GetBackstageElement()?.CultureLanguage);
+    get => GetProperty(ref _CultureLanguage, GetBackstageObject()?.CultureLanguage);
     set => SetProperty(ref _CultureLanguage, value);
   }
   private string? _CultureLanguage;
@@ -73,7 +73,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.CultureRegion))]
   public string? CultureRegion
   {
-    get => GetProperty(ref _CultureRegion, GetBackstageElement()?.CultureRegion);
+    get => GetProperty(ref _CultureRegion, GetBackstageObject()?.CultureRegion);
     set => SetProperty(ref _CultureRegion, value);
   }
   private string? _CultureRegion;
@@ -85,7 +85,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.Attribution))]
   public string? Attribution
   {
-    get => GetProperty(ref _Attribution, GetBackstageElement()?.Attribution);
+    get => GetProperty(ref _Attribution, GetBackstageObject()?.Attribution);
     set => SetProperty(ref _Attribution, value);
   }
   private string? _Attribution;
@@ -97,7 +97,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.GeoCache))]
   public GeoCache? GeoCache
   {
-    get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageElement()?.GeoCache);
+    get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageObject()?.GeoCache);
     set => SetProperty(ref _GeoCache, value);
   }
   private GeoCache? _GeoCache;

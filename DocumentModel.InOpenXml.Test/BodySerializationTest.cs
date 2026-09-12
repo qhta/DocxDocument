@@ -22,7 +22,7 @@ public class BodySerializationTest : _AbstractTestClass
     var t1 = DateTime.Now;
     //if (!TestBodyItemsSerialization(false)) return false;
     if (!TestBodyItemsDeserialization(false)) return false;
-    if (!ValidateItemsDeserialization(true)) return false;
+    if (!ValidateItemsDeserialization(false)) return false;
 
     var t2 = DateTime.Now;
     Console.WriteLine($"Total duration: {(t2 - t1).TotalMilliseconds} ms");

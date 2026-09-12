@@ -15,7 +15,7 @@ public partial class ClassificationOutcome: ModelElement<DXO21DDC.Classification
   [OpenXmlProperty(nameof(DXO21DDC.ClassificationOutcome.ClassificationOutcomeType))]
   public ClassificationOutcomeType? ClassificationOutcomeType
   {
-    get => GetProperty<ClassificationOutcomeType>(ref _ClassificationOutcomeType, GetBackstageElement()?.ClassificationOutcomeType);
+    get => GetProperty<ClassificationOutcomeType>(ref _ClassificationOutcomeType, GetBackstageObject()?.ClassificationOutcomeType);
     set => SetProperty(ref _ClassificationOutcomeType, value);
   }
   private ClassificationOutcomeType? _ClassificationOutcomeType;

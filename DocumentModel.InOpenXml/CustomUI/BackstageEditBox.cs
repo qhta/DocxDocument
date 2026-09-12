@@ -17,7 +17,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -29,7 +29,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -41,7 +41,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -53,7 +53,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageElement()?.AlignLabel);
+    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageObject()?.AlignLabel);
     set => SetProperty(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -65,7 +65,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageElement()?.Expand);
+    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -77,7 +77,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -89,7 +89,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -101,7 +101,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -113,7 +113,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -125,7 +125,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -137,7 +137,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -149,7 +149,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -161,7 +161,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -173,7 +173,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.GetText))]
   public String? GetText
   {
-    get => GetProperty(ref _GetText, GetBackstageElement()?.GetText);
+    get => GetProperty(ref _GetText, GetBackstageObject()?.GetText);
     set => SetProperty(ref _GetText, value);
   }
   private String? _GetText;
@@ -185,7 +185,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.OnChange))]
   public String? OnChange
   {
-    get => GetProperty(ref _OnChange, GetBackstageElement()?.OnChange);
+    get => GetProperty(ref _OnChange, GetBackstageObject()?.OnChange);
     set => SetProperty(ref _OnChange, value);
   }
   private String? _OnChange;
@@ -197,7 +197,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.MaxLength))]
   public int? MaxLength
   {
-    get => GetProperty<int>(ref _MaxLength, GetBackstageElement()?.MaxLength);
+    get => GetProperty<int>(ref _MaxLength, GetBackstageObject()?.MaxLength);
     set => SetProperty(ref _MaxLength, value);
   }
   private int? _MaxLength;
@@ -209,7 +209,7 @@ public partial class BackstageEditBox: ModelElement<DXO10CUI.BackstageEditBox>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageEditBox.SizeString))]
   public String? SizeString
   {
-    get => GetProperty(ref _SizeString, GetBackstageElement()?.SizeString);
+    get => GetProperty(ref _SizeString, GetBackstageObject()?.SizeString);
     set => SetProperty(ref _SizeString, value);
   }
   private String? _SizeString;

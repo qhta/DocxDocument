@@ -15,7 +15,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -27,7 +27,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Version))]
   public string? Version
   {
-    get => GetProperty(ref _Version, GetBackstageElement()?.Version);
+    get => GetProperty(ref _Version, GetBackstageObject()?.Version);
     set => SetProperty(ref _Version, value);
   }
   private string? _Version;
@@ -39,7 +39,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.Store))]
   public string? Store
   {
-    get => GetProperty(ref _Store, GetBackstageElement()?.Store);
+    get => GetProperty(ref _Store, GetBackstageObject()?.Store);
     set => SetProperty(ref _Store, value);
   }
   private string? _Store;
@@ -51,7 +51,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.StoreType))]
   public string? StoreType
   {
-    get => GetProperty(ref _StoreType, GetBackstageElement()?.StoreType);
+    get => GetProperty(ref _StoreType, GetBackstageObject()?.StoreType);
     set => SetProperty(ref _StoreType, value);
   }
   private string? _StoreType;
@@ -63,7 +63,7 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement()?.OfficeArtExtensionList);
+    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

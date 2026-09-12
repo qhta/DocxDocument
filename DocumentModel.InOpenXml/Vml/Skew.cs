@@ -15,7 +15,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageElement()?.Extension);
+    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -27,7 +27,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Id))]
   public string? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private string? _Id;
@@ -39,7 +39,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.On))]
   public bool? On
   {
-    get => GetProperty<bool>(ref _On, GetBackstageElement()?.On);
+    get => GetProperty<bool>(ref _On, GetBackstageObject()?.On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -51,7 +51,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Offset))]
   public string? Offset
   {
-    get => GetProperty(ref _Offset, GetBackstageElement()?.Offset);
+    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
     set => SetProperty(ref _Offset, value);
   }
   private string? _Offset;
@@ -63,7 +63,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Origin))]
   public string? Origin
   {
-    get => GetProperty(ref _Origin, GetBackstageElement()?.Origin);
+    get => GetProperty(ref _Origin, GetBackstageObject()?.Origin);
     set => SetProperty(ref _Origin, value);
   }
   private string? _Origin;
@@ -75,7 +75,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Matrix))]
   public string? Matrix
   {
-    get => GetProperty(ref _Matrix, GetBackstageElement()?.Matrix);
+    get => GetProperty(ref _Matrix, GetBackstageObject()?.Matrix);
     set => SetProperty(ref _Matrix, value);
   }
   private string? _Matrix;

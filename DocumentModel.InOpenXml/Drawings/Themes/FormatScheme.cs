@@ -15,7 +15,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.Name))]
   public string? Name
   {
-    get => GetProperty(ref _Name, GetBackstageElement()?.Name);
+    get => GetProperty(ref _Name, GetBackstageObject()?.Name);
     set => SetProperty(ref _Name, value);
   }
   private string? _Name;
@@ -27,7 +27,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.FillStyleList))]
   public FillStyleList? FillStyleList
   {
-    get => GetProperty<FillStyleList>(ref _FillStyleList, GetBackstageElement()?.FillStyleList);
+    get => GetProperty<FillStyleList>(ref _FillStyleList, GetBackstageObject()?.FillStyleList);
     set => SetProperty(ref _FillStyleList, value);
   }
   private FillStyleList? _FillStyleList;
@@ -39,7 +39,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.LineStyleList))]
   public LineStyleList? LineStyleList
   {
-    get => GetProperty<LineStyleList>(ref _LineStyleList, GetBackstageElement()?.LineStyleList);
+    get => GetProperty<LineStyleList>(ref _LineStyleList, GetBackstageObject()?.LineStyleList);
     set => SetProperty(ref _LineStyleList, value);
   }
   private LineStyleList? _LineStyleList;
@@ -51,7 +51,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.EffectStyleList))]
   public EffectStyleList? EffectStyleList
   {
-    get => GetProperty<EffectStyleList>(ref _EffectStyleList, GetBackstageElement()?.EffectStyleList);
+    get => GetProperty<EffectStyleList>(ref _EffectStyleList, GetBackstageObject()?.EffectStyleList);
     set => SetProperty(ref _EffectStyleList, value);
   }
   private EffectStyleList? _EffectStyleList;
@@ -63,7 +63,7 @@ public partial class FormatScheme: ModelElement<DXD.FormatScheme>
   [OpenXmlProperty(nameof(DXD.FormatScheme.BackgroundFillStyleList))]
   public FillStyleList? BackgroundFillStyleList
   {
-    get => GetProperty<FillStyleList>(ref _BackgroundFillStyleList, GetBackstageElement()?.BackgroundFillStyleList);
+    get => GetProperty<FillStyleList>(ref _BackgroundFillStyleList, GetBackstageObject()?.BackgroundFillStyleList);
     set => SetProperty(ref _BackgroundFillStyleList, value);
   }
   private FillStyleList? _BackgroundFillStyleList;

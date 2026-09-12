@@ -15,7 +15,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
-    get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageElement()?.GroupShapeNonVisualProperties);
+    get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageObject()?.GroupShapeNonVisualProperties);
     set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -27,7 +27,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageElement()?.GroupShapeProperties);
+    get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
@@ -39,7 +39,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageElement());
+    get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageObject());
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -51,7 +51,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement<GroupShape?, DXOD.GroupShape>(ref _ChildGroupShape, GetBackstageElement());
+    get => GetElement<GroupShape?, DXOD.GroupShape>(ref _ChildGroupShape, GetBackstageObject());
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -63,7 +63,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageElement());
+    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

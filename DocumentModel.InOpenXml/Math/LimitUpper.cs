@@ -14,7 +14,7 @@ public partial class LimitUpper : ModelElement<DXM.LimitUpper>, ICommonMathConte
   [OpenXmlProperty(nameof(DXM.LimitUpper.LimitUpperProperties))]
   public LimitUpperProperties? LimitUpperProperties
   {
-    get => GetProperty<LimitUpperProperties>(ref _LimitUpperProperties, GetBackstageElement()?.LimitUpperProperties);
+    get => GetProperty<LimitUpperProperties>(ref _LimitUpperProperties, GetBackstageObject()?.LimitUpperProperties);
     set => SetProperty(ref _LimitUpperProperties, value);
   }
   private LimitUpperProperties? _LimitUpperProperties;
@@ -26,7 +26,7 @@ public partial class LimitUpper : ModelElement<DXM.LimitUpper>, ICommonMathConte
   [OpenXmlProperty(nameof(DXM.LimitUpper.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageElement()?.Base);
+    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
@@ -38,7 +38,7 @@ public partial class LimitUpper : ModelElement<DXM.LimitUpper>, ICommonMathConte
   [OpenXmlProperty(nameof(DXM.LimitUpper.Limit))]
   public Limit? Limit
   {
-    get => GetProperty<Limit>(ref _Limit, GetBackstageElement()?.Limit);
+    get => GetProperty<Limit>(ref _Limit, GetBackstageObject()?.Limit);
     set => SetProperty(ref _Limit, value);
   }
   private Limit? _Limit;

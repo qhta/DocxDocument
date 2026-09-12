@@ -9,7 +9,7 @@
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
 public partial class
   NonVisualGraphicFrameDrawingProperties : ModelElement<
-  DXDW.NonVisualGraphicFrameDrawingProperties> //, IExtendableElement
+  DXDW.NonVisualGraphicFrameDrawingProperties> //
 {
   /// <summary>
   /// Specifies locking options for the graphic frame to control editing and manipulation.
@@ -18,7 +18,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public DMD.GraphicFrameLocks? GraphicFrameLocks
   {
-    get => GetProperty(ref _GraphicFrameLocks, GetBackstageElement()?.GraphicFrameLocks);
+    get => GetProperty(ref _GraphicFrameLocks, GetBackstageObject()?.GraphicFrameLocks);
     set => SetProperty(ref _GraphicFrameLocks, value);
   }
   private DMD.GraphicFrameLocks? _GraphicFrameLocks;

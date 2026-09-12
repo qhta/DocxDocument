@@ -16,7 +16,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.Type))]
   public DocGridType? Type
   {
-    get => GetProperty<DocGridType>(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty<DocGridType>(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private DocGridType? _Type;
@@ -28,7 +28,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.LinePitch))]
   public Twips? LinePitch
   {
-    get => GetProperty<Twips>(ref _LinePitch, GetBackstageElement()?.LinePitch);
+    get => GetProperty<Twips>(ref _LinePitch, GetBackstageObject()?.LinePitch);
     set => SetProperty(ref _LinePitch, value);
   }
   private Twips? _LinePitch;
@@ -40,7 +40,7 @@ public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesConte
   [OpenXmlProperty(nameof(DXW.DocGrid.CharacterSpace))]
   public Twips? CharacterSpace
   {
-    get => GetProperty<Twips>(ref _CharacterSpace, GetBackstageElement()?.CharacterSpace);
+    get => GetProperty<Twips>(ref _CharacterSpace, GetBackstageObject()?.CharacterSpace);
     set => SetProperty(ref _CharacterSpace, value);
   }
   private Twips? _CharacterSpace;

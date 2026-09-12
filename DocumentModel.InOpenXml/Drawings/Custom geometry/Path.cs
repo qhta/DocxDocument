@@ -15,7 +15,7 @@ public partial class Path: ModelElementWithItems<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Width))]
   public Int64? Width
   {
-    get => GetProperty<Int64>(ref _Width, GetBackstageElement()?.Width);
+    get => GetProperty<Int64>(ref _Width, GetBackstageObject()?.Width);
     set => SetProperty(ref _Width, value);
   }
   private Int64? _Width;
@@ -27,7 +27,7 @@ public partial class Path: ModelElementWithItems<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Height))]
   public Int64? Height
   {
-    get => GetProperty<Int64>(ref _Height, GetBackstageElement()?.Height);
+    get => GetProperty<Int64>(ref _Height, GetBackstageObject()?.Height);
     set => SetProperty(ref _Height, value);
   }
   private Int64? _Height;
@@ -39,7 +39,7 @@ public partial class Path: ModelElementWithItems<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Fill))]
   public PathFillMode? Fill
   {
-    get => GetProperty<PathFillMode>(ref _Fill, GetBackstageElement()?.Fill);
+    get => GetProperty<PathFillMode>(ref _Fill, GetBackstageObject()?.Fill);
     set => SetProperty(ref _Fill, value);
   }
   private PathFillMode? _Fill;
@@ -51,7 +51,7 @@ public partial class Path: ModelElementWithItems<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.Stroke))]
   public bool? Stroke
   {
-    get => GetProperty<bool>(ref _Stroke, GetBackstageElement()?.Stroke);
+    get => GetProperty<bool>(ref _Stroke, GetBackstageObject()?.Stroke);
     set => SetProperty(ref _Stroke, value);
   }
   private bool? _Stroke;
@@ -63,7 +63,7 @@ public partial class Path: ModelElementWithItems<DXD.Path>
   [OpenXmlProperty(nameof(DXD.Path.ExtrusionOk))]
   public bool? ExtrusionOk
   {
-    get => GetProperty<bool>(ref _ExtrusionOk, GetBackstageElement()?.ExtrusionOk);
+    get => GetProperty<bool>(ref _ExtrusionOk, GetBackstageObject()?.ExtrusionOk);
     set => SetProperty(ref _ExtrusionOk, value);
   }
   private bool? _ExtrusionOk;

@@ -15,7 +15,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageElement()?.Index);
+    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -27,7 +27,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.FormatCode))]
   public string? FormatCode
   {
-    get => GetProperty(ref _FormatCode, GetBackstageElement()?.FormatCode);
+    get => GetProperty(ref _FormatCode, GetBackstageObject()?.FormatCode);
     set => SetProperty(ref _FormatCode, value);
   }
   private string? _FormatCode;
@@ -39,7 +39,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.NumericValue))]
   public string? NumericValue
   {
-    get => GetProperty(ref _NumericValue, GetBackstageElement()?.NumericValue);
+    get => GetProperty(ref _NumericValue, GetBackstageObject()?.NumericValue);
     set => SetProperty(ref _NumericValue, value);
   }
   private string? _NumericValue;

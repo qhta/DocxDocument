@@ -16,7 +16,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.RubyAlign))]
   public RubyAlign? RubyAlign
   {
-    get => GetProperty<RubyAlign>(ref _RubyAlign, GetBackstageElement()?.RubyAlign);
+    get => GetProperty<RubyAlign>(ref _RubyAlign, GetBackstageObject()?.RubyAlign);
     set => SetProperty(ref _RubyAlign, value);
   }
   private RubyAlign? _RubyAlign;
@@ -28,7 +28,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideTextFontSize))]
   public HPS? PhoneticGuideTextFontSize
   {
-    get => GetProperty<HPS>(ref _PhoneticGuideTextFontSize, GetBackstageElement()?.PhoneticGuideTextFontSize);
+    get => GetProperty<HPS>(ref _PhoneticGuideTextFontSize, GetBackstageObject()?.PhoneticGuideTextFontSize);
     set => SetProperty(ref _PhoneticGuideTextFontSize, value);
   }
   private HPS? _PhoneticGuideTextFontSize;
@@ -40,7 +40,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideRaise))]
   public Int16? PhoneticGuideRaise
   {
-    get => GetProperty<Int16>(ref _PhoneticGuideRaise, GetBackstageElement()?.PhoneticGuideRaise);
+    get => GetProperty<Int16>(ref _PhoneticGuideRaise, GetBackstageObject()?.PhoneticGuideRaise);
     set => SetProperty(ref _PhoneticGuideRaise, value);
   }
   private Int16? _PhoneticGuideRaise;
@@ -52,7 +52,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.PhoneticGuideBaseTextSize))]
   public HPS? PhoneticGuideBaseTextSize
   {
-    get => GetProperty<HPS>(ref _PhoneticGuideBaseTextSize, GetBackstageElement()?.PhoneticGuideBaseTextSize);
+    get => GetProperty<HPS>(ref _PhoneticGuideBaseTextSize, GetBackstageObject()?.PhoneticGuideBaseTextSize);
     set => SetProperty(ref _PhoneticGuideBaseTextSize, value);
   }
   private HPS? _PhoneticGuideBaseTextSize;
@@ -64,7 +64,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.LanguageId))]
   public string? LanguageId
   {
-    get => GetProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
+    get => GetProperty(ref _LanguageId, GetBackstageObject()?.LanguageId);
     set => SetProperty(ref _LanguageId, value);
   }
   private string? _LanguageId;
@@ -76,7 +76,7 @@ public partial class RubyProperties: ModelElement<DXW.RubyProperties>
   [OpenXmlProperty(nameof(DXW.RubyProperties.Dirty))]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageElement()?.Dirty);
+    get => GetProperty<bool>(ref _Dirty, GetBackstageObject()?.Dirty);
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;

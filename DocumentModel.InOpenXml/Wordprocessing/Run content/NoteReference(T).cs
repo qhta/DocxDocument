@@ -12,7 +12,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   [OpenXmlProperty("Type")]
   public ReferenceType? Type
   {
-    get => GetProperty(ref _type, GetBackstageElement(), "Type");
+    get => GetProperty(ref _type, GetBackstageObject(), "Type");
     set => SetProperty(ref _type, value);
   }
   private ReferenceType? _type;
@@ -24,7 +24,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   [OpenXmlProperty("CustomMarkFollows")]
   public bool? CustomMarkFollows
   {
-    get => GetProperty(ref _CustomMarkFollows, GetBackstageElement(), "CustomMarkFollows");
+    get => GetProperty(ref _CustomMarkFollows, GetBackstageObject(), "CustomMarkFollows");
     set => SetProperty(ref _CustomMarkFollows, value);
   }
   private bool? _CustomMarkFollows;
@@ -36,7 +36,7 @@ public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent wh
   [OpenXmlProperty("Id")]
   public long? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement(), "Id");
+    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
     set => SetProperty(ref _Id, value);
   }
   private long? _Id;

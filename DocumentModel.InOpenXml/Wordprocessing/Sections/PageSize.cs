@@ -16,7 +16,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Width))]
   public Twips? Width
   {
-    get => GetProperty<Twips>(ref _Width, GetBackstageElement()?.Width);
+    get => GetProperty<Twips>(ref _Width, GetBackstageObject()?.Width);
     set => SetProperty(ref _Width, value);
   }
   private Twips? _Width;
@@ -28,7 +28,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Height))]
   public Twips? Height
   {
-    get => GetProperty<Twips>(ref _Height, GetBackstageElement()?.Height);
+    get => GetProperty<Twips>(ref _Height, GetBackstageObject()?.Height);
     set => SetProperty(ref _Height, value);
   }
   private Twips? _Height;
@@ -40,7 +40,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Orient))]
   public PageOrientation? Orient
   {
-    get => GetProperty<PageOrientation>(ref _Orient, GetBackstageElement()?.Orient);
+    get => GetProperty<PageOrientation>(ref _Orient, GetBackstageObject()?.Orient);
     set => SetProperty(ref _Orient, value);
   }
   private PageOrientation? _Orient;

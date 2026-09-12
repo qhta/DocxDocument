@@ -15,7 +15,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DropDownListSelection))]
   public Int32? DropDownListSelection
   {
-    get => GetProperty<int>(ref _DropDownListSelection, GetBackstageElement()?.DropDownListSelection);
+    get => GetProperty<int>(ref _DropDownListSelection, GetBackstageObject()?.DropDownListSelection);
     set => SetProperty(ref _DropDownListSelection, value);
   }
   private Int32? _DropDownListSelection;
@@ -27,7 +27,7 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   [OpenXmlProperty(nameof(DXW.DropDownListFormField.DefaultDropDownListItemIndex))]
   public Int32? DefaultDropDownListItemIndex
   {
-    get => GetProperty<int>(ref _DefaultDropDownListItemIndex, GetBackstageElement()?.DefaultDropDownListItemIndex);
+    get => GetProperty<int>(ref _DefaultDropDownListItemIndex, GetBackstageObject()?.DefaultDropDownListItemIndex);
     set => SetProperty(ref _DefaultDropDownListItemIndex, value);
   }
   private Int32? _DefaultDropDownListItemIndex;
@@ -36,6 +36,6 @@ public partial class DropDownListFormField : ModelElement<DXW.DropDownListFormFi
   /// Collection of list entry form fields representing the available options in the drop-down list.
   /// </summary>
   public ListEntryFormFields ListEntryFormFields
-  { get => _ListEntryFormFields ??= new ListEntryFormFields(this, GetBackstageElement()); }
+  { get => _ListEntryFormFields ??= new ListEntryFormFields(this, GetBackstageObject()); }
   private ListEntryFormFields? _ListEntryFormFields;
 }

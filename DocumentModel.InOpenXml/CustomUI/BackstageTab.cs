@@ -24,7 +24,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Id))]
   public String? Id
   {
-    get => GetProperty(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private String? _Id;
@@ -36,7 +36,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.QualifiedId))]
   public String? QualifiedId
   {
-    get => GetProperty(ref _QualifiedId, GetBackstageElement()?.QualifiedId);
+    get => GetProperty(ref _QualifiedId, GetBackstageObject()?.QualifiedId);
     set => SetProperty(ref _QualifiedId, value);
   }
   private String? _QualifiedId;
@@ -48,7 +48,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Tag))]
   public String? Tag
   {
-    get => GetProperty(ref _Tag, GetBackstageElement()?.Tag);
+    get => GetProperty(ref _Tag, GetBackstageObject()?.Tag);
     set => SetProperty(ref _Tag, value);
   }
   private String? _Tag;
@@ -60,7 +60,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.IdMso))]
   public String? IdMso
   {
-    get => GetProperty(ref _IdMso, GetBackstageElement()?.IdMso);
+    get => GetProperty(ref _IdMso, GetBackstageObject()?.IdMso);
     set => SetProperty(ref _IdMso, value);
   }
   private String? _IdMso;
@@ -72,7 +72,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertAfterMso))]
   public String? InsertAfterMso
   {
-    get => GetProperty(ref _InsertAfterMso, GetBackstageElement()?.InsertAfterMso);
+    get => GetProperty(ref _InsertAfterMso, GetBackstageObject()?.InsertAfterMso);
     set => SetProperty(ref _InsertAfterMso, value);
   }
   private String? _InsertAfterMso;
@@ -84,7 +84,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertBeforeMso))]
   public String? InsertBeforeMso
   {
-    get => GetProperty(ref _InsertBeforeMso, GetBackstageElement()?.InsertBeforeMso);
+    get => GetProperty(ref _InsertBeforeMso, GetBackstageObject()?.InsertBeforeMso);
     set => SetProperty(ref _InsertBeforeMso, value);
   }
   private String? _InsertBeforeMso;
@@ -96,7 +96,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertAfterQulifiedId))]
   public String? InsertAfterQualifiedId
   {
-    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageElement()?.InsertAfterQulifiedId);
+    get => GetProperty(ref _InsertAfterQualifiedId, GetBackstageObject()?.InsertAfterQulifiedId);
     set => SetProperty(ref _InsertAfterQualifiedId, value);
   }
   private String? _InsertAfterQualifiedId;
@@ -108,7 +108,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.InsertBeforeQulifiedId))]
   public String? InsertBeforeQualifiedId
   {
-    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageElement()?.InsertBeforeQulifiedId);
+    get => GetProperty(ref _InsertBeforeQualifiedId, GetBackstageObject()?.InsertBeforeQulifiedId);
     set => SetProperty(ref _InsertBeforeQualifiedId, value);
   }
   private String? _InsertBeforeQualifiedId;
@@ -120,7 +120,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageElement()?.Enabled);
+    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -132,7 +132,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetEnabled))]
   public String? GetEnabled
   {
-    get => GetProperty(ref _GetEnabled, GetBackstageElement()?.GetEnabled);
+    get => GetProperty(ref _GetEnabled, GetBackstageObject()?.GetEnabled);
     set => SetProperty(ref _GetEnabled, value);
   }
   private String? _GetEnabled;
@@ -144,7 +144,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Label))]
   public String? Label
   {
-    get => GetProperty(ref _Label, GetBackstageElement()?.Label);
+    get => GetProperty(ref _Label, GetBackstageObject()?.Label);
     set => SetProperty(ref _Label, value);
   }
   private String? _Label;
@@ -156,7 +156,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetLabel))]
   public String? GetLabel
   {
-    get => GetProperty(ref _GetLabel, GetBackstageElement()?.GetLabel);
+    get => GetProperty(ref _GetLabel, GetBackstageObject()?.GetLabel);
     set => SetProperty(ref _GetLabel, value);
   }
   private String? _GetLabel;
@@ -168,7 +168,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageElement()?.Visible);
+    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -180,7 +180,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetVisible))]
   public String? GetVisible
   {
-    get => GetProperty(ref _GetVisible, GetBackstageElement()?.GetVisible);
+    get => GetProperty(ref _GetVisible, GetBackstageObject()?.GetVisible);
     set => SetProperty(ref _GetVisible, value);
   }
   private String? _GetVisible;
@@ -192,7 +192,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Keytip))]
   public String? Keytip
   {
-    get => GetProperty(ref _Keytip, GetBackstageElement()?.Keytip);
+    get => GetProperty(ref _Keytip, GetBackstageObject()?.Keytip);
     set => SetProperty(ref _Keytip, value);
   }
   private String? _Keytip;
@@ -204,7 +204,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetKeytip))]
   public String? GetKeytip
   {
-    get => GetProperty(ref _GetKeytip, GetBackstageElement()?.GetKeytip);
+    get => GetProperty(ref _GetKeytip, GetBackstageObject()?.GetKeytip);
     set => SetProperty(ref _GetKeytip, value);
   }
   private String? _GetKeytip;
@@ -216,7 +216,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Title))]
   public String? Title
   {
-    get => GetProperty(ref _Title, GetBackstageElement()?.Title);
+    get => GetProperty(ref _Title, GetBackstageObject()?.Title);
     set => SetProperty(ref _Title, value);
   }
   private String? _Title;
@@ -228,7 +228,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.GetTitle))]
   public String? GetTitle
   {
-    get => GetProperty(ref _GetTitle, GetBackstageElement()?.GetTitle);
+    get => GetProperty(ref _GetTitle, GetBackstageObject()?.GetTitle);
     set => SetProperty(ref _GetTitle, value);
   }
   private String? _GetTitle;
@@ -240,7 +240,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.ColumnWidthPercent))]
   public int? ColumnWidthPercent
   {
-    get => GetProperty<int>(ref _ColumnWidthPercent, GetBackstageElement()?.ColumnWidthPercent);
+    get => GetProperty<int>(ref _ColumnWidthPercent, GetBackstageObject()?.ColumnWidthPercent);
     set => SetProperty(ref _ColumnWidthPercent, value);
   }
   private int? _ColumnWidthPercent;
@@ -252,7 +252,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMinWidth))]
   public int? FirstColumnMinWidth
   {
-    get => GetProperty<int>(ref _FirstColumnMinWidth, GetBackstageElement()?.FirstColumnMinWidth);
+    get => GetProperty<int>(ref _FirstColumnMinWidth, GetBackstageObject()?.FirstColumnMinWidth);
     set => SetProperty(ref _FirstColumnMinWidth, value);
   }
   private int? _FirstColumnMinWidth;
@@ -264,7 +264,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMaxWidth))]
   public int? FirstColumnMaxWidth
   {
-    get => GetProperty<int>(ref _FirstColumnMaxWidth, GetBackstageElement()?.FirstColumnMaxWidth);
+    get => GetProperty<int>(ref _FirstColumnMaxWidth, GetBackstageObject()?.FirstColumnMaxWidth);
     set => SetProperty(ref _FirstColumnMaxWidth, value);
   }
   private int? _FirstColumnMaxWidth;
@@ -276,7 +276,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMinWidth))]
   public int? SecondColumnMinWidth
   {
-    get => GetProperty<int>(ref _SecondColumnMinWidth, GetBackstageElement()?.SecondColumnMinWidth);
+    get => GetProperty<int>(ref _SecondColumnMinWidth, GetBackstageObject()?.SecondColumnMinWidth);
     set => SetProperty(ref _SecondColumnMinWidth, value);
   }
   private int? _SecondColumnMinWidth;
@@ -288,7 +288,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMaxWidth))]
   public int? SecondColumnMaxWidth
   {
-    get => GetProperty<int>(ref _SecondColumnMaxWidth, GetBackstageElement()?.SecondColumnMaxWidth);
+    get => GetProperty<int>(ref _SecondColumnMaxWidth, GetBackstageObject()?.SecondColumnMaxWidth);
     set => SetProperty(ref _SecondColumnMaxWidth, value);
   }
   private int? _SecondColumnMaxWidth;
@@ -300,7 +300,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.BackstageGroups))]
   public BackstageGroups? BackstageGroups
   {
-    get => GetProperty<BackstageGroups>(ref _BackstageGroups, GetBackstageElement()?.BackstageGroups);
+    get => GetProperty<BackstageGroups>(ref _BackstageGroups, GetBackstageObject()?.BackstageGroups);
     set => SetProperty(ref _BackstageGroups, value);
   }
   private BackstageGroups? _BackstageGroups;
@@ -312,7 +312,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SimpleGroups))]
   public SimpleGroups? SimpleGroups
   {
-    get => GetProperty<SimpleGroups>(ref _SimpleGroups, GetBackstageElement()?.SimpleGroups);
+    get => GetProperty<SimpleGroups>(ref _SimpleGroups, GetBackstageObject()?.SimpleGroups);
     set => SetProperty(ref _SimpleGroups, value);
   }
   private SimpleGroups? _SimpleGroups;

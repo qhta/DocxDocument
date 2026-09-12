@@ -14,7 +14,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   [OpenXmlElement(typeof(DXW.TableCellBorders))]
   public TableCellBorders? TableCellBorders
   {
-    get => GetElement<TableCellBorders?, DXW.TableCellBorders>(ref _TableCellBorders, GetBackstageElement());
+    get => GetElement<TableCellBorders?, DXW.TableCellBorders>(ref _TableCellBorders, GetBackstageObject());
     set => SetProperty(ref _TableCellBorders, value);
   }
   private TableCellBorders? _TableCellBorders;
@@ -26,7 +26,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   [OpenXmlElement(typeof(DXW.Shading))]
   public Shading? Shading
   {
-    get => GetElement<Shading?, DXW.Shading>(ref _Shading, GetBackstageElement());
+    get => GetElement<Shading?, DXW.Shading>(ref _Shading, GetBackstageObject());
     set => SetProperty(ref _Shading, value);
   }
   private Shading? _Shading;
@@ -38,7 +38,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   [OpenXmlElement(typeof(DXW.NoWrap))]
   public bool? NoWrap
   {
-    get => GetElement<bool?, DXW.NoWrap>(ref _NoWrap, GetBackstageElement());
+    get => GetElement<bool?, DXW.NoWrap>(ref _NoWrap, GetBackstageObject());
     set => SetProperty(ref _NoWrap, value);
   }
   private bool? _NoWrap;
@@ -50,7 +50,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   [OpenXmlElement(typeof(DXW.TableCellMargin))]
   public TableCellMargin? TableCellMargin
   {
-    get => GetElement<TableCellMargin?, DXW.TableCellMargin>(ref _TableCellMargin, GetBackstageElement());
+    get => GetElement<TableCellMargin?, DXW.TableCellMargin>(ref _TableCellMargin, GetBackstageObject());
     set => SetProperty(ref _TableCellMargin, value);
   }
   private TableCellMargin? _TableCellMargin;
@@ -62,7 +62,7 @@ public partial class TableStyleConditionalCellProperties : ModelElement<DXW.Tabl
   [OpenXmlElement(typeof(DXW.TableCellVerticalAlignment))]
   public TableVerticalAlignment? TableCellVerticalAlignment
   {
-    get => GetElement<TableVerticalAlignment?, DXW.TableCellVerticalAlignment>(ref _TableCellVerticalAlignment, GetBackstageElement());
+    get => GetElement<TableVerticalAlignment?, DXW.TableCellVerticalAlignment>(ref _TableCellVerticalAlignment, GetBackstageObject());
     set => SetProperty(ref _TableCellVerticalAlignment, value);
   }
   private TableVerticalAlignment? _TableCellVerticalAlignment;

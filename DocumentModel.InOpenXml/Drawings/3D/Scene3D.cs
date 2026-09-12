@@ -5,7 +5,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Scene3D))]
 [DataContract]
 [XmlRoot("Scene3D", Namespace = "DocumentModel.Drawings.Diagrams")]
-public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
+public partial class Scene3D : ModelElement<DXDD.Scene3D>
 {
   /// <summary>
   ///   Camera settings for the 3-D scene.
@@ -14,7 +14,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Scene3D.Camera))]
   public Camera? Camera
   {
-    get => GetProperty(ref _Camera, GetBackstageElement()?.Camera);
+    get => GetProperty(ref _Camera, GetBackstageObject()?.Camera);
     set => SetProperty(ref _Camera, value);
   }
   private Camera? _Camera;
@@ -26,7 +26,7 @@ public partial class Scene3D : ModelElement<DXDD.Scene3D>, IExtendableElement
   [OpenXmlProperty(nameof(DXDD.Scene3D.LightRig))]
   public LightRig? LightRig
   {
-    get => GetProperty(ref _LightRig, GetBackstageElement()?.LightRig);
+    get => GetProperty(ref _LightRig, GetBackstageObject()?.LightRig);
     set => SetProperty(ref _LightRig, value);
   }
   private LightRig? _LightRig;

@@ -20,7 +20,7 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  [OpenXmlProperty(nameof(DXM.RadicalProperties.HideDegree))]
  public bool? HideDegree
  {
-   get => GetProperty(ref _HideDegree, GetBackstageElement()?.HideDegree);
+   get => GetProperty(ref _HideDegree, GetBackstageObject()?.HideDegree);
    set => SetProperty(ref _HideDegree, value);
  }
  private bool? _HideDegree;
@@ -32,7 +32,7 @@ public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
  [OpenXmlProperty(nameof(DXM.RadicalProperties.ControlProperties))]
  public ControlProperties? ControlProperties
  {
-   get => GetProperty(ref _ControlProperties, GetBackstageElement()?.ControlProperties);
+   get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
    set => SetProperty(ref _ControlProperties, value);
  }
  private ControlProperties? _ControlProperties;

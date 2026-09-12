@@ -15,7 +15,7 @@ public partial class NonVisualPictureDrawingProperties : NonVisualDrawingPropert
   //[OpenXmlElement(typeof(DXD.PictureLocks))]
   //public PictureLocks? PictureLocks
   //{
-  //  get => GetElement<PictureLocks?, DXD.PictureLocks>(ref _PictureLocks, GetBackstageElement());
+  //  get => GetElement<PictureLocks?, DXD.PictureLocks>(ref _PictureLocks, GetBackstageObject());
   //  set => SetProperty(ref _PictureLocks, value);
   //}
   //private PictureLocks? _PictureLocks;
@@ -27,7 +27,7 @@ public partial class NonVisualPictureDrawingProperties : NonVisualDrawingPropert
   //[OpenXmlElement(typeof(DXD.NonVisualPicturePropertiesExtensionList))]
   //public NonVisualPicturePropertiesExtensionList? NonVisualPicturePropertiesExtensionList
   //{
-  //  get => GetElement<NonVisualPicturePropertiesExtensionList?, DXD.NonVisualPicturePropertiesExtensionList>(ref _NonVisualPicturePropertiesExtensionList, GetBackstageElement());
+  //  get => GetElement<NonVisualPicturePropertiesExtensionList?, DXD.NonVisualPicturePropertiesExtensionList>(ref _NonVisualPicturePropertiesExtensionList, GetBackstageObject());
   //  set => SetProperty(ref _NonVisualPicturePropertiesExtensionList, value);
   //}
   //private NonVisualPicturePropertiesExtensionList? _NonVisualPicturePropertiesExtensionList;

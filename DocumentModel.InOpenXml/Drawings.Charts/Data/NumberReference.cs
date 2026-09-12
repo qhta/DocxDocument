@@ -15,7 +15,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlProperty(nameof(DXDC.NumberReference.Formula))]
   public string? Formula
   {
-    get => GetProperty(ref _Formula, GetBackstageElement()?.Formula);
+    get => GetProperty(ref _Formula, GetBackstageObject()?.Formula);
     set => SetProperty(ref _Formula, value);
   }
   private string? _Formula;
@@ -27,7 +27,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlProperty(nameof(DXDC.NumberReference.NumberingCache))]
   public NumberingCache? NumberingCache
   {
-    get => GetProperty<NumberingCache>(ref _NumberingCache, GetBackstageElement()?.NumberingCache);
+    get => GetProperty<NumberingCache>(ref _NumberingCache, GetBackstageObject()?.NumberingCache);
     set => SetProperty(ref _NumberingCache, value);
   }
   private NumberingCache? _NumberingCache;
@@ -39,7 +39,7 @@ public partial class NumberReference: ModelElement<DXDC.NumberReference>
   [OpenXmlElement(typeof(DXDC.NumRefExtensionList))]
   public NumRefExtension? NumRefExtension
   {
-    get => GetElement<NumRefExtension, DXDC.NumRefExtensionList>(ref _NumRefExtension, GetBackstageElement());
+    get => GetElement<NumRefExtension, DXDC.NumRefExtensionList>(ref _NumRefExtension, GetBackstageObject());
     set => SetProperty(ref _NumRefExtension, value);
   }
   private NumRefExtension? _NumRefExtension;

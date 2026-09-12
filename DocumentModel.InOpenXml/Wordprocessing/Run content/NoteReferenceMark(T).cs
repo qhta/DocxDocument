@@ -15,7 +15,7 @@ public abstract partial class NoteReferenceMark<T> : ModelElement<T>, IRunConten
   [OpenXmlProperty("Type")]
   public ReferenceType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageElement(), "Type");
+    get => GetProperty(ref _Type, GetBackstageObject(), "Type");
     set => SetProperty(ref _Type, value);
   }
   private ReferenceType? _Type;

@@ -15,7 +15,7 @@ public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProp
   [OpenXmlProperty(nameof(DXO10W.LinearShadeProperties.Angle))]
   public Int32? Angle
   {
-    get => GetProperty(ref _Angle, GetBackstageElement()?.Angle);
+    get => GetProperty(ref _Angle, GetBackstageObject()?.Angle);
     set => SetProperty(ref _Angle, value);
   }
   private Int32? _Angle;
@@ -27,7 +27,7 @@ public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProp
   [OpenXmlProperty(nameof(DXO10W.LinearShadeProperties.Scaled))]
   public Boolean? Scaled
   {
-    get => GetProperty(ref _Scaled, GetBackstageElement()?.Scaled);
+    get => GetProperty(ref _Scaled, GetBackstageObject()?.Scaled);
     set => SetProperty(ref _Scaled, value);
   }
   private Boolean? _Scaled;

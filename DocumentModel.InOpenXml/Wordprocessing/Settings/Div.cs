@@ -15,7 +15,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.Id))]
   public Int32? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageElement()?.Id);
+    get => GetProperty<int>(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
@@ -27,7 +27,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.BlockQuote))]
   public bool? IsBlockQuote
   {
-    get => GetProperty(ref _IsBlockQuote, GetBackstageElement()?.BlockQuote);
+    get => GetProperty(ref _IsBlockQuote, GetBackstageObject()?.BlockQuote);
     set => SetProperty(ref _IsBlockQuote, value);
   }
   private bool? _IsBlockQuote;
@@ -39,7 +39,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.BodyDiv))]
   public bool? IsBody
   {
-    get => GetProperty(ref _IsBody, GetBackstageElement()?.BodyDiv);
+    get => GetProperty(ref _IsBody, GetBackstageObject()?.BodyDiv);
     set => SetProperty(ref _IsBody, value);
   }
   private bool? _IsBody;
@@ -51,7 +51,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.LeftMarginDiv))]
   public Twips? LeftMargin
   {
-    get => GetProperty(ref _LeftMargin, GetBackstageElement()?.LeftMarginDiv);
+    get => GetProperty(ref _LeftMargin, GetBackstageObject()?.LeftMarginDiv);
     set => SetProperty(ref _LeftMargin, value);
   }
   private Twips? _LeftMargin;
@@ -63,7 +63,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.RightMarginDiv))]
   public Twips? RightMargin
   {
-    get => GetProperty(ref _RightMargin, GetBackstageElement()?.RightMarginDiv);
+    get => GetProperty(ref _RightMargin, GetBackstageObject()?.RightMarginDiv);
     set => SetProperty(ref _RightMargin, value);
   }
   private Twips? _RightMargin;
@@ -75,7 +75,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.TopMarginDiv))]
   public Twips? TopMargin
   {
-    get => GetProperty(ref _TopMargin, GetBackstageElement()?.TopMarginDiv);
+    get => GetProperty(ref _TopMargin, GetBackstageObject()?.TopMarginDiv);
     set => SetProperty(ref _TopMargin, value);
   }
   private Twips? _TopMargin;
@@ -87,7 +87,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.BottomMarginDiv))]
   public Twips? BottomMargin
   {
-    get => GetProperty(ref _BottomMargin, GetBackstageElement()?.BottomMarginDiv);
+    get => GetProperty(ref _BottomMargin, GetBackstageObject()?.BottomMarginDiv);
     set => SetProperty(ref _BottomMargin, value);
   }
   private Twips? _BottomMargin;
@@ -99,7 +99,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.DivBorder))]
   public DivBorders? DivBorder
   {
-    get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageElement()?.DivBorder);
+    get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageObject()?.DivBorder);
     set => SetProperty(ref _DivBorder, value);
   }
   private DivBorders? _DivBorder;

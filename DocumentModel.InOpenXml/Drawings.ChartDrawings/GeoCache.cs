@@ -33,7 +33,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   [OpenXmlProperty(nameof(DXO16DCD.GeoCache.Provider))]
   public string? Provider
   {
-    get => GetProperty(ref _Provider, GetBackstageElement()?.Provider);
+    get => GetProperty(ref _Provider, GetBackstageObject()?.Provider);
     set => SetProperty(ref _Provider, value);
   }
   private string? _Provider;
@@ -45,7 +45,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   [OpenXmlElement(typeof(DXO16DCD.Xsdbase64Binary))]
   public string? XsdBase64Binary
   {
-    get => GetElement<string?, DXO16DCD.Xsdbase64Binary>(ref _XsdBase64Binary, GetBackstageElement());
+    get => GetElement<string?, DXO16DCD.Xsdbase64Binary>(ref _XsdBase64Binary, GetBackstageObject());
     set => SetProperty(ref _XsdBase64Binary, value);
   }
   private string? _XsdBase64Binary;
@@ -57,7 +57,7 @@ public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
   [OpenXmlElement(typeof(DXO16DCD.Clear))]
   public Clear? Clear
   {
-    get => GetElement<Clear?, DXO16DCD.Clear>(ref _Clear, GetBackstageElement());
+    get => GetElement<Clear?, DXO16DCD.Clear>(ref _Clear, GetBackstageObject());
     set => SetProperty(ref _Clear, value);
   }
   private Clear? _Clear;

@@ -18,7 +18,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.Type))]
   public StyleType? Type
   {
-    get => GetProperty(ref _Type, GetBackstageElement()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private StyleType? _Type;
@@ -30,7 +30,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.StyleId))]
   public string? StyleId
   {
-    get => GetProperty(ref _StyleId, GetBackstageElement()?.StyleId);
+    get => GetProperty(ref _StyleId, GetBackstageObject()?.StyleId);
     set => SetProperty(ref _StyleId, value);
   }
   private string? _StyleId;
@@ -42,7 +42,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.StyleName))]
   public string? StyleName
   {
-    get => GetProperty(ref _StyleName, GetBackstageElement()?.StyleName);
+    get => GetProperty(ref _StyleName, GetBackstageObject()?.StyleName);
     set => SetProperty(ref _StyleName, value);
   }
   private string? _StyleName;
@@ -54,7 +54,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.Default))]
   public bool? IsDefault
   {
-    get => GetProperty(ref _IsDefault, GetBackstageElement()?.Default);
+    get => GetProperty(ref _IsDefault, GetBackstageObject()?.Default);
     set => SetProperty(ref _IsDefault, value);
   }
   private bool? _IsDefault;
@@ -66,7 +66,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.CustomStyle))]
   public bool? IsCustom
   {
-    get => GetProperty(ref _IsCustom, GetBackstageElement()?.CustomStyle);
+    get => GetProperty(ref _IsCustom, GetBackstageObject()?.CustomStyle);
     set => SetProperty(ref _IsCustom, value);
   }
   private bool? _IsCustom;
@@ -78,7 +78,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.BasedOn))]
   public string? BasedOn
   {
-    get => GetProperty(ref _BasedOn, GetBackstageElement()?.BasedOn);
+    get => GetProperty(ref _BasedOn, GetBackstageObject()?.BasedOn);
     set => SetProperty(ref _BasedOn, value);
   }
   private string? _BasedOn;
@@ -90,7 +90,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.NextParagraphStyle))]
   public string? NextParagraphStyle
   {
-    get => GetProperty(ref _NextParagraphStyle, GetBackstageElement()?.NextParagraphStyle);
+    get => GetProperty(ref _NextParagraphStyle, GetBackstageObject()?.NextParagraphStyle);
     set => SetProperty(ref _NextParagraphStyle, value);
   }
   private string? _NextParagraphStyle;
@@ -102,7 +102,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.LinkedStyle))]
   public string? LinkedStyle
   {
-    get => GetProperty(ref _LinkedStyle, GetBackstageElement()?.LinkedStyle);
+    get => GetProperty(ref _LinkedStyle, GetBackstageObject()?.LinkedStyle);
     set => SetProperty(ref _LinkedStyle, value);
   }
   private string? _LinkedStyle;
@@ -115,7 +115,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DefaultValue(false)]
   public Boolean? IsAutoRedefined
   {
-    get => GetProperty(ref _IsAutoRedefined, GetBackstageElement()?.AutoRedefine);
+    get => GetProperty(ref _IsAutoRedefined, GetBackstageObject()?.AutoRedefine);
     set => SetProperty(ref _IsAutoRedefined, value);
   }
   private Boolean? _IsAutoRedefined;
@@ -195,7 +195,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.UIPriority))]
   public Int32? UIPriority
   {
-    get => GetProperty(ref _UIPriority, GetBackstageElement()?.UIPriority);
+    get => GetProperty(ref _UIPriority, GetBackstageObject()?.UIPriority);
     set => SetProperty(ref _UIPriority, value);
   }
   private Int32? _UIPriority;
@@ -208,7 +208,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DefaultValue(false)]
   public Boolean? IsPrimary
   {
-    get => GetProperty(ref _IsPrimary, GetBackstageElement()?.PrimaryStyle);
+    get => GetProperty(ref _IsPrimary, GetBackstageObject()?.PrimaryStyle);
     set => SetProperty(ref _IsPrimary, value);
   }
   private Boolean? _IsPrimary;
@@ -221,7 +221,7 @@ public partial class Style : ModelElement<DXW.Style>
   [DefaultValue(false)]
   public Boolean? IsLocked
   {
-    get => GetProperty(ref _IsLocked, GetBackstageElement()?.Locked);
+    get => GetProperty(ref _IsLocked, GetBackstageObject()?.Locked);
     set => SetProperty(ref _IsLocked, value);
   }
   private Boolean? _IsLocked;
@@ -233,7 +233,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.Personal))]
   public Boolean? IsPersonal
   {
-    get => GetProperty(ref _IsPersonal, GetBackstageElement()?.Personal);
+    get => GetProperty(ref _IsPersonal, GetBackstageObject()?.Personal);
     set => SetProperty(ref _IsPersonal, value);
   }
   private Boolean? _IsPersonal;
@@ -245,7 +245,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.PersonalCompose))]
   public Boolean? IsPersonalCompose
   {
-    get => GetProperty(ref _IsPersonalCompose, GetBackstageElement()?.PersonalCompose);
+    get => GetProperty(ref _IsPersonalCompose, GetBackstageObject()?.PersonalCompose);
     set => SetProperty(ref _IsPersonalCompose, value);
   }
   private Boolean? _IsPersonalCompose;
@@ -257,7 +257,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.PersonalReply))]
   public Boolean? IsPersonalReply
   {
-    get => GetProperty(ref _IsPersonalReply, GetBackstageElement()?.PersonalReply);
+    get => GetProperty(ref _IsPersonalReply, GetBackstageObject()?.PersonalReply);
     set => SetProperty(ref _IsPersonalReply, value);
   }
   private Boolean? _IsPersonalReply;
@@ -269,7 +269,7 @@ public partial class Style : ModelElement<DXW.Style>
   [OpenXmlProperty(nameof(DXW.Style.Rsid))]
   public HexInt? Rsid
   {
-    get => GetProperty(ref _Rsid, GetBackstageElement()?.Rsid);
+    get => GetProperty(ref _Rsid, GetBackstageObject()?.Rsid);
     set => SetProperty(ref _Rsid, value);
   }
   private HexInt? _Rsid;

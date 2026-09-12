@@ -31,7 +31,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphStyleId))]
   public string? ParagraphStyleId
   {
-    get => GetProperty(ref _ParagraphStyleId, GetBackstageElement()?.ParagraphStyleId);
+    get => GetProperty(ref _ParagraphStyleId, GetBackstageObject()?.ParagraphStyleId);
     set => SetProperty(ref _ParagraphStyleId, value);
   }
   private string? _ParagraphStyleId;
@@ -43,7 +43,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.DivId))]
   public string? DivId
   {
-    get => GetProperty(ref _DivId, GetBackstageElement()?.DivId);
+    get => GetProperty(ref _DivId, GetBackstageObject()?.DivId);
     set => SetProperty(ref _DivId, value);
   }
   private string? _DivId;
@@ -55,7 +55,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
-    get => GetProperty<ConditionalFormatFlags>(ref _ConditionalFormatStyle, GetBackstageElement()?.ConditionalFormatStyle);
+    get => GetProperty<ConditionalFormatFlags>(ref _ConditionalFormatStyle, GetBackstageObject()?.ConditionalFormatStyle);
     set => SetProperty(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
@@ -67,7 +67,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphMarkRunProperties))]
   public ParagraphMarkRunProperties? ParagraphMarkRunProperties
   {
-    get => GetProperty<ParagraphMarkRunProperties>(ref _ParagraphMarkRunProperties, GetBackstageElement()
+    get => GetProperty<ParagraphMarkRunProperties>(ref _ParagraphMarkRunProperties, GetBackstageObject()
         ?.ParagraphMarkRunProperties);
     set => SetProperty(ref _ParagraphMarkRunProperties, value);
   }
@@ -80,7 +80,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.SectionProperties))]
   public SectionProperties? SectionProperties
   {
-    get => GetProperty<SectionProperties>(ref _SectionProperties, GetBackstageElement()?.SectionProperties);
+    get => GetProperty<SectionProperties>(ref _SectionProperties, GetBackstageObject()?.SectionProperties);
     set => SetProperty(ref _SectionProperties, value);
   }
   private SectionProperties? _SectionProperties;
@@ -92,7 +92,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphPropertiesChange))]
   public ParagraphPropertiesChange? ParagraphPropertiesChange
   {
-    get => GetProperty<ParagraphPropertiesChange>(ref _ParagraphPropertiesChange, GetBackstageElement()
+    get => GetProperty<ParagraphPropertiesChange>(ref _ParagraphPropertiesChange, GetBackstageObject()
         ?.ParagraphPropertiesChange);
     set => SetProperty(ref _ParagraphPropertiesChange, value);
   }

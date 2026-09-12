@@ -16,7 +16,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.FullDate))]
   public DateTime? FullDate
   {
-    get => GetProperty<DateTime>(ref _FullDate, GetBackstageElement()?.FullDate);
+    get => GetProperty<DateTime>(ref _FullDate, GetBackstageObject()?.FullDate);
     set => SetProperty(ref _FullDate, value);
   }
   private DateTime? _FullDate;
@@ -28,7 +28,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.DateFormat))]
   public string? DateFormat
   {
-    get => GetProperty(ref _DateFormat, GetBackstageElement()?.DateFormat);
+    get => GetProperty(ref _DateFormat, GetBackstageObject()?.DateFormat);
     set => SetProperty(ref _DateFormat, value);
   }
   private string? _DateFormat;
@@ -40,7 +40,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.LanguageId))]
   public string? LanguageId
   {
-    get => GetProperty(ref _LanguageId, GetBackstageElement()?.LanguageId);
+    get => GetProperty(ref _LanguageId, GetBackstageObject()?.LanguageId);
     set => SetProperty(ref _LanguageId, value);
   }
   private string? _LanguageId;
@@ -52,7 +52,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.SdtDateMappingType))]
   public DateFormat? SdtDateMappingType
   {
-    get => GetProperty<DateFormat>(ref _SdtDateMappingType, GetBackstageElement()?.SdtDateMappingType);
+    get => GetProperty<DateFormat>(ref _SdtDateMappingType, GetBackstageObject()?.SdtDateMappingType);
     set => SetProperty(ref _SdtDateMappingType, value);
   }
   private DateFormat? _SdtDateMappingType;
@@ -64,7 +64,7 @@ public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
   [OpenXmlProperty(nameof(DXW.SdtContentDate.Calendar))]
   public Calendar? Calendar
   {
-    get => GetProperty<Calendar>(ref _Calendar, GetBackstageElement()?.Calendar);
+    get => GetProperty<Calendar>(ref _Calendar, GetBackstageObject()?.Calendar);
     set => SetProperty(ref _Calendar, value);
   }
   private Calendar? _Calendar;

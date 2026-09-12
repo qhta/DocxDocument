@@ -25,7 +25,11 @@
                 <nonVisualDrawingProperties id="14654" name="Współczesne metody zapewniania jakości oprogramowania_popr1.jpg" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId8" />
+                <blip embed="rId8">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -34,6 +38,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId8">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -3602,7 +3613,18 @@
                 <nonVisualDrawingProperties id="0" name="Picture 1" description="https://www.mbank.pl/images/uwazniwsieci/podszywanie1.png" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId27" />
+                <blip embed="rId27">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -3612,6 +3634,20 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId27">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -6674,7 +6710,11 @@
                 <nonVisualDrawingProperties id="15305" name="Boeing 737-800.png" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId29" compressionState="Print" />
+                <blip embed="rId29" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -6683,6 +6723,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId29" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -11491,7 +11538,18 @@
                       <nonVisualDrawingProperties id="42" name="Picture 27" description="MCj04339320000[1]" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId40" compressionState="Print" />
+                      <blip embed="rId40" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D>
@@ -11501,13 +11559,38 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId40" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <dp:Picture>
                     <nonVisualPictureProperties>
                       <nonVisualDrawingProperties id="43" name="Picture 28" description="MCj04348880000[1]" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId42" compressionState="Print" />
+                      <blip embed="rId42" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D>
@@ -11517,13 +11600,38 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId42" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <dp:Picture>
                     <nonVisualPictureProperties>
                       <nonVisualDrawingProperties id="44" name="Picture 29" description="MCj04339410000[1]" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId44" compressionState="Print" />
+                      <blip embed="rId44" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D>
@@ -11533,6 +11641,20 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId44" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeProperties blackWhiteMode="Auto">
@@ -20475,7 +20597,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 23" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId56" />
+                <blip embed="rId56">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -20485,6 +20611,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId56">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -20664,7 +20797,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 24" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId57" />
+                <blip embed="rId57">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -20674,6 +20811,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId57">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -21611,7 +21755,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 26" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId58" />
+                <blip embed="rId58">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -21621,6 +21769,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId58">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -22379,7 +22534,19 @@
                 <nonVisualDrawingProperties id="0" name="Picture 27" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId59" />
+                <blip embed="rId59">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect sharpenSoften="50000" />
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -22388,6 +22555,21 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId59">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect sharpenSoften="50000" />
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -22489,7 +22671,18 @@
                 <nonVisualDrawingProperties id="0" name="Picture 334" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId61" compressionState="Print" />
+                <blip embed="rId61" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -22499,6 +22692,20 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId61" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -22666,7 +22873,11 @@
                       <nonVisualDrawingProperties id="14616" name="Picture 5" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId63" />
+                      <blip embed="rId63">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D>
@@ -22676,13 +22887,24 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId63">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <dp:Picture>
                     <nonVisualPictureProperties>
                       <nonVisualDrawingProperties id="14617" name="Picture 6" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId64" />
+                      <blip embed="rId64">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D>
@@ -22692,6 +22914,13 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId64">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeProperties blackWhiteMode="Auto">
@@ -30378,7 +30607,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 14" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId70" compressionState="Print" />
+                <blip embed="rId70" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -30387,6 +30620,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId70" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -30571,7 +30811,14 @@
                 <nonVisualDrawingProperties id="14989" name="Cykl Deminga.svg" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId71" />
+                <blip embed="rId71">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                    <d:BlipExtension>
+                      <sVGBlip embed="rId72" />
+                    </d:BlipExtension>
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -30580,6 +30827,16 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId71">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                    <d:BlipExtension>
+                      <sVGBlip embed="rId72" />
+                    </d:BlipExtension>
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -32580,7 +32837,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 14" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId73" />
+                <blip embed="rId73">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -32590,6 +32851,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId73">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -32628,7 +32896,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 16" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId74" />
+                <blip embed="rId74">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -32638,6 +32910,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId74">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -32680,7 +32959,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 14" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId73" />
+                <blip embed="rId73">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -32690,6 +32973,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId73">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -36930,7 +37220,14 @@
                       <nonVisualDrawingProperties id="14613" name="Grafika 14613" description="Użytkownicy" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId75" />
+                      <blip embed="rId75">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId76" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties>
                       <transform2D>
@@ -36939,6 +37236,16 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId75">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId76" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeStyle>
@@ -38024,6 +38331,9 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId78" />
+                    </dp:BlipFill>
                   </dp:Picture>
                 </wd:WordprocessingCanvas>
               </graphicData>
@@ -38634,6 +38944,9 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId80" />
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeProperties blackWhiteMode="Auto">
@@ -40213,7 +40526,12 @@
                 <nonVisualDrawingProperties id="0" name="Picture 17" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId82" grayscale="true" />
+                <blip embed="rId82">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                  <Grayscale />
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -40223,6 +40541,14 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId82">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                  <Grayscale />
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -41579,7 +41905,18 @@
                       <nonVisualDrawingProperties id="206" name="Picture 29" description="MCj04339410000[1]" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId44" compressionState="Print" />
+                      <blip embed="rId44" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties blackWhiteMode="Auto" noFill="true">
                       <transform2D horizontalFlip="true">
@@ -41589,6 +41926,20 @@
                       <presetGeometry preset="Rectangle" />
                       <outline round="false" lineJoinBevel="false" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId44" compressionState="Print">
+                        <extensionList>
+                          <d:BlipExtension>
+                            <imageProperties>
+                              <imageLayer>
+                                <d:ImageEffect saturation="0%" />
+                              </imageLayer>
+                            </imageProperties>
+                          </d:BlipExtension>
+                          <d:BlipExtension useLocalDpi="false" />
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeStyle>
@@ -65155,7 +65506,11 @@
                 <nonVisualDrawingProperties id="1" name="DocsSample.PNG" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId146" />
+                <blip embed="rId146">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -65164,6 +65519,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId146">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -65384,7 +65746,18 @@
                 <nonVisualDrawingProperties id="2" name="DocsSample2.PNG" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId147" />
+                <blip embed="rId147">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -65393,6 +65766,20 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId147">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -65874,6 +66261,9 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId155" />
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -66640,7 +67030,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 669" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId162" />
+                <blip embed="rId162">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -66650,6 +67044,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId162">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -75074,7 +75475,11 @@
                 <nonVisualDrawingProperties id="5" name="Obraz 5" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId386" />
+                <blip embed="rId386">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -75083,6 +75488,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId386">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -75336,7 +75748,14 @@
                       <nonVisualDrawingProperties id="15061" name="Grafika 15061" description="Grupa" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId387" />
+                      <blip embed="rId387">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId388" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties>
                       <transform2D>
@@ -75345,6 +75764,16 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId387">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId388" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeProperties blackWhiteMode="Auto">
@@ -98065,7 +98494,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 9" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId415" />
+                <blip embed="rId415">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -98075,6 +98508,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId415">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -98836,7 +99276,11 @@
                 <nonVisualDrawingProperties id="15328" name="Pearson.png" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId416" compressionState="Print" />
+                <blip embed="rId416" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties>
                 <transform2D>
@@ -98845,6 +99289,13 @@
                 </transform2D>
                 <presetGeometry preset="Rectangle" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId416" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -98918,7 +99369,11 @@
                 <nonVisualDrawingProperties id="0" name="Picture 7" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId417" />
+                <blip embed="rId417">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -98928,6 +99383,13 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId417">
+                  <extensionList>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -106517,7 +106979,18 @@
                 <nonVisualDrawingProperties id="0" name="Picture 19" description="Znalezione obrazy dla zapytania: scrum" />
               </nonVisualPictureProperties>
               <blipFill>
-                <blip embed="rId419" compressionState="Print" />
+                <blip embed="rId419" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
               </blipFill>
               <shapeProperties blackWhiteMode="Auto" noFill="true">
                 <transform2D>
@@ -106527,6 +107000,20 @@
                 <presetGeometry preset="Rectangle" />
                 <outline round="false" lineJoinBevel="false" />
               </shapeProperties>
+              <dp:BlipFill>
+                <blip embed="rId419" compressionState="Print">
+                  <extensionList>
+                    <d:BlipExtension>
+                      <imageProperties>
+                        <imageLayer>
+                          <d:ImageEffect saturation="0%" />
+                        </imageLayer>
+                      </imageProperties>
+                    </d:BlipExtension>
+                    <d:BlipExtension useLocalDpi="false" />
+                  </extensionList>
+                </blip>
+              </dp:BlipFill>
             </dp:Picture>
           </graphicData>
         </graphic>
@@ -106960,7 +107447,14 @@
                       <nonVisualDrawingProperties id="14806" name="Grafika 14806" description="Lista kontrolna" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId421" />
+                      <blip embed="rId421">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId422" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties>
                       <transform2D>
@@ -106969,13 +107463,30 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId421">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId422" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <dp:Picture>
                     <nonVisualPictureProperties>
                       <nonVisualDrawingProperties id="14807" name="Grafika 14807" description="Lista kontrolna" />
                     </nonVisualPictureProperties>
                     <blipFill>
-                      <blip embed="rId421" />
+                      <blip embed="rId421">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId422" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
                     </blipFill>
                     <shapeProperties>
                       <transform2D>
@@ -106984,6 +107495,16 @@
                       </transform2D>
                       <presetGeometry preset="Rectangle" />
                     </shapeProperties>
+                    <dp:BlipFill>
+                      <blip embed="rId421">
+                        <extensionList>
+                          <d:BlipExtension useLocalDpi="false" />
+                          <d:BlipExtension>
+                            <sVGBlip embed="rId422" />
+                          </d:BlipExtension>
+                        </extensionList>
+                      </blip>
+                    </dp:BlipFill>
                   </dp:Picture>
                   <wd:Shape>
                     <shapeStyle>

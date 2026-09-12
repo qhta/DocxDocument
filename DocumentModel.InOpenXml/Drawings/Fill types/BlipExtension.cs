@@ -7,7 +7,7 @@ namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents an extension for a blip (binary large image or picture), providing additional properties and metadata for enhanced image handling.
 /// </summary>
-[OpenXmlType(typeof(DXD.Extension))]
+[OpenXmlType(typeof(DXD.BlipExtension))]
 [DataContract]
 [XmlRoot("BlipExtension", Namespace = "DocumentModel.Drawings")]
 public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
@@ -19,7 +19,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO10D.ImageProperties))]
   public ImageProperties? ImageProperties
   {
-    get => GetElement<ImageProperties?, DXO10D.ImageProperties>(ref _ImageProperties, GetBackstageElement());
+    get => GetElement<ImageProperties?, DXO10D.ImageProperties>(ref _ImageProperties, GetBackstageObject());
     set => SetProperty(ref _ImageProperties, value);
   }
   private ImageProperties? _ImageProperties;
@@ -31,7 +31,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO10D.UseLocalDpi))]
   public bool? UseLocalDpi
   {
-    get => GetElement<bool?, DXO10D.UseLocalDpi>(ref _UseLocalDpi, GetBackstageElement());
+    get => GetElement<bool?, DXO10D.UseLocalDpi>(ref _UseLocalDpi, GetBackstageObject());
     set => SetProperty(ref _UseLocalDpi, value);
   }
   private bool? _UseLocalDpi;
@@ -43,7 +43,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO13WD.WebVideoProperty))]
   public WebVideoProperty? WebVideoProperty
   {
-    get => GetElement<WebVideoProperty?, DXO13WD.WebVideoProperty>(ref _WebVideoProperty, GetBackstageElement());
+    get => GetElement<WebVideoProperty?, DXO13WD.WebVideoProperty>(ref _WebVideoProperty, GetBackstageObject());
     set => SetProperty(ref _WebVideoProperty, value);
   }
   private WebVideoProperty? _WebVideoProperty;
@@ -55,7 +55,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO19DS.SVGBlip))]
   public SVGBlip? SVGBlip
   {
-    get => GetElement<SVGBlip?, DXO19DS.SVGBlip>(ref _SVGBlip, GetBackstageElement());
+    get => GetElement<SVGBlip?, DXO19DS.SVGBlip>(ref _SVGBlip, GetBackstageObject());
     set => SetProperty(ref _SVGBlip, value);
   }
   private SVGBlip? _SVGBlip;
@@ -67,7 +67,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXO19D.PictureAttributionSourceURL))]
   public PictureAttributionSourceURL? PictureAttributionSourceURL
   {
-    get => GetElement<PictureAttributionSourceURL?, DXO19D.PictureAttributionSourceURL>(ref _PictureAttributionSourceURL, GetBackstageElement());
+    get => GetElement<PictureAttributionSourceURL?, DXO19D.PictureAttributionSourceURL>(ref _PictureAttributionSourceURL, GetBackstageObject());
     set => SetProperty(ref _PictureAttributionSourceURL, value);
   }
   private PictureAttributionSourceURL? _PictureAttributionSourceURL;
@@ -79,7 +79,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXOWY20OE.OEmbed))]
   public OEmbed? OEmbed
   {
-    get => GetElement<OEmbed?, DXOWY20OE.OEmbed>(ref _OEmbed, GetBackstageElement());
+    get => GetElement<OEmbed?, DXOWY20OE.OEmbed>(ref _OEmbed, GetBackstageObject());
     set => SetProperty(ref _OEmbed, value);
   }
   private OEmbed? _OEmbed;
@@ -91,7 +91,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlElement(typeof(DXODY21OE.OEmbedShared))]
   public OEmbedShared? OEmbedShared
   {
-    get => GetElement<OEmbedShared?, DXODY21OE.OEmbedShared>(ref _OEmbedShared, GetBackstageElement());
+    get => GetElement<OEmbedShared?, DXODY21OE.OEmbedShared>(ref _OEmbedShared, GetBackstageObject());
     set => SetProperty(ref _OEmbedShared, value);
   }
   private OEmbedShared? _OEmbedShared;
@@ -103,7 +103,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   [OpenXmlProperty(nameof(DXD.Extension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty<UriString>(ref _Uri, GetBackstageElement()?.Uri);
+    get => GetProperty<UriString>(ref _Uri, GetBackstageObject()?.Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;

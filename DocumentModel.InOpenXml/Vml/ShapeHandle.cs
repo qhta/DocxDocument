@@ -15,7 +15,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Position))]
   public string? Position
   {
-    get => GetProperty(ref _Position, GetBackstageElement()?.Position);
+    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
     set => SetProperty(ref _Position, value);
   }
   private string? _Position;
@@ -27,7 +27,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Polar))]
   public string? Polar
   {
-    get => GetProperty(ref _Polar, GetBackstageElement()?.Polar);
+    get => GetProperty(ref _Polar, GetBackstageObject()?.Polar);
     set => SetProperty(ref _Polar, value);
   }
   private string? _Polar;
@@ -39,7 +39,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Map))]
   public string? Map
   {
-    get => GetProperty(ref _Map, GetBackstageElement()?.Map);
+    get => GetProperty(ref _Map, GetBackstageObject()?.Map);
     set => SetProperty(ref _Map, value);
   }
   private string? _Map;
@@ -51,7 +51,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertX))]
   public bool? InvertX
   {
-    get => GetProperty<bool>(ref _InvertX, GetBackstageElement()?.InvertX);
+    get => GetProperty<bool>(ref _InvertX, GetBackstageObject()?.InvertX);
     set => SetProperty(ref _InvertX, value);
   }
   private bool? _InvertX;
@@ -63,7 +63,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertY))]
   public bool? InvertY
   {
-    get => GetProperty<bool>(ref _InvertY, GetBackstageElement()?.InvertY);
+    get => GetProperty<bool>(ref _InvertY, GetBackstageObject()?.InvertY);
     set => SetProperty(ref _InvertY, value);
   }
   private bool? _InvertY;
@@ -75,7 +75,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Switch))]
   public bool? Switch
   {
-    get => GetProperty<bool>(ref _Switch, GetBackstageElement()?.Switch);
+    get => GetProperty<bool>(ref _Switch, GetBackstageObject()?.Switch);
     set => SetProperty(ref _Switch, value);
   }
   private bool? _Switch;
@@ -87,7 +87,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.XRange))]
   public string? XRange
   {
-    get => GetProperty(ref _XRange, GetBackstageElement()?.XRange);
+    get => GetProperty(ref _XRange, GetBackstageObject()?.XRange);
     set => SetProperty(ref _XRange, value);
   }
   private string? _XRange;
@@ -99,7 +99,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.YRange))]
   public string? YRange
   {
-    get => GetProperty(ref _YRange, GetBackstageElement()?.YRange);
+    get => GetProperty(ref _YRange, GetBackstageObject()?.YRange);
     set => SetProperty(ref _YRange, value);
   }
   private string? _YRange;
@@ -111,7 +111,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.RadiusRange))]
   public string? RadiusRange
   {
-    get => GetProperty(ref _RadiusRange, GetBackstageElement()?.RadiusRange);
+    get => GetProperty(ref _RadiusRange, GetBackstageObject()?.RadiusRange);
     set => SetProperty(ref _RadiusRange, value);
   }
   private string? _RadiusRange;
