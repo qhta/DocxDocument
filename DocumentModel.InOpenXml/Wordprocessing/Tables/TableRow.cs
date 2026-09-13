@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("TableRow", Namespace = "DocumentModel.Wordprocessing")]
-public partial class TableRow : ModelElement<DXW.TableRow>, ITableContent, ISdtRowContent
+public partial class TableRow : ModelElement<DXW.TableRow>, IChildItem<Table>, ISdtRowContent
 {
  /// <summary>
  /// Revision identifier for table row glyph formatting.

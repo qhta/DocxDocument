@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CustomXmlCell))]
 [DataContract]
 [XmlRoot("CustomXmlCell", Namespace = "DocumentModel.Wordprocessing")]
-public class CustomXmlCell : ModelElement<DXW.CustomXmlCell>, ITableRowContent, ISdtCellContent
+public class CustomXmlCell : ModelElement<DXW.CustomXmlCell>, IChildItem<TableRow>, ISdtCellContent
 {
 }

@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.LastRenderedPageBreak))]
 [DataContract]
 [XmlRoot("LastRenderedPageBreak", Namespace = "DocumentModel.Wordprocessing")]
-public class LastRenderedPageBreak : ModelElement<DXW.LastRenderedPageBreak>, IRunContent
+public class LastRenderedPageBreak : ModelElement<DXW.LastRenderedPageBreak>, IChildItem<Run>
 {
 }

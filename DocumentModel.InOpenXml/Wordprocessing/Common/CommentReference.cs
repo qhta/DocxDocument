@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CommentReference))]
 [DataContract]
 [XmlRoot("CommentReference", Namespace = "DocumentModel.Wordprocessing")]
-public class CommentReference : ModelElement<DXW.CommentReference>, IMarkupElement, IRunContent
+public class CommentReference : ModelElement<DXW.CommentReference>, IMarkupElement, IChildItem<Run>
 {
 }

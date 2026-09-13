@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.NoBreakHyphen))]
 [DataContract]
 [XmlRoot("NoBreakHyphen", Namespace = "DocumentModel.Wordprocessing")]
-public class NoBreakHyphen : ModelElement<DXW.NoBreakHyphen>, IRunContent
+public class NoBreakHyphen : ModelElement<DXW.NoBreakHyphen>, IChildItem<Run>
 {
 }

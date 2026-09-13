@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// The semantics of this field are defined via its field codes. Simple fields provide a way to insert dynamic content, such as references, calculations, or dates, using a single field code instruction.
 /// </summary>
 public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
-  IParagraphContent, ISdtRunContent, IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlCompositeElement
+  IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// Field codes for the simple field, as defined in the WordprocessingML schema (Â§17.16.5).

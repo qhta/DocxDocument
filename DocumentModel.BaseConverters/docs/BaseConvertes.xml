@@ -7908,6 +7908,11 @@
             <param name="value">The StringList data.</param>
             <returns>A new VTVector element of base type Lpstr.</returns>
         </member>
+        <member name="T:DocumentModel.IChildItem`1">
+            <summary>
+            Interface fo model elements that are child items of a parent object.
+            </summary>
+        </member>
         <member name="T:DocumentModel.IChildItem">
             <summary>
             Interface fo model elements that are child items of a parent object.

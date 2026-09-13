@@ -15,7 +15,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [OpenXmlType(typeof(DXDCD.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.ChartDrawing")]
-public partial class Picture: ModelElement<DXDCD.Picture>
+public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicData>
 {
   /// <summary>
   /// Macro name or reference for custom functionality associated with the picture.

@@ -4,12 +4,12 @@ namespace DocumentModel.Math;
 ///   Interface for math elements that can be included in many other elements.
 /// </summary>
 public interface ICommonMathContent :
-  IParagraphContent,
+  IChildItem<Paragraph>,
   ISdtRunContent,
   IRubyContent,
   IBidirectionalContent,
   IMathArgumentContent,
-  IOfficeMathContent,
+  IChildItem<OfficeMath>,
   IMathParagraphContent
 {
 }

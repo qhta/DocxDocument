@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SymbolChar))]
 [DataContract]
 [XmlRoot("SymbolChar", Namespace = "DocumentModel.Wordprocessing")]
-public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IRunContent
+public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IChildItem<Run>
 {
   /// <summary>
   /// Initializes a new instance of the <see cref="SymbolChar"/> class.

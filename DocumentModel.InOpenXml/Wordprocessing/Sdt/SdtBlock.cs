@@ -8,7 +8,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("SdtBlock", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess]
-public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, IStoryContent, ITableCellContent,
+public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, IStoryContent, IChildItem<TableCell>,
   ISdtBlockContent, ICustomXmlBlockContent, ICommentContent
 {
   /// <summary>

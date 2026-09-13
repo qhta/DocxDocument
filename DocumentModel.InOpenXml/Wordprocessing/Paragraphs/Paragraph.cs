@@ -7,8 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Paragraph))]
-public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentObject, IStoryContent, ITableCellContent, ISdtBlockContent,
-  ICustomXmlBlockContent, ICommentContent, IBidirectionalContent
+public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentObject, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
+  ICustomXmlBlockContent, ICommentContent, IBidirectionalContent, IChildItem<Body>
 {
 
   private DXW.Paragraph? _openXmlParagraph => GetBackstageObject();

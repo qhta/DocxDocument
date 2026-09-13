@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TabChar))]
 [DataContract]
 [XmlRoot("TabChar", Namespace = "DocumentModel.Wordprocessing")]
-public class TabChar : ModelElement<DXW.TabChar>, IRunContent
+public class TabChar : ModelElement<DXW.TabChar>, IChildItem<Run>
 {
 }

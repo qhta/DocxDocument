@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.AltChunk))]
 [DataContract]
 [XmlRoot("AltChunk", Namespace = "DocumentModel.Wordprocessing")]
-public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, ITableCellContent, ICommentContent
+public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, IChildItem<TableCell>, ICommentContent
 {
   /// <summary>
   /// Relationship ID to the part containing the external content to be imported.

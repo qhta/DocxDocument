@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("FieldChar", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess(true)]
-public partial class FieldChar : ModelElement<DXW.FieldChar>, IRunContent
+public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
 {
   /// <summary>
   /// Field character type, specifying whether this is a start, separator, or end character for the complex field.

@@ -12,6 +12,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PageNumber))]
 [DataContract]
 [XmlRoot("PageNumber", Namespace = "DocumentModel.Wordprocessing")]
-public class PageNumber : ModelElement<DXW.PageNumber>, IRunContent
+public class PageNumber : ModelElement<DXW.PageNumber>, IChildItem<Run>
 {
 }

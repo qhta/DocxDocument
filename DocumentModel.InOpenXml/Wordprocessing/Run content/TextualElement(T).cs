@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// This class is used for inline text content, such as <see cref = "RunText"/> and <see cref = "FieldCode"/>, and provides properties for the text value and deletion status.
 /// </summary>
 [DirectAccess]
-public abstract partial class TextualElement<T> : ModelElement<T>, ITextualElement, IRunContent where T : DX.OpenXmlElement
+public abstract partial class TextualElement<T> : ModelElement<T>, ITextualElement, IChildItem<Run> where T : DX.OpenXmlElement
 {
 
   /// <summary>

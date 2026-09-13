@@ -6,7 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SeparatorMark))]
 [DataContract]
 [XmlRoot("SeparatorMark", Namespace = "DocumentModel.Wordprocessing")]
-public partial class SeparatorMark : ModelElement<DXW.SeparatorMark>, IRunContent
+public partial class SeparatorMark : ModelElement<DXW.SeparatorMark>, IChildItem<Run>
 {
 
 }

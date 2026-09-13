@@ -8,7 +8,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.Run))]
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Math")]
-public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArgumentContent, IOfficeMathContent,
+public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArgumentContent, IChildItem<OfficeMath>,
   IMathParagraphContent
 {
   /// <summary>

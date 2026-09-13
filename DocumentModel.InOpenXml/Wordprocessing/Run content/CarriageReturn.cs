@@ -7,6 +7,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CarriageReturn))]
 [DataContract]
 [XmlRoot("CarriageReturn", Namespace = "DocumentModel.Wordprocessing")]
-public class CarriageReturn : ModelElement<DXW.CarriageReturn>, IRunContent
+public class CarriageReturn : ModelElement<DXW.CarriageReturn>, IChildItem<Run>
 {
 }

@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SdtCell))]
 [DataContract]
 [XmlRoot("SdtCell", Namespace = "DocumentModel.Wordprocessing")]
-public partial class SdtCell: ModelElement<DXW.SdtCell>, ITableRowContent, ISdtCellContent
+public partial class SdtCell: ModelElement<DXW.SdtCell>, IChildItem<TableRow>, ISdtCellContent
 {
   /// <summary>
   /// Specifies the set of properties applied to this structured document tag.

@@ -5,7 +5,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("TableCell", Namespace = "DocumentModel.Wordprocessing")]
-public partial class TableCell : ModelElement<DXW.TableCell>, ITableRowContent, ISdtCellContent
+public partial class TableCell : ModelElement<DXW.TableCell>, IChildItem<TableRow>, ISdtCellContent
 {
   /// <summary>
   /// Table cell properties, including formatting, borders, and layout options for the cell.

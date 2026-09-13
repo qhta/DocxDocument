@@ -3,7 +3,7 @@ namespace DocumentModel.Wordprocessing;
 /// Represents a footnote, endnote, or annotation reference in a text run in WordprocessingML documents.
 /// A note reference is a run of automatically numbered text referencing a specific footnote, endnote, or annotation within the parent document, inheriting the reference mark numbering. Note references within a footnote or endnote are non-conformant.
 /// </summary>
-public abstract partial class NoteReference<T> : ModelElement<T>, IRunContent where T : DX.OpenXmlElement
+public abstract partial class NoteReference<T> : ModelElement<T>, IChildItem<Run> where T : DX.OpenXmlElement
 {
   /// <summary>
   /// Specifies which interface (footnote, endnote, or annotation) is the target of this reference.

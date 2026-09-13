@@ -3,7 +3,7 @@ namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Interface for marker elements that can be included in many document elements.
 /// </summary>
-public interface ICommonContent : IStoryContent, IParagraphContent, ITableContent, ITableRowContent, ITableCellContent,
+public interface ICommonContent : IStoryContent, IChildItem<Paragraph>, IChildItem<Table>, IChildItem<TableRow>, IChildItem<TableCell>,
   ISdtBlockContent,
   ISdtRunContent,
   ISdtRowContent,
@@ -12,7 +12,7 @@ public interface ICommonContent : IStoryContent, IParagraphContent, ITableConten
   ICommentContent,
   IBidirectionalContent,
   IMathArgumentContent,
-  IOfficeMathContent,
+  IChildItem<OfficeMath>,
   IMathParagraphContent
 {
 }

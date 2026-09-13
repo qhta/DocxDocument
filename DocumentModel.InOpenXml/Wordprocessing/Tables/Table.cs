@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Table))]
 [DataContract]
 [XmlRoot("Table", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Table: ModelElement<DXW.Table>, IStoryContent, ITableCellContent, ISdtBlockContent,
+public partial class Table: ModelElement<DXW.Table>, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
   ICommentContent, ICustomXmlBlockContent
 {
   /// <summary>

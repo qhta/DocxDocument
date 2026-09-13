@@ -8,7 +8,7 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("CustomXmlRun", Namespace = "DocumentModel.Wordprocessing")]
-public class CustomXmlRun : CustomXmlElement, IParagraphContent, IRunContent, ISdtRunContent, ITableContent, 
+public class CustomXmlRun : CustomXmlElement, IChildItem<Paragraph>, IChildItem<Run>, ISdtRunContent, IChildItem<Table>, 
   IBidirectionalContent, DMM.IMathArgumentContent
 {
 }

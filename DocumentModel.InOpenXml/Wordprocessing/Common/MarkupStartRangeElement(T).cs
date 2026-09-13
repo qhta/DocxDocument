@@ -5,7 +5,8 @@ namespace DocumentModel.Wordprocessing;
 ///   Provides properties for linking paired range elements, tracking annotation metadata, and managing the placement of custom XML elements within the document.
 /// </summary>
 [DirectAccess]
-public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>, IIdentifiedChange, IMarkupElement where T1 : DX.OpenXmlElement where T2 : DX.OpenXmlElement
+public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>, IIdentifiedChange, IMarkupElement, IChildItem<Paragraph>
+  where T1 : DX.OpenXmlElement where T2 : DX.OpenXmlElement
 {
   /// <summary>
   ///   Indicates that the parent annotation's placement is directly linked with the location of the physical presentation of a custom XML element in the document.

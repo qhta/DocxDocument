@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SdtRun))]
 [DataContract]
 [XmlRoot("SdtRun", Namespace = "DocumentModel.Wordprocessing")]
-public partial class SdtRun: ModelElement<DXW.SdtRun>, IParagraphContent, ISdtRunContent, IBidirectionalContent,
+public partial class SdtRun: ModelElement<DXW.SdtRun>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent,
   DMM.IMathArgumentContent
 {
   /// <summary>

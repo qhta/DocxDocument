@@ -15,8 +15,8 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess(true)]
-public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, IParagraphContent, ISdtRunContent, IRubyContent,
-  IBidirectionalContent, IMathArgumentContent
+public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtRunContent, IRubyContent,
+  IBidirectionalContent, IMathArgumentContent, IChildItem<Paragraph>
 {
   /// <summary>
   /// Initializes a new instance of the Run class.

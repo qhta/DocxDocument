@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PositionalTab))]
 [DataContract]
 [XmlRoot("PositionalTab", Namespace = "DocumentModel.Wordprocessing")]
-public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IRunContent
+public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IChildItem<Run>
 {
   /// <summary>
   /// Alignment for the positional tab stop, specifying how the tab aligns relative to the target position.

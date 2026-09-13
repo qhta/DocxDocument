@@ -6,6 +6,6 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SoftHyphen))]
 [DataContract]
 [XmlRoot("SoftHyphen", Namespace = "DocumentModel.Wordprocessing")]
-public class SoftHyphen : ModelElement<DXW.SoftHyphen>, IRunContent
+public class SoftHyphen : ModelElement<DXW.SoftHyphen>, IChildItem<Run>
 {
 }

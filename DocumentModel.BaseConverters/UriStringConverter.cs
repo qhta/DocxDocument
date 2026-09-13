@@ -274,7 +274,7 @@ public static class UriStringConverter
 
     if (value == String.Empty) return null;
 
-    return new Uri(value.ToString());
+    return new Uri(value.ToString()!);
   }
 
   #endregion

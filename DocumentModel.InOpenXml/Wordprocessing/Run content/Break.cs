@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Break: ModelElement<DXW.Break>, IRunContent
+public partial class Break: ModelElement<DXW.Break>, IChildItem<Run>
 {
   /// <summary>
   /// Type of break to insert, specifying the kind of break (e.g., line, page, column, text wrapping).

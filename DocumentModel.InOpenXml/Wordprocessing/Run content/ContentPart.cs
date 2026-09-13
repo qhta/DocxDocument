@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.ContentPart))]
 [DataContract]
 [XmlRoot("ContentPart", Namespace = "DocumentModel.Wordprocessing")]
-public partial class ContentPart: ModelElement<DXW.ContentPart>, IRunContent, DMM.IMathArgumentContent
+public partial class ContentPart: ModelElement<DXW.ContentPart>, IChildItem<Run>, DMM.IMathArgumentContent
 {
   /// <summary>
   /// Relationship ID to the specified custom XML part, identifying the target part containing the referenced content.

@@ -7,7 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Ruby))]
 [DataContract]
 [XmlRoot("Ruby", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Ruby: ModelElement<DXW.Ruby>, IRunContent, IRubyContent
+public partial class Ruby: ModelElement<DXW.Ruby>, IChildItem<Run>, IRubyContent
 {
   /// <summary>
   /// Properties for the phonetic guide, specifying formatting and alignment options for the ruby text.

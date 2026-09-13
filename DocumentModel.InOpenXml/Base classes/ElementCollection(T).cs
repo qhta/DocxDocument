@@ -80,7 +80,7 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
     Clear();
     foreach (var item in sourceArray)
     {
-      if (this.Count> 0)
+      if (this.Count > 0)
         Debug.Assert(true);
       Add(item);
     }
@@ -289,7 +289,7 @@ public abstract partial class ElementCollection<ItemType> : ModelElement, IEleme
   /// <param name = "modelItem">The modelItem to add.</param>
   public virtual void Add(ItemType modelItem)
   {
-    if (this.Count>0)
+    if (this.Count > 0)
       Debug.Assert(true);
     //Debug.WriteLine($"Adding modelItem: {modelItem}");
     Items.Add(modelItem);

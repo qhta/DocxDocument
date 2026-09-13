@@ -11,7 +11,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Drawing", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Drawing))]
-public class Drawing : ModelElement<DXW.Drawing>
+public class Drawing : ModelElement<DXW.Drawing>, IChildItem<Run>
 {
   /// <summary>
   /// Anchor of the drawing, which determines how the drawing is positioned relative to the text. 
