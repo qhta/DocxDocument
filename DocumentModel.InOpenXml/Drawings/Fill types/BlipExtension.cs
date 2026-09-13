@@ -100,7 +100,7 @@ public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
   /// Uri string associated with the blip extension.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.Extension.Uri))]
+  [OpenXmlProperty(nameof(DXD.BlipExtension.Uri))]
   public UriString? Uri
   {
     get => GetProperty<UriString>(ref _Uri, GetBackstageObject()?.Uri);

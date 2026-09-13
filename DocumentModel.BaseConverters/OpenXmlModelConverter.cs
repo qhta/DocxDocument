@@ -839,6 +839,8 @@ public static partial class OpenXmlModelConverter
         var modelPropertyType = modelProperty.PropertyType.GetNotNullableType();
         if (modelPropertyType.IsSimpleValueType())
         {
+          if (openXmlValue.ToString()== "{28A0092B-C50C-407E-A947-70E740481C1C}")
+            Debug.Assert(true);
           var modelValue = ConvertFrom(openXmlValue, modelPropertyType);
           if (modelValue != null && !modelPropertyType.IsInstanceOfType(modelValue))
           {

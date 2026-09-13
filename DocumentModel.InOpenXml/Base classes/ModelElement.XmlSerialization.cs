@@ -8,7 +8,7 @@ public partial class ModelElement : IXmlSerializableObject
   /// <summary>
   /// Checks if the instance is empty and should be serialized.
   /// </summary>
-  bool IXmlSerializableObject.ShouldSerialize() => !IsEmpty();
+  bool IXmlSerializableObject.ShouldSerialize() => true;// !IsEmpty();
 
   /// <summary>
   /// Gets the XML schema for the object. This method is not implemented and returns null.
@@ -30,7 +30,9 @@ public partial class ModelElement : IXmlSerializableObject
       reader.Read();
     var isElement = reader.NodeType == XmlNodeType.Element;
     if (!isElement)
-      Debug.Assert(false);
+      throw new XmlException(
+        $"Unexpected XML node. Expected start element but {reader.NodeType} found");
+
     var isEmptyElement = reader.IsEmptyElement;
     var entryElement = reader.Name;
 
@@ -99,10 +101,6 @@ public partial class ModelElement : IXmlSerializableObject
     {
 
       var propName = reader.LocalName;
-      if (propName == "nonVisualGraphicFrameDrawingProperties")
-        Debug.Assert(true);
-      if (propName == "graphicFrameLocks")
-        Debug.Assert(true);
       if (Char.IsUpper(propName.First()))
         break;
       var property = modelProperties.FirstOrDefault(p => p.Name.Equals(propName, StringComparison.OrdinalIgnoreCase));

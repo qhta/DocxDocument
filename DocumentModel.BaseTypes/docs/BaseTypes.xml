@@ -8500,6 +8500,18 @@
             </summary>
             <returns>A 32-bit signed integer hash code representing the current object. Returns 0 if the underlying value is null.</returns>
         </member>
+        <member name="M:DocumentModel.UriString.op_Implicit(System.Nullable{DocumentModel.UriString})~System.String">
+            <summary>
+            Defines an implicit conversion from a UriString instance to a string. This allows a UriString to be used wherever a string is expected, returning the underlying string value or null if the UriString is empty.
+            </summary>
+            <param name="uriString">The UriString instance to convert to a string.</param>
+        </member>
+        <member name="M:DocumentModel.UriString.op_Implicit(System.String)~System.Nullable{DocumentModel.UriString}">
+            <summary>
+            Defines an implicit conversion from a string to a UriString instance. This allows a string to be used wherever a UriString is expected, creating a new UriString instance with the provided string value.
+            </summary>
+            <param name="value">The string value to convert to a UriString.</param>
+        </member>
         <member name="T:DocumentModel.UriStringJsonConverter">
             <summary>
             Provides custom JSON serialization and deserialization for <see cref="T:DocumentModel.UriString"/> values.

@@ -44,7 +44,6 @@ public readonly partial struct UriString : IEquatable<UriString>
   public static UriString Parse(string? value)
   {
     return new UriString(value);
-
   }
   /// <summary>
   /// Attempts to parse the specified string value into a UriString instance.
@@ -89,4 +88,22 @@ public readonly partial struct UriString : IEquatable<UriString>
     return (value != null ? value.GetHashCode() : 0);
   }
   #endregion
+
+  /// <summary>
+  /// Defines an implicit conversion from a UriString instance to a string. This allows a UriString to be used wherever a string is expected, returning the underlying string value or null if the UriString is empty.
+  /// </summary>
+  /// <param name="uriString">The UriString instance to convert to a string.</param>
+  public static implicit operator string?(UriString? uriString)
+  {
+    return uriString?.ToString();
+  }
+
+  /// <summary>
+  /// Defines an implicit conversion from a string to a UriString instance. This allows a string to be used wherever a UriString is expected, creating a new UriString instance with the provided string value.
+  /// </summary>
+  /// <param name="value">The string value to convert to a UriString.</param>
+  public static implicit operator UriString?(string? value)
+  {
+    return value != null ? new UriString(value) : null;
+  }
 }

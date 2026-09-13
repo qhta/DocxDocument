@@ -7271,6 +7271,103 @@
             is <see langword="null"/>.</returns>
             <exception cref="T:System.NotSupportedException">Thrown if conversion from the type of <paramref name="value"/> to <see cref="T:System.UInt64"/> is not supported.</exception>
         </member>
+        <member name="T:DocumentModel.OpenXml.UriStringConverter">
+            <summary>
+            Provides helper methods for converting UriString values to and from OpenXml.
+            </summary>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFromStringValue(DocumentFormat.OpenXml.StringValue)">
+            <summary>
+            Retrieves the value of a StringValue as a nullable UriString.
+            </summary>
+            <param name="element">The StringValue to convert.</param>
+            <returns>The UriString value or null if the element is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertToStringValue(System.Nullable{DocumentModel.UriString})">
+            <summary>
+            Creates a StringValue from a nullable UriString.
+            </summary>
+            <param name="value">The UriString value.</param>
+            <returns>A new StringValue containing the string, or null if the input value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFromStringType(DocumentFormat.OpenXml.Wordprocessing.StringType)">
+            <summary>
+            Retrieves the UriString value from a StringType element.
+            </summary>
+            <param name="element">The StringType element.</param>
+            <returns>The UriString value, or null if result cannot be determined.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertToStringType(System.Nullable{DocumentModel.UriString},System.Type)">
+            <summary>
+            Creates an instance of StringType and sets its Val property.
+            </summary>
+            <param name="value">The UriString value to set.</param>
+            <param name="targetType">The target type for the created StringType instance. Must be a subclass of StringType.</param>
+            <returns>Created StringType instance or null if element is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFromString255Type(DocumentFormat.OpenXml.Wordprocessing.String255Type)">
+            <summary>
+            Retrieves the UriString value from a String255Type element.
+            </summary>
+            <param name="element">The String255Type element.</param>
+            <returns>The UriString value, or null if result cannot be determined.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertToString255Type(System.Nullable{DocumentModel.UriString},System.Type)">
+            <summary>
+            Creates an instance of String255Type and sets its Val property.
+            </summary>
+            <param name="value">The UriString value to set</param>
+            <param name="targetType">The target type for the created target instance. Must be a subclass of String255Type.</param>
+            <returns>Created String255Type instance or null if value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFromString253Type(DocumentFormat.OpenXml.Wordprocessing.String253Type)">
+            <summary>
+            Retrieves the UriString value from a String253Type element.
+            </summary>
+            <param name="element">The String253Type element.</param>
+            <returns>The UriString value, or null if result cannot be determined.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertToString253Type(System.Nullable{DocumentModel.UriString},System.Type)">
+            <summary>
+            Creates an instance of String253Type and sets its Val property.
+            </summary>
+            <param name="value">The UriString value to set</param>
+            <param name="targetType">The target type for the created target instance. Must be a subclass of String253Type.</param>
+            <returns>Created String253Type instance or null if value is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFromUri(System.Uri)">
+            <summary>
+            Converts a <see cref="T:System.Uri"/> into its UriString representation for storage in Open XML values.
+            </summary>
+            <param name="uri">The URI instance to serialize.</param>
+            <returns>The absolute or relative UriString form of <paramref name="uri"/>, or null when <paramref name="uri"/> is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertToUri(System.Nullable{DocumentModel.UriString},System.Type)">
+            <summary>
+            Parses a UriString into a <see cref="T:System.Uri"/> instance compatible with the requested target type.
+            </summary>
+            <param name="value">The textual URI to parse.</param>
+            <param name="targetType">The requested URI type (currently informational only).</param>
+            <returns>A new <see cref="T:System.Uri"/> matching <paramref name="value"/>, or null when <paramref name="value"/> is null.</returns>
+            <exception cref="T:System.UriFormatException">Thrown when <paramref name="value"/> is not a valid URI.</exception>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertTo(System.String,System.Type)">
+            <summary>
+            Converts a CLR string into the requested Open XML type using the registered converter map.
+            </summary>
+            <param name="value">ISource string to translate.</param>
+            <param name="targetType">Destination Open XML type.</param>
+            <returns>The converted object instance.</returns>
+            <exception cref="T:System.NotSupportedException">Raised when no conversion is registered for <paramref name="targetType"/>.</exception>
+        </member>
+        <member name="M:DocumentModel.OpenXml.UriStringConverter.ConvertFrom(System.Object)">
+            <summary>
+            Converts any registered Open XML instance back to a CLR string.
+            </summary>
+            <param name="value">ISource Open XML object to convert.</param>
+            <returns>The extracted string representation.</returns>
+            <exception cref="T:System.NotSupportedException">Raised when the source type has no registered converter.</exception>
+        </member>
         <member name="T:DocumentModel.OpenXml.EnumValueUtils">
             <summary>
             This static class contains extension operations to be performed on a OpenXmlLeafTextElement object.

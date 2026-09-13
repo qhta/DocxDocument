@@ -13,10 +13,10 @@ namespace DocumentModel.Drawings;
 /// When specifying a point coordinate in path coordinate space it should be noted that the top left of the coordinate space is x=0, y=0
 /// and the coordinate points for x grow to the right and for y grow down.
 /// </remarks>
-[OpenXmlType(typeof(DXD.AdjustPoint2DType))]
+[OpenXmlType(typeof(DXD.Point))]
 [DataContract]
 [XmlRoot("Point", Namespace = "DocumentModel.Drawings")]
-public partial class Point: ModelElement<DXD.AdjustPoint2DType>
+public partial class Point: ModelElement<DXD.Point>
 {
   /// <summary>
   /// X-coordinate of the adjustment point.

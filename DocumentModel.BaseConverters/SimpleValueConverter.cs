@@ -48,7 +48,7 @@ public static class SimpleValueConverter
     { typeof(HPS), typeof(HPSConverter) },
     { typeof(PTS), typeof(PTSConverter) },
     { typeof(Degrees), typeof(DegreesConverter) },
-    { typeof(Percentage), typeof(PercentageConverter) },
+    { typeof(UriString), typeof(UriStringConverter) },
   };
 
   /// <summary>

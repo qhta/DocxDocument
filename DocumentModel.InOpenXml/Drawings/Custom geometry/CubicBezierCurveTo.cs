@@ -1,23 +1,23 @@
 namespace DocumentModel.Drawings;
 /// <summary>
-///   Represents a command to draw a cubic B�zier curve in a path geometry.
+///   Represents a command to draw a cubic Bézier curve in a path geometry.
 ///   The curve is defined by a collection of adjustment points.
 /// </summary>
 [OpenXmlType(typeof(DXD.CubicBezierCurveTo))]
 [DataContract]
 [XmlRoot("CubicBezierCurveTo", Namespace = "DocumentModel.Drawings")]
-public partial class CubicBezierCurveTo : ModelElement<DXD.CubicBezierCurveTo>
+public partial class CubicBezierCurveTo : ModelElementWithItems<DXD.CubicBezierCurveTo>
 {
- /// <summary>
- ///   Collection of points that define the cubic B�zier curve.
- ///   Typically includes two control points and an endpoint.
- /// </summary>
- [DataMember]
- [OpenXmlElement(typeof(DXD.AdjustPoint2DType))]
- public AdjustPoints? Points
- {
-   get => GetElement<AdjustPoints?, DXD.AdjustPoint2DType>(ref _Points, GetBackstageObject());
-   set => SetProperty(ref _Points, value);
- }
- private AdjustPoints? _Points;
+ ///// <summary>
+ /////   Collection of points that define the cubic Bézier curve.
+ /////   Typically, includes two control points and an endpoint.
+ ///// </summary>
+ //[DataMember]
+ //[OpenXmlElementCollection(typeof(DXD.Point))]
+ //public AdjustPoints? Points
+ //{
+ //  get => GetElement<AdjustPoints?, DXD.AdjustPoint2DType>(ref _Points, GetBackstageObject());
+ //  set => SetProperty(ref _Points, value);
+ //}
+ //private AdjustPoints? _Points;
 }
