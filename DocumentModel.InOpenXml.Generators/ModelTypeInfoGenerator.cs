@@ -78,6 +78,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
       foreach (var propertyInfo in propertyInfos)
       {
+        if (propertyInfo.IsNotMapped)
+          continue;
         source.AppendLine($"      [\"{Escape(propertyInfo.Name)}\"] = new GeneratedPropertyFeatures");
         source.AppendLine("      {");
         if (propertyInfo.IsSerializable)
@@ -93,8 +95,6 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           source.AppendLine($"        IsXmlArray = {ToLowerInvariant(propertyInfo.IsXmlArray)},");
         if (propertyInfo.IsContentProperty)
           source.AppendLine($"        IsContentProperty = {ToLowerInvariant(propertyInfo.IsContentProperty)},");
-        if (propertyInfo.IsNotMapped)
-          source.AppendLine($"        IsNotMapped = {ToLowerInvariant(propertyInfo.IsNotMapped)},");
         if (propertyInfo.OpenXmlPropertyName != null)
           source.AppendLine($"        OpenXmlPropertyName = {ToNullableStringLiteral(propertyInfo.OpenXmlPropertyName)},");
         if (propertyInfo.OpenXmlPropertyDirectAccess)
@@ -129,8 +129,12 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    {");
     source.AppendLine("      if (reflectionProperty.GetIndexParameters().Length > 0)");
     source.AppendLine("        continue;");
+    source.AppendLine("      if (!reflectionProperty.CanWrite || reflectionProperty.SetMethod == null || !reflectionProperty.SetMethod.IsPublic)");
+    source.AppendLine("        continue;");
+    source.AppendLine("      if (!featuresByName.TryGetValue(reflectionProperty.Name, out var features))");
+    source.AppendLine("        continue;");
     source.AppendLine("      var modelPropertyInfo = new global::DocumentModel.ModelPropertyInfo(reflectionProperty);");
-    source.AppendLine("      if (featuresByName.TryGetValue(reflectionProperty.Name, out var features))");
+    source.AppendLine("      if (!features.IsNotMapped)");
     source.AppendLine("      {");
     source.AppendLine("        modelPropertyInfo.IsSerializable = features.IsSerializable;");
     source.AppendLine("        modelPropertyInfo.IsDataMember = features.IsDataMember;");
@@ -170,8 +174,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("          modelPropertyInfo.UpdateMethod = modelType.GetMethod(features.UpdateMethodName,");
     source.AppendLine("            BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);");
     source.AppendLine("        }");
+    source.AppendLine("        modelProperties.Add(modelPropertyInfo);");
     source.AppendLine("      }");
-    source.AppendLine("      modelProperties.Add(modelPropertyInfo);");
     source.AppendLine("    }");
     source.AppendLine();
     source.AppendLine("    global::DocumentModel.ModelTypeRegistry.Register(modelType, modelProperties.ToArray(), xmlRootName, xmlRootNamespace, loadMethodName, updateMethodName, hasDirectAccess, isLazyLoad, openXmlItemAttributeCount, openXmlItemType);");
@@ -247,6 +251,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         continue;
       if (property.IsIndexer)
         continue;
+      if (property.SetMethod is null || property.SetMethod.DeclaredAccessibility != Accessibility.Public)
+        continue;
       var generated = new GeneratedModelPropertyInfo
       {
         Name = property.Name
@@ -254,6 +260,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
 
       generated.IsNotMapped = HasPropertyAttribute(property, "System.ComponentModel.DataAnnotations.Schema.NotMappedAttribute")
         || HasPropertyAttribute(property, "DocumentModel.OpenXmlNotMappedAttribute");
+      if (generated.IsNotMapped)
+        continue;
       generated.IsXmlIgnore = HasPropertyAttribute(property, "System.Xml.Serialization.XmlIgnoreAttribute");
       generated.IsDataMember = HasPropertyAttribute(property, "System.Runtime.Serialization.DataMemberAttribute");
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);

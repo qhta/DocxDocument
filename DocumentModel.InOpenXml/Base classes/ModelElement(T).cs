@@ -142,6 +142,7 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
+  [NotMapped]
   public bool HasDirectAccess => true;//ModelTypeMapping.HasDirectAccess(this.GetType());
 
   /// <summary>

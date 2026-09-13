@@ -24,6 +24,9 @@ public partial class BaseBuiltInPropertiesCollection : DocumentPropertiesCollect
   /// Object that contains the properties in this collection.
   /// It is used to set the property values in this collection by setting the value of the property on the owner object.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public BaseBuiltInProperties? Owner { get; private set; }
 
   /// <summary>
@@ -31,6 +34,9 @@ public partial class BaseBuiltInPropertiesCollection : DocumentPropertiesCollect
   /// The known properties are defined in the derived classes of DocumentProperties
   /// and are used to determine which properties can be added, removed, or checked for existence in the owner.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public KnownProperties? KnownProperties { get; private set; }
 
   /// <summary>

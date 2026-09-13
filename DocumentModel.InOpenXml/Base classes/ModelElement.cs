@@ -44,6 +44,8 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// Returns the parent document of the current model element, if it exists. This property traverses the parent hierarchy to find the nearest ancestor that is a DocumentModel.Wordprocessing.Document instance. If no such ancestor exists, it returns null.
   /// </summary>
   [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   [NonComparable]
   public virtual DocumentModel.Wordprocessing.Document? ParentDocument
   {
@@ -338,6 +340,9 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <summary>
   /// Gets or sets the underlying Open XML element that can be updated by this model element.
   /// </summary>
+  [XmlIgnore]
+  [JsonIgnore]
+  [NotMapped]
   public object? BackstageObject
   {
     get => _BackstageObject;
