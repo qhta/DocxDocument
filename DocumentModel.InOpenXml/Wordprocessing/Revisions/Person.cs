@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a person associated with a revision in a WordprocessingML document.
 /// This class extends <see cref = "CollectionItem"/> and provides properties for contact information, author name, and presence information, enabling tracking and management of user metadata for collaborative editing and revision history.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PresenceInfo</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13W.Person))]
 [DataContract]
 [XmlRoot("Person", Namespace = "DocumentModel.Wordprocessing")]

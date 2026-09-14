@@ -1,7 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties of the matrix m, including the justification of the matrix and the layout of elements within the matrix.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// <item><description>DocumentModel.Math.MatrixColumns</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.MatrixProperties))]
 [DataContract]
 [XmlRoot("MatrixProperties", Namespace = "DocumentModel.Math")]

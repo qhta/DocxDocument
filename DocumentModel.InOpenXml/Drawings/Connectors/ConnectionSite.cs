@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a shape connection site, defining the angle and position where a connector attaches to a shape.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Position</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ConnectionSite))]
 [DataContract]
 [XmlRoot("ConnectionSite", Namespace = "DocumentModel.Drawings")]

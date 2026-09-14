@@ -1,7 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a style that defines a set of effects and 3D properties for a drawing element.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.EffectStyle))]
 [DataContract]
 [XmlRoot("EffectStyle", Namespace = "DocumentModel.Drawings")]

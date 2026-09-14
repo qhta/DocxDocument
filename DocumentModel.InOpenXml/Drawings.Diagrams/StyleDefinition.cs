@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   GroupStyle Definition.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.Scene3D</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.StyleDefinitionTitle</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.StyleDisplayCategories</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.StyleLabel</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.StyleLabelDescription</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.StyleDefinition))]
 [DataContract]
 [XmlRoot("StyleDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]

@@ -1,10 +1,17 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a trendline definition for a chart series or data set.
 ///   A trendline is a graphical representation of trends in data, such as linear, polynomial, or moving average, and is used to analyze patterns or forecast future values.
 ///   This class provides configuration for trendline type, order, period, display options, and visual properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TrendlineLabel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Trendline))]
 [DataContract]
 [XmlRoot("Trendline", Namespace = "DocumentModel.Drawings.Charts")]

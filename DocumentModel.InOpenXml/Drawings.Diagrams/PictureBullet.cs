@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a picture bullet, which uses an image as a bullet in lists or text.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Blip</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PictureBullet))]
 [DataContract]
 [XmlRoot("PictureBullet", Namespace = "DocumentModel.Drawings")]

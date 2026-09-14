@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents text content in a chart, supporting references, rich text, and literals.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.RichText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ChartText))]
 [DataContract]
 [XmlRoot("ChartText", Namespace = "DocumentModel.Drawings.Charts")]

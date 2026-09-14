@@ -1,10 +1,22 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Menu Class.</para>
 /// <para>This class is available in Office 2007 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is mso:menu.</para>
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.UnsizedButton</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedControlClone</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedDynamicMenu</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedGallery</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedMenu</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedSplitButton</description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedToggleButton</description></item>
+/// </list>
+/// </remarks>
 /// <remark>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">

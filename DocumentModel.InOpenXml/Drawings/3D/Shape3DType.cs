@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Apply 3D shape properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ContourColor</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtrusionColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Shape3DType))]
 [DataContract]
 [XmlRoot("Shape3DType", Namespace = "DocumentModel.Drawings")]

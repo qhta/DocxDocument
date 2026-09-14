@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Point.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.PropertySet</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.PtExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.TextBody</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Point))]
 [DataContract]
 [XmlRoot("Point", Namespace = "DocumentModel.Drawings.Diagrams")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the HighLowLines Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.HighLowLines))]
 [DataContract]
 [XmlRoot("HighLowLines", Namespace = "DocumentModel.Drawings.Charts")]

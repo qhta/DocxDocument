@@ -1,7 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a doughnut chart, including color variation, series, labels, first slice angle, hole size, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PieChartSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DoughnutChart))]
 [DataContract]
 [XmlRoot("DoughnutChart", Namespace = "DocumentModel.Drawings.Charts")]

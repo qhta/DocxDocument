@@ -1,14 +1,13 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes the text body of a shape in chart drawings, including body formatting, list styles, and paragraph content.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.BodyProperties"/> <c>&lt;a:bodyPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ListStyle"/> <c>&lt;a:lstStyle&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Paragraph"/> <c>&lt;a:p&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.TextBody))]

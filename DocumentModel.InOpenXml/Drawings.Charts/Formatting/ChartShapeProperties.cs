@@ -1,26 +1,25 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the visual and shape properties for a chart element.
 ///   This class allows configuration of fill, outline, effects, geometry, and 3D settings to control the appearance of chart components such as data points, labels, or the chart area.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.BlipFill"/> <c>&lt;a:blipFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.CustomGeometry"/> <c>&lt;a:custGeom&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.EffectDag"/> <c>&lt;a:effectDag&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.EffectList"/> <c>&lt;a:effectLst&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.GradientFill"/> <c>&lt;a:gradFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Outline"/> <c>&lt;a:ln&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.NoFill"/> <c>&lt;a:noFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ExtensionList"/> <c>&lt;a:extLst&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.PatternFill"/> <c>&lt;a:pattFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.PresetGeometry"/> <c>&lt;a:prstGeom&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Scene3DType"/> <c>&lt;a:scene3d&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Shape3DType"/> <c>&lt;a:sp3d&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.SolidFill"/> <c>&lt;a:solidFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Transform2D"/> <c>&lt;a:xfrm&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.CustomGeometry</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.PresetGeometry</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// <item><description>DocumentModel.Drawings.Transform2D</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDC.ChartShapeProperties))]

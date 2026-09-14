@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents web page settings for a Wordprocessing document.
 /// This class provides properties for framesets, div elements, encoding, browser optimization, VML reliance, PNG support, CSS usage, file organization, file naming, display settings, and target screen size, enabling advanced configuration and management of web publishing options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Frameset</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.WebSettings))]
 [DataContract]
 [XmlRoot("WebSettings", Namespace = "DocumentModel.Wordprocessing")]

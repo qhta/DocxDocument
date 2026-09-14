@@ -1,8 +1,22 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Chart Space.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.Chart</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartSpaceExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ColorMapOverride</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ExternalData</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PivotSource</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PrintSettings</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Protection</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ChartSpace))]
 [DataContract]
 [XmlRoot("ChartSpace", Namespace = "DocumentModel.Drawings.Charts")]

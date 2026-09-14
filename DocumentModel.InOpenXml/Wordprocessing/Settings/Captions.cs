@@ -1,7 +1,13 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents caption information for a WordprocessingML document, including caption definitions and automatic captioning rules.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.CaptionDefinition</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Captions))]
 [DataContract]
 [XmlRoot("Captions", Namespace = "DocumentModel.Wordprocessing")]

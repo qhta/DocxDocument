@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a polar adjust handle, providing guides and limits for radial and angular adjustments of a shape.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Position</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.AdjustHandlePolar))]
 [DataContract]
 [XmlRoot("AdjustHandlePolar", Namespace = "DocumentModel.Drawings")]

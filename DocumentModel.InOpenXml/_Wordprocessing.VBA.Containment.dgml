@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Wordprocessing.VBA.DocEvents" Label="DocumentModel.Wordprocessing.VBA.DocEvents" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.VBA.MacroWllType" Label="DocumentModel.Wordprocessing.VBA.MacroWllType" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.VBA.Mcd" Label="DocumentModel.Wordprocessing.VBA.Mcd" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.VBA.Mcds" Label="DocumentModel.Wordprocessing.VBA.Mcds" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.VBA.VbaSuppData" Label="DocumentModel.Wordprocessing.VBA.VbaSuppData" Category="InNamespace" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Wordprocessing.VBA.Mcds" Target="DocumentModel.Wordprocessing.VBA.Mcd" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.VBA.VbaSuppData" Target="DocumentModel.Wordprocessing.VBA.DocEvents" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.VBA.VbaSuppData" Target="DocumentModel.Wordprocessing.VBA.Mcds" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

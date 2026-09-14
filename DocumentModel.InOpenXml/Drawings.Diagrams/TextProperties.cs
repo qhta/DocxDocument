@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Text Properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.FlatText</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.TextProperties))]
 [DataContract]
 [XmlRoot("TextProperties", Namespace = "DocumentModel.Drawings.Diagrams")]

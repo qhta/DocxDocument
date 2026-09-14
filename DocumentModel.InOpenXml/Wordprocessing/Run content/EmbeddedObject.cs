@@ -3,6 +3,24 @@
 /// <summary>
 /// Represents an embedded object within a WordprocessingML document, such as an OLE object or other non-native content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Arc</description></item>
+/// <item><description>DocumentModel.Vml.Curve</description></item>
+/// <item><description>DocumentModel.Vml.Group</description></item>
+/// <item><description>DocumentModel.Vml.ImageFile</description></item>
+/// <item><description>DocumentModel.Vml.Line</description></item>
+/// <item><description>DocumentModel.Vml.OleObject</description></item>
+/// <item><description>DocumentModel.Vml.Oval</description></item>
+/// <item><description>DocumentModel.Vml.PolyLine</description></item>
+/// <item><description>DocumentModel.Vml.Rectangle</description></item>
+/// <item><description>DocumentModel.Vml.RoundRectangle</description></item>
+/// <item><description>DocumentModel.Vml.Shape</description></item>
+/// <item><description>DocumentModel.Vml.ShapeType</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawing</description></item>
+/// </list>
+/// </remarks>
 /// <remarks>The EmbeddedObject class provides properties for specifying the original dimensions and anchor
 /// identifier of the embedded object. The anchor identifier property is only available in Office 2010 and later
 /// versions. This class is typically used when working with documents that include objects embedded from external

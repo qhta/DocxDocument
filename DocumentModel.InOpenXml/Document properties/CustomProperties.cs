@@ -3,6 +3,12 @@
 /// <summary>
 /// Custom properties enable users to define custom metadata properties through a set of well-defined data types.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.DocumentProperties.CustomProperty</description></item>
+/// </list>
+/// </remarks>
 [DataContract]
 [XmlRoot("CustomProperties")]
 [OpenXmlType(typeof(DXCP.Properties))]

@@ -1,8 +1,16 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Layout Properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.RegroupTable</description></item>
+/// <item><description>DocumentModel.Vml.Rules</description></item>
+/// <item><description>DocumentModel.Vml.ShapeIdMap</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.ShapeLayout))]
 [DataContract]
 [XmlRoot("ShapeLayout", Namespace = "DocumentModel.Vml")]

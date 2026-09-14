@@ -1,8 +1,38 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an image effect, including visibility, a variety of artistic effects, image adjustments, and extension options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ArtisticBlur</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticCement</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticChalkSketch</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticCrisscrossEtching</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticCutout</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticFilmGrain</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticGlass</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticGlowDiffused</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticGlowEdges</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticLightScreen</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticLineDrawing</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticMarker</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticMosaicBubbles</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPaintBrush</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPaintStrokes</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPastelsSmooth</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPencilGrayscale</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPencilSketch</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPhotocopy</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticPlasticWrap</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticTexturizer</description></item>
+/// <item><description>DocumentModel.Drawings.ArtisticWatercolorSponge</description></item>
+/// <item><description>DocumentModel.Drawings.BackgroundRemoval</description></item>
+/// <item><description>DocumentModel.Drawings.BrightnessContrast</description></item>
+/// <item><description>DocumentModel.Drawings.ColorTemperature</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.ImageEffect))]
 [DataContract]
 [XmlRoot("ImageEffect", Namespace = "DocumentModel.Drawings")]

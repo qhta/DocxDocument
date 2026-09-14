@@ -1,9 +1,16 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a drawing object in a WordprocessingML document, such as an image, chart, or diagram, that can be
 /// anchored or positioned inline with text.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.Anchor</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.Inline</description></item>
+/// </list>
+/// </remarks>
 /// <remarks>A Drawing element can contain either an anchor or an inline drawing, but not both. Anchored drawings
 /// are positioned relative to the page or paragraph and can float, while inline drawings are placed directly within the
 /// text flow. This class provides access to the underlying Open XML drawing structure and allows manipulation of

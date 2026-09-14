@@ -1,9 +1,17 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the Lower-Limit object, consisting of text on the baseline 
 ///   and reduced-size text immediately below it. Examples of limLow include lim and max.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.Limit</description></item>
+/// <item><description>DocumentModel.Math.LimitLowerProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.LimitLower))]
 [DataContract]
 [XmlRoot("LimitLower", Namespace = "DocumentModel.Math")]

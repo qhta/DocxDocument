@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents the lighting rig configuration for 3D effects in a Wordprocessing drawing element.
 /// This class provides properties for specifying the type and direction of the light rig, as well as sphere coordinates for advanced lighting control, enabling realistic rendering of 3D objects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.SphereCoordinates</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.LightRig))]
 [DataContract]
 [XmlRoot("LightRig", Namespace = "DocumentModel.Wordprocessing.Drawings")]

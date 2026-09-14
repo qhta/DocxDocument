@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Property Set.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.PresentationLayoutVariables</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Style</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.PropertySet))]
 [DataContract]
 [XmlRoot("PropertySet", Namespace = "DocumentModel.Drawings.Diagrams")]

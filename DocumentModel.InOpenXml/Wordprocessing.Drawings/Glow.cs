@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,13 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// Represents the glow effect applied to a drawing element in a Wordprocessing document.
 /// This class provides properties for configuring the glow radius and color, enabling visual emphasis and styling for graphical objects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RgbColorHex</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SchemeColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.Glow))]
 [DataContract]
 [XmlRoot("Glow", Namespace = "DocumentModel.Wordprocessing.Drawings")]

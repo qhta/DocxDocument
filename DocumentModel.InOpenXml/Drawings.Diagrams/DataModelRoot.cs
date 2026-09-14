@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Data Model.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.Background</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ConnectionList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.DataModelExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.PointList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Whole</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.DataModelRoot))]
 [DataContract]
 [XmlRoot("DataModelRoot", Namespace = "DocumentModel.Drawings.Diagrams")]

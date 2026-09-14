@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the columns layout in a section of a Wordprocessing document.
 /// This class provides properties for equal column widths, spacing, column count, and separator line, enabling advanced configuration of multi-column layouts within document sections.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.TextColumn</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Columns))]
 [DataContract]
 [XmlRoot("TextColumns", Namespace = "DocumentModel.Wordprocessing")]

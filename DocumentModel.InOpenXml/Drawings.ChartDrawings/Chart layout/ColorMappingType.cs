@@ -1,20 +1,13 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the mapping between logical color roles and theme color scheme indices for a chart.
 /// </summary>
 /// <remarks>
-///   This class defines how chart colors are mapped to the
-///   document's theme color scheme, ensuring visual consistency between the chart and the overall document design.
-///   The color mapping establishes relationships between semantic color roles (such as backgrounds, text colors,
-///   accent colors, and hyperlinks) and specific positions in the theme's color scheme. This enables charts to
-///   automatically adapt their color palette when the document theme changes, maintaining design coherence without
-///   manual color adjustments. The mapping includes primary and secondary background and text colors, six accent
-///   colors for data series differentiation, and hyperlink colors for interactive elements. Each mapping property
-///   references a <see cref = "ColorSchemeIndexKind"/> value that identifies a position in the theme color scheme.
-///   This theme-based approach promotes consistent branding and design across documents while allowing flexibility
-///   through theme customization. The color mapping is referenced by the <see cref = "ChartSpace"/> to apply
-///   theme colors throughout the chart's visual elements.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.ColorMappingType))]
 [DataContract]

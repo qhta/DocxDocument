@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Layout.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ManualLayout</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Layout))]
 [DataContract]
 [XmlRoot("Layout", Namespace = "DocumentModel.Drawings.Charts")]

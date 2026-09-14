@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the GroupShapeNonVisualProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.NonVisualGroupDrawingShapeProperties<T></description></item>
+/// <item><description>DocumentModel.Drawings.Office.NonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShapeNonVisualProperties))]
 [DataContract]
 [XmlRoot("GroupShapeNonVisualProperties", Namespace = "DocumentModel.Drawings.Office")]

@@ -1,10 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies properties of the Phantom object, 
 ///   including whether the phantom is hidden or visible 
 ///   and the amount of space that is considered when laying out text and objects around phantoms.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.PhantomProperties))]
 [DataContract]
 [XmlRoot("PhantomProperties", Namespace = "DocumentModel.Math")]

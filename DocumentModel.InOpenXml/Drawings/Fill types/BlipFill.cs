@@ -1,7 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a blip fill, providing properties for image fill effects in drawing elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Blip</description></item>
+/// <item><description>DocumentModel.Drawings.Stretch</description></item>
+/// <item><description>DocumentModel.Drawings.Tile</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.BlipFill))]
 [DataContract]
 [XmlRoot("BlipFill", Namespace = "DocumentModel.Drawings")]

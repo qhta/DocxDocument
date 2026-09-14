@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Specifies a set of properties which shall dictate the appearance and behavior of a set of numbered paragraphs. 
@@ -8,6 +8,13 @@ namespace DocumentModel.Wordprocessing;
 ///   (hence the use of abstract). Instead, these properties shall be inherited by a numbering definition instance using the num element, 
 ///   which can then itself be referenced by content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.MultiLevelType</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingLevel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.AbstractNum))]
 [DataContract]
 [XmlRoot("AbstractNumbering", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extension for shape properties, providing additional or hidden formatting and configuration options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HiddenEffectsProperties</description></item>
+/// <item><description>DocumentModel.Drawings.HiddenLineProperties</description></item>
+/// <item><description>DocumentModel.Drawings.HiddenScene3D</description></item>
+/// <item><description>DocumentModel.Drawings.HiddenShape3D</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ShapePropertiesExtension))]
 [DataContract]
 [XmlRoot("ShapePropertiesExtension", Namespace = "DocumentModel.Drawings")]

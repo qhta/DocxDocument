@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a 3D surface chart, including wireframe, color variation, series, band formats, axis identifiers, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.BandFormats</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Surface3DChartExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SurfaceChartSeries</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SurfaceSerExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Surface3DChart))]
 [DataContract]
 [XmlRoot("Surface3DChart", Namespace = "DocumentModel.Drawings.Charts")]

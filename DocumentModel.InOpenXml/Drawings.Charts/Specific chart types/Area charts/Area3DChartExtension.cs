@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for 3D Area Charts, providing additional series filtering capabilities.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FilteredAreaSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Area3DChartExtension))]
 [DataContract]
 [XmlRoot("Area3DChartExtension", Namespace = "DocumentModel.Drawings.Charts")]

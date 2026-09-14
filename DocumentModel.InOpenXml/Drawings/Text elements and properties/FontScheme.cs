@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a font scheme, including its name and definitions for major and minor fonts.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.MajorFont</description></item>
+/// <item><description>DocumentModel.Drawings.MinorFont</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.FontScheme))]
 [DataContract]
 [XmlRoot("FontScheme", Namespace = "DocumentModel.Drawings")]

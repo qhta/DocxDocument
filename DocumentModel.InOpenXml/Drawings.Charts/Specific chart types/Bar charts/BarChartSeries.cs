@@ -1,8 +1,22 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series in a bar chart, including index, order, text, shape properties, inversion, picture options, data points, labels, Trendline, error bars, axis data, values, shape, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CategoryAxisData</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ErrorBars</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Trendline</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Values</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.BarChartSeries))]
 [DataContract]
 [XmlRoot("BarChartSeries", Namespace = "DocumentModel.Drawings.Charts")]

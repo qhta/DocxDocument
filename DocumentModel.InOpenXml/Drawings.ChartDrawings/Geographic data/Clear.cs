@@ -1,19 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a container for geographic data query results used in map-based chart visualizations.
 /// </summary>
 /// <remarks>
-///   This class defines a collection of geographic data query
-///   result sets that support map charts and geographic visualizations. The Clear class aggregates various
-///   types of geographic query results including location queries (coordinates and addresses), data entity queries
-///   (geographic regions and their properties), point-to-entity mappings (associating data points with geographic
-///   entities), child entity relationships (hierarchical geographic subdivisions), and parent entity relationships
-///   (geographic containment). These query results enable rich geographic data visualization by providing the
-///   necessary geographic metadata, boundaries, and relationships for rendering map-based charts. The class
-///   supports complex geographic scenarios such as displaying data by country, state, county, or custom regions,
-///   and enables drill-down capabilities through the parent-child entity relationships. This functionality is
-///   essential for creating interactive map charts that accurately represent data in geographic context.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.GeoChildEntitiesQueryResults</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.GeoDataPointToEntityQueryResults</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.GeoLocationQueryResults</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Clear))]
 [DataContract]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Down Bars.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DownBars))]
 [DataContract]
 [XmlRoot("DownBars", Namespace = "DocumentModel.Drawings.Charts")]

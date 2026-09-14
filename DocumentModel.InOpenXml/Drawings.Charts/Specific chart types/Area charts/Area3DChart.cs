@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a 3D Area Chart, including grouping, color variation, series, labels, drop lines, gap depth, axis identifiers, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.AreaChartSeries</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DropLines</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Area3DChart))]
 [DataContract]
 [XmlRoot("Area3DChart", Namespace = "DocumentModel.Drawings.Charts")]

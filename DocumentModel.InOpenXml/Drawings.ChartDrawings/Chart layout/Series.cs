@@ -1,10 +1,22 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the Series Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.SeriesLayoutProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Text</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ValueColorPositions</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ValueColors</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Series))]
 [DataContract]
 [XmlRoot("Series", Namespace = "DocumentModel.Drawings.ChartDrawings")]

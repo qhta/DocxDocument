@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the PlotArea Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Axis</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.PlotAreaRegion</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.PlotArea))]
 [DataContract]
 [XmlRoot("PlotArea", Namespace = "DocumentModel.Drawings.ChartDrawings")]

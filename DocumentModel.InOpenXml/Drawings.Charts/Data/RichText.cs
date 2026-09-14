@@ -1,9 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents rich text content in a chart.
 ///   This class allows defining formatting properties, list styles, and paragraph content for text elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.RichText))]
 [DataContract]
 [XmlRoot("RichText", Namespace = "DocumentModel.Drawings.Charts")]

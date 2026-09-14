@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.CustomXml.Schema" Label="DocumentModel.CustomXml.Schema" Category="InNamespace" />
+    <Node Id="DocumentModel.CustomXml.SchemaLibrary" Label="DocumentModel.CustomXml.SchemaLibrary" Category="InNamespace" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.CustomXml.SchemaLibrary" Target="DocumentModel.CustomXml.Schema" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

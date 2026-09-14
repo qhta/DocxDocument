@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a command to draw a straight line to a specified point.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Point</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.LineTo))]
 [DataContract]
 [XmlRoot("LineTo", Namespace = "DocumentModel.Drawings")]

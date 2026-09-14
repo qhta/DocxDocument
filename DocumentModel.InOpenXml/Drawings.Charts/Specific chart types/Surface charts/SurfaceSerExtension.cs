@@ -1,7 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a surface chart series, providing additional filtering and labeling options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CategoryFilterExceptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.FilteredCategoryTitle</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.FilteredSeriesTitle</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.SurfaceSerExtension))]
 [DataContract]
 [XmlRoot("SurfaceSerExtension", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Drawings.Alpha" Label="DocumentModel.Drawings.Alpha" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaModulation" Label="DocumentModel.Drawings.AlphaModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaOffset" Label="DocumentModel.Drawings.AlphaOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.BlipFill" Label="DocumentModel.Drawings.BlipFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Blue" Label="DocumentModel.Drawings.Blue" Category="External" />
+    <Node Id="DocumentModel.Drawings.BlueModulation" Label="DocumentModel.Drawings.BlueModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.BlueOffset" Label="DocumentModel.Drawings.BlueOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.EffectReference" Label="DocumentModel.Drawings.ChartsStyle.EffectReference" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.FillReference" Label="DocumentModel.Drawings.ChartsStyle.FillReference" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.FontReference" Label="DocumentModel.Drawings.ChartsStyle.FontReference" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.LineReference" Label="DocumentModel.Drawings.ChartsStyle.LineReference" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Label="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.StyleColor" Label="DocumentModel.Drawings.ChartsStyle.StyleColor" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Label="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Label="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Complement" Label="DocumentModel.Drawings.Complement" Category="External" />
+    <Node Id="DocumentModel.Drawings.CustomGeometry" Label="DocumentModel.Drawings.CustomGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectDag" Label="DocumentModel.Drawings.EffectDag" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectList" Label="DocumentModel.Drawings.EffectList" Category="External" />
+    <Node Id="DocumentModel.Drawings.ExtensionList" Label="DocumentModel.Drawings.ExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.FlatText" Label="DocumentModel.Drawings.FlatText" Category="External" />
+    <Node Id="DocumentModel.Drawings.Gamma" Label="DocumentModel.Drawings.Gamma" Category="External" />
+    <Node Id="DocumentModel.Drawings.GradientFill" Label="DocumentModel.Drawings.GradientFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Gray" Label="DocumentModel.Drawings.Gray" Category="External" />
+    <Node Id="DocumentModel.Drawings.Green" Label="DocumentModel.Drawings.Green" Category="External" />
+    <Node Id="DocumentModel.Drawings.GreenModulation" Label="DocumentModel.Drawings.GreenModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.GreenOffset" Label="DocumentModel.Drawings.GreenOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupFill" Label="DocumentModel.Drawings.GroupFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Highlight" Label="DocumentModel.Drawings.Highlight" Category="External" />
+    <Node Id="DocumentModel.Drawings.HslColor" Label="DocumentModel.Drawings.HslColor" Category="External" />
+    <Node Id="DocumentModel.Drawings.Hue" Label="DocumentModel.Drawings.Hue" Category="External" />
+    <Node Id="DocumentModel.Drawings.HueModulation" Label="DocumentModel.Drawings.HueModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.HueOffset" Label="DocumentModel.Drawings.HueOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnClick" Label="DocumentModel.Drawings.HyperlinkOnClick" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnMouseOver" Label="DocumentModel.Drawings.HyperlinkOnMouseOver" Category="External" />
+    <Node Id="DocumentModel.Drawings.Inverse" Label="DocumentModel.Drawings.Inverse" Category="External" />
+    <Node Id="DocumentModel.Drawings.InverseGamma" Label="DocumentModel.Drawings.InverseGamma" Category="External" />
+    <Node Id="DocumentModel.Drawings.Luminance" Label="DocumentModel.Drawings.Luminance" Category="External" />
+    <Node Id="DocumentModel.Drawings.LuminanceModulation" Label="DocumentModel.Drawings.LuminanceModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.LuminanceOffset" Label="DocumentModel.Drawings.LuminanceOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.NoFill" Label="DocumentModel.Drawings.NoFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.NormalAutoFit" Label="DocumentModel.Drawings.NormalAutoFit" Category="External" />
+    <Node Id="DocumentModel.Drawings.PatternFill" Label="DocumentModel.Drawings.PatternFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.PresetColor" Label="DocumentModel.Drawings.PresetColor" Category="External" />
+    <Node Id="DocumentModel.Drawings.PresetGeometry" Label="DocumentModel.Drawings.PresetGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.PresetTextWarp" Label="DocumentModel.Drawings.PresetTextWarp" Category="External" />
+    <Node Id="DocumentModel.Drawings.Red" Label="DocumentModel.Drawings.Red" Category="External" />
+    <Node Id="DocumentModel.Drawings.RedModulation" Label="DocumentModel.Drawings.RedModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.RedOffset" Label="DocumentModel.Drawings.RedOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.RgbColorModelHex" Label="DocumentModel.Drawings.RgbColorModelHex" Category="External" />
+    <Node Id="DocumentModel.Drawings.RgbColorModelPercentage" Label="DocumentModel.Drawings.RgbColorModelPercentage" Category="External" />
+    <Node Id="DocumentModel.Drawings.Saturation" Label="DocumentModel.Drawings.Saturation" Category="External" />
+    <Node Id="DocumentModel.Drawings.SaturationModulation" Label="DocumentModel.Drawings.SaturationModulation" Category="External" />
+    <Node Id="DocumentModel.Drawings.SaturationOffset" Label="DocumentModel.Drawings.SaturationOffset" Category="External" />
+    <Node Id="DocumentModel.Drawings.Scene3DType" Label="DocumentModel.Drawings.Scene3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.SchemeColor" Label="DocumentModel.Drawings.SchemeColor" Category="External" />
+    <Node Id="DocumentModel.Drawings.Shade" Label="DocumentModel.Drawings.Shade" Category="External" />
+    <Node Id="DocumentModel.Drawings.Shape3DType" Label="DocumentModel.Drawings.Shape3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.SolidFill" Label="DocumentModel.Drawings.SolidFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.SystemColor" Label="DocumentModel.Drawings.SystemColor" Category="External" />
+    <Node Id="DocumentModel.Drawings.Tint" Label="DocumentModel.Drawings.Tint" Category="External" />
+    <Node Id="DocumentModel.Drawings.Transform2D" Label="DocumentModel.Drawings.Transform2D" Category="External" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.ChartsStyle.StyleColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.HslColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.PresetColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.RgbColorModelHex" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.RgbColorModelPercentage" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.SchemeColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.EffectReference" Target="DocumentModel.Drawings.SystemColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.ChartsStyle.StyleColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.HslColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.PresetColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.RgbColorModelHex" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.RgbColorModelPercentage" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.SchemeColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FillReference" Target="DocumentModel.Drawings.SystemColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.ChartsStyle.StyleColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.HslColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.PresetColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.RgbColorModelHex" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.RgbColorModelPercentage" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.SchemeColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.FontReference" Target="DocumentModel.Drawings.SystemColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.ChartsStyle.StyleColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.HslColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.PresetColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.RgbColorModelHex" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.RgbColorModelPercentage" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.SchemeColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.LineReference" Target="DocumentModel.Drawings.SystemColor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.CustomGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.PresetGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.Shape3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.ShapeProperties" Target="DocumentModel.Drawings.Transform2D" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Alpha" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.AlphaModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.AlphaOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Blue" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.BlueModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.BlueOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Complement" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Gamma" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Gray" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Green" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.GreenModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.GreenOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Hue" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.HueModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.HueOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Inverse" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.InverseGamma" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Luminance" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.LuminanceModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.LuminanceOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Red" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.RedModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.RedOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Saturation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.SaturationModulation" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.SaturationOffset" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Shade" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.StyleColor" Target="DocumentModel.Drawings.Tint" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.FlatText" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.NormalAutoFit" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.PresetTextWarp" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextBodyProperties" Target="DocumentModel.Drawings.Shape3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.Highlight" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.HyperlinkOnClick" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.HyperlinkOnMouseOver" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartsStyle.TextCharacterPropertiesType" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

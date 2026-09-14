@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the properties of the array object, including the vertical justification of the object and layout inside the object. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.EquationArrayProperties))]
 [DataContract]
 [XmlRoot("EquationArrayProperties", Namespace = "DocumentModel.Math")]

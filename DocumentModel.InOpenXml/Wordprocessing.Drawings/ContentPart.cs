@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,13 @@ namespace DocumentModel.Wordprocessing.Drawings;
 ///   Represents a content part in a WordprocessingML document, providing properties for visual and non-visual shape properties, transformation, and extension data.
 ///   Enables advanced configuration and management of embedded or linked content parts, supporting black-and-white rendering, relationship references, and OfficeArt extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.Transform2D</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.WordNonVisualContentPartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.ContentPart))]
 [DataContract]
 [XmlRoot("ContentPart", Namespace = "DocumentModel.Wordprocessing.Drawings")]

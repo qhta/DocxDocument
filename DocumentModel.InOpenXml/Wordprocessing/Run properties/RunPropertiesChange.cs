@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a change to run properties, used in <see cref = "RunProperties"/>.
 /// This class annotates <see cref = "PreviousRunProperties"/> with author, date, and annotation identifier, enabling tracking and management of property revisions for text runs.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PreviousRunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.RunPropertiesChange))]
 [DataContract]
 [XmlRoot("RunPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]

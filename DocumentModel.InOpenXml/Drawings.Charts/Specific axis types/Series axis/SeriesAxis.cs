@@ -1,8 +1,20 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series axis for a chart, including tick label and mark skipping, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MajorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MinorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberingFormat</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Scaling</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Title</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.SeriesAxis))]
 [DataContract]
 [XmlRoot("SeriesAxis", Namespace = "DocumentModel.Drawings.Charts")]

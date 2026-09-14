@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a stock chart, providing additional series extension capabilities.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FilteredLineSeriesExtension</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StockChartExtension))]
 [DataContract]
 [XmlRoot("StockChartExtension", Namespace = "DocumentModel.Drawings.Charts")]

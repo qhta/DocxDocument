@@ -1,8 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   Subscript Function.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.SubArgument</description></item>
+/// <item><description>DocumentModel.Math.SubscriptProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Subscript))]
 [DataContract]
 [XmlRoot("Subscript", Namespace = "DocumentModel.Math")]

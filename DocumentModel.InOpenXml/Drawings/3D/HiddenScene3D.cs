@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents hidden 3D scene properties, including camera, lighting, and backdrop configuration.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Backdrop</description></item>
+/// <item><description>DocumentModel.Drawings.Camera</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.LightRig</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.HiddenScene3D))]
 [DataContract]
 [XmlRoot("HiddenScene3D", Namespace = "DocumentModel.Drawings")]

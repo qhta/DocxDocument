@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Represents a change to table properties, used in <see cref = "TableProperties"/>.
 ///   This class annotates <see cref = "PreviousTableProperties"/> with author, date, and annotation identifier, enabling tracking and management of property revisions for tables.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PreviousTableProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.TablePropertiesChange))]
 [DataContract]
 [XmlRoot("TablePropertiesChange", Namespace = "DocumentModel.Wordprocessing")]

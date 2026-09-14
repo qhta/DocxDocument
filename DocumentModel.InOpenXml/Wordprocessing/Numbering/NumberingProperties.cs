@@ -1,9 +1,16 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the numbering properties for a paragraph or list item in a WordprocessingML document.
 /// This class provides properties for referencing numbering levels, numbering definition instances, previous numbering changes, and inserted numbering properties, enabling advanced list and outline numbering management and revision tracking.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Inserted</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingChange</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.NumberingProperties))]
 [DataContract]
 [XmlRoot("NumberingProperties", Namespace = "DocumentModel.Wordprocessing")]

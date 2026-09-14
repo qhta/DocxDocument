@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents revision information for section properties in a Wordprocessing document.
 /// This class provides properties for author, date, annotation identifier, and previous section properties, enabling tracking and management of section property revisions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PreviousSectionProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.SectionPropertiesChange))]
 [DataContract]
 [XmlRoot("SectionPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]

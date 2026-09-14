@@ -1,10 +1,24 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the MenuWithTitle Class.</para>
 /// <para>This class is available in Office 2010 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is mso14:menu.</para>
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.ButtonRegular</description></item>
+/// <item><description>DocumentModel.CustomUI.CheckBox</description></item>
+/// <item><description>DocumentModel.CustomUI.ControlCloneRegular</description></item>
+/// <item><description>DocumentModel.CustomUI.DynamicMenuRegular</description></item>
+/// <item><description>DocumentModel.CustomUI.GalleryRegular</description></item>
+/// <item><description>DocumentModel.CustomUI.MenuSeparator</description></item>
+/// <item><description>DocumentModel.CustomUI.MenuWithTitle</description></item>
+/// <item><description>DocumentModel.CustomUI.SplitButtonWithTitle</description></item>
+/// <item><description>DocumentModel.CustomUI.ToggleButtonRegular</description></item>
+/// </list>
+/// </remarks>
 /// <remark>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">

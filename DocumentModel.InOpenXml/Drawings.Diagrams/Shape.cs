@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Shape.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.AdjustList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Shape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Drawings.Diagrams")]

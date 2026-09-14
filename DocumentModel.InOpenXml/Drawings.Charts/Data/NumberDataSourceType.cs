@@ -1,9 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the data source for numeric values in a chart.
 ///   This class allows specifying either a reference to an external data source or literal values provided directly.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumberDataSourceType))]
 [DataContract]
 [XmlRoot("NumberDataSourceType", Namespace = "DocumentModel.Drawings.Charts")]

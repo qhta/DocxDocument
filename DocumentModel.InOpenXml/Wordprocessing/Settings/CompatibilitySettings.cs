@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents compatibility settings for a Wordprocessing document.
 /// This class provides properties for emulating legacy behaviors, adjusting layout, formatting, printing, and other document features to ensure compatibility with various versions of word processing applications.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.CompatibilitySetting</description></item>
+/// </list>
+/// </remarks>
 [DataContract]
 [XmlRoot("CompatibilitySettings", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Compatibility))]

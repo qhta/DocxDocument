@@ -1,8 +1,21 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes the size and positioning of a shape anchored relative to other elements in chart drawings, including anchor points and contained graphical elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ConnectionShape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.FromAnchor</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.GraphicFrame</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.GroupShape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Picture</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Shape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ToAnchor</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ContentPart</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDCD.RelativeAnchorSize))]
 [DataContract]
 [XmlRoot("RelativeAnchorSize", Namespace = "DocumentModel.Drawings.ChartDrawing")]

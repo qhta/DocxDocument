@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a radar chart, providing additional series filtering capabilities.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FilteredRadarSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.RadarChartExtension))]
 [DataContract]
 [XmlRoot("RadarChartExtension", Namespace = "DocumentModel.Drawings.Charts")]

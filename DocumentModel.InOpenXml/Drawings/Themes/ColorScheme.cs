@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Defines the color scheme for drawing elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ColorScheme))]
 [DataContract]
 [XmlRoot("ColorScheme", Namespace = "DocumentModel.Drawings")]

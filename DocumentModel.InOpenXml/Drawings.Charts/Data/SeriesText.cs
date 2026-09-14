@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents text associated with a chart series.
 ///   This class defines either a reference to a string data source or a direct numeric value used as text.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.SeriesText))]
 [DataContract]
 [XmlRoot("SeriesText", Namespace = "DocumentModel.Drawings.Charts")]

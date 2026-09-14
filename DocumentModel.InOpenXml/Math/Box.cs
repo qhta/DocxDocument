@@ -1,11 +1,18 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the box object, which is used to group components of an equation or other instance of mathematical text. 
 ///   A boxed object can (for example) serve as an operator emulator with or without an alignment point, 
 ///   serve as a line break point, have associated argSz, or be grouped such as not to allow line breaks within. 
-///   If boxPr is omitted, all properties will be “false” by default.
+///   If boxPr is omitted, all properties will be â€śfalseâ€ť by default.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.BoxProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Box))]
 [DataContract]
 [XmlRoot("Box", Namespace = "DocumentModel.Math")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an alpha modulation effect, which modulates the alpha channel of an image or shape using an effect container.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectContainer</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.AlphaModulationEffect))]
 [DataContract]
 [XmlRoot("AlphaModulationEffect", Namespace = "DocumentModel.Drawings")]

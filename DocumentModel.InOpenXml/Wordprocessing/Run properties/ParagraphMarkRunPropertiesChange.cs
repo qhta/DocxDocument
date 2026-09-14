@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a change to paragraph mark run properties, used in <see cref = "ParagraphMarkRunProperties"/>.
 /// This class annotates <see cref = "PreviousParagraphMarkRunProperties"/> with author, date, and annotation identifier, enabling tracking and management of property revisions for paragraph mark formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PreviousParagraphMarkRunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.ParagraphMarkRunPropertiesChange))]
 [DataContract]
 [XmlRoot("ParagraphMarkRunPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]

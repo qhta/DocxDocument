@@ -1,9 +1,17 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents mail merge settings for a WordprocessingML document.
 /// This class provides properties for configuring the main document type, data source, queries, destination, email settings, error reporting, and Office Data Source Object (ODSO) settings, enabling advanced mail merge operations and customization.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DataSourceObject</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DataSourceReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.HeaderSource</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.MailMerge))]
 [DataContract]
 [XmlRoot("MailMerge", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents custom geometry for a shape, including adjustment values, guides, handles, connection sites, text rectangle, and paths.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AdjustHandleList</description></item>
+/// <item><description>DocumentModel.Drawings.AdjustValueList</description></item>
+/// <item><description>DocumentModel.Drawings.PathList</description></item>
+/// <item><description>DocumentModel.Drawings.Rectangle</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeGuideList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.CustomGeometry))]
 [DataContract]
 [XmlRoot("CustomGeometry", Namespace = "DocumentModel.Drawings")]

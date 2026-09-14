@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a set of literal string values for a chart.
 ///   This class allows defining string data directly within the chart definition, rather than referencing an external source.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringPoint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StringLiteral))]
 [DataContract]
 [XmlRoot("StringLiteral", Namespace = "DocumentModel.Drawings.Charts")]

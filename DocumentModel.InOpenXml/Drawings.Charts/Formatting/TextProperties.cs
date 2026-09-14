@@ -1,9 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents text formatting and layout properties for chart elements.
 ///   This class allows configuration of body properties, list styles, and paragraph formatting for text displayed in charts, such as titles, labels, or legends.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.TextProperties))]
 [DataContract]
 [XmlRoot("TextProperties", Namespace = "DocumentModel.Drawings.Charts")]

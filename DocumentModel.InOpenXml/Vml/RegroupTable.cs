@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Grouping History.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Entry</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.RegroupTable))]
 [DataContract]
 [XmlRoot("RegroupTable", Namespace = "DocumentModel.Vml")]

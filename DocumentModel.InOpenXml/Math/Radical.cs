@@ -1,8 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the radical object, consisting of a radical, a base e and an optional degree deg.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.Degree</description></item>
+/// <item><description>DocumentModel.Math.RadicalProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Radical))]
 [DataContract]
 [XmlRoot("Radical", Namespace = "DocumentModel.Math")]

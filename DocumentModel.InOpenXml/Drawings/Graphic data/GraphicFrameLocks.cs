@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents locking options for a graphic frame, restricting user actions such as grouping, selection, movement, and resizing.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.GraphicFrameLocks))]
 [DataContract]
 [XmlRoot("GraphicFrameLocks", Namespace = "DocumentModel.Drawings")]

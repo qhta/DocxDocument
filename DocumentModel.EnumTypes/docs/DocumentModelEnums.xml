@@ -28,164 +28,6 @@
         <member name="F:DocumentModel.Wordprocessing.Comparison.Overlaps">
             <summary>IRange overlaps the other range</summary>
         </member>
-        <member name="T:DocumentModel.Wordprocessing.BuiltInProperty">
-            <summary>
-            Specifies a built-in document property.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdbuiltinproperty?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Title">
-            <summary>
-            Title.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Subject">
-            <summary>
-            Subject.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Author">
-            <summary>
-            Author.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Keywords">
-            <summary>
-            Keywords.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IComments">
-            <summary>
-            IComments.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ITemplate">
-            <summary>
-            ITemplate name.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.LastAuthor">
-            <summary>
-            Last author.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IRevision">
-            <summary>
-            IRevision number.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.AppName">
-            <summary>
-            Name of application.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeLastPrinted">
-            <summary>
-            Time last printed.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeCreated">
-            <summary>
-            Time created.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeLastSaved">
-            <summary>
-            Time last saved.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.VBATotalEdit">
-            <summary>
-            Number of edits to VBA project.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IPages">
-            <summary>
-            IPage count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Words">
-            <summary>
-            Word count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ICharacters">
-            <summary>
-            Character count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Security">
-            <summary>
-            Security setting.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ICategory">
-            <summary>
-            ICategory.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Format">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Manager">
-            <summary>
-            Manager.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Company">
-            <summary>
-            Company.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Bytes">
-            <summary>
-            Byte count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Lines">
-            <summary>
-            ILine count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Paras">
-            <summary>
-            IParagraph count.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Slides">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Notes">
-            <summary>
-            Notes.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.HiddenSlides">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.MMClips">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.HyperlinkBase">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.CharsWSpaces">
-            <summary>
-            Character count with spaces.
-            </summary>
-        </member>
         <member name="T:DocumentModel.Wordprocessing.CompareDestination">
             <summary>
             When comparing two files for differences, specifies whether to create a new file or mark the differences
@@ -1169,6 +1011,164 @@
         <member name="F:DocumentModel.Wordprocessing.XMLValidationStatus.Custom">
             <summary>
             This object, member, or enumeration is deprecated and is not intended to be used in your code.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.Wordprocessing.BuiltInProperty">
+            <summary>
+            Specifies a built-in document property.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdbuiltinproperty?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Title">
+            <summary>
+            Title.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Subject">
+            <summary>
+            Subject.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Author">
+            <summary>
+            Author.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Keywords">
+            <summary>
+            Keywords.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IComments">
+            <summary>
+            IComments.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ITemplate">
+            <summary>
+            ITemplate name.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.LastAuthor">
+            <summary>
+            Last author.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IRevision">
+            <summary>
+            IRevision number.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.AppName">
+            <summary>
+            Name of application.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeLastPrinted">
+            <summary>
+            Time last printed.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeCreated">
+            <summary>
+            Time created.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.TimeLastSaved">
+            <summary>
+            Time last saved.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.VBATotalEdit">
+            <summary>
+            Number of edits to VBA project.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.IPages">
+            <summary>
+            IPage count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Words">
+            <summary>
+            Word count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ICharacters">
+            <summary>
+            Character count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Security">
+            <summary>
+            Security setting.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.ICategory">
+            <summary>
+            ICategory.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Format">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Manager">
+            <summary>
+            Manager.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Company">
+            <summary>
+            Company.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Bytes">
+            <summary>
+            Byte count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Lines">
+            <summary>
+            ILine count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Paras">
+            <summary>
+            IParagraph count.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Slides">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.Notes">
+            <summary>
+            Notes.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.HiddenSlides">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.MMClips">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.HyperlinkBase">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.BuiltInProperty.CharsWSpaces">
+            <summary>
+            Character count with spaces.
             </summary>
         </member>
         <member name="T:DocumentModel.Wordprocessing.MultiLevel">
@@ -38230,6 +38230,615 @@
             No color.
             </summary>
         </member>
+        <member name="T:DocumentModel.Country">
+            <summary>
+            Specifies the country/region setting of the current system.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdcountry?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.Country.US">
+            <summary>
+            United States
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Canada">
+            <summary>
+            Canada
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.LatinAmerica">
+            <summary>
+            Latin America
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Netherlands">
+            <summary>
+            Netherlands
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.France">
+            <summary>
+            France
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Spain">
+            <summary>
+            Spain
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Italy">
+            <summary>
+            Italy
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.UK">
+            <summary>
+            United Kingdom
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Denmark">
+            <summary>
+            Denmark
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Sweden">
+            <summary>
+            Sweden
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Norway">
+            <summary>
+            Norway
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Germany">
+            <summary>
+            Germany
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Peru">
+            <summary>
+            Peru
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Mexico">
+            <summary>
+            Mexico
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Argentina">
+            <summary>
+            Argentina
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Brazil">
+            <summary>
+            Brazil
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Chile">
+            <summary>
+            Chile
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Venezuela">
+            <summary>
+            Venezuela
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Japan">
+            <summary>
+            Japan
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Korea">
+            <summary>
+            Korea
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.China">
+            <summary>
+            China
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Iceland">
+            <summary>
+            Iceland
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Finland">
+            <summary>
+            Finland
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Country.Taiwan">
+            <summary>
+            Taiwan
+            </summary>
+        </member>
+        <member name="T:DocumentModel.DocumentSecurity">
+            <summary>
+            Specifies the security features or restrictions that can be applied to a document.
+            </summary>
+            <remarks>This enumeration is bitwise-combinable.
+            It decodes ExtendedFileProperties.DocumentSecurity int value.</remarks>
+        </member>
+        <member name="F:DocumentModel.DocumentSecurity.None">
+            <summary>
+            Indicates that no value is specified or that no options are selected.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.DocumentSecurity.ReadOnly">
+            <summary>
+            Indicates that the document is read-only.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.DocumentSecurity.PasswordProtected">
+            <summary>
+            Indicates that the document is protected by a password.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.DocumentSecurity.RestrictedEditing">
+            <summary>
+            Indicates that the document is restricted for editing.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.DocumentSecurity.LockedForAnnotations">
+            <summary>
+            Indicates that the document is locked for annotations.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.HyperlinkAction">
+            <summary>
+              Indicates the type of action to perform on a hyperlink or hyperlink field in a document model.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAction.None">
+            <summary>
+              No action is performed on the hyperlink.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAction.Change">
+            <summary>
+              The hyperlink is changed to a new hyperlink value.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAction.Remove">
+            <summary>
+              The hyperlink is removed from the object.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.HyperlinkAttachment">
+            <summary>
+              Indicates the context or attachment type for a hyperlink or graphic reference in a document.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.Background">
+            <summary>
+              Graphic is shown as the background of the document.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.IDocument">
+            <summary>
+              Graphic is displayed directly in the document content.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.ShapeFill">
+            <summary>
+              Graphic is used to fill a shape.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.ShapeOutline">
+            <summary>
+              Graphic is used for the outline of a shape.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.IShape">
+            <summary>
+              IHyperlink is attached to a shape element.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.Field">
+            <summary>
+              IHyperlink is attached to a WordprocessingML field.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkAttachment.IRange">
+            <summary>
+              IHyperlink is attached to a SpreadsheetML range.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.HyperlinkType">
+            <summary>
+            Specifies the type of hyperlink.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msohyperlinktype?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.HyperlinkType.IRange">
+            <summary>
+            IHyperlink applies to a IRange object.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkType.IShape">
+            <summary>
+            IHyperlink applies to a IShape object.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.HyperlinkType.IInlineShape">
+            <summary>
+            IHyperlink applies to an inline shape. Used only with Microsoft Word.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.SortOrder">
+            <summary>
+            Specifies whether files in a FileSearch object's FoundFiles collection should be sorted in ascending or
+            descending order.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msosortorder?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.SortOrder.Ascending">
+            <summary>
+            Ascending order.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.SortOrder.Descending">
+            <summary>
+            Descending order.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.TriState">
+            <summary>
+            Specifies a tri-state Boolean value.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msotristate?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.TriState.True">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TriState.False">
+            <summary>
+            False.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TriState.CTrue">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TriState.TriStateToggle">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.TriState.TriStateMixed">
+            <summary>
+            Not supported.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.BackstageGroupStyle">
+            <summary>
+            Specifies constants that define the styles of the groups on the File tab.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.backstagegroupstyle?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Normal">
+            <summary>
+            Normal style.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Warning">
+            <summary>
+            Warning style.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Error">
+            <summary>
+            Error style.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.BoxStyle">
+            <summary>
+            Defines the BoxStyle enumeration.
+            Used in types such as Box, BoxConverter.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.BoxStyle.Horizontal">
+            <summary>
+            Box is horizontal.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.BoxStyle.Vertical">
+            <summary>
+            Box is vertical.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.Expand">
+            <summary>
+            Defines the Expand enumeration.
+            Used in types such as BackstageCheckBox, BackstageComboBox, BackstageDropDown.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.TopLeft">
+            <summary>
+            Expand from top left.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.Top">
+            <summary>
+            Expand from top.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.TopRight">
+            <summary>
+            Expand from top right.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.Left">
+            <summary>
+            Expand from left.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.Center">
+            <summary>
+            Expand from center.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.Right">
+            <summary>
+            Expand from right.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.BottomLeft">
+            <summary>
+            Expand from bottom left.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.Bottom">
+            <summary>
+            Expand from bottom.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Expand.BottomRight">
+            <summary>
+            Expand from bottom right.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.GalleryShowInRibbon">
+            <summary>
+            Defines the GalleryShowInRibbon enumeration.
+            Used in types such as Gallery, GalleryRegular.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.GalleryShowInRibbon.False">
+            <summary>
+            Gallery is not shown in the ribbon.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.GalleryShowInRibbon.Zero">
+            <summary>
+            Gallery is shown in the ribbon, if has some items.
+            </summary>		
+        </member>
+        <member name="T:DocumentModel.CustomUI.ItemSize">
+            <summary>
+            Defines the ItemSize enumeration.
+            Used in types such as BackstageMenuGroup, Menu, MenuRegular.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.ItemSize.Normal">
+            <summary>
+            Item size is normal.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.ItemSize.Large">
+            <summary>
+            Item size is large.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.LayoutChildren">
+            <summary>
+            Defines the LayoutChildren enumeration.
+            Used in types such as LayoutContainer, LayoutContainerConverter.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.LayoutChildren.Horizontal">
+            <summary>
+            Children are laid out horizontally.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.LayoutChildren.Vertical">
+            <summary>
+            Children are laid out vertically.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.RibbonControlSize">
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.ribboncontrolsize?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.CustomUI.RibbonControlSize.Regular">
+            <summary>
+            No description is available.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.RibbonControlSize.Large">
+            <summary>
+            No description is available.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.ButtonStyle">
+            <summary>
+            Defines the ButtonStyle enumeration.
+            Used in types such as BackstageGroupButton, ChartSpaceConverter.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Normal">
+            <summary>
+            Specifies the normal Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Borderless">
+            <summary>
+            Specifies the borderless Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.ButtonStyle.Large">
+            <summary>
+            Specifies the large Ioption.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.TaskSizesType">
+            <summary>
+            Defines the TaskSizesType enumeration.
+            Used in types such as TaskFormGroup, TaskGroup.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.LargeMediumSmall">
+            <summary>
+            Specifies the large medium small Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.LargeMedium">
+            <summary>
+            Specifies the large medium Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.Large">
+            <summary>
+            Specifies the large Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.MediumSmall">
+            <summary>
+            Specifies the medium small Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.Medium">
+            <summary>
+            Specifies the medium Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.TaskSizesType.Small">
+            <summary>
+            Specifies the small Ioption.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.Size">
+            <summary>
+            Defines the Size enumeration.
+            Used in types such as ArrayVariant, VClipboardData, Button.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Size.Normal">
+            <summary>
+            Sizes the control as normal.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.Size.Large">
+            <summary>
+            Sizes the control as large.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomUI.GroupStyle">
+            <summary>
+            Defines the IStyle enumeration.
+            Used in types such as DocumentCleaner, BackstageGroup, BackstageGroupButton.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Normal">
+            <summary>
+            Specifies the normal Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Warning">
+            <summary>
+            Specifies the warning Ioption.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomUI.GroupStyle.Error">
+            <summary>
+            Specifies the error Ioption.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomXml.CustomXMLValidationErrorType">
+            <summary>
+            Indicates how validation errors will be cleared or generated.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msocustomxmlvalidationerrortype?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.SchemaGenerated">
+            <summary>
+            Specifies that where there is a non-empty schema collection available for the custom XML part and validation
+            is in effect, any changes to the part will cause validation errors.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.AutomaticallyCleared">
+            <summary>
+            Specifies that the error will clear itself whenever any change is made to the node it is bound to.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.Manual">
+            <summary>
+            Specifies that the error will not be cleared until the Delete() method is called.
+            </summary>
+        </member>
+        <member name="T:DocumentModel.CustomXml.XMLNodeType">
+            <summary>
+            Specifies the node type.
+            </summary>
+            <remarks>
+            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msocustomxmlnodetype?view=office-pia` for Office interop details.
+            </remarks>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.Element">
+            <summary>
+            The node is an element.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.Attribute">
+            <summary>
+            The node is an attribute.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.Text">
+            <summary>
+            The node is a text node.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.CData">
+            <summary>
+            The node is a CData type.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.ProcessingInstruction">
+            <summary>
+            The node is a processing instruction.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.IComment">
+            <summary>
+            The node is a comment.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.CustomXml.XMLNodeType.IDocument">
+            <summary>
+            The node is a IDocument node.
+            </summary>
+        </member>
         <member name="T:DocumentModel.Properties.Condition">
             <summary>
             Defines the condition for comparison between a file and a specified property in a file search.
@@ -38850,615 +39459,6 @@
         <member name="F:DocumentModel.Properties.MetaPropertyType.Max">
             <summary>
             Represents the maximum value for a range.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.Country">
-            <summary>
-            Specifies the country/region setting of the current system.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdcountry?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.Country.US">
-            <summary>
-            United States
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Canada">
-            <summary>
-            Canada
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.LatinAmerica">
-            <summary>
-            Latin America
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Netherlands">
-            <summary>
-            Netherlands
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.France">
-            <summary>
-            France
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Spain">
-            <summary>
-            Spain
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Italy">
-            <summary>
-            Italy
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.UK">
-            <summary>
-            United Kingdom
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Denmark">
-            <summary>
-            Denmark
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Sweden">
-            <summary>
-            Sweden
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Norway">
-            <summary>
-            Norway
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Germany">
-            <summary>
-            Germany
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Peru">
-            <summary>
-            Peru
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Mexico">
-            <summary>
-            Mexico
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Argentina">
-            <summary>
-            Argentina
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Brazil">
-            <summary>
-            Brazil
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Chile">
-            <summary>
-            Chile
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Venezuela">
-            <summary>
-            Venezuela
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Japan">
-            <summary>
-            Japan
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Korea">
-            <summary>
-            Korea
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.China">
-            <summary>
-            China
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Iceland">
-            <summary>
-            Iceland
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Finland">
-            <summary>
-            Finland
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Country.Taiwan">
-            <summary>
-            Taiwan
-            </summary>
-        </member>
-        <member name="T:DocumentModel.DocumentSecurity">
-            <summary>
-            Specifies the security features or restrictions that can be applied to a document.
-            </summary>
-            <remarks>This enumeration is bitwise-combinable.
-            It decodes ExtendedFileProperties.DocumentSecurity int value.</remarks>
-        </member>
-        <member name="F:DocumentModel.DocumentSecurity.None">
-            <summary>
-            Indicates that no value is specified or that no options are selected.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.DocumentSecurity.ReadOnly">
-            <summary>
-            Indicates that the document is read-only.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.DocumentSecurity.PasswordProtected">
-            <summary>
-            Indicates that the document is protected by a password.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.DocumentSecurity.RestrictedEditing">
-            <summary>
-            Indicates that the document is restricted for editing.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.DocumentSecurity.LockedForAnnotations">
-            <summary>
-            Indicates that the document is locked for annotations.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.HyperlinkAction">
-            <summary>
-              Indicates the type of action to perform on a hyperlink or hyperlink field in a document model.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAction.None">
-            <summary>
-              No action is performed on the hyperlink.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAction.Change">
-            <summary>
-              The hyperlink is changed to a new hyperlink value.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAction.Remove">
-            <summary>
-              The hyperlink is removed from the object.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.HyperlinkAttachment">
-            <summary>
-              Indicates the context or attachment type for a hyperlink or graphic reference in a document.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.Background">
-            <summary>
-              Graphic is shown as the background of the document.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.IDocument">
-            <summary>
-              Graphic is displayed directly in the document content.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.ShapeFill">
-            <summary>
-              Graphic is used to fill a shape.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.ShapeOutline">
-            <summary>
-              Graphic is used for the outline of a shape.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.IShape">
-            <summary>
-              IHyperlink is attached to a shape element.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.Field">
-            <summary>
-              IHyperlink is attached to a WordprocessingML field.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkAttachment.IRange">
-            <summary>
-              IHyperlink is attached to a SpreadsheetML range.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.HyperlinkType">
-            <summary>
-            Specifies the type of hyperlink.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msohyperlinktype?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.HyperlinkType.IRange">
-            <summary>
-            IHyperlink applies to a IRange object.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkType.IShape">
-            <summary>
-            IHyperlink applies to a IShape object.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.HyperlinkType.IInlineShape">
-            <summary>
-            IHyperlink applies to an inline shape. Used only with Microsoft Word.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.SortOrder">
-            <summary>
-            Specifies whether files in a FileSearch object's FoundFiles collection should be sorted in ascending or
-            descending order.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msosortorder?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.SortOrder.Ascending">
-            <summary>
-            Ascending order.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.SortOrder.Descending">
-            <summary>
-            Descending order.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.TriState">
-            <summary>
-            Specifies a tri-state Boolean value.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msotristate?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.TriState.True">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.TriState.False">
-            <summary>
-            False.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.TriState.CTrue">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.TriState.TriStateToggle">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.TriState.TriStateMixed">
-            <summary>
-            Not supported.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.BackstageGroupStyle">
-            <summary>
-            Specifies constants that define the styles of the groups on the File tab.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.backstagegroupstyle?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Normal">
-            <summary>
-            Normal style.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Warning">
-            <summary>
-            Warning style.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.BackstageGroupStyle.Error">
-            <summary>
-            Error style.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.BoxStyle">
-            <summary>
-            Defines the BoxStyle enumeration.
-            Used in types such as Box, BoxConverter.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.BoxStyle.Horizontal">
-            <summary>
-            Box is horizontal.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.BoxStyle.Vertical">
-            <summary>
-            Box is vertical.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.Expand">
-            <summary>
-            Defines the Expand enumeration.
-            Used in types such as BackstageCheckBox, BackstageComboBox, BackstageDropDown.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.TopLeft">
-            <summary>
-            Expand from top left.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.Top">
-            <summary>
-            Expand from top.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.TopRight">
-            <summary>
-            Expand from top right.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.Left">
-            <summary>
-            Expand from left.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.Center">
-            <summary>
-            Expand from center.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.Right">
-            <summary>
-            Expand from right.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.BottomLeft">
-            <summary>
-            Expand from bottom left.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.Bottom">
-            <summary>
-            Expand from bottom.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Expand.BottomRight">
-            <summary>
-            Expand from bottom right.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.GalleryShowInRibbon">
-            <summary>
-            Defines the GalleryShowInRibbon enumeration.
-            Used in types such as Gallery, GalleryRegular.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.GalleryShowInRibbon.False">
-            <summary>
-            Gallery is not shown in the ribbon.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.GalleryShowInRibbon.Zero">
-            <summary>
-            Gallery is shown in the ribbon, if has some items.
-            </summary>		
-        </member>
-        <member name="T:DocumentModel.CustomUI.ItemSize">
-            <summary>
-            Defines the ItemSize enumeration.
-            Used in types such as BackstageMenuGroup, Menu, MenuRegular.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.ItemSize.Normal">
-            <summary>
-            Item size is normal.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.ItemSize.Large">
-            <summary>
-            Item size is large.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.LayoutChildren">
-            <summary>
-            Defines the LayoutChildren enumeration.
-            Used in types such as LayoutContainer, LayoutContainerConverter.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.LayoutChildren.Horizontal">
-            <summary>
-            Children are laid out horizontally.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.LayoutChildren.Vertical">
-            <summary>
-            Children are laid out vertically.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.RibbonControlSize">
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.ribboncontrolsize?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.CustomUI.RibbonControlSize.Regular">
-            <summary>
-            No description is available.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.RibbonControlSize.Large">
-            <summary>
-            No description is available.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.ButtonStyle">
-            <summary>
-            Defines the ButtonStyle enumeration.
-            Used in types such as BackstageGroupButton, ChartSpaceConverter.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.ButtonStyle.Normal">
-            <summary>
-            Specifies the normal Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.ButtonStyle.Borderless">
-            <summary>
-            Specifies the borderless Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.ButtonStyle.Large">
-            <summary>
-            Specifies the large Ioption.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.TaskSizesType">
-            <summary>
-            Defines the TaskSizesType enumeration.
-            Used in types such as TaskFormGroup, TaskGroup.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.LargeMediumSmall">
-            <summary>
-            Specifies the large medium small Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.LargeMedium">
-            <summary>
-            Specifies the large medium Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.Large">
-            <summary>
-            Specifies the large Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.MediumSmall">
-            <summary>
-            Specifies the medium small Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.Medium">
-            <summary>
-            Specifies the medium Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.TaskSizesType.Small">
-            <summary>
-            Specifies the small Ioption.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.Size">
-            <summary>
-            Defines the Size enumeration.
-            Used in types such as ArrayVariant, VClipboardData, Button.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Size.Normal">
-            <summary>
-            Sizes the control as normal.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.Size.Large">
-            <summary>
-            Sizes the control as large.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomUI.GroupStyle">
-            <summary>
-            Defines the IStyle enumeration.
-            Used in types such as DocumentCleaner, BackstageGroup, BackstageGroupButton.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.GroupStyle.Normal">
-            <summary>
-            Specifies the normal Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.GroupStyle.Warning">
-            <summary>
-            Specifies the warning Ioption.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomUI.GroupStyle.Error">
-            <summary>
-            Specifies the error Ioption.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomXml.CustomXMLValidationErrorType">
-            <summary>
-            Indicates how validation errors will be cleared or generated.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msocustomxmlvalidationerrortype?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.SchemaGenerated">
-            <summary>
-            Specifies that where there is a non-empty schema collection available for the custom XML part and validation
-            is in effect, any changes to the part will cause validation errors.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.AutomaticallyCleared">
-            <summary>
-            Specifies that the error will clear itself whenever any change is made to the node it is bound to.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.CustomXMLValidationErrorType.Manual">
-            <summary>
-            Specifies that the error will not be cleared until the Delete() method is called.
-            </summary>
-        </member>
-        <member name="T:DocumentModel.CustomXml.XMLNodeType">
-            <summary>
-            Specifies the node type.
-            </summary>
-            <remarks>
-            See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.core.msocustomxmlnodetype?view=office-pia` for Office interop details.
-            </remarks>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.Element">
-            <summary>
-            The node is an element.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.Attribute">
-            <summary>
-            The node is an attribute.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.Text">
-            <summary>
-            The node is a text node.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.CData">
-            <summary>
-            The node is a CData type.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.ProcessingInstruction">
-            <summary>
-            The node is a processing instruction.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.IComment">
-            <summary>
-            The node is a comment.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.CustomXml.XMLNodeType.IDocument">
-            <summary>
-            The node is a IDocument node.
             </summary>
         </member>
         <member name="T:DocumentModel.Math.Boolean">

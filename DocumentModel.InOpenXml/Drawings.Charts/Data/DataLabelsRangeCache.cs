@@ -1,10 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a cache of values for a data labels range in a chart.
 ///   This class stores the number of points, the string values for each point, and any associated extension data.
 ///   The cache is used to optimize access to the values referenced by a data labels range formula.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringPoint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13DC.DataLabelsRangeChache))]
 [DataContract]
 [XmlRoot("DataLabelsRangeCache", Namespace = "DocumentModel.Drawings.Charts")]

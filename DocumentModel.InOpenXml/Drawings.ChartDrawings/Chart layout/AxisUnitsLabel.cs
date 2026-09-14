@@ -1,17 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the label displayed for axis units in a chart.
 /// </summary>
 /// <remarks>
-///   This class defines the label element that describes
-///   the units or scale applied to a chart axis. The axis units label provides textual context for the
-///   magnitude or measurement type of axis values (e.g., "in millions", "Ä‚â€žÄąÄ…Ă„Ä…Ă„ËťÄ‚â€ąÄąÄ„Celsius", "USD", "percentage").
-///   The label includes text content, visual styling properties through shape properties, text formatting
-///   properties, and support for custom extensions. This label helps users interpret axis values correctly
-///   by clarifying the scale factor or measurement unit, particularly when axis values are displayed in
-///   abbreviated or scaled format. The label can be extensively customized in terms of appearance,
-///   positioning, and text formatting to match the chart's overall design.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Text</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.AxisUnitsLabel))]
 [DataContract]

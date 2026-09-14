@@ -1,27 +1,38 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a directed acyclic graph (DAG) structure for organizing and applying visual effects in DrawingML.
 /// </summary>
 /// <remarks>
-///   <para>
-///   The <b>EffectDag</b> models a complex effect composition system where multiple effects and effect containers
-///   are connected in a directed acyclic graph. This allows for advanced layering, dependency management, and non-linear
-///   effect application to shapes, images, and other graphical elements.
-///   </para>
-///   <para>
-///   Unlike simple sequential effect lists, an effect DAG enables effects to be reused, shared, and composed in flexible
-///   topologies, supporting scenarios such as:
-///   <list type="bullet">
-///     <item><description>Layering effects with dependencies</description></item>
-///     <item><description>Branching effect chains</description></item>
-///     <item><description>Combining multiple effect containers and primitives</description></item>
-///     <item><description>Efficient effect reuse and inheritance</description></item>
-///   </list>
-///   </para>
-///   <para>
-///   The DAG structure is especially useful for rendering engines that optimize effect processing and for documents
-///   requiring sophisticated visual treatments.
-///   </para>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AlphaBiLevel</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaInverse</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulationEffect</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulationFixed</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaOutset</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaReplace</description></item>
+/// <item><description>DocumentModel.Drawings.BiLevel</description></item>
+/// <item><description>DocumentModel.Drawings.Blend</description></item>
+/// <item><description>DocumentModel.Drawings.Blur</description></item>
+/// <item><description>DocumentModel.Drawings.ColorChange</description></item>
+/// <item><description>DocumentModel.Drawings.ColorReplacement</description></item>
+/// <item><description>DocumentModel.Drawings.Duotone</description></item>
+/// <item><description>DocumentModel.Drawings.Effect</description></item>
+/// <item><description>DocumentModel.Drawings.EffectContainer</description></item>
+/// <item><description>DocumentModel.Drawings.FillOverlay</description></item>
+/// <item><description>DocumentModel.Drawings.Glow</description></item>
+/// <item><description>DocumentModel.Drawings.Grayscale</description></item>
+/// <item><description>DocumentModel.Drawings.Hsl</description></item>
+/// <item><description>DocumentModel.Drawings.InnerShadow</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceEffect</description></item>
+/// <item><description>DocumentModel.Drawings.OuterShadow</description></item>
+/// <item><description>DocumentModel.Drawings.PresetShadow</description></item>
+/// <item><description>DocumentModel.Drawings.Reflection</description></item>
+/// <item><description>DocumentModel.Drawings.RelativeOffset</description></item>
+/// <item><description>DocumentModel.Drawings.SoftEdge</description></item>
+/// <item><description>DocumentModel.Drawings.TintEffect</description></item>
+/// <item><description>DocumentModel.Drawings.TransformEffect</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXD.EffectDag))]
 [DataContract]

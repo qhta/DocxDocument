@@ -1,10 +1,27 @@
-using DocumentFormat.OpenXml.EMMA;
+﻿using DocumentFormat.OpenXml.EMMA;
 
 namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents formatting properties applied to the last run in a paragraph, including outline, fill, effects, highlight, underline, font, hyperlink, and text direction settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.Highlight</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnClick</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnMouseOver</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.EndParagraphRunProperties))]
 [DataContract]
 [XmlRoot("EndParagraphRunProperties", Namespace = "DocumentModel.Drawings")]

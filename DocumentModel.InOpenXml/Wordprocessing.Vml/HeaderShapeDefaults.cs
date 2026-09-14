@@ -1,4 +1,4 @@
-using DocumentModel.Vml;
+﻿using DocumentModel.Vml;
 
 namespace DocumentModel.Wordprocessing.Vml;
 
@@ -6,6 +6,13 @@ namespace DocumentModel.Wordprocessing.Vml;
 /// Represents the default properties for VML objects in the header and footer of a WordprocessingML document.
 /// This class provides properties for default shape properties and layout, enabling consistent formatting and positioning of VML shapes in document headers and footers.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.ShapeDefaults</description></item>
+/// <item><description>DocumentModel.Vml.ShapeLayout</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.HeaderShapeDefaults))]
 [DataContract]
 [XmlRoot("HeaderShapeDefaults", Namespace = "DocumentModel.Wordprocessing.Vml")]

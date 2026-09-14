@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Office;
+﻿using DocumentModel.Drawings.Office;
 using DocumentModel.Drawings.SVG;
 using DocumentModel.Wordprocessing;
 
@@ -7,6 +7,17 @@ namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents an extension for a blip (binary large image or picture), providing additional properties and metadata for enhanced image handling.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ImageProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.OEmbedShared</description></item>
+/// <item><description>DocumentModel.Drawings.PictureAttributionSourceURL</description></item>
+/// <item><description>DocumentModel.Drawings.SVG.SVGBlip</description></item>
+/// <item><description>DocumentModel.Drawings.WebVideoProperty</description></item>
+/// <item><description>DocumentModel.Wordprocessing.OEmbed</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.BlipExtension))]
 [DataContract]
 [XmlRoot("BlipExtension", Namespace = "DocumentModel.Drawings")]

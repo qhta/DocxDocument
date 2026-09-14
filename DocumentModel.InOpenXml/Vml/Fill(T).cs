@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Defines the fill properties of a shape.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.FillExtendedProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXV.Fill))]
 public partial class Fill: ModelElement<DXV.Fill>
 {

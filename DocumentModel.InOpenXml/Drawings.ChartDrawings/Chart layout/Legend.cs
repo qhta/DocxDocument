@@ -1,10 +1,17 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the legend that identifies data series and categories in a chart visualization.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Legend))]
 [DataContract]
 [XmlRoot("Legend", Namespace = "DocumentModel.Drawings.ChartDrawings")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 /// Represents a VML rule, including rule type, alignment, shape reference, and proxies.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Proxy</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.Rule))]
 [DataContract]
 [XmlRoot("Rule", Namespace = "DocumentModel.Vml")]

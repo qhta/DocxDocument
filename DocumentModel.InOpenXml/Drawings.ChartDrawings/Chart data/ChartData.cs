@@ -1,18 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the data source configuration for a chart, specifying whether data is external or embedded.
 /// </summary>
 /// <remarks>
-///   This class defines the data source structure for a chart,
-///   which can either reference external data sources or contain embedded data directly within the chart definition.
-///   The chart data configuration determines where the chart retrieves its values, categories, and series information.
-///   External data typically links to spreadsheet ranges, database connections, or other data sources outside the
-///   chart definition, enabling dynamic updates when the source data changes. Embedded data stores the actual data
-///   values within the chart structure itself, making the chart self-contained but static. The class also supports
-///   custom extensions for additional data source types or configurations. Only one data source type (external or
-///   embedded) should typically be specified for a given chart, though the structure allows for flexibility in
-///   data source management and future extensibility.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Data</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ExternalData</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.ChartData))]
 [DataContract]

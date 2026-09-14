@@ -1,8 +1,22 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series in a scatter chart, including index, order, text, shape properties, marker, data points, labels, Trendline, error bars, X and Y values, smoothing, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ErrorBars</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Marker</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Trendline</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.XValues</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.YValues</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ScatterChartSeries))]
 [DataContract]
 [XmlRoot("ScatterChartSeries", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the UpDownBarType Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.UpDownBarType))]
 [DataContract]
 [XmlRoot("UpDownBarType", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,20 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents a canvas element in a Wordprocessing document for grouping and organizing graphical content.
 /// This class provides access to background formatting, whole formatting, shapes, pictures, groups, graphic frames, and extension data, enabling advanced layout and rendering of graphical objects within the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Pictures.Picture</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.BackgroundFormatting</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ContentPart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GraphicFrameType</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.WholeFormatting</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.WordprocessingGroup</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.WordprocessingShape</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDC.WordprocessingCanvas))]
 [DataContract]
 [XmlRoot("WordprocessingCanvas", Namespace = "DocumentModel.Wordprocessing.Drawings")]

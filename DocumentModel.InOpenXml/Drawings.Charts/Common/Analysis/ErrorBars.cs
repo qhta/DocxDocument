@@ -1,19 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a collection of error bar definitions for a chart series or data points.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ChartShapeProperties"/> <c>&lt;c:spPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.NoEndCap"/> <c>&lt;c:noEndCap&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ErrorBarValue"/> <c>&lt;c:val&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ErrorBarType"/> <c>&lt;c:errBarType&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ErrorDirection"/> <c>&lt;c:errDir&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ErrorBarValueType"/> <c>&lt;c:errValType&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ExtensionList"/> <c>&lt;c:extLst&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Plus"/> <c>&lt;c:plus&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Minus"/> <c>&lt;c:minus&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Minus</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Plus</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDC.ErrorBars))]

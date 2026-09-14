@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties of a single frame in a WordprocessingML document.
 /// This class extends <see cref = "IFramesetItem"/> and provides properties for frame size, name, source file, margins, scrollbar visibility, resize restrictions, and file linking, enabling advanced configuration and management of frames within framesets.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.SourceFileReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Frame))]
 [DataContract]
 [XmlRoot("Frame", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the StringLevel Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ChartStringValue</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.StringLevel))]
 [DataContract]
 [XmlRoot("StringLevel", Namespace = "DocumentModel.Drawings.ChartDrawings")]

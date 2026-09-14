@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -6,13 +6,10 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   Represents the unit display information for a chart axis.
 /// </summary>
 /// <remarks>
-///   This class defines the unit specification and labeling
-///   for a chart axis, providing context for the scale and magnitude of values displayed. Axis units help
-///   users interpret large or small numbers by indicating multipliers (such as "Millions", "Thousands",
-///   "Billions") or measurement units (such as "Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€žC", "%", "USD"). The unit information includes both
-///   the unit type/value and an optional label that can be customized for display. This aids in chart
-///   readability by keeping axis labels concise while still conveying the actual magnitude or measurement
-///   type of the data.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.AxisUnitsLabel</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.AxisUnits))]
 [DataContract]

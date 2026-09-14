@@ -1,10 +1,21 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents the set of properties for a text body within a shape in a Wordprocessing document.
 /// This class provides configuration for text layout, rotation, paragraph spacing, overflow behavior, insets, columns, anchoring, auto-fit, 3D settings, and extension data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.FlatText</description></item>
+/// <item><description>DocumentModel.Drawings.NormalAutoFit</description></item>
+/// <item><description>DocumentModel.Drawings.PresetTextWarp</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDS.TextBodyProperties))]
 [DataContract]
 [XmlRoot("TextBodyProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]

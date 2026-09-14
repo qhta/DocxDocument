@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Diagram Relationship Table.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Relation</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.RelationTable))]
 [DataContract]
 [XmlRoot("RelationTable", Namespace = "DocumentModel.Vml")]

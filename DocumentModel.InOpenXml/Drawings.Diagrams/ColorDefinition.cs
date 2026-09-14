@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Color Transform Definitions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.ColorDefinitionTitle</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ColorTransformDescription</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ColorTransformStyleLabel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.ColorsDefinition))]
 [DataContract]
 [XmlRoot("ColorDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]

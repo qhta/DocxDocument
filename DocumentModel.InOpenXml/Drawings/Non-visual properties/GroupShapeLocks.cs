@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents locking options for a group shape, restricting user actions such as grouping, ungrouping, selection, rotation, movement, and resizing.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.GroupShapeLocks))]
 [DataContract]
 [XmlRoot("GroupShapeLocks", Namespace = "DocumentModel.Drawings")]

@@ -1,18 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a content part embedded within a chart drawing that references external content through relationships.
 /// </summary>
 /// <remarks>
-///   This class defines a content part element that can embed external
-///   content within a chart through relationship-based references. Content parts enable charts to incorporate rich
-///   content such as images, diagrams, or other visual elements that are stored separately and referenced via
-///   relationship identifiers. The content part includes properties for the relationship reference, black-and-white
-///   mode rendering, non-visual properties (both content-specific and application-specific), 2D transformation for
-///   positioning and sizing, and extensibility support. This architecture supports efficient content reuse across
-///   multiple charts and documents while maintaining the chart's structure. Content parts are particularly useful
-///   for including complex graphics, logos, or supplementary visual elements that enhance the chart's presentation
-///   without embedding the actual content data directly within the chart definition.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ApplicationNonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NonVisualContentPartProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Transform2D</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO10DCD.ContentPart))]
 [DataContract]

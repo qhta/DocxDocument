@@ -1,7 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Defines the NonVisualDrawingProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HyperlinkOnClick</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnHover</description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList</description></item>
+/// </list>
+/// </remarks>
 public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>

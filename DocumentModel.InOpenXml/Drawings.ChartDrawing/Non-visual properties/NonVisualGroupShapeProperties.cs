@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes non-visual properties for a group shape in chart drawings, including general drawing properties and group-specific drawing settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDCD.NonVisualGroupShapeProperties))]
 [DataContract]
 [XmlRoot("NonVisualGroupShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]

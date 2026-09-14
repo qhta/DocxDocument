@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
 ///   Defines the PtExtension class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.NonVisualDrawingProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PtExtension))]
 [DataContract]
 [XmlRoot("PtExtension", Namespace = "DocumentModel.Drawings.Diagrams")]

@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a glossary document entry (DocPart) in a WordprocessingML document.
 /// This class extends <see cref = "DMPack.OpenXmlPart"/> and provides properties for entry properties and content, enabling advanced management, organization, and reuse of document parts such as building blocks, autotext, and other glossary entries.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DocPartProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.DocPart))]
 [DataContract]
 [XmlRoot("DocPart", Namespace = "DocumentModel.Wordprocessing")]

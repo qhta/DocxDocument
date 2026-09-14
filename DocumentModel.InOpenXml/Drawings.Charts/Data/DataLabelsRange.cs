@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a range of data labels in a chart, defined by a formula and an associated cache.
 ///   This class allows referencing a cell range for data labels and storing cached values for efficient access and rendering.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabelsRangeCache</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13DC.DataLabelsRange))]
 [DataContract]
 [XmlRoot("DataLabelsRange", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,18 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the properties of a form field in a WordprocessingML document.
 /// This class provides properties for form field name, enabled state, calculation behavior, macros, help and status text, and specific form field types (checkbox, drop-down list, text input), enabling advanced configuration and management of interactive form fields within documents.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.CheckBox</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DropDownListFormField</description></item>
+/// <item><description>DocumentModel.Wordprocessing.HelpText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.StatusText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TextInput</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.FormFieldData))]
 [DataContract]
 [XmlRoot("FormFieldData", Namespace = "DocumentModel.Wordprocessing")]

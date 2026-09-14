@@ -1,7 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Defines the ChartSpaceExtension Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.PivotOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SketchOptions</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ChartSpaceExtension))]
 [DataContract]
 [XmlRoot("ChartSpaceExtension", Namespace = "DocumentModel.Drawings.Charts")]

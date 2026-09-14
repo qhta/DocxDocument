@@ -1,8 +1,40 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents metadata describing a container for visual effects in DrawingML.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AlphaBiLevel</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaInverse</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulationEffect</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulationFixed</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaOutset</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaReplace</description></item>
+/// <item><description>DocumentModel.Drawings.BiLevel</description></item>
+/// <item><description>DocumentModel.Drawings.Blend</description></item>
+/// <item><description>DocumentModel.Drawings.Blur</description></item>
+/// <item><description>DocumentModel.Drawings.ColorChange</description></item>
+/// <item><description>DocumentModel.Drawings.ColorReplacement</description></item>
+/// <item><description>DocumentModel.Drawings.Duotone</description></item>
+/// <item><description>DocumentModel.Drawings.Effect</description></item>
+/// <item><description>DocumentModel.Drawings.EffectContainer</description></item>
+/// <item><description>DocumentModel.Drawings.FillOverlay</description></item>
+/// <item><description>DocumentModel.Drawings.Glow</description></item>
+/// <item><description>DocumentModel.Drawings.Grayscale</description></item>
+/// <item><description>DocumentModel.Drawings.Hsl</description></item>
+/// <item><description>DocumentModel.Drawings.InnerShadow</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceEffect</description></item>
+/// <item><description>DocumentModel.Drawings.OuterShadow</description></item>
+/// <item><description>DocumentModel.Drawings.PresetShadow</description></item>
+/// <item><description>DocumentModel.Drawings.Reflection</description></item>
+/// <item><description>DocumentModel.Drawings.RelativeOffset</description></item>
+/// <item><description>DocumentModel.Drawings.SoftEdge</description></item>
+/// <item><description>DocumentModel.Drawings.TintEffect</description></item>
+/// <item><description>DocumentModel.Drawings.TransformEffect</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.EffectContainerType))]
 [DataContract]
 [XmlRoot("EffectContainerType", Namespace = "DocumentModel.Drawings")]

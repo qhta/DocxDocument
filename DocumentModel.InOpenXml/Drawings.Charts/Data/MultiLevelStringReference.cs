@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a reference to multi-level string data for a chart axis or series.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.MultiLevelStringCache</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.MultiLevelStringReference))]
 [DataContract]
 [XmlRoot("MultiLevelStringReference", Namespace = "DocumentModel.Drawings.Charts")]

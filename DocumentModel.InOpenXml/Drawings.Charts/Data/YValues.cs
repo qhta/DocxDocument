@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the Y values for a chart series, including references and literals.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.YValues))]
 [DataContract]
 [XmlRoot("YValues", Namespace = "DocumentModel.Drawings.Charts")]

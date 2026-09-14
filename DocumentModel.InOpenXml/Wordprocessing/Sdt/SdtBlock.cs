@@ -1,9 +1,36 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies the presence of a structured document tag around one or more block-level structures (SdtBlocks, tables, etc.).
 /// This class provides properties for SDT configuration and end character formatting, enabling advanced management and customization of structured document tags for block-level content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.BookmarkEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.BookmarkStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CommentRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CommentRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictDeletionRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictDeletionRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictInsertionRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictInsertionRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlDelRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlDelRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlInsRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlInsRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlMoveFromRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlMoveFromRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlMoveToRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CustomXmlMoveToRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveFromRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveFromRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveToRangeEnd</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveToRangeStart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtEndCharProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.SdtBlock))]
 [DataContract]
 [XmlRoot("SdtBlock", Namespace = "DocumentModel.Wordprocessing")]

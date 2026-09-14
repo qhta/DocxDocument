@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Base type for a color for drawing elements.
 ///   All drawing color types derive from class..
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HslColor</description></item>
+/// <item><description>DocumentModel.Drawings.PresetColor</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelHex</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelPercentage</description></item>
+/// <item><description>DocumentModel.Drawings.SchemeColor</description></item>
+/// <item><description>DocumentModel.Drawings.SystemColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ColorType))]
 [DataContract]
 [XmlRoot("ColorType", Namespace = "DocumentModel.Drawings")]

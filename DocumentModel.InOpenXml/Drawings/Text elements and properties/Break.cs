@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a text line break within a drawing, optionally including run properties for the break.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.RunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Drawings")]

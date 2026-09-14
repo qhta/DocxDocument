@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents information about a single HTML div element in a Wordprocessing document.
 /// This class provides properties for div identification, blockquote and body flags, margins, borders, and child div elements, enabling advanced configuration and management of HTML div structures within the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DivBorders</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Div))]
 [DataContract]
 [XmlRoot("Div", Namespace = "DocumentModel.Wordprocessing")]

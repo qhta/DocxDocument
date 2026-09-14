@@ -1,7 +1,40 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a color using the Hue, Saturation, and Luminance (HSL) color model, with additional color adjustment properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Alpha</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulation</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Blue</description></item>
+/// <item><description>DocumentModel.Drawings.BlueModulation</description></item>
+/// <item><description>DocumentModel.Drawings.BlueOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Complement</description></item>
+/// <item><description>DocumentModel.Drawings.Gamma</description></item>
+/// <item><description>DocumentModel.Drawings.Gray</description></item>
+/// <item><description>DocumentModel.Drawings.Green</description></item>
+/// <item><description>DocumentModel.Drawings.GreenModulation</description></item>
+/// <item><description>DocumentModel.Drawings.GreenOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Hue</description></item>
+/// <item><description>DocumentModel.Drawings.HueModulation</description></item>
+/// <item><description>DocumentModel.Drawings.HueOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Inverse</description></item>
+/// <item><description>DocumentModel.Drawings.InverseGamma</description></item>
+/// <item><description>DocumentModel.Drawings.Luminance</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceModulation</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Red</description></item>
+/// <item><description>DocumentModel.Drawings.RedModulation</description></item>
+/// <item><description>DocumentModel.Drawings.RedOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Saturation</description></item>
+/// <item><description>DocumentModel.Drawings.SaturationModulation</description></item>
+/// <item><description>DocumentModel.Drawings.SaturationOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Shade</description></item>
+/// <item><description>DocumentModel.Drawings.Tint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.HslColor))]
 [DataContract]
 [XmlRoot("HslColor", Namespace = "DocumentModel.Drawings")]

@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Drawings.Blip" Label="DocumentModel.Drawings.Blip" Category="External" />
+    <Node Id="DocumentModel.Drawings.BlipFill" Label="DocumentModel.Drawings.BlipFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.CustomGeometry" Label="DocumentModel.Drawings.CustomGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectDag" Label="DocumentModel.Drawings.EffectDag" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectList" Label="DocumentModel.Drawings.EffectList" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectReference" Label="DocumentModel.Drawings.EffectReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.FillReference" Label="DocumentModel.Drawings.FillReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.FontReference" Label="DocumentModel.Drawings.FontReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.GradientFill" Label="DocumentModel.Drawings.GradientFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupFill" Label="DocumentModel.Drawings.GroupFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnClick" Label="DocumentModel.Drawings.HyperlinkOnClick" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnHover" Label="DocumentModel.Drawings.HyperlinkOnHover" Category="External" />
+    <Node Id="DocumentModel.Drawings.LineReference" Label="DocumentModel.Drawings.LineReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.NoFill" Label="DocumentModel.Drawings.NoFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Label="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Label="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.PatternFill" Label="DocumentModel.Drawings.PatternFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.PictureLocks" Label="DocumentModel.Drawings.PictureLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.Pictures.BlipFill" Label="DocumentModel.Drawings.Pictures.BlipFill" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Label="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.NonVisualPictureDrawingProperties" Label="DocumentModel.Drawings.Pictures.NonVisualPictureDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.NonVisualPictureProperties" Label="DocumentModel.Drawings.Pictures.NonVisualPictureProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.Picture" Label="DocumentModel.Drawings.Pictures.Picture" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.ShapeProperties" Label="DocumentModel.Drawings.Pictures.ShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Pictures.ShapeStyle" Label="DocumentModel.Drawings.Pictures.ShapeStyle" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.PresetGeometry" Label="DocumentModel.Drawings.PresetGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.Scene3DType" Label="DocumentModel.Drawings.Scene3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.Shape3DType" Label="DocumentModel.Drawings.Shape3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.SolidFill" Label="DocumentModel.Drawings.SolidFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Stretch" Label="DocumentModel.Drawings.Stretch" Category="External" />
+    <Node Id="DocumentModel.Drawings.Tile" Label="DocumentModel.Drawings.Tile" Category="External" />
+    <Node Id="DocumentModel.Drawings.Transform2D" Label="DocumentModel.Drawings.Transform2D" Category="External" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Drawings.Pictures.BlipFill" Target="DocumentModel.Drawings.Blip" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.BlipFill" Target="DocumentModel.Drawings.Stretch" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.BlipFill" Target="DocumentModel.Drawings.Tile" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnClick" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnHover" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Target="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualPictureDrawingProperties" Target="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualPictureDrawingProperties" Target="DocumentModel.Drawings.PictureLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualPictureProperties" Target="DocumentModel.Drawings.Pictures.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.NonVisualPictureProperties" Target="DocumentModel.Drawings.Pictures.NonVisualPictureDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.Picture" Target="DocumentModel.Drawings.Pictures.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.Picture" Target="DocumentModel.Drawings.Pictures.NonVisualPictureProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.Picture" Target="DocumentModel.Drawings.Pictures.ShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.Picture" Target="DocumentModel.Drawings.Pictures.ShapeStyle" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.CustomGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.PresetGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.Shape3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeProperties" Target="DocumentModel.Drawings.Transform2D" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeStyle" Target="DocumentModel.Drawings.EffectReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeStyle" Target="DocumentModel.Drawings.FillReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeStyle" Target="DocumentModel.Drawings.FontReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Pictures.ShapeStyle" Target="DocumentModel.Drawings.LineReference" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

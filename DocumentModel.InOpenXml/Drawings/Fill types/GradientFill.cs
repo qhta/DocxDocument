@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Defines the GradientFill class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.GradientStopList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.GradientFill))]
 [DataContract]
 [XmlRoot("GradientFill", Namespace = "DocumentModel.Drawings")]

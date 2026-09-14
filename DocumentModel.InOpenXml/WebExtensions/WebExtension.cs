@@ -1,8 +1,18 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 /// <summary>
 /// Represents a web extension that can be embedded within an Open XML document to provide additional functionality or
 /// integration with web-based services.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.WebExtensions.Snapshot</description></item>
+/// <item><description>DocumentModel.WebExtensions.WebExtensionBindingList</description></item>
+/// <item><description>DocumentModel.WebExtensions.WebExtensionPropertyBag</description></item>
+/// <item><description>DocumentModel.WebExtensions.WebExtensionReferenceList</description></item>
+/// <item><description>DocumentModel.WebExtensions.WebExtensionStoreReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13WE.WebExtension))]
 [DataContract]
 [XmlRoot("WebExtension", Namespace = "DocumentModel.WebExtensions")]

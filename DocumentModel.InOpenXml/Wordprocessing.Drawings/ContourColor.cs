@@ -1,9 +1,16 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents the color settings for the contour of a drawing element in a Wordprocessing document.
 /// This class provides properties for specifying the contour color using either an RGB value or a scheme color, enabling flexible color customization.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RgbColorHex</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SchemeColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.ContourColor))]
 [DataContract]
 [XmlRoot("ContourColor", Namespace = "DocumentModel.Wordprocessing.Drawings")]

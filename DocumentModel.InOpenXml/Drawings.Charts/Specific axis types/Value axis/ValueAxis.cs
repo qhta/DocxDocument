@@ -1,7 +1,21 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a value axis for a chart, including crossing behavior, major and minor units, display units, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DisplayUnits</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MajorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MinorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberingFormat</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Scaling</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Title</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ValAxExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ValueAxis))]
 [DataContract]
 [XmlRoot("ValueAxis", Namespace = "DocumentModel.Drawings.Charts")]

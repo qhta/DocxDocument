@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Specifies a unique instance of numbering information that can be referenced by zero or more paragraphs 
 ///   within the parent WordprocessingML document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.NumberingLevelOverride</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.NumberingInstance))]
 [DataContract]
 [XmlRoot("NumberingInstance", Namespace = "DocumentModel.Wordprocessing")]

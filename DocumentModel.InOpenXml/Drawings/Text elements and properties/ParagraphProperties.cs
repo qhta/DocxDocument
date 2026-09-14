@@ -1,8 +1,23 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents properties for a text paragraph, including margins, indentation, alignment, tab size, line breaks, font alignment, spacing, and other formatting options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AutoNumberedBullet</description></item>
+/// <item><description>DocumentModel.Drawings.BulletColor</description></item>
+/// <item><description>DocumentModel.Drawings.CharacterBullet</description></item>
+/// <item><description>DocumentModel.Drawings.DefaultRunProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.LineSpacing</description></item>
+/// <item><description>DocumentModel.Drawings.PictureBullet</description></item>
+/// <item><description>DocumentModel.Drawings.SpaceAfter</description></item>
+/// <item><description>DocumentModel.Drawings.SpaceBefore</description></item>
+/// <item><description>DocumentModel.Drawings.TabStopList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ParagraphProperties))]
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Drawings")]

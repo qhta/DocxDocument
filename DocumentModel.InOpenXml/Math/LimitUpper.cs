@@ -1,7 +1,15 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies the Upper-Limit object, consisting of text on the baseline and reduced-size text immediately above it.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.Limit</description></item>
+/// <item><description>DocumentModel.Math.LimitUpperProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.LimitUpper))]
 [DataContract]
 [XmlRoot("LimitUpper", Namespace = "DocumentModel.Math")]

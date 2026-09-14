@@ -1,15 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes a picture element in chart drawings, including macro references, publishing options, non-visual properties, fill formatting, shape formatting, and style settings.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.BlipFill"/> <c>&lt;cdr:blipFill&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.ShapeProperties"/> <c>&lt;cdr:spPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Style"/> <c>&lt;cdr:style&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.NonVisualPictureProperties"/> <c>&lt;cdr:nvPicPr&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Style</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.Picture))]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a pattern fill, including preset pattern type and foreground/background colors.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BackgroundColor</description></item>
+/// <item><description>DocumentModel.Drawings.ForegroundColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PatternFill))]
 [DataContract]
 [XmlRoot("PatternFill", Namespace = "DocumentModel.Drawings")]

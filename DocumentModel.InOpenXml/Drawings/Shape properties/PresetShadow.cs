@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a preset shadow effect, including type, distance, direction, and color options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HslColor</description></item>
+/// <item><description>DocumentModel.Drawings.PresetColor</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelHex</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelPercentage</description></item>
+/// <item><description>DocumentModel.Drawings.SchemeColor</description></item>
+/// <item><description>DocumentModel.Drawings.SystemColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PresetShadow))]
 [DataContract]
 [XmlRoot("PresetShadow", Namespace = "DocumentModel.Drawings")]

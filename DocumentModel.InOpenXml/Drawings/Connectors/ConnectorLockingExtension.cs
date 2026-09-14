@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an extension for connector locking, allowing additional properties or graphics to be associated with a connector lock.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Graphic</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ConnectorLockingExtension))]
 [DataContract]
 [XmlRoot("ConnectorLockingExtension", Namespace = "DocumentModel.Drawings")]

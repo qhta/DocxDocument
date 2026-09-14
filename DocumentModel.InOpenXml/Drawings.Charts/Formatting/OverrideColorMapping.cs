@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   This element provides an override for the color mapping in a document. When defined, this color mapping is used in place of the already defined color mapping, or master color mapping.
 ///   This color mapping is defined in the same manner as the other mappings within this document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.OverrideColorMapping))]
 [DataContract]
 [XmlRoot("OverrideColorMapping", Namespace = "DocumentModel.Drawings")]

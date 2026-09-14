@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Defines the color map for drawing elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>

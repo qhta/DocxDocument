@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a cache of numeric values for a chart data source.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumericPoints</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumberingCache))]
 [DataContract]
 [XmlRoot("NumberingCache", Namespace = "DocumentModel.Drawings.Charts")]

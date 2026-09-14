@@ -1,10 +1,19 @@
-using BooleanConverter = DocumentModel.OpenXml.BooleanConverter;
+﻿using BooleanConverter = DocumentModel.OpenXml.BooleanConverter;
 
 namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a style definition in a Wordprocessing document.
 /// This class provides properties for style type, identifiers, inheritance, UI settings, revision tracking, and formatting options, enabling advanced style management and customization for document content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.StyleRunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.StyleTableCellProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.StyleTableProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Style))]
 [DataContract]
 [XmlRoot("GroupStyle", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extension for line properties, providing additional configuration or metadata.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.LineSketchStyleProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.LinePropertiesExtension))]
 [DataContract]
 [XmlRoot("LinePropertiesExtension", Namespace = "DocumentModel.Drawings")]

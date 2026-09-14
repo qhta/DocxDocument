@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the X values for a chart series, including multi-level string references, number references, literals, and string references.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.MultiLevelStringReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.XValues))]
 [DataContract]
 [XmlRoot("XValues", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,16 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the title displayed for a chart axis.
 /// </summary>
 /// <remarks>
-///   This class defines the title element that labels
-///   a chart axis, providing context and meaning to the data represented along that axis. The axis
-///   title includes the text content, visual styling properties through shape properties, text formatting
-///   properties, and support for custom extensions. Axis titles help users understand what data dimension
-///   is represented on each axis (e.g., "Sales Revenue", "Year", "Temperature"). The title can be
-///   extensively customized in terms of appearance, positioning, and text formatting to match the
-///   chart's overall design and ensure readability.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Text</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.AxisTitle))]
 [DataContract]

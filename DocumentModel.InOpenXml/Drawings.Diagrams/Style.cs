@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Shape GroupStyle.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectReference</description></item>
+/// <item><description>DocumentModel.Drawings.FillReference</description></item>
+/// <item><description>DocumentModel.Drawings.FontReference</description></item>
+/// <item><description>DocumentModel.Drawings.LineReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Style))]
 [DataContract]
 [XmlRoot("GroupStyle", Namespace = "DocumentModel.Drawings.Diagrams")]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Whole E2O Formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Whole))]
 [DataContract]
 [XmlRoot("Whole", Namespace = "DocumentModel.Drawings.Diagrams")]

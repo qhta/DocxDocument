@@ -1,9 +1,19 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the label for a trendline in a chart.
 ///   The trendline label provides additional information, formatting, and layout options for displaying the trendline's equation, name, or other details on the chart.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Layout</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberingFormat</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.TrendlineLabel))]
 [DataContract]
 [XmlRoot("TrendlineLabel", Namespace = "DocumentModel.Drawings.Charts")]

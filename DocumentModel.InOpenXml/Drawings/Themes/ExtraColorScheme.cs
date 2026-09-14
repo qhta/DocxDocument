@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extra color scheme, including a color scheme definition and an associated color map.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ColorMap</description></item>
+/// <item><description>DocumentModel.Drawings.ColorScheme</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ExtraColorScheme))]
 [DataContract]
 [XmlRoot("ExtraColorScheme", Namespace = "DocumentModel.Drawings")]

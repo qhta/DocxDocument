@@ -1,10 +1,17 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents formatting settings that apply to an entire drawing element in a Wordprocessing document.
 /// This class provides properties for configuring outline, visual effects, and effect graphs, enabling consistent and advanced appearance for the whole drawing object.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDC.WholeFormatting))]
 [DataContract]
 [XmlRoot("WholeFormatting", Namespace = "DocumentModel.Wordprocessing.Drawings")]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a backdrop plane in 3D drawing space, defined by an anchor point, normal vector, and up vector.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Anchor</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Backdrop))]
 [DataContract]
 [XmlRoot("Backdrop", Namespace = "DocumentModel.Drawings")]

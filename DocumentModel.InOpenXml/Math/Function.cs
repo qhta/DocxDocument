@@ -1,9 +1,17 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the Function-Apply object, which consists of a function name and an argument element (e) acted upon. 
 ///   It is often applied using a form of linear format. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.FunctionName</description></item>
+/// <item><description>DocumentModel.Math.FunctionProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.MathFunction))]
 [DataContract]
 [XmlRoot("Function", Namespace = "DocumentModel.Math")]

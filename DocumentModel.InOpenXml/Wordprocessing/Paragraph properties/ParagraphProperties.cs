@@ -1,9 +1,23 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties for a paragraph in a WordprocessingML document.
 /// This class extends <see cref = "AbstractParagraphProperties"/> and provides properties for paragraph mark run formatting, section properties, and tracked changes to paragraph properties, enabling advanced formatting, layout, and revision management for paragraphs.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.BaseSectionProperties<T></description></item>
+/// <item><description>DocumentModel.Wordprocessing.FrameProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ParagraphBorders</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ParagraphMarkRunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ParagraphPropertiesChange</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SectionProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Shading</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Tabs</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.ParagraphProperties))]
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]

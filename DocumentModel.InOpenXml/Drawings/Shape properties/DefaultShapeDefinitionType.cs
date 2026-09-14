@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents the default shape definition, including visual properties, body properties, list style, and shape style.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeStyle</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.DefaultShapeDefinitionType))]
 [DataContract]
 [XmlRoot("DefaultShapeDefinitionType", Namespace = "DocumentModel.Drawings")]

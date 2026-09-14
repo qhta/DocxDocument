@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies the Pre-Sub-Superscript object, 
 ///   which consists of a base e and a subscript and superscript placed to the left of the base, as in {_1^2}A. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.PreSubSuperProperties))]
 [DataContract]
 [XmlRoot("PreSubSuperProperties", Namespace = "DocumentModel.Math")]

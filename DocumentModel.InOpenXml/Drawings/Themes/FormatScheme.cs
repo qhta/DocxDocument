@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a format scheme, including name and style lists for fills, lines, effects, and background fills.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectStyleList</description></item>
+/// <item><description>DocumentModel.Drawings.FillStyleList</description></item>
+/// <item><description>DocumentModel.Drawings.LineStyleList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.FormatScheme))]
 [DataContract]
 [XmlRoot("FormatScheme", Namespace = "DocumentModel.Drawings")]

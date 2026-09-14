@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an XY adjust handle, providing guides and limits for horizontal and vertical adjustments of a shape.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Position</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.AdjustHandleXY))]
 [DataContract]
 [XmlRoot("AdjustHandleXY", Namespace = "DocumentModel.Drawings")]

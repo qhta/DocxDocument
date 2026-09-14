@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a fill color reference in DrawingML, allowing the specification of a fill color using various color models (RGB, HSL, system, scheme, or preset).
 ///   Enables advanced color referencing and theming for shapes, lines, and graphical elements in Office documents.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HslColor</description></item>
+/// <item><description>DocumentModel.Drawings.PresetColor</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelHex</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelPercentage</description></item>
+/// <item><description>DocumentModel.Drawings.SchemeColor</description></item>
+/// <item><description>DocumentModel.Drawings.SystemColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.FillReference))]
 [DataContract]
 [XmlRoot("FillReference", Namespace = "DocumentModel.Drawings")]

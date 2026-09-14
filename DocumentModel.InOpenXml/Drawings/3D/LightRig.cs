@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a light rig configuration, including preset, direction, and rotation for 3D scenes or objects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Rotation</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.LightRig))]
 [DataContract]
 [XmlRoot("LightRig", Namespace = "DocumentModel.Drawings")]

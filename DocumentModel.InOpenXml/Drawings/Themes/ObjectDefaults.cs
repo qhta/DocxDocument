@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents default formatting properties for objects in a theme, including shape, line, and text defaults.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.LineDefault</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeDefault</description></item>
+/// <item><description>DocumentModel.Drawings.TextDefault</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ObjectDefaults))]
 [DataContract]
 [XmlRoot("ObjectDefaults", Namespace = "DocumentModel.Drawings")]

@@ -1,9 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extension element for non-visual picture properties in DrawingML, providing additional metadata and configuration for images and shapes.
 ///   Supports camera tool settings, signature lines, object properties, live feed properties, and extension URI association.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.CameraTool</description></item>
+/// <item><description>DocumentModel.Drawings.LiveFeedProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ObjectProperties</description></item>
+/// <item><description>DocumentModel.Drawings.SignatureLine</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualPicturePropertiesExtension))]
 [DataContract]
 [XmlRoot("NonVisualPicturePropertiesExtension", Namespace = "DocumentModel.Drawings")]

@@ -1,15 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes a shape element in chart drawings, including macro references, text linking, locking options, publishing settings, non-visual and visual properties, style, and text body formatting.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.ShapeProperties"/> <c>&lt;cdr:spPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Style"/> <c>&lt;cdr:style&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.TextBody"/> <c>&lt;cdr:txBody&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.NonVisualShapeProperties"/> <c>&lt;cdr:nvSpPr&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Style</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.TextBody</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.Shape))]

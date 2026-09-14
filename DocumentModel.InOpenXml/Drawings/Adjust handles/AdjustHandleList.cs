@@ -1,7 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a list of shape adjust handles, providing access to both XY and polar adjustment handles for shape manipulation.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AdjustHandlePolar</description></item>
+/// <item><description>DocumentModel.Drawings.AdjustHandleXY</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.AdjustHandleList))]
 [DataContract]
 [XmlRoot("AdjustHandleList", Namespace = "DocumentModel.Drawings")]

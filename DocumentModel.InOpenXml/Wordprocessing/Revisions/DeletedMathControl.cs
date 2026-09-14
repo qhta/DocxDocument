@@ -1,8 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a tracked deletion revision for math control elements in a WordprocessingML document.
 /// This class provides properties for author, date, annotation identifier, and run formatting, enabling tracking and management of mathematical content deletions within the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleRunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.DeletedMathControl))]
 [DataContract]
 [XmlRoot("DeletedMathControl", Namespace = "DocumentModel.Wordprocessing")]

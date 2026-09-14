@@ -1,10 +1,23 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents background formatting settings for a drawing element in a Wordprocessing document.
 /// This class provides properties for configuring fill, visual effects, and effect graphs applied to the background, enabling advanced visual customization.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDC.BackgroundFormatting))]
 [DataContract]
 [XmlRoot("BackgroundFormatting", Namespace = "DocumentModel.Wordprocessing.Drawings")]

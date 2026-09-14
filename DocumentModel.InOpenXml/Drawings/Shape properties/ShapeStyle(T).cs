@@ -1,7 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a style for a shape, including references to line, fill, effect, and font formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectReference</description></item>
+/// <item><description>DocumentModel.Drawings.FillReference</description></item>
+/// <item><description>DocumentModel.Drawings.FontReference</description></item>
+/// <item><description>DocumentModel.Drawings.LineReference</description></item>
+/// </list>
+/// </remarks>
 public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
  /// <summary>

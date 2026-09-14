@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents latent style information for a Wordprocessing document.
 /// This class provides properties for default style locking, UI priority, visibility, primary style settings, and style count, enabling advanced management and customization of latent styles.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.LatentStyle</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.LatentStyles))]
 [OpenXmlItem(typeof(DXW.LatentStyleExceptionInfo))]
 [DataContract]

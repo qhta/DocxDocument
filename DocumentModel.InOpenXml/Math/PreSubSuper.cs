@@ -1,8 +1,17 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies properties such as ctrlPr that can be stored on the Pre-Sub-Superscript objects Pre. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.PreSubSuperProperties</description></item>
+/// <item><description>DocumentModel.Math.SubArgument</description></item>
+/// <item><description>DocumentModel.Math.SuperArgument</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.PreSubSuper))]
 [DataContract]
 [XmlRoot("PreSubSuper", Namespace = "DocumentModel.Math")]

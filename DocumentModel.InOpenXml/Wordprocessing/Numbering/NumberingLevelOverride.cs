@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents an optional override applied to one or more levels from the abstract numbering definition for a given numbering definition instance in a WordprocessingML document.
 /// Each instance of this element overrides the appearance and behavior of a specific numbering level definition within the abstract numbering definition, enabling advanced customization of list and outline numbering.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.NumberingLevel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.LevelOverride))]
 [DataContract]
 [XmlRoot("NumberingLevelOverride", Namespace = "DocumentModel.Wordprocessing")]

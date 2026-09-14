@@ -1,8 +1,15 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents non-visual properties for a content part shape in a Wordprocessing document.
 /// This class provides access to drawing properties and ink content part properties, enabling configuration and management of non-visual aspects for content part shapes.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualInkContentPartProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.WordNonVisualContentPartShapeProperties))]
 [DataContract]
 [XmlRoot("WordNonVisualContentPartShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]

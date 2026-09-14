@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a set of literal numeric values for a chart.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumericPoints</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumberLiteral))]
 [DataContract]
 [XmlRoot("NumberLiteral", Namespace = "DocumentModel.Drawings.Charts")]

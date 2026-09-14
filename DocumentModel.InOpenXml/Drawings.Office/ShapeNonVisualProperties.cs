@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the ShapeNonVisualProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingShapeProperties<T></description></item>
+/// <item><description>DocumentModel.Drawings.Office.NonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.ShapeNonVisualProperties))]
 [DataContract]
 [XmlRoot("ShapeNonVisualProperties", Namespace = "DocumentModel.Drawings.Office")]

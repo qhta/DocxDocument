@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extension for an Office style sheet in DrawingML, providing additional theme or formatting information for document themes.
 ///   Enables advanced customization and extensibility of theme definitions, including theme family metadata and URI association.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.ThemeFamily</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.OfficeStyleSheetExtension))]
 [DataContract]
 [XmlRoot("OfficeStyleSheetExtension", Namespace = "DocumentModel.Drawings")]

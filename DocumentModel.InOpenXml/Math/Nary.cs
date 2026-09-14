@@ -1,9 +1,18 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies an n-ary object, consisting of an n-ary object, a base (or operand) and optional upper and lower limits.
 ///   Examples of n-ary objects are: integral, sum, product.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.NaryProperties</description></item>
+/// <item><description>DocumentModel.Math.SubArgument</description></item>
+/// <item><description>DocumentModel.Math.SuperArgument</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Nary))]
 [DataContract]
 [XmlRoot("Nary", Namespace = "DocumentModel.Math")]

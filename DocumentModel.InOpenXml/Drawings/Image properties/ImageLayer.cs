@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents an image layer, which includes an embedded image reference, a collection of image effects, and additional properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ImageEffect</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.ImageLayer))]
 [DataContract]
 [XmlRoot("ImageLayer", Namespace = "DocumentModel.Drawings")]

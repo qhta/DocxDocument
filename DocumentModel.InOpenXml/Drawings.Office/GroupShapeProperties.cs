@@ -1,8 +1,24 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the GroupShapeProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// <item><description>DocumentModel.Drawings.TransformGroup</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShapeProperties))]
 [DataContract]
 [XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Drawings.Office")]

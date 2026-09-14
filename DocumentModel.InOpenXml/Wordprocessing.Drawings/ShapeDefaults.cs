@@ -1,10 +1,17 @@
-using DocumentModel.Vml;
+﻿using DocumentModel.Vml;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents the default properties for VML (Vector Markup Languages) objects in the main document of a Wordprocessing file.
 /// This class provides access to child shape defaults and shape layout settings, enabling consistent formatting and layout for VML shapes throughout the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.ShapeDefaults</description></item>
+/// <item><description>DocumentModel.Vml.ShapeLayout</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.ShapeDefaults))]
 [DataContract]
 [XmlRoot("ShapeDefaults", Namespace = "DocumentModel.Wordprocessing.Drawings")]

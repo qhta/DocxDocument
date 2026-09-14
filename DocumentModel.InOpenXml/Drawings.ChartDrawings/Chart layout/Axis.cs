@@ -1,15 +1,24 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents an axis in a chart drawing that defines the scale and appearance of data dimensions.
 /// </summary>
 /// <remarks>
-///   This class defines a chart axis that provides the framework
-///   for displaying and measuring data values in chart visualizations. Axes can be category axes (for discrete
-///   data like labels or dates) or value axes (for continuous numeric data), each with their own scaling properties.
-///   The axis includes comprehensive formatting options including title, units, gridlines (major and minor),
-///   tick marks, tick labels, number formatting, visual styling, and text properties. Axes can be hidden while
-///   still providing the underlying data structure, and support extensibility through custom extensions.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.AxisTitle</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.AxisUnits</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.CategoryAxisScaling</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MajorGridlinesGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MajorTickMarksTickMarks</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MinorGridlinesGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MinorTickMarksTickMarks</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NumberFormat</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TickLabels</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ValueAxisScaling</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Axis))]
 [DataContract]

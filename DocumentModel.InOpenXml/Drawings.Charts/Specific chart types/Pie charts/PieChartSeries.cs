@@ -1,8 +1,20 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series in a pie chart, including index, order, text, shape properties, picture options, explosion, data points, labels, axis data, values, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CategoryAxisData</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Values</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.PieChartSeries))]
 [DataContract]
 [XmlRoot("PieChartSeries", Namespace = "DocumentModel.Drawings.Charts")]

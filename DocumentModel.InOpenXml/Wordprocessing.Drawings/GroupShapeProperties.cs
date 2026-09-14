@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,22 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// Represents the set of properties for a group shape in a Wordprocessing document.
 /// This class provides configuration for black and white rendering, group transformations, fill settings, visual effects, and 3D scene properties, enabling advanced layout and appearance control for grouped drawing elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// <item><description>DocumentModel.Drawings.TransformGroup</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShapeProperties))]
 [DataContract]
 [XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]

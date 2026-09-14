@@ -1,10 +1,19 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 #pragma warning disable CS8601 // Possible null reference assignment.
 
 /// <summary>
 /// Represents the collection of styles in a Wordprocessing document.
 /// This class provides access to document default paragraph and run properties, latent style information, and defined styles, enabling advanced style management and formatting for document content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DocDefaults</description></item>
+/// <item><description>DocumentModel.Wordprocessing.LatentStyles</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Style</description></item>
+/// <item><description>DocumentModel.Wordprocessing.StyleDefinitions</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Styles))]
 [DataContract]
 [XmlRoot("Styles", Namespace = "DocumentModel.Wordprocessing")]

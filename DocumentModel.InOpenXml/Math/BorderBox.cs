@@ -1,9 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the border-box object, consisting of a border drawn around an instance of mathematical text 
 ///   (such as a formula or equation). If borderBoxPr is omitted then the default behavior of borderBox is a rectangular border 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.BorderBoxProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.BorderBox))]
 [DataContract]
 [XmlRoot("BorderBox", Namespace = "DocumentModel.Math")]

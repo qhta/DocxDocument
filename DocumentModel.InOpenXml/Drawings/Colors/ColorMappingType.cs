@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Defines the color mapping type for drawing elements in a WordprocessingML or DrawingML document.
 ///   Provides configuration for mapping theme colors to specific uses in shapes, text, and backgrounds, and supports extensibility for additional color mapping data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ColorMappingType))]
 [DataContract]
 [XmlRoot("ColorMappingType", Namespace = "DocumentModel.Wordprocessing")]

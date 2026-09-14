@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies the properties of the n-ary object.
 ///  These include the n-ary operator character that is used (using the chr element), 
@@ -6,6 +6,12 @@ namespace DocumentModel.Math;
 ///  the location of limits (using the limLoc element) 
 ///  and whether empty limits display a placeholder character or are hidden (using the subHide and supHide elements). 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.NaryProperties))]
 [DataContract]
 [XmlRoot("NaryProperties", Namespace = "DocumentModel.Math")]

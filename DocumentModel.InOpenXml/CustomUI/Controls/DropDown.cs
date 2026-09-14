@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the DropDown Class.</para>
@@ -6,10 +6,9 @@ namespace DocumentModel.CustomUI;
 /// <para>When the object is serialized out as xml, it's qualified name is mso:dropDown.</para>
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Office.CustomUI.UnsizedButton" /> <c>&lt;mso:button&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Office.CustomUI.Item" /> <c>&lt;mso:item&gt;</c></description></item>
+/// <item><description>DocumentModel.CustomUI.UnsizedButton</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXOCUI.DropDown))]

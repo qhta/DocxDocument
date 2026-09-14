@@ -1,10 +1,20 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the SeriesLayoutProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Binning</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Geography</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ParentLabelLayout</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.SeriesElementVisibilities</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Statistics</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.SeriesLayoutProperties))]
 [DataContract]
 [XmlRoot("SeriesLayoutProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]

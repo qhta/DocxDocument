@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the properties of the Border Box object, which dictate the types of lines that can be drawn as part of the border. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.BorderBoxProperties))]
 [DataContract]
 [XmlRoot("BorderBoxProperties", Namespace = "DocumentModel.Math")]

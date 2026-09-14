@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Choose Element.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.DiagramChooseElse</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.DiagramChooseIf</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Choose))]
 [DataContract]
 [XmlRoot("Choose", Namespace = "DocumentModel.Drawings.Diagrams")]

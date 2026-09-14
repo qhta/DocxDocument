@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a marker in a chart, typically for line or scatter charts.
 ///   This class defines the visual appearance, size, and shape properties of the marker.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Marker))]
 [DataContract]
 [XmlRoot("Marker", Namespace = "DocumentModel.Drawings.Charts")]

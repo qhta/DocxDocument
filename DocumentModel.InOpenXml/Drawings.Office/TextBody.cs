@@ -1,9 +1,16 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Represents a DrawingML text body in Office documents, providing configuration for body properties, list styles, and paragraph content.
 ///   Enables advanced text layout, formatting, and styling for shapes, text boxes, and graphical elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.TextBody))]
 [DataContract]
 [XmlRoot("TextBody", Namespace = "DocumentModel.Drawings.Office")]

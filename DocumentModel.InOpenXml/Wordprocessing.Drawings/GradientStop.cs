@@ -1,9 +1,16 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents a single stop in a gradient fill for a drawing element in a Wordprocessing document.
 /// This class provides properties for specifying the position and color of the gradient stop, enabling precise control over color transitions in gradient effects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RgbColorHex</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SchemeColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.GradientStop))]
 [DataContract]
 [XmlRoot("GradientStop", Namespace = "DocumentModel.Wordprocessing.Drawings")]

@@ -1,7 +1,13 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 /// <summary>
 ///   Defines the WebExtensionPropertyBag Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.WebExtensions.WebExtensionProperty</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13WE.WebExtensionPropertyBag))]
 [DataContract]
 [XmlRoot("WebExtensionPropertyBag", Namespace = "DocumentModel.WebExtensions")]

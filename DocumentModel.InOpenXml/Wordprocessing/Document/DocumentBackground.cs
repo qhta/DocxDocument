@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies the background for every page of the document containing the background element in a WordprocessingML document.
 /// The document background is the image or fill for the entire page surface, appearing behind all other document content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Background</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.DocumentBackground))]
 [DataContract]
 [XmlRoot("DocumentBackground", Namespace = "DocumentModel.Wordprocessing")]

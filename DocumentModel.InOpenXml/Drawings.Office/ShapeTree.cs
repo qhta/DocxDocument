@@ -1,9 +1,20 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Represents a DrawingML shape tree in Office documents, providing the root container for shapes, groups, and graphical elements.
 ///   Enables advanced grouping, layering, and organization of shapes and graphical content in Office drawings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.GroupShape</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeNonVisualProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.Shape</description></item>
+/// <item><description>DocumentModel.OfficeArtExtensionList</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GroupShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.ShapeTree))]
 [DataContract]
 [XmlRoot("ShapeTree", Namespace = "DocumentModel.Drawings.Office")]

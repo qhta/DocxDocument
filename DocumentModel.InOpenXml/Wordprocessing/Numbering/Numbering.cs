@@ -1,8 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Numbering Definitions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.AbstractNumbering</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingInstance</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Numbering))]
 [DataContract]
 [XmlRoot("Numbering", Namespace = "DocumentModel.Wordprocessing")]

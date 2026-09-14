@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a scatter chart, providing additional series filtering capabilities.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FilteredScatterSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ScatterChartExtension))]
 [DataContract]
 [XmlRoot("ScatterChartExtension", Namespace = "DocumentModel.Drawings.Charts")]

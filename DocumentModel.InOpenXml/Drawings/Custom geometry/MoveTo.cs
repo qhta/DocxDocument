@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a command to move the current path to a specified point without drawing a line.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Point</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.MoveTo))]
 [DataContract]
 [XmlRoot("MoveTo", Namespace = "DocumentModel.Drawings")]

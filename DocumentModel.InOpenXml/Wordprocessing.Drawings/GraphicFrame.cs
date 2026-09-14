@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,15 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// Represents a graphic frame element in a Wordprocessing document.
 /// This class provides access to non-visual properties, transformation settings, and the contained graphic, enabling advanced layout and rendering of graphical content such as images, charts, or diagrams within the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Graphic</description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualGraphicFrameProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Transform2D</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.GraphicFrame))]
 [DataContract]
 [XmlRoot("GraphicFrame", Namespace = "DocumentModel.Wordprocessing.Drawings")]

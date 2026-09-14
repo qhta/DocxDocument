@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents hidden 3D shape properties, including depth, extrusion, contour, material, bevels, and color settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ContourColor</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtrusionColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.HiddenShape3D))]
 [DataContract]
 [XmlRoot("HiddenShape3D", Namespace = "DocumentModel.Drawings")]

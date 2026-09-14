@@ -1,10 +1,29 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Box Class.</para>
 /// <para>This class is available in Office 2010 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is mso14:box.</para>
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.Box</description></item>
+/// <item><description>DocumentModel.CustomUI.Button</description></item>
+/// <item><description>DocumentModel.CustomUI.ButtonGroup</description></item>
+/// <item><description>DocumentModel.CustomUI.CheckBox</description></item>
+/// <item><description>DocumentModel.CustomUI.ComboBox</description></item>
+/// <item><description>DocumentModel.CustomUI.ControlClone</description></item>
+/// <item><description>DocumentModel.CustomUI.DropDownRegular</description></item>
+/// <item><description>DocumentModel.CustomUI.DynamicMenu</description></item>
+/// <item><description>DocumentModel.CustomUI.EditBox</description></item>
+/// <item><description>DocumentModel.CustomUI.Gallery</description></item>
+/// <item><description>DocumentModel.CustomUI.LabelControl</description></item>
+/// <item><description>DocumentModel.CustomUI.Menu</description></item>
+/// <item><description>DocumentModel.CustomUI.SplitButton</description></item>
+/// <item><description>DocumentModel.CustomUI.ToggleButton</description></item>
+/// </list>
+/// </remarks>
 /// <remark>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">

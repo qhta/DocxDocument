@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a reference to string data for a chart.
 ///   This class defines the formula used to retrieve the string data, the cache of string values, and any extension lists.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringCache</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StringReference))]
 [DataContract]
 [XmlRoot("StringReference", Namespace = "DocumentModel.Drawings.Charts")]

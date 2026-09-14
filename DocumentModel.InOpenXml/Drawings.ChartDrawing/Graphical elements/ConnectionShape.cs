@@ -1,14 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes a connection shape in chart drawings, including macro references, publishing options, non-visual connector properties, shape formatting, and style settings.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.ShapeProperties"/> <c>&lt;cdr:spPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Style"/> <c>&lt;cdr:style&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.NonVisualConnectorShapeDrawingProperties"/> <c>&lt;cdr:nvCxnSpPr&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Style</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.ConnectionShape))]

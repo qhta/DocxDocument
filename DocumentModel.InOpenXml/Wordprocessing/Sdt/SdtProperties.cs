@@ -1,9 +1,23 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies the set of properties that define the behavior, appearance, and functionality of a structured document tag (SDT) in a WordprocessingML document.
 /// This class provides configuration for identity, data binding, appearance, content type, behavior, locking, and specialized controls, enabling advanced management and customization of SDTs at block, inline, row, or cell level.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtContentCheckBox</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtContentDate</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtContentDocPartList</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtContentDocPartObject</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtContentText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtPlaceholder</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SdtRepeatedSection</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleRunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.SdtProperties))]
 [DataContract]
 [XmlRoot("SdtProperties", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,15 +1,21 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
-///   Represents a command to draw a quadratic B�zier curve in a path geometry.
+///   Represents a command to draw a quadratic Bďż˝zier curve in a path geometry.
 ///   The curve is defined by a collection of adjustment points.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Point</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.QuadraticBezierCurveTo))]
 [DataContract]
 [XmlRoot("QuadraticBezierCurveTo", Namespace = "DocumentModel.Drawings")]
 public partial class QuadraticBezierCurveTo : ModelElement<DXD.QuadraticBezierCurveTo>
 {
   /// <summary>
-  ///   Collection of points that define the quadratic B�zier curve.
+  ///   Collection of points that define the quadratic Bďż˝zier curve.
   ///   Typically includes a control point and an endpoint.
   /// </summary>
   [OpenXmlElementCollection(typeof(DXD.AdjustPoint2DType))]

@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties of an endnote in a WordprocessingML document.
 /// This class extends <see cref = "SectionPropertiesContent"/> and provides properties for endnote placement, numbering format, starting value, and numbering restart location, enabling advanced configuration and management of endnote behavior and formatting within document sections.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.NumberingFormat</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.EndnoteProperties))]
 [DataContract]
 [XmlRoot("EndnoteProperties", Namespace = "DocumentModel.Wordprocessing")]

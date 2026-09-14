@@ -1,8 +1,15 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
-///   This element specifies the bar function, consisting of a base argument and an overbar or underbar, as in ¯a and _𝑎.
+///   This element specifies the bar function, consisting of a base argument and an overbar or underbar, as in ÂŻa and _đť‘Ž.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.BarProperties</description></item>
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Bar))]
 [DataContract]
 [XmlRoot("Bar", Namespace = "DocumentModel.Math")]

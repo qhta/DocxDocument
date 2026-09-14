@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes non-visual properties for a group shape in chart drawings, including locking options and extension data for group-level settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.GroupShapeLocks</description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualGroupShapeDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualGroupShapeDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]

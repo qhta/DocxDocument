@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Vml.Group" Label="DocumentModel.Vml.Group" Category="External" />
+    <Node Id="DocumentModel.Vml.ImageFile" Label="DocumentModel.Vml.ImageFile" Category="External" />
+    <Node Id="DocumentModel.Vml.Line" Label="DocumentModel.Vml.Line" Category="External" />
+    <Node Id="DocumentModel.Vml.Oval" Label="DocumentModel.Vml.Oval" Category="External" />
+    <Node Id="DocumentModel.Vml.PolyLine" Label="DocumentModel.Vml.PolyLine" Category="External" />
+    <Node Id="DocumentModel.Vml.Rectangle" Label="DocumentModel.Vml.Rectangle" Category="External" />
+    <Node Id="DocumentModel.Vml.RoundRectangle" Label="DocumentModel.Vml.RoundRectangle" Category="External" />
+    <Node Id="DocumentModel.Vml.Shape" Label="DocumentModel.Vml.Shape" Category="External" />
+    <Node Id="DocumentModel.Vml.ShapeDefaults" Label="DocumentModel.Vml.ShapeDefaults" Category="External" />
+    <Node Id="DocumentModel.Vml.ShapeLayout" Label="DocumentModel.Vml.ShapeLayout" Category="External" />
+    <Node Id="DocumentModel.Vml.ShapeType" Label="DocumentModel.Vml.ShapeType" Category="External" />
+    <Node Id="DocumentModel.Wordprocessing.Vml.Border" Label="DocumentModel.Wordprocessing.Vml.Border" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.Vml.HeaderShapeDefaults" Label="DocumentModel.Wordprocessing.Vml.HeaderShapeDefaults" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Label="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Category="InNamespace" />
+    <Node Id="DocumentModel.Wordprocessing.Vml.TextWrap" Label="DocumentModel.Wordprocessing.Vml.TextWrap" Category="InNamespace" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Wordprocessing.Vml.HeaderShapeDefaults" Target="DocumentModel.Vml.ShapeDefaults" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.HeaderShapeDefaults" Target="DocumentModel.Vml.ShapeLayout" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.Group" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.ImageFile" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.Line" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.Oval" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.PolyLine" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.Rectangle" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.RoundRectangle" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Wordprocessing.Vml.PictureBulletBase" Target="DocumentModel.Vml.ShapeType" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

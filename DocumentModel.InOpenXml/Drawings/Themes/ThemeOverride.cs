@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a theme override, allowing customization of color, font, and format schemes for a document theme.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ColorScheme</description></item>
+/// <item><description>DocumentModel.Drawings.FontScheme</description></item>
+/// <item><description>DocumentModel.Drawings.FormatScheme</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ThemeOverride))]
 [DataContract]
 [XmlRoot("ThemeOverride", Namespace = "DocumentModel.Drawings")]

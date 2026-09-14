@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 /// Defines the formatting properties for a pivot chart element.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabel</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Marker</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.PivotFormat))]
 [DataContract]
 [XmlRoot("PivotFormat", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,21 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a chart, including title, formatting, 3D view and wall settings, plot area, legend, visibility, blank cell display, and data label options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.BackWall</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Floor</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Legend</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PivotFormats</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PlotArea</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SideWall</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Title</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.View3D</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Chart))]
 [DataContract]
 [XmlRoot("Chart", Namespace = "DocumentModel.Drawings.Charts")]

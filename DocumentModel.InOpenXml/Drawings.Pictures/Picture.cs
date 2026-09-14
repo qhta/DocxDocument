@@ -1,7 +1,16 @@
-namespace DocumentModel.Drawings.Pictures;
+﻿namespace DocumentModel.Drawings.Pictures;
 /// <summary>
 ///   Picture.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Pictures.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.Pictures.NonVisualPictureProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Pictures.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Pictures.ShapeStyle</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDP.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.Pictures")]

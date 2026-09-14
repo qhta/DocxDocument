@@ -1,7 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a glow effect that can be applied to a drawing object.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HslColor</description></item>
+/// <item><description>DocumentModel.Drawings.PresetColor</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelHex</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelPercentage</description></item>
+/// <item><description>DocumentModel.Drawings.SchemeColor</description></item>
+/// <item><description>DocumentModel.Drawings.SystemColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Glow))]
 [DataContract]
 [XmlRoot("GlowEffect", Namespace = "DocumentModel.Drawings")]

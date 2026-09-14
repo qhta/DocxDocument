@@ -1,9 +1,16 @@
-using DocumentModel.Drawings.Office;
+﻿using DocumentModel.Drawings.Office;
 
 namespace DocumentModel.Drawings;
 /// <summary>
 /// Defines a collection of non-visual drawing properties extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtension</description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtension<T></description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtensionList))]
 [DataContract]
 [XmlRoot("NonVisualDrawingPropertiesExtensionList", Namespace = "DocumentModel.Drawings")]

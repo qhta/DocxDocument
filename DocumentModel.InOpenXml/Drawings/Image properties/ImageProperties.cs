@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents image properties for a drawing element, including image layers, adjustments, effects, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ImageLayer</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.ImageProperties))]
 [DataContract]
 [XmlRoot("ImageProperties", Namespace = "DocumentModel.Drawings")]

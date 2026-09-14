@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Drawings.BlipFill" Label="DocumentModel.Drawings.BlipFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.BodyProperties" Label="DocumentModel.Drawings.BodyProperties" Category="External" />
+    <Node Id="DocumentModel.Drawings.CustomGeometry" Label="DocumentModel.Drawings.CustomGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectDag" Label="DocumentModel.Drawings.EffectDag" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectList" Label="DocumentModel.Drawings.EffectList" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectReference" Label="DocumentModel.Drawings.EffectReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.ExtensionList" Label="DocumentModel.Drawings.ExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.FillReference" Label="DocumentModel.Drawings.FillReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.FontReference" Label="DocumentModel.Drawings.FontReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.GradientFill" Label="DocumentModel.Drawings.GradientFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupFill" Label="DocumentModel.Drawings.GroupFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupShapeLocks" Label="DocumentModel.Drawings.GroupShapeLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnClick" Label="DocumentModel.Drawings.HyperlinkOnClick" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnHover" Label="DocumentModel.Drawings.HyperlinkOnHover" Category="External" />
+    <Node Id="DocumentModel.Drawings.LineReference" Label="DocumentModel.Drawings.LineReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.NoFill" Label="DocumentModel.Drawings.NoFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Label="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualDrawingShapeProperties&lt;T&gt;" Label="DocumentModel.Drawings.NonVisualDrawingShapeProperties&lt;T&gt;" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualGroupDrawingShapeProperties&lt;T&gt;" Label="DocumentModel.Drawings.NonVisualGroupDrawingShapeProperties&lt;T&gt;" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Label="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.Office.DataModelExtensionBlock" Label="DocumentModel.Drawings.Office.DataModelExtensionBlock" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.Drawing" Label="DocumentModel.Drawings.Office.Drawing" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.GroupShape" Label="DocumentModel.Drawings.Office.GroupShape" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Label="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.GroupShapeProperties" Label="DocumentModel.Drawings.Office.GroupShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.GroupShapeType" Label="DocumentModel.Drawings.Office.GroupShapeType" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Label="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties" Label="DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties" Label="DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.OEmbedShared" Label="DocumentModel.Drawings.Office.OEmbedShared" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.ScriptLink" Label="DocumentModel.Drawings.Office.ScriptLink" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.Shape" Label="DocumentModel.Drawings.Office.Shape" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Label="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.ShapeProperties" Label="DocumentModel.Drawings.Office.ShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.ShapeStyle" Label="DocumentModel.Drawings.Office.ShapeStyle" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.ShapeTree" Label="DocumentModel.Drawings.Office.ShapeTree" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.TextBody" Label="DocumentModel.Drawings.Office.TextBody" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Office.Transform2D" Label="DocumentModel.Drawings.Office.Transform2D" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.Paragraph" Label="DocumentModel.Drawings.Paragraph" Category="External" />
+    <Node Id="DocumentModel.Drawings.PatternFill" Label="DocumentModel.Drawings.PatternFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.PresetGeometry" Label="DocumentModel.Drawings.PresetGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.Scene3DType" Label="DocumentModel.Drawings.Scene3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.Shape3DType" Label="DocumentModel.Drawings.Shape3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.ShapeLocks" Label="DocumentModel.Drawings.ShapeLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.SolidFill" Label="DocumentModel.Drawings.SolidFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Transform2D" Label="DocumentModel.Drawings.Transform2D" Category="External" />
+    <Node Id="DocumentModel.Drawings.TransformGroup" Label="DocumentModel.Drawings.TransformGroup" Category="External" />
+    <Node Id="DocumentModel.OfficeArtExtensionList" Label="DocumentModel.OfficeArtExtensionList" Category="External" />
+    <Node Id="DocumentModel.Wordprocessing.Drawings.GroupShapeProperties" Label="DocumentModel.Wordprocessing.Drawings.GroupShapeProperties" Category="External" />
+    <Node Id="DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties" Label="DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties" Category="External" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Drawings.Office.Drawing" Target="DocumentModel.Drawings.Office.ShapeTree" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.Drawings.Office.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.Drawings.Office.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.Drawings.Office.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.OfficeArtExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShape" Target="DocumentModel.Wordprocessing.Drawings.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Target="DocumentModel.Drawings.NonVisualGroupDrawingShapeProperties&lt;T&gt;" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Target="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Target="DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeProperties" Target="DocumentModel.Drawings.TransformGroup" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.Drawings.Office.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.Drawings.Office.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.Drawings.Office.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.OfficeArtExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.GroupShapeType" Target="DocumentModel.Wordprocessing.Drawings.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnClick" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnHover" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Target="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties" Target="DocumentModel.Drawings.ShapeLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties" Target="DocumentModel.Drawings.GroupShapeLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.NonVisualGroupDrawingShapeProperties" Target="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.Drawings.Office.ShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.Drawings.Office.ShapeStyle" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.Drawings.Office.TextBody" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.Drawings.Office.Transform2D" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.Shape" Target="DocumentModel.OfficeArtExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Target="DocumentModel.Drawings.NonVisualDrawingShapeProperties&lt;T&gt;" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Target="DocumentModel.Drawings.Office.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Target="DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeNonVisualProperties" Target="DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.CustomGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.PresetGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.Shape3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeProperties" Target="DocumentModel.Drawings.Transform2D" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeStyle" Target="DocumentModel.Drawings.EffectReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeStyle" Target="DocumentModel.Drawings.FillReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeStyle" Target="DocumentModel.Drawings.FontReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeStyle" Target="DocumentModel.Drawings.LineReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.Drawings.Office.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.Drawings.Office.GroupShapeNonVisualProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.Drawings.Office.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.Drawings.Office.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.OfficeArtExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.ShapeTree" Target="DocumentModel.Wordprocessing.Drawings.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.TextBody" Target="DocumentModel.Drawings.BodyProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.Office.TextBody" Target="DocumentModel.Drawings.Paragraph" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

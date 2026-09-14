@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a single data label.
 ///   This extension allows custom properties for individual data labels.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabelFieldTable</description></item>
+/// <item><description>DocumentModel.Drawings.ChartsStyle.ShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DLblExtension))]
 [DataContract]
 [XmlRoot("DataLabelExtension", Namespace = "DocumentModel.Drawings.Charts")]

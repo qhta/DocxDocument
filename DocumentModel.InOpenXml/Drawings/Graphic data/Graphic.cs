@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a graphic object, containing graphic data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.GraphicData</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Graphic))]
 [DataContract]
 [XmlRoot("Graphic", Namespace = "DocumentModel.Drawings")]

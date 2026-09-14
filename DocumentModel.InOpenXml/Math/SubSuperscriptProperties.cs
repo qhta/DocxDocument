@@ -1,7 +1,13 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties of the Sub-Superscript object, including the alignment of scripts.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.SubSuperscriptProperties))]
 [DataContract]
 [XmlRoot("SubSuperscriptProperties", Namespace = "DocumentModel.Math")]

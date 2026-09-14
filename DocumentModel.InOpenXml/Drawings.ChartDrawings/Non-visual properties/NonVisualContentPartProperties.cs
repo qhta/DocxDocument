@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the NonVisualContentPartProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NonVisualInkContentPartProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10DCD.NonVisualContentPartProperties))]
 [DataContract]
 [XmlRoot("NonVisualContentPartProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]

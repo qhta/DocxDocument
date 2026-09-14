@@ -1,7 +1,13 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties of the Radical object rad, including the hidden or shown state of the degree deg.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.RadicalProperties))]
 [DataContract]
 [XmlRoot("RadicalProperties", Namespace = "DocumentModel.Math")]

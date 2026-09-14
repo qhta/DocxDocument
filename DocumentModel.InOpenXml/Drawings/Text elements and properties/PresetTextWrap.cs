@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a preset text wrap, including the wrap shape and optional adjustment values.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AdjustValueList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PresetTextWarp))]
 [DataContract]
 [XmlRoot("PresetTextWarp", Namespace = "DocumentModel.Drawings")]

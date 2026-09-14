@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Document Background.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Fill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXV.Background))]
 [DataContract]
 [XmlRoot("Background", Namespace = "DocumentModel.Vml")]

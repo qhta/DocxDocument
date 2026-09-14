@@ -1,7 +1,14 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 ///   Defines the SolidColorFillProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RgbColorHex</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SchemeColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.SolidColorFillProperties))]
 [DataContract]
 [XmlRoot("SolidColorFillProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]

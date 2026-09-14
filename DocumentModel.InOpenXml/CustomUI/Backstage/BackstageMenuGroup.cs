@@ -1,10 +1,19 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the BackstageMenuGroup Class.</para>
 /// <para>This class is available in Office 2010 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is mso14:menuGroup.</para>
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.BackstageMenuButton</description></item>
+/// <item><description>DocumentModel.CustomUI.BackstageMenuCheckBox</description></item>
+/// <item><description>DocumentModel.CustomUI.BackstageMenuToggleButton</description></item>
+/// <item><description>DocumentModel.CustomUI.BackstageSubMenu</description></item>
+/// </list>
+/// </remarks>
 /// <remark>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">

@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 /// <summary>
 ///   Represents a DrawingML group shape in Office documents, providing a container for grouping multiple shapes and graphical elements.
 ///   Enables hierarchical organization, transformation, and formatting of grouped shapes in Office drawings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.GroupShape</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeNonVisualProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.Shape</description></item>
+/// <item><description>DocumentModel.OfficeArtExtensionList</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GroupShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShape))]
 [DataContract]
 [XmlRoot("GroupShape", Namespace = "DocumentModel.Drawings.Office")]

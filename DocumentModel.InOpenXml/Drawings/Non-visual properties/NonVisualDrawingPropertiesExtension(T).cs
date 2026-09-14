@@ -1,9 +1,20 @@
-using DocumentModel.Drawings.Office;
+﻿using DocumentModel.Drawings.Office;
 
 namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents an extension for non-visual drawing properties, providing additional metadata and configuration options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BackgroundProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ClassificationOutcome</description></item>
+/// <item><description>DocumentModel.Drawings.CompatExtension</description></item>
+/// <item><description>DocumentModel.Drawings.CreationId</description></item>
+/// <item><description>DocumentModel.Drawings.Office.ScriptLink</description></item>
+/// <item><description>DocumentModel.Drawings.PredecessorDrawingElementReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtension))]
 public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, IExtension where T : DX.OpenXmlCompositeElement
 {

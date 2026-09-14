@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the GroupShapeType Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.GroupShape</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeNonVisualProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.GroupShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.Shape</description></item>
+/// <item><description>DocumentModel.OfficeArtExtensionList</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GroupShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.GroupShapeType))]
 [DataContract]
 [XmlRoot("GroupShapeType", Namespace = "DocumentModel.Drawings.Office")]

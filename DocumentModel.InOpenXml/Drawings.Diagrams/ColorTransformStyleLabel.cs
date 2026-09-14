@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   GroupStyle Label.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.EffectColorList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.FillColor</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.LineColorList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.TextEffectColorList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.TextFillColorList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.TextLineColorList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.ColorTransformStyleLabel))]
 [DataContract]
 [XmlRoot("ColorTransformStyleLabel", Namespace = "DocumentModel.Drawings.Diagrams")]

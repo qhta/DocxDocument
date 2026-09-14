@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a 3D bar chart, including direction, grouping, color variation, series, labels, gap settings, shape, axis identifiers, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.BarChartSeries</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Bar3DChart))]
 [DataContract]
 [XmlRoot("Bar3DChart", Namespace = "DocumentModel.Drawings.Charts")]

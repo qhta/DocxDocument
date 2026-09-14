@@ -1,10 +1,20 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a data label for a chart data point or series.
 ///   Data labels display values, names, or other information directly on the chart, providing context and clarity for the data being visualized.
 ///   This class allows configuration of label content, formatting, position, and display options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Layout</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberingFormat</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DataLabel))]
 [DataContract]
 [XmlRoot("DataLabel", Namespace = "DocumentModel.Drawings.Charts")]

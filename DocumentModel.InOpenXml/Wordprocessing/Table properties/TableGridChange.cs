@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents revision information for table grid column definitions in a Wordprocessing document.
 /// This class provides properties for annotation identification and previous table grid configuration, enabling tracking and management of grid revisions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.PreviousTableGrid</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.TableGridChange))]
 [DataContract]
 [XmlRoot("TableGridChange", Namespace = "DocumentModel.Wordprocessing")]

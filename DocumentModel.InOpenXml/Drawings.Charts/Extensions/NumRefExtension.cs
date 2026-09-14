@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a number reference in a chart.
 ///   This extension allows specifying full references, level references, and formula references for numeric chart data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FormulaReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.FullReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.LevelReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumRefExtension))]
 [DataContract]
 [XmlRoot("NumRefExtension", Namespace = "DocumentModel.Drawings.Charts")]

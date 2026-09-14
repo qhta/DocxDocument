@@ -1,7 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Defines the ValueColorPositions Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MaxValueColorEndPosition</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.MinValueColorEndPosition</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ValueColorMiddlePosition</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.ValueColorPositions))]
 [DataContract]
 [XmlRoot("ValueColorPositions", Namespace = "DocumentModel.Drawings.ChartDrawings")]

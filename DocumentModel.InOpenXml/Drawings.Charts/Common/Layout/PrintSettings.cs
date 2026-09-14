@@ -1,7 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Defines the PrintSettings Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.HeaderFooter</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PageMargins</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PageSetup</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.PrintSettings))]
 [DataContract]
 [XmlRoot("PrintSettings", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 ///   Defines the BackstageDropDown Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.ItemBackstageItem</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10CUI.BackstageDropDown))]
 [DataContract]
 [XmlRoot("BackstageDropDown", Namespace = "DocumentModel.CustomUI")]

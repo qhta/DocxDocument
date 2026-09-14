@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the NonVisualDrawingProperties Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HyperlinkOnClick</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnHover</description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10DCD.NonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]

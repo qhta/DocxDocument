@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series in a surface chart, including index, order, text, shape properties, picture options, axis data, values, 3D bubble option, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CategoryAxisData</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Values</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.SurfaceChartSeries))]
 [DataContract]
 [XmlRoot("SurfaceChartSeries", Namespace = "DocumentModel.Drawings.Charts")]

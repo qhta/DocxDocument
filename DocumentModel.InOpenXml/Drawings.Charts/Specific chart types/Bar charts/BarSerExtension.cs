@@ -1,7 +1,17 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a bar chart series, providing additional formatting, filtering, and labeling options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CategoryFilterExceptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabelsRange</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.FilteredCategoryTitle</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.FilteredSeriesTitle</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.InvertSolidFillFormat</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.BarSerExtension))]
 [DataContract]
 [XmlRoot("BarSerExtension", Namespace = "DocumentModel.Drawings.Charts")]

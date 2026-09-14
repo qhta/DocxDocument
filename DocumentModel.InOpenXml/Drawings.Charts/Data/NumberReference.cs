@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a reference to numeric values for a chart, including formula, numbering cache, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumberingCache</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumberReference))]
 [DataContract]
 [XmlRoot("NumberReference", Namespace = "DocumentModel.Drawings.Charts")]

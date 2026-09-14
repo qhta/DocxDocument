@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   Upper Limit Properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.LimitUpperProperties))]
 [DataContract]
 [XmlRoot("LimitUpperProperties", Namespace = "DocumentModel.Math")]

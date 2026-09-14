@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a pie chart, including color variation, series, labels, first slice angle, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PieChartSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.PieChart))]
 [DataContract]
 [XmlRoot("PieChart", Namespace = "DocumentModel.Drawings.Charts")]

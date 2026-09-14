@@ -1,7 +1,20 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a category axis for a chart, including axis ID, scaling, position, gridlines, title, formatting, tick marks, labels, crossing, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.CatAxExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MajorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.MinorGridlines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberingFormat</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Scaling</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Title</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.CategoryAxis))]
 [DataContract]
 [XmlRoot("CategoryAxis", Namespace = "DocumentModel.Drawings.Charts")]

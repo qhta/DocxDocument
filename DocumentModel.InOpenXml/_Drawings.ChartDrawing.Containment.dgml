@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Drawings.BlipFill" Label="DocumentModel.Drawings.BlipFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.BodyProperties" Label="DocumentModel.Drawings.BodyProperties" Category="External" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Label="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Label="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.FromAnchor" Label="DocumentModel.Drawings.ChartDrawing.FromAnchor" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Label="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.GroupShape" Label="DocumentModel.Drawings.ChartDrawing.GroupShape" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Label="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.MarkerType&lt;T&gt;" Label="DocumentModel.Drawings.ChartDrawing.MarkerType&lt;T&gt;" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualConnectionShapeProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualConnectionShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualPictureDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualPictureDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualShapeDrawingProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualShapeDrawingProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties" Label="DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.Picture" Label="DocumentModel.Drawings.ChartDrawing.Picture" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Label="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.Shape" Label="DocumentModel.Drawings.ChartDrawing.Shape" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Label="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.Style" Label="DocumentModel.Drawings.ChartDrawing.Style" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.TextBody" Label="DocumentModel.Drawings.ChartDrawing.TextBody" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.ToAnchor" Label="DocumentModel.Drawings.ChartDrawing.ToAnchor" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawing.Transform" Label="DocumentModel.Drawings.ChartDrawing.Transform" Category="InNamespace" />
+    <Node Id="DocumentModel.Drawings.ChartDrawings.ContentPart" Label="DocumentModel.Drawings.ChartDrawings.ContentPart" Category="External" />
+    <Node Id="DocumentModel.Drawings.ConnectionShapeLocks" Label="DocumentModel.Drawings.ConnectionShapeLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.CustomGeometry" Label="DocumentModel.Drawings.CustomGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectDag" Label="DocumentModel.Drawings.EffectDag" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectList" Label="DocumentModel.Drawings.EffectList" Category="External" />
+    <Node Id="DocumentModel.Drawings.EffectReference" Label="DocumentModel.Drawings.EffectReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.ExtensionList" Label="DocumentModel.Drawings.ExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.FillReference" Label="DocumentModel.Drawings.FillReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.FontReference" Label="DocumentModel.Drawings.FontReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.GradientFill" Label="DocumentModel.Drawings.GradientFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Graphic" Label="DocumentModel.Drawings.Graphic" Category="External" />
+    <Node Id="DocumentModel.Drawings.GraphicFrameLocks" Label="DocumentModel.Drawings.GraphicFrameLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupFill" Label="DocumentModel.Drawings.GroupFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.GroupShapeLocks" Label="DocumentModel.Drawings.GroupShapeLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnClick" Label="DocumentModel.Drawings.HyperlinkOnClick" Category="External" />
+    <Node Id="DocumentModel.Drawings.HyperlinkOnHover" Label="DocumentModel.Drawings.HyperlinkOnHover" Category="External" />
+    <Node Id="DocumentModel.Drawings.LineReference" Label="DocumentModel.Drawings.LineReference" Category="External" />
+    <Node Id="DocumentModel.Drawings.NoFill" Label="DocumentModel.Drawings.NoFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Label="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Label="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Label="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.Paragraph" Label="DocumentModel.Drawings.Paragraph" Category="External" />
+    <Node Id="DocumentModel.Drawings.PatternFill" Label="DocumentModel.Drawings.PatternFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.PictureLocks" Label="DocumentModel.Drawings.PictureLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.PresetGeometry" Label="DocumentModel.Drawings.PresetGeometry" Category="External" />
+    <Node Id="DocumentModel.Drawings.Scene3DType" Label="DocumentModel.Drawings.Scene3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.Shape3DType" Label="DocumentModel.Drawings.Shape3DType" Category="External" />
+    <Node Id="DocumentModel.Drawings.ShapeLocks" Label="DocumentModel.Drawings.ShapeLocks" Category="External" />
+    <Node Id="DocumentModel.Drawings.SolidFill" Label="DocumentModel.Drawings.SolidFill" Category="External" />
+    <Node Id="DocumentModel.Drawings.Transform2D" Label="DocumentModel.Drawings.Transform2D" Category="External" />
+    <Node Id="DocumentModel.Drawings.TransformGroup" Label="DocumentModel.Drawings.TransformGroup" Category="External" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.FromAnchor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.Picture" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize" Target="DocumentModel.Drawings.ChartDrawings.ContentPart" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Target="DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Target="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Target="DocumentModel.Drawings.ChartDrawing.Style" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Target="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Target="DocumentModel.Drawings.ChartDrawing.Transform" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Target="DocumentModel.Drawings.Graphic" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.Picture" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawing.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShape" Target="DocumentModel.Drawings.ChartDrawings.ContentPart" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.GroupShapeProperties" Target="DocumentModel.Drawings.TransformGroup" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualConnectionShapeProperties" Target="DocumentModel.Drawings.ConnectionShapeLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualConnectionShapeProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualConnectionShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualConnectorShapeDrawingProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnClick" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Target="DocumentModel.Drawings.HyperlinkOnHover" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Target="DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameDrawingProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameDrawingProperties" Target="DocumentModel.Drawings.GraphicFrameLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeDrawingProperties" Target="DocumentModel.Drawings.GroupShapeLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeDrawingProperties" Target="DocumentModel.Drawings.NonVisualGroupDrawingShapePropsExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualPictureDrawingProperties" Target="DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualPictureDrawingProperties" Target="DocumentModel.Drawings.PictureLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualPictureDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualShapeDrawingProperties" Target="DocumentModel.Drawings.ExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualShapeDrawingProperties" Target="DocumentModel.Drawings.ShapeLocks" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties" Target="DocumentModel.Drawings.ChartDrawing.NonVisualShapeDrawingProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Picture" Target="DocumentModel.Drawings.ChartDrawing.NonVisualPictureProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Picture" Target="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Picture" Target="DocumentModel.Drawings.ChartDrawing.Style" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.ConnectionShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.FromAnchor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.GraphicFrame" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.GroupShape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.Picture" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.Shape" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawing.ToAnchor" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize" Target="DocumentModel.Drawings.ChartDrawings.ContentPart" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Shape" Target="DocumentModel.Drawings.ChartDrawing.NonVisualShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Shape" Target="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Shape" Target="DocumentModel.Drawings.ChartDrawing.Style" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Shape" Target="DocumentModel.Drawings.ChartDrawing.TextBody" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.BlipFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.CustomGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.EffectDag" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.EffectList" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.GradientFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.GroupFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.NoFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.PatternFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.PresetGeometry" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.Scene3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.Shape3DType" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.SolidFill" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.ShapeProperties" Target="DocumentModel.Drawings.Transform2D" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Style" Target="DocumentModel.Drawings.EffectReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Style" Target="DocumentModel.Drawings.FillReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Style" Target="DocumentModel.Drawings.FontReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.Style" Target="DocumentModel.Drawings.LineReference" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.TextBody" Target="DocumentModel.Drawings.BodyProperties" Category="Contains" />
+    <Link Source="DocumentModel.Drawings.ChartDrawing.TextBody" Target="DocumentModel.Drawings.Paragraph" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

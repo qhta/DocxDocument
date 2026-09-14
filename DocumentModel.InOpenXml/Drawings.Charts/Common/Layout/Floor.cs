@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   3D floor formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Floor))]
 [DataContract]
 [XmlRoot("Floor", Namespace = "DocumentModel.Drawings.Charts")]

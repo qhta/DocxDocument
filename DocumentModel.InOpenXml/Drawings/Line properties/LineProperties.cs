@@ -1,7 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents line formatting properties, including width, cap, compound type, alignment, fill, dash, join, end properties, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.CustomDash</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.Miter</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.LinePropertiesType))]
 [DataContract]
 [XmlRoot("LineProperties", Namespace = "DocumentModel.Drawings")]

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,12 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// Represents the 3D scene settings for a drawing element in a Wordprocessing document.
 /// This class provides properties for configuring the camera and lighting rig, enabling advanced 3D rendering and visualization of graphical objects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.LightRig</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.Scene3D))]
 [DataContract]
 [XmlRoot("Scene3D", Namespace = "DocumentModel.Wordprocessing.Drawings")]

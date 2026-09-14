@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents an entry in the data label field table for a chart.
 ///   Each entry defines a custom field used in data labels, including its unique identifier, formula, and cached values.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabelFieldTableCache</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13DC.DataLabelFieldTableEntry))]
 [DataContract]
 [XmlRoot("DataLabelFieldTableEntry", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -6,17 +6,13 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   Represents a label that displays information for a specific data point in a chart.
 /// </summary>
 /// <remarks>
-///   This class defines a data label element that provides textual
-///   or visual information about individual data points in a chart. Data labels help users understand specific
-///   values, categories, series names, or other contextual information directly on the chart without requiring
-///   reference to axes or legends. Each data label is associated with a specific data point through an index,
-///   and can be positioned relative to its data point (above, below, left, right, center, etc.). The label
-///   supports comprehensive formatting including number formatting for numeric values, visual styling through
-///   shape properties, text formatting, visibility controls for different label components (value, category name,
-///   series name, etc.), and custom separators when multiple information types are displayed. Data labels can
-///   significantly enhance chart readability by making key values immediately visible, though excessive use
-///   may clutter the visualization. They are particularly valuable in charts with few data points or when
-///   precise values need to be emphasized.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataLabelVisibilities</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NumberFormat</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.DataLabel))]
 [DataContract]

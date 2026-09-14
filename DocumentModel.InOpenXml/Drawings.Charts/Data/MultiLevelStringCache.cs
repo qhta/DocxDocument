@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a cache of multi-level string values for a chart.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.Level</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.MultiLevelStringCache))]
 [DataContract]
 [XmlRoot("MultiLevelStringCache", Namespace = "DocumentModel.Drawings.Charts")]

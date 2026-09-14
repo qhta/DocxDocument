@@ -1,7 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents the properties of a text body in a drawing, including layout, overflow, wrapping, insets, columns, anchoring, and 3D effects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.FlatText</description></item>
+/// <item><description>DocumentModel.Drawings.NormalAutoFit</description></item>
+/// <item><description>DocumentModel.Drawings.PresetTextWarp</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.BodyProperties))]
 [DataContract]
 [XmlRoot("BodyProperties", Namespace = "DocumentModel.Drawings")]

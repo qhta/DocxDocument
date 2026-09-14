@@ -1,8 +1,20 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents run properties for numbering symbols in a WordprocessingML document.
 /// This class extends <see cref = "BaseRunProperties{T}"/> and provides additional properties for complex script and right-to-left text formatting, enabling advanced control over the appearance of numbering symbols in lists and outlines.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.EastAsianLayout</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FitText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Languages</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RunFonts</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Shading</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Underline</description></item>
+/// <item><description>DocumentModel.Wordprocessing.WordColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.NumberingSymbolRunProperties))]
 [DataContract]
 [XmlRoot("NumberingSymbolRunProperties", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the surface type for a chart, including thickness, shape properties, picture options, and extensibility.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.SurfaceType))]
 [DataContract]
 [XmlRoot("SurfaceType", Namespace = "DocumentModel.Drawings.Charts")]

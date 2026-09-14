@@ -1,7 +1,20 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a container for various drawing effects that can be applied to graphical elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Blur</description></item>
+/// <item><description>DocumentModel.Drawings.FillOverlay</description></item>
+/// <item><description>DocumentModel.Drawings.Glow</description></item>
+/// <item><description>DocumentModel.Drawings.InnerShadow</description></item>
+/// <item><description>DocumentModel.Drawings.OuterShadow</description></item>
+/// <item><description>DocumentModel.Drawings.PresetShadow</description></item>
+/// <item><description>DocumentModel.Drawings.Reflection</description></item>
+/// <item><description>DocumentModel.Drawings.SoftEdge</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.EffectList))]
 [DataContract]
 [XmlRoot("EffectList", Namespace = "DocumentModel.Drawings")]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents hidden effects properties for a drawing element, including effect containers.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.HiddenEffectsProperties))]
 [DataContract]
 [XmlRoot("HiddenEffectsProperties", Namespace = "DocumentModel.Drawings")]

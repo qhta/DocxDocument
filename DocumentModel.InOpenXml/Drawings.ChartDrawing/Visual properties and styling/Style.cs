@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes style settings for a shape in chart drawings, including references to line, fill, effect, and font formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectReference</description></item>
+/// <item><description>DocumentModel.Drawings.FillReference</description></item>
+/// <item><description>DocumentModel.Drawings.FontReference</description></item>
+/// <item><description>DocumentModel.Drawings.LineReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDCD.Style))]
 [DataContract]
 [XmlRoot("GroupStyle", Namespace = "DocumentModel.Drawings.ChartDrawing")]

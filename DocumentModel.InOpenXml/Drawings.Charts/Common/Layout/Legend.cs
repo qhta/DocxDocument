@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 /// Describes legend data and formatting for a chart, including position, entries, layout, overlay, shape formatting, text formatting, and extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Layout</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.LegendEntry</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Legend))]
 [DataContract]
 [XmlRoot("Legend", Namespace = "DocumentModel.Drawings.Charts")]

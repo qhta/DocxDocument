@@ -1,9 +1,16 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the values for a chart series.
 ///   This class defines the data source for the values, which can be either a reference to a range or a set of literal values.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Values))]
 [DataContract]
 [XmlRoot("Values", Namespace = "DocumentModel.Drawings.Charts")]

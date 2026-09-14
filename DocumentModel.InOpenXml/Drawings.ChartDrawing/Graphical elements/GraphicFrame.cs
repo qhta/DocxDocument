@@ -1,14 +1,14 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes a graphic frame in chart drawings, including macro references, publishing options, non-visual properties, transformation settings, and contained graphical objects.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Graphic"/> <c>&lt;a:graphic&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Transform"/> <c>&lt;cdr:xfrm&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.NonVisualGraphicFrameProperties"/> <c>&lt;cdr:nvGraphicFramePr&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Transform</description></item>
+/// <item><description>DocumentModel.Drawings.Graphic</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.GraphicFrame))]

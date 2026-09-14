@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a QuickTime video sourced from a file, including a reference to the linked relationship.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.QuickTimeFromFile))]
 [DataContract]
 [XmlRoot("QuickTimeFromFile", Namespace = "DocumentModel.Drawings")]

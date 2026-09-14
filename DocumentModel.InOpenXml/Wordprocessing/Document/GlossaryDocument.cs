@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Represents the root element of a glossary document in a WordprocessingML document.
 ///   This class provides properties for the document background and the list of glossary document entries, enabling advanced management, organization, and reuse of building blocks, autotext, and other reusable document content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DocumentBackground</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.GlossaryDocument))]
 [DataContract]
 [XmlRoot("GlossaryDocument", Namespace = "DocumentModel.Wordprocessing")]

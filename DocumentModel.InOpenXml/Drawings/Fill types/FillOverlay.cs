@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Fill Overlay Effect.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.FillOverlay))]
 [DataContract]
 [XmlRoot("FillOverlay", Namespace = "DocumentModel.Drawings")]

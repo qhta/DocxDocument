@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -6,25 +6,10 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   Represents a complete geographic location with coordinates, entity identification, and address information.
 /// </summary>
 /// <remarks>
-///   This class defines a comprehensive geographic location representation
-///   that combines coordinate positioning (<see cref = "Latitude"/> and <see cref = "Longitude"/>), entity identification
-///   (<see cref = "EntityName"/> and <see cref = "EntityType"/>), and structured address data (<see cref = "Address"/>).
-///   This complete location structure supports various map-based chart scenarios including geocoding (converting addresses
-///   to coordinates), reverse geocoding (converting coordinates to addresses and entity identification), location-based
-///   data visualization, and geographic search operations. The GeoLocation class provides all the information needed
-///   to accurately position, identify, and describe a geographic point, making it suitable for location queries, search
-///   results, and cached geographic data. The coordinate properties enable precise positioning on map charts using standard
-///   latitude/longitude values in the geographic coordinate system. The entity identification properties associate the
-///   location with a specific geographic entity (such as a city, region, or administrative division), enabling data
-///   aggregation and categorization by geographic entity. The address property provides detailed, human-readable location
-///   information including street addresses, administrative divisions, postal codes, and country information. Geographic
-///   locations are typically used in <see cref = "GeoLocationQueryResults"/> within the <see cref = "Clear"/> structure,
-///   which can be cached in <see cref = "GeoCache"/> for offline access and performance optimization. Common use cases
-///   include storing geocoded customer addresses for sales mapping, caching search results for location-based queries,
-///   maintaining facility locations with complete address and coordinate data, or preserving reverse geocoding results
-///   that map coordinates to their containing entities and addresses. The comprehensive location structure eliminates
-///   the need for separate coordinate, entity, and address lookups, providing all location information in a single,
-///   cohesive structure suitable for efficient caching and retrieval in map-based chart applications.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Address</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.GeoLocation))]
 [DataContract]

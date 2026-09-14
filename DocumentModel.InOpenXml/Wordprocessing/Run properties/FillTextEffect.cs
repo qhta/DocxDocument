@@ -1,9 +1,18 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents the fill text effect for a text run, providing options for no fill, solid color fill, or gradient fill.
 /// This class enables advanced text fill formatting in WordprocessingML documents.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.SolidColorFillProperties</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFillProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GradientFillProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.SolidColorFillProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.FillTextEffect))]
 [DataContract]
 [XmlRoot("FillTextEffect", Namespace = "DocumentModel.Wordprocessing.Drawings")]

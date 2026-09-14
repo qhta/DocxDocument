@@ -1,7 +1,16 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
 ///   Represents a 3-D scene, including camera, lighting, backdrop, and extension information.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Backdrop</description></item>
+/// <item><description>DocumentModel.Drawings.Camera</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.LightRig</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Scene3D))]
 [DataContract]
 [XmlRoot("Scene3D", Namespace = "DocumentModel.Drawings.Diagrams")]

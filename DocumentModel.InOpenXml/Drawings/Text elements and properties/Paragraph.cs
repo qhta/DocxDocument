@@ -1,7 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a text paragraph, including properties, runs, breaks, fields, math, and end run formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Break</description></item>
+/// <item><description>DocumentModel.Drawings.EndParagraphRunProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Field</description></item>
+/// <item><description>DocumentModel.Drawings.ParagraphProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Run</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Paragraph))]
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Drawings")]

@@ -1,8 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   Superscript Function.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// <item><description>DocumentModel.Math.SuperArgument</description></item>
+/// <item><description>DocumentModel.Math.SuperscriptProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Superscript))]
 [DataContract]
 [XmlRoot("Superscript", Namespace = "DocumentModel.Math")]

@@ -1,8 +1,18 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents a group shape element within a Wordprocessing document drawing group.
 /// This class provides access to non-visual properties, group properties, child shapes, graphic frames, pictures, and extension data, enabling hierarchical organization and advanced layout of graphical content.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Pictures.Picture</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ContentPart</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.GroupShape</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualGroupDrawingShapeProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.WordprocessingShape</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDG.GroupShape))]
 [DataContract]
 [XmlRoot("GroupShape", Namespace = "DocumentModel.Wordprocessing.Drawings")]

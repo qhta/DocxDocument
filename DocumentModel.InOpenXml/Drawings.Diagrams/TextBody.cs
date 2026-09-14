@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Text Body.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.TextBody))]
 [DataContract]
 [XmlRoot("TextBody", Namespace = "DocumentModel.Drawings.Diagrams")]

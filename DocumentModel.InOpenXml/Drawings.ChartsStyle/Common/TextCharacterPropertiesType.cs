@@ -1,8 +1,25 @@
-namespace DocumentModel.Drawings.ChartsStyle;
+﻿namespace DocumentModel.Drawings.ChartsStyle;
 
 /// <summary>
 /// Describes character-level formatting properties for text in chart elements, including font, style, language, effects, and hyperlinks.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.Highlight</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnClick</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnMouseOver</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13DCS.TextCharacterPropertiesType))]
 [DataContract]
 [XmlRoot("TextCharacterPropertiesType", Namespace = "DocumentModel.Drawings.ChartsStyle")]

@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a stock chart, including series, labels, drop lines, high-low lines, up-down bars, axis identifiers, and extension list.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DropLines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.HighLowLines</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.LineChartSeries</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.UpDownBars</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StockChart))]
 [DataContract]
 [XmlRoot("StockChart", Namespace = "DocumentModel.Drawings.Charts")]

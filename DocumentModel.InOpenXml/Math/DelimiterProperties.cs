@@ -1,9 +1,15 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   Specifies the properties of <see cref = "Delimiter"/>, including the enclosing and separating characters, 
 ///   and the properties that affect the shape of the delimiters.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.DelimiterProperties))]
 [DataContract]
 [XmlRoot("DelimiterProperties", Namespace = "DocumentModel.Math")]

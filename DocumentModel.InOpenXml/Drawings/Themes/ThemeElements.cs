@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents the main elements of a theme, including color scheme, font scheme, and format scheme.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ColorScheme</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.FontScheme</description></item>
+/// <item><description>DocumentModel.Drawings.FormatScheme</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ThemeElements))]
 [DataContract]
 [XmlRoot("ThemeElements", Namespace = "DocumentModel.Drawings")]

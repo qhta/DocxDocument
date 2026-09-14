@@ -1,4 +1,4 @@
-using DocumentFormat.OpenXml.EMMA;
+﻿using DocumentFormat.OpenXml.EMMA;
 
 using DocumentModel.Drawings.ChartDrawing;
 
@@ -8,10 +8,10 @@ namespace DocumentModel.Drawings.Charts;
 ///   User Shapes.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.AbsoluteAnchorSize"/> <c>&lt;cdr:absSizeAnchor&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.RelativeAnchorSize"/> <c>&lt;cdr:relSizeAnchor&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.AbsoluteAnchorSize</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.RelativeAnchorSize</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDC.UserShapes))]

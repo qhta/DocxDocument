@@ -1,9 +1,15 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies properties of the bar function. 
 ///   If this element is omitted, the bar assumes its default location of top (the mathematical overbar). 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.BarProperties))]
 [DataContract]
 [XmlRoot("BarProperties", Namespace = "DocumentModel.Math")]

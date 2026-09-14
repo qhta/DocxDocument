@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Defines a list of custom colors for drawing elements in a DrawingML theme, enabling advanced color customization for shapes, text, and backgrounds.
 ///   Supports extensibility through an extension list for application-specific or future color data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.CustomColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.CustomColorList))]
 [DataContract]
 [XmlRoot("CustomColorList", Namespace = "DocumentModel.Drawings")]

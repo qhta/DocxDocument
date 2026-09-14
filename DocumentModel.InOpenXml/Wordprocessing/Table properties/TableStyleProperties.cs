@@ -1,9 +1,16 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents style conditional table formatting properties for a table in a Wordprocessing document.
 /// This class provides properties for conditional formatting type, paragraph and run properties, and conditional formatting for tables, rows, and cells, enabling advanced styling and formatting options based on table style rules.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.TableStyleConditionalProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleConditionalTableProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.TableStyleProperties))]
 [DataContract]
 [XmlRoot("TableStyleProperties", Namespace = "DocumentModel.Wordprocessing")]

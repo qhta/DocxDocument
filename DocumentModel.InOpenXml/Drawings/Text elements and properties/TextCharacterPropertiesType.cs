@@ -1,8 +1,25 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents character-level formatting properties for text, including font, style, language, spacing, underline, strike, and outline settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BlipFill</description></item>
+/// <item><description>DocumentModel.Drawings.EffectDag</description></item>
+/// <item><description>DocumentModel.Drawings.EffectList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.GradientFill</description></item>
+/// <item><description>DocumentModel.Drawings.GroupFill</description></item>
+/// <item><description>DocumentModel.Drawings.Highlight</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnClick</description></item>
+/// <item><description>DocumentModel.Drawings.HyperlinkOnMouseOver</description></item>
+/// <item><description>DocumentModel.Drawings.NoFill</description></item>
+/// <item><description>DocumentModel.Drawings.PatternFill</description></item>
+/// <item><description>DocumentModel.Drawings.SolidFill</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.TextCharacterPropertiesType))]
 [DataContract]
 [XmlRoot("TextCharacterPropertiesType", Namespace = "DocumentModel.Drawings")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a command to draw a cubic Bézier curve in a path geometry.
 ///   The curve is defined by a collection of adjustment points.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Point</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.CubicBezierCurveTo))]
 [DataContract]
 [XmlRoot("CubicBezierCurveTo", Namespace = "DocumentModel.Drawings")]

@@ -1,9 +1,19 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the data source for an axis in a chart.
 ///   This class allows specifying different types of data sources, such as references or literals for numbers and strings, to define the values displayed along a chart axis.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.MultiLevelStringReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.StringReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.AxisDataSourceType))]
 [DataContract]
 [XmlRoot("AxisDataSourceType", Namespace = "DocumentModel.Drawings.Charts")]

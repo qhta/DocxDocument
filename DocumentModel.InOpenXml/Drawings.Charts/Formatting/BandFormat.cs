@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the formatting for a specific band in a surface chart.
 ///   This class defines the index and visual properties of the band.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.BandFormat))]
 [DataContract]
 [XmlRoot("BandFormat", Namespace = "DocumentModel.Drawings.Charts")]

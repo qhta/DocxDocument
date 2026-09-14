@@ -1,19 +1,19 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes a group shape in chart drawings, including non-visual and visual properties, contained shapes, child groups, graphic frames, connections, and pictures.
 /// </summary>
 /// <remarks>
-/// <para>The following table lists the possible child types:</para>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.GroupShapeProperties"/> <c>&lt;cdr:grpSpPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.ConnectionShape"/> <c>&lt;cdr:cxnSp&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.GraphicFrame"/> <c>&lt;cdr:graphicFrame&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.GroupShape"/> <c>&lt;cdr:grpSp&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.NonVisualGroupShapeProperties"/> <c>&lt;cdr:nvGrpSpPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Picture"/> <c>&lt;cdr:pic&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.ChartDrawing.Shape"/> <c>&lt;cdr:sp&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Office2010.Drawing.ChartDrawing.ContentPart"/> <c>&lt;cdr14:contentPart&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.ConnectionShape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.GraphicFrame</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.GroupShape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.GroupShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualGroupShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Picture</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawing.Shape</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ContentPart</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDCD.GroupShape))]

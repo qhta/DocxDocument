@@ -1,8 +1,14 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the root element of the font table in a WordprocessingML document.
 /// This class provides access to and management of <see cref="Font"/> objects, enabling advanced organization, referencing, and configuration of fonts used throughout the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Font</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Fonts))]
 [DataContract]
 [XmlRoot("FontTable")]

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.AlternateContent" Label="DocumentModel.AlternateContent" Category="InNamespace" />
+    <Node Id="DocumentModel.AlternateContentChoice" Label="DocumentModel.AlternateContentChoice" Category="InNamespace" />
+    <Node Id="DocumentModel.AlternateContentFallback" Label="DocumentModel.AlternateContentFallback" Category="InNamespace" />
+    <Node Id="DocumentModel.ClassificationExtension" Label="DocumentModel.ClassificationExtension" Category="InNamespace" />
+    <Node Id="DocumentModel.ClassificationExtensionList" Label="DocumentModel.ClassificationExtensionList" Category="InNamespace" />
+    <Node Id="DocumentModel.ClassificationLabel" Label="DocumentModel.ClassificationLabel" Category="InNamespace" />
+    <Node Id="DocumentModel.ClassificationLabelList" Label="DocumentModel.ClassificationLabelList" Category="InNamespace" />
+    <Node Id="DocumentModel.Extension&lt;T&gt;" Label="DocumentModel.Extension&lt;T&gt;" Category="InNamespace" />
+    <Node Id="DocumentModel.OfficeArtExtension" Label="DocumentModel.OfficeArtExtension" Category="InNamespace" />
+    <Node Id="DocumentModel.OfficeArtExtensionList" Label="DocumentModel.OfficeArtExtensionList" Category="InNamespace" />
+    <Node Id="DocumentModel.ThemeFamily" Label="DocumentModel.ThemeFamily" Category="InNamespace" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.ClassificationExtensionList" Target="DocumentModel.ClassificationExtension" Category="Contains" />
+    <Link Source="DocumentModel.ClassificationLabelList" Target="DocumentModel.ClassificationExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.ClassificationLabelList" Target="DocumentModel.ClassificationLabel" Category="Contains" />
+    <Link Source="DocumentModel.OfficeArtExtensionList" Target="DocumentModel.Extension&lt;T&gt;" Category="Contains" />
+    <Link Source="DocumentModel.OfficeArtExtensionList" Target="DocumentModel.OfficeArtExtension" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

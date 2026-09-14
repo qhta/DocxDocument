@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Camera settings for 3D effects in drawing elements.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Rotation</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Camera))]
 [DataContract]
 [XmlRoot("Camera", Namespace = "DocumentModel.Drawings")]

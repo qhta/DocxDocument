@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a collection of 3D surface chart extensions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.Surface3DChartExtension</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Surface3DChartExtensionList))]
 [DataContract]
 [XmlRoot("Surface3DChartExtensionList", Namespace = "DocumentModel.Drawings.Charts")]

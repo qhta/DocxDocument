@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the Shape Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.ShapeNonVisualProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Office.ShapeStyle</description></item>
+/// <item><description>DocumentModel.Drawings.Office.TextBody</description></item>
+/// <item><description>DocumentModel.Drawings.Office.Transform2D</description></item>
+/// <item><description>DocumentModel.OfficeArtExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.Shape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Drawings.Office")]

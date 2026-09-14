@@ -1,4 +1,4 @@
-using System.Text;
+﻿using System.Text;
 
 using DocumentModel.Math;
 
@@ -11,6 +11,45 @@ namespace DocumentModel.Wordprocessing;
 ///   A run allows the producer to specify a single set of formatting properties, 
 ///   applying the same information to all the contents of the run. .
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.AnnotationReferenceMark</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Break</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CarriageReturn</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CommentReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ContinuationSeparatorMark</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DayLong</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DayShort</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DeletedFieldCode</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DeletedText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawing</description></item>
+/// <item><description>DocumentModel.Wordprocessing.EmbeddedObject</description></item>
+/// <item><description>DocumentModel.Wordprocessing.EndnoteReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.EndnoteReferenceMark</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FieldChar</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FieldCode</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FootnoteReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FootnoteReferenceMark</description></item>
+/// <item><description>DocumentModel.Wordprocessing.LastRenderedPageBreak</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MonthLong</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MonthShort</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NoBreakHyphen</description></item>
+/// <item><description>DocumentModel.Wordprocessing.PageNumber</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Picture</description></item>
+/// <item><description>DocumentModel.Wordprocessing.PositionalTab</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Ruby</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RunText</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SeparatorMark</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SoftHyphen</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SymbolChar</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TabChar</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleRunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.YearLong</description></item>
+/// <item><description>DocumentModel.Wordprocessing.YearShort</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Run))]
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Wordprocessing")]

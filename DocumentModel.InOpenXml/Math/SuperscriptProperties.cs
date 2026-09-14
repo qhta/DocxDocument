@@ -1,7 +1,13 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties such as ctrlPr that can be stored on the Superscript object.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.SuperscriptProperties))]
 [DataContract]
 [XmlRoot("SuperscriptProperties", Namespace = "DocumentModel.Math")]

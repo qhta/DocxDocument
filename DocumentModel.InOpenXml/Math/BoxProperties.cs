@@ -1,10 +1,17 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies properties of the Box object, for example, 
 ///   whether the Box serves as operator emulator with or without an alignment point, 
 ///   serves as a line break point, or receives the correct spacing for the mathematical differential. 
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Break</description></item>
+/// <item><description>DocumentModel.Math.ControlProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.BoxProperties))]
 [DataContract]
 [XmlRoot("BoxProperties", Namespace = "DocumentModel.Math")]

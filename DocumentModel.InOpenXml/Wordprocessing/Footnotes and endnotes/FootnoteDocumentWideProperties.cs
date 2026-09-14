@@ -1,9 +1,17 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents document-wide properties for footnotes in a WordprocessingML document.
 /// This class provides properties for footnote placement, numbering format, starting value, restart location, and special footnote references, enabling advanced configuration and management of footnote behavior and formatting across the entire document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.FootnoteSeparators</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FootnoteSpecialReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingFormat</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.FootnoteDocumentWideProperties))]
 [DataContract]
 [XmlRoot("FootnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]

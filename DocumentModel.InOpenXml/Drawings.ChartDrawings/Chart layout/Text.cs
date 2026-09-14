@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the Text Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.RichTextBody</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TextData</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Text))]
 [DataContract]
 [XmlRoot("Text", Namespace = "DocumentModel.Drawings.ChartDrawings")]

@@ -1,10 +1,30 @@
-using DocumentModel.Wordprocessing;
+﻿using DocumentModel.Wordprocessing;
 using DocumentModel.Wordprocessing.Vml;
 
 namespace DocumentModel.Vml;
 /// <summary>
 ///   Shape Group.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Arc</description></item>
+/// <item><description>DocumentModel.Vml.ClipPath</description></item>
+/// <item><description>DocumentModel.Vml.Curve</description></item>
+/// <item><description>DocumentModel.Vml.Diagram</description></item>
+/// <item><description>DocumentModel.Vml.Group</description></item>
+/// <item><description>DocumentModel.Vml.ImageFile</description></item>
+/// <item><description>DocumentModel.Vml.Line</description></item>
+/// <item><description>DocumentModel.Vml.Lock</description></item>
+/// <item><description>DocumentModel.Vml.Oval</description></item>
+/// <item><description>DocumentModel.Vml.PolyLine</description></item>
+/// <item><description>DocumentModel.Vml.Rectangle</description></item>
+/// <item><description>DocumentModel.Vml.RoundRectangle</description></item>
+/// <item><description>DocumentModel.Vml.Shape</description></item>
+/// <item><description>DocumentModel.Vml.ShapeType</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Vml.TextWrap</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXV.Group))]
 [DataContract]
 [XmlRoot("Group", Namespace = "DocumentModel.Vml")]

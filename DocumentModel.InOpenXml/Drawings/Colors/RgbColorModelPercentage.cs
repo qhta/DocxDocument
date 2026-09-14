@@ -1,10 +1,43 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents an RGB color using percentage values with optional color transformations.
 /// This is the percentage variant of the RGB color model used in Office Open XML DrawingML, 
 /// allowing colors to be specified as percentage values for red, green, and blue components (0-100%)
 /// with optional modifications like tint, shade, alpha transparency, and hue/saturation/luminance adjustments.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Alpha</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaModulation</description></item>
+/// <item><description>DocumentModel.Drawings.AlphaOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Blue</description></item>
+/// <item><description>DocumentModel.Drawings.BlueModulation</description></item>
+/// <item><description>DocumentModel.Drawings.BlueOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Complement</description></item>
+/// <item><description>DocumentModel.Drawings.Gamma</description></item>
+/// <item><description>DocumentModel.Drawings.Gray</description></item>
+/// <item><description>DocumentModel.Drawings.Green</description></item>
+/// <item><description>DocumentModel.Drawings.GreenModulation</description></item>
+/// <item><description>DocumentModel.Drawings.GreenOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Hue</description></item>
+/// <item><description>DocumentModel.Drawings.HueModulation</description></item>
+/// <item><description>DocumentModel.Drawings.HueOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Inverse</description></item>
+/// <item><description>DocumentModel.Drawings.InverseGamma</description></item>
+/// <item><description>DocumentModel.Drawings.Luminance</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceModulation</description></item>
+/// <item><description>DocumentModel.Drawings.LuminanceOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Red</description></item>
+/// <item><description>DocumentModel.Drawings.RedModulation</description></item>
+/// <item><description>DocumentModel.Drawings.RedOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Saturation</description></item>
+/// <item><description>DocumentModel.Drawings.SaturationModulation</description></item>
+/// <item><description>DocumentModel.Drawings.SaturationOffset</description></item>
+/// <item><description>DocumentModel.Drawings.Shade</description></item>
+/// <item><description>DocumentModel.Drawings.Tint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.RgbColorModelPercentage))]
 [DataContract]
 [XmlRoot("RgbColorModelPercentage", Namespace = "DocumentModel.Drawings")]

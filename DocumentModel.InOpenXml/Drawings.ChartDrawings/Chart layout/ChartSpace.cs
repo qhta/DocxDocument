@@ -1,18 +1,19 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the complete chart space container that encapsulates all chart elements and their configurations.
 /// </summary>
 /// <remarks>
-///   This class defines the root container for a chart drawing
-///   that encompasses the entire chart structure including data sources, visual representation, styling, and
-///   output settings. The chart space serves as the top-level wrapper that combines the chart data configuration,
-///   the chart visualization itself, global styling properties, text formatting, color mappings, format overrides,
-///   print settings, and extensibility support. This provides a complete and self-contained chart package that
-///   can be embedded in Office documents, presentations, and spreadsheets. The chart space coordinates all aspects
-///   of chart creation, rendering, and output, ensuring consistent behavior across different contexts and output
-///   formats. It represents the entire chart object as stored in Office documents, maintaining all information
-///   needed to render, edit, and reproduce the chart accurately.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Chart</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ChartData</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ColorMappingType</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.FormatOverrides</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.PrintSettings</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.ChartSpace))]
 [DataContract]

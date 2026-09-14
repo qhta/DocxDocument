@@ -1,10 +1,18 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a data point in a chart series.
 ///   A data point defines the value, formatting, and visual properties for a single entry in a chart, such as a bar, line, or marker.
 ///   This class allows configuration of index, marker, shape, and additional options for each data point.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Marker</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DataPoint))]
 [DataContract]
 [XmlRoot("DataPoint", Namespace = "DocumentModel.Drawings.Charts")]

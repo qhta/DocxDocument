@@ -1,9 +1,17 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents document-wide properties for endnotes in a WordprocessingML document.
 /// This class provides properties for endnote placement, numbering format, starting value, restart location, and special endnote references, enabling advanced configuration and management of endnote behavior and formatting across the entire document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.EndnoteSeparators</description></item>
+/// <item><description>DocumentModel.Wordprocessing.EndnoteSpecialReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NumberingFormat</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.EndnoteDocumentWideProperties))]
 [DataContract]
 [XmlRoot("EndnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]

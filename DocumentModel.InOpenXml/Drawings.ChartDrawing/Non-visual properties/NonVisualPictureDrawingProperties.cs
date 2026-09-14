@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 ///   Describes non-visual properties for a picture in chart drawings, including resizing preferences, locking options, and extension data.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.PictureLocks</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDCD.NonVisualPictureDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualPictureDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]

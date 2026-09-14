@@ -1,8 +1,23 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the BubbleChartSeries Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.BubbleSize</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ErrorBars</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Trendline</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.XValues</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.YValues</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.BubbleChartSeries))]
 [DataContract]
 [XmlRoot("BubbleChartSeries", Namespace = "DocumentModel.Drawings.Charts")]

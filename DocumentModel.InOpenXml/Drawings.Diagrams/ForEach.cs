@@ -1,8 +1,21 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   For Each.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.Algorithm</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Choose</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Constraints</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ForEach</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.LayoutNode</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.PresentationOf</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.RuleList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Shape</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.ForEach))]
 [DataContract]
 [XmlRoot("ForEach", Namespace = "DocumentModel.Drawings.Diagrams")]

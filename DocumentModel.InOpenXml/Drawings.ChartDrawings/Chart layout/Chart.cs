@@ -1,18 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a complete chart visualization with its associated components.
 /// </summary>
 /// <remarks>
-///   This class defines the top-level container for a chart
-///   drawing that encompasses all the visual and structural elements of a chart. A chart combines a title,
-///   a plot area containing the data visualization and axes, a legend for identifying data series, and
-///   support for custom extensions. This class represents the complete chart object as it appears in
-///   Office documents, providing a unified structure for various chart types including bar charts, line charts,
-///   pie charts, scatter plots, histograms, and more. The chart serves as the root element that coordinates
-///   all chart components and defines their relationships, enabling complex data visualizations with
-///   consistent formatting and layout. Charts can be embedded in documents, presentations, and spreadsheets,
-///   providing powerful data visualization capabilities across the Office suite.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ChartTitle</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Legend</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.PlotArea</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.Chart))]
 [DataContract]

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -6,6 +6,13 @@ namespace DocumentModel.Wordprocessing.Drawings;
 ///   Represents non-visual properties for connector shapes in a WordprocessingML document.
 ///   Provides access to connection locks, start and end connection information, and extension data for connectors, as defined in DrawingML and WordprocessingML schemas.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ConnectionShapeLocks</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDS.NonVisualConnectorProperties))]
 [DataContract]
 [XmlRoot("NonVisualConnectorProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]

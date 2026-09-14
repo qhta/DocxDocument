@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a shape path, including dimensions, fill and stroke options, and path commands for drawing geometry.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ArcTo</description></item>
+/// <item><description>DocumentModel.Drawings.CloseShapePath</description></item>
+/// <item><description>DocumentModel.Drawings.CubicBezierCurveTo</description></item>
+/// <item><description>DocumentModel.Drawings.LineTo</description></item>
+/// <item><description>DocumentModel.Drawings.MoveTo</description></item>
+/// <item><description>DocumentModel.Drawings.QuadraticBezierCurveTo</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Path))]
 [DataContract]
 [XmlRoot("Path", Namespace = "DocumentModel.Drawings")]

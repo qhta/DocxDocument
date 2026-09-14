@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a preset geometry for a shape, including the preset type and optional adjustment values.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.AdjustValueList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.PresetGeometry))]
 [DataContract]
 [XmlRoot("PresetGeometry", Namespace = "DocumentModel.Drawings")]

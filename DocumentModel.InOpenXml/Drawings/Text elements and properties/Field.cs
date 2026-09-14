@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// This element specifies a text field which contains generated text that the application should update periodically.
@@ -7,6 +7,13 @@ namespace DocumentModel.Drawings;
 /// This update type is used so that all applications that did not create this text field can still know what kind of text it should be updated with.
 /// Thus, the new application can then attach an update type to the text field id for continual updating.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ParagraphProperties</description></item>
+/// <item><description>DocumentModel.Drawings.RunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Field))]
 [DataContract]
 [XmlRoot("Field", Namespace = "DocumentModel.Drawings")]

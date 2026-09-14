@@ -1,8 +1,16 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Defines properties for a 3-D shape, including depth, extrusion, contour, material, bevels, and color settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ContourColor</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtrusionColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Shape3D))]
 [DataContract]
 [XmlRoot("Shape3D", Namespace = "DocumentModel.Drawings.Diagrams")]

@@ -1,9 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents sketch style properties for a line in DrawingML, including geometry, sketch type, and seed information for randomized rendering effects.
 ///   Enables advanced visual effects for lines, such as hand-drawn or artistic styles, by configuring geometry and sketch parameters.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.CustomGeometry</description></item>
+/// <item><description>DocumentModel.Drawings.LineSketchTypeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.PresetGeometry</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO21DSS.LineSketchStyleProperties))]
 [DataContract]
 [XmlRoot("LineSketchStyleProperties", Namespace = "DocumentModel.Drawings")]

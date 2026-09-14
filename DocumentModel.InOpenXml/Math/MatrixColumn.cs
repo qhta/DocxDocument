@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies a single column in a matrix.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.MatrixColumnProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.MatrixColumn))]
 [DataContract]
 [XmlRoot("MatrixColumn", Namespace = "DocumentModel.Math")]

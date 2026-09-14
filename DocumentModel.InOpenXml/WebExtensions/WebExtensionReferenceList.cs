@@ -1,7 +1,13 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 /// <summary>
 ///   Defines the WebExtensionReferenceList Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.WebExtensions.WebExtensionStoreReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13WE.WebExtensionReferenceList))]
 [DataContract]
 [XmlRoot("WebExtensionReferenceList", Namespace = "DocumentModel.WebExtensions")]

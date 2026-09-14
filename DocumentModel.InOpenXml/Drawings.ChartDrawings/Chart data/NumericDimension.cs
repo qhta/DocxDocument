@@ -1,9 +1,15 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Defines the NumericDimension Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NumericLevel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.NumericDimension))]
 [DataContract]
 [XmlRoot("NumericDimension", Namespace = "DocumentModel.Drawings.ChartDrawings")]

@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents default text properties for a shape, including shape, body, list, and style settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ShapeStyle</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.TextDefault))]
 [DataContract]
 [XmlRoot("TextDefault", Namespace = "DocumentModel.Drawings")]

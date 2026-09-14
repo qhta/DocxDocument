@@ -1,8 +1,21 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Layout Definition.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.CategoryList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.ColorData</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Description</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.DiagramDefinitionExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.LayoutNode</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.SampleData</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.StyleData</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Title</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.LayoutDefinition))]
 [DataContract]
 [XmlRoot("LayoutDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]

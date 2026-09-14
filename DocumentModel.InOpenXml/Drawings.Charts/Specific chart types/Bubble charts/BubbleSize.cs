@@ -1,7 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents the size values for bubbles in a bubble chart, including references and literals.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumberLiteral</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.NumberReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.BubbleSize))]
 [DataContract]
 [XmlRoot("BubbleSize", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,16 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a frameset definition in a WordprocessingML document.
 /// This class extends <see cref = "ElementCollection{IFramesetItem}"/> and provides properties for advisory information, nested frameset size, splitter properties, and layout, enabling advanced configuration and management of frameset structures within documents.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Frame</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Frameset</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FramesetSplitbar</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Frameset))]
 [DataContract]
 [XmlRoot("Frameset", Namespace = "DocumentModel.Wordprocessing")]

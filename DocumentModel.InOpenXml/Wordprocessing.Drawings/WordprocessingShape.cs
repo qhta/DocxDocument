@@ -1,9 +1,19 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents a shape element within a Wordprocessing document.
 /// This class provides access to visual and non-visual properties, styling, text box information, and linking for shapes embedded in the document.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Drawings.LinkedTextBox</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualConnectorProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ShapeStyle</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.TextBodyProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.TextBoxInfo2</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10WDS.WordprocessingShape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Wordprocessing.Drawings")]

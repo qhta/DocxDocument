@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Algorithm.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.Parameter</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.Algorithm))]
 [DataContract]
 [XmlRoot("Algorithm", Namespace = "DocumentModel.Drawings.Diagrams")]

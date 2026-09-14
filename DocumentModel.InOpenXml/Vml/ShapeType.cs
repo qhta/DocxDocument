@@ -1,4 +1,4 @@
-using DocumentFormat.OpenXml.EMMA;
+﻿using DocumentFormat.OpenXml.EMMA;
 
 using DocumentModel.Wordprocessing;
 using DocumentModel.Wordprocessing.Vml;
@@ -9,6 +9,28 @@ namespace DocumentModel.Vml;
 /// Represents a shape template in a VML drawing, providing properties for styling, positioning, behavior, and embedded content.
 /// This class enables advanced customization and management of VML shapes, including hyperlinks, CSS references, coordinate space, borders, fill, stroke, shadow, text, image data, and more.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Callout</description></item>
+/// <item><description>DocumentModel.Vml.ClipPath</description></item>
+/// <item><description>DocumentModel.Vml.Complex</description></item>
+/// <item><description>DocumentModel.Vml.Extrusion</description></item>
+/// <item><description>DocumentModel.Vml.Fill</description></item>
+/// <item><description>DocumentModel.Vml.Formulas</description></item>
+/// <item><description>DocumentModel.Vml.ImageData</description></item>
+/// <item><description>DocumentModel.Vml.Lock</description></item>
+/// <item><description>DocumentModel.Vml.Path</description></item>
+/// <item><description>DocumentModel.Vml.Shadow</description></item>
+/// <item><description>DocumentModel.Vml.ShapeHandles</description></item>
+/// <item><description>DocumentModel.Vml.SignatureLine</description></item>
+/// <item><description>DocumentModel.Vml.Skew</description></item>
+/// <item><description>DocumentModel.Vml.Stroke</description></item>
+/// <item><description>DocumentModel.Vml.TextBox</description></item>
+/// <item><description>DocumentModel.Vml.TextPath</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Vml.TextWrap</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXV.Shapetype))]
 [DataContract]
 [XmlRoot("ShapeType", Namespace = "DocumentModel.Vml")]

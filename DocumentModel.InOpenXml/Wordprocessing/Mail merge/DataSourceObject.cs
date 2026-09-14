@@ -1,9 +1,19 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents Office Data Source Object (ODSO) settings for mail merge in a WordprocessingML document.
 /// This class provides properties for UDL connection strings, data source table names, file references, delimiters, source types, header row configuration, field mapping, and recipient data references, enabling advanced configuration and management of mail merge data sources.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.FieldMapData</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RecipientDataRef</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RecipientDataReference</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RecipientDataReferences</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SourceReference</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.DataSourceObject))]
 [DataContract]
 [XmlRoot("DataSourceObject", Namespace = "DocumentModel.Wordprocessing")]

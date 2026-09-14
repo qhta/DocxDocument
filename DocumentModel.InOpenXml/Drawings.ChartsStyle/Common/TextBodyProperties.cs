@@ -1,8 +1,19 @@
-namespace DocumentModel.Drawings.ChartsStyle;
+﻿namespace DocumentModel.Drawings.ChartsStyle;
 
 /// <summary>
 /// Describes the properties for formatting and layout of text bodies in chart elements, including rotation, overflow, insets, columns, anchoring, and 3D effects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.FlatText</description></item>
+/// <item><description>DocumentModel.Drawings.NormalAutoFit</description></item>
+/// <item><description>DocumentModel.Drawings.PresetTextWarp</description></item>
+/// <item><description>DocumentModel.Drawings.Scene3DType</description></item>
+/// <item><description>DocumentModel.Drawings.Shape3DType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO13DCS.TextBodyProperties))]
 [DataContract]
 [XmlRoot("TextBodyProperties", Namespace = "DocumentModel.Drawings.ChartsStyle")]

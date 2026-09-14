@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies properties on control characters; that is, object characters that cannot be selected. 
 ///   Examples of control characters are n-ary operators (excluding their limits and bases), 
@@ -7,6 +7,17 @@ namespace DocumentModel.Math;
 ///   The control character inherits its formatting from the paragraph formatting; 
 ///   ControlProperties contains the formatting differences between the control character and the paragraph formatting.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.DeletedMathControl</description></item>
+/// <item><description>DocumentModel.Wordprocessing.InsertedMathControl</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveFromMathControl</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MoveToMathControl</description></item>
+/// <item><description>DocumentModel.Wordprocessing.RunProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableStyleRunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.ControlProperties))]
 [DataContract]
 [DirectAccess]

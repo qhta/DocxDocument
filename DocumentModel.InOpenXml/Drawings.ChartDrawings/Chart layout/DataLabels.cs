@@ -1,21 +1,19 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Represents the collection of data labels and their default settings for a chart series or chart.
 /// </summary>
 /// <remarks>
-///   This class defines the data labels configuration that applies
-///   to a series or entire chart, providing both default formatting settings and individual label definitions.
-///   The DataLabels class serves as a container that establishes default properties (position, number formatting,
-///   styling, text formatting, visibility, and separator) that apply to all labels in the series unless overridden
-///   by individual <see cref = "DataLabel"/> definitions. This hierarchical approach enables efficient label management
-///   where common formatting is defined once at the series level, while specific data points can have customized
-///   labels through the <see cref = "Items"/> collection or suppressed labels through the <see cref = "HiddenDataLabels"/>
-///   collection. This structure supports various labeling strategies: showing labels for all data points with uniform
-///   formatting, showing labels for select data points with custom formatting, or any combination thereof. The default
-///   settings reduce redundancy and simplify label management for charts with many data points, while the individual
-///   label collections provide flexibility for emphasizing or suppressing specific values.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataLabel</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataLabelHidden</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.DataLabelVisibilities</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.NumberFormat</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.DataLabels))]
 [DataContract]

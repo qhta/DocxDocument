@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -6,14 +6,12 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   Represents the title displayed for a chart with positioning and formatting options.
 /// </summary>
 /// <remarks>
-///   This class defines the title element that appears at the
-///   top or other designated position of a chart, providing a descriptive label for the entire visualization.
-///   The chart title includes comprehensive positioning control (side position and alignment), overlay behavior
-///   for space optimization, text content, visual styling through shape properties, text formatting properties,
-///   and support for custom extensions. Chart titles help users quickly understand what the chart represents
-///   and can be positioned flexibly around the chart area. The title can overlay the plot area to save space
-///   or be positioned outside the plot area for clearer separation. Extensive customization options enable
-///   the title to match the chart's overall design while maintaining readability and visual hierarchy.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.ShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.Text</description></item>
+/// <item><description>DocumentModel.Drawings.ChartDrawings.TxPrTextBody</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.ChartTitle))]
 [DataContract]

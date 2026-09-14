@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents properties for a live feed in DrawingML, including background formatting and extension data for advanced video or dynamic content scenarios.
 ///   Enables configuration of live video backgrounds and extensibility for additional live feed features in Office documents.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.LiveFeedBackgroundProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO21DL.LiveFeedProperties))]
 [DataContract]
 [XmlRoot("LiveFeedProperties", Namespace = "DocumentModel.Drawings")]

@@ -1,9 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties for a frameset splitter in a WordprocessingML document.
 /// This class provides properties for splitter width, color, border visibility, and border style, enabling advanced customization of the appearance and behavior of frameset splitters within document layouts.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.WordColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.FramesetSplitbar))]
 [DataContract]
 [XmlRoot("FramesetSplitbar", Namespace = "DocumentModel.Wordprocessing")]

@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Defines the DisplayUnits Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.DisplayUnitsLabel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DisplayUnits))]
 [DataContract]
 [XmlRoot("DisplayUnits", Namespace = "DocumentModel.Drawings.Charts")]

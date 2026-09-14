@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents base data for a string data source type.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringPoint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StringDataType))]
 [DataContract]
 [XmlRoot("StringDataType", Namespace = "DocumentModel.Drawings.Charts")]

@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the TxPrTextBody Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BodyProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Paragraph</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.TxPrTextBody))]
 [DataContract]
 [XmlRoot("TxPrTextBody", Namespace = "DocumentModel.Drawings.ChartDrawings")]

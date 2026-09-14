@@ -1,9 +1,17 @@
-namespace DocumentModel.Drawings.Pictures;
+﻿namespace DocumentModel.Drawings.Pictures;
 
 /// <summary>
 ///   Represents a picture fill in DrawingML, providing configuration for image-based fills in shapes and graphical elements.
 ///   Supports DPI settings, rotation, image source, cropping, tiling, and stretching for advanced picture fill effects.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Blip</description></item>
+/// <item><description>DocumentModel.Drawings.Stretch</description></item>
+/// <item><description>DocumentModel.Drawings.Tile</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDP.BlipFill))]
 [DataContract]
 [XmlRoot("BlipFill", Namespace = "DocumentModel.Drawings.Pictures")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a text run, including character properties and the text string.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.RunProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Run))]
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Drawings")]

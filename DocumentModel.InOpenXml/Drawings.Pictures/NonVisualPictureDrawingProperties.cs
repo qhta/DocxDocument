@@ -1,7 +1,14 @@
-namespace DocumentModel.Drawings.Pictures;
+﻿namespace DocumentModel.Drawings.Pictures;
 /// <summary>
 ///   Non-Visual Picture Drawing Properties.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.NonVisualPicturePropertiesExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.PictureLocks</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDP.NonVisualPictureDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualPictureDrawingProperties", Namespace = "DocumentModel.Drawings.Pictures")]

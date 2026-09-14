@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DirectedGraph xmlns="http://schemas.microsoft.com/vs/2009/dgml">
+  <Nodes>
+    <Node Id="DocumentModel.Drawings.AlphaBiLevel" Label="DocumentModel.Drawings.AlphaBiLevel" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaInverse" Label="DocumentModel.Drawings.AlphaInverse" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaModulationEffect" Label="DocumentModel.Drawings.AlphaModulationEffect" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaModulationFixed" Label="DocumentModel.Drawings.AlphaModulationFixed" Category="External" />
+    <Node Id="DocumentModel.Drawings.AlphaReplace" Label="DocumentModel.Drawings.AlphaReplace" Category="External" />
+    <Node Id="DocumentModel.Drawings.BiLevel" Label="DocumentModel.Drawings.BiLevel" Category="External" />
+    <Node Id="DocumentModel.Drawings.BlipExtensionList" Label="DocumentModel.Drawings.BlipExtensionList" Category="External" />
+    <Node Id="DocumentModel.Drawings.Blur" Label="DocumentModel.Drawings.Blur" Category="External" />
+    <Node Id="DocumentModel.Drawings.ColorChange" Label="DocumentModel.Drawings.ColorChange" Category="External" />
+    <Node Id="DocumentModel.Drawings.ColorReplacement" Label="DocumentModel.Drawings.ColorReplacement" Category="External" />
+    <Node Id="DocumentModel.Drawings.Duotone" Label="DocumentModel.Drawings.Duotone" Category="External" />
+    <Node Id="DocumentModel.Drawings.FillOverlay" Label="DocumentModel.Drawings.FillOverlay" Category="External" />
+    <Node Id="DocumentModel.Drawings.Grayscale" Label="DocumentModel.Drawings.Grayscale" Category="External" />
+    <Node Id="DocumentModel.Drawings.Hsl" Label="DocumentModel.Drawings.Hsl" Category="External" />
+    <Node Id="DocumentModel.Drawings.LuminanceEffect" Label="DocumentModel.Drawings.LuminanceEffect" Category="External" />
+    <Node Id="DocumentModel.Drawings.TintEffect" Label="DocumentModel.Drawings.TintEffect" Category="External" />
+    <Node Id="DocumentModel.WebExtensions.Snapshot" Label="DocumentModel.WebExtensions.Snapshot" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtension" Label="DocumentModel.WebExtensions.WebExtension" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionBinding" Label="DocumentModel.WebExtensions.WebExtensionBinding" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionBindingList" Label="DocumentModel.WebExtensions.WebExtensionBindingList" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionProperty" Label="DocumentModel.WebExtensions.WebExtensionProperty" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionPropertyBag" Label="DocumentModel.WebExtensions.WebExtensionPropertyBag" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionReferenceList" Label="DocumentModel.WebExtensions.WebExtensionReferenceList" Category="InNamespace" />
+    <Node Id="DocumentModel.WebExtensions.WebExtensionStoreReference" Label="DocumentModel.WebExtensions.WebExtensionStoreReference" Category="InNamespace" />
+  </Nodes>
+  <Links>
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.AlphaBiLevel" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.AlphaInverse" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.AlphaModulationEffect" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.AlphaModulationFixed" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.AlphaReplace" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.BiLevel" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.BlipExtensionList" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.Blur" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.ColorChange" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.ColorReplacement" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.Duotone" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.FillOverlay" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.Grayscale" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.Hsl" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.LuminanceEffect" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.Snapshot" Target="DocumentModel.Drawings.TintEffect" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtension" Target="DocumentModel.WebExtensions.Snapshot" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtension" Target="DocumentModel.WebExtensions.WebExtensionBindingList" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtension" Target="DocumentModel.WebExtensions.WebExtensionPropertyBag" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtension" Target="DocumentModel.WebExtensions.WebExtensionReferenceList" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtension" Target="DocumentModel.WebExtensions.WebExtensionStoreReference" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtensionBindingList" Target="DocumentModel.WebExtensions.WebExtensionBinding" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtensionPropertyBag" Target="DocumentModel.WebExtensions.WebExtensionProperty" Category="Contains" />
+    <Link Source="DocumentModel.WebExtensions.WebExtensionReferenceList" Target="DocumentModel.WebExtensions.WebExtensionStoreReference" Category="Contains" />
+  </Links>
+  <Categories>
+    <Category Id="Contains" Label="Contains" />
+    <Category Id="InNamespace" Label="In Namespace" />
+    <Category Id="External" Label="External Child" />
+  </Categories>
+  <Styles>
+    <Style TargetType="Node" GroupLabel="In Namespace" ValueLabel="True">
+      <Condition Expression="HasCategory('InNamespace')" />
+      <Setter Property="Background" Value="#FFBFEFFF" />
+    </Style>
+    <Style TargetType="Node" GroupLabel="External Child" ValueLabel="True">
+      <Condition Expression="HasCategory('External')" />
+      <Setter Property="Background" Value="#FFF4F4F4" />
+    </Style>
+  </Styles>
+</DirectedGraph>

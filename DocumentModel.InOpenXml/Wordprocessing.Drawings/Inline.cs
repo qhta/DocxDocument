@@ -1,10 +1,17 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 ///   Represents an inline shape (picture, diagram, etc.) within the text flow.
 /// </summary>
 /// <remarks>
-///   Inline shapes flow with surrounding text like characters, as opposed to
-///   floating shapes which can be positioned independently.
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawing.NonVisualGraphicFrameDrawingProperties</description></item>
+/// <item><description>DocumentModel.Drawings.EffectExtent</description></item>
+/// <item><description>DocumentModel.Drawings.Extent</description></item>
+/// <item><description>DocumentModel.Drawings.Graphic</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.DocProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualGraphicFrameDrawingProperties</description></item>
+/// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDW.Inline))]
 [DataContract]

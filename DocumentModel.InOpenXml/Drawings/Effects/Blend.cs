@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a blend effect, allowing the combination of effects using a specified blend mode.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.EffectContainer</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Blend))]
 [DataContract]
 [XmlRoot("Blend", Namespace = "DocumentModel.Drawings")]

@@ -1,8 +1,14 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the properties of the math run r.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Break</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.RunProperties))]
 [DataContract]
 [XmlRoot("RunProperties", Namespace = "DocumentModel.Math")]

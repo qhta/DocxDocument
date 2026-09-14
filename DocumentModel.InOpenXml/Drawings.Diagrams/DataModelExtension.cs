@@ -1,9 +1,15 @@
-using DocumentModel.Drawings.Office;
+﻿using DocumentModel.Drawings.Office;
 
 namespace DocumentModel.Drawings;
 /// <summary>
 ///   Defines the DataModelExtension class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.DataModelExtensionBlock</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.DataModelExtension))]
 [DataContract]
 [XmlRoot("DataModelExtension", Namespace = "DocumentModel.Drawings")]

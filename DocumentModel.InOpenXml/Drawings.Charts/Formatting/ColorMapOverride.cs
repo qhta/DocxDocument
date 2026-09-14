@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents a mechanism to override color assignments in a chart.
 ///   This class allows mapping specific theme colors (like Background1, Text1, Accents) to new color scheme indices.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.ColorMapOverride))]
 [DataContract]
 [XmlRoot("ColorMapOverride", Namespace = "DocumentModel.Drawings.Charts")]

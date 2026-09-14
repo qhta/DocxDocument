@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Defines the SampleDataType Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.DataModel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.SampleDataType))]
 [DataContract]
 [XmlRoot("SampleDataType", Namespace = "DocumentModel.Drawings.Diagrams")]

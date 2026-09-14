@@ -1,10 +1,24 @@
-namespace DocumentModel.Wordprocessing.Vml;
+﻿namespace DocumentModel.Wordprocessing.Vml;
 using DocumentModel.Vml;
 
 /// <summary>
 /// Represents the base definition for a picture bullet in a WordprocessingML document.
 /// This class provides properties for various VML shapes and image elements that can be used as the visual representation of a picture bullet, enabling advanced customization of list bullets using images and vector graphics.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Group</description></item>
+/// <item><description>DocumentModel.Vml.ImageFile</description></item>
+/// <item><description>DocumentModel.Vml.Line</description></item>
+/// <item><description>DocumentModel.Vml.Oval</description></item>
+/// <item><description>DocumentModel.Vml.PolyLine</description></item>
+/// <item><description>DocumentModel.Vml.Rectangle</description></item>
+/// <item><description>DocumentModel.Vml.RoundRectangle</description></item>
+/// <item><description>DocumentModel.Vml.Shape</description></item>
+/// <item><description>DocumentModel.Vml.ShapeType</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.PictureBulletBase))]
 [DataContract]
 [XmlRoot("PictureBulletBase", Namespace = "DocumentModel.Wordprocessing.Vml")]

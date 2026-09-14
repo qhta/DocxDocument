@@ -1,7 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// A specific color type that represents a scheme color definition, which is used to define colors based on a color scheme in drawing elements. This class serves as a base for specific scheme color definitions that can be used in themes and color schemes within the document model. It allows for the representation of colors that are defined by a scheme, enabling consistent color usage across different drawing elements that reference the same scheme color definition.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.HslColor</description></item>
+/// <item><description>DocumentModel.Drawings.PresetColor</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelHex</description></item>
+/// <item><description>DocumentModel.Drawings.RgbColorModelPercentage</description></item>
+/// <item><description>DocumentModel.Drawings.SystemColor</description></item>
+/// </list>
+/// </remarks>
 [DataContract]
 [XmlRoot("SchemeColorDef", Namespace = "DocumentModel.Drawings")]
 [OpenXmlType(typeof(DXD.Color2Type))]

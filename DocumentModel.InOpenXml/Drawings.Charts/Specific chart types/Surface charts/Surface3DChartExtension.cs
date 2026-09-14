@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents an extension for a 3D surface chart, providing additional series filtering capabilities.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.FilteredSurfaceSeries</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.Surface3DChartExtension))]
 [DataContract]
 [XmlRoot("Surface3DChartExtension", Namespace = "DocumentModel.Drawings.Charts")]

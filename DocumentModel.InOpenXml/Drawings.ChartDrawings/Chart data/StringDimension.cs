@@ -1,9 +1,15 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Defines the StringDimension Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ChartDrawings.StringLevel</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO16DCD.StringDimension))]
 [DataContract]
 [XmlRoot("StringDimension", Namespace = "DocumentModel.Drawings.ChartDrawings")]

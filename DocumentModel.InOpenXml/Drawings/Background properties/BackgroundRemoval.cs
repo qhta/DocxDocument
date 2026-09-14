@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents background removal properties, including marquee boundaries and collections of foreground and background marks for image processing.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BackgroundMark</description></item>
+/// <item><description>DocumentModel.Drawings.ForegroundMark</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10D.BackgroundRemoval))]
 [DataContract]
 [XmlRoot("BackgroundRemoval", Namespace = "DocumentModel.Drawings")]

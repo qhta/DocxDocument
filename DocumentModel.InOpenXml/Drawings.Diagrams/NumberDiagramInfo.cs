@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Defines the NumberDiagramInfo Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.DiagramAutoBullet</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO19DD1.NumberDiagramInfo))]
 [DataContract]
 [XmlRoot("NumberDiagramInfo", Namespace = "DocumentModel.Drawings.Diagram1")]

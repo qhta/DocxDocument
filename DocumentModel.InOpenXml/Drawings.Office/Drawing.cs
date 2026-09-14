@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the Drawing Class.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Office.ShapeTree</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXOD.Drawing))]
 [DataContract]
 [XmlRoot("Drawing", Namespace = "DocumentModel.Drawings.Office")]

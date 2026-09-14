@@ -1,8 +1,17 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   GroupStyle Label.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Diagrams.Scene3D</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Shape3D</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.Style</description></item>
+/// <item><description>DocumentModel.Drawings.Diagrams.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDD.StyleLabel))]
 [DataContract]
 [XmlRoot("StyleLabel", Namespace = "DocumentModel.Drawings.Diagrams")]

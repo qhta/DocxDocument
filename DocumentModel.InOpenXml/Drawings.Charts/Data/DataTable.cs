@@ -1,10 +1,17 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a data table displayed within a chart.
 ///   A data table shows the underlying data values in a grid format below the chart, providing a clear view of the data used to generate the chart.
 ///   This class allows configuration of border visibility, legend keys, and visual properties for the data table.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.TextProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.DataTable))]
 [DataContract]
 [XmlRoot("DataTable", Namespace = "DocumentModel.Drawings.Charts")]

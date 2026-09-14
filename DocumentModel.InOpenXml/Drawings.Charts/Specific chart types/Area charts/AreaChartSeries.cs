@@ -1,23 +1,20 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a series in an area chart, including values, formatting, and data point configuration.
 /// </summary>
-///<remarks>
-/// <para>The following table lists the possible child types:</para>
+/// <remarks>
+/// Possible child DocumentModel classes:
 /// <list type="bullet">
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ChartShapeProperties"/> <c>&lt;c:spPr&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.AreaSerExtensionList"/> <c>&lt;c:extLst&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.CategoryAxisData"/> <c>&lt;c:cat&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.DataLabels"/> <c>&lt;c:dLbls&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.DataPoint"/> <c>&lt;c:dPt&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.ErrorBars"/> <c>&lt;c:errBars&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Values"/> <c>&lt;c:val&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.PictureOptions"/> <c>&lt;c:pictureOptions&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.SeriesText"/> <c>&lt;c:tx&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Trendline"/> <c>&lt;c:trendline&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Index"/> <c>&lt;c:idx&gt;</c></description></item>
-///   <item><description><see cref="T:DocumentFormat.OpenXml.Drawing.Charts.Order"/> <c>&lt;c:order&gt;</c></description></item>
+/// <item><description>DocumentModel.Drawings.Charts.CategoryAxisData</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ChartShapeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataLabels</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.DataPoint</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.ErrorBars</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.PictureOptions</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.SeriesText</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Trendline</description></item>
+/// <item><description>DocumentModel.Drawings.Charts.Values</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXDC.AreaChartSeries))]

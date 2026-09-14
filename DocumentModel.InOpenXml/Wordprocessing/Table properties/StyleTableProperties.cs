@@ -1,8 +1,15 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents style table properties for a table in a Wordprocessing document.
 /// This class provides properties for row and column band sizes, enabling advanced table styling and formatting options.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.Shading</description></item>
+/// <item><description>DocumentModel.Wordprocessing.TableBorders</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.StyleTableProperties))]
 [DataContract]
 [XmlRoot("StyleTableProperties", Namespace = "DocumentModel.Wordprocessing")]

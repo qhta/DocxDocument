@@ -1,8 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a theme, including its name, identifier, theme elements, object defaults, color schemes, custom colors, and extension lists.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.CustomColorList</description></item>
+/// <item><description>DocumentModel.Drawings.ExtraColorSchemeList</description></item>
+/// <item><description>DocumentModel.Drawings.ObjectDefaults</description></item>
+/// <item><description>DocumentModel.Drawings.OfficeStyleSheetExtensionList</description></item>
+/// <item><description>DocumentModel.Drawings.ThemeElements</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.Theme))]
 [DataContract]
 [XmlRoot("Theme", Namespace = "DocumentModel.Drawings")]

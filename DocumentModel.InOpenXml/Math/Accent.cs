@@ -1,9 +1,16 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the accent function, consisting of a base and a combining diacritical mark. 
 ///   If AccentProperties is omitted, the default accent is U+0302 (COMBINING CIRCUMFLEX ACCENT).
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.AccentProperties</description></item>
+/// <item><description>DocumentModel.Math.Base</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Accent))]
 [DataContract]
 [XmlRoot("Accent", Namespace = "DocumentModel.Math")]

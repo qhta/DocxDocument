@@ -1,8 +1,15 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 ///   Represents the Office 2010+ advanced shadow effect for text runs in WordprocessingML documents.
 ///   This class provides comprehensive shadow effect capabilities, including blur, distance, direction, scaling, skewing, alignment, and color options, enabling sophisticated shadow rendering for text.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Wordprocessing.RgbColorHex</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SchemeColor</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.Shadow))]
 [DataContract]
 [XmlRoot("Shadow", Namespace = "DocumentModel.Wordprocessing.Drawings")]

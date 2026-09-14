@@ -1,9 +1,18 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents the properties for a gradient fill applied to a drawing element in a Wordprocessing document.
 /// This class provides configuration for gradient stops, linear shading, and path shading, enabling advanced gradient effects and color transitions.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.LinearShadeProperties</description></item>
+/// <item><description>DocumentModel.Drawings.PathShadeProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.LinearShadeProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.PathShadeProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO10W.GradientFillProperties))]
 [DataContract]
 [XmlRoot("GradientFillProperties", Namespace = "DocumentModel.Drawings")]

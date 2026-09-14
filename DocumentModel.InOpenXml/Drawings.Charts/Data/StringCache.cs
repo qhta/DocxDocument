@@ -1,9 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a cache of string values for a chart data source.
 ///   This class stores the number of points, the actual string points, and any extension data associated with the string cache.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.StringPoint</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.StringCache))]
 [DataContract]
 [XmlRoot("StringCache", Namespace = "DocumentModel.Drawings.Charts")]

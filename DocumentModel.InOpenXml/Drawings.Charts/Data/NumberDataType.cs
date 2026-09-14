@@ -1,8 +1,14 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents base data for a numeric data source type.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.Charts.NumericPoints</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXDC.NumberDataType))]
 [DataContract]
 [XmlRoot("NumberDataType", Namespace = "DocumentModel.Drawings.Charts")]

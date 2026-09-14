@@ -1,7 +1,16 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents background properties for a live feed, including normal, removed, blur, custom, and extension settings.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.BackgroundBlurProperties</description></item>
+/// <item><description>DocumentModel.Drawings.BackgroundCustomProperties</description></item>
+/// <item><description>DocumentModel.Drawings.BackgroundNormalProperties</description></item>
+/// <item><description>DocumentModel.Drawings.BackgroundRemovedProperties</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXO21DL.LiveFeedBackgroundProperties))]
 [DataContract]
 [XmlRoot("LiveFeedBackgroundProperties", Namespace = "DocumentModel.Drawings")]

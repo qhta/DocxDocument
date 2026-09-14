@@ -1,8 +1,14 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Rule Set.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Rule</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.Rules))]
 [OpenXmlItem(typeof(DXVO.Rule))]
 [DataContract]

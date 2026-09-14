@@ -1,10 +1,18 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the fraction object, consisting of a numerator and denominator separated by a fraction bar. 
 ///   The fraction bar can be horizontal or diagonal, depending on the fraction properties. 
 ///   The fraction object is also used to represent the stack function, which places one element above another, with no fraction bar. .
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Math.Denominator</description></item>
+/// <item><description>DocumentModel.Math.FractionProperties</description></item>
+/// <item><description>DocumentModel.Math.Numerator</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXM.Fraction))]
 [DataContract]
 [XmlRoot("Fraction", Namespace = "DocumentModel.Math")]

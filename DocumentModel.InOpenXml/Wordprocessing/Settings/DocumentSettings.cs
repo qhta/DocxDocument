@@ -1,10 +1,41 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Specifies all document-level properties that affect the handling, behavior, and appearance of the current Wordprocessing document.
 ///   Provides access to settings for proofing, borders, custom XML, templates, protection, printing, captions, compatibility, styles, and more.
 ///   Enables advanced configuration and management of Wordprocessing document features.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomXml.SchemaLibrary</description></item>
+/// <item><description>DocumentModel.Math.MathProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ActiveWritingStyle</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ActiveWritingStyles</description></item>
+/// <item><description>DocumentModel.Wordprocessing.AttachedSchema</description></item>
+/// <item><description>DocumentModel.Wordprocessing.AttachedSchemas</description></item>
+/// <item><description>DocumentModel.Wordprocessing.AttachedTemplate</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Captions</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ColorSchemeMapping</description></item>
+/// <item><description>DocumentModel.Wordprocessing.CompatibilitySettings</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DocumentProtection</description></item>
+/// <item><description>DocumentModel.Wordprocessing.DocumentVariables</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ReadModeInkLockDown</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ShapeDefaults</description></item>
+/// <item><description>DocumentModel.Wordprocessing.EndnoteDocumentWideProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.FootnoteDocumentWideProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.MailMerge</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NoLineBreaksAfterKinsoku</description></item>
+/// <item><description>DocumentModel.Wordprocessing.NoLineBreaksBeforeKinsoku</description></item>
+/// <item><description>DocumentModel.Wordprocessing.ProofState</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Rsids</description></item>
+/// <item><description>DocumentModel.Wordprocessing.SaveThroughXslt</description></item>
+/// <item><description>DocumentModel.Wordprocessing.StylePaneFormatFilter</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Vml.HeaderShapeDefaults</description></item>
+/// <item><description>DocumentModel.Wordprocessing.WriteProtection</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Zoom</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXW.Settings))]
 [DataContract]
 [XmlRoot("DocumentSettings", Namespace = "DocumentModel.Wordprocessing")]

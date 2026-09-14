@@ -1,8 +1,24 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   New Shape Defaults.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Vml.Callout</description></item>
+/// <item><description>DocumentModel.Vml.ColorMenu</description></item>
+/// <item><description>DocumentModel.Vml.ColorMostRecentlyUsed</description></item>
+/// <item><description>DocumentModel.Vml.Extrusion</description></item>
+/// <item><description>DocumentModel.Vml.Fill</description></item>
+/// <item><description>DocumentModel.Vml.ImageData</description></item>
+/// <item><description>DocumentModel.Vml.Lock</description></item>
+/// <item><description>DocumentModel.Vml.Shadow</description></item>
+/// <item><description>DocumentModel.Vml.Skew</description></item>
+/// <item><description>DocumentModel.Vml.Stroke</description></item>
+/// <item><description>DocumentModel.Vml.TextBox</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXVO.ShapeDefaults))]
 [DataContract]
 [XmlRoot("ShapeDefaults", Namespace = "DocumentModel.Vml")]

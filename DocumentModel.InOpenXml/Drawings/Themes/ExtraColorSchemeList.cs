@@ -1,7 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a collection of extra color schemes for use in document themes.
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.Drawings.ExtraColorScheme</description></item>
+/// </list>
+/// </remarks>
 [OpenXmlType(typeof(DXD.ExtraColorSchemeList))]
 [DataContract]
 [XmlRoot("ExtraColorSchemeList", Namespace = "DocumentModel.Drawings")]

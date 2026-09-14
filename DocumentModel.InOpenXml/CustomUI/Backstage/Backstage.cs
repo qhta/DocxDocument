@@ -1,10 +1,17 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Backstage Class.</para>
 /// <para>This class is available in Office 2010 and above.</para>
 /// <para>When the object is serialized out as xml, it's qualified name is mso14:backstage.</para>
 /// </summary>
+/// <remarks>
+/// Possible child DocumentModel classes:
+/// <list type="bullet">
+/// <item><description>DocumentModel.CustomUI.BackstageFastCommandButton</description></item>
+/// <item><description>DocumentModel.CustomUI.BackstageTab</description></item>
+/// </list>
+/// </remarks>
 /// <remark>
 /// <para>The following table lists the possible child types:</para>
 /// <list type="bullet">
