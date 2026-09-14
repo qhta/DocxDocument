@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagram1;
+namespace DocumentModel.Drawings.Diagrams;
 /// <summary>
 ///   Defines the NumberDiagramInfoList Class.
 /// </summary>

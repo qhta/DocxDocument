@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Office.OEmbed;
+namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the OEmbedShared Class.

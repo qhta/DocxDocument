@@ -844,46 +844,46 @@ public partial class Rectangle: ModelElement<DXV.Rectangle>, IEmbeddedObjectCont
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? TopBorder
+  public DMWV.Border? TopBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
     set => SetProperty(ref _TopBorder, value);
   }
-  private Border? _TopBorder;
+  private DMWV.Border? _TopBorder;
 
   /// <summary>
   ///   Specifies the bottom border definition.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? BottomBorder
+  public DMWV.Border? BottomBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
     set => SetProperty(ref _BottomBorder, value);
   }
-  private Border? _BottomBorder;
+  private DMWV.Border? _BottomBorder;
 
   /// <summary>
   ///   Specifies the left border definition.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? LeftBorder
+  public DMWV.Border? LeftBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
     set => SetProperty(ref _LeftBorder, value);
   }
-  private Border? _LeftBorder;
+  private DMWV.Border? _LeftBorder;
 
   /// <summary>
   ///   Specifies the right border definition.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? RightBorder
+  public DMWV.Border? RightBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
     set => SetProperty(ref _RightBorder, value);
   }
-  private Border? _RightBorder;
+  private DMWV.Border? _RightBorder;
 }

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Office.ScriptLink;
+namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the ScriptLink Class.

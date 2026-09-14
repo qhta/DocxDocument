@@ -1,6 +1,6 @@
-using DocumentModel.Drawings.Office.OEmbed;
+using DocumentModel.Drawings.Office;
 using DocumentModel.Drawings.SVG;
-using DocumentModel.Wordprocessing.OEmbed;
+using DocumentModel.Wordprocessing;
 
 namespace DocumentModel.Drawings;
 

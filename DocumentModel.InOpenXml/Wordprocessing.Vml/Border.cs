@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+namespace DocumentModel.Wordprocessing.Vml;
 
 /// <summary>
 /// Represents a border type definition in a WordprocessingML document.

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Office.ScriptLink;
+using DocumentModel.Drawings.Office;
 
 namespace DocumentModel.Drawings;
 /// <summary>

@@ -871,48 +871,48 @@ public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectCont
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? TopBorder
+  public DMWV.Border? TopBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
     set => SetProperty(ref _TopBorder, value);
   }
-  private Border? _TopBorder;
+  private DMWV.Border? _TopBorder;
 
   /// <summary>
   /// Bottom border type for the shape.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? BottomBorder
+  public DMWV.Border? BottomBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
     set => SetProperty(ref _BottomBorder, value);
   }
-  private Border? _BottomBorder;
+  private DMWV.Border? _BottomBorder;
 
   /// <summary>
   /// Left border type for the shape.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? LeftBorder
+  public DMWV.Border? LeftBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
     set => SetProperty(ref _LeftBorder, value);
   }
-  private Border? _LeftBorder;
+  private DMWV.Border? _LeftBorder;
 
   /// <summary>
   /// Right border type for the shape.
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXVW.BorderType))]
-  public Border? RightBorder
+  public DMWV.Border? RightBorder
   {
-    get => GetElement<Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
+    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
     set => SetProperty(ref _RightBorder, value);
   }
-  private Border? _RightBorder;
+  private DMWV.Border? _RightBorder;
 
   /// <summary>
   /// Complex element for the shape, specifying advanced formatting or behavior.

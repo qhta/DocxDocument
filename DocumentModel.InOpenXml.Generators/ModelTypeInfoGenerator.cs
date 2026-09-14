@@ -42,6 +42,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         uniqueSymbols.Add(symbol);
     }
 
+    var documentModelToOpenXmlMappings = GetDocumentModelToOpenXmlMappings(uniqueSymbols);
+
     var source = new StringBuilder();
     source.AppendLine("#nullable enable");
     source.AppendLine("using System.Collections.Generic;");
@@ -234,6 +236,72 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("}");
 
     context.AddSource("GeneratedModelTypeInfoRegistrar.g.cs", source.ToString());
+    context.AddSource("DocumentModel2OpenXmlMapping.g.cs", BuildDocumentModelToOpenXmlMappingSource(documentModelToOpenXmlMappings));
+  }
+
+  private static List<(string ModelType, string OpenXmlType)> GetDocumentModelToOpenXmlMappings(IEnumerable<INamedTypeSymbol> symbols)
+  {
+    var mappings = new HashSet<(string ModelType, string OpenXmlType)>();
+
+    foreach (var typeSymbol in symbols)
+    {
+      foreach (var attribute in typeSymbol.GetAttributes())
+      {
+        if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlTypeAttribute"))
+          continue;
+
+        if (attribute.ConstructorArguments.Length == 0)
+          continue;
+
+        if (attribute.ConstructorArguments[0].Value is not ITypeSymbol openXmlTypeSymbol)
+          continue;
+
+        var modelType = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+        var openXmlType = openXmlTypeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+        mappings.Add((modelType, openXmlType));
+      }
+    }
+
+    return mappings.OrderBy(item => item.ModelType).ThenBy(item => item.OpenXmlType).ToList();
+  }
+
+  private static string BuildDocumentModelToOpenXmlMappingSource(IEnumerable<(string ModelType, string OpenXmlType)> mappings)
+  {
+    var source = new StringBuilder();
+    source.AppendLine("#nullable enable");
+    source.AppendLine("using System.Collections.Generic;");
+    source.AppendLine("using System.IO;");
+    source.AppendLine("using System.Text;");
+    source.AppendLine();
+    source.AppendLine("namespace DocumentModel.Generated;");
+    source.AppendLine();
+    source.AppendLine("internal static class DocumentModel2OpenXmlMapping");
+    source.AppendLine("{");
+    source.AppendLine("  internal static IReadOnlyList<(string DocumentModelType, string OpenXmlType)> Items { get; } =");
+    source.AppendLine("    new (string DocumentModelType, string OpenXmlType)[]");
+    source.AppendLine("    {");
+
+    foreach (var (modelType, openXmlType) in mappings)
+      source.AppendLine($"      (\"{Escape(modelType)}\", \"{Escape(openXmlType)}\"),");
+
+    source.AppendLine("    };");
+    source.AppendLine();
+    source.AppendLine("  internal static void WriteCsv(string filePath)");
+    source.AppendLine("  {");
+    source.AppendLine("    using var writer = new StreamWriter(filePath, false, new UTF8Encoding(encoderShouldEmitUTF8Identifier: true));");
+    source.AppendLine("    writer.WriteLine(\"DocumentModelType,OpenXmlType\");");
+    source.AppendLine("    foreach (var item in Items)");
+    source.AppendLine("    {");
+    source.AppendLine("      writer.Write('\"' + EscapeCsv(item.DocumentModelType) + '\"');");
+    source.AppendLine("      writer.Write(',');");
+    source.AppendLine("      writer.Write('\"' + EscapeCsv(item.OpenXmlType) + '\"');");
+    source.AppendLine("      writer.WriteLine();");
+    source.AppendLine("    }");
+    source.AppendLine("  }");
+    source.AppendLine();
+    source.AppendLine("  private static string EscapeCsv(string value) => value.Replace(((char)34).ToString(), new string((char)34, 2));");
+    source.AppendLine("}");
+    return source.ToString();
   }
 
   /// <summary>
