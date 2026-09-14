@@ -5,7 +5,7 @@ namespace DocumentModel.InOpenXml.Test;
 /// <summary>
 /// Provides comprehensive serialization tests for <see cref="DocumentModel.DocumentProperties"/>.
 /// </summary>
-public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties>
+public class DocumentPropertiesTest : _AbstractModelTestClass<DMDPR.DocumentProperties>
 {
   /// <summary>
   /// Now runs only selected tests for <see cref="DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
@@ -21,9 +21,9 @@ public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties
   /// Creates a new instance of <see cref="DocumentProperties"/> populated with sample data for testing purposes.
   /// </summary>
   /// <returns></returns>
-  protected override DocumentProperties CreateSampleData()
+  protected override DMDPR.DocumentProperties CreateSampleData()
   {
-    var DocumentProperties = new DocumentProperties();
+    var DocumentProperties = new DMDPR.DocumentProperties();
     TestHelper.PopulateTestData(DocumentProperties.BuiltInProperties);
     TestHelper.PopulateTestData(DocumentProperties.CustomProperties);
     return DocumentProperties;
@@ -35,7 +35,7 @@ public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties
   /// <param name="document">The document to update with new built-in properties.</param>
   /// <param name="data">The built-in properties to apply to the document.</param>
   /// <returns>The updated built-in properties after applying changes to the document.</returns>
-  protected override DocumentProperties UpdateDataInDocument(Document document, DocumentProperties data)
+  protected override DMDPR.DocumentProperties UpdateDataInDocument(Document document, DMDPR.DocumentProperties data)
   {
     TestHelper.UpdateTestData(data.BuiltInProperties);
     TestHelper.UpdateTestData(data.CustomProperties);
@@ -48,7 +48,7 @@ public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties
   /// <param name="document">The document to update with new built-in properties.</param>
   /// <param name="data">The built-in properties to apply to the document.</param>
   /// <returns>The updated built-in properties after applying changes to the document.</returns>
-  protected override DocumentProperties SetDataToDocument(Document document, DocumentProperties data)
+  protected override DMDPR.DocumentProperties SetDataToDocument(Document document, DMDPR.DocumentProperties data)
   {
     document.DocumentProperties = data;
     return document.DocumentProperties;
@@ -59,7 +59,7 @@ public class DocumentPropertiesTest : _AbstractModelTestClass<DocumentProperties
   /// </summary>
   /// <param name="document">The document from which to retrieve the built-in properties.</param>
   /// <returns>The built-in properties of the specified document.</returns>
-  protected override DocumentProperties GetDataFromDocument(Document document)
+  protected override DMDPR.DocumentProperties GetDataFromDocument(Document document)
   {
     return document.DocumentProperties;
   }

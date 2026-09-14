@@ -3,7 +3,7 @@
 /// <summary>
 /// Comprehensive test for DocumentModel.CoreProperties.
 /// </summary>
-public class CorePropertiesTest : _AbstractModelTestClass<CoreProperties>
+public class CorePropertiesTest : _AbstractModelTestClass<DMDPR.CoreProperties>
 {
 
   /// <summary>

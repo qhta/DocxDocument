@@ -1,9 +1,11 @@
 ﻿using System.Xml.Linq;
 
+using DocumentModel.DocumentProperties;
+
 namespace DocumentModel.InOpenXml.Test;
 
 /// <summary>
-/// Provides comprehensive serialization tests for <see cref="DocumentModel.BuiltInProperties"/>.
+/// Provides comprehensive serialization tests for <see cref="BuiltInProperties"/>.
 /// </summary>
 public class BuiltInPropertiesTest : _AbstractModelTestClass<BuiltInProperties>
 {

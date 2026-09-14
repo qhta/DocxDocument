@@ -260,13 +260,13 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public CoreProperties CoreProperties
+  public DMDPR.CoreProperties CoreProperties
   {
     [DebuggerStepThrough]
-    get => _CoreProperties ??= new CoreProperties(this);
+    get => _CoreProperties ??= new DMDPR.CoreProperties(this);
     set => CoreProperties.CopyFrom(value);
   }
-  private CoreProperties? _CoreProperties;
+  private DMDPR.CoreProperties? _CoreProperties;
 
   /// <summary>
   ///   Content-specific document properties, such as content type and structure.
@@ -274,12 +274,12 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public ContentProperties ContentProperties
+  public DMDPR.ContentProperties ContentProperties
   {
-    get => _ContentProperties ??= new ContentProperties(this);
+    get => _ContentProperties ??= new DMDPR.ContentProperties(this);
     set => ContentProperties.CopyFrom(value);
   }
-  private ContentProperties? _ContentProperties;
+  private DMDPR.ContentProperties? _ContentProperties;
 
   /// <summary>
   ///   Statistical document properties such as word count and page count.
@@ -287,12 +287,12 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public StatisticProperties StatisticProperties
+  public DMDPR.StatisticProperties StatisticProperties
   {
-    get => _StatisticProperties ??= new StatisticProperties(this);
+    get => _StatisticProperties ??= new DMDPR.StatisticProperties(this);
     set => StatisticProperties.CopyFrom(value);
   }
-  private StatisticProperties? _StatisticProperties;
+  private DMDPR.StatisticProperties? _StatisticProperties;
 
   /// <summary>
   ///   Custom document properties, allowing storage of user-defined metadata.
@@ -300,12 +300,12 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public CustomProperties CustomProperties
+  public DMDPR.CustomProperties CustomProperties
   {
-    get => _CustomProperties ??= new CustomProperties(this);
+    get => _CustomProperties ??= new DMDPR.CustomProperties(this);
     set => CustomProperties.CopyFrom(value);
   }
-  private CustomProperties? _CustomProperties;
+  private DMDPR.CustomProperties? _CustomProperties;
 
   /// <summary>
   /// Gets the built-in properties of the document.
@@ -314,23 +314,23 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public BuiltInProperties BuiltInProperties
+  public DMDPR.BuiltInProperties BuiltInProperties
   {
-    get => _builtInProperties ??= new BuiltInProperties(this);
+    get => _builtInProperties ??= new DMDPR.BuiltInProperties(this);
     set => SetProperty(ref _builtInProperties, value);
   }
-  private BuiltInProperties? _builtInProperties;
+  private DMDPR.BuiltInProperties? _builtInProperties;
 
   /// <summary>
   /// Gets the document properties of the document.
   /// This property allows access to all document properties through a single collection interface.
   /// </summary>
-  public DocumentProperties DocumentProperties
+  public DMDPR.DocumentProperties DocumentProperties
   {
-    get => _DocumentProperties ??= new DocumentProperties(this);
+    get => _DocumentProperties ??= new DMDPR.DocumentProperties(this);
     set => SetProperty(ref _DocumentProperties, value);
   }
-  private DocumentProperties? _DocumentProperties;
+  private DMDPR.DocumentProperties? _DocumentProperties;
 
   /// <summary>
   ///   Document-level settings, including compatibility, protection, and view options.
@@ -358,15 +358,15 @@ public partial class Document : ModelElement, IWordprocessingDocumentAware, IDis
       if (_KnownProperties == null)
       {
         _KnownProperties = new KnownProperties();
-        foreach (var propModel in CoreProperties.KnownProperties.Values)
+        foreach (var propModel in DMDPR.CoreProperties.KnownProperties.Values)
           _KnownProperties.Add(new PropertyModel(propModel.PropertyInfo) { Component = CoreProperties });
-        //foreach (var propModel in ContentProperties.KnownProperties.Values)
+        //foreach (var propModel in DMDPR.ContentProperties.KnownProperties.Values)
         //  _KnownProperties.Add(new PropertyModel(propModel.PropertyInfo) { Component = ContentProperties });
-        //foreach (var propModel in StatisticProperties.KnownProperties.Values)
+        //foreach (var propModel in DMDPR.StatisticProperties.KnownProperties.Values)
         //  _KnownProperties.Add(new PropertyModel(propModel.PropertyInfo) { Component = StatisticProperties });
-        //foreach (var propModel in DocumentSettings.KnownProperties.Values)
+        //foreach (var propModel in DMDPR.DocumentSettings.KnownProperties.Values)
         //  _KnownProperties.Add(new PropertyModel(propModel.PropertyInfo) { Component = DocumentSettings });
-        //foreach (var propModel in CompatibilitySettings.KnownProperties.Values)
+        //foreach (var propModel in DMDPR.CompatibilitySettings.KnownProperties.Values)
         //  _KnownProperties.Add(new PropertyModel(propModel.PropertyInfo) { Component = CompatibilitySettings });
         //_KnownProperties.AddRange(CompatibilitySettings.KnownProperties);
         //_KnownProperties.AddRange(MailMerge.KnownProperties);

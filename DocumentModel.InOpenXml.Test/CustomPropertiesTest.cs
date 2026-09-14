@@ -3,14 +3,14 @@
 /// <summary>
 /// Comprehensive test for DocumentModel.CustomProperties.
 /// </summary>
-public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
+public class CustomPropertiesTest : _AbstractModelTestClass<DMDPR.CustomProperties>
 {
 
   /// <summary>
   /// Creates a sample CustomProperties object with various property types.
   /// </summary>
   /// <returns>A populated CustomProperties object.</returns>
-  protected override CustomProperties CreateSampleData()
+  protected override DMDPR.CustomProperties CreateSampleData()
     => CreateCustomProperties();
 
 
@@ -18,41 +18,41 @@ public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
   /// Creates a sample CustomProperties object with various property types.
   /// </summary>
   /// <returns>A populated CustomProperties object.</returns>
-  public static CustomProperties CreateCustomProperties()
+  public static DMDPR.CustomProperties CreateCustomProperties()
   {
-    var props = new CustomProperties
+    var props = new DMDPR.CustomProperties
     {
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "CustomString",
         Value = "Test String"
       },
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "CustomInt",
         Value = 123
       },
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "CustomBool",
         Value = true
       },
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "CustomDate",
         Value = DateTime.Now,
       },
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "CustomFloat",
         Value = 123.45f,
       },
-      new CustomProperty
+      new DMDPR.CustomProperty
       {
         Name = "EmptyPropertyWithLink",
         LinkTarget = "SomeLinkTarget"
       },
-      //new CustomProperty
+      //new DMDPR.CustomProperty
       //{
       //  Name = "EmptyPropertyWithExpectedType",
       //  ExpectedType = DocumentPropertyType.Float
@@ -67,7 +67,7 @@ public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
   /// <param name="document">The document to update with the new custom property data. Cannot be null.</param>
   /// <param name="data">The collection of custom properties to add to the document. Cannot be null.</param>
   /// <returns>The updated collection of custom properties from the document after the new data has been added.</returns>
-  protected override CustomProperties UpdateDataInDocument(Document document, CustomProperties data)
+  protected override DMDPR.CustomProperties UpdateDataInDocument(Document document, DMDPR.CustomProperties data)
     => UpdateCustomProperties(document, data);
 
   /// <summary>
@@ -77,9 +77,9 @@ public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
   /// <param name="document">The document to update with the new custom property data. Cannot be null.</param>
   /// <param name="data">The collection of custom properties to add to the document. Cannot be null.</param>
   /// <returns>The updated collection of custom properties from the document after the new data has been added.</returns>
-  public static CustomProperties UpdateCustomProperties(Document document, CustomProperties data)
+  public static DMDPR.CustomProperties UpdateCustomProperties(Document document, DMDPR.CustomProperties data)
   {
-    var newItem = new CustomProperty { Name = "CustomTitle", Value = "Updated Title" };
+    var newItem = new DMDPR.CustomProperty { Name = "CustomTitle", Value = "Updated Title" };
     data.Add(newItem);
     return document.CustomProperties;
   }
@@ -103,7 +103,7 @@ public class CustomPropertiesTest : _AbstractModelTestClass<CustomProperties>
   /// </summary>
   /// <param name="document">The document from which to retrieve the custom properties. Must not be null.</param>
   /// <returns>The collection of custom properties from the document.</returns>
-  protected override CustomProperties GetDataFromDocument(Document document)
+  protected override DMDPR.CustomProperties GetDataFromDocument(Document document)
   {
     var result = base.GetDataFromDocument(document);
     return result;

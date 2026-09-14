@@ -84,7 +84,7 @@ public class ElementCollectionTest : _AbstractTestClass
     Console.WriteLine($"--- {testMethodName} ---");
     var props = CreateSampleCollection();
     var modelCollection = props;
-    var replacement = new CustomProperty { Name = "Replacement", Value = "Updated" };
+    var replacement = new DMDPR.CustomProperty { Name = "Replacement", Value = "Updated" };
 
     try
     {
@@ -209,12 +209,12 @@ public class ElementCollectionTest : _AbstractTestClass
     }
   }
 
-  private CustomProperties CreateSampleCollection()
+  private DMDPR.CustomProperties CreateSampleCollection()
   {
-    var props = new CustomProperties();
-    props.Add(new CustomProperty { Name = "First", Value = "One" });
-    props.Add(new CustomProperty { Name = "Second", Value = 2 });
-    props.Add(new CustomProperty { Name = "Third", Value = true });
+    var props = new DMDPR.CustomProperties();
+    props.Add(new DMDPR.CustomProperty { Name = "First", Value = "One" });
+    props.Add(new DMDPR.CustomProperty { Name = "Second", Value = 2 });
+    props.Add(new DMDPR.CustomProperty { Name = "Third", Value = true });
     return props;
   }
 }

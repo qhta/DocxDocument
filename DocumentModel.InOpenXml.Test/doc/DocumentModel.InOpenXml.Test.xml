@@ -561,16 +561,16 @@
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest">
             <summary>
-            Provides comprehensive serialization tests for <see cref="T:DocumentModel.BuiltInProperties"/>.
+            Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties.BuiltInProperties"/>.
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest.CreateSampleData">
             <summary>
-            Creates a new instance of <see cref="T:DocumentModel.BuiltInProperties"/> populated with sample data for testing purposes.
+            Creates a new instance of <see cref="T:DocumentModel.DocumentProperties.BuiltInProperties"/> populated with sample data for testing purposes.
             </summary>
             <returns></returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.BuiltInProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.BuiltInProperties)">
             <summary>
             Updates the specified document with the provided built-in properties.
             </summary>
@@ -578,7 +578,7 @@
             <param name="data">The built-in properties to apply to the document.</param>
             <returns>The updated built-in properties after applying changes to the document.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest.SetDataToDocument(DocumentModel.Wordprocessing.Document,DocumentModel.BuiltInProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.BuiltInPropertiesTest.SetDataToDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.BuiltInProperties)">
             <summary>
             Sets the built-in properties of the specified document to the provided data and returns the updated built-in properties from the document.  
             </summary>
@@ -722,7 +722,7 @@
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.ContentPropertiesTest">
             <summary>
-            Provides comprehensive serialization tests for <see cref="T:DocumentModel.ContentProperties"/>.
+            Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties.ContentProperties"/>.
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.ContentPropertiesTest.Run(System.Boolean)">
@@ -773,7 +773,7 @@
             </summary>
             <returns>A populated CustomProperties object.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.CustomProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.CustomProperties)">
             <summary>
             Updates the specified document with new custom property data and returns the updated collection of custom property data.
             </summary>
@@ -781,7 +781,7 @@
             <param name="data">The collection of custom properties to add to the document. Cannot be null.</param>
             <returns>The updated collection of custom properties from the document after the new data has been added.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.UpdateCustomProperties(DocumentModel.Wordprocessing.Document,DocumentModel.CustomProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.CustomPropertiesTest.UpdateCustomProperties(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.CustomProperties)">
             <summary>
             Updates the specified document with new custom property data and returns the updated collection of custom
             properties.
@@ -821,23 +821,23 @@
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.DocumentPropertiesTest">
             <summary>
-            Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties"/>.
+            Provides comprehensive serialization tests for <see cref="N:DocumentModel.DocumentProperties"/>.
             </summary>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.Run(System.Boolean)">
             <summary>
-            Now runs only selected tests for <see cref="T:DocumentModel.DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
+            Now runs only selected tests for <see cref="N:DocumentModel.DocumentProperties"/>: JSON serialization, XML serialization, and edge cases.
             </summary>
             <param name="verbose"></param>
             <returns></returns>
         </member>
         <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.CreateSampleData">
             <summary>
-            Creates a new instance of <see cref="T:DocumentModel.DocumentProperties"/> populated with sample data for testing purposes.
+            Creates a new instance of <see cref="N:DocumentModel.DocumentProperties"/> populated with sample data for testing purposes.
             </summary>
             <returns></returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.DocumentProperties)">
             <summary>
             Updates the specified document with the provided built-in properties.
             </summary>
@@ -845,7 +845,7 @@
             <param name="data">The built-in properties to apply to the document.</param>
             <returns>The updated built-in properties after applying changes to the document.</returns>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.SetDataToDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.DocumentPropertiesTest.SetDataToDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.DocumentProperties)">
             <summary>
             Sets the built-in properties of the specified document to the provided data and returns the updated built-in properties from the document.  
             </summary>
@@ -1247,10 +1247,10 @@
         </member>
         <member name="T:DocumentModel.InOpenXml.Test.StatisticPropertiesTest">
             <summary>
-            Provides comprehensive serialization tests for <see cref="T:DocumentModel.StatisticProperties"/>.
+            Provides comprehensive serialization tests for <see cref="T:DocumentModel.DocumentProperties.StatisticProperties"/>.
             </summary>
         </member>
-        <member name="M:DocumentModel.InOpenXml.Test.StatisticPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.StatisticProperties)">
+        <member name="M:DocumentModel.InOpenXml.Test.StatisticPropertiesTest.UpdateDataInDocument(DocumentModel.Wordprocessing.Document,DocumentModel.DocumentProperties.StatisticProperties)">
             <summary>
             Updates the specified document with the provided statistical data.
             </summary>

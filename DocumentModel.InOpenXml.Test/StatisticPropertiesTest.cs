@@ -1,9 +1,9 @@
 ﻿namespace DocumentModel.InOpenXml.Test;
 
 /// <summary>
-/// Provides comprehensive serialization tests for <see cref="StatisticProperties"/>.
+/// Provides comprehensive serialization tests for <see cref="DMDPR.StatisticProperties"/>.
 /// </summary>
-public class StatisticPropertiesTest : _AbstractModelTestClass<StatisticProperties>
+public class StatisticPropertiesTest : _AbstractModelTestClass<DMDPR.StatisticProperties>
 {
 
   /// <summary>
@@ -12,7 +12,7 @@ public class StatisticPropertiesTest : _AbstractModelTestClass<StatisticProperti
   /// <param name="document">The document to update with new statistical data.</param>
   /// <param name="data">The statistical data to apply to the document. This object may be modified during the update process.</param>
   /// <returns>The updated statistical data after applying changes to the document.</returns>
-  protected override StatisticProperties UpdateDataInDocument(Document document, StatisticProperties data)
+  protected override DMDPR.StatisticProperties UpdateDataInDocument(Document document, DMDPR.StatisticProperties data)
   {
     TestHelper.UpdateTestData(data);
     return data;

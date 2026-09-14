@@ -1,7 +1,9 @@
-﻿namespace DocumentModel.InOpenXml.Test;
+﻿using DocumentModel.DocumentProperties;
+
+namespace DocumentModel.InOpenXml.Test;
 
 /// <summary>
-/// Provides comprehensive serialization tests for <see cref="DocumentModel.ContentProperties"/>.
+/// Provides comprehensive serialization tests for <see cref="ContentProperties"/>.
 /// </summary>
 public class ContentPropertiesTest : _AbstractModelTestClass<ContentProperties>
 {

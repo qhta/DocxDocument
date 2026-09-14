@@ -26,6 +26,7 @@ global using Qhta.TextUtils;
 global using Qhta.TypeUtils;
 
 global using DM = DocumentModel;
+global using DMDPR = DocumentModel.DocumentProperties;
 global using DMCX = DocumentModel.CustomXml;
 global using DMD = DocumentModel.Drawings;
 global using DMDO = DocumentModel.Drawings.Office;

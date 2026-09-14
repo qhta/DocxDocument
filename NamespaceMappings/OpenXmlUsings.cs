@@ -14,6 +14,7 @@ global using DXDP = DocumentFormat.OpenXml.Drawing.Pictures;
 global using DXDW = DocumentFormat.OpenXml.Drawing.Wordprocessing;
 global using DXEP = DocumentFormat.OpenXml.ExtendedProperties;
 global using DXM = DocumentFormat.OpenXml.Math;
+global using DXOCUI = DocumentFormat.OpenXml.Office.CustomUI;
 global using DXO10CUI = DocumentFormat.OpenXml.Office2010.CustomUI;
 global using DXO10D = DocumentFormat.OpenXml.Office2010.Drawing;
 global using DXO10DC = DocumentFormat.OpenXml.Office2010.Drawing.Charts;

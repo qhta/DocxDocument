@@ -14,6 +14,7 @@ global using Qhta.TextUtils;
 
 global using DM = DocumentModel;
 global using DMD = DocumentModel.Drawings;
+global using DMDPR = DocumentModel.DocumentProperties;
 global using DMW = DocumentModel.Wordprocessing;
 
 
