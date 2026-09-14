@@ -16,6 +16,8 @@
 [OpenXmlType(typeof(DXO10WDG.WordprocessingGroup))]
 [DataContract]
 [XmlRoot("WordprocessingGroup", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(WordprocessingCanvas))]
 public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.WordprocessingGroup>
 {
   /// <summary>

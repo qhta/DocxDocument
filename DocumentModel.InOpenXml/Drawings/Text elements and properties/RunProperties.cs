@@ -23,6 +23,9 @@
 [OpenXmlType(typeof(DXD.RunProperties))]
 [DataContract]
 [XmlRoot("RunProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Break))]
+[ChildOf(typeof(Field))]
+[ChildOf(typeof(Run))]
 public partial class RunProperties: ModelElement<DXD.RunProperties>
 {
   /// <summary>

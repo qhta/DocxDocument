@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.RunProperties))]
 [DataContract]
 [XmlRoot("RunProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Run))]
 public partial class RunProperties: ModelElement<DXM.RunProperties>
 {
   /// <summary>

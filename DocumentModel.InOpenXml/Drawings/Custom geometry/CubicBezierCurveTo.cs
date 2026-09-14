@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.CubicBezierCurveTo))]
 [DataContract]
 [XmlRoot("CubicBezierCurveTo", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class CubicBezierCurveTo : ModelElementWithItems<DXD.CubicBezierCurveTo>
 {
  ///// <summary>

@@ -23,6 +23,7 @@
 [OpenXmlType(typeof(DXD.DefaultRunProperties))]
 [DataContract]
 [XmlRoot("DefaultRunProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class DefaultRunProperties: ModelElement<DXD.DefaultRunProperties>
 {
   /// <summary>

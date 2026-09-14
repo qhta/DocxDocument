@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXD.PictureBullet))]
 [DataContract]
 [XmlRoot("PictureBullet", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.DiagramAutoBullet))]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class PictureBullet: ModelElement<DXD.PictureBullet>
 {
   /// <summary>

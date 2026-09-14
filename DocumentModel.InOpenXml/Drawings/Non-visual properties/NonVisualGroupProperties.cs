@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Defines the NonVisualGroupProperties class.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO13D.NonVisualGroupProperties))]
 [DataContract]
 [XmlRoot("NonVisualGroupProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualGroupDrawingShapePropsExtension))]
 public partial class NonVisualGroupProperties: ModelElement<DXO13D.NonVisualGroupProperties>
 {
   /// <summary>

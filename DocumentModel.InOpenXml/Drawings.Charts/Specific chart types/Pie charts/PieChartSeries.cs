@@ -18,6 +18,10 @@
 [OpenXmlType(typeof(DXDC.PieChartSeries))]
 [DataContract]
 [XmlRoot("PieChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DoughnutChart))]
+[ChildOf(typeof(OfPieChart))]
+[ChildOf(typeof(Pie3DChart))]
+[ChildOf(typeof(PieChart))]
 public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
 {
   /// <summary>

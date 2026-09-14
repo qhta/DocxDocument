@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXM.RadicalProperties))]
 [DataContract]
 [XmlRoot("RadicalProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Radical))]
 public partial class RadicalProperties : ModelElement<DXM.RadicalProperties>
 {
  /// <summary>

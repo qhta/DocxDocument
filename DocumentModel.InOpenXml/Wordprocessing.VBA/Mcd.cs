@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.VBA;
+﻿namespace DocumentModel.Wordprocessing.VBA;
 
 /// <summary>
 /// Represents a macro data structure (Mcd) for VBA in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing.VBA;
 [OpenXmlType(typeof(DXOW.Mcd))]
 [DataContract]
 [XmlRoot("Mcd", Namespace = "DocumentModel.Wordprocessing.VBA")]
+[ChildOf(typeof(Mcds))]
 public class Mcd: ModelElement<DXOW.Mcd>
 {
   /// <summary>

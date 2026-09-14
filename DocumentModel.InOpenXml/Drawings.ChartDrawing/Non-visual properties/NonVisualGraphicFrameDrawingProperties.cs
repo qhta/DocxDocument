@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes non-visual properties for a graphic frame in chart drawings, including locking options that restrict editing or manipulation of the frame.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [OpenXmlType(typeof(DXDW.NonVisualGraphicFrameDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(DMWD.Anchor))]
+[ChildOf(typeof(DMWD.Inline))]
 public partial class
   NonVisualGraphicFrameDrawingProperties: ModelElement<DXDW.NonVisualGraphicFrameDrawingProperties>
 {

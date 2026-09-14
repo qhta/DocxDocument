@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a compatibility setting for a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CompatibilitySetting))]
 [DataContract]
 [XmlRoot("CompatibilitySetting", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CompatibilitySettings))]
 public partial class CompatibilitySetting: ModelElement<DXW.CompatibilitySetting>
 {
   /// <summary>

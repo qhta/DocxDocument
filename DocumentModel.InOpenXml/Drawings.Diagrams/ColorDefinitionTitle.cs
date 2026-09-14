@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Title.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.ColorDefinitionTitle))]
 [DataContract]
 [XmlRoot("ColorDefinitionTitle", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorDefinition))]
 public partial class ColorDefinitionTitle: ModelElement<DXDD.ColorDefinitionTitle>
 {
   /// <summary>

@@ -13,6 +13,9 @@
 [OpenXmlType(typeof(DXW.FootnoteProperties))]
 [DataContract]
 [XmlRoot("FootnoteProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class FootnoteProperties: ModelElement<DXW.FootnoteProperties>, ISectionPropertiesContent
 {
   /// <summary>

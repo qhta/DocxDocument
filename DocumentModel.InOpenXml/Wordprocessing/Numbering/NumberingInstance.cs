@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.NumberingInstance))]
 [DataContract]
 [XmlRoot("NumberingInstance", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Numbering))]
 public partial class NumberingInstance: ModelElement<DXW.NumberingInstance>
 {
   /// <summary>

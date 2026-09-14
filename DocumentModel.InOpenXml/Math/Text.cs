@@ -1,10 +1,11 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   Text.
 /// </summary>
 [OpenXmlType(typeof(DXM.Text))]
 [DataContract]
 [XmlRoot("Text", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Run))]
 public class Text : DMW.TextualElement<DXM.Text>
 {
   /// <summary>

@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDD.DiagramChooseElse))]
 [DataContract]
 [XmlRoot("DiagramChooseElse", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Choose))]
 public partial class DiagramChooseElse: ModelElement<DXDD.DiagramChooseElse>
 {
   /// <summary>

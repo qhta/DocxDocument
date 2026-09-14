@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDC.PivotFormat))]
 [DataContract]
 [XmlRoot("PivotFormat", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PivotFormats))]
 public partial class PivotFormat: ModelElement<DXDC.PivotFormat>
 {
   /// <summary>

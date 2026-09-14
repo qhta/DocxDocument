@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents normal autofit settings for text, including font scaling and line space reduction.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.NormalAutoFit))]
 [DataContract]
 [XmlRoot("NormalAutoFit", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BodyProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.TextBodyProperties))]
+[ChildOf(typeof(DMWD.TextBodyProperties))]
 public partial class NormalAutoFit: ModelElement<DXD.NormalAutoFit>
 {
   /// <summary>

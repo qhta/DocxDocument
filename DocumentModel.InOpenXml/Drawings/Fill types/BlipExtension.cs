@@ -21,6 +21,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.BlipExtension))]
 [DataContract]
 [XmlRoot("BlipExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipExtensionList))]
 public partial class BlipExtension: ModelElement<DXD.BlipExtension>, IExtension
 {
   /// <summary>

@@ -11,6 +11,10 @@
 /// <item><description>DocumentModel.Drawings.LineReference</description></item>
 /// </list>
 /// </remarks>
+[ChildOf(typeof(DefaultShapeDefinitionType))]
+[ChildOf(typeof(LineDefault))]
+[ChildOf(typeof(ShapeDefault))]
+[ChildOf(typeof(TextDefault))]
 public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
  /// <summary>
@@ -68,6 +72,10 @@ public abstract partial class ShapeStyle<T> : ModelElement<T> where T : DX.OpenX
 [OpenXmlType(typeof(DXD.ShapeStyle))]
 [DataContract]
 [XmlRoot("ShapeStyle", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DefaultShapeDefinitionType))]
+[ChildOf(typeof(LineDefault))]
+[ChildOf(typeof(ShapeDefault))]
+[ChildOf(typeof(TextDefault))]
 public class ShapeStyle : ShapeStyle<DXD.ShapeStyle>
 {
 }

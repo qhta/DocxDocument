@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.LevelOverride))]
 [DataContract]
 [XmlRoot("NumberingLevelOverride", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingInstance))]
 public partial class NumberingLevelOverride: ModelElement<DXW.LevelOverride>
 {
   /// <summary>

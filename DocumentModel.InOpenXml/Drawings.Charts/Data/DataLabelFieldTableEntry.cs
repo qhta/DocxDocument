@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO13DC.DataLabelFieldTableEntry))]
 [DataContract]
 [XmlRoot("DataLabelFieldTableEntry", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabelFieldTable))]
 public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFieldTableEntry>
 {
   /// <summary>

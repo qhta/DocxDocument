@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Manual Layout.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.ManualLayout))]
 [DataContract]
 [XmlRoot("ManualLayout", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Layout))]
 public partial class ManualLayout: ModelElement<DXDC.ManualLayout>
 {
   /// <summary>

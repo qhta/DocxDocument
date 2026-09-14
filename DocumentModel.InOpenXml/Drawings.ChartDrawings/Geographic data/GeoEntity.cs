@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -27,6 +27,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoEntity))]
 [DataContract]
 [XmlRoot("GeoEntity", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoParentEntitiesQueryResult))]
 public partial class GeoEntity: ModelElement<DXO16DCD.GeoEntity>
 {
   /// <summary>

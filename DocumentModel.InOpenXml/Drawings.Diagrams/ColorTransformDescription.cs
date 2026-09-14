@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Description.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.ColorTransformDescription))]
 [DataContract]
 [XmlRoot("ColorTransformDescription", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorDefinition))]
 public partial class ColorTransformDescription: ModelElement<DXDD.ColorTransformDescription>
 {
   /// <summary>

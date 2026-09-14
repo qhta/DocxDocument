@@ -25,6 +25,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.EndParagraphRunProperties))]
 [DataContract]
 [XmlRoot("EndParagraphRunProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Paragraph))]
 public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRunProperties>
 {
   /// <summary>

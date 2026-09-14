@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.NumberingCache))]
 [DataContract]
 [XmlRoot("NumberingCache", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(NumberReference))]
 public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
 {
   /// <summary>

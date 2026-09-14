@@ -27,6 +27,7 @@
 [OpenXmlType(typeof(DXO13WE.Snapshot))]
 [DataContract]
 [XmlRoot("Snapshot", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtension))]
 public class Snapshot: ModelElement<DXO13WE.Snapshot>
 {
   /// <summary>

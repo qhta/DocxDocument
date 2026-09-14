@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a bi-level effect, which applies a threshold to convert an image or shape to strictly two levels (e.g., black and white).
@@ -6,6 +6,11 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.BiLevel))]
 [DataContract]
 [XmlRoot("BiLevel", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class BiLevel: ModelElement<DXD.BiLevel>
 {
   /// <summary>

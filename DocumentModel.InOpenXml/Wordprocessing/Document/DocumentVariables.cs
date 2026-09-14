@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.DocumentVariables))]
 [DataContract]
 [XmlRoot("DocumentVariables", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public sealed class DocumentVariables : ModelElementCollection<DocumentVariable, DXW.DocumentVariables, DXW.DocumentVariable>
 {
   /// <summary>

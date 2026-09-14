@@ -34,6 +34,9 @@
 [OpenXmlType(typeof(DXW.SdtRunRuby))]
 [DataContract]
 [XmlRoot("SdtRunRuby", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(HyperlinkRuby))]
+[ChildOf(typeof(RubyBase))]
+[ChildOf(typeof(SimpleFieldRuby))]
 public partial class SdtRunRuby: ModelElement<DXW.SdtRunRuby>, IRubyContent
 {
   /// <summary>

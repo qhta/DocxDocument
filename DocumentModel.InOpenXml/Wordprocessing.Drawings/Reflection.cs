@@ -1,4 +1,4 @@
-using DocumentModel.Drawings;
+﻿using DocumentModel.Drawings;
 
 namespace DocumentModel.Wordprocessing.Drawings;
 
@@ -9,6 +9,11 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.Reflection))]
 [DataContract]
 [XmlRoot("Reflection", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.ParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousRunProperties))]
+[ChildOf(typeof(DMW.RunProperties))]
+[ChildOf(typeof(DMW.TableStyleRunProperties))]
 public partial class Reflection: ModelElement<DXO10W.Reflection>, IDrawingProperty
 {
   /// <summary>

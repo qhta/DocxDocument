@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a hyperlink action in DrawingML that is triggered when a drawing object is hovered over, supporting optional embedded sound and extension data.
@@ -7,6 +7,14 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.HyperlinkOnHover))]
 [DataContract]
 [XmlRoot("HyperlinkOnHover", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.Diagrams.NonVisualDrawingProperties))]
+[ChildOf(typeof(NonVisualDrawingProperties))]
+[ChildOf(typeof(DMDO.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.Pictures.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMWD.DocProperties))]
+[ChildOf(typeof(DMWD.NonVisualDrawingProperties))]
 public partial class HyperlinkOnHover : ModelElement<DXD.HyperlinkOnHover>, IExtendableHyperlinkElement
 {
   /// <summary>

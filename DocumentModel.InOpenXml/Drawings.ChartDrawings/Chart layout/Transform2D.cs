@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the Transform2D Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO10DCD.Transform2D))]
 [DataContract]
 [XmlRoot("Transform2D", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ContentPart))]
 public partial class Transform2D: ModelElement<DXO10DCD.Transform2D>
 {
   /// <summary>

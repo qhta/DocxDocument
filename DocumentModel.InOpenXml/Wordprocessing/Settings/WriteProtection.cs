@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the write protection settings applied to a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.WriteProtection))]
 [DataContract]
 [XmlRoot("WriteProtection", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class WriteProtection : ModelElement<DXW.WriteProtection>
 {
   /// <summary>

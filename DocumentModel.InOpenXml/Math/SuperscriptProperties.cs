@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXM.SuperscriptProperties))]
 [DataContract]
 [XmlRoot("SuperscriptProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Superscript))]
 public partial class SuperscriptProperties : ModelElement<DXM.SuperscriptProperties>
 {
  /// <summary>

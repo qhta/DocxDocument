@@ -14,6 +14,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.Geography))]
 [DataContract]
 [XmlRoot("Geography", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(SeriesLayoutProperties))]
 public partial class Geography: ModelElement<DXO16DCD.Geography>
 {
   /// <summary>

@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDC.DisplayUnitsLabel))]
 [DataContract]
 [XmlRoot("DisplayUnitsLabel", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DisplayUnits))]
 public partial class DisplayUnitsLabel : ModelElement<DXDC.DisplayUnitsLabel>
 {
  /// <summary>

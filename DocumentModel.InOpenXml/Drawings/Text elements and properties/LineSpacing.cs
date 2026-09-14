@@ -1,10 +1,11 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents line spacing settings for text, allowing specification as a percentage or in points.
 /// </summary>
 [OpenXmlType(typeof(DXD.LineSpacing))]
 [DataContract]
 [XmlRoot("LineSpacing", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class LineSpacing : ModelElement<DXD.LineSpacing>
 {
  /// <summary>

@@ -1,10 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a tint effect, allowing adjustment of hue and amount for color modification.
 /// </summary>
 [OpenXmlType(typeof(DXD.TintEffect))]
 [DataContract]
 [XmlRoot("TintEffect", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class TintEffect : ModelElement<DXD.TintEffect>
 {
  /// <summary>

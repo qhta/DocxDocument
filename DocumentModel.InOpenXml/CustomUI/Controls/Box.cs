@@ -46,6 +46,8 @@
 [OpenXmlType(typeof(DXO10CUI.Box))]
 [DataContract]
 [XmlRoot("Box", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class Box : ModelElement<DXO10CUI.Box>
 {
   /// <summary>

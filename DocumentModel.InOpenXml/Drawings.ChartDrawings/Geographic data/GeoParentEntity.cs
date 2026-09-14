@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a parent geographic entity in a hierarchical containment relationship.
@@ -28,6 +28,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoParentEntity))]
 [DataContract]
 [XmlRoot("GeoParentEntity", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoParentEntitiesQueryResult))]
 public partial class GeoParentEntity: ModelElement<DXO16DCD.GeoParentEntity>
 {
   /// <summary>

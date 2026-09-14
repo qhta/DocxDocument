@@ -17,6 +17,12 @@
 [OpenXmlType(typeof(DXD.FillOverlay))]
 [DataContract]
 [XmlRoot("FillOverlay", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class FillOverlay: ModelElement<DXD.FillOverlay>
 {
   /// <summary>

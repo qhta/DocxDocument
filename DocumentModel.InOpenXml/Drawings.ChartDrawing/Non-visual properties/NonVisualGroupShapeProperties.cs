@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDCD.NonVisualGroupShapeProperties))]
 [DataContract]
 [XmlRoot("NonVisualGroupShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(GroupShape))]
 public partial class NonVisualGroupShapeProperties: ModelElement<DXDCD.NonVisualGroupShapeProperties>
 {
   /// <summary>

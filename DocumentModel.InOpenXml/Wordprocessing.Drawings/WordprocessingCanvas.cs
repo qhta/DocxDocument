@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXO10WDC.WordprocessingCanvas))]
 [DataContract]
 [XmlRoot("WordprocessingCanvas", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.WordprocessingCanvas>
 {
   /// <summary>

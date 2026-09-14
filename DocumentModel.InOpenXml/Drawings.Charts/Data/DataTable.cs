@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXDC.DataTable))]
 [DataContract]
 [XmlRoot("DataTable", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class DataTable: ModelElement<DXDC.DataTable>
 {
   /// <summary>

@@ -14,6 +14,9 @@
 [OpenXmlType(typeof(DXDCD.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(AbsoluteAnchorSize))]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(RelativeAnchorSize))]
 public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicData>
 {
   /// <summary>

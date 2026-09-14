@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents the relative height settings for a drawing element in a Wordprocessing document.
 /// This class provides configuration for vertical size adjustment, including the reference point and percentage height relative to another element.
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WD.RelativeHeight))]
 [DataContract]
 [XmlRoot("RelativeHeight", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Anchor))]
 public partial class RelativeHeight : ModelElement<DXO10WD.RelativeHeight>
 {
  /// <summary>

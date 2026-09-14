@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the magnification setting for a Wordprocessing document.
 /// This class provides properties for specifying the zoom type and zoom percentage, enabling control over the document's display magnification.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Zoom))]
 [DataContract]
 [XmlRoot("Zoom", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class Zoom : ModelElement<DXW.Zoom>, IEquatable<Zoom>
 {
   private object? InternalValue;

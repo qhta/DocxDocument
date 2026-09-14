@@ -28,6 +28,8 @@
 [DataContract]
 [XmlRoot("EmbeddedObject", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.EmbeddedObject))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class EmbeddedObject: ModelElement<DXW.EmbeddedObject>
 {
   /// <summary>

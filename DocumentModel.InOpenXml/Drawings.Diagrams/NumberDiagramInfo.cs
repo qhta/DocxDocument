@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO19DD1.NumberDiagramInfo))]
 [DataContract]
 [XmlRoot("NumberDiagramInfo", Namespace = "DocumentModel.Drawings.Diagram1")]
+[ChildOf(typeof(NumberDiagramInfoList))]
 public partial class NumberDiagramInfo: ModelElement<DXO19DD1.NumberDiagramInfo>
 {
   /// <summary>

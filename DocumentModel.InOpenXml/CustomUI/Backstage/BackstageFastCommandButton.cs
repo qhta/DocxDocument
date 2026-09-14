@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the BackstageFastCommandButton Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.BackstageFastCommandButton))]
 [DataContract]
 [XmlRoot("BackstageFastCommandButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Backstage))]
 public partial class BackstageFastCommandButton: ModelElement<DXO10CUI.BackstageFastCommandButton>
 {
   /// <summary>

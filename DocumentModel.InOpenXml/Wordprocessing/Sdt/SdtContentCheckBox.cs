@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the configuration for a checkbox content control in a structured document tag (SDT) in a Wordprocessing document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO10W.SdtContentCheckBox))]
 [DataContract]
 [XmlRoot("SdtContentCheckBox", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(SdtProperties))]
 public partial class SdtContentCheckBox: ModelElement<DXO10W.SdtContentCheckBox>
 {
   /// <summary>

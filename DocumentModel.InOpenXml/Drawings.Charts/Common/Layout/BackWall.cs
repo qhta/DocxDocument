@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.BackWall))]
 [DataContract]
 [XmlRoot("BackWall", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Chart))]
 public partial class BackWall: ModelElement<DXDC.BackWall>
 {
   /// <summary>

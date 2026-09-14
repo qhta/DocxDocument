@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.MatrixColumn))]
 [DataContract]
 [XmlRoot("MatrixColumn", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(MatrixColumns))]
 public partial class MatrixColumn: ModelElement<DXM.MatrixColumn>
 {
   /// <summary>

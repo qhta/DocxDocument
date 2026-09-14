@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXO10CUI.Tabs))]
 [DataContract]
 [XmlRoot("Tabs", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Ribbon))]
 public class Tabs : ModelElement<DXO10CUI.Tabs>
 {
 }

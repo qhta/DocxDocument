@@ -16,6 +16,9 @@
 [OpenXmlType(typeof(DXD.ContourColor))]
 [DataContract]
 [XmlRoot("ContourColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.Shape3D))]
+[ChildOf(typeof(HiddenShape3D))]
+[ChildOf(typeof(Shape3DType))]
 public partial class ContourColor : ColorHolder<DXD.ContourColor>
 {
 

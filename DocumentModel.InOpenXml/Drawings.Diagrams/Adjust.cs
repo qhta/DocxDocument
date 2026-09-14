@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Shape Adjust.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Adjust))]
 [DataContract]
 [XmlRoot("Adjust", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(AdjustList))]
 public partial class Adjust: ModelElement<DXDD.Adjust>
 {
   /// <summary>

@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.Numbering))]
 [DataContract]
 [XmlRoot("Numbering", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public sealed partial class Numbering: ModelElement<DXW.Numbering>
 {
   /// <summary>

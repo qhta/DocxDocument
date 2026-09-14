@@ -7,6 +7,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Hue))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Hue : DegreesTransformation<DXD.Hue>
 {
   /// <summary>
@@ -31,6 +38,13 @@ public class Hue : DegreesTransformation<DXD.Hue>
 /// </summary>
 [OpenXmlType(typeof(DXD.HueOffset))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class HueOffset : DegreesTransformation<DXD.HueOffset>
 {
   /// <summary>
@@ -54,6 +68,13 @@ public class HueOffset : DegreesTransformation<DXD.HueOffset>
 /// </summary>
 [OpenXmlType(typeof(DXD.HueModulation))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class HueModulation : PercentageTransformation<DXD.HueModulation>
 {
   /// <summary>

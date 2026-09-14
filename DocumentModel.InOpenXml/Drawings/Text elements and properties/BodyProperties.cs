@@ -16,6 +16,19 @@
 [OpenXmlType(typeof(DXD.BodyProperties))]
 [DataContract]
 [XmlRoot("BodyProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.TextBody))]
+[ChildOf(typeof(DMD.ChartDrawings.RichTextBody))]
+[ChildOf(typeof(DMD.ChartDrawings.TextBodyType))]
+[ChildOf(typeof(DMD.ChartDrawings.TxPrTextBody))]
+[ChildOf(typeof(DMD.Charts.RichText))]
+[ChildOf(typeof(DMD.Charts.TextBodyType))]
+[ChildOf(typeof(DMD.Charts.TextProperties))]
+[ChildOf(typeof(DefaultShapeDefinitionType))]
+[ChildOf(typeof(DMD.Diagrams.TextBody))]
+[ChildOf(typeof(LineDefault))]
+[ChildOf(typeof(DMDO.TextBody))]
+[ChildOf(typeof(ShapeDefault))]
+[ChildOf(typeof(TextDefault))]
 public partial class BodyProperties : ModelElement<DXD.BodyProperties>
 {
  /// <summary>

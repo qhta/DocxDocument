@@ -15,6 +15,15 @@
 [OpenXmlType(typeof(DXD.Paragraph))]
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.TextBody))]
+[ChildOf(typeof(DMD.ChartDrawings.RichTextBody))]
+[ChildOf(typeof(DMD.ChartDrawings.TextBodyType))]
+[ChildOf(typeof(DMD.ChartDrawings.TxPrTextBody))]
+[ChildOf(typeof(DMD.Charts.RichText))]
+[ChildOf(typeof(DMD.Charts.TextBodyType))]
+[ChildOf(typeof(DMD.Charts.TextProperties))]
+[ChildOf(typeof(DMD.Diagrams.TextBody))]
+[ChildOf(typeof(DMDO.TextBody))]
 public partial class Paragraph : ModelElement<DXD.Paragraph>
 {
  /// <summary>

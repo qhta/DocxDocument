@@ -19,6 +19,8 @@
 [DataContract]
 [XmlRoot("Anchor", Namespace = "DocumentModel.Wordprocessing.Drawings")]
 [OpenXmlType(typeof(DXDW.Anchor))]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.Drawing))]
 public class Anchor : ModelElement<DXDW.Anchor>
 {
 

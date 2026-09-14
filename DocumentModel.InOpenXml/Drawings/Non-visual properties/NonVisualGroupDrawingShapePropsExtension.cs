@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an extension element for non-visual group drawing shape properties in DrawingML, allowing for additional metadata or properties to be associated with group shapes.
@@ -7,6 +7,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.NonVisualGroupDrawingShapePropsExtension))]
 [DataContract]
 [XmlRoot("NonVisualGroupDrawingShapePropsExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(NonVisualGroupDrawingShapePropsExtensionList))]
 public partial class
   NonVisualGroupDrawingShapePropsExtension: ModelElement<DXD.NonVisualGroupDrawingShapePropsExtension>, IExtension
 {

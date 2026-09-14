@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   3D Extrusion.
@@ -6,6 +6,18 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Extrusion))]
 [DataContract]
 [XmlRoot("Extrusion", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeDefaults))]
+[ChildOf(typeof(ShapeType))]
 public partial class Extrusion: ModelElement<DXVO.Extrusion>
 {
   /// <summary>

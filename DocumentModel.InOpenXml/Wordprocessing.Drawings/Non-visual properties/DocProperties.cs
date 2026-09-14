@@ -7,6 +7,8 @@
 [OpenXmlType(typeof(DXDW.DocProperties))]
 [DataContract]
 [XmlRoot("DocProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(Anchor))]
+[ChildOf(typeof(Inline))]
 public partial class
   DocProperties : ModelElement<
   DXDW.DocProperties> //

@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXO10CUI.QuickAccessToolbar))]
 [DataContract]
 [XmlRoot("QuickAccessToolbar", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Ribbon))]
 public partial class QuickAccessToolbar : ModelElement<DXO10CUI.QuickAccessToolbar>
 {
   /// <summary>

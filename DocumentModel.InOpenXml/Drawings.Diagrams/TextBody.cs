@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDD.TextBody))]
 [DataContract]
 [XmlRoot("TextBody", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Point))]
 public partial class TextBody: ModelElement<DXDD.TextBody>
 {
   /// <summary>

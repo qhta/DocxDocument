@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the OEmbedShared Class.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.Office;
 [OpenXmlType(typeof(DXODY21OE.OEmbedShared))]
 [DataContract]
 [XmlRoot("OEmbedShared", Namespace = "DocumentModel.Drawings.Office.OEmbed")]
+[ChildOf(typeof(DMD.BlipExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class OEmbedShared: ModelElement<DXODY21OE.OEmbedShared>
 {
   /// <summary>

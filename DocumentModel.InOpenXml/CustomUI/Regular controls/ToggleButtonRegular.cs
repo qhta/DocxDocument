@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the ToggleButtonRegular Class.</para>
@@ -8,6 +8,12 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.ToggleButtonRegular))]
 [DataContract]
 [XmlRoot("ToggleButtonRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class ToggleButtonRegular : ModelElement<DXO10CUI.ToggleButtonRegular>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a compatibility extension element in DrawingML, providing additional metadata for shapes to support compatibility scenarios across Office versions or applications.
@@ -7,6 +7,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.CompatExtension))]
 [DataContract]
 [XmlRoot("CompatExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class CompatExtension: ModelElement<DXO10D.CompatExtension>, IExtension
 {
   /// <summary>

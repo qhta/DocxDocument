@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Color change effect for drawing elements.
@@ -6,6 +6,11 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ColorChange))]
 [DataContract]
 [XmlRoot("ColorChange", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class ColorChange: ModelElement<DXD.ColorChange>
 {
   /// <summary>

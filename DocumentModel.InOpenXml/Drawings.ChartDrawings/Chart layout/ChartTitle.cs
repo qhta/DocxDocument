@@ -16,6 +16,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ChartTitle))]
 [DataContract]
 [XmlRoot("ChartTitle", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Chart))]
 public partial class ChartTitle: ModelElement<DXO16DCD.ChartTitle>
 {
   /// <summary>

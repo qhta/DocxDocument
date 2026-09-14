@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXW.CustomXmlProperties))]
 [DataContract]
 [XmlRoot("CustomXmlProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CustomXmlBlock))]
+[ChildOf(typeof(CustomXmlCell))]
+[ChildOf(typeof(CustomXmlRow))]
 public partial class CustomXmlProperties : ModelElementCollection<CustomXmlAttribute, DXW.CustomXmlProperties, DX.OpenXmlElement>
 {
   /// <summary>

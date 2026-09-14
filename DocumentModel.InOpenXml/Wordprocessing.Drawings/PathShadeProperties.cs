@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents the properties for a path-based gradient shade applied to a drawing element in a Wordprocessing document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.PathShadeProperties))]
 [DataContract]
 [XmlRoot("PathShadeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GradientFillProperties))]
+[ChildOf(typeof(GradientFillProperties))]
 public partial class PathShadeProperties: ModelElement<DXO10W.PathShadeProperties>
 {
   /// <summary>

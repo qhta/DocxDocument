@@ -11,6 +11,8 @@
 [OpenXmlType(typeof(DXD.CustomDash))]
 [DataContract]
 [XmlRoot("CustomDash", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(HiddenLineProperties))]
+[ChildOf(typeof(LineProperties))]
 public class CustomDash : ModelElementCollection<DashStop, DXD.CustomDash, DXD.DashStop>
 {
 }

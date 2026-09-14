@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents suggested filtering options for the list of document styles in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.StylePaneFormatFilter))]
 [DataContract]
 [XmlRoot("StylePaneFormatFilter", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilter>
 {
   /// <summary>

@@ -15,6 +15,8 @@
 [OpenXmlType(typeof(DXO21DSS.LineSketchStyleProperties))]
 [DataContract]
 [XmlRoot("LineSketchStyleProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(LinePropertiesExtension))]
 public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketchStyleProperties>,
   IOfficeArtExtendableElement
 {

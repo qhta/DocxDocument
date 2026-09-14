@@ -1,4 +1,4 @@
-using DocumentFormat.OpenXml.EMMA;
+﻿using DocumentFormat.OpenXml.EMMA;
 
 namespace DocumentModel.Wordprocessing;
 /// <summary>
@@ -8,6 +8,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.AttachedSchema))]
 [DataContract]
 [XmlRoot("AttachedSchemas", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public class AttachedSchemas : ModelElementCollection<AttachedSchema, DXW.Settings, DXW.AttachedSchema>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Represents the properties for a frame in a WordprocessingML document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FrameProperties))]
 [DataContract]
 [XmlRoot("FrameProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
+[ChildOf(typeof(PreviousParagraphProperties))]
 public partial class FrameProperties: ModelElement<DXW.FrameProperties> //, IFrameProperties
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.VBA;
+﻿namespace DocumentModel.Wordprocessing.VBA;
 
 /// <summary>
 ///   Defines the DocEvents Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing.VBA;
 [OpenXmlType(typeof(DXOW.DocEvents))]
 [DataContract]
 [XmlRoot("DocEvents", Namespace = "DocumentModel.Wordprocessing.VBA")]
+[ChildOf(typeof(VbaSuppData))]
 public class DocEvents: ModelElement<DXOW.DocEvents>
 {
   /// <summary>

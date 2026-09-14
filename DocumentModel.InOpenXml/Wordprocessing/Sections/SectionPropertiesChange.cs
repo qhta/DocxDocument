@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXW.SectionPropertiesChange))]
 [DataContract]
 [XmlRoot("SectionPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(SectionProperties))]
 public partial class SectionPropertiesChange : IdentifiedChange<DXW.SectionPropertiesChange>
 {
  /// <summary>

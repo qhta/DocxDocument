@@ -16,6 +16,8 @@
 [OpenXmlType(typeof(DXDC.XValues))]
 [DataContract]
 [XmlRoot("XValues", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class XValues: ModelElement<DXDC.XValues>
 {
   /// <summary>

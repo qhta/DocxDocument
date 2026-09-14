@@ -22,6 +22,12 @@
 [OpenXmlType(typeof(DXO10CUI.GalleryRegular))]
 [DataContract]
 [XmlRoot("GalleryRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
 {
   /// <summary>

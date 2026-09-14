@@ -1,10 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a transform effect, allowing adjustment of scaling, skew, and shift for a drawing element.
 /// </summary>
 [OpenXmlType(typeof(DXD.TransformEffect))]
 [DataContract]
 [XmlRoot("TransformEffect", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
 public partial class TransformEffect : ModelElement<DXD.TransformEffect>
 {
  /// <summary>

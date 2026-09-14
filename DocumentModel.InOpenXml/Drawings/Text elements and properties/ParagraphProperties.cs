@@ -21,6 +21,8 @@
 [OpenXmlType(typeof(DXD.ParagraphProperties))]
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Field))]
+[ChildOf(typeof(Paragraph))]
 public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
 {
   /// <summary>

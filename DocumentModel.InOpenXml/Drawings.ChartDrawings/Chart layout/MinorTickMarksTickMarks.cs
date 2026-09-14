@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the MinorTickMarksTickMarks Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.MinorTickMarksTickMarks))]
 [DataContract]
 [XmlRoot("MinorTickMarksTickMarks", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class MinorTickMarksTickMarks: ModelElement<DXO16DCD.MinorTickMarksTickMarks>
 {
   /// <summary>

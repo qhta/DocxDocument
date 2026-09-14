@@ -16,6 +16,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDC.GraphicFrameType))]
 [DataContract]
 [XmlRoot("GraphicFrameType", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingCanvas))]
 public partial class GraphicFrameType: ModelElement<DXO10WDC.GraphicFrameType>
 {
   /// <summary>

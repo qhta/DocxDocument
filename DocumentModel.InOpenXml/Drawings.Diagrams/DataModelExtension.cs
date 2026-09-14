@@ -13,6 +13,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.DataModelExtension))]
 [DataContract]
 [XmlRoot("DataModelExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.DataModelExtensionList))]
 public partial class DataModelExtension : Extension<DXD.DataModelExtension>
 {
   /// <summary>

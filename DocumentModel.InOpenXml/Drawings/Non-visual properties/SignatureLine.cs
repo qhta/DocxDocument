@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a signature line, including identification, provider, signer information, instructions, and display options.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO13D.SignatureLine))]
 [DataContract]
 [XmlRoot("SignatureLine", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualPicturePropertiesExtension))]
 public partial class SignatureLine: ModelElement<DXO13D.SignatureLine>
 {
   /// <summary>

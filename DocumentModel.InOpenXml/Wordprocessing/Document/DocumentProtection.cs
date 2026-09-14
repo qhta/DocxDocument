@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents document editing restrictions and protection settings in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocumentProtection))]
 [DataContract]
 [XmlRoot("DocumentProtection", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class DocumentProtection: ModelElement<DXW.DocumentProtection>
 {
   /// <summary>

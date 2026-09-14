@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DXD.BlipExtensionList))]
 [DataContract]
 [XmlRoot("BlipExtensionList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public class BlipExtensionList : ExtensionList<BlipExtension, DXD.BlipExtensionList, DXD.BlipExtension>
 {
 }

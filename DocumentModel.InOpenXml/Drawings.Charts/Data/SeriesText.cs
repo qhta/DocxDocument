@@ -13,6 +13,14 @@
 [OpenXmlType(typeof(DXDC.SeriesText))]
 [DataContract]
 [XmlRoot("SeriesText", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(PieChartSeries))]
+[ChildOf(typeof(RadarChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
+[ChildOf(typeof(SurfaceChartSeries))]
 public partial class SeriesText: ModelElement<DXDC.SeriesText>
 {
   /// <summary>

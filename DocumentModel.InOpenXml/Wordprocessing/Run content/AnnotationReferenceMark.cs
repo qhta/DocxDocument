@@ -9,6 +9,8 @@
 [DataContract]
 [XmlRoot("AnnotationReferenceMark", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.AnnotationReferenceMark))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class AnnotationReferenceMark : ModelElement<DXW.AnnotationReferenceMark>
 {
 

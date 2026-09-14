@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.GlossaryDocument))]
 [DataContract]
 [XmlRoot("GlossaryDocument", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class GlossaryDocument : ModelElement<DXW.GlossaryDocument>
 {
   /// <summary>

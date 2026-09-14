@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.AdjustHandleXY))]
 [DataContract]
 [XmlRoot("AdjustHandleXY", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(AdjustHandleList))]
 public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
 {
   /// <summary>

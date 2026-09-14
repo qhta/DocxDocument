@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic texturizer effect, which simulates a textured appearance with adjustable transparency and scaling.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticTexturizer))]
 [DataContract]
 [XmlRoot("ArtisticTexturizer", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticTexturizer: ArtisticEEffectWithTransparency<DXO10D.ArtisticTexturizer>
 {
 

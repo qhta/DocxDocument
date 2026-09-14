@@ -21,6 +21,8 @@
 [OpenXmlType(typeof(DXDC.LineChartSeries))]
 [DataContract]
 [XmlRoot("LineChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(LineChart))]
+[ChildOf(typeof(StockChart))]
 public partial class LineChartSeries: ModelElement<DXDC.LineChartSeries>
 {
   /// <summary>

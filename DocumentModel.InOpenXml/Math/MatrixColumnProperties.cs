@@ -1,10 +1,11 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies the properties of the matrix column mn, including the number of columns and the type of justification.
 /// </summary>
 [OpenXmlType(typeof(DXM.MatrixColumnProperties))]
 [DataContract]
 [XmlRoot("MatrixColumnProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(MatrixColumn))]
 public partial class MatrixColumnProperties : ModelElement<DXM.MatrixColumnProperties>
 {
   /// <summary>

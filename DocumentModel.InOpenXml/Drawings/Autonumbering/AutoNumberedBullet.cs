@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an auto-numbered bullet, specifying the numbering scheme and starting value for bullet lists.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.AutoNumberedBullet))]
 [DataContract]
 [XmlRoot("AutoNumberedBullet", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.DiagramAutoBullet))]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class AutoNumberedBullet: ModelElement<DXD.AutoNumberedBullet>
 {
   /// <summary>

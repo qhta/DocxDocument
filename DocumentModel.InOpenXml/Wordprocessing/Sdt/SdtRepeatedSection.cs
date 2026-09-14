@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Represents a repeated section structured document tag in a Wordprocessing document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO13W.SdtRepeatedSection))]
 [DataContract]
 [XmlRoot("SdtRepeatedSection", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(SdtProperties))]
 public partial class SdtRepeatedSection: ModelElement<DXO13W.SdtRepeatedSection>
 {
   /// <summary>

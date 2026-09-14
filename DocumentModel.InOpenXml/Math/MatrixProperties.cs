@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.MatrixProperties))]
 [DataContract]
 [XmlRoot("MatrixProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Matrix))]
 public partial class MatrixProperties : ModelElement<DXM.MatrixProperties>
 {
  /// <summary>

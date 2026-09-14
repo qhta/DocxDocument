@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.SideWall))]
 [DataContract]
 [XmlRoot("SideWall", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Chart))]
 public partial class SideWall: ModelElement<DXDC.SideWall>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the fit text effect for a text run, enabling the text to be compressed or expanded to fit a specified width.
@@ -7,6 +7,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FitText))]
 [DataContract]
 [XmlRoot("FitText", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class FitText: ModelElement<DXW.FitText>
 {
   /// <summary>

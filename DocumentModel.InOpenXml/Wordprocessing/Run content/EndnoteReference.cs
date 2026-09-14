@@ -10,6 +10,8 @@
 [DataContract]
 [XmlRoot("EndnoteReference", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.EndnoteReference))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class EndnoteReference: FootnoteEndnoteReference<DXW.EndnoteReference>
 {
 }

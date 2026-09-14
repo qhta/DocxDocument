@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.Comments))]
 [DataContract]
 [XmlRoot("Comments", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public class Comments : ModelElementCollection<Comment, DXW.Comments, DXW.Comment>
 {
 }

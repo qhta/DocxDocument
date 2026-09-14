@@ -15,6 +15,9 @@
 [OpenXmlType(typeof(DXDCD.Shape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(AbsoluteAnchorSize))]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(RelativeAnchorSize))]
 public partial class Shape: ModelElement<DXDCD.Shape>
 {
   /// <summary>

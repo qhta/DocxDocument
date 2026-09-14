@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the MajorTickMarksTickMarks Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.MajorTickMarksTickMarks))]
 [DataContract]
 [XmlRoot("MajorTickMarksTickMarks", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class MajorTickMarksTickMarks: ModelElement<DXO16DCD.MajorTickMarksTickMarks>
 {
   /// <summary>

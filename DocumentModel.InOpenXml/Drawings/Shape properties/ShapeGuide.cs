@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a shape guide, defining a named formula used for shape geometry calculations.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ShapeGuide))]
 [DataContract]
 [XmlRoot("ShapeGuide", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(AdjustValueList))]
+[ChildOf(typeof(ShapeGuideList))]
 public partial class ShapeGuide: ModelElement<DXD.ShapeGuide>
 {
   /// <summary>

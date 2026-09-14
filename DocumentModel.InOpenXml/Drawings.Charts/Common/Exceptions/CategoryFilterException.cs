@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO13DC.CategoryFilterException))]
 [DataContract]
 [XmlRoot("CategoryFilterException", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryFilterExceptions))]
 public partial class CategoryFilterException: ModelElement<DXO13DC.CategoryFilterException>
 {
   /// <summary>

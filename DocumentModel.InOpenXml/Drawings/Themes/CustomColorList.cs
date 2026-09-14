@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.CustomColorList))]
 [DataContract]
 [XmlRoot("CustomColorList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Theme))]
 public partial class CustomColorList : ModelElementCollection<CustomColor, DXD.CustomColorList, DXD.CustomColor>
 {
  /// <summary>

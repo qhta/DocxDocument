@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDP.NonVisualPictureProperties))]
 [DataContract]
 [XmlRoot("NonVisualPictureProperties", Namespace = "DocumentModel.Drawings.Pictures")]
+[ChildOf(typeof(Picture))]
 public partial class NonVisualPictureProperties : ModelElement<DXDP.NonVisualPictureProperties>
 {
   /// <summary>

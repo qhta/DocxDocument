@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents shading formatting for a drawing element in a Wordprocessing document.
@@ -7,6 +7,29 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Shading))]
 [DataContract]
 [XmlRoot("Shading", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableCellProperties<>))]
+[ChildOf(typeof(BaseTableProperties<>))]
+[ChildOf(typeof(CurrentTableCellProperties<>))]
+[ChildOf(typeof(CurrentTableProperties<>))]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(ParagraphProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(PreviousTableCellProperties))]
+[ChildOf(typeof(PreviousTableProperties))]
+[ChildOf(typeof(PreviousTablePropertyExceptions))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(StyleTableCellProperties))]
+[ChildOf(typeof(StyleTableProperties))]
+[ChildOf(typeof(TableCellProperties))]
+[ChildOf(typeof(TableProperties))]
+[ChildOf(typeof(TablePropertyExceptions))]
+[ChildOf(typeof(TableStyleConditionalProperties))]
+[ChildOf(typeof(TableStyleConditionalTableProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class Shading: ModelElement<DXW.Shading>
 {
   /// <summary>

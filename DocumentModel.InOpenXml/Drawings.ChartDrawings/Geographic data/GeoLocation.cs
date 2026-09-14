@@ -14,6 +14,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoLocation))]
 [DataContract]
 [XmlRoot("GeoLocation", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoLocations))]
 public partial class GeoLocation: ModelElement<DXO16DCD.GeoLocation>
 {
   /// <summary>

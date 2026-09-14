@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXD.CustomColor))]
 [DataContract]
 [XmlRoot("CustomColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomColorList))]
 public partial class CustomColor: ColorHolder<DXD.CustomColor>
 {
   /// <summary>

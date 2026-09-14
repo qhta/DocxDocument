@@ -22,6 +22,8 @@
 [OpenXmlType(typeof(DXO10CUI.Gallery))]
 [DataContract]
 [XmlRoot("Gallery", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class Gallery: ModelElement<DXO10CUI.Gallery>
 {
   /// <summary>

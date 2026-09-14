@@ -13,6 +13,9 @@
 [OpenXmlType(typeof(DXD.Backdrop))]
 [DataContract]
 [XmlRoot("Backdrop", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.Scene3D))]
+[ChildOf(typeof(HiddenScene3D))]
+[ChildOf(typeof(Scene3DType))]
 public partial class Backdrop: ModelElement<DXD.Backdrop>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a filtered pie series for a chart, containing a reference to a pie chart series.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.FilteredPieSeries))]
 [DataContract]
 [XmlRoot("FilteredPieSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Pie3DChartExtension))]
+[ChildOf(typeof(PieChartExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class FilteredPieSeries: ModelElement<DXO13DC.FilteredPieSeries>
 {
   /// <summary>

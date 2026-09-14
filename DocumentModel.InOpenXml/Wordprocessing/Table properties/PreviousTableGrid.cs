@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.PreviousTableGrid))]
 [DataContract]
 [XmlRoot("PreviousTableGrid", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TableGridChange))]
 public class PreviousTableGrid : BaseTableGrid<DXW.PreviousTableGrid>
 {
 }

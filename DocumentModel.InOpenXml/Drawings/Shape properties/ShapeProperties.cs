@@ -24,6 +24,10 @@
 [OpenXmlType(typeof(DXD.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DefaultShapeDefinitionType))]
+[ChildOf(typeof(LineDefault))]
+[ChildOf(typeof(ShapeDefault))]
+[ChildOf(typeof(TextDefault))]
 public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
 {
   /// <summary>

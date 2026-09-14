@@ -1,4 +1,4 @@
-using DocumentModel.Wordprocessing;
+﻿using DocumentModel.Wordprocessing;
 
 namespace DocumentModel.Vml;
 
@@ -8,6 +8,9 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.OleObject))]
 [DataContract]
 [XmlRoot("OleObject", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
 public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectContent
 {
   /// <summary>

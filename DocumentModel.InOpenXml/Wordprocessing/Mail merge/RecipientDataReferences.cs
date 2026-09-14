@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///  Represents a collection of mail merge recipient data references in a WordprocessingML document.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.RecipientDataReference))]
 [DataContract]
 [XmlRoot("RecipientDataRef", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DataSourceObject))]
 public class RecipientDataReferences : ElementCollection<RecipientDataRef>
 {
 

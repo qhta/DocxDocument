@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents properties for an embedded object, including its identifier, ActiveX status, and link type.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO13D.ObjectProperties))]
 [DataContract]
 [XmlRoot("ObjectProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualPicturePropertiesExtension))]
 public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
 {
   /// <summary>

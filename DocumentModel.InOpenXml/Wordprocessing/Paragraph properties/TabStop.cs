@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a custom tab stop in a paragraph for WordprocessingML documents.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TabStop))]
 [DataContract]
 [XmlRoot("TabStop", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Tabs))]
 public partial class TabStop: ModelElement<DXW.TabStop>
 {
   /// <summary>

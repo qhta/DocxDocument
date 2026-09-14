@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies additional information for a single comment in the current document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO13W.CommentEx))]
 [DataContract]
 [XmlRoot("CommentEx", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CommentsEx))]
 public partial class CommentEx: ModelElement<DXO13W.CommentEx>
 {
   /// <summary>

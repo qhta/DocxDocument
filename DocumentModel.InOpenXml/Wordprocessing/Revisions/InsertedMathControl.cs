@@ -14,6 +14,10 @@
 [OpenXmlType(typeof(DXW.InsertedMathControl))]
 [DataContract]
 [XmlRoot("InsertedMathControl", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.ControlProperties))]
+[ChildOf(typeof(MathControlMoveType))]
+[ChildOf(typeof(MoveFromMathControl))]
+[ChildOf(typeof(MoveToMathControl))]
 public partial class InsertedMathControl : IdentifiedChange<DXW.InsertedMathControl>
 {
  /// <summary>

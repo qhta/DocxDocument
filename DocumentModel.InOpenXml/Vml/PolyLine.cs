@@ -31,6 +31,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.PolyLine))]
 [DataContract]
 [XmlRoot("PolyLine", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectContent
 {
   /// <summary>

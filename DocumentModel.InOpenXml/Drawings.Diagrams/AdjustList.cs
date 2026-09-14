@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDD.AdjustList))]
 [DataContract]
 [XmlRoot("AdjustList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Shape))]
 public class AdjustList : ModelElementCollection<Adjust, DXDD.AdjustList, DXDD.Adjust>
 {
 }

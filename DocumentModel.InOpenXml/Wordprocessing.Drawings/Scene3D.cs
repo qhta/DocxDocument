@@ -15,6 +15,11 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.Scene3D))]
 [DataContract]
 [XmlRoot("Scene3D", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.ParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousRunProperties))]
+[ChildOf(typeof(DMW.RunProperties))]
+[ChildOf(typeof(DMW.TableStyleRunProperties))]
 public partial class Scene3D: ModelElement<DXO10W.Scene3D>, IDrawingProperty
 {
   /// <summary>

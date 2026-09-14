@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic chalk sketch effect, which simulates a chalk drawing with adjustable transparency and pressure.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticChalkSketch))]
 [DataContract]
 [XmlRoot("ArtisticChalkSketch", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticChalkSketch: ArtisticEEffectWithTransparency<DXO10D.ArtisticChalkSketch>
 {
 

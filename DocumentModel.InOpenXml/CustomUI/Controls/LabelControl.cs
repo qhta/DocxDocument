@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the LabelControl Class.</para>
@@ -8,6 +8,8 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.LabelControl))]
 [DataContract]
 [XmlRoot("LabelControl", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class LabelControl: ModelElement<DXO10CUI.LabelControl>
 {
   /// <summary>

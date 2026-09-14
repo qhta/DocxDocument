@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a string value associated with a specific index position in chart data.
@@ -17,6 +17,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ChartStringValue))]
 [DataContract]
 [XmlRoot("ChartStringValue", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(StringLevel))]
 public partial class ChartStringValue: ModelElement<DXO16DCD.ChartStringValue>
 {
   /// <summary>

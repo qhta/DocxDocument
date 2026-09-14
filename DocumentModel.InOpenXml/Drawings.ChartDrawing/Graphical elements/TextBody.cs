@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDCD.TextBody))]
 [DataContract]
 [XmlRoot("TextBody", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(Shape))]
 public partial class TextBody: ModelElement<DXDCD.TextBody>
 {
   /// <summary>

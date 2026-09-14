@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXM.PhantomProperties))]
 [DataContract]
 [XmlRoot("PhantomProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Phantom))]
 public partial class PhantomProperties: ModelElement<DXM.PhantomProperties>
 {
   /// <summary>

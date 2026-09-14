@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Defines the DiagramAutoBullet Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXO19DD1.DiagramAutoBullet))]
 [DataContract]
 [XmlRoot("DiagramAutoBullet", Namespace = "DocumentModel.Drawings.Diagram1")]
+[ChildOf(typeof(NumberDiagramInfo))]
 public partial class
   DiagramAutoBullet: ModelElement<DocumentFormat.OpenXml.Office2019.Drawing.Diagram11.DiagramAutoBullet>
 {

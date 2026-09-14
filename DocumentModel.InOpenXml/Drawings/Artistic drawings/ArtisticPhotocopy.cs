@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic photocopy effect, which simulates a photocopied appearance with adjustable transparency and detail.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPhotocopy))]
 [DataContract]
 [XmlRoot("ArtisticPhotocopy", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticPhotocopy: ArtisticEEffectWithTransparency<DXO10D.ArtisticPhotocopy>
 {
 

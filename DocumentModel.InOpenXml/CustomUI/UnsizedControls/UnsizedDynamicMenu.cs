@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the DynamicMenu Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXOCUI.UnsizedDynamicMenu))]
 [DataContract]
 [XmlRoot("UnsizedDynamicMenu", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(UnsizedMenu))]
 public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu>
 {
 

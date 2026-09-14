@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   This element specifies information about the parameters of the grammar checking 
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.ActiveWritingStyle))]
 [DataContract]
 [XmlRoot("ActiveWritingStyle", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class ActiveWritingStyle : ModelElement<DXW.ActiveWritingStyle>
 {
   /// <summary>

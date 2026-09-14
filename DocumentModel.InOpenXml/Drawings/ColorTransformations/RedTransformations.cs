@@ -7,6 +7,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Red))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Red : PercentageTransformation<DXD.Red>
 {
   /// <summary>
@@ -32,6 +39,13 @@ public class Red : PercentageTransformation<DXD.Red>
 /// </summary>
 [OpenXmlType(typeof(DXD.RedOffset))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class RedOffset : PercentageTransformation<DXD.RedOffset>
 {
   /// <summary>
@@ -56,6 +70,13 @@ public class RedOffset : PercentageTransformation<DXD.RedOffset>
 /// </summary>
 [OpenXmlType(typeof(DXD.RedModulation))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class RedModulation : PercentageTransformation<DXD.RedModulation>
 {
   /// <summary>

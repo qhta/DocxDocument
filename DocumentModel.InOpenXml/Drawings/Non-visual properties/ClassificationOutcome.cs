@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents the outcome of a classification process, including the outcome type and any additional extension data.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO21DDC.ClassificationOutcome))]
 [DataContract]
 [XmlRoot("ClassificationOutcome", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class ClassificationOutcome: ModelElement<DXO21DDC.ClassificationOutcome>
 {
   /// <summary>

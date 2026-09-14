@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Item Class.</para>
@@ -8,6 +8,10 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.Item))]
 [DataContract]
 [XmlRoot("Item", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ComboBox))]
+[ChildOf(typeof(DropDownRegular))]
+[ChildOf(typeof(Gallery))]
+[ChildOf(typeof(GalleryRegular))]
 public partial class Item : ModelElement<DXO10CUI.Item>
 {
   /// <summary>

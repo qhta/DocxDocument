@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.TabStopList))]
 [DataContract]
 [XmlRoot("TabStopList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public class TabStopList : ModelElementCollection<TabStop, DXD.TabStopList, DXD.TabStop>
 {
 }

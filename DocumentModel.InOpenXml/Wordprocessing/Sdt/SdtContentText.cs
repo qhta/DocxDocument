@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the configuration for text content controls in a structured document tag (SDT) in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SdtContentText))]
 [DataContract]
 [XmlRoot("SdtContentText", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SdtProperties))]
 public partial class SdtContentText: ModelElement<DXW.SdtContentText>
 {
   /// <summary>

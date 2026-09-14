@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a 3D anchor point that defines a position in three-dimensional space.
@@ -39,6 +39,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Anchor))]
 [DataContract]
 [XmlRoot("Anchor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Backdrop))]
 public partial class Anchor: ModelElement<DXD.Anchor>
 {
   /// <summary>

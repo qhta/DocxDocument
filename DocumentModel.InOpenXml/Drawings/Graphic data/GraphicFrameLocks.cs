@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXD.GraphicFrameLocks))]
 [DataContract]
 [XmlRoot("GraphicFrameLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualGraphicFrameDrawingProperties))]
+[ChildOf(typeof(DMWD.NonVisualGraphicFrameDrawingProperties))]
+[ChildOf(typeof(DMWD.NonVisualGraphicFrameProperties))]
 public partial class GraphicFrameLocks: ModelElement<DXD.GraphicFrameLocks>
 {
   /// <summary>

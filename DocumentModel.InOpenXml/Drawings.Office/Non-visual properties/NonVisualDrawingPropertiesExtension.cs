@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents an extension element for non-visual drawing properties in DrawingML/Office, providing additional metadata and configuration options for shapes, images, or graphical objects.
 ///   Enables extensibility for custom or future Office features by associating extra data with non-visual drawing properties.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtension))]
 [DataContract]
 [XmlRoot("NonVisualDrawingPropertiesExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtensionList))]
 public partial class NonVisualDrawingPropertiesExtension : NonVisualDrawingProperties<DXD.NonVisualDrawingPropertiesExtension>, IExtension
 {
   /// <summary>

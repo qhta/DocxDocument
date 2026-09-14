@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the PageMargins Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.PageMargins))]
 [DataContract]
 [XmlRoot("PageMargins", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PrintSettings))]
 public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
 {
   /// <summary>

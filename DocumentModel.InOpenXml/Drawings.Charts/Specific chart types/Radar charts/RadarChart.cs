@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.RadarChart))]
 [DataContract]
 [XmlRoot("RadarChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
 {
   /// <summary>

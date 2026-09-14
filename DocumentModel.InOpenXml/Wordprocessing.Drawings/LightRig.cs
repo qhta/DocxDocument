@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO10W.LightRig))]
 [DataContract]
 [XmlRoot("LightRig", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(Scene3D))]
 public partial class LightRig: ModelElement<DXO10W.LightRig>
 {
   /// <summary>

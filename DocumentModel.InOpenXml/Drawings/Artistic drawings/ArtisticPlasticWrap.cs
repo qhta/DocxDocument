@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic plastic wrap effect, which simulates a plastic-wrapped appearance with adjustable transparency and smoothness.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPlasticWrap))]
 [DataContract]
 [XmlRoot("ArtisticPlasticWrap", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticPlasticWrap: ArtisticEEffectWithTransparency<DXO10D.ArtisticPlasticWrap>
 {
 

@@ -20,6 +20,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.Series))]
 [DataContract]
 [XmlRoot("Series", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PlotAreaRegion))]
 public partial class Series: ModelElement<DXO16DCD.Series>
 {
   /// <summary>

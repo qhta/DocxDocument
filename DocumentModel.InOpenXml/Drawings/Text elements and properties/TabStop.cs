@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a tab stop in text, including its position and alignment.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.TabStop))]
 [DataContract]
 [XmlRoot("TabStop", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(TabStopList))]
 public partial class TabStop: ModelElement<DXD.TabStop>
 {
   /// <summary>

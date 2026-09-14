@@ -15,6 +15,11 @@
 [OpenXmlType(typeof(DXDC.Trendline))]
 [DataContract]
 [XmlRoot("Trendline", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class Trendline: ModelElement<DXDC.Trendline>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a numeric data point in a chart.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.NumericPoint))]
 [DataContract]
 [XmlRoot("NumericPoints", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(NumberDataType))]
+[ChildOf(typeof(NumberingCache))]
+[ChildOf(typeof(NumberLiteral))]
 public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
 {
   /// <summary>

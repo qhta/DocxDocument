@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies a location within a document for the insertion of the contents of a specified file containing external content to be imported into the main WordprocessingML document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.AltChunk))]
 [DataContract]
 [XmlRoot("AltChunk", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(Comment))]
 public partial class AltChunk : ModelElement<DXW.AltChunk>, IStoryContent, IChildItem<TableCell>, ICommentContent
 {
   /// <summary>

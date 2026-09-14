@@ -32,6 +32,7 @@
 [OpenXmlType(typeof(DXW.ParagraphMarkRunProperties))]
 [DataContract]
 [XmlRoot("ParagraphMarkRunProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class ParagraphMarkRunProperties: BaseParagraphMarkRunProperties<DXW.ParagraphMarkRunProperties>
 {
   /// <summary>

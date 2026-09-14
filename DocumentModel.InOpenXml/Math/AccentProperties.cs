@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXM.AccentProperties))]
 [DataContract]
 [XmlRoot("AccentProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Accent))]
 public partial class AccentProperties : MathElementProperties<DXM.AccentProperties>
 {
   /// <summary>

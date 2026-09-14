@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a carriage return character in a text run in WordprocessingML documents.
 /// A carriage return is the equivalent of Unicode character 000D and is used to end the current line of text.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CarriageReturn))]
 [DataContract]
 [XmlRoot("CarriageReturn", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class CarriageReturn : ModelElement<DXW.CarriageReturn>, IChildItem<Run>
 {
 }

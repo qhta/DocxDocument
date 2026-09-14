@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDD.PtExtensionList))]
 [DataContract]
 [XmlRoot("PtExtensionList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Point))]
 public class PtExtensionList : ModelElementCollection<PtExtension, DXDD.PtExtensionList, DXD.PtExtension>
 {
 }

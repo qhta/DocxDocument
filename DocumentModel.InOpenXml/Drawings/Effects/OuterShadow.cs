@@ -16,6 +16,10 @@
 [OpenXmlType(typeof(DXD.OuterShadow))]
 [DataContract]
 [XmlRoot("OuterShadow", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
 public partial class OuterShadow : ModelElement<DXD.OuterShadow>
 {
   /// <summary>

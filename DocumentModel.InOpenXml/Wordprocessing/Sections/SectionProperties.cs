@@ -26,6 +26,8 @@
 [OpenXmlType(typeof(DXW.SectionProperties))]
 [DataContract]
 [XmlRoot("SectionProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class SectionProperties : BaseSectionProperties<DXW.SectionProperties>
 {
   /// <summary>

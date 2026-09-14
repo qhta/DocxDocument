@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a move-from track change marker in a WordprocessingML document.
 /// This class extends <see cref = "TrackChangeType"/> and is used to indicate that content has been moved away from its original location as part of tracked changes, enabling revision tracking and review of content relocations within the document.
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.MoveFrom))]
 [DataContract]
 [XmlRoot("MoveFrom", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
 public class MoveFrom : TrackChangeType<DXW.MoveFrom>
 {
 }

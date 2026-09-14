@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the VisibleButton Class.</para>
@@ -8,6 +8,9 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.VisibleButton))]
 [DataContract]
 [XmlRoot("VisibleButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(SplitButton))]
+[ChildOf(typeof(SplitButtonRegular))]
+[ChildOf(typeof(SplitButtonWithTitle))]
 public partial class VisibleButton : ModelElement<DXO10CUI.VisibleButton>
 {
   /// <summary>

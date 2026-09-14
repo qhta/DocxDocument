@@ -16,6 +16,8 @@
 [OpenXmlType(typeof(DXDW.Inline))]
 [DataContract]
 [XmlRoot("Inline", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.Drawing))]
 public partial class Inline : ModelElement<DXDW.Inline>
 {
   /// <summary>

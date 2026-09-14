@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXOD.ShapeStyle))]
 [DataContract]
 [XmlRoot("ShapeStyle", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(Shape))]
 public partial class ShapeStyle : DMD.ShapeStyle<DXOD.ShapeStyle>
 {
 }

@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXD.GroupShapeLocks))]
 [DataContract]
 [XmlRoot("GroupShapeLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualGroupShapeDrawingProperties))]
+[ChildOf(typeof(NonVisualGroupDrawingShapeProperties<>))]
+[ChildOf(typeof(DMDO.NonVisualGroupDrawingShapeProperties))]
+[ChildOf(typeof(DMWD.NonVisualGroupDrawingShapeProperties))]
 public partial class GroupShapeLocks: ModelElement<DXD.GroupShapeLocks>
 {
   /// <summary>

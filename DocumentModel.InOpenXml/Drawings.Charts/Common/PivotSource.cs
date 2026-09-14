@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the PivotSource Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.PivotSource))]
 [DataContract]
 [XmlRoot("PivotSource", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public partial class PivotSource: ModelElement<DXDC.PivotSource>
 {
   /// <summary>

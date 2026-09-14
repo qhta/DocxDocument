@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXO10CUI.BackstageTab))]
 [DataContract]
 [XmlRoot("BackstageTab", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Backstage))]
 public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
 {
   /// <summary>

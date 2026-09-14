@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a single data source record for mail merge in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXOW.SingleDataSourceRecord))]
 [DataContract]
 [XmlRoot("SingleDataSourceRecord", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(MailMergeRecipients))]
 public partial class SingleDataSourceRecord: ModelElement<DXOW.SingleDataSourceRecord>
 {
   /// <summary>

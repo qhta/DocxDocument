@@ -1,4 +1,4 @@
-namespace DocumentModel;
+﻿namespace DocumentModel;
 
 /// <summary>
 /// Represents a theme family definition for Office documents, supporting identification, versioning, and extension metadata for advanced theme management scenarios.
@@ -15,6 +15,8 @@ namespace DocumentModel;
 [OpenXmlType(typeof(DXO13T.ThemeFamily))]
 [DataContract]
 [XmlRoot("ThemeFamily", Namespace = "DocumentModel")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMD.OfficeStyleSheetExtension))]
 public partial class ThemeFamily: ModelElement<DXO13T.ThemeFamily>
 {
   /// <summary>

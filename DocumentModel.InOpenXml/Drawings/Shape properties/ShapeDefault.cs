@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXD.ShapeDefault))]
 [DataContract]
 [XmlRoot("ShapeDefault", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ObjectDefaults))]
 public partial class ShapeDefault: ModelElement<DXD.ShapeDefault>
 {
   /// <summary>

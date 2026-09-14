@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXD.TextDefault))]
 [DataContract]
 [XmlRoot("TextDefault", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ObjectDefaults))]
 public partial class TextDefault: ModelElement<DXD.TextDefault>
 {
   /// <summary>

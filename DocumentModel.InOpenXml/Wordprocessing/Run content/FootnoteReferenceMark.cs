@@ -9,6 +9,8 @@
 [DataContract]
 [XmlRoot("FootnoteReferenceMark", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.FootnoteReferenceMark))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class FootnoteReferenceMark: ModelElement<DXW.FootnoteReferenceMark>
 {
   

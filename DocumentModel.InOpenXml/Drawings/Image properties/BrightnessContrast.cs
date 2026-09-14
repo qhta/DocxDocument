@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents brightness and contrast adjustment settings for a drawing element.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.BrightnessContrast))]
 [DataContract]
 [XmlRoot("BrightnessContrast", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class BrightnessContrast: ModelElement<DXO10D.BrightnessContrast>
 {
   /// <summary>

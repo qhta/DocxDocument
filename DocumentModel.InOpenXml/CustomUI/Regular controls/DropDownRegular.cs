@@ -22,6 +22,8 @@
 [OpenXmlType(typeof(DXO10CUI.DropDownRegular))]
 [DataContract]
 [XmlRoot("DropDownRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class DropDownRegular: ModelElement<DXO10CUI.DropDownRegular>
 {
   /// <summary>

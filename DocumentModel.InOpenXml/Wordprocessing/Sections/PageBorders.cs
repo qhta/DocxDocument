@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the page borders settings for a section in a Wordprocessing document.
@@ -7,6 +7,9 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PageBorders))]
 [DataContract]
 [XmlRoot("PageBorders", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropertiesContent
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Defines the TextPath Class.
@@ -6,6 +6,17 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.TextPath))]
 [DataContract]
 [XmlRoot("TextPath", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeType))]
 public partial class TextPath: ModelElement<DXV.TextPath>
 {
   /// <summary>

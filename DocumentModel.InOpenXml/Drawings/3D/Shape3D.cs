@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDD.Shape3D))]
 [DataContract]
 [XmlRoot("Shape3D", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleLabel))]
 public partial class Shape3D: ModelElement<DXDD.Shape3D>
 {
   /// <summary>

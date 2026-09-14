@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a foreground mark defined by two coordinate points, typically used to specify areas to retain during background removal processing.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ForegroundMark))]
 [DataContract]
 [XmlRoot("ForegroundMark", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BackgroundRemoval))]
 public partial class ForegroundMark: ModelElement<DXO10D.ForegroundMark>
 {
   /// <summary>

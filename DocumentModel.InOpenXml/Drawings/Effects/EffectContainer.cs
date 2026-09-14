@@ -37,6 +37,11 @@
 [OpenXmlType(typeof(DXD.EffectContainer))]
 [DataContract]
 [XmlRoot("EffectContainer", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(AlphaModulationEffect))]
+[ChildOf(typeof(Blend))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
 public partial class EffectContainer : ModelElement<DXD.EffectContainer>
 {
  /// <summary>

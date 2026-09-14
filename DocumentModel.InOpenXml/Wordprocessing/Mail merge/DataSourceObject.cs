@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXW.DataSourceObject))]
 [DataContract]
 [XmlRoot("DataSourceObject", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(MailMerge))]
 public partial class DataSourceObject: ModelElement<DXW.DataSourceObject>
 {
   /// <summary>

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.BubbleSize))]
 [DataContract]
 [XmlRoot("BubbleSize", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BubbleChartSeries))]
 public partial class BubbleSize : ModelElement<DXDC.BubbleSize>
 {
   /// <summary>

@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO16DCD.GeoDataPointToEntityQueryResult))]
 [DataContract]
 [XmlRoot("GeoDataPointToEntityQueryResult", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoDataPointToEntityQueryResults))]
 public partial class GeoDataPointToEntityQueryResult: ModelElement<DXO16DCD.GeoDataPointToEntityQueryResult>
 {
   /// <summary>

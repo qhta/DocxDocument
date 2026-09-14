@@ -1,10 +1,33 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Indicates that no fill is applied to the parent element.
 /// </summary>
 [OpenXmlType(typeof(DXD.NoFill))]
 [DataContract]
 [XmlRoot("NoFill", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.GroupShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.TextCharacterPropertiesType))]
+[ChildOf(typeof(DefaultRunProperties))]
+[ChildOf(typeof(DMD.Diagrams.Background))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(EndParagraphRunProperties))]
+[ChildOf(typeof(FillOverlay))]
+[ChildOf(typeof(FillStyleList))]
+[ChildOf(typeof(HiddenLineProperties))]
+[ChildOf(typeof(LineProperties))]
+[ChildOf(typeof(DMDO.GroupShapeProperties))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(ShapeProperties))]
+[ChildOf(typeof(TextCharacterPropertiesType))]
+[ChildOf(typeof(DMWD.BackgroundFormatting))]
+[ChildOf(typeof(DMWD.GroupShapeProperties))]
 public class NoFill : Fill<DXD.NoFill>
 {
 }

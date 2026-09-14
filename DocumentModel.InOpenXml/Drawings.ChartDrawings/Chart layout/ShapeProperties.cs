@@ -24,6 +24,22 @@
 [OpenXmlType(typeof(DXO16DCD.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
+[ChildOf(typeof(AxisTitle))]
+[ChildOf(typeof(AxisUnitsLabel))]
+[ChildOf(typeof(ChartSpace))]
+[ChildOf(typeof(ChartTitle))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(DataPoint))]
+[ChildOf(typeof(FormatOverride))]
+[ChildOf(typeof(Legend))]
+[ChildOf(typeof(MajorGridlinesGridlines))]
+[ChildOf(typeof(MinorGridlinesGridlines))]
+[ChildOf(typeof(OpenXmlGridlinesElement))]
+[ChildOf(typeof(PlotArea))]
+[ChildOf(typeof(PlotSurface))]
+[ChildOf(typeof(Series))]
 public partial class ShapeProperties: ModelElement<DXO16DCD.ShapeProperties>
 {
   /// <summary>

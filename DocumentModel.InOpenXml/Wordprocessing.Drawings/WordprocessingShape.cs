@@ -17,6 +17,11 @@
 [OpenXmlType(typeof(DXO10WDS.WordprocessingShape))]
 [DataContract]
 [XmlRoot("Shape", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(WordprocessingCanvas))]
+[ChildOf(typeof(WordprocessingGroup))]
+[ChildOf(typeof(WordprocessingGroupType<>))]
 public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingShape>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>

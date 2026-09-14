@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Represents identifiers for a comment in a WordprocessingML document, providing both paragraph-level and durable identification.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO19WC.CommentId))]
 [DataContract]
 [XmlRoot("CommentId", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CommentsIds))]
 public partial class CommentId: ModelElement<DXO19WC.CommentId>
 {
   /// <summary>

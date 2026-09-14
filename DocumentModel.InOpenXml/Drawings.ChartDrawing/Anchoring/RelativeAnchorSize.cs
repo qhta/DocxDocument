@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDCD.RelativeAnchorSize))]
 [DataContract]
 [XmlRoot("RelativeAnchorSize", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(DMD.Charts.UserShapes))]
 public partial class RelativeAnchorSize: ModelElement<DXDCD.RelativeAnchorSize>
 {
   /// <summary>

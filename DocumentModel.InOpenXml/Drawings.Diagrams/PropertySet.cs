@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDD.PropertySet))]
 [DataContract]
 [XmlRoot("PropertySet", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Point))]
 public partial class PropertySet: ModelElement<DXDD.PropertySet>
 {
   /// <summary>

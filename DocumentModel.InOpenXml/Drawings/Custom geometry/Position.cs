@@ -7,6 +7,10 @@
 [OpenXmlType(typeof(DXD.Position))]
 [DataContract]
 [XmlRoot("Position", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(AdjustHandlePolar))]
+[ChildOf(typeof(AdjustHandleXY))]
+[ChildOf(typeof(ConnectionSite))]
+[ChildOf(typeof(ConnectionSiteList))]
 public partial class Position: ModelElement<DXD.Position>
 {
   /// <summary>

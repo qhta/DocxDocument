@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXW.AbstractNum))]
 [DataContract]
 [XmlRoot("AbstractNumbering", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Numbering))]
 public partial class AbstractNumbering: ModelElement<DXW.AbstractNum>
 {
   /// <summary>

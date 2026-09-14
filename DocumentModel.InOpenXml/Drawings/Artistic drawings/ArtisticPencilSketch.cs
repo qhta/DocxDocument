@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic pencil sketch effect, which simulates a pencil sketch style with adjustable transparency and pressure.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPencilSketch))]
 [DataContract]
 [XmlRoot("ArtisticPencilSketch", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticPencilSketch: ArtisticEEffectWithTransparency<DXO10D.ArtisticPencilSketch>
 {
 

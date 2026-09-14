@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXD.FillStyleList))]
 [DataContract]
 [XmlRoot("FillStyleList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(FormatScheme))]
 public class FillStyleList : ModelElement<DXD.FillStyleList>
 {
 }

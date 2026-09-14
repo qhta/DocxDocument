@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.DataPoint))]
 [DataContract]
 [XmlRoot("DataPoint", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Series))]
 public partial class DataPoint: ModelElement<DXO16DCD.DataPoint>
 {
   /// <summary>

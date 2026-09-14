@@ -42,6 +42,9 @@
 [OpenXmlType(typeof(DXW.Table))]
 [DataContract]
 [XmlRoot("Table", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(Comment))]
+[ChildOf(typeof(CustomXmlBlock))]
 public partial class Table: ModelElement<DXW.Table>, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
   ICommentContent, ICustomXmlBlockContent
 {

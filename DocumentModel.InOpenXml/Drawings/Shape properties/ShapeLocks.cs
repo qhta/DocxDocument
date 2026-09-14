@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXD.ShapeLocks))]
 [DataContract]
 [XmlRoot("ShapeLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualShapeDrawingProperties))]
+[ChildOf(typeof(NonVisualDrawingShapeProperties<>))]
+[ChildOf(typeof(DMDO.NonVisualDrawingShapeProperties))]
+[ChildOf(typeof(DMWD.NonVisualDrawingShapeProperties))]
 public partial class ShapeLocks: ModelElement<DXD.ShapeLocks>
 {
   /// <summary>

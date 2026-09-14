@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic diffused glow effect, which simulates a soft glowing appearance with adjustable transparency and intensity.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticGlowDiffused))]
 [DataContract]
 [XmlRoot("ArtisticGlowDiffused", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticGlowDiffused: ArtisticEEffectWithTransparency<DXO10D.ArtisticGlowDiffused>
 {
 

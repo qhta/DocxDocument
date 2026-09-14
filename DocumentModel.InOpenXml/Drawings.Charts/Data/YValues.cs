@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DXDC.YValues))]
 [DataContract]
 [XmlRoot("YValues", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class YValues : ModelElement<DXDC.YValues>
 {
   /// <summary>

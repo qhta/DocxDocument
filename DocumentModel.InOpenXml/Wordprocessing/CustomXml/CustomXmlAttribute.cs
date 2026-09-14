@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a custom XML attribute in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CustomXmlAttribute))]
 [DataContract]
 [XmlRoot("CustomXmlAttribute", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CustomXmlProperties))]
 public partial class CustomXmlAttribute: ModelElement<DXW.CustomXmlAttribute>
 {
   /// <summary>

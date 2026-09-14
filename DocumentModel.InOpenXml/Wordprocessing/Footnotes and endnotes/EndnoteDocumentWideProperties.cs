@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXW.EndnoteDocumentWideProperties))]
 [DataContract]
 [XmlRoot("EndnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class EndnoteDocumentWideProperties: ModelElement<DXW.EndnoteDocumentWideProperties>
 {
   /// <summary>

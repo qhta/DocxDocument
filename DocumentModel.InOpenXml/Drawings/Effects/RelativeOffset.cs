@@ -1,10 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a relative offset effect, specifying X and Y offset values for positioning.
 /// </summary>
 [OpenXmlType(typeof(DXD.RelativeOffset))]
 [DataContract]
 [XmlRoot("RelativeOffset", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
 public partial class RelativeOffset : ModelElement<DXD.RelativeOffset>
 {
   /// <summary>

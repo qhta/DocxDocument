@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Represents header and footer configuration for printed chart output.
 /// </summary>
@@ -22,6 +22,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.HeaderFooter))]
 [DataContract]
 [XmlRoot("HeaderFooter", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PrintSettings))]
 public partial class HeaderFooter : ModelElement<DXO16DCD.HeaderFooter>
 {
   /// <summary>

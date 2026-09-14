@@ -15,6 +15,22 @@
 [OpenXmlType(typeof(DXD.Scene3DType))]
 [DataContract]
 [XmlRoot("Scene3DType", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BodyProperties))]
+[ChildOf(typeof(DMD.ChartDrawing.GroupShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.TextBodyProperties))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(EffectStyle))]
+[ChildOf(typeof(DMDO.GroupShapeProperties))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(ShapeProperties))]
+[ChildOf(typeof(DMWD.GroupShapeProperties))]
+[ChildOf(typeof(DMWD.TextBodyProperties))]
 public partial class Scene3DType: ModelElement<DXD.Scene3DType>
 {
   /// <summary>

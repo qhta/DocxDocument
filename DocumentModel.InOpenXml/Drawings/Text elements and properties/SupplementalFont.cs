@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a supplemental font for a specific script, including script identifier and typeface.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.SupplementalFont))]
 [DataContract]
 [XmlRoot("SupplementalFont", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(MajorFont))]
+[ChildOf(typeof(MinorFont))]
+[ChildOf(typeof(SupplementalFonts))]
 public partial class SupplementalFont: ModelElement<DXD.SupplementalFont>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the set of borders for a table in a Wordprocessing document.
@@ -7,6 +7,15 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TableBorders))]
 [DataContract]
 [XmlRoot("TableBorders", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableProperties<>))]
+[ChildOf(typeof(CurrentTableProperties<>))]
+[ChildOf(typeof(PreviousTableProperties))]
+[ChildOf(typeof(PreviousTablePropertyExceptions))]
+[ChildOf(typeof(StyleTableProperties))]
+[ChildOf(typeof(TableProperties))]
+[ChildOf(typeof(TablePropertyExceptions))]
+[ChildOf(typeof(TableStyleConditionalProperties))]
+[ChildOf(typeof(TableStyleConditionalTableProperties))]
 public partial class TableBorders: ModelElement<DXW.TableBorders>
 {
   /// <summary>

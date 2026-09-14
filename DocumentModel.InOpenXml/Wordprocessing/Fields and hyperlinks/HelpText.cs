@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents help text associated with a form field in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.HelpText))]
 [DataContract]
 [XmlRoot("HelpText", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FormFieldData))]
 public partial class HelpText: ModelElement<DXW.HelpText>
 {
   /// <summary>

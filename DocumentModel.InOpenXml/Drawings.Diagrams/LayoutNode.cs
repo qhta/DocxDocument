@@ -19,6 +19,11 @@
 [OpenXmlType(typeof(DXDD.LayoutNode))]
 [DataContract]
 [XmlRoot("LayoutNode", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramChooseElse))]
+[ChildOf(typeof(DiagramChooseIf))]
+[ChildOf(typeof(ForEach))]
+[ChildOf(typeof(LayoutDefinition))]
+[ChildOf(typeof(LayoutNode))]
 public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
 {
   /// <summary>

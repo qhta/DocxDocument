@@ -15,6 +15,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXW.ShapeDefaults))]
 [DataContract]
 [XmlRoot("ShapeDefaults", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.DocumentSettings))]
 public partial class ShapeDefaults : ModelElement<DXW.ShapeDefaults>
 {
   /// <summary>

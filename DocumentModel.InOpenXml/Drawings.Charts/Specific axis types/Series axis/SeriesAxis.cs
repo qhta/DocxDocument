@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXDC.SeriesAxis))]
 [DataContract]
 [XmlRoot("SeriesAxis", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class SeriesAxis: ModelElement<DXDC.SeriesAxis>
 {
   /// <summary>

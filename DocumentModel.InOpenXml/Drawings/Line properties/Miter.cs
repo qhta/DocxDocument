@@ -1,10 +1,12 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a miter line join, specifying the miter limit for the join.
 /// </summary>
 [OpenXmlType(typeof(DXD.Miter))]
 [DataContract]
 [XmlRoot("Miter", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(HiddenLineProperties))]
+[ChildOf(typeof(LineProperties))]
 public partial class Miter : ModelElement<DXD.Miter>
 {
  /// <summary>

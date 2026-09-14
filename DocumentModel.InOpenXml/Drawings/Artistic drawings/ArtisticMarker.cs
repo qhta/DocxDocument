@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic marker effect, which simulates a marker drawing style with adjustable transparency and size.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticMarker))]
 [DataContract]
 [XmlRoot("ArtisticMarker", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticMarker: ArtisticEEffectWithTransparency<DXO10D.ArtisticMarker>
 {
 

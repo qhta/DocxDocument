@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXO10D.ImageProperties))]
 [DataContract]
 [XmlRoot("ImageProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipExtension))]
+[ChildOf(typeof(GraphicData))]
 public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
 {
   /// <summary>

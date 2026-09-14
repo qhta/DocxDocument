@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.NumericLevel))]
 [DataContract]
 [XmlRoot("NumericLevel", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(NumericDimension))]
 public partial class NumericLevel: ModelElement<DXO16DCD.NumericLevel>
 {
   /// <summary>

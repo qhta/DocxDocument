@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXD.ForegroundColor))]
 [DataContract]
 [XmlRoot("ForegroundColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(PatternFill))]
 public partial class ForegroundColor : ModelElement<DXD.ForegroundColor>
 {
   /// <summary>

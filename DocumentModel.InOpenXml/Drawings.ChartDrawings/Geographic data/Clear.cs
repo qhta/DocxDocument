@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO16DCD.Clear))]
 [DataContract]
 [XmlRoot("Clear", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoCache))]
 public partial class Clear: ModelElement<DXO16DCD.Clear>
 {
   /// <summary>

@@ -12,6 +12,11 @@
 [OpenXmlType(typeof(DXO10W.StylisticSets))]
 [DataContract]
 [XmlRoot("StylisticSets", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public class StylisticSets : ModelElementCollection<StyleSet, DXO10W.StylisticSets, DXO10W.StyleSet>
 {
 }

@@ -12,6 +12,12 @@
 [OpenXmlType(typeof(DXDC.Layout))]
 [DataContract]
 [XmlRoot("Layout", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DisplayUnitsLabel))]
+[ChildOf(typeof(Legend))]
+[ChildOf(typeof(PlotArea))]
+[ChildOf(typeof(Title))]
+[ChildOf(typeof(TrendlineLabel))]
 public partial class Layout: ModelElement<DXDC.Layout>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the TaskGroupTask Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.TaskGroupTask))]
 [DataContract]
 [XmlRoot("TaskGroupTask", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(TaskGroupCategory))]
 public partial class TaskGroupTask: ModelElement<DXO10CUI.TaskGroupTask>
 {
   /// <summary>

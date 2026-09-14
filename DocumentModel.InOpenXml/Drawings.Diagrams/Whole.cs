@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DXDD.Whole))]
 [DataContract]
 [XmlRoot("Whole", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DataModel))]
+[ChildOf(typeof(DataModelRoot))]
 public partial class Whole : ModelElement<DXDD.Whole>
 {
   /// <summary>

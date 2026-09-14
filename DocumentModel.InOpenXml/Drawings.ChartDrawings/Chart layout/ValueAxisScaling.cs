@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the ValueAxisScaling Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ValueAxisScaling))]
 [DataContract]
 [XmlRoot("ValueAxisScaling", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class ValueAxisScaling: ModelElement<DXO16DCD.ValueAxisScaling>
 {
   /// <summary>

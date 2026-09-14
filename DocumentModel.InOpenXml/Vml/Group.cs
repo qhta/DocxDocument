@@ -28,6 +28,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Group))]
 [DataContract]
 [XmlRoot("Group", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.OpenXmlElement>, IEmbeddedObjectContent
 {
   /// <summary>

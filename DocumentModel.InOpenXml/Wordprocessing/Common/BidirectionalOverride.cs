@@ -64,6 +64,12 @@
 [OpenXmlType(typeof(DXW.BidirectionalOverride))]
 [DataContract]
 [XmlRoot("BidirectionalOverride", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(RunTrackChangeType))]
+[ChildOf(typeof(SimpleField))]
 public class BidirectionalOverride : BidirectionalElement<DXW.BidirectionalOverride>
 {
 }

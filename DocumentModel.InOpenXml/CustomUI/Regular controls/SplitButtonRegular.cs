@@ -24,6 +24,11 @@
 [OpenXmlType(typeof(DXO10CUI.SplitButtonRegular))]
 [DataContract]
 [XmlRoot("SplitButtonRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
 public partial class SplitButtonRegular: ModelElement<DXO10CUI.SplitButtonRegular>
 {
   /// <summary>

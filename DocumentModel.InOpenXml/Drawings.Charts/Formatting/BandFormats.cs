@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXDC.BandFormats))]
 [DataContract]
 [XmlRoot("BandFormats", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Surface3DChart))]
+[ChildOf(typeof(SurfaceChart))]
 public class BandFormats : ModelElementCollection<BandFormat, DXDC.BandFormats, DXDC.BandFormat>
 {
 }

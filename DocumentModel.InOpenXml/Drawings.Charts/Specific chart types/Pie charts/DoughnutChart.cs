@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.DoughnutChart))]
 [DataContract]
 [XmlRoot("DoughnutChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
 {
  /// <summary>

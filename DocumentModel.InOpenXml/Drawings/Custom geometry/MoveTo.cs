@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.MoveTo))]
 [DataContract]
 [XmlRoot("MoveTo", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class MoveTo: ModelElement<DXD.MoveTo>
 {
   /// <summary>

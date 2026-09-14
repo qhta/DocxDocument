@@ -1,4 +1,4 @@
-using DocumentModel.Math;
+﻿using DocumentModel.Math;
 
 namespace DocumentModel.Wordprocessing;
 /// <summary>
@@ -7,6 +7,20 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Hyperlink))]
 [DataContract]
 [XmlRoot("Hyperlink", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Degree))]
+[ChildOf(typeof(DMM.Denominator))]
+[ChildOf(typeof(DMM.FunctionName))]
+[ChildOf(typeof(DMM.Limit))]
+[ChildOf(typeof(DMM.Numerator))]
+[ChildOf(typeof(DMM.OfficeMath))]
+[ChildOf(typeof(DMM.SubArgument))]
+[ChildOf(typeof(DMM.SuperArgument))]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(SimpleField))]
 public class Hyperlink : Hyperlink<DXW.Hyperlink>
 {
 }

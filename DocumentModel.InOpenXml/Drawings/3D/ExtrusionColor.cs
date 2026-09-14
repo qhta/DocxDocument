@@ -16,6 +16,9 @@
 [OpenXmlType(typeof(DXD.ExtrusionColor))]
 [DataContract]
 [XmlRoot("ExtrusionColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.Shape3D))]
+[ChildOf(typeof(HiddenShape3D))]
+[ChildOf(typeof(Shape3DType))]
 public partial class ExtrusionColor : ColorHolder<DXD.ExtrusionColor>
 {
 

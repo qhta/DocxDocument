@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomXml;
+﻿namespace DocumentModel.CustomXml;
 /// <summary>
 ///   Represents a reference to an XML schema that defines the structure and validation rules for custom XML data.
 /// </summary>
@@ -14,6 +14,7 @@ namespace DocumentModel.CustomXml;
 [OpenXmlTypeAttribute(typeof(DXCXSR.Schema))]
 [DataContract]
 [XmlRoot("Schema", Namespace = "DocumentModel.CustomXml")]
+[ChildOf(typeof(SchemaLibrary))]
 public partial class Schema : ModelElement<DXCXSR.Schema>
 {
   /// <summary>

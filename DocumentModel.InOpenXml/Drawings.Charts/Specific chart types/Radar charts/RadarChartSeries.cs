@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDC.RadarChartSeries))]
 [DataContract]
 [XmlRoot("RadarChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(RadarChart))]
 public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
 {
   /// <summary>

@@ -7,6 +7,8 @@
 [OpenXmlType(typeof(DXDW.EffectExtent))]
 [DataContract]
 [XmlRoot("EffectExtent", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMWD.Anchor))]
+[ChildOf(typeof(DMWD.Inline))]
 public partial class EffectExtent : ModelElement<DXDW.EffectExtent>
 {
   /// <summary>

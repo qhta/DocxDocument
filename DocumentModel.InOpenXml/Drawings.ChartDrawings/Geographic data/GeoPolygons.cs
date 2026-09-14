@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO16DCD.GeoPolygons))]
 [DataContract]
 [XmlRoot("GeoPolygons", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoData))]
 public class GeoPolygons : ModelElementCollection<GeoPolygon, DXO16DCD.GeoPolygons, DXO16DCD.GeoPolygon>
 {
 }

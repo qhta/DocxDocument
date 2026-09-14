@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Specifies additional information about comments in the document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO21WCE.CommentExtensible))]
 [DataContract]
 [XmlRoot("CommentExtensible", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CommentsExtensible))]
 public partial class CommentExtensible: ModelElement<DXO21WCE.CommentExtensible>
 {
   /// <summary>

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.ColorMapOverride))]
 [DataContract]
 [XmlRoot("ColorMapOverride", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public partial class ColorMapOverride : ModelElement<DXDC.ColorMapOverride>
 {
   /// <summary>

@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDC.RichText))]
 [DataContract]
 [XmlRoot("RichText", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartText))]
 public partial class RichText : ModelElement<DXDC.RichText>
 {
   /// <summary>

@@ -14,6 +14,9 @@
 [OpenXmlType(typeof(DXDCD.GraphicFrame))]
 [DataContract]
 [XmlRoot("GraphicFrame", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(AbsoluteAnchorSize))]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(RelativeAnchorSize))]
 public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
 {
   /// <summary>

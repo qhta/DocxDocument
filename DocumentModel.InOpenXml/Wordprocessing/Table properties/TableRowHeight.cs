@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Specifies the height of the current table row within the current table.
 /// This height is used to determine the resulting height of the table row, which can be absolute or relative depending on its attribute values.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TableRowHeight))]
 [DataContract]
 [XmlRoot("TableRowHeight", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableRowProperties<>))]
 public partial class TableRowHeight : ModelElement<DXW.TableRowHeight>
 {
  /// <summary>

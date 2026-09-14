@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXOW.Mcds))]
 [DataContract]
 [XmlRoot("Mcds", Namespace = "DocumentModel.Wordprocessing.VBA")]
+[ChildOf(typeof(VbaSuppData))]
 public class Mcds : ModelElementCollection<Mcd, DXOW.Mcds, DXOW.Mcd>
 {
 }

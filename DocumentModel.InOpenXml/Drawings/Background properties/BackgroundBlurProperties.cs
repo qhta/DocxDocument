@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents background blur properties, including an optional list of OfficeArt extensions for additional customization.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO21DL.BackgroundBlurProperties))]
 [DataContract]
 [XmlRoot("BackgroundBlurProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(LiveFeedBackgroundProperties))]
 public partial class BackgroundBlurProperties: ModelElement<DXO21DL.BackgroundBlurProperties>,
   IOfficeArtExtendableElement
 {

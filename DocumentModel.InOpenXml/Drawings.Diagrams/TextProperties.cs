@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDD.TextProperties))]
 [DataContract]
 [XmlRoot("TextProperties", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleLabel))]
 public partial class TextProperties: ModelElement<DXDD.TextProperties>
 {
   /// <summary>

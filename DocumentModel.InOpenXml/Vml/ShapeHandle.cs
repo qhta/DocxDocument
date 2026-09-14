@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Handle.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.ShapeHandle))]
 [DataContract]
 [XmlRoot("ShapeHandle", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeHandles))]
 public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
 {
   /// <summary>

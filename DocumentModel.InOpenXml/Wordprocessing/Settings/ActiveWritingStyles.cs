@@ -1,10 +1,11 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Collection of active writing styles applied to the document.
 /// </summary>
 [OpenXmlType(typeof(DXW.ActiveWritingStyle))]
 [DataContract]
 [XmlRoot("ActiveWritingStyles", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public class ActiveWritingStyles : ModelElementCollection<ActiveWritingStyle, DXW.Settings, DXW.ActiveWritingStyle>
 {
   /// <summary>

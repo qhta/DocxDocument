@@ -12,6 +12,15 @@
 [OpenXmlType(typeof(DXDC.NumberLiteral))]
 [DataContract]
 [XmlRoot("NumberLiteral", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AxisDataSourceType))]
+[ChildOf(typeof(BubbleSize))]
+[ChildOf(typeof(CategoryAxisData))]
+[ChildOf(typeof(Minus))]
+[ChildOf(typeof(NumberDataSourceType))]
+[ChildOf(typeof(Plus))]
+[ChildOf(typeof(Values))]
+[ChildOf(typeof(XValues))]
+[ChildOf(typeof(YValues))]
 public partial class NumberLiteral: ModelElement<DXDC.NumberLiteral>
 {
   /// <summary>

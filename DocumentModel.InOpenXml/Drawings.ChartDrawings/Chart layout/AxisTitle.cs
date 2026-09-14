@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO16DCD.AxisTitle))]
 [DataContract]
 [XmlRoot("AxisTitle", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class AxisTitle: ModelElement<DXO16DCD.AxisTitle>
 {
   /// <summary>

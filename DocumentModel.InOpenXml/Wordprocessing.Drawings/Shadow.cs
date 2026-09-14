@@ -13,6 +13,11 @@
 [OpenXmlType(typeof(DXO10W.Shadow))]
 [DataContract]
 [XmlRoot("Shadow", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.ParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousRunProperties))]
+[ChildOf(typeof(DMW.RunProperties))]
+[ChildOf(typeof(DMW.TableStyleRunProperties))]
 public partial class Shadow : ModelElement<DXO10W.Shadow>
 {
   /// <summary>

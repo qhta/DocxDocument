@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.LegendEntry))]
 [DataContract]
 [XmlRoot("LegendEntry", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Legend))]
 public partial class LegendEntry: ModelElement<DXDC.LegendEntry>
 {
   /// <summary>

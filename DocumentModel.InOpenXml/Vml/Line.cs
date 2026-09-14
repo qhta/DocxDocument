@@ -30,6 +30,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Line))]
 [DataContract]
 [XmlRoot("Distance", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class Line: ModelElement<DXV.Line>, IEmbeddedObjectContent
 {
   /// <summary>

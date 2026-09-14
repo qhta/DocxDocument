@@ -19,6 +19,10 @@
 [OpenXmlType(typeof(DXDD.ForEach))]
 [DataContract]
 [XmlRoot("ForEach", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramChooseElse))]
+[ChildOf(typeof(DiagramChooseIf))]
+[ChildOf(typeof(ForEach))]
+[ChildOf(typeof(LayoutNode))]
 public partial class ForEach : ModelElement<DXDD.ForEach>
 {
   /// <summary>

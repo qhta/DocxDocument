@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a single caption type definition in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Caption))]
 [DataContract]
 [XmlRoot("CaptionDefinition", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Captions))]
 public partial class CaptionDefinition: ModelElement<DXW.Caption>
 {
   /// <summary>

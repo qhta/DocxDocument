@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.PlotSurface))]
 [DataContract]
 [XmlRoot("PlotSurface", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PlotAreaRegion))]
 public partial class PlotSurface: ModelElement<DXO16DCD.PlotSurface>
 {
   /// <summary>

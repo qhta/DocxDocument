@@ -25,6 +25,7 @@
 [OpenXmlType(typeof(DXDP.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.Pictures")]
+[ChildOf(typeof(Picture))]
 public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
 {
   /// <summary>

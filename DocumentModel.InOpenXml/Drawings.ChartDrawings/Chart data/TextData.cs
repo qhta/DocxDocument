@@ -1,10 +1,11 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Defines the TextData Class.
 /// </summary>
 [OpenXmlType(typeof(DXO16DCD.TextData))]
 [DataContract]
 [XmlRoot("TextData", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Text))]
 public partial class TextData : ModelElement<DXO16DCD.TextData>
 {
   /// <summary>

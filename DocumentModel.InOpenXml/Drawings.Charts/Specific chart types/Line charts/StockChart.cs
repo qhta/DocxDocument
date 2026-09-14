@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDC.StockChart))]
 [DataContract]
 [XmlRoot("StockChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class StockChart: ModelElement<DXDC.StockChart>
 {
   /// <summary>

@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXD.BackgroundColor))]
 [DataContract]
 [XmlRoot("BackgroundColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(PatternFill))]
 public partial class BackgroundColor : ColorHolder<DXD.BackgroundColor>
 {
 

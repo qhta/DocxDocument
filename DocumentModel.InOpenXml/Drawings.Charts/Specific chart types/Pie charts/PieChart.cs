@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.PieChart))]
 [DataContract]
 [XmlRoot("PieChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
 {
   /// <summary>

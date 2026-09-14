@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXD.Theme))]
 [DataContract]
 [XmlRoot("Theme", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
 public sealed partial class Theme : ModelElement<DXD.Theme>, IOfficeStyleSheetExtendableElement
 {
   /// <summary>

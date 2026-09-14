@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDC.BarChart))]
 [DataContract]
 [XmlRoot("BarChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
 {
   /// <summary>

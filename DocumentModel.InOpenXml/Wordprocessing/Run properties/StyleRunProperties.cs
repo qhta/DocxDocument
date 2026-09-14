@@ -19,6 +19,8 @@
 [OpenXmlType(typeof(DXW.StyleRunProperties))]
 [DataContract]
 [XmlRoot("StyleRunProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Style))]
+[ChildOf(typeof(StyleDefinitions))]
 public class StyleRunProperties : ExtBaseRunProperties<DXW.StyleRunProperties>
 {
 }

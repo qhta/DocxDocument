@@ -1,10 +1,13 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Defines the FilteredSurfaceSeries Class.
 /// </summary>
 [OpenXmlType(typeof(DXO13DC.FilteredSurfaceSeries))]
 [DataContract]
 [XmlRoot("FilteredSurfaceSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Surface3DChartExtension))]
+[ChildOf(typeof(SurfaceChartExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class FilteredSurfaceSeries : ModelElement<DXO13DC.FilteredSurfaceSeries>
 {
   /// <summary>

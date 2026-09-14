@@ -61,6 +61,8 @@
 [OpenXmlType(typeof(DXM.Limit))]
 [DataContract]
 [XmlRoot("Limit", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(LimitLower))]
+[ChildOf(typeof(LimitUpper))]
 public partial class Limit : OfficeMathArgumentType<DXM.Limit>
 {
  /// <summary>

@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXD.Path))]
 [DataContract]
 [XmlRoot("Path", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(PathList))]
 public partial class Path: ModelElementWithItems<DXD.Path>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a filtered bar series for a chart, containing a reference to a bar chart series.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.FilteredBarSeries))]
 [DataContract]
 [XmlRoot("FilteredBarSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Bar3DChartExtension))]
+[ChildOf(typeof(BarChartExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class FilteredBarSeries: ModelElement<DXO13DC.FilteredBarSeries>
 {
   /// <summary>

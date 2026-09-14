@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXW.Tabs))]
 [DataContract]
 [XmlRoot("Tabs", Namespace= "urn:docmodel:wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
+[ChildOf(typeof(PreviousParagraphProperties))]
 public sealed class Tabs : ModelElementCollection<TabStop, DXW.Tabs, DXW.TabStop>
 {
   public Tabs() : base() { }

@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.Floor))]
 [DataContract]
 [XmlRoot("Floor", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Chart))]
 public partial class Floor: ModelElement<DXDC.Floor>
 {
   /// <summary>

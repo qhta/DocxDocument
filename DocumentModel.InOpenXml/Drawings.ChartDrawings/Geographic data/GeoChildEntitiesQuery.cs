@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a query for retrieving child geographic entities within a specific parent geographic entity.
@@ -24,6 +24,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoChildEntitiesQuery))]
 [DataContract]
 [XmlRoot("GeoChildEntitiesQuery", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoChildEntitiesQueryResult))]
 public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntitiesQuery>
 {
   /// <summary>

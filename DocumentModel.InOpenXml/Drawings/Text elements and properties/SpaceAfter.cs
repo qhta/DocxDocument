@@ -1,10 +1,11 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents the space after a paragraph, allowing specification as a percentage or in points.
 /// </summary>
 [OpenXmlType(typeof(DXD.SpaceAfter))]
 [DataContract]
 [XmlRoot("SpaceAfter", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class SpaceAfter : ModelElement<DXD.SpaceAfter>
 {
   /// <summary>

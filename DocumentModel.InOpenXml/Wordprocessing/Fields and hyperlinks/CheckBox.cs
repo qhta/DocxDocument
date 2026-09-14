@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the properties of a checkbox form field in a WordprocessingML document.
 /// This class provides properties for form field size, automatic sizing, default state, and checked state, enabling advanced configuration and management of interactive checkbox fields within forms and documents.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.CheckBox))]
 [DataContract]
 [XmlRoot("CheckBox", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FormFieldData))]
 public partial class CheckBox : ModelElement<DXW.CheckBox>
 {
   /// <summary>

@@ -36,6 +36,8 @@
 [OpenXmlType(typeof(DXO10CUI.MenuWithTitle))]
 [DataContract]
 [XmlRoot("MenuWithTitle", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(MenuWithTitle))]
+[ChildOf(typeof(SplitButtonWithTitle))]
 public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
 {
   /// <summary>

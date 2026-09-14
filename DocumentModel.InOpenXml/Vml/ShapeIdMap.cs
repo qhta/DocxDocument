@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape ID Map.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.ShapeIdMap))]
 [DataContract]
 [XmlRoot("ShapeIdMap", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeLayout))]
 public partial class ShapeIdMap: ModelElement<DXVO.ShapeIdMap>
 {
   /// <summary>

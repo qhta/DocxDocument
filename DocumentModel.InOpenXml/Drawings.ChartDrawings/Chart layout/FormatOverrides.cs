@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO16DCD.FormatOverrides))]
 [DataContract]
 [XmlRoot("FormatOverrides", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ChartSpace))]
 public class FormatOverrides : ModelElementCollection<FormatOverride, DXO16DCD.FormatOverrides, DXO16DCD.FormatOverride>
 {
 }

@@ -11,6 +11,9 @@
 [OpenXmlType(typeof(DXD.PresetTextWarp))]
 [DataContract]
 [XmlRoot("PresetTextWarp", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BodyProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.TextBodyProperties))]
+[ChildOf(typeof(DMWD.TextBodyProperties))]
 public partial class PresetTextWarp : ModelElement<DXD.PresetTextWarp>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -30,6 +30,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoLocationQuery))]
 [DataContract]
 [XmlRoot("GeoLocationQuery", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoLocationQueryResult))]
 public partial class GeoLocationQuery: ModelElement<DXO16DCD.GeoLocationQuery>
 {
   /// <summary>

@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXD.ThemeOverride))]
 [DataContract]
 [XmlRoot("ThemeOverride", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
 public partial class ThemeOverride: ModelElement<DXD.ThemeOverride>
 {
   /// <summary>

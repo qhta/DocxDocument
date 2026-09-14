@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXM.DelimiterProperties))]
 [DataContract]
 [XmlRoot("DelimiterProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Delimiter))]
 public partial class DelimiterProperties: ModelElement<DXM.DelimiterProperties>
 {
   /// <summary>

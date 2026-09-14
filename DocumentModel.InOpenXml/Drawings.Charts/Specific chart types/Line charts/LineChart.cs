@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDC.LineChart))]
 [DataContract]
 [XmlRoot("LineChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
 {
   /// <summary>

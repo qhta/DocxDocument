@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.PtExtension))]
 [DataContract]
 [XmlRoot("PtExtension", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(PtExtensionList))]
 public partial class PtExtension : Extension<DXD.PtExtension>
 {
   /// <summary>

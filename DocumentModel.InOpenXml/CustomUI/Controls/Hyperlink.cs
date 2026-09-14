@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Hyperlink Class.</para>
@@ -8,6 +8,10 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.Hyperlink))]
 [DataContract]
 [XmlRoot("Hyperlink", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class Hyperlink: ModelElement<DXO10CUI.Hyperlink>
 {
   /// <summary>

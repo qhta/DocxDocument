@@ -14,6 +14,19 @@
 [OpenXmlType(typeof(DXDC.TextProperties))]
 [DataContract]
 [XmlRoot("TextProperties", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(ChartSpace))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(DataTable))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(DisplayUnitsLabel))]
+[ChildOf(typeof(Legend))]
+[ChildOf(typeof(LegendEntry))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(Title))]
+[ChildOf(typeof(TrendlineLabel))]
+[ChildOf(typeof(ValueAxis))]
 public partial class TextProperties: ModelElement<DXDC.TextProperties>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Represents the default paragraph and run properties for a WordprocessingML document.
 ///   This class provides properties for specifying the default character-level and paragraph-level formatting applied to all runs and paragraphs in the document unless overridden by more specific formatting.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocDefaults))]
 [DataContract]
 [XmlRoot("DocDefaults", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Styles))]
 public sealed partial class DocDefaults : ModelElement<DXW.DocDefaults>
 {
  /// <summary>

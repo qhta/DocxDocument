@@ -1,10 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a hue, saturation, and luminance (HSL) effect for color adjustment.
 /// </summary>
 [OpenXmlType(typeof(DXD.Hsl))]
 [DataContract]
 [XmlRoot("Hsl", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class Hsl : ModelElement<DXD.Hsl>
 {
   /// <summary>

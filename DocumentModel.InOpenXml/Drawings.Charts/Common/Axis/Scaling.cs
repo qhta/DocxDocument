@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Scaling.
@@ -6,6 +6,10 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.Scaling))]
 [DataContract]
 [XmlRoot("Scaling", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(ValueAxis))]
 public partial class Scaling: ModelElement<DXDC.Scaling>
 {
   /// <summary>

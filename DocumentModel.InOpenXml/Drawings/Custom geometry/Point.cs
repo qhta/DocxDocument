@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a two-dimensional adjustment point with X and Y coordinates, used for shape geometry manipulation.
@@ -16,6 +16,10 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Point))]
 [DataContract]
 [XmlRoot("Point", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CubicBezierCurveTo))]
+[ChildOf(typeof(LineTo))]
+[ChildOf(typeof(MoveTo))]
+[ChildOf(typeof(QuadraticBezierCurveTo))]
 public partial class Point: ModelElement<DXD.Point>
 {
   /// <summary>

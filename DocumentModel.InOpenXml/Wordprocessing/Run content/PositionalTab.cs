@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents an absolute position tab character in a text run in WordprocessingML documents.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PositionalTab))]
 [DataContract]
 [XmlRoot("PositionalTab", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public partial class PositionalTab: ModelElement<DXW.PositionalTab>, IChildItem<Run>
 {
   /// <summary>

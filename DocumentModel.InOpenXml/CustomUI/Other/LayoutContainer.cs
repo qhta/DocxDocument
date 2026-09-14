@@ -40,6 +40,10 @@
 [OpenXmlType(typeof(DXO10CUI.LayoutContainer))]
 [DataContract]
 [XmlRoot("LayoutContainer", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class LayoutContainer : ModelElement<DXO10CUI.LayoutContainer>
 {
   /// <summary>

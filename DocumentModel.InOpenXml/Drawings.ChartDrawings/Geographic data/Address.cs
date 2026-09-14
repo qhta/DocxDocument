@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a geographic address used for chart data visualization and mapping features.
@@ -15,6 +15,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.Address))]
 [DataContract]
 [XmlRoot("Address", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoLocation))]
 public partial class Address: ModelElement<DXO16DCD.Address>
 {
   /// <summary>

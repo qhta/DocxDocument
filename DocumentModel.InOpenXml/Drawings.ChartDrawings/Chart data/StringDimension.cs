@@ -13,6 +13,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.StringDimension))]
 [DataContract]
 [XmlRoot("StringDimension", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Data))]
 public partial class StringDimension : ModelElementCollection<StringLevel, DXO16DCD.StringDimension, DXO16DCD.StringLevel>
 {
   /// <summary>

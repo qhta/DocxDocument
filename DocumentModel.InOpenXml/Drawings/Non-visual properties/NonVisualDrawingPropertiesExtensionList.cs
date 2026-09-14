@@ -14,6 +14,14 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtensionList))]
 [DataContract]
 [XmlRoot("NonVisualDrawingPropertiesExtensionList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.Diagrams.NonVisualDrawingProperties))]
+[ChildOf(typeof(NonVisualDrawingProperties))]
+[ChildOf(typeof(DMDO.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMD.Pictures.NonVisualDrawingProperties))]
+[ChildOf(typeof(DMWD.DocProperties))]
+[ChildOf(typeof(DMWD.NonVisualDrawingProperties))]
 public partial class NonVisualDrawingPropertiesExtensionList : ModelElementCollection<NonVisualDrawingPropertiesExtension, DXD.NonVisualDrawingPropertiesExtensionList, DXD.NonVisualDrawingPropertiesExtension>
 {
   /// <summary>

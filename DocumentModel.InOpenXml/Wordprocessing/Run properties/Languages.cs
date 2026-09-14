@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents language codes for three script types in WordprocessingML documents: regular (normal), complex (bidirectional), and East Asian scripts.
@@ -7,6 +7,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Languages))]
 [DataContract]
 [XmlRoot("Languages", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class Languages: ModelElement<DXW.Languages>
 {
   /// <summary>

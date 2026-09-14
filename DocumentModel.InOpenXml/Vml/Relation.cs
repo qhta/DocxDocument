@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Diagram Relationship.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Relation))]
 [DataContract]
 [XmlRoot("Relation", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(RelationTable))]
 public partial class Relation: ModelElement<DXVO.Relation>
 {
   /// <summary>

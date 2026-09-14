@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents line numbering settings for a section in a Wordprocessing document.
@@ -7,6 +7,9 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.LineNumberType))]
 [DataContract]
 [XmlRoot("LineNumberType", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class LineNumberType: ModelElement<DXW.LineNumberType>, ISectionPropertiesContent
 {
   /// <summary>

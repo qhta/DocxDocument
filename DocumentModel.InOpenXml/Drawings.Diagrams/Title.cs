@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Title.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Title))]
 [DataContract]
 [XmlRoot("Title", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(LayoutDefinition))]
 public partial class Title: ModelElement<DXDD.Title>
 {
   /// <summary>

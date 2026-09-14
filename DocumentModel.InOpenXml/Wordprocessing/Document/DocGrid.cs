@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the document grid settings for a section in a WordprocessingML document.
@@ -7,6 +7,9 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocGrid))]
 [DataContract]
 [XmlRoot("DocGrid", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class DocGrid: ModelElement<DXW.DocGrid>, ISectionPropertiesContent
 {
   /// <summary>

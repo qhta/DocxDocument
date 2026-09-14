@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO21DL.LiveFeedBackgroundProperties))]
 [DataContract]
 [XmlRoot("LiveFeedBackgroundProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(LiveFeedProperties))]
 public partial class LiveFeedBackgroundProperties : ModelElement<DXO21DL.LiveFeedBackgroundProperties>
 {
   /// <summary>

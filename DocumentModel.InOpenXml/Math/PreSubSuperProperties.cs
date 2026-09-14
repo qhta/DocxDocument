@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.PreSubSuperProperties))]
 [DataContract]
 [XmlRoot("PreSubSuperProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(PreSubSuper))]
 public partial class PreSubSuperProperties : ModelElement<DXM.PreSubSuperProperties>
 {
   /// <summary>

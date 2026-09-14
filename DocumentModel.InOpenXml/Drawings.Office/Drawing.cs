@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXOD.Drawing))]
 [DataContract]
 [XmlRoot("Drawing", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class Drawing: ModelElement<DXOD.Drawing>
 {
   /// <summary>

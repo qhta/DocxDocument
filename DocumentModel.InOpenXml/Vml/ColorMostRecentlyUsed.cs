@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Most Recently Used Colors.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.ColorMostRecentlyUsed))]
 [DataContract]
 [XmlRoot("ColorMostRecentlyUsed", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeDefaults))]
 public partial class ColorMostRecentlyUsed: ModelElement<DXVO.ColorMostRecentlyUsed>
 {
   /// <summary>

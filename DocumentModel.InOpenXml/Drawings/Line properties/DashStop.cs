@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a stop in a custom dash pattern, defining the length of a dash and the following space.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.DashStop))]
 [DataContract]
 [XmlRoot("DashStop", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomDash))]
 public partial class DashStop: ModelElement<DXD.DashStop>
 {
   /// <summary>

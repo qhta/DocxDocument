@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.OfficeStyleSheetExtensionList))]
 [DataContract]
 [XmlRoot("OfficeStyleSheetExtensionList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Theme))]
 public class OfficeStyleSheetExtensionList : ModelElementCollection<OfficeStyleSheetExtension, DXD.OfficeStyleSheetExtensionList, DXD.OfficeStyleSheetExtension>
 {
 }

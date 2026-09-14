@@ -21,6 +21,11 @@
 [OpenXmlType(typeof(DXW.SdtProperties))]
 [DataContract]
 [XmlRoot("SdtProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SdtBlock))]
+[ChildOf(typeof(SdtCell))]
+[ChildOf(typeof(SdtRow))]
+[ChildOf(typeof(SdtRun))]
+[ChildOf(typeof(SdtRunRuby))]
 public partial class SdtProperties: ModelElement<DXW.SdtProperties>, IStoryContent
 {
   /// <summary>

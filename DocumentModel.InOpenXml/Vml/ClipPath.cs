@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Clipping Path.
@@ -6,6 +6,18 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.ClipPath))]
 [DataContract]
 [XmlRoot("ClipPath", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeType))]
 public partial class ClipPath: ModelElement<DXVO.ClipPath>
 {
   /// <summary>

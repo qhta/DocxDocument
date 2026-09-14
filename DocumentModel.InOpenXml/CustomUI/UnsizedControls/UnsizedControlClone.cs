@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the ControlClone Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXOCUI.UnsizedControlClone))]
 [DataContract]
 [XmlRoot("UnsizedControlClone", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(UnsizedMenu))]
 public partial class UnsizedControlClone: ModelElement<DXOCUI.UnsizedControlClone>
 {
 

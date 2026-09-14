@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXDC.MultiLevelStringReference))]
 [DataContract]
 [XmlRoot("MultiLevelStringReference", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AxisDataSourceType))]
+[ChildOf(typeof(CategoryAxisData))]
+[ChildOf(typeof(XValues))]
 public partial class MultiLevelStringReference: ModelElement<DXDC.MultiLevelStringReference>
 {
   /// <summary>

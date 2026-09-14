@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXW.FootnoteDocumentWideProperties))]
 [DataContract]
 [XmlRoot("FootnoteDocumentWideProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDocumentWideProperties>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Fill Extended Properties.
@@ -6,6 +6,8 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.FillExtendedProperties))]
 [DataContract]
 [XmlRoot("FillExtendedProperties", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Fill))]
 public partial class FillExtendedProperties: ModelElement<DXVO.FillExtendedProperties>
 {
   /// <summary>

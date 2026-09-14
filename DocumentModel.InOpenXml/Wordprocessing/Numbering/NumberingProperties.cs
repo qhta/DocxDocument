@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXW.NumberingProperties))]
 [DataContract]
 [XmlRoot("NumberingProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
+[ChildOf(typeof(PreviousParagraphProperties))]
 public partial class NumberingProperties: ModelElement<DXW.NumberingProperties>
 {
   /// <summary>

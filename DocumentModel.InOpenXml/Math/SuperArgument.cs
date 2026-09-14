@@ -61,6 +61,10 @@
 [OpenXmlType(typeof(DXM.SuperArgument))]
 [DataContract]
 [XmlRoot("SuperArgument", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Nary))]
+[ChildOf(typeof(PreSubSuper))]
+[ChildOf(typeof(SubSuperscript))]
+[ChildOf(typeof(Superscript))]
 public class SuperArgument : OfficeMathArgumentType<DXM.SuperArgument>
 {
 }

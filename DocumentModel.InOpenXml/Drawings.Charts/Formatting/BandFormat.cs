@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.BandFormat))]
 [DataContract]
 [XmlRoot("BandFormat", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BandFormats))]
 public partial class BandFormat: ModelElement<DXDC.BandFormat>
 {
   /// <summary>

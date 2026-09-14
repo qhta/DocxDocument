@@ -12,6 +12,14 @@
 [OpenXmlType(typeof(DXD.Graphic))]
 [DataContract]
 [XmlRoot("Graphic", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.GraphicFrame))]
+[ChildOf(typeof(ConnectorLockingExtension))]
+[ChildOf(typeof(ConnectorLockingExtensionList))]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(DMWD.Anchor))]
+[ChildOf(typeof(DMWD.GraphicFrame))]
+[ChildOf(typeof(DMWD.GraphicFrameType))]
+[ChildOf(typeof(DMWD.Inline))]
 public partial class Graphic: ModelElement<DXD.Graphic>
 {
   /// <summary>

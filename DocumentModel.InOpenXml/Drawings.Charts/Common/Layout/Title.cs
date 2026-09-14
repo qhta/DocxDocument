@@ -15,6 +15,11 @@
 [OpenXmlType(typeof(DXDC.Title))]
 [DataContract]
 [XmlRoot("Title", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(Chart))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(ValueAxis))]
 public partial class Title: ModelElement<DXDC.Title>
 {
   /// <summary>

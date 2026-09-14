@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a custom set of characters that cannot end a line in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.NoLineBreaksAfterKinsoku))]
 [DataContract]
 [XmlRoot("NoLineBreaksAfterKinsoku", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class NoLineBreaksAfterKinsoku: ModelElement<DXW.NoLineBreaksAfterKinsoku>
 {
   /// <summary>

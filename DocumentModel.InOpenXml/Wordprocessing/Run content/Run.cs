@@ -54,6 +54,16 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess(true)]
+[ChildOf(typeof(DMM.Paragraph))]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(HyperlinkRuby))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(RubyBase))]
+[ChildOf(typeof(RunTrackChangeType))]
+[ChildOf(typeof(SimpleField))]
+[ChildOf(typeof(SimpleFieldRuby))]
 public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtRunContent, IRubyContent,
   IBidirectionalContent, IMathArgumentContent, IChildItem<Paragraph>
 {

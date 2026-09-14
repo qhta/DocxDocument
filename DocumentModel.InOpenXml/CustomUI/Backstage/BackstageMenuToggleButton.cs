@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the BackstageMenuToggleButton Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.BackstageMenuToggleButton))]
 [DataContract]
 [XmlRoot("BackstageMenuToggleButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageMenuGroup))]
 public partial class BackstageMenuToggleButton: ModelElement<DXO10CUI.BackstageMenuToggleButton>
 {
   /// <summary>

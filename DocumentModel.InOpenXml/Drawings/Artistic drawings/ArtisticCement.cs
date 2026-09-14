@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic cement effect, which simulates a cement texture with adjustable transparency and crack spacing.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticCement))]
 [DataContract]
 [XmlRoot("ArtisticCement", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticCement: ModelElement<DXO10D.ArtisticCement>
 {
   /// <summary>

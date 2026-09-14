@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic glow edges effect, which simulates glowing edges with adjustable transparency and smoothness.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticGlowEdges))]
 [DataContract]
 [XmlRoot("ArtisticGlowEdges", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticGlowEdges: ModelElement<DXO10D.ArtisticGlowEdges>
 {
   /// <summary>

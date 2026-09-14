@@ -1,4 +1,4 @@
-using Qhta.OpenXmlTools;
+﻿using Qhta.OpenXmlTools;
 
 namespace DocumentModel.DocumentProperties;
 /// <summary>
@@ -8,6 +8,7 @@ namespace DocumentModel.DocumentProperties;
 [DataContract]
 [XmlRoot("CustomProperty", Namespace = "DocumentModel")]
 [JsonConverter(typeof(DocumentPropertyJsonConverter<CustomProperty>))]
+[ChildOf(typeof(CustomProperties))]
 public sealed partial class CustomProperty : DocumentProperty
 {
 

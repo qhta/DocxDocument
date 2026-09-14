@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents an oEmbed element for embedding external media content in a Wordprocessing document.
 /// This class provides properties for specifying the oEmbed URL, media type, and picture locking behavior for embedded content.
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXOWY20OE.OEmbed))]
 [DataContract]
 [XmlRoot("OEmbed", Namespace = "DocumentModel.Wordprocessing.OEmbed")]
+[ChildOf(typeof(DMD.BlipExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class OEmbed : ModelElement<DXOWY20OE.OEmbed>
 {
   /// <summary>

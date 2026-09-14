@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents the extent (width and height) for 2D drawings, measured in English Metric Units (EMUs).
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXDW.Extent))]
 [DataContract]
 [XmlRoot("Extent", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMWD.Anchor))]
+[ChildOf(typeof(DMWD.Inline))]
 public partial class Extent: ModelElement<DXDW.Extent>
 {
   /// <summary>

@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXV.Background))]
 [DataContract]
 [XmlRoot("Background", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.DocumentBackground))]
 public partial class Background: ModelElement<DXV.Background>
 {
   /// <summary>

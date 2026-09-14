@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDD.LayoutDefinition))]
 [DataContract]
 [XmlRoot("LayoutDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
 {
   /// <summary>

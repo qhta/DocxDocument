@@ -13,6 +13,11 @@
 [OpenXmlType(typeof(DXW.SdtEndCharProperties))]
 [DataContract]
 [XmlRoot("SdtEndCharProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SdtBlock))]
+[ChildOf(typeof(SdtCell))]
+[ChildOf(typeof(SdtRow))]
+[ChildOf(typeof(SdtRun))]
+[ChildOf(typeof(SdtRunRuby))]
 public class SdtEndCharProperties : RunProperties
 {
 }

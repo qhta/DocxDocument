@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Ink.
@@ -6,6 +6,9 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Ink))]
 [DataContract]
 [XmlRoot("Ink", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Shape))]
 public partial class Ink: ModelElement<DXVO.Ink>
 {
   /// <summary>

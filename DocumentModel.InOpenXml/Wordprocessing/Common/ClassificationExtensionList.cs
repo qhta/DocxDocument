@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO21MLMD.ClassificationExtensionList))]
 [DataContract]
 [XmlRoot("ClassificationExtensionList", Namespace = "DocumentModel")]
+[ChildOf(typeof(ClassificationLabelList))]
 public class ClassificationExtensionList : ModelElementCollection<ClassificationExtension, DXO21MLMD.ClassificationExtensionList, DXO21MLMD.ClassificationExtension>
 {
 }

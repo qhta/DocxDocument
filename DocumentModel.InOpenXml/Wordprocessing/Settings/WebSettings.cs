@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.WebSettings))]
 [DataContract]
 [XmlRoot("WebSettings", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class WebSettings : ModelElement<DXW.WebSettings>
 {
   /// <summary>

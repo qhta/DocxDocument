@@ -11,6 +11,9 @@
 [OpenXmlType(typeof(DXD.Blend))]
 [DataContract]
 [XmlRoot("Blend", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
 public partial class Blend : ModelElement<DXD.Blend>
 {
  /// <summary>

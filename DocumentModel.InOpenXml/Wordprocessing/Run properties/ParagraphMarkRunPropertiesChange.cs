@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.ParagraphMarkRunPropertiesChange))]
 [DataContract]
 [XmlRoot("ParagraphMarkRunPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
 public partial class ParagraphMarkRunPropertiesChange : IdentifiedChange<DXW.ParagraphMarkRunPropertiesChange>
 {
  /// <summary>

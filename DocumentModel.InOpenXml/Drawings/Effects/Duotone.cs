@@ -16,6 +16,11 @@
 [OpenXmlType(typeof(DXD.Duotone))]
 [DataContract]
 [XmlRoot("Duotone", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class Duotone : ColorHolder<DXD.Duotone>
 {
 }

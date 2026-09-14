@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Header and Footer.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.HeaderFooter))]
 [DataContract]
 [XmlRoot("HeaderFooter", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PrintSettings))]
 public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
 {
   /// <summary>

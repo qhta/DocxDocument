@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.LeaderLines))]
 [DataContract]
 [XmlRoot("LeaderLines", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabels))]
 public partial class LeaderLines: ModelElement<DXDC.LeaderLines>
 {
   /// <summary>

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.DownBars))]
 [DataContract]
 [XmlRoot("DownBars", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(UpDownBars))]
 public partial class DownBars: ModelElement<DXDC.DownBars>
 {
   /// <summary>

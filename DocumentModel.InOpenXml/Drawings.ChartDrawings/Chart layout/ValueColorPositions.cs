@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO16DCD.ValueColorPositions))]
 [DataContract]
 [XmlRoot("ValueColorPositions", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Series))]
 public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPositions>
 {
   /// <summary>

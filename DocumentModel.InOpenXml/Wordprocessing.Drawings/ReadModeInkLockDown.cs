@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents settings for freezing the document layout in read mode for ink content in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXW.ReadModeInkLockDown))]
 [DataContract]
 [XmlRoot("ReadModeInkLockDown", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.DocumentSettings))]
 public partial class ReadModeInkLockDown: ModelElement<DXW.ReadModeInkLockDown>
 {
   /// <summary>

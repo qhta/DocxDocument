@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXW.RunPropertiesChange))]
 [DataContract]
 [XmlRoot("RunPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class RunPropertiesChange : IdentifiedChange<DXW.RunPropertiesChange>
 {
  /// <summary>

@@ -13,6 +13,11 @@
 [OpenXmlType(typeof(DXDC.ErrorBars))]
 [DataContract]
 [XmlRoot("ErrorBars", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
 {
  /// <summary>

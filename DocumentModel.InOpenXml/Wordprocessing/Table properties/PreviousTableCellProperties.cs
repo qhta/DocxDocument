@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXW.PreviousTableCellProperties))]
 [DataContract]
 [XmlRoot("PreviousTableCellProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TableCellPropertiesChange))]
 public class PreviousTableCellProperties : CurrentTableCellProperties<DXW.PreviousTableCellProperties>
 {
 }

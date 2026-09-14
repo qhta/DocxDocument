@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents font selection and theme font mapping for a text run in WordprocessingML documents.
@@ -7,6 +7,13 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [OpenXmlType(typeof(DXW.RunFonts))]
 [XmlRoot("RunFonts", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class RunFonts: ModelElement<DXW.RunFonts>
 {
   /// <summary>

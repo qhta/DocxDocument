@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes non-visual properties for a shape in chart drawings, including text box indication, locking options, and extension data.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [OpenXmlType(typeof(DXDCD.NonVisualShapeDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualShapeDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(NonVisualShapeProperties))]
 public partial class
   NonVisualShapeDrawingProperties: ModelElement<DXDCD.NonVisualShapeDrawingProperties> //: ExtendableElement
 {

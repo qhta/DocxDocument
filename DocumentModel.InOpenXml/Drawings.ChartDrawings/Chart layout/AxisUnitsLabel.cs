@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO16DCD.AxisUnitsLabel))]
 [DataContract]
 [XmlRoot("AxisUnitsLabel", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(AxisUnits))]
 public partial class AxisUnitsLabel: ModelElement<DXO16DCD.AxisUnitsLabel>
 {
   /// <summary>

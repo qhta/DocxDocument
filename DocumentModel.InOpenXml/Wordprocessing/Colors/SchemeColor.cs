@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a color that references a theme color scheme with optional transformations.
 /// This class enables dynamic color theming in Word documents by referencing colors from the 
@@ -8,6 +8,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO10W.SchemeColor))]
 [DataContract]
 [XmlRoot("SchemeColor", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawings.SolidColorFillProperties))]
+[ChildOf(typeof(DMWD.ContourColor))]
+[ChildOf(typeof(DMWD.ExtrusionColor))]
+[ChildOf(typeof(DMWD.Glow))]
+[ChildOf(typeof(DMWD.GradientStop))]
+[ChildOf(typeof(DMWD.Shadow))]
+[ChildOf(typeof(DMWD.SolidColorFillProperties))]
 public partial class SchemeColor : WordDrawingsColorBase<DXO10W.SchemeColor>
 {
   /// <summary>

@@ -15,6 +15,8 @@
 [OpenXmlType(typeof(DXO10D.HiddenScene3D))]
 [DataContract]
 [XmlRoot("HiddenScene3D", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(ShapePropertiesExtension))]
 public partial class HiddenScene3D: ModelElement<DXO10D.HiddenScene3D>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 /// <summary>
 ///   This element specifies whether there is a line break at the start of a run, or at the start of the Box object, 
 ///   such that the line wraps at the start of the run or box object. 
@@ -7,11 +7,13 @@ namespace DocumentModel.Math;
 ///   If this element is omitted, a manual break is not inserted. 
 ///   In other words, when the element is absent, the default is for the parent structure to not manually break onto the next line. 
 ///   When the element is present and the val attribute is absent, the default of the val attribute is 0 
-///   meaning that this property’s parent structure manually breaks onto the next line and is aligned with the beginning of the previous line. 
+///   meaning that this propertyâ€™s parent structure manually breaks onto the next line and is aligned with the beginning of the previous line. 
 /// </summary>
 [OpenXmlType(typeof(DXM.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(BoxProperties))]
+[ChildOf(typeof(RunProperties))]
 public partial class Break : ModelElement<DXM.Break>
 {
   /// <summary>

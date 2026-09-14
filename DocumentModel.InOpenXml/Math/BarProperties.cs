@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXM.BarProperties))]
 [DataContract]
 [XmlRoot("BarProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Bar))]
 public partial class BarProperties: ModelElement<DXM.BarProperties>
 {
   /// <summary>

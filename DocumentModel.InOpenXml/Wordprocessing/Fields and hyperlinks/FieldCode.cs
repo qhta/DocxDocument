@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a deleted field code within a WordprocessingML document. This class corresponds to the <c>DeletedFieldCode</c> element in the WordprocessingML schema and is used to represent field codes that have been marked as deleted in the document. The DeletedFieldCode class provides a strongly-typed representation for working with deleted field code content in Open XML word processing documents.
 /// </summary>
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FieldCode))]
 [DataContract]
 [XmlRoot("FieldCode", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class FieldCode : TextualElement<DXW.FieldCode>
 {
   /// <summary>

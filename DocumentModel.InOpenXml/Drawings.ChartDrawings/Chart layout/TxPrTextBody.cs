@@ -13,6 +13,14 @@
 [OpenXmlType(typeof(DXO16DCD.TxPrTextBody))]
 [DataContract]
 [XmlRoot("TxPrTextBody", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
+[ChildOf(typeof(AxisTitle))]
+[ChildOf(typeof(AxisUnitsLabel))]
+[ChildOf(typeof(ChartSpace))]
+[ChildOf(typeof(ChartTitle))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(Legend))]
 public partial class TxPrTextBody: ModelElement<DXO16DCD.TxPrTextBody>
 {
   /// <summary>

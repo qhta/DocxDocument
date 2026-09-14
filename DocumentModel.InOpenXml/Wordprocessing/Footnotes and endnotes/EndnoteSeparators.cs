@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a collection of endnote separator references in a WordprocessingML document.
 /// This class provides access to and management of <see cref = "EndnoteSeparator"/> objects, enabling advanced organization and referencing of endnote separators for visual separation and formatting of endnote content.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.EndnoteSpecialReference))]
 [DataContract]
 [XmlRoot("EndnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(EndnoteDocumentWideProperties))]
 public class EndnoteSeparators : 
   ModelElementCollection<EndnoteSeparator, DXW.EndnoteDocumentWideProperties, DXW.EndnoteSpecialReference>, 
   ILimitedCollection

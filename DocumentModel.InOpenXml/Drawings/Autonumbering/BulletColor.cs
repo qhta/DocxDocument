@@ -18,6 +18,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.BulletColor))]
 [DataContract]
 [XmlRoot("BulletColor", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class BulletColor : ColorHolder<DXD.BulletColor>
 {
   /// <summary>

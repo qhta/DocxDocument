@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the ButtonRegular Class.</para>
@@ -8,6 +8,18 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.ButtonRegular))]
 [DataContract]
 [XmlRoot("ButtonRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(DialogBoxLauncher))]
+[ChildOf(typeof(DocumentControlsQatItems))]
+[ChildOf(typeof(DropDownRegular))]
+[ChildOf(typeof(Gallery))]
+[ChildOf(typeof(GalleryRegular))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
+[ChildOf(typeof(SharedControlsQatItems))]
 public partial class ButtonRegular : ModelElement<DXO10CUI.ButtonRegular>
 {
   /// <summary>

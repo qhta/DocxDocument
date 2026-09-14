@@ -34,6 +34,7 @@
 [OpenXmlType(typeof(DXW.SdtCell))]
 [DataContract]
 [XmlRoot("SdtCell", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CustomXmlCell))]
 public partial class SdtCell: ModelElement<DXW.SdtCell>, IChildItem<TableRow>, ISdtCellContent
 {
   /// <summary>

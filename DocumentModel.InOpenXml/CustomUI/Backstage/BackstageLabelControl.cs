@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the BackstageLabelControl Class.</para>
@@ -8,6 +8,10 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.BackstageLabelControl))]
 [DataContract]
 [XmlRoot("BackstageLabelControl", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class BackstageLabelControl: ModelElement<DXO10CUI.BackstageLabelControl>
 {
   /// <summary>

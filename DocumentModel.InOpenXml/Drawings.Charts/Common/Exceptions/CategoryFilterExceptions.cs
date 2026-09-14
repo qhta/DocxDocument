@@ -11,6 +11,15 @@
 [OpenXmlType(typeof(DXO13DC.CategoryFilterExceptions))]
 [DataContract]
 [XmlRoot("CategoryFilterExceptions", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaSerExtension))]
+[ChildOf(typeof(BarSerExtension))]
+[ChildOf(typeof(BubbleSerExtension))]
+[ChildOf(typeof(LineSerExtension))]
+[ChildOf(typeof(PieSerExtension))]
+[ChildOf(typeof(RadarSerExtension))]
+[ChildOf(typeof(ScatterSerExtension))]
+[ChildOf(typeof(SurfaceSerExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public class CategoryFilterExceptions : ModelElementCollection<CategoryFilterException, DXO13DC.CategoryFilterExceptions, DXO13DC.CategoryFilterException>
 {
 }

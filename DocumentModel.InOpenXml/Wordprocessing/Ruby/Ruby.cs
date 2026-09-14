@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXW.Ruby))]
 [DataContract]
 [XmlRoot("Ruby", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public partial class Ruby: ModelElement<DXW.Ruby>, IChildItem<Run>, IRubyContent
 {
   /// <summary>

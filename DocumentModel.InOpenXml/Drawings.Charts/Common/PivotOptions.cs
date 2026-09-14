@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the PivotOptions Class.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO10DC.PivotOptions))]
 [DataContract]
 [XmlRoot("PivotOptions", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpaceExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class PivotOptions: ModelElement<DXO10DC.PivotOptions>
 {
   /// <summary>

@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.Surface3DChartExtensionList))]
 [DataContract]
 [XmlRoot("Surface3DChartExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Surface3DChart))]
 public partial class Surface3DChartExtensionList : ModelElementCollection<Surface3DChartExtension, DXDC.Surface3DChartExtensionList, DXDC.Surface3DChartExtension>
 {
   /// <summary>

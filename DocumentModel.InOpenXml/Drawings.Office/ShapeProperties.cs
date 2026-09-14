@@ -25,6 +25,7 @@
 [OpenXmlType(typeof(DXOD.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(Shape))]
 public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
 {
   /// <summary>

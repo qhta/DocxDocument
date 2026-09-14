@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents underline formatting for a text run in WordprocessingML documents.
@@ -7,6 +7,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Underline))]
 [DataContract]
 [XmlRoot("Underline", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class Underline: ModelElement<DXW.Underline>
 {
   /// <summary>

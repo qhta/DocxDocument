@@ -4,6 +4,13 @@
 /// </summary>
 [OpenXmlType(typeof(DXD.Shade))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Shade : PercentageTransformation<DXD.Shade>
 {
   /// <summary>

@@ -16,6 +16,11 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.ContentPart))]
 [DataContract]
 [XmlRoot("ContentPart", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(WordprocessingCanvas))]
+[ChildOf(typeof(WordprocessingGroup))]
+[ChildOf(typeof(WordprocessingGroupType<>))]
 public partial class ContentPart: ModelElement<DXO10W.ContentPart>, IOfficeArtExtendableElement
 {
   /// <summary>

@@ -24,6 +24,7 @@
 [OpenXmlType(typeof(DXDD.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Point))]
 public partial class ShapeProperties: ModelElement<DXDD.ShapeProperties>
 {
   /// <summary>

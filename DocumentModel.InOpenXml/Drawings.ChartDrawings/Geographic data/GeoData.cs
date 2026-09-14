@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.GeoData))]
 [DataContract]
 [XmlRoot("GeoData", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoDataEntityQueryResult))]
 public partial class GeoData: ModelElement<DXO16DCD.GeoData>
 {
   /// <summary>

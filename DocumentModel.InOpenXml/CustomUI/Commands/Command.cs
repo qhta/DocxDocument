@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Command Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.Command))]
 [DataContract]
 [XmlRoot("Command", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Commands))]
 public partial class Command : ModelElement<DXO10CUI.Command>
 {
   /// <summary>

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO10WDG.NonVisualGraphicFrameProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(GraphicFrameType))]
 public partial class NonVisualGraphicFrameProperties : DMD.NonVisualGraphicFrameProperties<DXO10WDG.NonVisualGraphicFrameProperties>
 {
 }

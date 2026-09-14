@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO10DCD.NonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(NonVisualContentPartProperties))]
 public partial class NonVisualDrawingProperties: ModelElement<DXO10DCD.NonVisualDrawingProperties>
 {
   /// <summary>

@@ -16,6 +16,11 @@
 [OpenXmlType(typeof(DXD.Highlight))]
 [DataContract]
 [XmlRoot("Highlight", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartsStyle.TextCharacterPropertiesType))]
+[ChildOf(typeof(DefaultRunProperties))]
+[ChildOf(typeof(EndParagraphRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(TextCharacterPropertiesType))]
 public partial class Highlight : ModelElement<DXD.Highlight>
 {
   /// <summary>

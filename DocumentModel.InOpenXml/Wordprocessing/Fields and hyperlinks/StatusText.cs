@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents status text associated with a form field in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.StatusText))]
 [DataContract]
 [XmlRoot("StatusText", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FormFieldData))]
 public partial class StatusText: ModelElement<DXW.StatusText>
 {
   /// <summary>

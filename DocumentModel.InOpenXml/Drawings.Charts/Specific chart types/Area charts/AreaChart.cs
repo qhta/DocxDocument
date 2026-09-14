@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDC.AreaChart))]
 [DataContract]
 [XmlRoot("AreaChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class AreaChart: ModelElement<DXDC.AreaChart>
 {
   /// <summary>

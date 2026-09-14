@@ -20,6 +20,8 @@
 [OpenXmlType(typeof(DXO10CUI.TaskGroup))]
 [DataContract]
 [XmlRoot("TaskGroup", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageGroups))]
+[ChildOf(typeof(SimpleGroups))]
 public partial class TaskGroup: ModelElement<DXO10CUI.TaskGroup>
 {
   /// <summary>

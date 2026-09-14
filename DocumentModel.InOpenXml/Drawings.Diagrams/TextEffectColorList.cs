@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDD.TextEffectColorList))]
 [DataContract]
 [XmlRoot("TextEffectColorList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorTransformStyleLabel))]
 public partial class TextEffectColorList : ColorsType<DXDD.TextEffectColorList>
 {
 }

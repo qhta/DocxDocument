@@ -14,6 +14,11 @@
 [OpenXmlType(typeof(DXDP.Picture))]
 [DataContract]
 [XmlRoot("Picture", Namespace = "DocumentModel.Drawings.Pictures")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMWD.GroupShape))]
+[ChildOf(typeof(DMWD.WordprocessingCanvas))]
+[ChildOf(typeof(DMWD.WordprocessingGroup))]
+[ChildOf(typeof(DMWD.WordprocessingGroupType<>))]
 public partial class Picture : ModelElement<DXDP.Picture>, IChildItem<GraphicData>
 {
 

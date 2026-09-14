@@ -15,6 +15,9 @@
 [OpenXmlType(typeof(DXDCD.Style))]
 [DataContract]
 [XmlRoot("GroupStyle", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(ConnectionShape))]
+[ChildOf(typeof(Picture))]
+[ChildOf(typeof(Shape))]
 public partial class Style: ModelElement<DXDCD.Style>
 {
   /// <summary>

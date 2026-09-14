@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Camera tool settings for drawing elements.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.CameraTool))]
 [DataContract]
 [XmlRoot("CameraTool", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualPicturePropertiesExtension))]
 public partial class CameraTool: ModelElement<DXO10D.CameraTool>
 {
   /// <summary>

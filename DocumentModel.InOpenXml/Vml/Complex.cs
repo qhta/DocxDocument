@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Complex.
@@ -6,6 +6,8 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Complex))]
 [DataContract]
 [XmlRoot("Complex", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(ShapeType))]
 public partial class Complex: ModelElement<DXVO.Complex>
 {
   /// <summary>

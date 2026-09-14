@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a style set in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO10W.StyleSet))]
 [DataContract]
 [XmlRoot("StyleSet", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(StylisticSets))]
 public partial class StyleSet: ModelElement<DXO10W.StyleSet>
 {
   /// <summary>

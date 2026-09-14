@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.BorderBoxProperties))]
 [DataContract]
 [XmlRoot("BorderBoxProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(BorderBox))]
 public partial class BorderBoxProperties: ModelElement<DXM.BorderBoxProperties>
 {
   /// <summary>

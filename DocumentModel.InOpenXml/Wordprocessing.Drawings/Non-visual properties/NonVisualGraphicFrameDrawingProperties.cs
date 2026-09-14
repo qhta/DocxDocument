@@ -7,6 +7,8 @@
 [OpenXmlType(typeof(DXDW.NonVisualGraphicFrameDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(Anchor))]
+[ChildOf(typeof(Inline))]
 public partial class
   NonVisualGraphicFrameDrawingProperties : ModelElement<
   DXDW.NonVisualGraphicFrameDrawingProperties> //

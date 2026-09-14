@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents spherical coordinates for positioning or orienting elements in a 3D space within a Wordprocessing document.
 /// This class provides properties for latitude, longitude, and revolution, enabling precise control over 3D placement and rotation.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.SphereCoordinates))]
 [DataContract]
 [XmlRoot("SphereCoordinates", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(LightRig))]
 public partial class SphereCoordinates : ModelElement<DXO10W.SphereCoordinates>
 {
   /// <summary>

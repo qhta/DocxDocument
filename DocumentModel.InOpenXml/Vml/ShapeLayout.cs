@@ -14,6 +14,9 @@
 [OpenXmlType(typeof(DXVO.ShapeLayout))]
 [DataContract]
 [XmlRoot("ShapeLayout", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMWD.ShapeDefaults))]
+[ChildOf(typeof(DMWV.HeaderShapeDefaults))]
 public partial class ShapeLayout: ModelElement<DXVO.ShapeLayout>
 {
   /// <summary>

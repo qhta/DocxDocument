@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXD.Field))]
 [DataContract]
 [XmlRoot("Field", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Paragraph))]
 public partial class Field: ModelElement<DXD.Field>
 {
   /// <summary>

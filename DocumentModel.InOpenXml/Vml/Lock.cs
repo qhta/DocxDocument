@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Defines the Lock Class.
@@ -6,6 +6,19 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Lock))]
 [DataContract]
 [XmlRoot("Lock", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeDefaults))]
+[ChildOf(typeof(ShapeType))]
 public partial class Lock: ModelElement<DXVO.Lock>
 {
   /// <summary>

@@ -8,6 +8,8 @@
 [DataContract]
 [XmlRoot("ContinuationSeparatorMark", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.ContinuationSeparatorMark))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class ContinuationSeparatorMark : ModelElement<DXW.ContinuationSeparatorMark>
 {
 

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic paint brush effect, which simulates a paint brush style with adjustable transparency and brush size.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPaintBrush))]
 [DataContract]
 [XmlRoot("ArtisticPaintBrush", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticPaintBrush: ArtisticEEffectWithTransparency<DXO10D.ArtisticPaintBrush>
 {
 

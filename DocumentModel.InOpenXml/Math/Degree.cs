@@ -64,6 +64,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.Degree))]
 [DataContract]
 [XmlRoot("Degree", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Radical))]
 public partial class Degree : OfficeMathArgumentType<DXM.Degree>
 {
  /// <summary>

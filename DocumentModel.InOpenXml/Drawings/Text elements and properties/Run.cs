@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.Run))]
 [DataContract]
 [XmlRoot("Run", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Paragraph))]
 public partial class Run: ModelElement<DXD.Run>
 {
   /// <summary>

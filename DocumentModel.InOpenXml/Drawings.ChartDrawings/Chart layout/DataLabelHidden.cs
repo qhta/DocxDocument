@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a hidden data label indicator for a specific data point in a chart.
@@ -18,6 +18,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.DataLabelHidden))]
 [DataContract]
 [XmlRoot("DataLabelHidden", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(DataLabels))]
 public partial class DataLabelHidden: ModelElement<DXO16DCD.DataLabelHidden>
 {
   /// <summary>

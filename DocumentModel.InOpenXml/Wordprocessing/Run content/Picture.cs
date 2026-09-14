@@ -26,6 +26,8 @@
 [DataContract]
 [XmlRoot(ElementName = "picture", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Picture))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class Picture: ModelElement<DXW.Picture>
 {
   /// <summary>

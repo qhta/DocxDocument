@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Defines the Protection Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.Protection))]
 [DataContract]
 [XmlRoot("Protection", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public partial class Protection: ModelElement<DXDC.Protection>
 {
   /// <summary>

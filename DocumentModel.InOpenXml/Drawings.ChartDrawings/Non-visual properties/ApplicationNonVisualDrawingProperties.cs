@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Represents application-specific non-visual drawing properties for chart drawing elements.
 /// </summary>
@@ -13,6 +13,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO10DCD.ApplicationNonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("ApplicationNonVisualDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ContentPart))]
 public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10DCD.ApplicationNonVisualDrawingProperties>
 {
   /// <summary>

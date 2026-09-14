@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXM.BoxProperties))]
 [DataContract]
 [XmlRoot("BoxProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Box))]
 public partial class BoxProperties: ModelElement<DXM.BoxProperties>
 {
   /// <summary>

@@ -7,6 +7,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Saturation))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Saturation : PercentageTransformation<DXD.Saturation>
 {
   /// <summary>
@@ -32,6 +39,13 @@ public class Saturation : PercentageTransformation<DXD.Saturation>
 /// </summary>
 [OpenXmlType(typeof(DXD.SaturationOffset))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
 {
   /// <summary>
@@ -56,6 +70,13 @@ public class SaturationOffset : PercentageTransformation<DXD.SaturationOffset>
 /// </summary>
 [OpenXmlType(typeof(DXD.SaturationModulation))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class SaturationModulation : PercentageTransformation<DXD.SaturationModulation>
 {
   /// <summary>

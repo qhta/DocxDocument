@@ -1,5 +1,7 @@
 ﻿namespace DocumentModel.DocumentProperties;
 
+[ChildOf(typeof(CustomProperties))]
+
 public sealed partial class CustomProperty : DMPr.ICustomProperty, DMPr.IDocumentProperty
 {
   /// <summary>

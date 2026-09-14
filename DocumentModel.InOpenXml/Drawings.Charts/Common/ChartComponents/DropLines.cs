@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXDC.DropLines))]
 [DataContract]
 [XmlRoot("DropLines", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Area3DChart))]
+[ChildOf(typeof(AreaChart))]
+[ChildOf(typeof(LineChart))]
+[ChildOf(typeof(StockChart))]
 public partial class DropLines: ModelElement<DXDC.DropLines>
 {
   /// <summary>

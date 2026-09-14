@@ -61,6 +61,10 @@
 [OpenXmlType(typeof(DXM.SubArgument))]
 [DataContract]
 [XmlRoot("SubArgument", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Nary))]
+[ChildOf(typeof(PreSubSuper))]
+[ChildOf(typeof(Subscript))]
+[ChildOf(typeof(SubSuperscript))]
 public class SubArgument : OfficeMathArgumentType<DXM.SubArgument>
 {
 }

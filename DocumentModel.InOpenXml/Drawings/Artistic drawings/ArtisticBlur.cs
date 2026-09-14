@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic blur effect, which applies a blur to an image or shape with a specified radius.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticBlur))]
 [DataContract]
 [XmlRoot("ArtisticBlur", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticBlur: ModelElement<DXO10D.ArtisticBlur>
 {
   /// <summary>

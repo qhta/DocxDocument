@@ -1,10 +1,12 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents rotation parameters, including latitude, longitude, and revolution values.
 /// </summary>
 [OpenXmlType(typeof(DXD.Rotation))]
 [DataContract]
 [XmlRoot("Rotation", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Camera))]
+[ChildOf(typeof(LightRig))]
 public partial class Rotation : ModelElement<DXD.Rotation>
 {
   /// <summary>

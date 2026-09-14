@@ -13,6 +13,14 @@
 [OpenXmlType(typeof(DXO13DC.DataLabelsRange))]
 [DataContract]
 [XmlRoot("DataLabelsRange", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaSerExtension))]
+[ChildOf(typeof(BarSerExtension))]
+[ChildOf(typeof(BubbleSerExtension))]
+[ChildOf(typeof(LineSerExtension))]
+[ChildOf(typeof(PieSerExtension))]
+[ChildOf(typeof(RadarSerExtension))]
+[ChildOf(typeof(ScatterSerExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a reflection effect, including blur, opacity, position, distance, direction, scaling, skew, alignment, and rotation options.
@@ -6,6 +6,10 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Reflection))]
 [DataContract]
 [XmlRoot("Reflection", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
 public partial class Reflection: ModelElement<DXD.Reflection>
 {
   /// <summary>

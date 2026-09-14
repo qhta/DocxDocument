@@ -1,10 +1,11 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents the space before a paragraph, allowing specification as a percentage or in points.
 /// </summary>
 [OpenXmlType(typeof(DXD.SpaceBefore))]
 [DataContract]
 [XmlRoot("SpaceBefore", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class SpaceBefore : ModelElement<DXD.SpaceBefore>
 {
  /// <summary>

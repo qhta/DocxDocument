@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXDCD.AbsoluteAnchorSize))]
 [DataContract]
 [XmlRoot("AbsoluteAnchorSize", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(DMD.Charts.UserShapes))]
 public partial class AbsoluteAnchorSize : ModelElement<DXDCD.AbsoluteAnchorSize>
 {
   /// <summary>

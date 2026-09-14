@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO13WE.WebExtensionBindingList))]
 [DataContract]
 [XmlRoot("WebExtensionBindingList", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtension))]
 public class WebExtensionBindingList : ModelElementCollection<WebExtensionBinding, DXO13WE.WebExtensionBindingList, DXO13WE.WebExtensionBinding>
 {
 }

@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO13DC.DataLabelFieldTableCache))]
 [DataContract]
 [XmlRoot("DataLabelFieldTableCache", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabelFieldTableEntry))]
 public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFieldTableCache>
 {
   /// <summary>

@@ -24,6 +24,7 @@
 [OpenXmlType(typeof(DXO10CUI.SplitButtonWithTitle))]
 [DataContract]
 [XmlRoot("SplitButtonWithTitle", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class SplitButtonWithTitle: ModelElement<DXO10CUI.SplitButtonWithTitle>
 {
   /// <summary>

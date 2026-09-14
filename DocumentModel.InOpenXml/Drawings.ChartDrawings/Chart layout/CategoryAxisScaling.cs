@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the scaling properties for a category axis in a chart.
@@ -17,6 +17,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.CategoryAxisScaling))]
 [DataContract]
 [XmlRoot("CategoryAxisScaling", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class CategoryAxisScaling: ModelElement<DXO16DCD.CategoryAxisScaling>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents East Asian typography layout properties for a text run in WordprocessingML documents.
@@ -7,6 +7,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.EastAsianLayout))]
 [DataContract]
 [XmlRoot("EastAsianLayout", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class EastAsianLayout: ModelElement<DXW.EastAsianLayout>
 {
   /// <summary>

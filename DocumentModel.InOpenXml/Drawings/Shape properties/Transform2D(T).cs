@@ -1,7 +1,17 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a 2D transformation, including rotation, flipping, offset, and extents for a drawing element.
 /// </summary>
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(ShapeProperties))]
+[ChildOf(typeof(DMWD.GraphicFrame))]
 public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>
@@ -71,6 +81,16 @@ public abstract partial class Transform2D<T> : ModelElement<T> where T : DX.Open
 [OpenXmlType(typeof(DXD.Transform2D))]
 [DataContract]
 [XmlRoot("Transform2D", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(ShapeProperties))]
+[ChildOf(typeof(DMWD.GraphicFrame))]
 public class Transform2D : Transform2D<DXD.Transform2D>
 {
 }

@@ -14,6 +14,7 @@
 [OpenXmlItem(typeof(DXW.LatentStyleExceptionInfo))]
 [DataContract]
 [XmlRoot("LatentStyles", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Styles))]
 public partial class LatentStyles: 
   ModelElementCollection<LatentStyle, DXW.LatentStyles, DXW.LatentStyleExceptionInfo>
 

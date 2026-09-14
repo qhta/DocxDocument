@@ -13,6 +13,10 @@
 [OpenXmlType(typeof(DXDC.StringLiteral))]
 [DataContract]
 [XmlRoot("StringLiteral", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AxisDataSourceType))]
+[ChildOf(typeof(CategoryAxisData))]
+[ChildOf(typeof(ChartText))]
+[ChildOf(typeof(XValues))]
 public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
 {
   /// <summary>

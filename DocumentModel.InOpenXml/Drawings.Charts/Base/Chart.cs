@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDC.Chart))]
 [DataContract]
 [XmlRoot("Chart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public partial class Chart: ModelElement<DXDC.Chart>
 {
   /// <summary>

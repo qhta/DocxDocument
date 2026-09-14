@@ -13,6 +13,9 @@
 [OpenXmlType(typeof(DXW.Columns))]
 [DataContract]
 [XmlRoot("TextColumns", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class TextColumns: ModelElement<DXW.Columns>, ISectionPropertiesContent
 {
   /// <summary>

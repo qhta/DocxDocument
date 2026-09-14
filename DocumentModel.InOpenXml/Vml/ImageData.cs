@@ -1,10 +1,22 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 /// <summary>
 ///   Defines the ImageData Class.
 /// </summary>
 [OpenXmlType(typeof(DXV.ImageData))]
 [DataContract]
 [XmlRoot("ImageData", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeDefaults))]
+[ChildOf(typeof(ShapeType))]
 public partial class ImageData : ModelElement<DXV.ImageData>
 {
   /// <summary>

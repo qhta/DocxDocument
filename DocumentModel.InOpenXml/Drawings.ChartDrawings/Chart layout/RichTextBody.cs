@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO16DCD.RichTextBody))]
 [DataContract]
 [XmlRoot("RichTextBody", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Text))]
 public partial class RichTextBody: ModelElement<DXO16DCD.RichTextBody>
 {
   /// <summary>

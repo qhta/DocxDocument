@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO16DCD.PrintSettings))]
 [DataContract]
 [XmlRoot("PrintSettings", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ChartSpace))]
 public partial class PrintSettings: ModelElement<DXO16DCD.PrintSettings>
 {
   /// <summary>

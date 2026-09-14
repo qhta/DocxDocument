@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXDC.TrendlineLabel))]
 [DataContract]
 [XmlRoot("TrendlineLabel", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Trendline))]
 public partial class TrendlineLabel: ModelElement<DXDC.TrendlineLabel>
 {
   /// <summary>

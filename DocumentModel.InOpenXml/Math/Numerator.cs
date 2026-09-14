@@ -61,6 +61,7 @@
 [OpenXmlType(typeof(DXM.Numerator))]
 [DataContract]
 [XmlRoot("Numerator", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Fraction))]
 public partial class Numerator : OfficeMathArgumentType<DXM.Numerator>
 {
   /// <summary>

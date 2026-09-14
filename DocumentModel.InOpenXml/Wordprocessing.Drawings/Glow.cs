@@ -16,6 +16,11 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.Glow))]
 [DataContract]
 [XmlRoot("Glow", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.ParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousRunProperties))]
+[ChildOf(typeof(DMW.RunProperties))]
+[ChildOf(typeof(DMW.TableStyleRunProperties))]
 public partial class Glow: ModelElement<DXO10W.Glow>, IDrawingProperty
 {
   /// <summary>

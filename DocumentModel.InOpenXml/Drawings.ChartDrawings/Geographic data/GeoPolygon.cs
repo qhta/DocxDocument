@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a polygon that defines a portion of a geographic entity's boundary or shape.
@@ -25,6 +25,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoPolygon))]
 [DataContract]
 [XmlRoot("GeoPolygon", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoPolygons))]
 public partial class GeoPolygon: ModelElement<DXO16DCD.GeoPolygon>
 {
   /// <summary>

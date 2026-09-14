@@ -19,6 +19,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.TextBodyProperties))]
 [DataContract]
 [XmlRoot("TextBodyProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingShape))]
 public partial class TextBodyProperties : ModelElement<DXO10WDS.TextBodyProperties>
 {
  /// <summary>

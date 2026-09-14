@@ -1,5 +1,11 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
+[ChildOf(typeof(AbstractBody<>))]
+
+[ChildOf(typeof(Comment))]
+
+[ChildOf(typeof(CustomXmlBlock))]
+
 public partial class Paragraph: IXmlSerializableObject
 {
 

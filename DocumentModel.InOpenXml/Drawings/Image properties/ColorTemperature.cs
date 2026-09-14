@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Defines the color temperature effect for drawing elements.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ColorTemperature))]
 [DataContract]
 [XmlRoot("ColorTemperature", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ColorTemperature: ModelElement<DXO10D.ColorTemperature>
 {
   /// <summary>

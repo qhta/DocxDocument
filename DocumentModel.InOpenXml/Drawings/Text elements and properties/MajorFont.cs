@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.MajorFont))]
 [DataContract]
 [XmlRoot("MajorFont", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(FontScheme))]
 public class MajorFont : SchemeFont<DXD.MajorFont>
 {
 }

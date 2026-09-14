@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXD.ThemeElements))]
 [DataContract]
 [XmlRoot("ThemeElements", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Theme))]
 public partial class ThemeElements: ModelElement<DXD.ThemeElements>
 {
   ///// <summary>

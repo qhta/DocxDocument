@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties for a phonetic guide (ruby text) in WordprocessingML documents.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.RubyProperties))]
 [DataContract]
 [XmlRoot("RubyProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Ruby))]
 public partial class RubyProperties: ModelElement<DXW.RubyProperties>
 {
   /// <summary>

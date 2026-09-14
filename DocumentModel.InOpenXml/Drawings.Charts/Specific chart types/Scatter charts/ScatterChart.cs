@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.ScatterChart))]
 [DataContract]
 [XmlRoot("ScatterChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChart
 {
   /// <summary>

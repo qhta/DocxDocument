@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the EditBox Class.</para>
@@ -8,6 +8,8 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.EditBox))]
 [DataContract]
 [XmlRoot("EditBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class EditBox: ModelElement<DXO10CUI.EditBox>
 {
   /// <summary>

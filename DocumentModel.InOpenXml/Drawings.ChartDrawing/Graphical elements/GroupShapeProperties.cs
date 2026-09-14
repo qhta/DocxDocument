@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXDCD.GroupShapeProperties))]
 [DataContract]
 [XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(GroupShape))]
 public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperties>
 {
   /// <summary>

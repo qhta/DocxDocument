@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the page margin settings for a section in a Wordprocessing document.
@@ -7,6 +7,9 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PageMargin))]
 [DataContract]
 [XmlRoot("PageMargin", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class PageMargin: ModelElement<DXW.PageMargin>, ISectionPropertiesContent
 {
   /// <summary>

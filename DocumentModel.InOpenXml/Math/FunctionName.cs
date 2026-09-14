@@ -62,6 +62,7 @@
 [OpenXmlType(typeof(DXM.FunctionName))]
 [DataContract]
 [XmlRoot("FunctionName", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Function))]
 public partial class FunctionName : OfficeMathArgumentType<DXM.FunctionName>
 {
   /// <summary>

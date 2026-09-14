@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.MajorGridlinesGridlines))]
 [DataContract]
 [XmlRoot("MajorGridlinesGridlines", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class MajorGridlinesGridlines: ModelElement<DXO16DCD.MajorGridlinesGridlines>
 {
   /// <summary>

@@ -20,6 +20,10 @@
 [OpenXmlType(typeof(DXO10CUI.RadioGroup))]
 [DataContract]
 [XmlRoot("RadioGroup", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class RadioGroup : ModelElement<DXO10CUI.RadioGroup>
 {
   /// <summary>

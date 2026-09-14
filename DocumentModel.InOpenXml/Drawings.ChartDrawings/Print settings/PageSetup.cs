@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -8,6 +8,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.PageSetup))]
 [DataContract]
 [XmlRoot("PageSetup", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PrintSettings))]
 public partial class PageSetup: ModelElement<DXO16DCD.PageSetup>
 {
   /// <summary>

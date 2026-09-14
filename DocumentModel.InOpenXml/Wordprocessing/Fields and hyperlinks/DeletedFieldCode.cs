@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///  Represents a field code in a text run within a complex field in the document.
 ///  If this element is contained within a run which is not part of a complex field's field codes, 
@@ -8,6 +8,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DeletedFieldCode))]
 [DataContract]
 [XmlRoot("DeletedFieldCode", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class DeletedFieldCode : TextualElement<DXW.FieldCode>
 {
   /// <summary>

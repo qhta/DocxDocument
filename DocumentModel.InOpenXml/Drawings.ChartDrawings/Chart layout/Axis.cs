@@ -23,6 +23,7 @@
 [OpenXmlType(typeof(DXO16DCD.Axis))]
 [DataContract]
 [XmlRoot("Axis", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PlotArea))]
 public partial class Axis: ModelElement<DXO16DCD.Axis>
 {
   /// <summary>

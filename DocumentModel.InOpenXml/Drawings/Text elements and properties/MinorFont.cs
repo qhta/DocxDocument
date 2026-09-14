@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.MinorFont))]
 [DataContract]
 [XmlRoot("MinorFont", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(FontScheme))]
 public class MinorFont : SchemeFont<DXD.MinorFont>
 {
 }

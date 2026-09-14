@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///  Grid Column Definition.
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.GridColumn))]
 [DataContract]
 [XmlRoot("GridColumn", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(PreviousTableGrid))]
+[ChildOf(typeof(TableGrid))]
 public partial class GridColumn: ModelElement<DXW.GridColumn>
 {
   /// <summary>

@@ -16,6 +16,9 @@
 [OpenXmlType(typeof(DXO10WDG.GroupShape))]
 [DataContract]
 [XmlRoot("GroupShape", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(WordprocessingGroup))]
+[ChildOf(typeof(WordprocessingGroupType<>))]
 public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>

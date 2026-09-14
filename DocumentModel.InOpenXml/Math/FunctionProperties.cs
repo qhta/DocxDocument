@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.FunctionProperties))]
 [DataContract]
 [XmlRoot("FunctionProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Function))]
 public partial class FunctionProperties: ModelElement<DXM.FunctionProperties>
 {
   /// <summary>

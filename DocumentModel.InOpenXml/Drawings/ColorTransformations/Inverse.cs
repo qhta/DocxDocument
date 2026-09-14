@@ -9,6 +9,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Inverse))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Inverse : ColorTransformation<DXD.Inverse>
 {
   /// <summary>

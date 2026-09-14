@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic light screen effect, which simulates a grid-like light screen with adjustable transparency and grid size.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticLightScreen))]
 [DataContract]
 [XmlRoot("ArtisticLightScreen", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticLightScreen: ArtisticEEffectWithTransparency<DXO10D.ArtisticLightScreen>
 {
 

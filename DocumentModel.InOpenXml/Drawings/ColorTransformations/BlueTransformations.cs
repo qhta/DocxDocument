@@ -6,6 +6,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Blue))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Blue: PercentageTransformation<DXD.Blue>
 {
   /// <summary>
@@ -31,6 +38,13 @@ public class Blue: PercentageTransformation<DXD.Blue>
 /// </summary>
 [OpenXmlType(typeof(DXD.BlueOffset))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class BlueOffset : PercentageTransformation<DXD.BlueOffset>
 {
   /// <summary>
@@ -55,6 +69,13 @@ public class BlueOffset : PercentageTransformation<DXD.BlueOffset>
 /// </summary>
 [OpenXmlType(typeof(DXD.BlueModulation))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class BlueModulation : PercentageTransformation<DXD.BlueModulation>
 {
   /// <summary>

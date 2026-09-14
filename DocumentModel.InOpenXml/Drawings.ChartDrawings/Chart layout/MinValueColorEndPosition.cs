@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the MinValueColorEndPosition Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.MinValueColorEndPosition))]
 [DataContract]
 [XmlRoot("MinValueColorEndPosition", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ValueColorPositions))]
 public partial class MinValueColorEndPosition: ModelElement<DXO16DCD.MinValueColorEndPosition>
 {
   /// <summary>

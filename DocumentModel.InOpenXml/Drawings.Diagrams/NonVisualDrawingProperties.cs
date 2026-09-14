@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(PtExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class NonVisualDrawingProperties : ModelElement<DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties>
 {
  /// <summary>

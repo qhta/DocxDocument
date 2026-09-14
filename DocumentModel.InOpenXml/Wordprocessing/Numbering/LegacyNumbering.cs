@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Specifies that a given numbering level is from an earlier word processing application 
 ///   which did not support the full richness of the numbering properties supported by WordprocessingML.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.LegacyNumbering))]
 [DataContract]
 [XmlRoot("LegacyNumbering", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingLevel))]
 public partial class LegacyNumbering : ModelElement<DXW.LegacyNumbering>
 {
   /// <summary>

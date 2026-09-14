@@ -11,6 +11,13 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Gamma))]
 [DataContract]
+[ChildOf(typeof(DMD.ChartsStyle.StyleColor))]
+[ChildOf(typeof(HslColor))]
+[ChildOf(typeof(PresetColor))]
+[ChildOf(typeof(RgbColorModelHex))]
+[ChildOf(typeof(RgbColorModelPercentage))]
+[ChildOf(typeof(SchemeColor))]
+[ChildOf(typeof(SystemColor))]
 public class Gamma : ColorTransformation<DXD.Gamma>
 {
   /// <summary>

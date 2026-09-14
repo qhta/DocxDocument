@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXW.Styles))]
 [DataContract]
 [XmlRoot("Styles", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public sealed partial class Styles : ModelElement<DXW.Styles>
 {
   /// <summary>

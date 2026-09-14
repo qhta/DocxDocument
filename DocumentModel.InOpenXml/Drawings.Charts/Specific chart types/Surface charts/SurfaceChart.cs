@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.SurfaceChart))]
 [DataContract]
 [XmlRoot("SurfaceChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChart
 {
   /// <summary>

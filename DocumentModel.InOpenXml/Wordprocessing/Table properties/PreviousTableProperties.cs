@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXW.PreviousTableProperties))]
 [DataContract]
 [XmlRoot("PreviousTableProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TablePropertiesChange))]
 public class PreviousTableProperties : ExtBaseTableProperties<DXW.PreviousTableProperties>
 {
 }

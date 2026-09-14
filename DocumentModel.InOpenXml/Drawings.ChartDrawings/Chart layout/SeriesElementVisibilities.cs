@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the SeriesElementVisibilities Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.SeriesElementVisibilities))]
 [DataContract]
 [XmlRoot("SeriesElementVisibilities", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(SeriesLayoutProperties))]
 public partial class SeriesElementVisibilities: ModelElement<DXO16DCD.SeriesElementVisibilities>
 {
   /// <summary>

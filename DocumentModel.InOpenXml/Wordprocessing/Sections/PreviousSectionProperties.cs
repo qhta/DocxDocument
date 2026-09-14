@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXW.PreviousSectionProperties))]
 [DataContract]
 [XmlRoot("PreviousSectionProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SectionPropertiesChange))]
 public class PreviousSectionProperties : BaseSectionProperties<DXW.PreviousSectionProperties>
 {
 }

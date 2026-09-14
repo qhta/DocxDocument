@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXD.ExtraColorScheme))]
 [DataContract]
 [XmlRoot("ExtraColorScheme", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ExtraColorSchemeList))]
 public partial class ExtraColorScheme: ModelElement<DXD.ExtraColorScheme>
 {
   /// <summary>

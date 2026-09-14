@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents normal background properties, including an optional list of OfficeArt extensions for additional customization.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO21DL.BackgroundNormalProperties))]
 [DataContract]
 [XmlRoot("BackgroundNormalProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(LiveFeedBackgroundProperties))]
 public partial class BackgroundNormalProperties: ModelElement<DXO21DL.BackgroundNormalProperties>,
   IOfficeArtExtendableElement
 {

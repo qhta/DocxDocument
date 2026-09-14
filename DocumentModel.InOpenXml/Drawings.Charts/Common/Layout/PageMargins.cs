@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Page Margins.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.PageMargins))]
 [DataContract]
 [XmlRoot("PageMargins", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PrintSettings))]
 public partial class PageMargins: ModelElement<DXDC.PageMargins>
 {
   /// <summary>

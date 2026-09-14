@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents the visibility settings that control which components are displayed in data labels.
@@ -21,6 +21,8 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.DataLabelVisibilities))]
 [DataContract]
 [XmlRoot("DataLabelVisibilities", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
 public partial class DataLabelVisibilities: ModelElement<DXO16DCD.DataLabelVisibilities>
 {
   /// <summary>

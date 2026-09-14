@@ -49,8 +49,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
       if (item.GetType().Name.EndsWith("ExtensionList"))
         return false;
       var modelItemType = OpenXmlElementMapper.GetModelElementType(item.GetType(), false);
-      var itemTypeInterface = typeof(IChildItem<>).MakeGenericType(Parent!.GetType());
-      var accepted = modelItemType.Implements(itemTypeInterface);
+      var accepted = true;
       if (!accepted)
         Debug.Assert(true);
       return accepted;

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents the settings for inverting solid fill format for negative data points.
@@ -7,6 +7,9 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO10DC.InvertSolidFillFormat))]
 [DataContract]
 [XmlRoot("InvertSolidFillFormat", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BarSerExtension))]
+[ChildOf(typeof(BubbleSerExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class InvertSolidFillFormat: ModelElement<DXO10DC.InvertSolidFillFormat>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a formula reference to a data source.
@@ -6,6 +6,10 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.FormulaReference))]
 [DataContract]
 [XmlRoot("FormulaReference", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(MultiLevelStrRefExtension))]
+[ChildOf(typeof(NumRefExtension))]
+[ChildOf(typeof(StrRefExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class FormulaReference: ModelElement<DXO13DC.FormulaReference>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a collection of footnote separator references in a WordprocessingML document.
 /// This class provides access to and management of <see cref = "FootnoteSeparator"/> objects, enabling advanced organization and referencing of footnote separators for visual separation and formatting of footnote content.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FootnoteSpecialReference))]
 [DataContract]
 [XmlRoot("FootnoteSeparators", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FootnoteDocumentWideProperties))]
 public class FootnoteSeparators : 
   ModelElementCollection<FootnoteSeparator, DXW.FootnoteDocumentWideProperties, DXW.FootnoteSpecialReference>, 
   ILimitedCollection

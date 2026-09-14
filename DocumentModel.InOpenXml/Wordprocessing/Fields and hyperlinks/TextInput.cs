@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the properties of a text box form field in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TextInput))]
 [DataContract]
 [XmlRoot("TextInput", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FormFieldData))]
 public partial class TextInput: ModelElement<DXW.TextInput>
 {
   /// <summary>

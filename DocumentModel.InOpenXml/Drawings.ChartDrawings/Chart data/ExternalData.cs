@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a reference to external data source for a chart with automatic update capabilities.
@@ -25,6 +25,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ExternalData))]
 [DataContract]
 [XmlRoot("ExternalData", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ChartData))]
 public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
 {
   /// <summary>

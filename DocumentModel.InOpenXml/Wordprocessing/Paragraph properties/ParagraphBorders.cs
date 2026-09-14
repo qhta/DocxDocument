@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the border settings for a paragraph in a WordprocessingML document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.ParagraphBorders))]
 [DataContract]
 [XmlRoot("ParagraphBorders", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
+[ChildOf(typeof(PreviousParagraphProperties))]
 public partial class ParagraphBorders: ModelElement<DXW.ParagraphBorders>
 {
   /// <summary>

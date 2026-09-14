@@ -1,4 +1,4 @@
-// ReSharper disable SpecifyACultureInStringConversionExplicitly
+﻿// ReSharper disable SpecifyACultureInStringConversionExplicitly
 
 namespace DocumentModel.Wordprocessing;
 
@@ -9,6 +9,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Font))]
 [DataContract]
 [XmlRoot("FontDef", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FontTable))]
 public partial class Font: ModelElement<DXW.Font>
 {
   /// <summary>

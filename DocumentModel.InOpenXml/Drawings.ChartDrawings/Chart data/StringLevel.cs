@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.StringLevel))]
 [DataContract]
 [XmlRoot("StringLevel", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(StringDimension))]
 public partial class StringLevel: ModelElement<DXO16DCD.StringLevel>
 {
   /// <summary>

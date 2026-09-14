@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXD.FormatScheme))]
 [DataContract]
 [XmlRoot("FormatScheme", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ThemeElements))]
+[ChildOf(typeof(ThemeOverride))]
 public partial class FormatScheme: ModelElement<DXD.FormatScheme>
 {
   /// <summary>

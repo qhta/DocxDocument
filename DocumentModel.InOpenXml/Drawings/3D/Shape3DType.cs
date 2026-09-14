@@ -14,6 +14,20 @@
 [OpenXmlType(typeof(DXD.Shape3DType))]
 [DataContract]
 [XmlRoot("Shape3DType", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BodyProperties))]
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.TextBodyProperties))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(DMD.Diagrams.TextProperties))]
+[ChildOf(typeof(EffectStyle))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(ShapeProperties))]
+[ChildOf(typeof(DMWD.TextBodyProperties))]
 public partial class Shape3DType: ModelElement<DXD.Shape3DType>
 {
   /// <summary>

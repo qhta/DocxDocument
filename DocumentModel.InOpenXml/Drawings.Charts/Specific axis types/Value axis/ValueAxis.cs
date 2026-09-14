@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXDC.ValueAxis))]
 [DataContract]
 [XmlRoot("ValueAxis", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
 {
  /// <summary>

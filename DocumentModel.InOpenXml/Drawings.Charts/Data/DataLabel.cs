@@ -18,6 +18,8 @@
 [OpenXmlType(typeof(DXDC.DataLabel))]
 [DataContract]
 [XmlRoot("DataLabel", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(PivotFormat))]
 public partial class DataLabel: ModelElement<DXDC.DataLabel>
 {
   /// <summary>

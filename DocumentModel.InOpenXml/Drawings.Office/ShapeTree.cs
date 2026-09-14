@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXOD.ShapeTree))]
 [DataContract]
 [XmlRoot("ShapeTree", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(Drawing))]
 public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
 {
   /// <summary>

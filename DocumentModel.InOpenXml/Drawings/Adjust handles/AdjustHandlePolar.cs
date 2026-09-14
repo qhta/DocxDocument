@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.AdjustHandlePolar))]
 [DataContract]
 [XmlRoot("AdjustHandlePolar", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(AdjustHandleList))]
 public partial class AdjustHandlePolar: ModelElement<DXD.AdjustHandlePolar>
 {
   /// <summary>

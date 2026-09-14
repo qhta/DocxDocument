@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO16DCD.PlotAreaRegion))]
 [DataContract]
 [XmlRoot("PlotAreaRegion", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(PlotArea))]
 public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
 {
   /// <summary>

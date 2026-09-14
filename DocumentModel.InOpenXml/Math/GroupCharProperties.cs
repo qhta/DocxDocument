@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.GroupCharProperties))]
 [DataContract]
 [XmlRoot("GroupCharProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(GroupChar))]
 public partial class GroupCharProperties: ModelElement<DXM.GroupCharProperties>
 {
   /// <summary>

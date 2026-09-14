@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a blur effect, allowing the application of a blur with a specified radius and optional bounds growth.
@@ -6,6 +6,12 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Blur))]
 [DataContract]
 [XmlRoot("Blur", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class Blur: ModelElement<DXD.Blur>
 {
   /// <summary>

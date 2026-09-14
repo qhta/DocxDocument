@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXW.TableStyleProperties))]
 [DataContract]
 [XmlRoot("TableStyleProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Style))]
+[ChildOf(typeof(StyleDefinitions))]
 public partial class TableStyleProperties: ModelElement<DXW.TableStyleProperties>
 {
   /// <summary>

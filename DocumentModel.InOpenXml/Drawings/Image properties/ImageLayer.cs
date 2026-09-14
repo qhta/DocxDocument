@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO10D.ImageLayer))]
 [DataContract]
 [XmlRoot("ImageLayer", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageProperties))]
 public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.ImageLayer, DXO10D.ImageEffect>
 {
  /// <summary>

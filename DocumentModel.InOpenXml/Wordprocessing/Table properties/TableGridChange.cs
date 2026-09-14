@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.TableGridChange))]
 [DataContract]
 [XmlRoot("TableGridChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TableGrid))]
 public partial class TableGridChange: ModelElement<DXW.TableGridChange>
 {
   /// <summary>

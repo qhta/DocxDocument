@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO13W.Person))]
 [DataContract]
 [XmlRoot("Person", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(People))]
 public partial class Person: ModelElement<DXO13W.Person>, ICollectionItem
 {
   /// <summary>

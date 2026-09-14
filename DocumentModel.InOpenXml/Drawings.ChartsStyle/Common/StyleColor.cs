@@ -38,6 +38,10 @@
 [OpenXmlType(typeof(DXO13DCS.StyleColor))]
 [DataContract]
 [XmlRoot("StyleColor", Namespace = "DocumentModel.Drawings.ChartsStyle")]
+[ChildOf(typeof(EffectReference))]
+[ChildOf(typeof(FillReference))]
+[ChildOf(typeof(FontReference))]
+[ChildOf(typeof(LineReference))]
 public partial class StyleColor : ModelElement<DXO13DCS.StyleColor>
 {
   /// <summary>

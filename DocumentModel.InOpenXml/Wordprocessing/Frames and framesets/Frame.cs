@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.Frame))]
 [DataContract]
 [XmlRoot("Frame", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Frameset))]
 public partial class Frame: ModelElement<DXW.Frame>, IFramesetItem
 {
   /// <summary>

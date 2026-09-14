@@ -11,6 +11,10 @@
 [OpenXmlType(typeof(DXDD.RuleList))]
 [DataContract]
 [XmlRoot("RuleList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramChooseElse))]
+[ChildOf(typeof(DiagramChooseIf))]
+[ChildOf(typeof(ForEach))]
+[ChildOf(typeof(LayoutNode))]
 public class RuleList : ModelElementCollection<Rule, DXDD.RuleList, DXDD.Rule>
 {
 }

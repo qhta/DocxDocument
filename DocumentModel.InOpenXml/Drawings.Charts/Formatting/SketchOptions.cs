@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 /// Defines options for the sketch mode configuration of a chart.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO10DC.SketchOptions))]
 [DataContract]
 [XmlRoot("SketchOptions", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpaceExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class SketchOptions: ModelElement<DXO10DC.SketchOptions>
 {
   /// <summary>

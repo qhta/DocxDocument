@@ -8,6 +8,7 @@
 /// <item><description>DocumentModel.Drawings.ExtensionList</description></item>
 /// </list>
 /// </remarks>
+[ChildOf(typeof(ExtraColorScheme))]
 public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>
@@ -161,6 +162,7 @@ public abstract partial class ColorMap<T> : ModelElement<T> where T : DX.OpenXml
 [OpenXmlType(typeof(DXD.ColorMap))]
 [DataContract]
 [XmlRoot("ColorMap", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ExtraColorScheme))]
 public class ColorMap : ColorMap<DXD.ColorMap>
 {
 }

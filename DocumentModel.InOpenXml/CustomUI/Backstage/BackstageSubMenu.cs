@@ -20,6 +20,7 @@
 [OpenXmlType(typeof(DXO10CUI.BackstageSubMenu))]
 [DataContract]
 [XmlRoot("BackstageSubMenu", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageMenuGroup))]
 public partial class BackstageSubMenu: ModelElement<DXO10CUI.BackstageSubMenu>
 {
   /// <summary>

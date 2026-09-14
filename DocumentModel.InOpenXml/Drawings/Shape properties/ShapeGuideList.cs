@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.ShapeGuideList))]
 [DataContract]
 [XmlRoot("ShapeGuideList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomGeometry))]
 public class ShapeGuideList : ElementCollection<ShapeGuide>
 {
 }

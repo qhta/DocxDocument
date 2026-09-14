@@ -1,4 +1,4 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 
 /// <summary>
 ///   Defines the WebExtensionProperty Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.WebExtensions;
 [OpenXmlType(typeof(DXO13WE.WebExtensionProperty))]
 [DataContract]
 [XmlRoot("WebExtensionProperty", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtensionPropertyBag))]
 public class WebExtensionProperty : ModelElement<DXO13WE.WebExtensionProperty>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the ControlCloneQat Class.</para>
@@ -8,6 +8,8 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.ControlCloneQat))]
 [DataContract]
 [XmlRoot("ControlCloneQat", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(DocumentControlsQatItems))]
+[ChildOf(typeof(SharedControlsQatItems))]
 public partial class ControlCloneQat: ModelElement<DXO10CUI.ControlCloneQat>
 {
   /// <summary>

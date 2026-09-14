@@ -20,6 +20,10 @@
 [OpenXmlType(typeof(DXO10CUI.BackstageComboBox))]
 [DataContract]
 [XmlRoot("BackstageComboBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox>
 {
   /// <summary>

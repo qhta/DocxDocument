@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDD.ColorData))]
 [DataContract]
 [XmlRoot("ColorData", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(LayoutDefinition))]
 public partial class ColorData : SampleDataType
 {
 }

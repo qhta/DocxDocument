@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   This element specifies the rectangular bounding box for text within a custom geometry.
@@ -12,6 +12,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.Rectangle))]
 [DataContract]
 [XmlRoot("Rectangle", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomGeometry))]
 public partial class Rectangle: ModelElement<DXD.Rectangle>
 {
   /// <summary>

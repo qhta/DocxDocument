@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the MenuSeparator Class.</para>
@@ -8,6 +8,10 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.MenuSeparator))]
 [DataContract]
 [XmlRoot("MenuSeparator", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class MenuSeparator : ModelElement<DXO10CUI.MenuSeparator>
 {
   /// <summary>

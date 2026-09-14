@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes non-visual properties for connector shapes in chart drawings, including general drawing properties and connection-specific settings.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [OpenXmlType(typeof(DXDCD.NonVisualConnectorShapeDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualConnectorShapeDrawingProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(ConnectionShape))]
 public partial class
   NonVisualConnectorShapeDrawingProperties: ModelElement<DXDCD.NonVisualConnectorShapeDrawingProperties>
 {

@@ -22,6 +22,9 @@
 [OpenXmlType(typeof(DXVO.ShapeDefaults))]
 [DataContract]
 [XmlRoot("ShapeDefaults", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMWD.ShapeDefaults))]
+[ChildOf(typeof(DMWV.HeaderShapeDefaults))]
 public partial class ShapeDefaults : ModelElement<DXVO.ShapeDefaults>
 {
   /// <summary>

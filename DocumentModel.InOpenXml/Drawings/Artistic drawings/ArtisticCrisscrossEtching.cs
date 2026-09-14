@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic crisscross etching effect, which simulates a textured etching with adjustable transparency and pressure.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticCrisscrossEtching))]
 [DataContract]
 [XmlRoot("ArtisticCrisscrossEtching", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticCrisscrossEtching: ArtisticEEffectWithTransparency<DXO10D.ArtisticCrisscrossEtching>
 {
 

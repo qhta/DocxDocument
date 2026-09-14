@@ -30,6 +30,10 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Curve))]
 [DataContract]
 [XmlRoot("Curve", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
 public partial class Curve: ModelElement<DXV.Curve>, IEmbeddedObjectContent
 {
   /// <summary>

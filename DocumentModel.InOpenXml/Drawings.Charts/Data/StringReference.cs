@@ -13,6 +13,11 @@
 [OpenXmlType(typeof(DXDC.StringReference))]
 [DataContract]
 [XmlRoot("StringReference", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AxisDataSourceType))]
+[ChildOf(typeof(CategoryAxisData))]
+[ChildOf(typeof(ChartText))]
+[ChildOf(typeof(SeriesText))]
+[ChildOf(typeof(XValues))]
 public partial class StringReference: ModelElement<DXDC.StringReference>
 {
   /// <summary>

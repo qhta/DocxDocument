@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a character bullet, including the bullet character and additional extension options.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.CharacterBullet))]
 [DataContract]
 [XmlRoot("CharacterBullet", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.DiagramAutoBullet))]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class CharacterBullet: ModelElement<DXD.CharacterBullet>
 {
   /// <summary>

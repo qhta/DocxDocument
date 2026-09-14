@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXD.OfficeStyleSheetExtension))]
 [DataContract]
 [XmlRoot("OfficeStyleSheetExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(OfficeStyleSheetExtensionList))]
 public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleSheetExtension>, IExtension
 {
   /// <summary>

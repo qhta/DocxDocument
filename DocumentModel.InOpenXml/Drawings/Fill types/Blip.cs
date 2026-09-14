@@ -26,6 +26,10 @@
 [OpenXmlType(typeof(DXD.Blip))]
 [DataContract]
 [XmlRoot("Blip", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipFill))]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(PictureBullet))]
+[ChildOf(typeof(DMD.Pictures.BlipFill))]
 public partial class Blip : ModelElementWithItems<DXD.Blip>
 {
   /// <summary>

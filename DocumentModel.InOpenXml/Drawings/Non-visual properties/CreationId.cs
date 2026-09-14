@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a unique creation identifier for a drawing element.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO16D.CreationId))]
 [DataContract]
 [XmlRoot("CreationId", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class CreationId: ModelElement<DXO16D.CreationId>
 {
   /// <summary>

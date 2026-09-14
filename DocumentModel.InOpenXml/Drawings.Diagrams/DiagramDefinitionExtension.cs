@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDD.DiagramDefinitionExtension))]
 [DataContract]
 [XmlRoot("DiagramDefinitionExtension", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramDefinitionExtensionList))]
 public partial class DiagramDefinitionExtension : Extension<DXDD.DiagramDefinitionExtension>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic watercolor sponge effect, which simulates a watercolor texture with adjustable transparency and brush size.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticWatercolorSponge))]
 [DataContract]
 [XmlRoot("ArtisticWatercolorSponge", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticWatercolorSponge: ArtisticEEffectWithTransparency<DXO10D.ArtisticWatercolorSponge>
 {
 

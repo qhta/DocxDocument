@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents entry types for a glossary document entry (DocPart) in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocPartTypes))]
 [DataContract]
 [XmlRoot("DocPartTypes", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocPartProperties))]
 public partial class DocPartTypes: ValueCollection<DocPartType, DXW.DocPartTypes, DXW.DocPartType>
 {
   /// <summary>

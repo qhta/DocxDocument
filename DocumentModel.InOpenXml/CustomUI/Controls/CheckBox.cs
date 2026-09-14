@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the CheckBox Class.</para>
@@ -8,6 +8,13 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.CheckBox))]
 [DataContract]
 [XmlRoot("CheckBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
 {
   /// <summary>

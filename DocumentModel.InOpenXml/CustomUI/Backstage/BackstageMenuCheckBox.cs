@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the BackstageMenuCheckBox Class.</para>
@@ -8,6 +8,7 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.BackstageMenuCheckBox))]
 [DataContract]
 [XmlRoot("BackstageMenuCheckBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageMenuGroup))]
 public partial class BackstageMenuCheckBox: ModelElement<DXO10CUI.BackstageMenuCheckBox>
 {
   /// <summary>

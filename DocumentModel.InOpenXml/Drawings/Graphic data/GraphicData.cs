@@ -138,6 +138,7 @@
 [OpenXmlType(typeof(DXD.GraphicData))]
 [DataContract]
 [XmlRoot("GraphicData", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Graphic))]
 public partial class GraphicData : ModelElementWithItems<DXD.GraphicData>
 {
 

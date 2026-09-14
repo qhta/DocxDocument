@@ -66,6 +66,9 @@
 [DataContract]
 [XmlRoot("Paragraph", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Paragraph))]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(Comment))]
+[ChildOf(typeof(CustomXmlBlock))]
 public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentObject, IStoryContent, IChildItem<TableCell>, ISdtBlockContent,
   ICustomXmlBlockContent, ICommentContent, IBidirectionalContent, IChildItem<Body>
 {

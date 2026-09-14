@@ -21,6 +21,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDC.BackgroundFormatting))]
 [DataContract]
 [XmlRoot("BackgroundFormatting", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingCanvas))]
 public partial class BackgroundFormatting : ModelElement<DXO10WDC.BackgroundFormatting>
 {
   /// <summary>

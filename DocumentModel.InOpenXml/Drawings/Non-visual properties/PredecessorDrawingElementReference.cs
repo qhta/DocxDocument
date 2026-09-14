@@ -1,10 +1,13 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a reference to a predecessor drawing element.
 /// </summary>
 [OpenXmlType(typeof(DXO16D.PredecessorDrawingElementReference))]
 [DataContract]
 [XmlRoot("PredecessorDrawingElementReference", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class PredecessorDrawingElementReference : ModelElement<DXO16D.PredecessorDrawingElementReference>
 {
   /// <summary>

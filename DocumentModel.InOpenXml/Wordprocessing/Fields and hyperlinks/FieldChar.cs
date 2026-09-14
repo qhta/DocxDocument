@@ -14,6 +14,8 @@
 [DataContract]
 [XmlRoot("FieldChar", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess(true)]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
 {
   /// <summary>

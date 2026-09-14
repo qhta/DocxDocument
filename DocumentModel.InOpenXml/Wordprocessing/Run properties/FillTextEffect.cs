@@ -16,6 +16,11 @@
 [OpenXmlType(typeof(DXO10W.FillTextEffect))]
 [DataContract]
 [XmlRoot("FillTextEffect", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMW.ParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(DMW.PreviousRunProperties))]
+[ChildOf(typeof(DMW.RunProperties))]
+[ChildOf(typeof(DMW.TableStyleRunProperties))]
 public partial class FillTextEffect: ModelElement<DXO10W.FillTextEffect>
 {
   /// <summary>

@@ -7,6 +7,7 @@
 [OpenXmlType(typeof(DXDD.RelationshipIds))]
 [DataContract]
 [XmlRoot("RelationshipIds", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DMD.GraphicData))]
 public class RelationshipIds: ModelElement<DXDD.RelationshipIds>
 {
   /// <summary>

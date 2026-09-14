@@ -20,6 +20,7 @@
 [OpenXmlType(typeof(DXDC.ScatterChartSeries))]
 [DataContract]
 [XmlRoot("ScatterChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ScatterChart))]
 public partial class ScatterChartSeries: ModelElement<DXDC.ScatterChartSeries>
 {
   /// <summary>

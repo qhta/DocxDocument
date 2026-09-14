@@ -14,6 +14,10 @@
 [OpenXmlType(typeof(DXO10DCD.ContentPart))]
 [DataContract]
 [XmlRoot("ContentPart", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(DMD.ChartDrawing.AbsoluteAnchorSize))]
+[ChildOf(typeof(DMD.ChartDrawing.GroupShape))]
+[ChildOf(typeof(DMD.ChartDrawing.RelativeAnchorSize))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeArtExtendableElement
 {
   /// <summary>

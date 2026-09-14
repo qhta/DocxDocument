@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a change to paragraph properties, used in <see cref = "ParagraphProperties"/>.
 /// This class annotates <see cref = "PreviousParagraphProperties"/> with author, date, and annotation identifier, enabling tracking and management of property revisions for paragraph formatting in WordprocessingML documents.
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.ParagraphPropertiesChange))]
 [DataContract]
 [XmlRoot("ParagraphPropertiesChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(ParagraphProperties))]
 public partial class ParagraphPropertiesChange : TrackChangeType<DXW.ParagraphPropertiesChange>
 {
   /// <summary>

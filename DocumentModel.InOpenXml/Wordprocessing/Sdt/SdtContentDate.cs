@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the configuration for a date picker content control in a structured document tag (SDT) in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SdtContentDate))]
 [DataContract]
 [XmlRoot("SdtContentDate", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SdtProperties))]
 public partial class SdtContentDate: ModelElement<DXW.SdtContentDate>
 {
   /// <summary>

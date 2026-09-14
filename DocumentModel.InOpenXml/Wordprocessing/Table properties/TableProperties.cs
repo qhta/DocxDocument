@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXW.TableProperties))]
 [DataContract]
 [XmlRoot("TableProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Table))]
 public partial class TableProperties : ExtBaseTableProperties<DXW.TableProperties>
 {
   /// <summary>

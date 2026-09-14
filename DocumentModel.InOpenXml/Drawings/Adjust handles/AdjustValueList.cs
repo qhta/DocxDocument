@@ -11,6 +11,9 @@
 [OpenXmlType(typeof(DXD.AdjustValueList))]
 [DataContract]
 [XmlRoot("AdjustValueList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomGeometry))]
+[ChildOf(typeof(PresetGeometry))]
+[ChildOf(typeof(PresetTextWarp))]
 public class AdjustValueList : ModelElementCollection<ShapeGuide, DXD.AdjustValueList, DXD.ShapeGuide>
 {
 }

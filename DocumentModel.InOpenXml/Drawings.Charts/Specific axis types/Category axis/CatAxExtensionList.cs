@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.CatAxExtensionList))]
 [DataContract]
 [XmlRoot("CatAxExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
 public class CatAxExtensionList : ModelElementCollection<CatAxisExtension>
 {
 }

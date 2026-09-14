@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.ExtraColorSchemeList))]
 [DataContract]
 [XmlRoot("ExtraColorSchemeList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Theme))]
 public partial class ExtraColorSchemeList : ModelElementCollection<ExtraColorScheme, DXD.ExtraColorSchemeList, DXD.ExtraColorScheme>
 {
  /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the collection of defined styles in a Wordprocessing document.
 /// This class provides access to paragraph, character, table, and numbering styles, enabling advanced formatting and style management for document content.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("DefinedStyles", Namespace = "DocumentModel.Wordprocessing")]
 //[DirectAccess]
+[ChildOf(typeof(Styles))]
 public partial class StyleDefinitions : ModelElementCollection<Style, DXW.Styles, DXW.Style>
 {
   /// <summary>

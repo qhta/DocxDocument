@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXW.TablePropertyExceptionsChange))]
 [DataContract]
 [XmlRoot("TablePropertyExceptionsChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TablePropertyExceptions))]
 public partial class TablePropertyExceptionsChange : IdentifiedChange<DXW.TablePropertyExceptionsChange>
 {
   /// <summary>

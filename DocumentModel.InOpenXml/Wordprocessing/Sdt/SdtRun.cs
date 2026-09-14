@@ -34,6 +34,21 @@
 [OpenXmlType(typeof(DXW.SdtRun))]
 [DataContract]
 [XmlRoot("SdtRun", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Degree))]
+[ChildOf(typeof(DMM.Denominator))]
+[ChildOf(typeof(DMM.FunctionName))]
+[ChildOf(typeof(DMM.Limit))]
+[ChildOf(typeof(DMM.Numerator))]
+[ChildOf(typeof(DMM.OfficeMath))]
+[ChildOf(typeof(DMM.SubArgument))]
+[ChildOf(typeof(DMM.SuperArgument))]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(RunTrackChangeType))]
+[ChildOf(typeof(SimpleField))]
 public partial class SdtRun: ModelElement<DXW.SdtRun>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent,
   DMM.IMathArgumentContent
 {

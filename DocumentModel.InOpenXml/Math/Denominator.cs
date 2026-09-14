@@ -61,6 +61,7 @@
 [OpenXmlType(typeof(DXM.Denominator))]
 [DataContract]
 [XmlRoot("Denominator", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Fraction))]
 public partial class Denominator : OfficeMathArgumentType<DXM.Denominator>
 {
   /// <summary>

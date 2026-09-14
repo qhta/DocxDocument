@@ -14,6 +14,10 @@
 [OpenXmlType(typeof(DXDC.ChartText))]
 [DataContract]
 [XmlRoot("ChartText", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DisplayUnitsLabel))]
+[ChildOf(typeof(Title))]
+[ChildOf(typeof(TrendlineLabel))]
 public partial class ChartText: ModelElement<DXDC.ChartText>
 {
   /// <summary>

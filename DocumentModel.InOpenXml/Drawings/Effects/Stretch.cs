@@ -1,10 +1,12 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a stretch effect, specifying a fill rectangle for stretching content within a shape or element.
 /// </summary>
 [OpenXmlType(typeof(DXD.Stretch))]
 [DataContract]
 [XmlRoot("Stretch", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipFill))]
+[ChildOf(typeof(DMD.Pictures.BlipFill))]
 public partial class Stretch : ModelElement<DXD.Stretch>
 {
   /// <summary>

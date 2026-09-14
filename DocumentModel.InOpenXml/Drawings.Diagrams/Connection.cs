@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Connection.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Connection))]
 [DataContract]
 [XmlRoot("Connection", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ConnectionList))]
 public partial class Connection: ModelElement<DXDD.Connection>
 {
   /// <summary>

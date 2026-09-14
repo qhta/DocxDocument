@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.FractionProperties))]
 [DataContract]
 [XmlRoot("FractionProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Fraction))]
 public partial class FractionProperties: ModelElement<DXM.FractionProperties>
 {
   /// <summary>

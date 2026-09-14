@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXO13WE.WebExtension))]
 [DataContract]
 [XmlRoot("WebExtension", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(DMD.GraphicData))]
 public class WebExtension : Extension
 {
  /// <summary>

@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO10W.NonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordNonVisualContentPartShapeProperties))]
 public partial class NonVisualDrawingProperties : DMD.NonVisualDrawingProperties<DXO10W.NonVisualDrawingProperties>
 {
 }

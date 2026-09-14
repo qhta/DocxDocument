@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.FramesetSplitbar))]
 [DataContract]
 [XmlRoot("FramesetSplitbar", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Frameset))]
 public partial class FramesetSplitbar: ModelElement<DXW.FramesetSplitbar>
 {
   /// <summary>

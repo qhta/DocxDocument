@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO13WE.WebExtensionPropertyBag))]
 [DataContract]
 [XmlRoot("WebExtensionPropertyBag", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtension))]
 public class WebExtensionPropertyBag : ModelElementCollection<WebExtensionProperty, DXO13WE.WebExtensionPropertyBag, DXO13WE.WebExtensionProperty>
 {
 }

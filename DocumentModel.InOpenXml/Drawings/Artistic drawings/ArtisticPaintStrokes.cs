@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic paint strokes effect, which simulates painted strokes with adjustable transparency and intensity.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticPaintStrokes))]
 [DataContract]
 [XmlRoot("ArtisticPaintStrokes", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticPaintStrokes: ArtisticEEffectWithTransparency<DXO10D.ArtisticPaintStrokes>
 {
 

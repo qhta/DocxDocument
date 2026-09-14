@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXW.MoveFromMathControl))]
 [DataContract]
 [XmlRoot("MoveFromMathControl", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.ControlProperties))]
 public partial class MoveFromMathControl : ModelElement<DXW.MoveFromMathControl>
 {
  /// <summary>

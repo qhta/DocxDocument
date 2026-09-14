@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawing;
+﻿namespace DocumentModel.Drawings.ChartDrawing;
 
 /// <summary>
 /// Describes the transformation properties for a graphic frame in chart drawing, including rotation, flipping, offset, and extents for precise visual positioning and scaling.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawing;
 [OpenXmlType(typeof(DXDCD.Transform))]
 [DataContract]
 [XmlRoot("Transform", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(GraphicFrame))]
 public partial class Transform: ModelElement<DXDCD.Transform>
 {
   /// <summary>

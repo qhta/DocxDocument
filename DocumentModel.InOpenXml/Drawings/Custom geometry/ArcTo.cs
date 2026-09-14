@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an arc path command that draws an elliptical arc from the current point to a new point.
@@ -15,13 +15,14 @@ namespace DocumentModel.Drawings;
 ///   StartAngle and SwingAngle.
 ///   </para>
 ///   <para>
-///   All angle values are expressed in 60,000ths of a degree (e.g., 90ďż˝ = 5,400,000).
+///   All angle values are expressed in 60,000ths of a degree (e.g., 90ÄŹĹĽËť = 5,400,000).
 ///   All distance values are expressed as shape coordinate units which are relative to the shape's width and height.
 ///   </para>
 /// </remarks>
 [OpenXmlType(typeof(DXD.ArcTo))]
 [DataContract]
 [XmlRoot("ArcTo", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class ArcTo: ModelElement<DXD.ArcTo>
 {
   /// <summary>
@@ -95,10 +96,10 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   <para>
   ///   Common angle values:
   ///   <list type="bullet">
-  ///     <item><description>0ďż˝ (0) - 3 o'clock position (right)</description></item>
-  ///     <item><description>90ďż˝ (5,400,000) - 6 o'clock position (bottom)</description></item>
-  ///     <item><description>180ďż˝ (10,800,000) - 9 o'clock position (left)</description></item>
-  ///     <item><description>270ďż˝ (16,200,000) - 12 o'clock position (top)</description></item>
+  ///     <item><description>0ÄŹĹĽËť (0) - 3 o'clock position (right)</description></item>
+  ///     <item><description>90ÄŹĹĽËť (5,400,000) - 6 o'clock position (bottom)</description></item>
+  ///     <item><description>180ÄŹĹĽËť (10,800,000) - 9 o'clock position (left)</description></item>
+  ///     <item><description>270ÄŹĹĽËť (16,200,000) - 12 o'clock position (top)</description></item>
   ///   </list>
   ///   </para>
   ///   <para>
@@ -134,10 +135,10 @@ public partial class ArcTo: ModelElement<DXD.ArcTo>
   ///   The swing angle determines the length of the arc:
   ///   <list type="bullet">
   ///     <item><description>Positive values sweep clockwise</description></item>
-  ///     <item><description>90ďż˝ (5,400,000) creates a quarter arc</description></item>
-  ///     <item><description>180ďż˝ (10,800,000) creates a half arc (semicircle)</description></item>
-  ///     <item><description>270ďż˝ (16,200,000) creates a three-quarter arc</description></item>
-  ///     <item><description>360ďż˝ (21,600,000) creates a full ellipse</description></item>
+  ///     <item><description>90ÄŹĹĽËť (5,400,000) creates a quarter arc</description></item>
+  ///     <item><description>180ÄŹĹĽËť (10,800,000) creates a half arc (semicircle)</description></item>
+  ///     <item><description>270ÄŹĹĽËť (16,200,000) creates a three-quarter arc</description></item>
+  ///     <item><description>360ÄŹĹĽËť (21,600,000) creates a full ellipse</description></item>
   ///   </list>
   ///   </para>
   ///   <para>

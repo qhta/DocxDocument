@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXDC.CategoryAxis))]
 [DataContract]
 [XmlRoot("CategoryAxis", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class CategoryAxis : AbstractAxis<DXDC.CategoryAxis>
 {
   /// <summary>

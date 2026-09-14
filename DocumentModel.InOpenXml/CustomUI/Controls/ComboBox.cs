@@ -20,6 +20,8 @@
 [OpenXmlType(typeof(DXO10CUI.ComboBox))]
 [DataContract]
 [XmlRoot("ComboBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
 {
   /// <summary>

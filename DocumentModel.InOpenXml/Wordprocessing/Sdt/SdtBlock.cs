@@ -35,6 +35,9 @@
 [DataContract]
 [XmlRoot("SdtBlock", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(Comment))]
+[ChildOf(typeof(CustomXmlBlock))]
 public partial class SdtBlock: ModelElement<DXW.SdtBlock>, IHexIdentObject, IStoryContent, IChildItem<TableCell>,
   ISdtBlockContent, ICustomXmlBlockContent, ICommentContent
 {

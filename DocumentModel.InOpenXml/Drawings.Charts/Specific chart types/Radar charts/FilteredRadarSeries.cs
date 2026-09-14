@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a filtered radar series for a chart, containing a reference to a radar chart series.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.FilteredRadarSeries))]
 [DataContract]
 [XmlRoot("FilteredRadarSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(RadarChartExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class FilteredRadarSeries: ModelElement<DXO13DC.FilteredRadarSeries>
 {
   /// <summary>

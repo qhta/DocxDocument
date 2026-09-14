@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDD.StyleDefinition))]
 [DataContract]
 [XmlRoot("StyleDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class StyleDefinition: ModelElement<DXDD.StyleDefinition>
 {
   /// <summary>

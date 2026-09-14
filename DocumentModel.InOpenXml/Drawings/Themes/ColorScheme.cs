@@ -11,6 +11,9 @@
 [OpenXmlType(typeof(DXD.ColorScheme))]
 [DataContract]
 [XmlRoot("ColorScheme", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ExtraColorScheme))]
+[ChildOf(typeof(ThemeElements))]
+[ChildOf(typeof(ThemeOverride))]
 public partial class ColorScheme : ModelElement<DXD.ColorScheme>, IOfficeArtExtendableElement
 {
   /// <summary>

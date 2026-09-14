@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 /// Represents a VML text box element with styling and content properties.
@@ -6,6 +6,18 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.TextBox))]
 [DataContract]
 [XmlRoot("TextBox", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeDefaults))]
+[ChildOf(typeof(ShapeType))]
 public partial class TextBox: ModelElement<DXV.TextBox>
 {
   /// <summary>

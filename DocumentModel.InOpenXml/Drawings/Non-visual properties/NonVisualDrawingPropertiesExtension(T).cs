@@ -16,6 +16,7 @@ namespace DocumentModel.Drawings;
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtensionList))]
 public partial class NonVisualDrawingPropertiesExtension<T> : ModelElement<T>, IExtension where T : DX.OpenXmlCompositeElement
 {
   /// <summary>

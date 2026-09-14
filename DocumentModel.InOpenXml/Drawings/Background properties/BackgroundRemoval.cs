@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO10D.BackgroundRemoval))]
 [DataContract]
 [XmlRoot("BackgroundRemoval", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
 {
   /// <summary>

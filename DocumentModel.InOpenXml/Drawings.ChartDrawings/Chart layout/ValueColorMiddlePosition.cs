@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the ValueColorMiddlePosition Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ValueColorMiddlePosition))]
 [DataContract]
 [XmlRoot("ValueColorMiddlePosition", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ValueColorPositions))]
 public partial class ValueColorMiddlePosition: ModelElement<DXO16DCD.ValueColorMiddlePosition>
 {
   /// <summary>

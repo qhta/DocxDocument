@@ -30,6 +30,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Oval))]
 [DataContract]
 [XmlRoot("Oval", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class Oval: ModelElement<DXV.Oval>, IEmbeddedObjectContent
 {
   /// <summary>

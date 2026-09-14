@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 /// <summary>
 /// Represents the relative width settings for a drawing element in a Wordprocessing document.
 /// This class provides configuration for horizontal size adjustment, including the reference object and percentage width relative to another element.
@@ -6,6 +6,8 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WD.RelativeWidth))]
 [DataContract]
 [XmlRoot("RelativeWidth", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Anchor))]
 public partial class RelativeWidth : ModelElement<DXO10WD.RelativeWidth>
 {
  /// <summary>

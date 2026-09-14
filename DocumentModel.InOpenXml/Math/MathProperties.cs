@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies the document-level properties for all math in the document.
@@ -6,6 +6,8 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.MathProperties))]
 [DataContract]
 [XmlRoot("MathProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.DocumentSettings))]
 public partial class MathProperties : ModelElement<DXM.MathProperties>
 {
   /// <summary>
@@ -24,7 +26,7 @@ public partial class MathProperties : ModelElement<DXM.MathProperties>
 
   /// <summary>
   ///   Specifies the default math font to be used in the document. 
-  ///   If this element is omitted, font substitution (§17.8.2) should be used 
+  ///   If this element is omitted, font substitution (Â§17.8.2) should be used 
   ///   to determine the most appropriate font for use throughout the document.  
   /// </summary>
   [DataMember]

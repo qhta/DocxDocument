@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXM.NaryProperties))]
 [DataContract]
 [XmlRoot("NaryProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Nary))]
 public partial class NaryProperties : ModelElement<DXM.NaryProperties>
 {
   /// <summary>

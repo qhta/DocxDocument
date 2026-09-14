@@ -20,6 +20,8 @@
 [OpenXmlType(typeof(DXDC.BarChartSeries))]
 [DataContract]
 [XmlRoot("BarChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Bar3DChart))]
+[ChildOf(typeof(BarChart))]
 public partial class BarChartSeries: ModelElement<DXDC.BarChartSeries>
 {
   /// <summary>

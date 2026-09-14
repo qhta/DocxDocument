@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXO13DC.DataLabelsRangeChache))]
 [DataContract]
 [XmlRoot("DataLabelsRangeCache", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabelsRange))]
 public partial class DataLabelsRangeCache: ModelElement<DXO13DC.DataLabelsRangeChache>
 {
   /// <summary>

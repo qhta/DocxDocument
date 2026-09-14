@@ -16,6 +16,10 @@
 [OpenXmlType(typeof(DXD.InnerShadow))]
 [DataContract]
 [XmlRoot("InnerShadow", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
 public partial class InnerShadow : ModelElement<DXD.InnerShadow>
 {
   /// <summary>

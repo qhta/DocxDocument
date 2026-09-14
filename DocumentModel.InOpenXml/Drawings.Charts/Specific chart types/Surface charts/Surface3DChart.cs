@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXDC.Surface3DChart))]
 [DataContract]
 [XmlRoot("Surface3DChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
 {
   /// <summary>

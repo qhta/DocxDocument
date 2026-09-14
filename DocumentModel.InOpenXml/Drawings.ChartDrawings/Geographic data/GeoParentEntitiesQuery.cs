@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Represents a query for retrieving parent geographic entities that contain a specific child entity.
@@ -20,12 +20,13 @@ namespace DocumentModel.Drawings.ChartDrawings;
 ///   area). Common scenarios include determining which state contains a selected county for context, identifying which
 ///   country contains a city for international data visualization, finding regional groupings for local administrative
 ///   divisions, or establishing hierarchical navigation paths that show the complete containment structure (such as
-///   City Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž County Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž State Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž Country Ă„â€šĂ˘â‚¬ĹľĂ„Ä…Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ‹ĹĄĂ„â€šĂ˘â‚¬Ä…Ă„Ä…Ă„â€ž Continent). The parent entity query enables bidirectional navigation through
+///   City Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬ÄąÄľÄ‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€ąÄąÄ„Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Ĺľ County Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬ÄąÄľÄ‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€ąÄąÄ„Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Ĺľ State Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬ÄąÄľÄ‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€ąÄąÄ„Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Ĺľ Country Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬ÄąÄľÄ‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€žĂ˘â‚¬Â¦Ă„â€šĂ˘â‚¬ĹľÄ‚â€ąÄąÄ„Ä‚â€žĂ˘â‚¬ĹˇÄ‚ËĂ˘â€šÂ¬Ă„â€¦Ä‚â€žĂ„â€¦Ä‚â€žĂ˘â‚¬Ĺľ Continent). The parent entity query enables bidirectional navigation through
 ///   geographic hierarchies, complementing child entity queries to provide complete hierarchical exploration capabilities.
 /// </remarks>
 [OpenXmlType(typeof(DXO16DCD.GeoParentEntitiesQuery))]
 [DataContract]
 [XmlRoot("GeoParentEntitiesQuery", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoParentEntitiesQueryResult))]
 public partial class GeoParentEntitiesQuery: ModelElement<DXO16DCD.GeoParentEntitiesQuery>
 {
   /// <summary>

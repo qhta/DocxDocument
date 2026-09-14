@@ -8,6 +8,7 @@
 /// <item><description>DocumentModel.Drawings.NonVisualDrawingProperties</description></item>
 /// </list>
 /// </remarks>
+[ChildOf(typeof(DMWD.GraphicFrame))]
 public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<T> where T : DX.OpenXmlCompositeElement
 {
  /// <summary>
@@ -41,6 +42,7 @@ public abstract partial class NonVisualGraphicFrameProperties<T> : ModelElement<
 [OpenXmlType(typeof(DXD.NonVisualGraphicFrameProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMWD.GraphicFrame))]
 public class NonVisualGraphicFrameProperties : NonVisualGraphicFrameProperties<DXD.NonVisualGraphicFrameProperties>
 {
 }

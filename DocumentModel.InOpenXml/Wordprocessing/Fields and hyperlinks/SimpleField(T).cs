@@ -61,6 +61,20 @@
 /// <item><description>DocumentModel.Wordprocessing.SubDocumentReference</description></item>
 /// </list>
 /// </remarks>
+[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Degree))]
+[ChildOf(typeof(DMM.Denominator))]
+[ChildOf(typeof(DMM.FunctionName))]
+[ChildOf(typeof(DMM.Limit))]
+[ChildOf(typeof(DMM.Numerator))]
+[ChildOf(typeof(DMM.OfficeMath))]
+[ChildOf(typeof(DMM.SubArgument))]
+[ChildOf(typeof(DMM.SuperArgument))]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(SimpleField))]
 public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent, DMM.IMathArgumentContent where T : DX.OpenXmlCompositeElement
 {

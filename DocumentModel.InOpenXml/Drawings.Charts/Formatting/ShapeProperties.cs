@@ -24,6 +24,13 @@
 [OpenXmlType(typeof(DXDC.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(BackWall))]
+[ChildOf(typeof(ChartSpace))]
+[ChildOf(typeof(Floor))]
+[ChildOf(typeof(PivotFormat))]
+[ChildOf(typeof(PlotArea))]
+[ChildOf(typeof(SideWall))]
+[ChildOf(typeof(SurfaceType))]
 public partial class ShapeProperties: ModelElement<DXDC.ShapeProperties>
 {
   /// <summary>

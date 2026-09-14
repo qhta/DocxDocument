@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the name of a glossary document entry or building block in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocPartName))]
 [DataContract]
 [XmlRoot("DocPartName", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocPartProperties))]
 public partial class DocPartName: ModelElement<DXW.DocPartName>
 {
   /// <summary>

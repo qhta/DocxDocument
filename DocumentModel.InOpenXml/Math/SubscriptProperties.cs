@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXM.SubscriptProperties))]
 [DataContract]
 [XmlRoot("SubscriptProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Subscript))]
 public partial class SubscriptProperties : MathElementProperties<DXM.SubscriptProperties>
 {
 

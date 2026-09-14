@@ -17,6 +17,12 @@
 [OpenXmlType(typeof(DXD.FillReference))]
 [DataContract]
 [XmlRoot("FillReference", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.Style))]
+[ChildOf(typeof(DMD.Diagrams.Style))]
+[ChildOf(typeof(DMDO.ShapeStyle))]
+[ChildOf(typeof(DMD.Pictures.ShapeStyle))]
+[ChildOf(typeof(ShapeStyle))]
+[ChildOf(typeof(DMWD.ShapeStyle))]
 public partial class FillReference : ModelElement<DXD.FillReference>
 {
   /// <summary>

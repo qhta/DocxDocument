@@ -19,6 +19,7 @@
 [OpenXmlType(typeof(DXO10CUI.Commands))]
 [DataContract]
 [XmlRoot("Commands", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(CustomUI))]
 public class Commands : ModelElement<DXO10CUI.Commands>
 {
 }

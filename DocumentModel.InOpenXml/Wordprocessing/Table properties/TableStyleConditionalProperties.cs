@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.TableStyleConditionalFormattingTableProperties))]
 [DataContract]
 [XmlRoot("TableStyleConditionalProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TableStyleProperties))]
 public class TableStyleConditionalProperties : ModelElementCollection<TableStyleProperties, DXW.TableStyleConditionalFormattingTableProperties, DX.OpenXmlElement>
 {
 }

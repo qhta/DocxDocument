@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.LineTo))]
 [DataContract]
 [XmlRoot("LineTo", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class LineTo: ModelElement<DXD.LineTo>
 {
   /// <summary>

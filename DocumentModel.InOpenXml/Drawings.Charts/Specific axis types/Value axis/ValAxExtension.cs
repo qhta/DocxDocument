@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.ValAxExtension))]
 [DataContract]
 [XmlRoot("ValAxExtension", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ValAxExtensionList))]
 public partial class ValAxExtension : AxisExtension<DXDC.ValAxExtension>
 {
 }

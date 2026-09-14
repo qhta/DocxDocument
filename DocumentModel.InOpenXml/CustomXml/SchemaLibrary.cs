@@ -12,6 +12,8 @@
 [OpenXmlItem(typeof(DXCXSR.Schema))]
 [DataContract]
 [XmlRoot("SchemaLibrary", Namespace = "DocumentModel.CustomXml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMW.DocumentSettings))]
 public class SchemaLibrary : ModelElementCollection<Schema, DXCXSR.SchemaLibrary, DXCXSR.Schema>
 {
 

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.LimitLowerProperties))]
 [DataContract]
 [XmlRoot("LimitLowerProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(LimitLower))]
 public partial class LimitLowerProperties: ModelElement<DXM.LimitLowerProperties>
 {
   /// <summary>

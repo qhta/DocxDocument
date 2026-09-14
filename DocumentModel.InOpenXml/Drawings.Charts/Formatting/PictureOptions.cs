@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents picture formatting options for chart elements.
@@ -7,6 +7,18 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.PictureOptions))]
 [DataContract]
 [XmlRoot("PictureOptions", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BackWall))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(DataPoint))]
+[ChildOf(typeof(Floor))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(PieChartSeries))]
+[ChildOf(typeof(RadarChartSeries))]
+[ChildOf(typeof(SideWall))]
+[ChildOf(typeof(SurfaceChartSeries))]
+[ChildOf(typeof(SurfaceType))]
 public partial class PictureOptions: ModelElement<DXDC.PictureOptions>
 {
   /// <summary>

@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO10W.WordNonVisualContentPartShapeProperties))]
 [DataContract]
 [XmlRoot("WordNonVisualContentPartShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(ContentPart))]
 public partial class WordNonVisualContentPartShapeProperties : ModelElement<DXO10W.WordNonVisualContentPartShapeProperties>
 {
   /// <summary>

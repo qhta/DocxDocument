@@ -18,6 +18,7 @@
 [OpenXmlType(typeof(DXDC.DateAxis))]
 [DataContract]
 [XmlRoot("DateAxis", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class DateAxis : AbstractAxis<DXDC.DateAxis>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Office;
+﻿namespace DocumentModel.Drawings.Office;
 
 /// <summary>
 ///   Defines the DataModelExtensionBlock Class.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.Office;
 [OpenXmlType(typeof(DXOD.DataModelExtensionBlock))]
 [DataContract]
 [XmlRoot("DataModelExtensionBlock", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(DMD.DataModelExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class DataModelExtensionBlock: ModelElement<DXOD.DataModelExtensionBlock>
 {
   /// <summary>

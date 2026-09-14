@@ -36,6 +36,7 @@
 [OpenXmlType(typeof(DXO10CUI.ContextMenu))]
 [DataContract]
 [XmlRoot("ContextMenu", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ContextMenus))]
 public partial class ContextMenu: ModelElement<DXO10CUI.ContextMenu>
 {
   /// <summary>

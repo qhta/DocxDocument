@@ -16,6 +16,10 @@
 [OpenXmlType(typeof(DXDD.DataModel))]
 [DataContract]
 [XmlRoot("DataModel", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorData))]
+[ChildOf(typeof(SampleData))]
+[ChildOf(typeof(SampleDataType))]
+[ChildOf(typeof(StyleData))]
 public partial class DataModel: ModelElement<DXDD.DataModel>
 {
   /// <summary>

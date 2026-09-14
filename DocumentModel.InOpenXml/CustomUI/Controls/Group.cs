@@ -50,6 +50,7 @@
 [OpenXmlType(typeof(DXO10CUI.Group))]
 [DataContract]
 [XmlRoot("Group", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Tab))]
 public partial class Group: ModelElement<DXO10CUI.Group>
 {
   /// <summary>

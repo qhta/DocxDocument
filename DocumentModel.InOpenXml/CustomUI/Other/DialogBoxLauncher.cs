@@ -20,6 +20,7 @@
 [OpenXmlType(typeof(DXO10CUI.DialogBoxLauncher))]
 [DataContract]
 [XmlRoot("DialogBoxLauncher", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Group))]
 public partial class DialogBoxLauncher: ModelElement<DXO10CUI.DialogBoxLauncher>
 {
   /// <summary>

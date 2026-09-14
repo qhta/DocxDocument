@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the mapping between an external data source column and a merge field in a WordprocessingML mail merge operation.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.FieldMapData))]
 [DataContract]
 [XmlRoot("FieldMapData", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DataSourceObject))]
 public partial class FieldMapData: ModelElement<DXW.FieldMapData>
 {
   /// <summary>

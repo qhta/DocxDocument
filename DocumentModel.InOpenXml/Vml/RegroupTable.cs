@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXVO.RegroupTable))]
 [DataContract]
 [XmlRoot("RegroupTable", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeLayout))]
 public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
 {
   /// <summary>

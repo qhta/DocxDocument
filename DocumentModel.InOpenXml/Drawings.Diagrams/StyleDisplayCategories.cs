@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDD.StyleDisplayCategories))]
 [DataContract]
 [XmlRoot("StyleDisplayCategories", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleDefinition))]
 public class StyleDisplayCategories : ModelElementCollection<StyleDisplayCategory, DXDD.StyleDisplayCategories, DXDD.StyleDisplayCategory>
 {
 }

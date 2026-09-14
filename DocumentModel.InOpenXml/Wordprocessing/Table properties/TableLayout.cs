@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the table layout settings for a table in a Wordprocessing document.
@@ -7,6 +7,12 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TableLayout))]
 [DataContract]
 [XmlRoot("TableLayout", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableProperties<>))]
+[ChildOf(typeof(CurrentTableProperties<>))]
+[ChildOf(typeof(PreviousTableProperties))]
+[ChildOf(typeof(PreviousTablePropertyExceptions))]
+[ChildOf(typeof(TableProperties))]
+[ChildOf(typeof(TablePropertyExceptions))]
 public partial class TableLayout: ModelElement<DXW.TableLayout>
 {
   /// <summary>

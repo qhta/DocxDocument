@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the position properties for a table in a Wordprocessing document.
@@ -7,6 +7,10 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TablePositionProperties))]
 [DataContract]
 [XmlRoot("TablePositionProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableProperties<>))]
+[ChildOf(typeof(CurrentTableProperties<>))]
+[ChildOf(typeof(PreviousTableProperties))]
+[ChildOf(typeof(TableProperties))]
 public partial class TablePositionProperties: ModelElement<DXW.TablePositionProperties>
 {
   /// <summary>

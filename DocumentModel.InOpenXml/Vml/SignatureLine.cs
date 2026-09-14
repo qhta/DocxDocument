@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Digital Signature Distance.
@@ -6,6 +6,17 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.SignatureLine))]
 [DataContract]
 [XmlRoot("SignatureLine", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeType))]
 public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
 {
   /// <summary>

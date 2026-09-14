@@ -23,6 +23,9 @@
 [OpenXmlType(typeof(DXDCD.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(ConnectionShape))]
+[ChildOf(typeof(Picture))]
+[ChildOf(typeof(Shape))]
 public class ShapeProperties : ModelElement<DXDCD.ShapeProperties>
 {
 }

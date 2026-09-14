@@ -15,6 +15,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDC.WholeFormatting))]
 [DataContract]
 [XmlRoot("WholeFormatting", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingCanvas))]
 public partial class WholeFormatting : ModelElement<DXO10WDC.WholeFormatting>
 {
   /// <summary>

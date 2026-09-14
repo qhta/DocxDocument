@@ -13,6 +13,10 @@
 [OpenXmlType(typeof(DXO16DCD.Text))]
 [DataContract]
 [XmlRoot("Text", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(AxisTitle))]
+[ChildOf(typeof(AxisUnitsLabel))]
+[ChildOf(typeof(ChartTitle))]
+[ChildOf(typeof(Series))]
 public partial class Text: ModelElement<DXO16DCD.Text>
 {
   /// <summary>

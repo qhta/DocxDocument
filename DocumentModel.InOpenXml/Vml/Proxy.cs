@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Shape Reference.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Proxy))]
 [DataContract]
 [XmlRoot("Proxy", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(Rule))]
 public partial class Proxy: ModelElement<DXVO.Proxy>
 {
   /// <summary>

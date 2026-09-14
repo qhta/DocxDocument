@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents presence information for a user in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO13W.PresenceInfo))]
 [DataContract]
 [XmlRoot("PresenceInfo", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Person))]
 public partial class PresenceInfo: ModelElement<DXO13W.PresenceInfo>
 {
   /// <summary>

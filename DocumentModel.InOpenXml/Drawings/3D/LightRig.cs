@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXD.LightRig))]
 [DataContract]
 [XmlRoot("LightRig", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.Scene3D))]
+[ChildOf(typeof(HiddenScene3D))]
+[ChildOf(typeof(Scene3DType))]
 public partial class LightRig: ModelElement<DXD.LightRig>
 {
   /// <summary>

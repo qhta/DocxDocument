@@ -19,6 +19,8 @@
 [OpenXmlType(typeof(DXDD.Background))]
 [DataContract]
 [XmlRoot("Background", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DataModel))]
+[ChildOf(typeof(DataModelRoot))]
 public partial class Background: ModelElement<DXDD.Background>
 {
   /// <summary>

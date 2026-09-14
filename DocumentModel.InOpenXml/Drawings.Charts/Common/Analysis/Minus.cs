@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.Minus))]
 [DataContract]
 [XmlRoot("Minus", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ErrorBars))]
 public class Minus : PlusMinus<DXDC.Minus>
 {
 }

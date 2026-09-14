@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.MinorGridlinesGridlines))]
 [DataContract]
 [XmlRoot("MinorGridlinesGridlines", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class MinorGridlinesGridlines: ModelElement<DXO16DCD.MinorGridlinesGridlines>
 {
   /// <summary>

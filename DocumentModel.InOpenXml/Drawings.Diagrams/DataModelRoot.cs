@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDD.DataModelRoot))]
 [DataContract]
 [XmlRoot("DataModelRoot", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
 {
   /// <summary>

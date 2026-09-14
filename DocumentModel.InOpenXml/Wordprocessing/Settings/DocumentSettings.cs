@@ -40,6 +40,7 @@
 [DataContract]
 [XmlRoot("DocumentSettings", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess]
+[ChildOf(typeof(DMD.GraphicData))]
 public sealed partial class DocumentSettings: ModelElement<DXW.Settings>
 {
   /// <summary>

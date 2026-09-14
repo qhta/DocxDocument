@@ -1,4 +1,4 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 
 /// <summary>
 ///   Defines the WebExtensionBinding Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.WebExtensions;
 [OpenXmlType(typeof(DXO13WE.WebExtensionBinding))]
 [DataContract]
 [XmlRoot("WebExtensionBinding", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtensionBindingList))]
 public class WebExtensionBinding : ModelElement<DXO13WE.WebExtensionBinding>
 {
   /// <summary>

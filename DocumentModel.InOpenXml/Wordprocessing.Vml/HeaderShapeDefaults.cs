@@ -16,6 +16,7 @@ namespace DocumentModel.Wordprocessing.Vml;
 [OpenXmlType(typeof(DXW.HeaderShapeDefaults))]
 [DataContract]
 [XmlRoot("HeaderShapeDefaults", Namespace = "DocumentModel.Wordprocessing.Vml")]
+[ChildOf(typeof(DMW.DocumentSettings))]
 public partial class HeaderShapeDefaults : ModelElement<DXW.HeaderShapeDefaults>
 {
   /// <summary>

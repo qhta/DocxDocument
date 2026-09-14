@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a set of borders for an HTML div element in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DivBorder))]
 [DataContract]
 [XmlRoot("DivBorders", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Div))]
 public partial class DivBorders: ModelElement<DXW.DivBorder>
 {
   /// <summary>

@@ -2,6 +2,18 @@
 /// <summary>
 /// Provides XML serialization support for the <see cref = "TextBox"/> class.
 /// </summary>
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Arc))]
+[ChildOf(typeof(Curve))]
+[ChildOf(typeof(ImageFile))]
+[ChildOf(typeof(Line))]
+[ChildOf(typeof(Oval))]
+[ChildOf(typeof(PolyLine))]
+[ChildOf(typeof(Rectangle))]
+[ChildOf(typeof(RoundRectangle))]
+[ChildOf(typeof(Shape))]
+[ChildOf(typeof(ShapeDefaults))]
+[ChildOf(typeof(ShapeType))]
 public partial class TextBox : IXmlSerializableObject
 {
   /// <summary>

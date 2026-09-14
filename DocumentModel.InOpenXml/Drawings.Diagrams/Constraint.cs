@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Constraint.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Constraint))]
 [DataContract]
 [XmlRoot("Constraint", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Constraints))]
 public partial class Constraint: ModelElement<DXDD.Constraint>
 {
   /// <summary>

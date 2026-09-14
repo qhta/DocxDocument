@@ -15,6 +15,10 @@
 [OpenXmlType(typeof(DXOD.OfficeArtExtensionList))]
 [DataContract]
 [XmlRoot("OfficeArtExtensionList", Namespace = "DocumentModel")]
+[ChildOf(typeof(DMDO.GroupShape))]
+[ChildOf(typeof(DMDO.GroupShapeType))]
+[ChildOf(typeof(DMDO.Shape))]
+[ChildOf(typeof(DMDO.ShapeTree))]
 public class OfficeArtExtensionList : ModelElementCollection<OfficeArtExtension, DXOD.OfficeArtExtensionList, DXD.Extension>
 {
 }

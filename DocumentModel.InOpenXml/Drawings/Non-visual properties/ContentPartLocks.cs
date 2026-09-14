@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents the set of locks that can be applied to a content part in DrawingML, restricting user actions such as grouping, selection, rotation, resizing, and editing.
@@ -7,6 +7,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ContentPartLocks))]
 [DataContract]
 [XmlRoot("ContentPartLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawings.NonVisualInkContentPartProperties))]
+[ChildOf(typeof(DMWD.NonVisualInkContentPartProperties))]
 public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IOfficeArtExtendableElement
 {
   /// <summary>

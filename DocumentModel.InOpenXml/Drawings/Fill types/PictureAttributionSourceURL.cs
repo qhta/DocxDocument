@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a picture attribution source URL, providing an identifier for the attribution source.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO19D.PictureAttributionSourceURL))]
 [DataContract]
 [XmlRoot("PictureAttributionSourceURL", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipExtension))]
+[ChildOf(typeof(GraphicData))]
 public partial class PictureAttributionSourceURL: ModelElement<DXO19D.PictureAttributionSourceURL>
 {
   /// <summary>

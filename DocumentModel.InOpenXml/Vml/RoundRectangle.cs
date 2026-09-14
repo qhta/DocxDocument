@@ -30,6 +30,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.RoundRectangle))]
 [DataContract]
 [XmlRoot("RoundRectangle", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class RoundRectangle: ModelElement<DXV.RoundRectangle>, IEmbeddedObjectContent
 {
   /// <summary>

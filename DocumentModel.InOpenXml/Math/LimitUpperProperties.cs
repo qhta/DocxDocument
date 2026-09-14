@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.LimitUpperProperties))]
 [DataContract]
 [XmlRoot("LimitUpperProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(LimitUpper))]
 public partial class LimitUpperProperties: ModelElement<DXM.LimitUpperProperties>
 {
   /// <summary>

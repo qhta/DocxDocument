@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Specifies a set of cell margins for all cells in the parent table row 
@@ -9,6 +9,11 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.TableCellMargin))]
 [DataContract]
 [XmlRoot("TableCellMargin", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableCellProperties<>))]
+[ChildOf(typeof(CurrentTableCellProperties<>))]
+[ChildOf(typeof(PreviousTableCellProperties))]
+[ChildOf(typeof(StyleTableCellProperties))]
+[ChildOf(typeof(TableCellProperties))]
 public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
 {
   static TableCellMargin()

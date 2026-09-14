@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the placeholder configuration for a structured document tag (SDT) in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SdtPlaceholder))]
 [DataContract]
 [XmlRoot("SdtPlaceholder", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(SdtProperties))]
 public partial class SdtPlaceholder: ModelElement<DXW.SdtPlaceholder>
 {
   /// <summary>

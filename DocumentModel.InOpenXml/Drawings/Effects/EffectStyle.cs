@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXD.EffectStyle))]
 [DataContract]
 [XmlRoot("EffectStyle", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectStyleList))]
 public partial class EffectStyle : ModelElement<DXD.EffectStyle>
 {
   /// <summary>

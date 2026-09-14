@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a document variable with a name and a string value in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.DocumentVariable))]
 [DataContract]
 [XmlRoot("DocumentVariable", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentVariables))]
 public partial class DocumentVariable: ModelElement<DXW.DocumentVariable>
 {
   /// <summary>

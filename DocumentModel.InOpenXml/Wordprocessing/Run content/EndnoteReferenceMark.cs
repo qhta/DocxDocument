@@ -9,6 +9,8 @@
 [DataContract]
 [XmlRoot("EndnoteReferenceMark", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.EndnoteReferenceMark))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class EndnoteReferenceMark : ModelElement<DXW.EndnoteReferenceMark>
 {
 

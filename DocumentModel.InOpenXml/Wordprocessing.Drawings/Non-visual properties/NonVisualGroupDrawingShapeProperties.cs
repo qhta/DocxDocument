@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXO10WDG.NonVisualGroupDrawingShapeProperties))]
 [DataContract]
 [XmlRoot("NonVisualGroupDrawingShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(WordprocessingGroup))]
+[ChildOf(typeof(WordprocessingGroupType<>))]
 public class NonVisualGroupDrawingShapeProperties : DMD.NonVisualGroupDrawingShapeProperties<DXO10WDG.NonVisualGroupDrawingShapeProperties>
 {
 }

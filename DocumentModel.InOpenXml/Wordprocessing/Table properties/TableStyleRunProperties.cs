@@ -25,6 +25,16 @@
 [OpenXmlType(typeof(DXW.RunProperties))]
 [DataContract]
 [XmlRoot("TableStyleRunProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.ControlProperties))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(DeletedMathControl))]
+[ChildOf(typeof(InsertedMathControl))]
+[ChildOf(typeof(MathControlMoveType))]
+[ChildOf(typeof(MoveFromMathControl))]
+[ChildOf(typeof(MoveToMathControl))]
+[ChildOf(typeof(Run))]
+[ChildOf(typeof(SdtEndCharProperties))]
+[ChildOf(typeof(SdtProperties))]
 public class TableStyleRunProperties : ExtBaseRunProperties<DXW.RunProperties>
 {
 }

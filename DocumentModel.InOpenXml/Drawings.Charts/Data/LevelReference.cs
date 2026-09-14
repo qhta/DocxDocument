@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a reference to a level in a data source.
@@ -6,6 +6,10 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXO13DC.LevelReference))]
 [DataContract]
 [XmlRoot("LevelReference", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(MultiLevelStrRefExtension))]
+[ChildOf(typeof(NumRefExtension))]
+[ChildOf(typeof(StrRefExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class LevelReference: ModelElement<DXO13DC.LevelReference>
 {
   /// <summary>

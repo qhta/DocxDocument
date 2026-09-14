@@ -1,10 +1,11 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents sketch type properties for a line, indicating the presence of various sketch styles.
 /// </summary>
 [OpenXmlType(typeof(DXO21DSS.LineSketchTypeProperties))]
 [DataContract]
 [XmlRoot("LineSketchTypeProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(LineSketchStyleProperties))]
 public partial class LineSketchTypeProperties : ModelElement<DXO21DSS.LineSketchTypeProperties>
 {
   /// <summary>

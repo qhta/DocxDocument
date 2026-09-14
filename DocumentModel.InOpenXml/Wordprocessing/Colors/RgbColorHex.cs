@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents an RGB color using hexadecimal notation with optional color transformations.
 /// This is one of several color model variants used in Office Open XML DrawingML, 
@@ -8,6 +8,13 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXO10W.RgbColorModelHex))]
 [DataContract]
 [XmlRoot("RgbColorHex", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.ChartDrawings.SolidColorFillProperties))]
+[ChildOf(typeof(DMWD.ContourColor))]
+[ChildOf(typeof(DMWD.ExtrusionColor))]
+[ChildOf(typeof(DMWD.Glow))]
+[ChildOf(typeof(DMWD.GradientStop))]
+[ChildOf(typeof(DMWD.Shadow))]
+[ChildOf(typeof(DMWD.SolidColorFillProperties))]
 public partial class RgbColorHex : WordDrawingsColorBase<DXO10W.RgbColorModelHex>
 {
   /// <summary>

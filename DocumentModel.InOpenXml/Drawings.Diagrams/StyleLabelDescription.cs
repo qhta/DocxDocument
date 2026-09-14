@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   GroupStyle Label Description.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.StyleLabelDescription))]
 [DataContract]
 [XmlRoot("StyleLabelDescription", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleDefinition))]
 public partial class StyleLabelDescription: ModelElement<DXDD.StyleLabelDescription>
 {
   /// <summary>

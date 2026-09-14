@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXO16DCD.GeoLocationQueryResults))]
 [DataContract]
 [XmlRoot("GeoLocationQueryResults", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Clear))]
 public class GeoLocationQueryResults : ModelElementCollection<GeoLocationQueryResult, DXO16DCD.GeoLocationQueryResults, DXO16DCD.GeoLocationQueryResult>
 {
 }

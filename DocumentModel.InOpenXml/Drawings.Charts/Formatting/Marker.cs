@@ -12,6 +12,11 @@
 [OpenXmlType(typeof(DXDC.Marker))]
 [DataContract]
 [XmlRoot("Marker", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataPoint))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(PivotFormat))]
+[ChildOf(typeof(RadarChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class Marker : ModelElement<DXDC.Marker>
 {
  /// <summary>

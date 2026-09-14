@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXO10DP.ShapeStyle))]
 [DataContract]
 [XmlRoot("ShapeStyle", Namespace = "DocumentModel.Drawings.Pictures")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Picture))]
 public partial class ShapeStyle : ShapeStyle<DXO10DP.ShapeStyle>
 {
 }

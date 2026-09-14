@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXOD.TextBody))]
 [DataContract]
 [XmlRoot("TextBody", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(Shape))]
 public partial class TextBody: ModelElement<DXOD.TextBody>
 {
   /// <summary>

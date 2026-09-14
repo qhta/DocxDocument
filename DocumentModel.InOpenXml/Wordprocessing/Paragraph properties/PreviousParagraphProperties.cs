@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXW.PreviousParagraphProperties))]
 [DataContract]
 [XmlRoot("PreviousParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(NumberingLevel))]
 public partial class PreviousParagraphProperties : BaseParagraphProperties<DXW.PreviousParagraphProperties>
 {
   /// <summary>

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXVO.RelationTable))]
 [DataContract]
 [XmlRoot("RelationTable", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(Diagram))]
 public partial class RelationTable: ModelElement<DXVO.RelationTable>
 {
   /// <summary>

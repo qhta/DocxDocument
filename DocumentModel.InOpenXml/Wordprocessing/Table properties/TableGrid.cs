@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.TableGrid))]
 [DataContract]
 [XmlRoot("TableGrid", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Table))]
 public sealed partial class TableGrid : BaseTableGrid<DXW.TableGrid>
 {
   /// <summary>

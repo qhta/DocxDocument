@@ -36,6 +36,13 @@
 [OpenXmlType(typeof(DXO10CUI.MenuRegular))]
 [DataContract]
 [XmlRoot("MenuRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(SplitButton))]
+[ChildOf(typeof(SplitButtonRegular))]
 public partial class MenuRegular: ModelElement<DXO10CUI.MenuRegular>
 {
   /// <summary>

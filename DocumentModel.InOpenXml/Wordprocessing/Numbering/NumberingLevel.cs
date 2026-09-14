@@ -16,6 +16,8 @@
 [OpenXmlType(typeof(DXW.Level))]
 [DataContract]
 [XmlRoot("NumberingLevel", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(AbstractNumbering))]
+[ChildOf(typeof(NumberingLevelOverride))]
 public partial class NumberingLevel: ModelElement<DXW.Level>
 {
   /// <summary>

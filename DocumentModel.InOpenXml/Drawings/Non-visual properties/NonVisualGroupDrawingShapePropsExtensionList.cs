@@ -11,6 +11,10 @@
 [OpenXmlType(typeof(DXD.NonVisualGroupDrawingShapePropsExtensionList))]
 [DataContract]
 [XmlRoot("NonVisualGroupDrawingShapePropsExtensionList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualGroupShapeDrawingProperties))]
+[ChildOf(typeof(NonVisualGroupDrawingShapeProperties<>))]
+[ChildOf(typeof(DMDO.NonVisualGroupDrawingShapeProperties))]
+[ChildOf(typeof(DMWD.NonVisualGroupDrawingShapeProperties))]
 public class NonVisualGroupDrawingShapePropsExtensionList : ModelElementCollection<NonVisualGroupDrawingShapePropsExtension, DXD.NonVisualGroupDrawingShapePropsExtensionList, DXD.NonVisualGroupDrawingShapePropsExtension>
 {
 }

@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -8,6 +8,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ParentLabelLayout))]
 [DataContract]
 [XmlRoot("ParentLabelLayout", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(SeriesLayoutProperties))]
 public partial class ParentLabelLayout: ModelElement<DXO16DCD.ParentLabelLayout>
 {
   /// <summary>

@@ -14,6 +14,9 @@
 [OpenXmlType(typeof(DXOD.GroupShapeNonVisualProperties))]
 [DataContract]
 [XmlRoot("GroupShapeNonVisualProperties", Namespace = "DocumentModel.Drawings.Office")]
+[ChildOf(typeof(GroupShape))]
+[ChildOf(typeof(GroupShapeType))]
+[ChildOf(typeof(ShapeTree))]
 public partial class GroupShapeNonVisualProperties: ModelElement<DXOD.GroupShapeNonVisualProperties>
 {
   /// <summary>

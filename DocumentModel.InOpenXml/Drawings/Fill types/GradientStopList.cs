@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.GradientStopList))]
 [DataContract]
 [XmlRoot("GradientStopList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GradientFill))]
 public class GradientStopList : ModelElementCollection<GradientStop, DXD.GradientStopList, DXD.GradientStop>
 {
 }

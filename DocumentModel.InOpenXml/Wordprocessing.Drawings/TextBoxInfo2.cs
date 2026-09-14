@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents advanced information for a text box in a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.TextBoxInfo2))]
 [DataContract]
 [XmlRoot("TextBoxInfo2", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingShape))]
 public partial class TextBoxInfo2: ModelElement<DXO10WDS.TextBoxInfo2>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>

@@ -13,6 +13,11 @@
 [OpenXmlType(typeof(DXW.DeletedMathControl))]
 [DataContract]
 [XmlRoot("DeletedMathControl", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.ControlProperties))]
+[ChildOf(typeof(InsertedMathControl))]
+[ChildOf(typeof(MathControlMoveType))]
+[ChildOf(typeof(MoveFromMathControl))]
+[ChildOf(typeof(MoveToMathControl))]
 public partial class DeletedMathControl : IdentifiedChange<DXW.DeletedMathControl>
 {
  /// <summary>

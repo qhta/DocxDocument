@@ -18,6 +18,9 @@
 [DataContract]
 [XmlRoot("Drawing", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.Drawing))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(EmbeddedObject))]
+[ChildOf(typeof(Run))]
 public class Drawing : ModelElement<DXW.Drawing>, IChildItem<Run>
 {
   /// <summary>

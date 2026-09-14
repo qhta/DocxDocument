@@ -18,6 +18,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.SeriesLayoutProperties))]
 [DataContract]
 [XmlRoot("SeriesLayoutProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Series))]
 public partial class SeriesLayoutProperties: ModelElement<DXO16DCD.SeriesLayoutProperties>
 {
   /// <summary>

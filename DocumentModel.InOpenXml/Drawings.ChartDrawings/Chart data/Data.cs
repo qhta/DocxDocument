@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO16DCD.Data))]
 [DataContract]
 [XmlRoot("Data", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ChartData))]
 public partial class Data: ModelElement<DXO16DCD.Data>
 {
   /// <summary>

@@ -21,6 +21,7 @@
 [OpenXmlType(typeof(DXO10CUI.SimpleGroups))]
 [DataContract]
 [XmlRoot("SimpleGroups", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageTab))]
 public class SimpleGroups : ModelElement<DXO10CUI.SimpleGroups>
 {
 }

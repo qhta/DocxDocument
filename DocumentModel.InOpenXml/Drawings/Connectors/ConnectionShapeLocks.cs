@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents locking options for a connection shape, allowing restriction of various editing and formatting actions.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.ConnectionShapeLocks))]
 [DataContract]
 [XmlRoot("ConnectionShapeLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualConnectionShapeProperties))]
+[ChildOf(typeof(DMWD.NonVisualConnectorProperties))]
 public partial class ConnectionShapeLocks: ModelElement<DXD.ConnectionShapeLocks>
 {
   /// <summary>

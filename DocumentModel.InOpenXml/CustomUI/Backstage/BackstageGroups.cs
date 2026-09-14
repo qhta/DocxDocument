@@ -23,6 +23,7 @@
 [OpenXmlType(typeof(DXO10CUI.BackstageGroups))]
 [DataContract]
 [XmlRoot("BackstageGroups", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageTab))]
 public class BackstageGroups : ModelElement<DXO10CUI.BackstageGroups>
 {
 }

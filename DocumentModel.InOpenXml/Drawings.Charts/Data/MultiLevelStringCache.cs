@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDC.MultiLevelStringCache))]
 [DataContract]
 [XmlRoot("MultiLevelStringCache", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(MultiLevelStringReference))]
 public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCache>
 {
   /// <summary>

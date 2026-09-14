@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.ColorMappingType))]
 [DataContract]
 [XmlRoot("ColorMappingType", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ChartSpace))]
 public partial class ColorMappingType: ModelElement<DXO16DCD.ColorMappingType>
 {
   /// <summary>

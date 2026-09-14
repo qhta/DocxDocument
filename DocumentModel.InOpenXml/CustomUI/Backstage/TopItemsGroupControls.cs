@@ -39,6 +39,7 @@
 [OpenXmlType(typeof(DXO10CUI.TopItemsGroupControls))]
 [DataContract]
 [XmlRoot("TopItemsGroupControls", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageGroup))]
 public class TopItemsGroupControls : ModelElement<DXO10CUI.TopItemsGroupControls>
 {
 }

@@ -40,6 +40,9 @@
 [OpenXmlType(typeof(DXW.CustomXmlBlock))]
 [DataContract]
 [XmlRoot("CustomXmlBlock", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(Comment))]
+[ChildOf(typeof(CustomXmlBlock))]
 public class CustomXmlBlock : ModelElement<DXW.CustomXmlBlock>, IStoryContent, IChildItem<TableCell>, ISdtBlockContent, ICustomXmlBlockContent, ICommentContent
 {
 }

@@ -18,6 +18,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.DataLabels))]
 [DataContract]
 [XmlRoot("DataLabels", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Series))]
 public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.DataLabels, DXO16DCD.DataLabel>
 {
   /// <summary>

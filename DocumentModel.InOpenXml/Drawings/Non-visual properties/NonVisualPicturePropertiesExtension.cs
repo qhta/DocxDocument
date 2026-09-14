@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXD.NonVisualPicturePropertiesExtension))]
 [DataContract]
 [XmlRoot("NonVisualPicturePropertiesExtension", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(NonVisualPicturePropertiesExtensionList))]
 public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVisualPicturePropertiesExtension>,
   IExtension
 {

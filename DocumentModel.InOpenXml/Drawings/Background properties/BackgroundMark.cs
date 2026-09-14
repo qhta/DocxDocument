@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a background mark defined by two coordinate points, typically used to specify a rectangular region or line in the background.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.BackgroundMark))]
 [DataContract]
 [XmlRoot("BackgroundMark", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BackgroundRemoval))]
 public partial class BackgroundMark: ModelElement<DXO10D.BackgroundMark>
 {
   /// <summary>

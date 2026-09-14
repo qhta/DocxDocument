@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies properties of the math paragraph oMathPara, including justification jc.
@@ -6,6 +6,7 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.ParagraphProperties))]
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Paragraph))]
 public partial class ParagraphProperties: ModelElement<DXM.ParagraphProperties>
 {
   /// <summary>

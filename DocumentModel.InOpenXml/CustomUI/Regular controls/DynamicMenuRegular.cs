@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the DynamicMenuRegular Class.</para>
@@ -8,6 +8,12 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.DynamicMenuRegular))]
 [DataContract]
 [XmlRoot("DynamicMenuRegular", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(ContextMenu))]
+[ChildOf(typeof(Menu))]
+[ChildOf(typeof(MenuRegular))]
+[ChildOf(typeof(MenuRoot))]
+[ChildOf(typeof(MenuWithTitle))]
 public partial class DynamicMenuRegular : ModelElement<DXO10CUI.DynamicMenuRegular>
 {
   /// <summary>

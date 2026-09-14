@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -8,6 +8,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.Statistics))]
 [DataContract]
 [XmlRoot("Statistics", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(SeriesLayoutProperties))]
 public partial class Statistics: ModelElement<DXO16DCD.Statistics>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Math;
+﻿namespace DocumentModel.Math;
 
 /// <summary>
 ///   This element specifies any properties of the math argument. 
@@ -39,6 +39,14 @@ namespace DocumentModel.Math;
 [OpenXmlType(typeof(DXM.ArgumentProperties))]
 [DataContract]
 [XmlRoot("ArgumentProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(Base))]
+[ChildOf(typeof(Degree))]
+[ChildOf(typeof(Denominator))]
+[ChildOf(typeof(FunctionName))]
+[ChildOf(typeof(Limit))]
+[ChildOf(typeof(Numerator))]
+[ChildOf(typeof(SubArgument))]
+[ChildOf(typeof(SuperArgument))]
 public partial class ArgumentProperties: ModelElement<DXM.ArgumentProperties>
 {
   /// <summary>

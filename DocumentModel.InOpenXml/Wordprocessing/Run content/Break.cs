@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a break element placed at the current location in the run content of a WordprocessingML document.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public partial class Break: ModelElement<DXW.Break>, IChildItem<Run>
 {
   /// <summary>

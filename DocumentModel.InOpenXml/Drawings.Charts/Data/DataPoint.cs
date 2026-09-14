@@ -16,6 +16,13 @@
 [OpenXmlType(typeof(DXDC.DataPoint))]
 [DataContract]
 [XmlRoot("DataPoint", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(BubbleChartSeries))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(PieChartSeries))]
+[ChildOf(typeof(RadarChartSeries))]
+[ChildOf(typeof(ScatterChartSeries))]
 public partial class DataPoint: ModelElement<DXDC.DataPoint>
 {
   /// <summary>

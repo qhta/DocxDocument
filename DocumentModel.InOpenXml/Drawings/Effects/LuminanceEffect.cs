@@ -1,10 +1,15 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a luminance effect, allowing adjustment of brightness and contrast for a drawing element.
 /// </summary>
 [OpenXmlType(typeof(DXD.LuminanceEffect))]
 [DataContract]
 [XmlRoot("LuminanceEffect", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public partial class LuminanceEffect : ModelElement<DXD.LuminanceEffect>
 {
   /// <summary>

@@ -16,6 +16,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.ShapeStyle))]
 [DataContract]
 [XmlRoot("ShapeStyle", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingShape))]
 public partial class ShapeStyle : ShapeStyle<DXO10WDS.ShapeStyle>
 {
 }

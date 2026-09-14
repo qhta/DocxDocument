@@ -24,6 +24,8 @@
 [OpenXmlType(typeof(DXO10CUI.SplitButton))]
 [DataContract]
 [XmlRoot("SplitButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class SplitButton: ModelElement<DXO10CUI.SplitButton>
 {
   /// <summary>

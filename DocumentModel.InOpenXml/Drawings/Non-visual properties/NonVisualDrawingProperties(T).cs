@@ -10,6 +10,7 @@
 /// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtensionList</description></item>
 /// </list>
 /// </remarks>
+[ChildOf(typeof(NonVisualGraphicFrameProperties))]
 public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>
@@ -115,6 +116,7 @@ public partial class NonVisualDrawingProperties<T> : ModelElement<T> where T : D
 [OpenXmlType(typeof(DXD.NonVisualDrawingProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(NonVisualGraphicFrameProperties))]
 public class NonVisualDrawingProperties : NonVisualDrawingProperties<DXD.NonVisualDrawingProperties>
 {
 }

@@ -24,6 +24,7 @@
 [OpenXmlType(typeof(DXO10CUI.Ribbon))]
 [DataContract]
 [XmlRoot("Ribbon", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(CustomUI))]
 public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
 {
   /// <summary>

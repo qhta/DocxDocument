@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXD.FontScheme))]
 [DataContract]
 [XmlRoot("FontScheme", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ThemeElements))]
+[ChildOf(typeof(ThemeOverride))]
 public partial class FontScheme: ModelElement<DXD.FontScheme>
 {
   /// <summary>

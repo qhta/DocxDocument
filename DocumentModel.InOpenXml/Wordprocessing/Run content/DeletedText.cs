@@ -6,6 +6,8 @@
 [DataContract]
 [XmlRoot("DeletedText", Namespace = "DocumentModel.Wordprocessing")]
 [OpenXmlType(typeof(DXW.DeletedText))]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class DeletedText : TextualElement<DXW.DeletedText>
 {
   /// <summary>

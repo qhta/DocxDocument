@@ -14,6 +14,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.AxisUnits))]
 [DataContract]
 [XmlRoot("AxisUnits", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
 public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
 {
   /// <summary>

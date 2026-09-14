@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents background properties, including black and white rendering modes and target screen size for display.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO13D.BackgroundProperties))]
 [DataContract]
 [XmlRoot("BackgroundProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension))]
+[ChildOf(typeof(NonVisualDrawingPropertiesExtension<>))]
 public partial class BackgroundProperties: ModelElement<DXO13D.BackgroundProperties>
 {
   /// <summary>

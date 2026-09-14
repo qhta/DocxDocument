@@ -20,6 +20,7 @@
 [OpenXmlType(typeof(DXO10CUI.TaskFormGroupCategory))]
 [DataContract]
 [XmlRoot("TaskFormGroupCategory", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(TaskFormGroup))]
 public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupCategory>
 {
   /// <summary>

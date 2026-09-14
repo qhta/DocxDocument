@@ -20,6 +20,7 @@
 [OpenXmlType(typeof(DXDC.ChartSpace))]
 [DataContract]
 [XmlRoot("ChartSpace", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
 {
   /// <summary>

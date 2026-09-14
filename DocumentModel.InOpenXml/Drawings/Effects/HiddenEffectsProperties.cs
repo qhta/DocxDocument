@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DXO10D.HiddenEffectsProperties))]
 [DataContract]
 [XmlRoot("HiddenEffectsProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(ShapePropertiesExtension))]
 public partial class HiddenEffectsProperties: ModelElement<DXO10D.HiddenEffectsProperties>
 {
   /// <summary>

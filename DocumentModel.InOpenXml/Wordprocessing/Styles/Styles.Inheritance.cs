@@ -1,8 +1,9 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Helpers for resolving effective style properties from doc defaults + basedOn chain.
 /// </summary>
+[ChildOf(typeof(DMD.GraphicData))]
 public sealed partial class Styles
 {
   /// <summary>

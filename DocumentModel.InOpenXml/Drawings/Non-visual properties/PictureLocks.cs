@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXD.PictureLocks))]
 [DataContract]
 [XmlRoot("PictureLocks", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.NonVisualPictureDrawingProperties))]
+[ChildOf(typeof(DMD.Pictures.NonVisualPictureDrawingProperties))]
 public partial class PictureLocks: ModelElement<DXD.PictureLocks>
 {
   /// <summary>

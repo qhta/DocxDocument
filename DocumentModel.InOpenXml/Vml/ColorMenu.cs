@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   UI Default Colors.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.ColorMenu))]
 [DataContract]
 [XmlRoot("ColorMenu", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeDefaults))]
 public partial class ColorMenu: ModelElement<DXVO.ColorMenu>
 {
   /// <summary>

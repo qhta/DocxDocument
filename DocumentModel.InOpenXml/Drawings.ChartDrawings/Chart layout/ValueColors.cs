@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the ValueColors Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.ValueColors))]
 [DataContract]
 [XmlRoot("ValueColors", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Series))]
 public partial class ValueColors: ModelElement<DXO16DCD.ValueColors>
 {
   /// <summary>

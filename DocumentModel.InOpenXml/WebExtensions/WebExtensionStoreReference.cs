@@ -1,4 +1,4 @@
-namespace DocumentModel.WebExtensions;
+﻿namespace DocumentModel.WebExtensions;
 
 /// <summary>
 ///   Defines the WebExtensionStoreReference Class.
@@ -6,6 +6,8 @@ namespace DocumentModel.WebExtensions;
 [OpenXmlType(typeof(DXO13WE.WebExtensionStoreReference))]
 [DataContract]
 [XmlRoot("WebExtensionStoreReference", Namespace = "DocumentModel.WebExtensions")]
+[ChildOf(typeof(WebExtension))]
+[ChildOf(typeof(WebExtensionReferenceList))]
 public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStoreReference>
 {
   /// <summary>

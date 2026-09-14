@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a color definition for use in WordprocessingML documents.
 /// This class extends <see cref = "AnyColor"/> and is used to specify color values for document elements such as borders, shading, and text, enabling advanced formatting and visual customization.
@@ -6,6 +6,14 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Color))]
 [DataContract]
 [XmlRoot("Color", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(FramesetSplitbar))]
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+[ChildOf(typeof(PreviousRunProperties))]
+[ChildOf(typeof(RunProperties))]
+[ChildOf(typeof(StyleRunProperties))]
+[ChildOf(typeof(TableStyleRunProperties))]
 public partial class WordColor : WordColorBase<DXW.Color>
 {
   /// <summary>

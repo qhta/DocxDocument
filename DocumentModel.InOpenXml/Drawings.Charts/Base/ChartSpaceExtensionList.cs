@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.ChartSpaceExtensionList))]
 [DataContract]
 [XmlRoot("ChartSpaceExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public class ChartSpaceExtensionList : ModelElementCollection<ChartSpaceExtension, DXDC.ChartSpaceExtensionList, DXDC.ChartSpaceExtension>
 {
 }

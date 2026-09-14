@@ -34,6 +34,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Shapetype))]
 [DataContract]
 [XmlRoot("ShapeType", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class ShapeType: ModelElement<DXV.Shapetype>, IEmbeddedObjectContent
 {
   /// <summary>

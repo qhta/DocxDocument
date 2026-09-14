@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.StringCache))]
 [DataContract]
 [XmlRoot("StringCache", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(StringReference))]
 public partial class StringCache: ModelElement<DXDC.StringCache>
 {
   /// <summary>

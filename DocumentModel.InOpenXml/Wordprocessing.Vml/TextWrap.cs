@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Vml;
+﻿namespace DocumentModel.Wordprocessing.Vml;
 /// <summary>
 /// Defines text wrapping behavior for VML shapes in a Wordprocessing document.
 /// This class specifies how text flows around shapes, including wrapping type, side, and positioning anchors.
@@ -6,6 +6,18 @@ namespace DocumentModel.Wordprocessing.Vml;
 [OpenXmlType(typeof(DXVW.TextWrap))]
 [DataContract]
 [XmlRoot("TextWrap", Namespace = "DocumentModel.Wordprocessing.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMV.Arc))]
+[ChildOf(typeof(DMV.Curve))]
+[ChildOf(typeof(DMV.Group))]
+[ChildOf(typeof(DMV.ImageFile))]
+[ChildOf(typeof(DMV.Line))]
+[ChildOf(typeof(DMV.Oval))]
+[ChildOf(typeof(DMV.PolyLine))]
+[ChildOf(typeof(DMV.Rectangle))]
+[ChildOf(typeof(DMV.RoundRectangle))]
+[ChildOf(typeof(DMV.Shape))]
+[ChildOf(typeof(DMV.ShapeType))]
 public partial class TextWrap : ModelElement<DXVW.TextWrap>
 {
   /// <summary>

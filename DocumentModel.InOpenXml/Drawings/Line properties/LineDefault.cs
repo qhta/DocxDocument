@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXD.LineDefault))]
 [DataContract]
 [XmlRoot("LineDefault", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ObjectDefaults))]
 public partial class LineDefault: ModelElement<DXD.LineDefault>
 {
   /// <summary>

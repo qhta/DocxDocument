@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXD.Camera))]
 [DataContract]
 [XmlRoot("Camera", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.Diagrams.Scene3D))]
+[ChildOf(typeof(HiddenScene3D))]
+[ChildOf(typeof(Scene3DType))]
 public partial class Camera: ModelElement<DXD.Camera>
 {
   /// <summary>

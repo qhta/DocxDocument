@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.SVG;
+﻿namespace DocumentModel.Drawings.SVG;
 
 /// <summary>
 ///   Defines the SVGBlip Class.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings.SVG;
 [OpenXmlType(typeof(DXO19DS.SVGBlip))]
 [DataContract]
 [XmlRoot("SVGBlip", Namespace = "DocumentModel.Drawings.SVG")]
+[ChildOf(typeof(DMD.BlipExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class SVGBlip: ModelElement<DXO19DS.SVGBlip>
 {
   /// <summary>

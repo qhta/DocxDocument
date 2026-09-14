@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -27,6 +27,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.GeoDataEntityQuery))]
 [DataContract]
 [XmlRoot("GeoDataEntityQuery", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(GeoDataEntityQueryResult))]
 public partial class GeoDataEntityQuery: ModelElement<DXO16DCD.GeoDataEntityQuery>
 {
   /// <summary>

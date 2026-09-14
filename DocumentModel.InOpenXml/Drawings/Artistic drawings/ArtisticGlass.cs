@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic glass effect, which simulates a glass-like appearance with adjustable transparency and scaling.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticGlass))]
 [DataContract]
 [XmlRoot("ArtisticGlass", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticGlass: ArtisticEEffectWithTransparency<DXO10D.ArtisticGlass>
 {
 

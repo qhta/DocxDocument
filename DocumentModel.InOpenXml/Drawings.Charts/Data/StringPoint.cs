@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents a single string data point in a chart.
@@ -6,6 +6,12 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.StringPoint))]
 [DataContract]
 [XmlRoot("StringPoint", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DataLabelFieldTableCache))]
+[ChildOf(typeof(DataLabelsRangeCache))]
+[ChildOf(typeof(Level))]
+[ChildOf(typeof(StringCache))]
+[ChildOf(typeof(StringDataType))]
+[ChildOf(typeof(StringLiteral))]
 public partial class StringPoint: ModelElement<DXDC.StringPoint>
 {
   /// <summary>

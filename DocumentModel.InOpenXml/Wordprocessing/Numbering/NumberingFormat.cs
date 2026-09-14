@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the numbering format for a numbering definition in a WordprocessingML document.
@@ -7,6 +7,11 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.NumberingFormat))]
 [DataContract]
 [XmlRoot("NumberingFormat", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(EndnoteDocumentWideProperties))]
+[ChildOf(typeof(EndnoteProperties))]
+[ChildOf(typeof(FootnoteDocumentWideProperties))]
+[ChildOf(typeof(FootnoteProperties))]
+[ChildOf(typeof(NumberingLevel))]
 public partial class NumberingFormat: ModelElement<DXW.NumberingFormat>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a custom XSL transform to use when saving a WordprocessingML document as an XML file.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SaveThroughXslt))]
 [DataContract]
 [XmlRoot("SaveThroughXslt", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocumentSettings))]
 public partial class SaveThroughXslt: ModelElement<DXW.SaveThroughXslt>
 {
   /// <summary>

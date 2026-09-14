@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the page size settings for a section in a Wordprocessing document.
@@ -7,6 +7,9 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.PageSize))]
 [DataContract]
 [XmlRoot("PageSize", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseSectionProperties<>))]
+[ChildOf(typeof(PreviousSectionProperties))]
+[ChildOf(typeof(SectionProperties))]
 public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesContent
 {
   /// <summary>

@@ -25,6 +25,9 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXOD.GroupShapeProperties))]
 [DataContract]
 [XmlRoot("GroupShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(DMDO.GroupShape))]
+[ChildOf(typeof(DMDO.GroupShapeType))]
+[ChildOf(typeof(DMDO.ShapeTree))]
 public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapeProperties>
 {
   /// <summary>

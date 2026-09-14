@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXO10CUI.PrimaryItem))]
 [DataContract]
 [XmlRoot("PrimaryItem", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageGroup))]
 public partial class PrimaryItem : ModelElement<DXO10CUI.PrimaryItem>
 {
   /// <summary>

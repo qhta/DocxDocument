@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.DateAxExtensionList))]
 [DataContract]
 [XmlRoot("DateAxExtensionList", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DateAxis))]
 public class DateAxExtensionList : ModelElementCollection<DateAxExtension>
 {
 }

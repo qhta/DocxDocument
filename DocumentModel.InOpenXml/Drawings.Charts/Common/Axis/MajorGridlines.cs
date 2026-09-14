@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXDC.MajorGridlines))]
 [DataContract]
 [XmlRoot("MajorGridlines", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(ValueAxis))]
 public partial class MajorGridlines: ModelElement<DXDC.MajorGridlines>
 {
   /// <summary>

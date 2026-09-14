@@ -1,4 +1,4 @@
-namespace DocumentModel;
+﻿namespace DocumentModel;
 
 /// <summary>
 ///   Defines the ClassificationLabel Class.
@@ -6,6 +6,7 @@ namespace DocumentModel;
 [OpenXmlType(typeof(DXO21MLMD.ClassificationLabel))]
 [DataContract]
 [XmlRoot("ClassificationLabel", Namespace = "DocumentModel")]
+[ChildOf(typeof(ClassificationLabelList))]
 public partial class ClassificationLabel: ModelElement<DXO21MLMD.ClassificationLabel>
 {
   /// <summary>

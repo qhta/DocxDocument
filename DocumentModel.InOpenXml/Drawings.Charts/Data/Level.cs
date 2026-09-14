@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXDC.Level))]
 [DataContract]
 [XmlRoot("Level", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(MultiLevelStringCache))]
 public partial class Level : ModelElementCollection<StringPoint, DXDC.Level, DXDC.StringPoint>
 {
 }

@@ -13,6 +13,8 @@
 [OpenXmlType(typeof(DXO21DL.LiveFeedProperties))]
 [DataContract]
 [XmlRoot("LiveFeedProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(NonVisualPicturePropertiesExtension))]
 public partial class LiveFeedProperties: ModelElement<DXO21DL.LiveFeedProperties>, IOfficeArtExtendableElement
 {
   /// <summary>

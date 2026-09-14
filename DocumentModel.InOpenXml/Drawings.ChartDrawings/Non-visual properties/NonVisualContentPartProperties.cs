@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO10DCD.NonVisualContentPartProperties))]
 [DataContract]
 [XmlRoot("NonVisualContentPartProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(ContentPart))]
 public partial class NonVisualContentPartProperties: ModelElement<DXO10DCD.NonVisualContentPartProperties>
 {
   /// <summary>

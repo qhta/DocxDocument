@@ -1,10 +1,13 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 /// <summary>
 ///   Defines the NumberFormat Class.
 /// </summary>
 [OpenXmlType(typeof(DXO16DCD.NumberFormat))]
 [DataContract]
 [XmlRoot("NumberFormat", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Axis))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
 public partial class NumberFormat : ModelElement<DXO16DCD.NumberFormat>
 {
   /// <summary>

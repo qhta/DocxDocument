@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXO10CUI.BackstageDropDown))]
 [DataContract]
 [XmlRoot("BackstageDropDown", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class BackstageDropDown : ModelElementWithItems<DXO10CUI.BackstageDropDown>
 {
   /// <summary>

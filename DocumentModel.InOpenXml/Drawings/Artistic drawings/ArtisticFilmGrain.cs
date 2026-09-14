@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic film grain effect, which simulates the appearance of film grain with adjustable transparency and grain size.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticFilmGrain))]
 [DataContract]
 [XmlRoot("ArtisticFilmGrain", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticFilmGrain: ArtisticEEffectWithTransparency<DXO10D.ArtisticFilmGrain>
 {
   /// <summary>

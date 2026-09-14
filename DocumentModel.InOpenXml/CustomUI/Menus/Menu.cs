@@ -36,6 +36,8 @@
 [OpenXmlType(typeof(DXO10CUI.Menu))]
 [DataContract]
 [XmlRoot("Menu", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class Menu : ModelElement<DXO10CUI.Menu>
 {
   /// <summary>

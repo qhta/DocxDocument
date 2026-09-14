@@ -29,6 +29,11 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.ImageFile))]
 [DataContract]
 [XmlRoot("ImageFile", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
+[ChildOf(typeof(DMWV.PictureBulletBase))]
 public partial class ImageFile : ModelElement<DXV.ImageFile>, IEmbeddedObjectContent
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a 2D transformation for grouped objects, including rotation, flipping, offset, extents, and child transformation settings.
@@ -6,6 +6,9 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXD.TransformGroup))]
 [DataContract]
 [XmlRoot("TransformGroup", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.GroupShapeProperties))]
+[ChildOf(typeof(DMDO.GroupShapeProperties))]
+[ChildOf(typeof(DMWD.GroupShapeProperties))]
 public partial class TransformGroup: ModelElement<DXD.TransformGroup>
 {
   /// <summary>

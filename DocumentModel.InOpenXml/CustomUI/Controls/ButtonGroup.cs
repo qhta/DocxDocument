@@ -34,6 +34,8 @@
 [OpenXmlType(typeof(DXO10CUI.ButtonGroup))]
 [DataContract]
 [XmlRoot("ButtonGroup", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Box))]
+[ChildOf(typeof(Group))]
 public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
 {
   /// <summary>

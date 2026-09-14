@@ -1,5 +1,19 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
+[ChildOf(typeof(DMD.ChartDrawings.SolidColorFillProperties))]
+
+[ChildOf(typeof(DMWD.ContourColor))]
+
+[ChildOf(typeof(DMWD.ExtrusionColor))]
+
+[ChildOf(typeof(DMWD.Glow))]
+
+[ChildOf(typeof(DMWD.GradientStop))]
+
+[ChildOf(typeof(DMWD.Shadow))]
+
+[ChildOf(typeof(DMWD.SolidColorFillProperties))]
+
 public partial class RgbColorHex : IColor, ITintableColor, ITransformableColor
 {
   /// <summary>

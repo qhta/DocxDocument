@@ -40,6 +40,10 @@
 [OpenXmlType(typeof(DXO10CUI.GroupBox))]
 [DataContract]
 [XmlRoot("GroupBox", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BottomItemsGroupControls))]
+[ChildOf(typeof(GroupBox))]
+[ChildOf(typeof(LayoutContainer))]
+[ChildOf(typeof(TopItemsGroupControls))]
 public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
 {
   /// <summary>

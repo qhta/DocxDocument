@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.PathList))]
 [DataContract]
 [XmlRoot("PathList", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(CustomGeometry))]
 public class PathList : ModelElementCollection<Path, DXD.PathList, DXD.Path>
 {
 }

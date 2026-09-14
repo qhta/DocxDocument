@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXW.DocumentBackground))]
 [DataContract]
 [XmlRoot("DocumentBackground", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(GlossaryDocument))]
 public partial class DocumentBackground: ModelElement<DXW.DocumentBackground>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Separator Class.</para>
@@ -8,6 +8,10 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.Separator))]
 [DataContract]
 [XmlRoot("Separator", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(ButtonGroup))]
+[ChildOf(typeof(DocumentControlsQatItems))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(SharedControlsQatItems))]
 public partial class Separator: ModelElement<DXO10CUI.Separator>
 {
   /// <summary>

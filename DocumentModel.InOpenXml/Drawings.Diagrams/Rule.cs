@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Rule.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Rule))]
 [DataContract]
 [XmlRoot("Rule", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(RuleList))]
 public partial class Rule: ModelElement<DXDD.Rule>
 {
   /// <summary>

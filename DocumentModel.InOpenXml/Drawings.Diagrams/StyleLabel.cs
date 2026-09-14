@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXDD.StyleLabel))]
 [DataContract]
 [XmlRoot("StyleLabel", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleDefinition))]
 public partial class StyleLabel: ModelElement<DXDD.StyleLabel>
 {
   /// <summary>

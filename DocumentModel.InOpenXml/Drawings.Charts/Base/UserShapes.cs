@@ -17,6 +17,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.UserShapes))]
 [DataContract]
 [XmlRoot("UserShapes", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class UserShapes: ModelElement<DXDC.UserShapes>
 {
   /// <summary>

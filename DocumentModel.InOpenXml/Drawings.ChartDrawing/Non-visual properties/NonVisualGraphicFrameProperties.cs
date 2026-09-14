@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXDCD.NonVisualGraphicFrameProperties))]
 [DataContract]
 [XmlRoot("NonVisualGraphicFrameProperties", Namespace = "DocumentModel.Drawings.ChartDrawing")]
+[ChildOf(typeof(GraphicFrame))]
 public partial class NonVisualGraphicFrameProperties: ModelElement<DXDCD.NonVisualGraphicFrameProperties>
 {
   public NonVisualGraphicFrameProperties() { }

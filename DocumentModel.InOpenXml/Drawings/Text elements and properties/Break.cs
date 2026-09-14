@@ -11,6 +11,7 @@
 [OpenXmlType(typeof(DXD.Break))]
 [DataContract]
 [XmlRoot("Break", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Paragraph))]
 public partial class Break : ModelElement<DXD.Break>
 {
   /// <summary>

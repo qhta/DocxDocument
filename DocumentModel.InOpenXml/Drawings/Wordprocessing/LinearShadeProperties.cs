@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents the properties for a linear gradient shade applied to a drawing element in a Wordprocessing document.
 /// This class provides configuration for the angle and scaling of the linear gradient, enabling precise control over gradient direction and behavior.
@@ -6,6 +6,8 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10W.LinearShadeProperties))]
 [DataContract]
 [XmlRoot("LinearShadeProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GradientFillProperties))]
+[ChildOf(typeof(DMWD.GradientFillProperties))]
 public partial class LinearShadeProperties : ModelElement<DXO10W.LinearShadeProperties>
 {
  /// <summary>

@@ -30,6 +30,10 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXV.Arc))]
 [DataContract]
 [XmlRoot("Arc", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
+[ChildOf(typeof(DMW.EmbeddedObject))]
+[ChildOf(typeof(DMW.Picture))]
 public partial class Arc: ModelElement<DXV.Arc>, IEmbeddedObjectContent
 {
   /// <summary>

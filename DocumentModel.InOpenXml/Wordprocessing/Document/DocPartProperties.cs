@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXW.DocPartProperties))]
 [DataContract]
 [XmlRoot("DocPartProperties", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocPart))]
 public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
 {
   /// <summary>

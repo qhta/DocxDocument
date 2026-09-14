@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 
 /// <summary>
 ///   Represents external data referenced by a chart.
@@ -7,6 +7,7 @@ namespace DocumentModel.Drawings.Charts;
 [OpenXmlType(typeof(DXDC.ExternalData))]
 [DataContract]
 [XmlRoot("ExternalData", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(ChartSpace))]
 public partial class ExternalData: ModelElement<DXDC.ExternalData>
 {
   /// <summary>

@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXDC.HighLowLines))]
 [DataContract]
 [XmlRoot("HighLowLines", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(LineChart))]
+[ChildOf(typeof(StockChart))]
 public partial class HighLowLines: ModelElement<DXDC.HighLowLines>
 {
   /// <summary>

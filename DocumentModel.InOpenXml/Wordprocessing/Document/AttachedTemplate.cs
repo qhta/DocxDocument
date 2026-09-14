@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the relationship for an attached document template in a WordprocessingML document.
 /// </summary>
@@ -6,6 +6,7 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("AttachedTemplate", Namespace = "DocumentModel.Wordprocessing")]
 //[OpenXmlUpdateData(nameof(TryUpdateModelProperty))]
+[ChildOf(typeof(DocumentSettings))]
 public class AttachedTemplate : ExternalFile<DXW.AttachedTemplate>
 {
   /// <summary>

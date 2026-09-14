@@ -12,6 +12,8 @@
 [OpenXmlType(typeof(DXVO.Diagram))]
 [DataContract]
 [XmlRoot("Diagram", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(Group))]
 public partial class Diagram: ModelElement<DXVO.Diagram>
 {
   /// <summary>

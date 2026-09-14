@@ -12,6 +12,16 @@
 [OpenXmlType(typeof(DXD.PresetGeometry))]
 [DataContract]
 [XmlRoot("PresetGeometry", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ChartShapeProperties))]
+[ChildOf(typeof(DMD.Charts.ShapeProperties))]
+[ChildOf(typeof(DMD.ChartsStyle.ShapeProperties))]
+[ChildOf(typeof(DMD.Diagrams.ShapeProperties))]
+[ChildOf(typeof(LineSketchStyleProperties))]
+[ChildOf(typeof(DMDO.ShapeProperties))]
+[ChildOf(typeof(DMD.Pictures.ShapeProperties))]
+[ChildOf(typeof(ShapeProperties))]
 public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
 {
   /// <summary>

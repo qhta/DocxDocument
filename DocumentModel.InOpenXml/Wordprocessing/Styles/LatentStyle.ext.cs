@@ -3,6 +3,7 @@
 /// Represents extended latent style exception information for a Wordprocessing document.
 /// This class provides properties for the primary style name and alternate style names, enabling advanced management and customization of latent styles. Implements property change notification Interop.
 /// </summary>
+[ChildOf(typeof(LatentStyles))]
 public partial class LatentStyle
 {
   /// <summary>

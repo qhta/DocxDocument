@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO10W.SolidColorFillProperties))]
 [DataContract]
 [XmlRoot("SolidColorFillProperties", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(DMWD.FillTextEffect))]
 public partial class SolidColorFillProperties : ModelElement<DXO10W.SolidColorFillProperties>
 {
   /// <summary>

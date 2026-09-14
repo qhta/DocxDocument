@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXDC.Bar3DChart))]
 [DataContract]
 [XmlRoot("Bar3DChart", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(PlotArea))]
 public partial class Bar3DChart: ModelElement<DXDC.Bar3DChart>
 {
   /// <summary>

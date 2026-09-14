@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDD.FillColorList))]
 [DataContract]
 [XmlRoot("FillColor", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorTransformStyleLabel))]
 public partial class FillColor : ColorsType<DXDD.FillColorList>
 {
 }

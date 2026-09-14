@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the Button Class.</para>
@@ -8,6 +8,9 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXOCUI.UnsizedButton))]
 [DataContract]
 [XmlRoot("UnsizedButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(DropDown))]
+[ChildOf(typeof(UnsizedGallery))]
+[ChildOf(typeof(UnsizedMenu))]
 public partial class UnsizedButton: ModelElement<DXOCUI.UnsizedButton>
 {
   /// <summary>

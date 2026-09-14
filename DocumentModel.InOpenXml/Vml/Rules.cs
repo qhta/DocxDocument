@@ -13,6 +13,7 @@
 [OpenXmlItem(typeof(DXVO.Rule))]
 [DataContract]
 [XmlRoot("Rules", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(ShapeLayout))]
 public partial class Rules : ModelElementCollection<Rule, DXVO.Rules, DXVO.Rule>
 {
   /// <summary>

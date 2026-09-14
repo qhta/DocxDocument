@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents an artistic cutout effect, which simulates a cutout style with adjustable transparency and number of shades.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO10D.ArtisticCutout))]
 [DataContract]
 [XmlRoot("ArtisticCutout", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(ImageEffect))]
 public partial class ArtisticCutout: ArtisticEEffectWithTransparency<DXO10D.ArtisticCutout>
 {
 

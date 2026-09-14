@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents entry categorization for document parts in a WordprocessingML document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Category))]
 [DataContract]
 [XmlRoot("Category", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DocPartProperties))]
 public partial class Category: ModelElement<DXW.Category>
 {
   /// <summary>

@@ -16,6 +16,12 @@
 [OpenXmlType(typeof(DXDC.CategoryAxisData))]
 [DataContract]
 [XmlRoot("CategoryAxisData", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(AreaChartSeries))]
+[ChildOf(typeof(BarChartSeries))]
+[ChildOf(typeof(LineChartSeries))]
+[ChildOf(typeof(PieChartSeries))]
+[ChildOf(typeof(RadarChartSeries))]
+[ChildOf(typeof(SurfaceChartSeries))]
 public partial class CategoryAxisData: ModelElement<DXDC.CategoryAxisData>
 {
   /// <summary>

@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXDD.TextLineColorList))]
 [DataContract]
 [XmlRoot("TextLineColorList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorTransformStyleLabel))]
 public partial class TextLineColorList : ColorsType<DXDD.TextLineColorList>
 {
 

@@ -1,5 +1,25 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
+[ChildOf(typeof(DMM.Paragraph))]
+
+[ChildOf(typeof(BidirectionalEmbedding))]
+
+[ChildOf(typeof(BidirectionalOverride))]
+
+[ChildOf(typeof(Hyperlink))]
+
+[ChildOf(typeof(HyperlinkRuby))]
+
+[ChildOf(typeof(Paragraph))]
+
+[ChildOf(typeof(RubyBase))]
+
+[ChildOf(typeof(RunTrackChangeType))]
+
+[ChildOf(typeof(SimpleField))]
+
+[ChildOf(typeof(SimpleFieldRuby))]
+
 public partial class Run : IXmlSerializableObject
 {
   private static readonly Type[] acceptedTypes =

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an arc path command that draws an elliptical arc from the current point to a new point.
@@ -15,13 +15,14 @@ namespace DocumentModel.Drawings;
 ///   StartAngle and SwingAngle.
 ///   </para>
 ///   <para>
-///   All angle values are expressed in 60,000ths of a degree (e.g., 90ďż˝ = 5,400,000).
+///   All angle values are expressed in 60,000ths of a degree (e.g., 90ÄŹĹĽËť = 5,400,000).
 ///   All distance values are expressed as shape coordinate units which are relative to the shape's width and height.
 ///   </para>
 /// </remarks>
 [OpenXmlType(typeof(DXD.CloseShapePath))]
 [DataContract]
 [XmlRoot("CloseShapePath", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class CloseShapePath: ModelElement<DXD.CloseShapePath>
 {
 }

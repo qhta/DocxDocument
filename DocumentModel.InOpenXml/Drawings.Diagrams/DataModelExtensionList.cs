@@ -11,6 +11,8 @@
 [OpenXmlType(typeof(DXDD.DataModelExtensionList))]
 [DataContract]
 [XmlRoot("DataModelExtensionList", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DataModel))]
+[ChildOf(typeof(DataModelRoot))]
 public class DataModelExtensionList : ModelElementCollection<DataModelExtension, DXDD.DataModelExtensionList, DXD.DataModelExtension>
 {
 }

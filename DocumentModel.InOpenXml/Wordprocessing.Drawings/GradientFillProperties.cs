@@ -16,6 +16,7 @@
 [OpenXmlType(typeof(DXO10W.GradientFillProperties))]
 [DataContract]
 [XmlRoot("GradientFillProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(FillTextEffect))]
 public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillProperties>
 {
   /// <summary>

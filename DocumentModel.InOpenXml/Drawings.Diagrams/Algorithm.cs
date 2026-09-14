@@ -12,6 +12,10 @@
 [OpenXmlType(typeof(DXDD.Algorithm))]
 [DataContract]
 [XmlRoot("Algorithm", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramChooseElse))]
+[ChildOf(typeof(DiagramChooseIf))]
+[ChildOf(typeof(ForEach))]
+[ChildOf(typeof(LayoutNode))]
 public partial class Algorithm: ModelElement<DXDD.Algorithm>
 {
   /// <summary>

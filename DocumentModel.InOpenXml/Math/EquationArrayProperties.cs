@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXM.EquationArrayProperties))]
 [DataContract]
 [XmlRoot("EquationArrayProperties", Namespace = "DocumentModel.Math")]
+[ChildOf(typeof(EquationArray))]
 public partial class EquationArrayProperties: ModelElement<DXM.EquationArrayProperties>
 {
   /// <summary>

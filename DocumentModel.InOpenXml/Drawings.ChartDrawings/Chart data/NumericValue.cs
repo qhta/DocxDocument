@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.ChartDrawings;
+﻿namespace DocumentModel.Drawings.ChartDrawings;
 
 /// <summary>
 ///   Defines the NumericValue Class.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.ChartDrawings;
 [OpenXmlType(typeof(DXO16DCD.NumericValue))]
 [DataContract]
 [XmlRoot("NumericValue", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(NumericLevel))]
 public partial class NumericValue: ModelElement<DXO16DCD.NumericValue>
 {
   /// <summary>

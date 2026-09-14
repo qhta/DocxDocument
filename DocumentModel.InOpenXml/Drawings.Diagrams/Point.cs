@@ -15,6 +15,7 @@
 [OpenXmlType(typeof(DXDD.Point))]
 [DataContract]
 [XmlRoot("Point", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(PointList))]
 public partial class Point: ModelElement<DXDD.Point>
 {
   /// <summary>

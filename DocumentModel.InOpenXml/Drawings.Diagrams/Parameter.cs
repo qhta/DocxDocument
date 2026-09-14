@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Parameter.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.Parameter))]
 [DataContract]
 [XmlRoot("Parameter", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(Algorithm))]
 public partial class Parameter: ModelElement<DXDD.Parameter>
 {
   /// <summary>

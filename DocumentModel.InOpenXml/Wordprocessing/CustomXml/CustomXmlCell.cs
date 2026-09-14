@@ -38,6 +38,7 @@
 [OpenXmlType(typeof(DXW.CustomXmlCell))]
 [DataContract]
 [XmlRoot("CustomXmlCell", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(CustomXmlCell))]
 public class CustomXmlCell : ModelElement<DXW.CustomXmlCell>, IChildItem<TableRow>, ISdtCellContent
 {
 }

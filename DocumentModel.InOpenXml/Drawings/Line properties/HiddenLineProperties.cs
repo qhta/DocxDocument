@@ -17,6 +17,8 @@
 [OpenXmlType(typeof(DXO10D.HiddenLineProperties))]
 [DataContract]
 [XmlRoot("HiddenLineProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(GraphicData))]
+[ChildOf(typeof(ShapePropertiesExtension))]
 public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLineProperties>, ILinePropertiesExtendableElement
 {
   /// <summary>

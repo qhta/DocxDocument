@@ -23,6 +23,10 @@
 [OpenXmlType(typeof(DXO13DC.ShapeProperties))]
 [DataContract]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings.ChartsStyle")]
+[ChildOf(typeof(DMD.Charts.CategoryFilterException))]
+[ChildOf(typeof(DMD.Charts.DataLabelExtension))]
+[ChildOf(typeof(DMD.Charts.DataLabelsExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public class ShapeProperties : DocumentModel.Drawings.ShapeProperties
 {
 }

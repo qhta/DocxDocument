@@ -6,6 +6,7 @@
 [OpenXmlType(typeof(DXDC.ChartReference))]
 [DataContract]
 [XmlRoot("ChartReference", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(DMD.GraphicData))]
 public class ChartReference: ModelElement<DXDC.ChartReference>
 {
   /// <summary>

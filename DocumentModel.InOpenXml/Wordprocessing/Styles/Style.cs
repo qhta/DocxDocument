@@ -17,6 +17,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Style))]
 [DataContract]
 [XmlRoot("GroupStyle", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Styles))]
 public partial class Style : ModelElement<DXW.Style>
 {
 

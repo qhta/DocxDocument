@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 ///   Represents a linked text box within a WordprocessingML document, enabling the chaining of text across multiple text boxes for advanced text flow and layout scenarios.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.LinkedTextBox))]
 [DataContract]
 [XmlRoot("LinkedTextBox", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingShape))]
 public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IOfficeArtExtendableElement
 {
   /// <summary>

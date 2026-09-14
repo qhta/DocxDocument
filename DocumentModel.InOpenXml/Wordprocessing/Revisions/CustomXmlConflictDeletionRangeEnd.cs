@@ -1,10 +1,40 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Defines the CustomXmlConflictDeletionRangeEnd Class.
 /// </summary>
 [OpenXmlType(typeof(DXO10W.CustomXmlConflictDeletionRangeEnd))]
 [DataContract]
 [XmlRoot("CustomXmlConflictDeletionRangeEnd", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
+[ChildOf(typeof(DMM.Base))]
+[ChildOf(typeof(DMM.Degree))]
+[ChildOf(typeof(DMM.Denominator))]
+[ChildOf(typeof(DMM.FunctionName))]
+[ChildOf(typeof(DMM.Limit))]
+[ChildOf(typeof(DMM.Numerator))]
+[ChildOf(typeof(DMM.OfficeMath))]
+[ChildOf(typeof(DMM.Paragraph))]
+[ChildOf(typeof(DMM.SubArgument))]
+[ChildOf(typeof(DMM.SuperArgument))]
+[ChildOf(typeof(AbstractBody<>))]
+[ChildOf(typeof(BidirectionalEmbedding))]
+[ChildOf(typeof(BidirectionalOverride))]
+[ChildOf(typeof(CustomXmlBlock))]
+[ChildOf(typeof(CustomXmlCell))]
+[ChildOf(typeof(CustomXmlRow))]
+[ChildOf(typeof(Hyperlink))]
+[ChildOf(typeof(HyperlinkRuby))]
+[ChildOf(typeof(Paragraph))]
+[ChildOf(typeof(RubyBase))]
+[ChildOf(typeof(RunTrackChangeType))]
+[ChildOf(typeof(SdtBlock))]
+[ChildOf(typeof(SdtCell))]
+[ChildOf(typeof(SdtRow))]
+[ChildOf(typeof(SdtRun))]
+[ChildOf(typeof(SdtRunRuby))]
+[ChildOf(typeof(SimpleField))]
+[ChildOf(typeof(SimpleFieldRuby))]
+[ChildOf(typeof(Table))]
 public class CustomXmlConflictDeletionRangeEnd : MarkupEndRangeElement<DXO10W.CustomXmlConflictDeletionRangeEnd, DXO10W.CustomXmlConflictDeletionRangeStart>
 {
 }

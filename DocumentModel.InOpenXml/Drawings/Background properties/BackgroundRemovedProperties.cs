@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents properties for a background that has been removed, including an optional list of OfficeArt extensions for additional customization.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings;
 [OpenXmlType(typeof(DXO21DL.BackgroundRemovedProperties))]
 [DataContract]
 [XmlRoot("BackgroundRemovedProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(LiveFeedBackgroundProperties))]
 public partial class BackgroundRemovedProperties: ModelElement<DXO21DL.BackgroundRemovedProperties>,
   IOfficeArtExtendableElement
 {

@@ -3,6 +3,7 @@
 /// Represents extended style collection information for a Wordprocessing document.
 /// This class provides access to all styles, paragraph styles, character styles, table styles, and numbering styles, enabling advanced querying and management of style collections.
 /// </summary>
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class Styles
 {
 ///// <summary>

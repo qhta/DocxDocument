@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the VisibleToggleButton Class.</para>
@@ -8,6 +8,9 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.VisibleToggleButton))]
 [DataContract]
 [XmlRoot("VisibleToggleButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(SplitButton))]
+[ChildOf(typeof(SplitButtonRegular))]
+[ChildOf(typeof(SplitButtonWithTitle))]
 public partial class VisibleToggleButton: ModelElement<DXO10CUI.VisibleToggleButton>
 {
   /// <summary>

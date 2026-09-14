@@ -24,6 +24,7 @@
 [OpenXmlType(typeof(DXW.Comment))]
 [DataContract]
 [XmlRoot("Comment", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(Comments))]
 public partial class Comment: ModelElement<DXW.Comment>
 {
   /// <summary>

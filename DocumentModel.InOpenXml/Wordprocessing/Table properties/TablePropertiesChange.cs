@@ -12,6 +12,9 @@
 [OpenXmlType(typeof(DXW.TablePropertiesChange))]
 [DataContract]
 [XmlRoot("TablePropertiesChange", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(BaseTableProperties<>))]
+[ChildOf(typeof(CurrentTableProperties<>))]
+[ChildOf(typeof(TableProperties))]
 public partial class TablePropertiesChange : IdentifiedChange<DXW.TablePropertiesChange>
 {
   /// <summary>

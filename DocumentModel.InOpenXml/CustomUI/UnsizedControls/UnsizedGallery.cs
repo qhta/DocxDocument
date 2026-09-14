@@ -21,6 +21,7 @@
 [OpenXmlType(typeof(DXOCUI.UnsizedGallery))]
 [DataContract]
 [XmlRoot("UnsizedGallery", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(UnsizedMenu))]
 public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
 {
 

@@ -16,6 +16,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10WDS.NonVisualConnectorProperties))]
 [DataContract]
 [XmlRoot("NonVisualConnectorProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordprocessingShape))]
 public partial class NonVisualConnectorProperties: ModelElement<DXO10WDS.NonVisualConnectorProperties>
 {
   /// <summary>

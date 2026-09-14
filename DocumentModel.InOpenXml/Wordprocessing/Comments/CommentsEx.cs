@@ -13,6 +13,7 @@
 [OpenXmlType(typeof(DXO13W.CommentsEx))]
 [DataContract]
 [XmlRoot("CommentsEx", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMD.GraphicData))]
 public class CommentsEx : ModelElementCollection<CommentEx, DXO13W.CommentsEx, DXO13W.CommentEx>
 {
 }

@@ -14,6 +14,8 @@
 [OpenXmlType(typeof(DXDD.Scene3D))]
 [DataContract]
 [XmlRoot("Scene3D", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleDefinition))]
+[ChildOf(typeof(StyleLabel))]
 public partial class Scene3D : ModelElement<DXDD.Scene3D>
 {
   /// <summary>

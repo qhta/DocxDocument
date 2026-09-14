@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a single column definition in a section of a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.Column))]
 [DataContract]
 [XmlRoot("TextColumn", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(TextColumns))]
 public partial class TextColumn: ModelElement<DXW.Column>
 {
   /// <summary>

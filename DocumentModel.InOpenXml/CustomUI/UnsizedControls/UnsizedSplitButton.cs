@@ -22,6 +22,7 @@
 [OpenXmlType(typeof(DXOCUI.UnsizedSplitButton))]
 [DataContract]
 [XmlRoot("UnsizedSplitButton", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(UnsizedMenu))]
 public partial class UnsizedSplitButton: ModelElement<DXOCUI.UnsizedSplitButton>
 {
 

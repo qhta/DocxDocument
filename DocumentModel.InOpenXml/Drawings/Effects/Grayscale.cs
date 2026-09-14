@@ -9,6 +9,11 @@ using Math = System.Math;
 /// </summary>
 [OpenXmlType(typeof(DXD.Grayscale))]
 [DataContract]
+[ChildOf(typeof(Blip))]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(DM.WebExtensions.Snapshot))]
 public class Grayscale : ModelElement<DXD.Grayscale>
 {
 

@@ -11,6 +11,10 @@
 [OpenXmlType(typeof(DXDD.Constraints))]
 [DataContract]
 [XmlRoot("Constraints", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DiagramChooseElse))]
+[ChildOf(typeof(DiagramChooseIf))]
+[ChildOf(typeof(ForEach))]
+[ChildOf(typeof(LayoutNode))]
 public class Constraints : ModelElementCollection<Constraint, DXDD.Constraints, DXDD.Constraint>
 {
 }

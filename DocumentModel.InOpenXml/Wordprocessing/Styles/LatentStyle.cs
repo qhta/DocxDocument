@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents latent style exception information for a Wordprocessing document.
@@ -7,6 +7,7 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.LatentStyleExceptionInfo))]
 [DataContract]
 [XmlRoot("LatentStyleExceptionInfo", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(LatentStyles))]
 public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
 {
   /// <summary>

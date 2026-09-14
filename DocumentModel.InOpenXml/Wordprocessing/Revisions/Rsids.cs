@@ -1,10 +1,11 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a listing of all revision save ID values in a WordprocessingML document.
 /// </summary>
 [DataContract]
 [XmlRoot("Rsids")]
 [OpenXmlType(typeof(DXW.Rsids))]
+[ChildOf(typeof(DocumentSettings))]
 public sealed partial class Rsids : ValueCollection<HexInt, DXW.Rsids, DXW.Rsid>
 {
   /// <summary>

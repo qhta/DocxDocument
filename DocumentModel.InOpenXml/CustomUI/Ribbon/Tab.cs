@@ -20,6 +20,8 @@
 [OpenXmlType(typeof(DXO10CUI.Tab))]
 [DataContract]
 [XmlRoot("Tab", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(Tabs))]
+[ChildOf(typeof(TabSet))]
 public partial class Tab : ModelElement<DXO10CUI.Tab>
 {
   /// <summary>

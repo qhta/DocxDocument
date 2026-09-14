@@ -1,8 +1,15 @@
-namespace DocumentModel.Drawings.Charts;
+﻿namespace DocumentModel.Drawings.Charts;
 /// <summary>
 ///   Represents the number formatting options for chart values or labels.
 ///   This class allows specifying a custom format code and whether the format is linked to the source data.
 /// </summary>
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(TrendlineLabel))]
+[ChildOf(typeof(ValueAxis))]
 public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlElement
 {
   /// <summary>
@@ -27,6 +34,13 @@ public partial class NumberingFormat<T> : ModelElement<T> where T : DX.OpenXmlEl
 [OpenXmlType(typeof(DXDC.NumberingFormat))]
 [DataContract]
 [XmlRoot("NumberingFormat", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CategoryAxis))]
+[ChildOf(typeof(DataLabel))]
+[ChildOf(typeof(DataLabels))]
+[ChildOf(typeof(DateAxis))]
+[ChildOf(typeof(SeriesAxis))]
+[ChildOf(typeof(TrendlineLabel))]
+[ChildOf(typeof(ValueAxis))]
 public class NumberingFormat : NumberingFormat<DXDC.NumberingFormat>
 {
 }
@@ -37,6 +51,11 @@ public class NumberingFormat : NumberingFormat<DXDC.NumberingFormat>
 [OpenXmlType(typeof(DXO13DC.NumberingFormat))]
 [DataContract]
 [XmlRoot("NumberingFormat3", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(CatAxisExtension))]
+[ChildOf(typeof(DateAxExtension))]
+[ChildOf(typeof(SerAxExtension))]
+[ChildOf(typeof(ValAxExtension))]
+[ChildOf(typeof(DMD.GraphicData))]
 public class NumberingFormat3 : NumberingFormat<DXO13DC.NumberingFormat>
 {
 }

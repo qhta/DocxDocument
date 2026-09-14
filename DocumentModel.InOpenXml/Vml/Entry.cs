@@ -1,4 +1,4 @@
-namespace DocumentModel.Vml;
+﻿namespace DocumentModel.Vml;
 
 /// <summary>
 ///   Regroup Entry.
@@ -6,6 +6,7 @@ namespace DocumentModel.Vml;
 [OpenXmlType(typeof(DXVO.Entry))]
 [DataContract]
 [XmlRoot("Entry", Namespace = "DocumentModel.Vml")]
+[ChildOf(typeof(RegroupTable))]
 public partial class Entry: ModelElement<DXVO.Entry>
 {
   /// <summary>

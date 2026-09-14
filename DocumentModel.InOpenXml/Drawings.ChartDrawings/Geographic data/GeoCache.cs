@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXO16DCD.GeoCache))]
 [DataContract]
 [XmlRoot("GeoCache", Namespace = "DocumentModel.Drawings.ChartDrawings")]
+[ChildOf(typeof(Geography))]
 public partial class GeoCache: ModelElement<DXO16DCD.GeoCache>
 {
   /// <summary>

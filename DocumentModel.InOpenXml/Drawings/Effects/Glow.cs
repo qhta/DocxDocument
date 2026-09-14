@@ -16,6 +16,10 @@
 [OpenXmlType(typeof(DXD.Glow))]
 [DataContract]
 [XmlRoot("GlowEffect", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
 public partial class Glow : ModelElement<DXD.Glow>
 {
   /// <summary>

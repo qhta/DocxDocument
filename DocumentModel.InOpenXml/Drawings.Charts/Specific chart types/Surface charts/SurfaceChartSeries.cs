@@ -16,6 +16,8 @@
 [OpenXmlType(typeof(DXDC.SurfaceChartSeries))]
 [DataContract]
 [XmlRoot("SurfaceChartSeries", Namespace = "DocumentModel.Drawings.Charts")]
+[ChildOf(typeof(Surface3DChart))]
+[ChildOf(typeof(SurfaceChart))]
 public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
 {
   /// <summary>

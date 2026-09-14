@@ -22,6 +22,7 @@
 [DataContract]
 [XmlRoot("ParagraphProperties", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess]
+[ChildOf(typeof(Paragraph))]
 public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphProperties>
 {
   /// <summary>

@@ -17,6 +17,10 @@
 [OpenXmlType(typeof(DXD.PresetShadow))]
 [DataContract]
 [XmlRoot("PresetShadow", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(EffectContainer))]
+[ChildOf(typeof(EffectContainerType))]
+[ChildOf(typeof(EffectDag))]
+[ChildOf(typeof(EffectList))]
 public partial class PresetShadow: ModelElement<DXD.PresetShadow>
 {
   /// <summary>

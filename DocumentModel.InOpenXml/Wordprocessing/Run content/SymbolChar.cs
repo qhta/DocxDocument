@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a symbol character in a text run in WordprocessingML documents.
@@ -7,6 +7,8 @@ namespace DocumentModel.Wordprocessing;
 [OpenXmlType(typeof(DXW.SymbolChar))]
 [DataContract]
 [XmlRoot("SymbolChar", Namespace = "DocumentModel.Wordprocessing")]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IChildItem<Run>
 {
   /// <summary>

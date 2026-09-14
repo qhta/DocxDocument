@@ -1,10 +1,12 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents tiling options for a fill, including offset, scaling, flipping, and alignment.
 /// </summary>
 [OpenXmlType(typeof(DXD.Tile))]
 [DataContract]
 [XmlRoot("Tile", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(BlipFill))]
+[ChildOf(typeof(DMD.Pictures.BlipFill))]
 public partial class Tile : ModelElement<DXD.Tile>
 {
   /// <summary>

@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Category.
@@ -6,6 +6,7 @@ namespace DocumentModel.Drawings.Diagrams;
 [OpenXmlType(typeof(DXDD.StyleDisplayCategory))]
 [DataContract]
 [XmlRoot("StyleDisplayCategory", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(StyleDisplayCategories))]
 public partial class StyleDisplayCategory: ModelElement<DXDD.StyleDisplayCategory>
 {
   /// <summary>

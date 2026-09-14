@@ -14,6 +14,7 @@
 [OpenXmlType(typeof(DXDD.ColorsDefinition))]
 [DataContract]
 [XmlRoot("ColorDefinition", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(DMD.GraphicData))]
 public partial class ColorDefinition: ModelElement<DXDD.ColorsDefinition>
 {
   /// <summary>

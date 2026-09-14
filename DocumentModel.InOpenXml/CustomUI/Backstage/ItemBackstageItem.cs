@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 /// <summary>
 /// <para>Defines the ItemBackstageItem Class.</para>
 /// <para>This class is available in Office 2010 and above.</para>
@@ -7,6 +7,8 @@ namespace DocumentModel.CustomUI;
 [OpenXmlType(typeof(DXO10CUI.ItemBackstageItem))]
 [DataContract]
 [XmlRoot("ItemBackstageItem", Namespace = "DocumentModel.CustomUI")]
+[ChildOf(typeof(BackstageComboBox))]
+[ChildOf(typeof(BackstageDropDown))]
 public class ItemBackstageItem : ModelElement<DXO10CUI.ItemBackstageItem>
 {
 }

@@ -12,6 +12,7 @@
 [OpenXmlType(typeof(DXD.QuadraticBezierCurveTo))]
 [DataContract]
 [XmlRoot("QuadraticBezierCurveTo", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(Path))]
 public partial class QuadraticBezierCurveTo : ModelElement<DXD.QuadraticBezierCurveTo>
 {
   /// <summary>

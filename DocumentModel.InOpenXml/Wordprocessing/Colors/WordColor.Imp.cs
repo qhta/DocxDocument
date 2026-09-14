@@ -1,5 +1,21 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
+[ChildOf(typeof(FramesetSplitbar))]
+
+[ChildOf(typeof(NumberingSymbolRunProperties))]
+
+[ChildOf(typeof(ParagraphMarkRunProperties))]
+
+[ChildOf(typeof(PreviousParagraphMarkRunProperties))]
+
+[ChildOf(typeof(PreviousRunProperties))]
+
+[ChildOf(typeof(RunProperties))]
+
+[ChildOf(typeof(StyleRunProperties))]
+
+[ChildOf(typeof(TableStyleRunProperties))]
+
 public partial class WordColor : IColor, INamedColor, ITintableColor
 {
   /// <summary>

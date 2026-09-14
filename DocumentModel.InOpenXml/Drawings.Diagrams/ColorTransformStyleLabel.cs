@@ -17,6 +17,7 @@
 [OpenXmlType(typeof(DXDD.ColorTransformStyleLabel))]
 [DataContract]
 [XmlRoot("ColorTransformStyleLabel", Namespace = "DocumentModel.Drawings.Diagrams")]
+[ChildOf(typeof(ColorDefinition))]
 public partial class ColorTransformStyleLabel: ModelElement<DXDD.ColorTransformStyleLabel>
 {
   /// <summary>

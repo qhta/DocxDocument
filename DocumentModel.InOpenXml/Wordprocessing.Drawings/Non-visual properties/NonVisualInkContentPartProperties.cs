@@ -14,6 +14,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 [OpenXmlType(typeof(DXO10W.NonVisualInkContentPartProperties))]
 [DataContract]
 [XmlRoot("NonVisualInkContentPartProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
+[ChildOf(typeof(WordNonVisualContentPartShapeProperties))]
 public partial class NonVisualInkContentPartProperties : ModelElement<DXO10W.NonVisualInkContentPartProperties>
 {
  /// <summary>

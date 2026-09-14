@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents a text element within a document element in WordprocessingML documents.
 /// This class is used for inline text content, enabling the representation and manipulation of textual data within runs, paragraphs, and other document structures.
@@ -8,6 +8,8 @@ namespace DocumentModel.Wordprocessing;
 [DataContract]
 [XmlRoot("Text", Namespace = "DocumentModel.Wordprocessing")]
 [DirectAccess]
+[ChildOf(typeof(DMM.Run))]
+[ChildOf(typeof(Run))]
 public class RunText : TextualElement<DXW.Text>
 {
   /// <summary>
