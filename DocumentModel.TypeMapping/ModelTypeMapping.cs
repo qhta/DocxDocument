@@ -71,6 +71,7 @@ public static class ModelTypeMapping
           ? generatedInfo
           : InternalGetModelPropertiesInfo(aType);
     }
+    //EnsureContentPropertyInfo(aType, modelTypeInfo.ModelPropertiesInfo);
     return modelTypeInfo.ModelPropertiesInfo;
   }
 
@@ -125,7 +126,28 @@ public static class ModelTypeMapping
           ? generatedInfo
           : InternalGetModelPropertiesInfo(aType);
     }
+    EnsureContentPropertyInfo(aType, modelTypeInfo.ModelPropertiesInfo);
     return modelTypeInfo.ModelPropertiesInfo;
+  }
+
+  private static void EnsureContentPropertyInfo(Type modelType, ModelPropertiesInfo modelPropertiesInfo)
+  {
+    if (modelPropertiesInfo.ContentProperty != null)
+      return;
+
+    var contentPropertyName = modelType.GetCustomAttribute<ContentPropertyAttribute>(inherit: true)?.PropertyName;
+    if (string.IsNullOrEmpty(contentPropertyName))
+      return;
+
+    if (!modelPropertiesInfo.PropertiesByName.TryGetValue(contentPropertyName, out var contentProperty))
+      contentProperty = modelPropertiesInfo.Properties
+        .FirstOrDefault(p => p.Name.Equals(contentPropertyName, StringComparison.OrdinalIgnoreCase));
+
+    if (contentProperty == null)
+      return;
+
+    contentProperty.IsContentProperty = true;
+    contentProperty.IsSerializable = true;
   }
 
   /// <summary>

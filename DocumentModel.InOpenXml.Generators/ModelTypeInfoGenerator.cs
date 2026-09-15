@@ -131,9 +131,9 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    {");
     source.AppendLine("      if (reflectionProperty.GetIndexParameters().Length > 0)");
     source.AppendLine("        continue;");
-    source.AppendLine("      if (!reflectionProperty.CanWrite || reflectionProperty.SetMethod == null || !reflectionProperty.SetMethod.IsPublic)");
-    source.AppendLine("        continue;");
     source.AppendLine("      if (!featuresByName.TryGetValue(reflectionProperty.Name, out var features))");
+    source.AppendLine("        continue;");
+    source.AppendLine("      if ((!reflectionProperty.CanWrite || reflectionProperty.SetMethod == null || !reflectionProperty.SetMethod.IsPublic) && !features.IsContentProperty)");
     source.AppendLine("        continue;");
     source.AppendLine("      var modelPropertyInfo = new global::DocumentModel.ModelPropertyInfo(reflectionProperty);");
     source.AppendLine("      if (!features.IsNotMapped)");
@@ -319,7 +319,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
         continue;
       if (property.IsIndexer)
         continue;
-      if (property.SetMethod is null || property.SetMethod.DeclaredAccessibility != Accessibility.Public)
+      var isContentProperty = contentPropertyName is not null && property.Name == contentPropertyName;
+      if ((property.SetMethod is null || property.SetMethod.DeclaredAccessibility != Accessibility.Public) && !isContentProperty)
         continue;
       var generated = new GeneratedModelPropertyInfo
       {
