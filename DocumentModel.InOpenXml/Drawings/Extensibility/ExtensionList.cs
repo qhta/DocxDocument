@@ -6,7 +6,7 @@
 /// <remarks>
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
-/// <item><description>DocumentModel.Extension<T></description></item>
+/// <item><description>DocumentModel.Extension</description></item>
 /// <item><description>DocumentModel.OfficeArtExtension</description></item>
 /// </list>
 /// </remarks>

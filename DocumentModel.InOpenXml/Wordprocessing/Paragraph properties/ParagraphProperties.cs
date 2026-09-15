@@ -7,7 +7,6 @@
 /// <remarks>
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
-/// <item><description>DocumentModel.Wordprocessing.BaseSectionProperties<T></description></item>
 /// <item><description>DocumentModel.Wordprocessing.FrameProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.NumberingProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.ParagraphBorders</description></item>

@@ -39,10 +39,10 @@ public partial class LinkedTextBox: ModelElement<DXO10WDS.LinkedTextBox>, DMD.IO
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDS.LinkedTextBox.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList
+  public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
+    get => GetProperty<DMD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
-  private OfficeArtExtensionList? _OfficeArtExtensionList;
+  private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;
 }

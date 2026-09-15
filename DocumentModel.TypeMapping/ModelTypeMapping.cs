@@ -139,7 +139,7 @@ public static class ModelTypeMapping
     if (string.IsNullOrEmpty(contentPropertyName))
       return;
 
-    if (!modelPropertiesInfo.PropertiesByName.TryGetValue(contentPropertyName, out var contentProperty))
+    if (!modelPropertiesInfo.PropertiesByName.TryGetValue(contentPropertyName!, out var contentProperty))
       contentProperty = modelPropertiesInfo.Properties
         .FirstOrDefault(p => p.Name.Equals(contentPropertyName, StringComparison.OrdinalIgnoreCase));
 

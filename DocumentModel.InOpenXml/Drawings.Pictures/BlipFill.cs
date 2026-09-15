@@ -61,12 +61,12 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDP.BlipFill.SourceRectangle))]
-  public RelativeRectangleType? SourceRectangle
+  public SourceRectangle? SourceRectangle
   {
-    get => GetProperty<RelativeRectangleType>(ref _SourceRectangle, GetBackstageObject()?.SourceRectangle);
+    get => GetProperty(ref _SourceRectangle, GetBackstageObject()?.SourceRectangle);
     set => SetProperty(ref _SourceRectangle, value);
   }
-  private RelativeRectangleType? _SourceRectangle;
+  private SourceRectangle? _SourceRectangle;
 
   /// <summary>
   ///   Tiling configuration for the picture fill, specifying how the image is repeated to fill the shape.

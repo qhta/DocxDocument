@@ -50,22 +50,22 @@ public partial class Transform: ModelElement<DXDCD.Transform>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.Offset))]
-  public Point2DType? Offset
+  public Offset? Offset
   {
-    get => GetProperty<Point2DType>(ref _Offset, GetBackstageObject()?.Offset);
+    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
     set => SetProperty(ref _Offset, value);
   }
-  private Point2DType? _Offset;
+  private Offset? _Offset;
 
   /// <summary>
   /// Extents specifying the size of the graphic frame.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDCD.Transform.Extents))]
-  public PositiveSize2DType? Extents
+  public Extents? Extents
   {
-    get => GetProperty<PositiveSize2DType>(ref _Extents, GetBackstageObject()?.Extents);
+    get => GetProperty(ref _Extents, GetBackstageObject()?.Extents);
     set => SetProperty(ref _Extents, value);
   }
-  private PositiveSize2DType? _Extents;
+  private Extents? _Extents;
 }

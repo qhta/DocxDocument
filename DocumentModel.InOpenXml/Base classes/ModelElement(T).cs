@@ -1,3 +1,5 @@
+using DocumentModel.Generated;
+
 using Qhta.OpenXmlTools;
 
 namespace DocumentModel;
@@ -75,6 +77,8 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   /// </summary>
   public override OpenXmlElementType? GetBackstageObject([CallerMemberName] string context = "")
   {
+    //if (this.GetType()== typeof(DocumentModel.Drawings.Point2DType))
+    //  Debug.Assert(true);
     var openXmlElement = base.GetBackstageObject(context) as OpenXmlElementType;
     if (openXmlElement == null)
     {

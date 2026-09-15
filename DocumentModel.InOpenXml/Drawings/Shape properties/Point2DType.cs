@@ -4,9 +4,7 @@ namespace DocumentModel.Drawings;
 ///   Represents a 2D point with X and Y coordinates.
 /// </summary>
 [OpenXmlType(typeof(DXD.Point2DType))]
-[DataContract]
-[XmlRoot("Point2DType", Namespace = "DocumentModel.Drawings")]
-public partial class Point2DType: ModelElement<DXD.Point2DType>
+public partial class Point2DType<T>: ModelElement<T> where T: DXD.Point2DType
 {
   /// <summary>
   ///   X-axis coordinate of the point.
@@ -32,3 +30,12 @@ public partial class Point2DType: ModelElement<DXD.Point2DType>
   }
   private Int64? _Y;
 }
+
+///// <summary>
+///// Concrete class of Point2DType for use in the DocumentModel.Drawings namespace.
+///// </summary>
+//[OpenXmlType(typeof(DXD.Point2DType))]
+//[DataContract]
+//[XmlRoot("Point2DType", Namespace = "DocumentModel.Drawings")]
+//public partial class Point2DType : Point2DType<DXD.Point2DType>
+//{}

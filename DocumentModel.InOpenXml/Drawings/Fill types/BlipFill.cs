@@ -51,7 +51,7 @@ public partial class BlipFill : Fill<DXD.BlipFill>
   /// <summary>
   /// Source rectangle, which defines the portion of the image to use.
   /// </summary>
-  public RelativeRectangleType? SourceRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public SourceRectangle? SourceRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
   /// <summary>
   /// Tile settings for the blip fill.
   /// </summary>

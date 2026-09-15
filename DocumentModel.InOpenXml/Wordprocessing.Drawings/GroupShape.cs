@@ -62,10 +62,10 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList
+  public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement<DMD.OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
-  private OfficeArtExtensionList? _OfficeArtExtensionList;
+  private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;
 }

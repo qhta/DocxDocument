@@ -6,7 +6,7 @@
 /// <remarks>
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
-/// <item><description>DocumentModel.Drawings.NonVisualDrawingShapeProperties<T></description></item>
+/// <item><description>DocumentModel.Drawings.NonVisualDrawingShapeProperties</description></item>
 /// <item><description>DocumentModel.Drawings.Office.NonVisualDrawingProperties</description></item>
 /// <item><description>DocumentModel.Drawings.Office.NonVisualDrawingShapeProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties</description></item>

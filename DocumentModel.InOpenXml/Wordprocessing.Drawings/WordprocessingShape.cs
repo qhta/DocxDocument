@@ -137,10 +137,10 @@ public partial class WordprocessingShape: ModelElement<DXO10WDS.WordprocessingSh
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXO10WDS.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList
+  public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXO10WDS.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement<DMD.OfficeArtExtensionList?, DXO10WDS.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
-  private OfficeArtExtensionList? _OfficeArtExtensionList;
+  private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;
 }

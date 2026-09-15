@@ -1,4 +1,4 @@
-﻿namespace DocumentModel;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 /// Represents a collection of DrawingML-specific extensions that enable future compatibility and enhanced
 /// visual features for graphics, charts, diagrams, and other drawing objects in Office Open XML documents.
@@ -8,8 +8,8 @@
 /// <remarks>
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
-/// <item><description>DocumentModel.Extension<T></description></item>
-/// <item><description>DocumentModel.OfficeArtExtension</description></item>
+/// <item><description>DocumentModel.Drawings.Extension</description></item>
+/// <item><description>DocumentModel.Drawings.OfficeArtExtension</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXOD.OfficeArtExtensionList))]
@@ -19,6 +19,6 @@
 [ChildOf(typeof(DMDO.GroupShapeType))]
 [ChildOf(typeof(DMDO.Shape))]
 [ChildOf(typeof(DMDO.ShapeTree))]
-public class OfficeArtExtensionList : ModelElementCollection<OfficeArtExtension, DXOD.OfficeArtExtensionList, DXD.Extension>
+public class OfficeArtExtensionList : ModelElementCollection<Extension, DXOD.OfficeArtExtensionList, DXD.Extension>
 {
 }

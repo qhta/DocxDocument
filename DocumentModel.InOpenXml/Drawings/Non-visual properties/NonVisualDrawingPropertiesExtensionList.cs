@@ -8,7 +8,6 @@ namespace DocumentModel.Drawings;
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
 /// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtension</description></item>
-/// <item><description>DocumentModel.Drawings.NonVisualDrawingPropertiesExtension<T></description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXD.NonVisualDrawingPropertiesExtensionList))]

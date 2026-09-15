@@ -8,9 +8,8 @@
 /// <item><description>DocumentModel.Drawings.GradientStopList</description></item>
 /// </list>
 /// </remarks>
-[OpenXmlType(typeof(DXD.GradientFill))]
 [DataContract]
-[XmlRoot("GradientFill", Namespace = "DocumentModel.Drawings")]
+[OpenXmlType(typeof(DXD.GradientFill))]
 [ChildOf(typeof(DMD.ChartDrawing.GroupShapeProperties))]
 [ChildOf(typeof(DMD.ChartDrawing.ShapeProperties))]
 [ChildOf(typeof(DMD.ChartDrawings.ShapeProperties))]
@@ -51,5 +50,6 @@ public partial class GradientFill : Fill<DXD.GradientFill>
  /// <summary>
  /// Relative rectangle coordinates.
  /// </summary>
- public RelativeRectangleType? TileRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+ public TileRectangle? TileRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }
+

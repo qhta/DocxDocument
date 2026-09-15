@@ -52,46 +52,46 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.Offset))]
-  public Point2DType? Offset
+  public Offset? Offset
   {
-    get => GetProperty<Point2DType>(ref _Offset, GetBackstageObject()?.Offset);
+    get => GetProperty(ref _Offset, GetBackstageObject()?.Offset);
     set => SetProperty(ref _Offset, value);
   }
-  private Point2DType? _Offset;
+  private Offset? _Offset;
 
   /// <summary>
   ///   Extents (width and height) for the group transformation.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.Extents))]
-  public PositiveSize2DType? Extents
+  public Extents? Extents
   {
-    get => GetProperty<PositiveSize2DType>(ref _Extents, GetBackstageObject()?.Extents);
+    get => GetProperty(ref _Extents, GetBackstageObject()?.Extents);
     set => SetProperty(ref _Extents, value);
   }
-  private PositiveSize2DType? _Extents;
+  private Extents? _Extents;
 
   /// <summary>
   ///   Offset point for child elements within the group.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildOffset))]
-  public Point2DType? ChildOffset
+  public Offset? ChildOffset
   {
-    get => GetProperty<Point2DType>(ref _ChildOffset, GetBackstageObject()?.ChildOffset);
+    get => GetProperty(ref _ChildOffset, GetBackstageObject()?.ChildOffset);
     set => SetProperty(ref _ChildOffset, value);
   }
-  private Point2DType? _ChildOffset;
+  private Offset? _ChildOffset;
 
   /// <summary>
   ///   Extents (width and height) for child elements within the group.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TransformGroup.ChildExtents))]
-  public PositiveSize2DType? ChildExtents
+  public ChildExtents? ChildExtents
   {
-    get => GetProperty<PositiveSize2DType>(ref _ChildExtents, GetBackstageObject()?.ChildExtents);
+    get => GetProperty(ref _ChildExtents, GetBackstageObject()?.ChildExtents);
     set => SetProperty(ref _ChildExtents, value);
   }
-  private PositiveSize2DType? _ChildExtents;
+  private ChildExtents? _ChildExtents;
 }

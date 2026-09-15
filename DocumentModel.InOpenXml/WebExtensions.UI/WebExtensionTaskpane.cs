@@ -33,5 +33,5 @@ public class WebExtensionTaskPane : ModelElement
   /// <summary>
   ///   OfficeArtExtensionList.
   /// </summary>
-  public OfficeArtExtensionList? OfficeArtExtensionList { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public DMD.OfficeArtExtensionList? OfficeArtExtensionList { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
 }

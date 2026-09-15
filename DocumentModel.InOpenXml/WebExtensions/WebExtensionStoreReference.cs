@@ -63,10 +63,10 @@ public class WebExtensionStoreReference : ModelElement<DXO13WE.WebExtensionStore
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtensionStoreReference.OfficeArtExtensionList))]
-  public OfficeArtExtensionList? OfficeArtExtensionList
+  public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
+    get => GetProperty<DMD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
-  private OfficeArtExtensionList? _OfficeArtExtensionList;
+  private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;
 }

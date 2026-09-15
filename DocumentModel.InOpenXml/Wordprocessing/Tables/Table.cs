@@ -7,13 +7,11 @@
 /// <remarks>
 /// Possible child DocumentModel classes:
 /// <list type="bullet">
-/// <item><description>DocumentModel.Wordprocessing.BaseTableProperties<T></description></item>
 /// <item><description>DocumentModel.Wordprocessing.BookmarkEnd</description></item>
 /// <item><description>DocumentModel.Wordprocessing.BookmarkStart</description></item>
 /// <item><description>DocumentModel.Wordprocessing.CommentRangeEnd</description></item>
 /// <item><description>DocumentModel.Wordprocessing.CommentRangeStart</description></item>
 /// <item><description>DocumentModel.Wordprocessing.ContentPart</description></item>
-/// <item><description>DocumentModel.Wordprocessing.CurrentTableProperties<T></description></item>
 /// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictDeletionRangeEnd</description></item>
 /// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictDeletionRangeStart</description></item>
 /// <item><description>DocumentModel.Wordprocessing.CustomXmlConflictInsertionRangeEnd</description></item>

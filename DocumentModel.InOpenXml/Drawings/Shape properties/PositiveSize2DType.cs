@@ -4,9 +4,7 @@ namespace DocumentModel.Drawings;
 ///   Represents a positive 2D size, defined by its length and width.
 /// </summary>
 [OpenXmlType(typeof(DXD.PositiveSize2DType))]
-[DataContract]
-[XmlRoot("PositiveSize2DType", Namespace = "DocumentModel.Drawings")]
-public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
+public partial class PositiveSize2DType<T>: ModelElement<T> where T : DXD.PositiveSize2DType
 {
   /// <summary>
   ///   Length of the extent.
@@ -15,7 +13,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cx))]
   public Int64? Cx
   {
-    get => GetProperty<Int64>(ref _Cx, GetBackstageObject()?.Cx);
+    get => GetProperty(ref _Cx, GetBackstageObject()?.Cx);
     set => SetProperty(ref _Cx, value);
   }
   private Int64? _Cx;
@@ -27,7 +25,7 @@ public partial class PositiveSize2DType: ModelElement<DXD.PositiveSize2DType>
   [OpenXmlProperty(nameof(DXD.PositiveSize2DType.Cy))]
   public Int64? Cy
   {
-    get => GetProperty<Int64>(ref _Cy, GetBackstageObject()?.Cy);
+    get => GetProperty(ref _Cy, GetBackstageObject()?.Cy);
     set => SetProperty(ref _Cy, value);
   }
   private Int64? _Cy;

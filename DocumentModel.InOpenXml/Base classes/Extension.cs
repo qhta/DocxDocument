@@ -1,4 +1,4 @@
-namespace DocumentModel;
+namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents an extension element for adding additional information to other elements.
 /// </summary>

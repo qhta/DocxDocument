@@ -17,7 +17,7 @@
 [DataContract]
 [XmlRoot("WebExtension", Namespace = "DocumentModel.WebExtensions")]
 [ChildOf(typeof(DMD.GraphicData))]
-public class WebExtension : Extension
+public class WebExtension : DMD.Extension
 {
  /// <summary>
  /// Specifies the extension identifier.
@@ -108,10 +108,10 @@ public class WebExtension : Extension
  /// </summary>
  [DataMember]
   [OpenXmlProperty(nameof(DXO13WE.WebExtension.OfficeArtExtensionList))]
- public OfficeArtExtensionList? OfficeArtExtensionList
+ public DMD.OfficeArtExtensionList? OfficeArtExtensionList
  {
    get => GetProperty(ref _OfficeArtExtensionList, GetBackstageObject(),"OfficeArtExtensionList");
    set => SetProperty(ref _OfficeArtExtensionList, value);
  }
- private OfficeArtExtensionList? _OfficeArtExtensionList;
+ private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;
 }

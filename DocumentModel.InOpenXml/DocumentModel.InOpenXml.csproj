@@ -21,8 +21,21 @@
     <Compile Remove="VariantTypes\Enums\**" />
     <EmbeddedResource Remove="VariantTypes\Enums\**" />
     <None Remove="VariantTypes\Enums\**" />
-
   </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj"
+                      OutputItemType="Analyzer"
+                      ReferenceOutputAssembly="false" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <RunAnalyzersDuringBuild>true</RunAnalyzersDuringBuild>
+    <RunAnalyzersDuringLiveAnalysis>true</RunAnalyzersDuringLiveAnalysis>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>obj\Generated</CompilerGeneratedFilesOutputPath>
+  </PropertyGroup>
+
   <ItemGroup>
     <Compile Remove="Base classes\CollectionItem.cs" />
     <Compile Remove="Base classes\INamedModelElement.cs" />
