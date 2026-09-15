@@ -49,7 +49,7 @@
 [ChildOf(typeof(Paragraph))]
 [ChildOf(typeof(RunTrackChangeType))]
 [ChildOf(typeof(SimpleField))]
-public partial class SdtRun: ModelElement<DXW.SdtRun>, IChildItem<Paragraph>, ISdtRunContent, IBidirectionalContent,
+public partial class SdtRun: ModelElement<DXW.SdtRun>, IChildItem<Paragraph>, IBidirectionalContent,
   DMM.IMathArgumentContent
 {
   /// <summary>
@@ -75,4 +75,16 @@ public partial class SdtRun: ModelElement<DXW.SdtRun>, IChildItem<Paragraph>, IS
     set => SetProperty(ref _SdtEndCharProperties, value);
   }
   private SdtEndCharProperties? _SdtEndCharProperties;
+
+  /// <summary>
+  /// Specifies the content of the structured document tag, which can include runs, fields, and other inline-level elements. This property allows for the inclusion of various child elements that define the structure and formatting of the content within the structured document tag.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXW.SdtContentRun))]
+  public SdtContentRun? SdtContent
+  {
+    get => GetProperty<SdtContentRun>(ref _SdtContent, GetBackstageObject()?.SdtContentRun);
+    set => SetProperty(ref _SdtContent, value);
+  }
+  private SdtContentRun? _SdtContent;
 }

@@ -15348,16 +15348,6 @@
             See `https://learn.microsoft.com/en-us/dotnet/api/microsoft.office.interop.word.wdpapersize?view=office-pia` for Office interop details.
             </remarks>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Size10x14">
-            <summary>
-            Specifies a paper size.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Size11x17">
-            <summary>
-            Specifies a paper size.
-            </summary>
-        </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Letter">
             <summary>
             Letter dimensions.
@@ -15368,9 +15358,24 @@
             Small letter dimensions.
             </summary>
         </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Tabloid">
+            <summary>
+            Tabloid dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Ledger">
+            <summary>
+            Ledger dimensions.
+            </summary>
+        </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Legal">
             <summary>
             Legal dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Statement">
+            <summary>
+            Statement dimensions.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Executive">
@@ -15408,49 +15413,9 @@
             B5 dimensions.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.CSheet">
-            <summary>
-            C sheet dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.DSheet">
-            <summary>
-            D sheet dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.ESheet">
-            <summary>
-            E sheet dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldLegalGerman">
-            <summary>
-            German legal fanfold dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldStdGerman">
-            <summary>
-            German standard fanfold dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldUS">
-            <summary>
-            United States fanfold dimensions.
-            </summary>
-        </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Folio">
             <summary>
             Folio dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Ledger">
-            <summary>
-            Ledger dimensions.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Note">
-            <summary>
-            Note dimensions.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Quarto">
@@ -15458,14 +15423,19 @@
             Quarto dimensions.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Statement">
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Size10x14">
             <summary>
-            Statement dimensions.
+            10 x 14 inch paper size.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.Tabloid">
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Size11x17">
             <summary>
-            Tabloid dimensions.
+            11 x 17 inch paper size.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.Note">
+            <summary>
+            Note dimensions.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Envelope9">
@@ -15493,6 +15463,51 @@
             Envelope, size 14.
             </summary>
         </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.CSheet">
+            <summary>
+            C sheet dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.DSheet">
+            <summary>
+            D sheet dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.ESheet">
+            <summary>
+            E sheet dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeDL">
+            <summary>
+            DL envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC5">
+            <summary>
+            C5 envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC3">
+            <summary>
+            C3 envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC4">
+            <summary>
+            C4 envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC6">
+            <summary>
+            C6 envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC65">
+            <summary>
+            C65 envelope.
+            </summary>
+        </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeB4">
             <summary>
             B4 envelope.
@@ -15508,36 +15523,6 @@
             B6 envelope.
             </summary>
         </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC3">
-            <summary>
-            C3 envelope.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC4">
-            <summary>
-            C4 envelope.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC5">
-            <summary>
-            C5 envelope.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC6">
-            <summary>
-            C6 envelope.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeC65">
-            <summary>
-            C65 envelope.
-            </summary>
-        </member>
-        <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeDL">
-            <summary>
-            DL envelope.
-            </summary>
-        </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopeItaly">
             <summary>
             Italian envelope.
@@ -15551,6 +15536,21 @@
         <member name="F:DocumentModel.Wordprocessing.PaperSize.EnvelopePersonal">
             <summary>
             Personal envelope.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldUS">
+            <summary>
+            United States fanfold dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldStdGerman">
+            <summary>
+            German standard fanfold dimensions.
+            </summary>
+        </member>
+        <member name="F:DocumentModel.Wordprocessing.PaperSize.FanfoldLegalGerman">
+            <summary>
+            German legal fanfold dimensions.
             </summary>
         </member>
         <member name="F:DocumentModel.Wordprocessing.PaperSize.Custom">

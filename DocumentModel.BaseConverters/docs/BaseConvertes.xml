@@ -1983,6 +1983,96 @@
             <param name="openXmlType">The target OpenXmlValues type for the created IEnumValue instance. Must be of OpenXml IEnumValue type.</param>
             <returns>A new IEnumValue, or null if the input is null.</returns>
         </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromByteValue(DocumentFormat.OpenXml.ByteValue,System.Type)">
+            <summary>
+            Converts an OpenXml ByteValue to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToByteValue(System.Enum)">
+            <summary>
+            Creates an OpenXml ByteValue from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new ByteValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromUInt16Value(DocumentFormat.OpenXml.UInt16Value,System.Type)">
+            <summary>
+            Converts an OpenXml UInt16Value to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToUInt16Value(System.Enum)">
+            <summary>
+            Creates an OpenXml UInt16Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new UInt16Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromUInt32Value(DocumentFormat.OpenXml.UInt32Value,System.Type)">
+            <summary>
+            Converts an OpenXml UInt32Value to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToUInt32Value(System.Enum)">
+            <summary>
+            Creates an OpenXml UInt32Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new UInt32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromUInt64Value(DocumentFormat.OpenXml.UInt64Value,System.Type)">
+            <summary>
+            Converts an OpenXml UInt64Value to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToUInt64Value(System.Enum)">
+            <summary>
+            Creates an OpenXml UInt64Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new UInt64Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromSByteValue(DocumentFormat.OpenXml.SByteValue,System.Type)">
+            <summary>
+            Converts an OpenXml SByteValue to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToSByteValue(System.Enum)">
+            <summary>
+            Creates an OpenXml SByteValue from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new SByteValue, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromInt16Value(DocumentFormat.OpenXml.Int16Value,System.Type)">
+            <summary>
+            Converts an OpenXml Int16Value to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToInt16Value(System.Enum)">
+            <summary>
+            Creates an OpenXml Int16Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new Int16Value, or null if the input is null.</returns>
+        </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromInt32Value(DocumentFormat.OpenXml.Int32Value,System.Type)">
             <summary>
             Converts an OpenXml Int32Value to Enum.
@@ -1997,6 +2087,21 @@
             </summary>
             <param name="value">The Enum value to convert.</param>
             <returns>A new Int32Value, or null if the input is null.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromInt64Value(DocumentFormat.OpenXml.Int64Value,System.Type)">
+            <summary>
+            Converts an OpenXml Int64Value to Enum.
+            </summary>
+            <param name="openXmlValue">The openXmlValue to convert.</param>
+            <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+            <returns>The Enum value, or null if the element has no content.</returns>
+        </member>
+        <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertToInt64Value(System.Enum)">
+            <summary>
+            Creates an OpenXml Int64Value from an Enum value.
+            </summary>
+            <param name="value">The Enum value to convert.</param>
+            <returns>A new Int64Value, or null if the input is null.</returns>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.ConvertFromValueType(System.ValueType,System.Type)">
             <summary>

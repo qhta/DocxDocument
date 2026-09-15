@@ -291,7 +291,7 @@ public abstract partial class ModelElement
     object? newValue = value;
     if (newValue is string stringValue && stringValue.Length == 0)
       newValue = (string?)null;
-    if (!Equals(field, newValue))
+    //if (!Equals(field, newValue))
     {
       var oldValue = field;
       if (field is IChildItem oldChild && oldChild.Parent == this)

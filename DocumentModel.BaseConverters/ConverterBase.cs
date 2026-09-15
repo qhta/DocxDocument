@@ -324,7 +324,12 @@ public static class ConverterBase
 
 
       }
-      sourceSubType = sourceSubType.BaseType;
+      if (sourceSubType.Name.StartsWith("OpenXmlSimpleValue`"))
+      {
+        sourceSubType = sourceSubType.GenericTypeArguments[0];
+      }
+      else
+        sourceSubType = sourceSubType.BaseType;
     }
     if (TryImplicitConvertFrom(value, targetType, out result))
       return true;
@@ -412,6 +417,20 @@ public static class ConverterBase
     {
       result = source;
       return true;
+    }
+    if (targetType.IsAssignableFrom(sourceType))
+    {
+      result = source;
+      return true;
+    }
+    if (targetType.IsEnum)
+    {
+      if (sourceType.IsEnum || sourceType.IsNumeral())
+      {
+        result = Enum.ToObject(targetType, source);
+        return true;
+      }
+      return false;
     }
     var methods = sourceType.GetMethods(BindingFlags.Public | BindingFlags.Static)
       .Concat(targetType.GetMethods(BindingFlags.Public | BindingFlags.Static)).ToArray();

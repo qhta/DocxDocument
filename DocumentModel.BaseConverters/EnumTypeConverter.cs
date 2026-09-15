@@ -10,7 +10,14 @@ public static partial class EnumTypeConverter
     new(typeof(ValueType), nameof(ConvertFromValueType), nameof(ConvertToValueType)),
     new(typeof(DX.EnumValue<>), nameof(ConvertFromEnumValue), nameof(ConvertToEnumValue)),
     new(typeof(DX.IEnumValue), nameof(ConvertFromIEnumValue), nameof(ConvertToIEnumValue)),
+    new(typeof(DX.ByteValue), nameof(ConvertFromByteValue), nameof(ConvertToByteValue)),
+    new(typeof(DX.UInt16Value), nameof(ConvertFromUInt16Value), nameof(ConvertToUInt16Value)),
+    new(typeof(DX.UInt32Value), nameof(ConvertFromUInt32Value), nameof(ConvertToUInt32Value)),
+    new(typeof(DX.UInt64Value), nameof(ConvertFromUInt64Value), nameof(ConvertToUInt64Value)),
+    new(typeof(DX.SByteValue), nameof(ConvertFromSByteValue), nameof(ConvertToSByteValue)),
+    new(typeof(DX.Int16Value), nameof(ConvertFromInt16Value), nameof(ConvertToInt16Value)),
     new(typeof(DX.Int32Value), nameof(ConvertFromInt32Value), nameof(ConvertToInt32Value)),
+    new(typeof(DX.Int64Value), nameof(ConvertFromInt64Value), nameof(ConvertToInt64Value)),
     new(typeof(string), nameof(ConvertFromString), nameof(ConvertToString)),
     new(typeof(DX.OpenXmlLeafTextElement), nameof(ConvertFromOpenXmlLeafTextElement), nameof(ConvertToOpenXmlLeafTextElement)),
     new(typeof(DX.OpenXmlLeafElement), nameof(ConvertFromOpenXmlLeafElement), nameof(ConvertToOpenXmlLeafElement)),
@@ -328,6 +335,216 @@ public static partial class EnumTypeConverter
 
   #endregion
 
+  #region ByteValue conversion.
+
+  /// <summary>
+  /// Converts an OpenXml ByteValue to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromByteValue(DX.ByteValue? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml ByteValue from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new ByteValue, or null if the input is null.</returns>
+  private static DX.ByteValue? ConvertToByteValue(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.ByteValue(Convert.ToByte(value));
+    return result;
+  }
+
+  #endregion
+
+  #region UInt16Value conversion.
+
+  /// <summary>
+  /// Converts an OpenXml UInt16Value to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromUInt16Value(DX.UInt16Value? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml UInt16Value from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new UInt16Value, or null if the input is null.</returns>
+  private static DX.UInt16Value? ConvertToUInt16Value(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.UInt16Value(Convert.ToUInt16(value));
+    return result;
+  }
+
+  #endregion
+
+  #region UInt32Value conversion.
+
+  /// <summary>
+  /// Converts an OpenXml UInt32Value to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromUInt32Value(DX.UInt32Value? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml UInt32Value from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new UInt32Value, or null if the input is null.</returns>
+  private static DX.UInt32Value? ConvertToUInt32Value(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.UInt32Value(Convert.ToUInt32(value));
+    return result;
+  }
+
+  #endregion
+
+  #region UInt64Value conversion.
+
+  /// <summary>
+  /// Converts an OpenXml UInt64Value to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromUInt64Value(DX.UInt64Value? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml UInt64Value from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new UInt64Value, or null if the input is null.</returns>
+  private static DX.UInt64Value? ConvertToUInt64Value(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.UInt64Value(Convert.ToUInt64(value));
+    return result;
+  }
+
+  #endregion
+
+  #region SByteValue conversion.
+
+  /// <summary>
+  /// Converts an OpenXml SByteValue to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromSByteValue(DX.SByteValue? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml SByteValue from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new SByteValue, or null if the input is null.</returns>
+  private static DX.SByteValue? ConvertToSByteValue(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.SByteValue(Convert.ToSByte(value));
+    return result;
+  }
+
+  #endregion
+
+  #region Int16Value conversion.
+
+  /// <summary>
+  /// Converts an OpenXml Int16Value to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromInt16Value(DX.Int16Value? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml Int16Value from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new Int16Value, or null if the input is null.</returns>
+  private static DX.Int16Value? ConvertToInt16Value(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.Int16Value(Convert.ToInt16(value));
+    return result;
+  }
+
+  #endregion
+
   #region Int32Value conversion.
 
   /// <summary>
@@ -358,6 +575,42 @@ public static partial class EnumTypeConverter
     if (value == null) return null;
 
     var result = new DX.Int32Value(Convert.ToInt32(value));
+    return result;
+  }
+
+  #endregion
+
+
+  #region Int64Value conversion.
+
+  /// <summary>
+  /// Converts an OpenXml Int64Value to Enum.
+  /// </summary>
+  /// <param name="openXmlValue">The openXmlValue to convert.</param>
+  /// <param name="modelEnumType">The target model type for the conversion. It must be an enum type</param>
+  /// <returns>The Enum value, or null if the element has no content.</returns>
+  private static Enum? ConvertFromInt64Value(DX.Int64Value? openXmlValue, Type modelEnumType)
+  {
+    if (openXmlValue == null) return null;
+
+    if (!modelEnumType.IsEnum)
+      throw new InvalidOperationException($"Target model type {modelEnumType.Name} is not an enum.");
+
+    var intValue = openXmlValue.Value;
+
+    return (Enum)Enum.ToObject(modelEnumType, intValue);
+  }
+
+  /// <summary>
+  /// Creates an OpenXml Int64Value from an Enum value.
+  /// </summary>
+  /// <param name="value">The Enum value to convert.</param>
+  /// <returns>A new Int64Value, or null if the input is null.</returns>
+  private static DX.Int64Value? ConvertToInt64Value(Enum? value)
+  {
+    if (value == null) return null;
+
+    var result = new DX.Int64Value(Convert.ToInt64(value));
     return result;
   }
 

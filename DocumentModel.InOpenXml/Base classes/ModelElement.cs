@@ -492,6 +492,7 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   /// <returns>True if all public properties are null or empty; otherwise, false.</returns>
   public virtual bool IsEmpty()
   {
+    return false;
     foreach (var modelPropertyInfo in this.GetType().GetModelPropertiesInfo().Properties)
     {
       if (modelPropertyInfo.IsDataMember || modelPropertyInfo.IsContentProperty)

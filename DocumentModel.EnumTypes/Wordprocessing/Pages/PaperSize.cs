@@ -9,171 +9,171 @@ namespace DocumentModel.Wordprocessing;
 public enum PaperSize
 {
   /// <summary>
-  /// Specifies a paper size.
-  /// </summary>
-  Size10x14 = 0,
-  /// <summary>
-  /// Specifies a paper size.
-  /// </summary>
-  Size11x17 = 1,
-  /// <summary>
   /// Letter dimensions.
   /// </summary>
-  Letter = 2,
+  Letter = 1,
   /// <summary>
   /// Small letter dimensions.
   /// </summary>
-  LetterSmall = 3,
-  /// <summary>
-  /// Legal dimensions.
-  /// </summary>
-  Legal = 4,
-  /// <summary>
-  /// Executive dimensions.
-  /// </summary>
-  Executive = 5,
-  /// <summary>
-  /// A3 dimensions.
-  /// </summary>
-  A3 = 6,
-  /// <summary>
-  /// A4 dimensions.
-  /// </summary>
-  A4 = 7,
-  /// <summary>
-  /// Small A4 dimensions.
-  /// </summary>
-  A4Small = 8,
-  /// <summary>
-  /// A5 dimensions.
-  /// </summary>
-  A5 = 9,
-  /// <summary>
-  /// B4 dimensions.
-  /// </summary>
-  B4 = 10,
-  /// <summary>
-  /// B5 dimensions.
-  /// </summary>
-  B5 = 11,
-  /// <summary>
-  /// C sheet dimensions.
-  /// </summary>
-  CSheet = 12,
-  /// <summary>
-  /// D sheet dimensions.
-  /// </summary>
-  DSheet = 13,
-  /// <summary>
-  /// E sheet dimensions.
-  /// </summary>
-  ESheet = 14,
-  /// <summary>
-  /// German legal fanfold dimensions.
-  /// </summary>
-  FanfoldLegalGerman = 15,
-  /// <summary>
-  /// German standard fanfold dimensions.
-  /// </summary>
-  FanfoldStdGerman = 16,
-  /// <summary>
-  /// United States fanfold dimensions.
-  /// </summary>
-  FanfoldUS = 17,
-  /// <summary>
-  /// Folio dimensions.
-  /// </summary>
-  Folio = 18,
-  /// <summary>
-  /// Ledger dimensions.
-  /// </summary>
-  Ledger = 19,
-  /// <summary>
-  /// Note dimensions.
-  /// </summary>
-  Note = 20,
-  /// <summary>
-  /// Quarto dimensions.
-  /// </summary>
-  Quarto = 21,
-  /// <summary>
-  /// Statement dimensions.
-  /// </summary>
-  Statement = 22,
+  LetterSmall = 2,
   /// <summary>
   /// Tabloid dimensions.
   /// </summary>
-  Tabloid = 23,
+  Tabloid = 3,
+  /// <summary>
+  /// Ledger dimensions.
+  /// </summary>
+  Ledger = 4,
+  /// <summary>
+  /// Legal dimensions.
+  /// </summary>
+  Legal = 5,
+  /// <summary>
+  /// Statement dimensions.
+  /// </summary>
+  Statement = 6,
+  /// <summary>
+  /// Executive dimensions.
+  /// </summary>
+  Executive = 7,
+  /// <summary>
+  /// A3 dimensions.
+  /// </summary>
+  A3 = 8,
+  /// <summary>
+  /// A4 dimensions.
+  /// </summary>
+  A4 = 9,
+  /// <summary>
+  /// Small A4 dimensions.
+  /// </summary>
+  A4Small = 10,
+  /// <summary>
+  /// A5 dimensions.
+  /// </summary>
+  A5 = 11,
+  /// <summary>
+  /// B4 dimensions.
+  /// </summary>
+  B4 = 12,
+  /// <summary>
+  /// B5 dimensions.
+  /// </summary>
+  B5 = 13,
+  /// <summary>
+  /// Folio dimensions.
+  /// </summary>
+  Folio = 14,
+  /// <summary>
+  /// Quarto dimensions.
+  /// </summary>
+  Quarto = 15,
+  /// <summary>
+  /// 10 x 14 inch paper size.
+  /// </summary>
+  Size10x14 = 16,
+  /// <summary>
+  /// 11 x 17 inch paper size.
+  /// </summary>
+  Size11x17 = 17,
+  /// <summary>
+  /// Note dimensions.
+  /// </summary>
+  Note = 18,
   /// <summary>
   /// Envelope, size 9.
   /// </summary>
-  Envelope9 = 24,
+  Envelope9 = 19,
   /// <summary>
   /// Legal envelope, size 10.
   /// </summary>
-  Envelope10 = 25,
+  Envelope10 = 20,
   /// <summary>
   /// Envelope, size 11.
   /// </summary>
-  Envelope11 = 26,
+  Envelope11 = 21,
   /// <summary>
   /// Envelope, size 12.
   /// </summary>
-  Envelope12 = 27,
+  Envelope12 = 22,
   /// <summary>
   /// Envelope, size 14.
   /// </summary>
-  Envelope14 = 28,
+  Envelope14 = 23,
   /// <summary>
-  /// B4 envelope.
+  /// C sheet dimensions.
   /// </summary>
-  EnvelopeB4 = 29,
+  CSheet = 24,
   /// <summary>
-  /// B5 envelope.
+  /// D sheet dimensions.
   /// </summary>
-  EnvelopeB5 = 30,
+  DSheet = 25,
   /// <summary>
-  /// B6 envelope.
+  /// E sheet dimensions.
   /// </summary>
-  EnvelopeB6 = 31,
-  /// <summary>
-  /// C3 envelope.
-  /// </summary>
-  EnvelopeC3 = 32,
-  /// <summary>
-  /// C4 envelope.
-  /// </summary>
-  EnvelopeC4 = 33,
-  /// <summary>
-  /// C5 envelope.
-  /// </summary>
-  EnvelopeC5 = 34,
-  /// <summary>
-  /// C6 envelope.
-  /// </summary>
-  EnvelopeC6 = 35,
-  /// <summary>
-  /// C65 envelope.
-  /// </summary>
-  EnvelopeC65 = 36,
+  ESheet = 26,
   /// <summary>
   /// DL envelope.
   /// </summary>
-  EnvelopeDL = 37,
+  EnvelopeDL = 27,
+  /// <summary>
+  /// C5 envelope.
+  /// </summary>
+  EnvelopeC5 = 28,
+  /// <summary>
+  /// C3 envelope.
+  /// </summary>
+  EnvelopeC3 = 29,
+  /// <summary>
+  /// C4 envelope.
+  /// </summary>
+  EnvelopeC4 = 30,
+  /// <summary>
+  /// C6 envelope.
+  /// </summary>
+  EnvelopeC6 = 31,
+  /// <summary>
+  /// C65 envelope.
+  /// </summary>
+  EnvelopeC65 = 32,
+  /// <summary>
+  /// B4 envelope.
+  /// </summary>
+  EnvelopeB4 = 33,
+  /// <summary>
+  /// B5 envelope.
+  /// </summary>
+  EnvelopeB5 = 34,
+  /// <summary>
+  /// B6 envelope.
+  /// </summary>
+  EnvelopeB6 = 35,
   /// <summary>
   /// Italian envelope.
   /// </summary>
-  EnvelopeItaly = 38,
+  EnvelopeItaly = 36,
   /// <summary>
   /// Monarch envelope.
   /// </summary>
-  EnvelopeMonarch = 39,
+  EnvelopeMonarch = 37,
   /// <summary>
   /// Personal envelope.
   /// </summary>
-  EnvelopePersonal = 40,
+  EnvelopePersonal = 38,
+  /// <summary>
+  /// United States fanfold dimensions.
+  /// </summary>
+  FanfoldUS = 39,
+  /// <summary>
+  /// German standard fanfold dimensions.
+  /// </summary>
+  FanfoldStdGerman = 40,
+  /// <summary>
+  /// German legal fanfold dimensions.
+  /// </summary>
+  FanfoldLegalGerman = 41,
   /// <summary>
   /// Custom paper size.
   /// </summary>
-  Custom = 41
+  Custom = 256
 }

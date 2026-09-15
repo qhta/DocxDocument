@@ -18,6 +18,18 @@
 [ChildOf(typeof(SdtRow))]
 [ChildOf(typeof(SdtRun))]
 [ChildOf(typeof(SdtRunRuby))]
-public class SdtEndCharProperties : RunProperties
+public class SdtEndCharProperties : ModelElement<DXW.SdtEndCharProperties>
 {
+  /// <summary>
+  /// Gets or sets the run properties applied to the end character of the structured document tag (SDT).
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXW.RunProperties))]
+  public RunProperties? RunProperties
+  {
+    get => GetElement<RunProperties, DXW.RunProperties>(ref _RunProperties, GetBackstageObject());
+    set => SetProperty(ref _RunProperties, value);
+  }
+
+  private RunProperties? _RunProperties;
 }

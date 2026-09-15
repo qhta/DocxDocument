@@ -256,15 +256,16 @@ public static class SimpleValueConverter
       result = value;
       return true;
     }
-
-    if (BaseTypeMappings.TryGetValue(targetType, out var newSourceType))
+    if (ConverterBase.TryImplicitConvertFrom(value, targetType, out var newValue))
     {
-      if (ConverterBase.TryImplicitConvertFrom(value, targetType, out var newValue))
-      {
-        result = newValue;
-        return true;
-      }
+      result = newValue;
+      return true;
     }
+    //if (BaseTypeMappings.TryGetValue(targetType, out var newValue2))
+    //{
+    //  result = newValue2;
+    //  return true;
+    //}
     return ConverterBase.TryConvertFrom(value, targetType, ConversionFromMap, out result);
   }
 

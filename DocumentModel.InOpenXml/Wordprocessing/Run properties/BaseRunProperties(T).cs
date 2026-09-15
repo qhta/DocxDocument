@@ -370,7 +370,6 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
-  [NotMapped]
   [OpenXmlElement(typeof(DXW.Languages))]
   [MultiCategory("Languages and proofing")]
   public Languages? Languages
@@ -391,6 +390,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
     {
       if (Languages == null) Languages = new Languages();
       Languages.Val = value;
+      SetProperty(ref _Languages, Languages, nameof(Languages));
     }
   }
 
@@ -405,6 +405,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
     {
       if (Languages == null) Languages = new Languages();
       Languages.EastAsia = value;
+      SetProperty(ref _Languages, Languages, nameof(Languages));
     }
   }
 
@@ -419,6 +420,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
     {
       if (Languages == null) Languages = new Languages();
       Languages.Bidi = value;
+      SetProperty(ref _Languages, Languages, nameof(Languages));
     }
   }
 
