@@ -14,16 +14,16 @@
 [ChildOf(typeof(ImageProperties))]
 public partial class ImageLayer : ModelElementCollection<ImageEffect, DXO10D.ImageLayer, DXO10D.ImageEffect>
 {
- /// <summary>
- /// Embedded image relationship ID.
- /// </summary>
- public string? Embed { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
- /// <summary>
- /// Name of the image layer.
- /// </summary>
- public string? Name { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
- /// <summary>
- /// List of image effects applied to the image layer.
- /// </summary>
- public ExtensionList? ExtensionList { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  /// <summary>
+  /// Embedded image relationship ID.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXO10D.ImageLayer.Embed))]
+  public string? Embed
+  {
+    get => GetProperty(ref _Embed, GetBackstageObject(), "Embed");
+    set => SetProperty(ref _Embed, value, "Embed");
+  }
+  private string? _Embed;
+
 }

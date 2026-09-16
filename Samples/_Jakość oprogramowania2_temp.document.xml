@@ -4587,9 +4587,9 @@
                       <a:extLst>
                         <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                           <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                            <a14:imgLayer>
+                            <a14:imgLayer r:embed="rId28">
                               <a14:imgEffect>
-                                <a14:saturation />
+                                <a14:saturation sat="0" />
                               </a14:imgEffect>
                             </a14:imgLayer>
                           </a14:imgProps>
@@ -15455,9 +15455,9 @@
                             <a:extLst>
                               <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                                 <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a14:imgLayer>
+                                  <a14:imgLayer r:embed="rId41">
                                     <a14:imgEffect>
-                                      <a14:saturation />
+                                      <a14:saturation sat="0" />
                                     </a14:imgEffect>
                                   </a14:imgLayer>
                                 </a14:imgProps>
@@ -15500,9 +15500,9 @@
                             <a:extLst>
                               <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                                 <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a14:imgLayer>
+                                  <a14:imgLayer r:embed="rId43">
                                     <a14:imgEffect>
-                                      <a14:saturation />
+                                      <a14:saturation sat="0" />
                                     </a14:imgEffect>
                                   </a14:imgLayer>
                                 </a14:imgProps>
@@ -15545,9 +15545,9 @@
                             <a:extLst>
                               <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                                 <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a14:imgLayer>
+                                  <a14:imgLayer r:embed="rId45">
                                     <a14:imgEffect>
-                                      <a14:saturation />
+                                      <a14:saturation sat="0" />
                                     </a14:imgEffect>
                                   </a14:imgLayer>
                                 </a14:imgProps>
@@ -30572,12 +30572,12 @@
                       <a:extLst>
                         <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                           <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                            <a14:imgLayer>
+                            <a14:imgLayer r:embed="rId60">
                               <a14:imgEffect>
                                 <a14:sharpenSoften amount="50000" />
                               </a14:imgEffect>
                               <a14:imgEffect>
-                                <a14:saturation />
+                                <a14:saturation sat="0" />
                               </a14:imgEffect>
                             </a14:imgLayer>
                           </a14:imgProps>
@@ -30729,9 +30729,9 @@
                       <a:extLst>
                         <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                           <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                            <a14:imgLayer>
+                            <a14:imgLayer r:embed="rId62">
                               <a14:imgEffect>
-                                <a14:saturation />
+                                <a14:saturation sat="0" />
                               </a14:imgEffect>
                             </a14:imgLayer>
                           </a14:imgProps>
@@ -58239,9 +58239,9 @@
                             <a:extLst>
                               <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                                 <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                                  <a14:imgLayer>
+                                  <a14:imgLayer r:embed="rId45">
                                     <a14:imgEffect>
-                                      <a14:saturation />
+                                      <a14:saturation sat="0" />
                                     </a14:imgEffect>
                                   </a14:imgLayer>
                                 </a14:imgProps>
@@ -92741,9 +92741,9 @@
                       <a:extLst>
                         <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                           <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                            <a14:imgLayer>
+                            <a14:imgLayer r:embed="rId148">
                               <a14:imgEffect>
-                                <a14:saturation />
+                                <a14:saturation sat="0" />
                               </a14:imgEffect>
                             </a14:imgLayer>
                           </a14:imgProps>
@@ -152573,9 +152573,9 @@
                       <a:extLst>
                         <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                           <a14:imgProps xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
-                            <a14:imgLayer>
+                            <a14:imgLayer r:embed="rId420">
                               <a14:imgEffect>
-                                <a14:saturation />
+                                <a14:saturation sat="0" />
                               </a14:imgEffect>
                             </a14:imgLayer>
                           </a14:imgProps>

@@ -3679,7 +3679,7 @@
                   <extensionList>
                     <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                       <imageProperties>
-                        <imageLayer>
+                        <imageLayer embed="rId28">
                           <d:ImageEffect saturation="0%" />
                         </imageLayer>
                       </imageProperties>
@@ -12186,7 +12186,7 @@
                         <extensionList>
                           <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                             <imageProperties>
-                              <imageLayer>
+                              <imageLayer embed="rId41">
                                 <d:ImageEffect saturation="0%" />
                               </imageLayer>
                             </imageProperties>
@@ -12223,7 +12223,7 @@
                         <extensionList>
                           <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                             <imageProperties>
-                              <imageLayer>
+                              <imageLayer embed="rId43">
                                 <d:ImageEffect saturation="0%" />
                               </imageLayer>
                             </imageProperties>
@@ -12260,7 +12260,7 @@
                         <extensionList>
                           <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                             <imageProperties>
-                              <imageLayer>
+                              <imageLayer embed="rId45">
                                 <d:ImageEffect saturation="0%" />
                               </imageLayer>
                             </imageProperties>
@@ -23482,7 +23482,7 @@
                   <extensionList>
                     <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                       <imageProperties>
-                        <imageLayer>
+                        <imageLayer embed="rId60">
                           <d:ImageEffect sharpenSoften="50000" />
                           <d:ImageEffect saturation="0%" />
                         </imageLayer>
@@ -23613,7 +23613,7 @@
                   <extensionList>
                     <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                       <imageProperties>
-                        <imageLayer>
+                        <imageLayer embed="rId62">
                           <d:ImageEffect saturation="0%" />
                         </imageLayer>
                       </imageProperties>
@@ -46438,7 +46438,7 @@
                         <extensionList>
                           <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                             <imageProperties>
-                              <imageLayer>
+                              <imageLayer embed="rId45">
                                 <d:ImageEffect saturation="0%" />
                               </imageLayer>
                             </imageProperties>
@@ -74613,7 +74613,7 @@
                   <extensionList>
                     <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                       <imageProperties>
-                        <imageLayer>
+                        <imageLayer embed="rId148">
                           <d:ImageEffect saturation="0%" />
                         </imageLayer>
                       </imageProperties>
@@ -120920,7 +120920,7 @@
                   <extensionList>
                     <d:BlipExtension uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
                       <imageProperties>
-                        <imageLayer>
+                        <imageLayer embed="rId420">
                           <d:ImageEffect saturation="0%" />
                         </imageLayer>
                       </imageProperties>

@@ -6,6 +6,7 @@
 /// Conversion to/from double and single precision floating-point types involves scaling by 100 to support fractional percentages.
 /// </summary>
 [DataContract]
+[SimpleType]
 [JsonConverter(typeof(PercentageJsonConverter))]
 public readonly partial struct Percentage : IEquatable<Percentage>, IComparable<Percentage>, IComparable<object>, IPercentage
 {
