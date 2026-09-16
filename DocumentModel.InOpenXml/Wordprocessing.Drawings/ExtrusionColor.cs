@@ -35,8 +35,9 @@ public partial class ExtrusionColor: ModelElement<DXO10W.ExtrusionColor>
   [OpenXmlElement(typeof(DXD.SchemeColor))]
   public SchemeColor? SchemeColor
   {
-    get => GetProperty<SchemeColor>(ref _SchemeColor, GetBackstageObject()?.SchemeColor);
+    get => GetProperty(ref _SchemeColor, GetBackstageObject()?.SchemeColor);
     set => SetProperty(ref _SchemeColor, value);
   }
   private SchemeColor? _SchemeColor;
 }
+

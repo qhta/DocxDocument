@@ -41,7 +41,7 @@ public partial class BorderBox: ModelElement<DXM.BorderBox>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.BorderBox.BorderBoxProperties))]
   public BorderBoxProperties? BorderBoxProperties
   {
-    get => GetProperty<BorderBoxProperties>(ref _BorderBoxProperties, GetBackstageObject()?.BorderBoxProperties);
+    get => GetProperty(ref _BorderBoxProperties, GetBackstageObject()?.BorderBoxProperties);
     set => SetProperty(ref _BorderBoxProperties, value);
   }
   private BorderBoxProperties? _BorderBoxProperties;
@@ -53,8 +53,9 @@ public partial class BorderBox: ModelElement<DXM.BorderBox>, ICommonMathContent
   [OpenXmlProperty(nameof(DXM.BorderBox.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
+    get => GetProperty(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
 }
+

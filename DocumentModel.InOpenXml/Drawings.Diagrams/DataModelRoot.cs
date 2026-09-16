@@ -26,7 +26,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.PointList))]
   public PointList? PointList
   {
-    get => GetProperty<PointList>(ref _PointList, GetBackstageObject()?.PointList);
+    get => GetProperty(ref _PointList, GetBackstageObject()?.PointList);
     set => SetProperty(ref _PointList, value);
   }
   private PointList? _PointList;
@@ -38,7 +38,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.ConnectionList))]
   public ConnectionList? ConnectionList
   {
-    get => GetProperty<ConnectionList>(ref _ConnectionList, GetBackstageObject()?.ConnectionList);
+    get => GetProperty(ref _ConnectionList, GetBackstageObject()?.ConnectionList);
     set => SetProperty(ref _ConnectionList, value);
   }
   private ConnectionList? _ConnectionList;
@@ -50,7 +50,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Background))]
   public Background? Background
   {
-    get => GetProperty<Background>(ref _Background, GetBackstageObject()?.Background);
+    get => GetProperty(ref _Background, GetBackstageObject()?.Background);
     set => SetProperty(ref _Background, value);
   }
   private Background? _Background;
@@ -62,7 +62,7 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.Whole))]
   public Whole? Whole
   {
-    get => GetProperty<Whole>(ref _Whole, GetBackstageObject()?.Whole);
+    get => GetProperty(ref _Whole, GetBackstageObject()?.Whole);
     set => SetProperty(ref _Whole, value);
   }
   private Whole? _Whole;
@@ -74,8 +74,9 @@ public partial class DataModelRoot: ModelElement<DXDD.DataModelRoot>
   [OpenXmlProperty(nameof(DXDD.DataModelRoot.DataModelExtensionList))]
   public DataModelExtensionList? DataModelExtensionList
   {
-    get => GetProperty<DataModelExtensionList>(ref _DataModelExtensionList, GetBackstageObject()?.DataModelExtensionList);
+    get => GetProperty(ref _DataModelExtensionList, GetBackstageObject()?.DataModelExtensionList);
     set => SetProperty(ref _DataModelExtensionList, value);
   }
   private DataModelExtensionList? _DataModelExtensionList;
 }
+

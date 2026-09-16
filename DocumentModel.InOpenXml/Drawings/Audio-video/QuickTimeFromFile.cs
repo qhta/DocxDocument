@@ -33,8 +33,9 @@ public partial class QuickTimeFromFile: ModelElement<DXD.QuickTimeFromFile>
   [OpenXmlProperty(nameof(DXD.QuickTimeFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }
+

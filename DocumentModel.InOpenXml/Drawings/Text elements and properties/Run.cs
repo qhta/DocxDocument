@@ -22,7 +22,7 @@ public partial class Run: ModelElement<DXD.Run>
   [OpenXmlProperty(nameof(DXD.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageObject()?.RunProperties);
+    get => GetProperty(ref _RunProperties, GetBackstageObject()?.RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
@@ -39,3 +39,4 @@ public partial class Run: ModelElement<DXD.Run>
   }
   private string? _Text;
 }
+

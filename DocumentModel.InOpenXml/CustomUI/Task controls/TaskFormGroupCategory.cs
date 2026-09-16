@@ -126,7 +126,7 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroupCategory.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -167,3 +167,4 @@ public partial class TaskFormGroupCategory: ModelElement<DXO10CUI.TaskFormGroupC
   }
   private String? _GetLabel;
 }
+

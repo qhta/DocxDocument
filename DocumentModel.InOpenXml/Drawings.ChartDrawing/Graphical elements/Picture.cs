@@ -38,7 +38,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   [OpenXmlProperty(nameof(DXDCD.Picture.Published))]
   public bool? Published
   {
-    get => GetProperty<bool>(ref _Published, GetBackstageObject()?.Published);
+    get => GetProperty(ref _Published, GetBackstageObject()?.Published);
     set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
@@ -92,3 +92,4 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   }
   private ShapeProperties? _ShapeProperties;
 }
+

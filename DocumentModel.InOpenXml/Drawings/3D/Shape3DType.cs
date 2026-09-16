@@ -37,7 +37,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.Z))]
   public Int64? Z
   {
-    get => GetProperty<Int64>(ref _Z, GetBackstageObject()?.Z);
+    get => GetProperty(ref _Z, GetBackstageObject()?.Z);
     set => SetProperty(ref _Z, value);
   }
   private Int64? _Z;
@@ -49,7 +49,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionHeight))]
   public Int64? ExtrusionHeight
   {
-    get => GetProperty<Int64>(ref _ExtrusionHeight, GetBackstageObject()?.ExtrusionHeight);
+    get => GetProperty(ref _ExtrusionHeight, GetBackstageObject()?.ExtrusionHeight);
     set => SetProperty(ref _ExtrusionHeight, value);
   }
   private Int64? _ExtrusionHeight;
@@ -61,7 +61,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourWidth))]
   public Int64? ContourWidth
   {
-    get => GetProperty<Int64>(ref _ContourWidth, GetBackstageObject()?.ContourWidth);
+    get => GetProperty(ref _ContourWidth, GetBackstageObject()?.ContourWidth);
     set => SetProperty(ref _ContourWidth, value);
   }
   private Int64? _ContourWidth;
@@ -73,7 +73,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.PresetMaterial))]
   public PresetMaterial? PresetMaterial
   {
-    get => GetProperty<PresetMaterial>(ref _PresetMaterial, GetBackstageObject()?.PresetMaterial);
+    get => GetProperty(ref _PresetMaterial, GetBackstageObject()?.PresetMaterial);
     set => SetProperty(ref _PresetMaterial, value);
   }
   private PresetMaterial? _PresetMaterial;
@@ -85,7 +85,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelTop))]
   public Bevel? BevelTop
   {
-    get => GetProperty<Bevel>(ref _BevelTop, GetBackstageObject()?.BevelTop);
+    get => GetProperty(ref _BevelTop, GetBackstageObject()?.BevelTop);
     set => SetProperty(ref _BevelTop, value);
   }
   private Bevel? _BevelTop;
@@ -97,7 +97,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.BevelBottom))]
   public Bevel? BevelBottom
   {
-    get => GetProperty<Bevel>(ref _BevelBottom, GetBackstageObject()?.BevelBottom);
+    get => GetProperty(ref _BevelBottom, GetBackstageObject()?.BevelBottom);
     set => SetProperty(ref _BevelBottom, value);
   }
   private Bevel? _BevelBottom;
@@ -109,7 +109,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtrusionColor))]
   public ExtrusionColor? ExtrusionColor
   {
-    get => GetProperty<ExtrusionColor>(ref _ExtrusionColor, GetBackstageObject()?.ExtrusionColor);
+    get => GetProperty(ref _ExtrusionColor, GetBackstageObject()?.ExtrusionColor);
     set => SetProperty(ref _ExtrusionColor, value);
   }
   private ExtrusionColor? _ExtrusionColor;
@@ -121,7 +121,7 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.ContourColor))]
   public ContourColor? ContourColor
   {
-    get => GetProperty<ContourColor>(ref _ContourColor, GetBackstageObject()?.ContourColor);
+    get => GetProperty(ref _ContourColor, GetBackstageObject()?.ContourColor);
     set => SetProperty(ref _ContourColor, value);
   }
   private ContourColor? _ContourColor;
@@ -133,8 +133,9 @@ public partial class Shape3DType: ModelElement<DXD.Shape3DType>
   [OpenXmlProperty(nameof(DXD.Shape3DType.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }
+

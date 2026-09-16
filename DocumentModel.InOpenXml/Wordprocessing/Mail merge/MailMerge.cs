@@ -39,7 +39,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.MainDocumentType))]
   public MailMergeDocument? MainDocumentType
   {
-    get => GetProperty<MailMergeDocument>(ref _MainDocumentType, GetBackstageObject()?.MainDocumentType);
+    get => GetProperty(ref _MainDocumentType, GetBackstageObject()?.MainDocumentType);
     set => SetProperty(ref _MainDocumentType, value);
   }
   private MailMergeDocument? _MainDocumentType;
@@ -51,7 +51,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.LinkToQuery))]
   public bool? LinkToQuery
   {
-    get => GetProperty<bool>(ref _LinkToQuery, GetBackstageObject()?.LinkToQuery);
+    get => GetProperty(ref _LinkToQuery, GetBackstageObject()?.LinkToQuery);
     set => SetProperty(ref _LinkToQuery, value);
   }
   private bool? _LinkToQuery;
@@ -63,7 +63,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataType))]
   public MailMergeData? DataType
   {
-    get => GetProperty<MailMergeData>(ref _DataType, GetBackstageObject()?.DataType);
+    get => GetProperty(ref _DataType, GetBackstageObject()?.DataType);
     set => SetProperty(ref _DataType, value);
   }
   private MailMergeData? _DataType;
@@ -99,7 +99,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceReference))]
   public DataSourceReference? DataSourceReference
   {
-    get => GetProperty<DataSourceReference>(ref _DataSourceReference, GetBackstageObject()?.DataSourceReference);
+    get => GetProperty(ref _DataSourceReference, GetBackstageObject()?.DataSourceReference);
     set => SetProperty(ref _DataSourceReference, value);
   }
   private DataSourceReference? _DataSourceReference;
@@ -111,7 +111,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.HeaderSource))]
   public HeaderSource? HeaderSource
   {
-    get => GetProperty<HeaderSource>(ref _HeaderSource, GetBackstageObject()?.HeaderSource);
+    get => GetProperty(ref _HeaderSource, GetBackstageObject()?.HeaderSource);
     set => SetProperty(ref _HeaderSource, value);
   }
   private HeaderSource? _HeaderSource;
@@ -123,7 +123,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DoNotSuppressBlankLines))]
   public bool? DoNotSuppressBlankLines
   {
-    get => GetProperty<bool>(ref _DoNotSuppressBlankLines, GetBackstageObject()?.DoNotSuppressBlankLines);
+    get => GetProperty(ref _DoNotSuppressBlankLines, GetBackstageObject()?.DoNotSuppressBlankLines);
     set => SetProperty(ref _DoNotSuppressBlankLines, value);
   }
   private bool? _DoNotSuppressBlankLines;
@@ -135,7 +135,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.Destination))]
   public MailMergeDestination? Destination
   {
-    get => GetProperty<MailMergeDestination>(ref _Destination, GetBackstageObject()?.Destination);
+    get => GetProperty(ref _Destination, GetBackstageObject()?.Destination);
     set => SetProperty(ref _Destination, value);
   }
   private MailMergeDestination? _Destination;
@@ -171,7 +171,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.MailAsAttachment))]
   public bool? MailAsAttachment
   {
-    get => GetProperty<bool>(ref _MailAsAttachment, GetBackstageObject()?.MailAsAttachment);
+    get => GetProperty(ref _MailAsAttachment, GetBackstageObject()?.MailAsAttachment);
     set => SetProperty(ref _MailAsAttachment, value);
   }
   private bool? _MailAsAttachment;
@@ -183,7 +183,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.ViewMergedData))]
   public bool? ViewMergedData
   {
-    get => GetProperty<bool>(ref _ViewMergedData, GetBackstageObject()?.ViewMergedData);
+    get => GetProperty(ref _ViewMergedData, GetBackstageObject()?.ViewMergedData);
     set => SetProperty(ref _ViewMergedData, value);
   }
   private bool? _ViewMergedData;
@@ -195,7 +195,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.ActiveRecord))]
   public Int32? ActiveRecord
   {
-    get => GetProperty<int>(ref _ActiveRecord, GetBackstageObject()?.ActiveRecord);
+    get => GetProperty(ref _ActiveRecord, GetBackstageObject()?.ActiveRecord);
     set => SetProperty(ref _ActiveRecord, value);
   }
   private Int32? _ActiveRecord;
@@ -207,7 +207,7 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.CheckErrors))]
   public Int32? CheckErrors
   {
-    get => GetProperty<int>(ref _CheckErrors, GetBackstageObject()?.CheckErrors);
+    get => GetProperty(ref _CheckErrors, GetBackstageObject()?.CheckErrors);
     set => SetProperty(ref _CheckErrors, value);
   }
   private Int32? _CheckErrors;
@@ -219,8 +219,9 @@ public partial class MailMerge: ModelElement<DXW.MailMerge>
   [OpenXmlProperty(nameof(DXW.MailMerge.DataSourceObject))]
   public DataSourceObject? DataSourceObject
   {
-    get => GetProperty<DataSourceObject>(ref _DataSourceObject, GetBackstageObject()?.DataSourceObject);
+    get => GetProperty(ref _DataSourceObject, GetBackstageObject()?.DataSourceObject);
     set => SetProperty(ref _DataSourceObject, value);
   }
   private DataSourceObject? _DataSourceObject;
 }
+

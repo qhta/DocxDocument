@@ -22,8 +22,9 @@ public partial class LimitUpperProperties: ModelElement<DXM.LimitUpperProperties
   [OpenXmlProperty(nameof(DXM.LimitUpperProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }
+

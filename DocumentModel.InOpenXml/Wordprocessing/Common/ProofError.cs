@@ -41,7 +41,7 @@ public partial class ProofError: ModelElement<DXW.ProofError>
   [OpenXmlProperty(nameof(DXW.ProofError.Type))]
   public ProofingError? Type
   {
-    get => GetProperty<ProofingError>(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private ProofingError? _Type;

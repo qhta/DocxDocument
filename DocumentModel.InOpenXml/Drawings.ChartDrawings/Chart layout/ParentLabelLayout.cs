@@ -18,7 +18,7 @@ public partial class ParentLabelLayout: ModelElement<DXO16DCD.ParentLabelLayout>
   [OpenXmlProperty(nameof(DXO16DCD.ParentLabelLayout.ParentLabelLayoutVal))]
   public ParentLabelLayoutVal? ParentLabelLayoutVal
   {
-    get => GetProperty<ParentLabelLayoutVal>(ref _ParentLabelLayoutVal, GetBackstageObject()?.ParentLabelLayoutVal);
+    get => GetProperty(ref _ParentLabelLayoutVal, GetBackstageObject()?.ParentLabelLayoutVal);
     set => SetProperty(ref _ParentLabelLayoutVal, value);
   }
   private ParentLabelLayoutVal? _ParentLabelLayoutVal;

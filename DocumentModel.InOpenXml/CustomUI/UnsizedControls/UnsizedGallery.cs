@@ -56,7 +56,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => GetProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
+    get => GetProperty(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
     set => SetProperty(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -68,7 +68,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.Columns))]
   public int? Columns
   {
-    get => GetProperty<int>(ref _Columns, GetBackstageObject()?.Columns);
+    get => GetProperty(ref _Columns, GetBackstageObject()?.Columns);
     set => SetProperty(ref _Columns, value);
   }
   private int? _Columns;
@@ -80,7 +80,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.Rows))]
   public int? Rows
   {
-    get => GetProperty<int>(ref _Rows, GetBackstageObject()?.Rows);
+    get => GetProperty(ref _Rows, GetBackstageObject()?.Rows);
     set => SetProperty(ref _Rows, value);
   }
   private int? _Rows;
@@ -92,7 +92,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ItemWidth))]
   public int? ItemWidth
   {
-    get => GetProperty<int>(ref _ItemWidth, GetBackstageObject()?.ItemWidth);
+    get => GetProperty(ref _ItemWidth, GetBackstageObject()?.ItemWidth);
     set => SetProperty(ref _ItemWidth, value);
   }
   private int? _ItemWidth;
@@ -104,7 +104,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ItemHeight))]
   public int? ItemHeight
   {
-    get => GetProperty<int>(ref _ItemHeight, GetBackstageObject()?.ItemHeight);
+    get => GetProperty(ref _ItemHeight, GetBackstageObject()?.ItemHeight);
     set => SetProperty(ref _ItemHeight, value);
   }
   private int? _ItemHeight;
@@ -140,7 +140,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ShowItemLabel))]
   public Boolean? ShowItemLabel
   {
-    get => GetProperty<bool>(ref _ShowItemLabel, GetBackstageObject()?.ShowItemLabel);
+    get => GetProperty(ref _ShowItemLabel, GetBackstageObject()?.ShowItemLabel);
     set => SetProperty(ref _ShowItemLabel, value);
   }
   private Boolean? _ShowItemLabel;
@@ -164,7 +164,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -224,7 +224,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ShowItemImage))]
   public Boolean? ShowItemImage
   {
-    get => GetProperty<bool>(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
+    get => GetProperty(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
     set => SetProperty(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
@@ -476,7 +476,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<Boolean>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -524,7 +524,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -548,7 +548,7 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   [OpenXmlProperty(nameof(DXOCUI.UnsizedGallery.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -565,3 +565,4 @@ public partial class UnsizedGallery: ModelElement<DXOCUI.UnsizedGallery>
   }
   private String? _GetShowImage;
 }
+

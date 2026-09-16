@@ -16,7 +16,7 @@ public partial class MajorTickMarksTickMarks: ModelElement<DXO16DCD.MajorTickMar
   [OpenXmlProperty(nameof(DXO16DCD.MajorTickMarksTickMarks.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

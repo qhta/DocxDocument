@@ -23,7 +23,7 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.SurfaceChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetProperty<bool>(ref _Wireframe, GetBackstageObject()?.Wireframe);
+    get => GetProperty(ref _Wireframe, GetBackstageObject()?.Wireframe);
     set => SetProperty(ref _Wireframe, value);
   }
   private bool? _Wireframe;
@@ -76,3 +76,4 @@ public partial class SurfaceChart: ModelElement<DXDC.SurfaceChart>, AbstractChar
   }
   private SurfaceChartExtensionList? _SurfaceChartExtensionList;
 }
+

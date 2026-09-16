@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a hyperlink in a DrawingML object, including relationship information, navigation behavior, tooltip, and optional sound or extension data.
@@ -76,7 +76,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.History))]
   public bool? History
   {
-    get => GetProperty<bool>(ref _History, GetBackstageObject()?.History);
+    get => GetProperty(ref _History, GetBackstageObject()?.History);
     set => SetProperty(ref _History, value);
   }
   private bool? _History;
@@ -88,7 +88,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HighlightClick))]
   public bool? HighlightClick
   {
-    get => GetProperty<bool>(ref _HighlightClick, GetBackstageObject()?.HighlightClick);
+    get => GetProperty(ref _HighlightClick, GetBackstageObject()?.HighlightClick);
     set => SetProperty(ref _HighlightClick, value);
   }
   private bool? _HighlightClick;
@@ -100,7 +100,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.EndSound))]
   public bool? EndSound
   {
-    get => GetProperty<bool>(ref _EndSound, GetBackstageObject()?.EndSound);
+    get => GetProperty(ref _EndSound, GetBackstageObject()?.EndSound);
     set => SetProperty(ref _EndSound, value);
   }
   private bool? _EndSound;
@@ -112,7 +112,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkSound))]
   public EmbeddedWavAudioFileType? HyperlinkSound
   {
-    get => GetProperty<EmbeddedWavAudioFileType>(ref _HyperlinkSound, GetBackstageObject()?.HyperlinkSound);
+    get => GetProperty(ref _HyperlinkSound, GetBackstageObject()?.HyperlinkSound);
     set => SetProperty(ref _HyperlinkSound, value);
   }
   private EmbeddedWavAudioFileType? _HyperlinkSound;
@@ -124,7 +124,7 @@ public partial class HyperlinkType: ModelElement<DXD.HyperlinkType>, IExtendable
   [OpenXmlProperty(nameof(DXD.HyperlinkType.HyperlinkExtensionList))]
   public HyperlinkExtensionList? HyperlinkExtensionList
   {
-    get => GetProperty<HyperlinkExtensionList>(ref _HyperlinkExtensionList, GetBackstageObject()?.HyperlinkExtensionList);
+    get => GetProperty(ref _HyperlinkExtensionList, GetBackstageObject()?.HyperlinkExtensionList);
     set => SetProperty(ref _HyperlinkExtensionList, value);
   }
   private HyperlinkExtensionList? _HyperlinkExtensionList;

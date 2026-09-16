@@ -81,7 +81,7 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   [OpenXmlProperty(nameof(DXO10CUI.ButtonGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -146,3 +146,4 @@ public partial class ButtonGroup : ModelElement<DXO10CUI.ButtonGroup>
   }
   private String? _InsertBeforeQualifiedId;
 }
+

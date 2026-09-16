@@ -25,7 +25,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IChildItem<Run>, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyProperties))]
   public RubyProperties? RubyProperties
   {
-    get => GetProperty<RubyProperties>(ref _RubyProperties, GetBackstageObject()?.RubyProperties);
+    get => GetProperty(ref _RubyProperties, GetBackstageObject()?.RubyProperties);
     set => SetProperty(ref _RubyProperties, value);
   }
   private RubyProperties? _RubyProperties;
@@ -37,7 +37,7 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IChildItem<Run>, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyContent))]
   public IRubyContent? RubyContent
   {
-    get => GetProperty<IRubyContent>(ref _RubyContent, GetBackstageObject()?.RubyContent);
+    get => GetProperty(ref _RubyContent, GetBackstageObject()?.RubyContent);
     set => SetProperty(ref _RubyContent, value);
   }
   private IRubyContent? _RubyContent;
@@ -49,8 +49,9 @@ public partial class Ruby: ModelElement<DXW.Ruby>, IChildItem<Run>, IRubyContent
   [OpenXmlProperty(nameof(DXW.Ruby.RubyBase))]
   public RubyBase? RubyBase
   {
-    get => GetProperty<RubyBase>(ref _RubyBase, GetBackstageObject()?.RubyBase);
+    get => GetProperty(ref _RubyBase, GetBackstageObject()?.RubyBase);
     set => SetProperty(ref _RubyBase, value);
   }
   private RubyBase? _RubyBase;
 }
+

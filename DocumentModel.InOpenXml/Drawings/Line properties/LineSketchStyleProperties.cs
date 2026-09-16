@@ -27,7 +27,7 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   [OpenXmlProperty(nameof(DXO21DSS.LineSketchStyleProperties.Sd))]
   public UInt32? Sd
   {
-    get => GetProperty<uint>(ref _Sd, GetBackstageObject()?.Sd);
+    get => GetProperty(ref _Sd, GetBackstageObject()?.Sd);
     set => SetProperty(ref _Sd, value);
   }
   private UInt32? _Sd;
@@ -92,3 +92,4 @@ public partial class LineSketchStyleProperties: ModelElement<DXO21DSS.LineSketch
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }
+

@@ -57,7 +57,7 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   [OpenXmlProperty(nameof(DXDD.LayoutNode.ChildOrder))]
   public ChildOrder? ChildOrder
   {
-    get => GetProperty<ChildOrder>(ref _ChildOrder, GetBackstageObject()?.ChildOrder);
+    get => GetProperty(ref _ChildOrder, GetBackstageObject()?.ChildOrder);
     set => SetProperty(ref _ChildOrder, value);
   }
   private ChildOrder? _ChildOrder;
@@ -194,3 +194,4 @@ public partial class LayoutNode : ModelElement<DXDD.LayoutNode>
   }
   private IExtensionList? _ExtensionList;
 }
+

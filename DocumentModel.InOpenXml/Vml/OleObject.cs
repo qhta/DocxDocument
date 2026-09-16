@@ -20,7 +20,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.Type))]
   public OleType? Type
   {
-    get => GetProperty<OleType>(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private OleType? _Type;
@@ -56,7 +56,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.DrawAspect))]
   public OleDrawAspect? DrawAspect
   {
-    get => GetProperty<OleDrawAspect>(ref _DrawAspect, GetBackstageObject()?.DrawAspect);
+    get => GetProperty(ref _DrawAspect, GetBackstageObject()?.DrawAspect);
     set => SetProperty(ref _DrawAspect, value);
   }
   private OleDrawAspect? _DrawAspect;
@@ -92,7 +92,7 @@ public partial class OleObject: ModelElement<DXVO.OleObject>, IEmbeddedObjectCon
   [OpenXmlProperty(nameof(DXVO.OleObject.UpdateMode))]
   public OleUpdateMode? UpdateMode
   {
-    get => GetProperty<OleUpdateMode>(ref _UpdateMode, GetBackstageObject()?.UpdateMode);
+    get => GetProperty(ref _UpdateMode, GetBackstageObject()?.UpdateMode);
     set => SetProperty(ref _UpdateMode, value);
   }
   private OleUpdateMode? _UpdateMode;

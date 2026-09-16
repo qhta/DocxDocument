@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents a connection type for connectors, defining an identifier and index for the connection.
@@ -15,7 +15,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   [OpenXmlProperty(nameof(DXD.ConnectionType.Id))]
   public UInt32? Id
   {
-    get => GetProperty<uint>(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -27,7 +27,7 @@ public partial class ConnectionType: ModelElement<DXD.ConnectionType>
   [OpenXmlProperty(nameof(DXD.ConnectionType.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;

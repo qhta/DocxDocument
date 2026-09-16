@@ -35,7 +35,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   [OpenXmlProperty(nameof(DXOD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
@@ -47,7 +47,7 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   [OpenXmlProperty(nameof(DXOD.ShapeProperties.Transform2D))]
   public Drawings.Transform2D? Transform2D
   {
-    get => GetProperty<Drawings.Transform2D>(ref _Transform2D, GetBackstageObject()?.Transform2D);
+    get => GetProperty(ref _Transform2D, GetBackstageObject()?.Transform2D);
     set => SetProperty(ref _Transform2D, value);
   }
   private Drawings.Transform2D? _Transform2D;
@@ -160,3 +160,4 @@ public partial class ShapeProperties: ModelElement<DXOD.ShapeProperties>
   }
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;
 }
+

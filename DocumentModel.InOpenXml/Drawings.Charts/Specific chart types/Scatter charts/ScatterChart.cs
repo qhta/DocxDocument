@@ -23,7 +23,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.ScatterStyle))]
   public ScatterStyle? ScatterStyle
   {
-    get => GetProperty<ScatterStyle>(ref _ScatterStyle, GetBackstageObject()?.ScatterStyle);
+    get => GetProperty(ref _ScatterStyle, GetBackstageObject()?.ScatterStyle);
     set => SetProperty(ref _ScatterStyle, value);
   }
   private ScatterStyle? _ScatterStyle;
@@ -35,7 +35,7 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   [OpenXmlProperty(nameof(DXDC.ScatterChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -88,3 +88,4 @@ public partial class ScatterChart: ModelElement<DXDC.ScatterChart>, AbstractChar
   }
   private ScatterChartExtensionList? _ScatterChartExtensionList;
 }
+

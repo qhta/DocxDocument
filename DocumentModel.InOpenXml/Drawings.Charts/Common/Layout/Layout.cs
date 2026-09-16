@@ -27,7 +27,7 @@ public partial class Layout: ModelElement<DXDC.Layout>
   [OpenXmlProperty(nameof(DXDC.Layout.ManualLayout))]
   public ManualLayout? ManualLayout
   {
-    get => GetProperty<ManualLayout>(ref _ManualLayout, GetBackstageObject()?.ManualLayout);
+    get => GetProperty(ref _ManualLayout, GetBackstageObject()?.ManualLayout);
     set => SetProperty(ref _ManualLayout, value);
   }
   private ManualLayout? _ManualLayout;
@@ -39,8 +39,9 @@ public partial class Layout: ModelElement<DXDC.Layout>
   [OpenXmlProperty(nameof(DXDC.Layout.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }
+

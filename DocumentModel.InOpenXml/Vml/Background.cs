@@ -35,7 +35,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Filled))]
   public bool? Filled
   {
-    get => GetProperty<bool>(ref _Filled, GetBackstageObject()?.Filled);
+    get => GetProperty(ref _Filled, GetBackstageObject()?.Filled);
     set => SetProperty(ref _Filled, value);
   }
   private bool? _Filled;
@@ -47,7 +47,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fillcolor))]
   public VmlColor? FillColor
   {
-    get => GetProperty<VmlColor>(ref _fillColor, GetBackstageObject()?.Fillcolor);
+    get => GetProperty(ref _fillColor, GetBackstageObject()?.Fillcolor);
     set => SetProperty(ref _fillColor, value);
   }
   private VmlColor? _fillColor;
@@ -59,7 +59,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.BlackWhiteMode))]
   public BlackAndWhiteMode? BlackWhiteMode
   {
-    get => GetProperty<BlackAndWhiteMode>(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _BlackWhiteMode;
@@ -71,7 +71,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.PureBlackWhiteMode))]
   public BlackAndWhiteMode? PureBlackWhiteMode
   {
-    get => GetProperty<BlackAndWhiteMode>(ref _PureBlackWhiteMode, GetBackstageObject()?.PureBlackWhiteMode);
+    get => GetProperty(ref _PureBlackWhiteMode, GetBackstageObject()?.PureBlackWhiteMode);
     set => SetProperty(ref _PureBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _PureBlackWhiteMode;
@@ -83,7 +83,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.NormalBlackWhiteMode))]
   public BlackAndWhiteMode? NormalBlackWhiteMode
   {
-    get => GetProperty<BlackAndWhiteMode>(ref _NormalBlackWhiteMode, GetBackstageObject()?.NormalBlackWhiteMode);
+    get => GetProperty(ref _NormalBlackWhiteMode, GetBackstageObject()?.NormalBlackWhiteMode);
     set => SetProperty(ref _NormalBlackWhiteMode, value);
   }
   private BlackAndWhiteMode? _NormalBlackWhiteMode;
@@ -95,7 +95,7 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.TargetScreenSize))]
   public ScreenSize? TargetScreenSize
   {
-    get => GetProperty<ScreenSize>(ref _TargetScreenSize, GetBackstageObject()?.TargetScreenSize);
+    get => GetProperty(ref _TargetScreenSize, GetBackstageObject()?.TargetScreenSize);
     set => SetProperty(ref _TargetScreenSize, value);
   }
   private ScreenSize? _TargetScreenSize;
@@ -107,8 +107,9 @@ public partial class Background: ModelElement<DXV.Background>
   [OpenXmlProperty(nameof(DXV.Background.Fill))]
   public Fill? Fill
   {
-    get => GetProperty<Fill>(ref _Fill, GetBackstageObject()?.Fill);
+    get => GetProperty(ref _Fill, GetBackstageObject()?.Fill);
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
 }
+

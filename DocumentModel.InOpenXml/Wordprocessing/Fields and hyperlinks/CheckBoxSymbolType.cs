@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the symbol settings for a checkbox form field in a WordprocessingML document.
@@ -28,7 +28,7 @@ public partial class CheckBoxSymbolType: ModelElement<DXO10W.CheckBoxSymbolType>
   [OpenXmlProperty(nameof(DXO10W.CheckBoxSymbolType.Val))]
   public HexChar? Val
   {
-    get => GetProperty<HexChar>(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;

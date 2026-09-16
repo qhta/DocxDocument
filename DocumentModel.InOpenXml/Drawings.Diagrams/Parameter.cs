@@ -16,7 +16,7 @@ public partial class Parameter: ModelElement<DXDD.Parameter>
   [OpenXmlProperty(nameof(DXDD.Parameter.Type))]
   public ParameterId? Type
   {
-    get => GetProperty<ParameterId>(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private ParameterId? _Type;

@@ -23,8 +23,9 @@ public partial class HighLowLines: ModelElement<DXDC.HighLowLines>
   [OpenXmlProperty(nameof(DXDC.HighLowLines.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
 }
+

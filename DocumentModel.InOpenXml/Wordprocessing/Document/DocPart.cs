@@ -22,7 +22,7 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartProperties))]
   public DocPartProperties? DocPartProperties
   {
-    get => GetProperty<DocPartProperties>(ref _DocPartProperties, GetBackstageObject()?.DocPartProperties);
+    get => GetProperty(ref _DocPartProperties, GetBackstageObject()?.DocPartProperties);
     set => SetProperty(ref _DocPartProperties, value);
   }
   private DocPartProperties? _DocPartProperties;
@@ -34,8 +34,9 @@ public partial class DocPart: ModelElement<DXW.DocPart>
   [OpenXmlProperty(nameof(DXW.DocPart.DocPartBody))]
   public DocPartBody? DocPartBody
   {
-    get => GetProperty<DocPartBody>(ref _DocPartBody, GetBackstageObject()?.DocPartBody);
+    get => GetProperty(ref _DocPartBody, GetBackstageObject()?.DocPartBody);
     set => SetProperty(ref _DocPartBody, value);
   }
   private DocPartBody? _DocPartBody;
 }
+

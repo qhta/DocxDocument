@@ -1,4 +1,4 @@
-namespace DocumentModel.CustomUI;
+﻿namespace DocumentModel.CustomUI;
 
 /// <summary>
 /// <para>Defines the ToggleButton Class.</para>
@@ -42,7 +42,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Enabled))]
   public bool? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -258,7 +258,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.Visible))]
   public bool? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private bool? _Visible;
@@ -306,7 +306,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.ShowLabel))]
   public bool? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private bool? _ShowLabel;
@@ -330,7 +330,7 @@ public partial class UnsignedToggleButton: ModelElement<DXOCUI.UnsizedToggleButt
   [OpenXmlProperty(nameof(DXOCUI.UnsizedToggleButton.ShowImage))]
   public bool? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private bool? _ShowImage;

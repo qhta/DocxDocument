@@ -39,7 +39,7 @@ public partial class GeoDataPointToEntityQuery: ModelElement<DXO16DCD.GeoDataPoi
   [OpenXmlProperty(nameof(DXO16DCD.GeoDataPointToEntityQuery.EntityType))]
   public EntityTypeEnum? EntityType
   {
-    get => GetProperty<EntityTypeEnum>(ref _EntityType, GetBackstageObject()?.EntityType);
+    get => GetProperty(ref _EntityType, GetBackstageObject()?.EntityType);
     set => SetProperty(ref _EntityType, value);
   }
   private EntityTypeEnum? _EntityType;

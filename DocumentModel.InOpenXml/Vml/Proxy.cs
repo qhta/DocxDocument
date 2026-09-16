@@ -16,7 +16,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.Start))]
   public bool? Start
   {
-    get => GetProperty<bool>(ref _Start, GetBackstageObject()?.Start);
+    get => GetProperty(ref _Start, GetBackstageObject()?.Start);
     set => SetProperty(ref _Start, value);
   }
   private bool? _Start;
@@ -28,7 +28,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.End))]
   public bool? End
   {
-    get => GetProperty<bool>(ref _End, GetBackstageObject()?.End);
+    get => GetProperty(ref _End, GetBackstageObject()?.End);
     set => SetProperty(ref _End, value);
   }
   private bool? _End;
@@ -52,7 +52,7 @@ public partial class Proxy: ModelElement<DXVO.Proxy>
   [OpenXmlProperty(nameof(DXVO.Proxy.ConnectionLocation))]
   public Int32? ConnectionLocation
   {
-    get => GetProperty<int>(ref _ConnectionLocation, GetBackstageObject()?.ConnectionLocation);
+    get => GetProperty(ref _ConnectionLocation, GetBackstageObject()?.ConnectionLocation);
     set => SetProperty(ref _ConnectionLocation, value);
   }
   private Int32? _ConnectionLocation;

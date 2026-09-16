@@ -39,7 +39,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => GetProperty<BlackWhiteMode>(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
@@ -51,7 +51,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.NonVisualContentPartProperties))]
   public NonVisualContentPartProperties? NonVisualContentPartProperties
   {
-    get => GetProperty<NonVisualContentPartProperties>(ref _NonVisualContentPartProperties, GetBackstageObject()?.NonVisualContentPartProperties);
+    get => GetProperty(ref _NonVisualContentPartProperties, GetBackstageObject()?.NonVisualContentPartProperties);
     set => SetProperty(ref _NonVisualContentPartProperties, value);
   }
   private NonVisualContentPartProperties? _NonVisualContentPartProperties;
@@ -63,7 +63,7 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.ApplicationNonVisualDrawingProperties))]
   public ApplicationNonVisualDrawingProperties? ApplicationNonVisualDrawingProperties
   {
-    get => GetProperty<ApplicationNonVisualDrawingProperties>(ref _ApplicationNonVisualDrawingProperties, GetBackstageObject()?.ApplicationNonVisualDrawingProperties);
+    get => GetProperty(ref _ApplicationNonVisualDrawingProperties, GetBackstageObject()?.ApplicationNonVisualDrawingProperties);
     set => SetProperty(ref _ApplicationNonVisualDrawingProperties, value);
   }
   private ApplicationNonVisualDrawingProperties? _ApplicationNonVisualDrawingProperties;
@@ -75,8 +75,9 @@ public partial class ContentPart: ModelElement<DXO10DCD.ContentPart> //: OfficeA
   [OpenXmlProperty(nameof(DXO10DCD.ContentPart.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => GetProperty<Transform2D>(ref _Transform2D, GetBackstageObject()?.Transform2D);
+    get => GetProperty(ref _Transform2D, GetBackstageObject()?.Transform2D);
     set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
 }
+

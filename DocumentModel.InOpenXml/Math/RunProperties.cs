@@ -26,7 +26,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlProperty(nameof(DXM.RunProperties.Literal))]
   public bool? Literal
   {
-    get => GetProperty<bool>(ref _Literal, GetBackstageObject()?.Literal);
+    get => GetProperty(ref _Literal, GetBackstageObject()?.Literal);
     set => SetProperty(ref _Literal, value);
   }
   private bool? _Literal;
@@ -96,3 +96,4 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   }
   private bool? _Alignment;
 }
+

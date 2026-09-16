@@ -156,7 +156,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -180,7 +180,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.Style))]
   public GroupStyle? Style
   {
-    get => GetProperty<GroupStyle>(ref _Style, GetBackstageObject()?.Style);
+    get => GetProperty(ref _Style, GetBackstageObject()?.Style);
     set => SetProperty(ref _Style, value);
   }
   private GroupStyle? _Style;
@@ -228,7 +228,7 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageGroup.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -245,3 +245,4 @@ public partial class BackstageGroup : ModelElement<DXO10CUI.BackstageGroup>
   }
   private String? _GetShowLabel;
 }
+

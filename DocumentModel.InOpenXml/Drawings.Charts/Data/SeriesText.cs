@@ -30,7 +30,7 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   [OpenXmlProperty(nameof(DXDC.SeriesText.StringReference))]
   public StringReference? StringReference
   {
-    get => GetProperty<StringReference>(ref _StringReference, GetBackstageObject()?.StringReference);
+    get => GetProperty(ref _StringReference, GetBackstageObject()?.StringReference);
     set => SetProperty(ref _StringReference, value);
   }
   private StringReference? _StringReference;
@@ -47,3 +47,4 @@ public partial class SeriesText: ModelElement<DXDC.SeriesText>
   }
   private string? _NumericValue;
 }
+

@@ -91,7 +91,7 @@ public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu
   [OpenXmlProperty(nameof(DXOCUI.UnsizedDynamicMenu.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => GetProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
+    get => GetProperty(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
     set => SetProperty(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -187,7 +187,7 @@ public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu
   [OpenXmlProperty(nameof(DXOCUI.UnsizedDynamicMenu.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -259,7 +259,7 @@ public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu
   [OpenXmlProperty(nameof(DXOCUI.UnsizedDynamicMenu.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -307,7 +307,7 @@ public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu
   [OpenXmlProperty(nameof(DXOCUI.UnsizedDynamicMenu.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -331,7 +331,7 @@ public partial class UnsizedDynamicMenu : ModelElement<DXOCUI.UnsizedDynamicMenu
   [OpenXmlProperty(nameof(DXOCUI.UnsizedDynamicMenu.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

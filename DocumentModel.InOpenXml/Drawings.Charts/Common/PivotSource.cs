@@ -28,7 +28,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   [OpenXmlProperty(nameof(DXDC.PivotSource.FormatId))]
   public UInt32? FormatId
   {
-    get => GetProperty<uint>(ref _FormatId, GetBackstageObject()?.FormatId);
+    get => GetProperty(ref _FormatId, GetBackstageObject()?.FormatId);
     set => SetProperty(ref _FormatId, value);
   }
   private UInt32? _FormatId;
@@ -40,7 +40,7 @@ public partial class PivotSource: ModelElement<DXDC.PivotSource>
   [OpenXmlProperty(nameof(DXDC.PivotSource.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

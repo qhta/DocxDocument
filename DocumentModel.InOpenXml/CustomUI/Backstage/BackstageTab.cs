@@ -128,7 +128,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -176,7 +176,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -248,7 +248,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.ColumnWidthPercent))]
   public int? ColumnWidthPercent
   {
-    get => GetProperty<int>(ref _ColumnWidthPercent, GetBackstageObject()?.ColumnWidthPercent);
+    get => GetProperty(ref _ColumnWidthPercent, GetBackstageObject()?.ColumnWidthPercent);
     set => SetProperty(ref _ColumnWidthPercent, value);
   }
   private int? _ColumnWidthPercent;
@@ -260,7 +260,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMinWidth))]
   public int? FirstColumnMinWidth
   {
-    get => GetProperty<int>(ref _FirstColumnMinWidth, GetBackstageObject()?.FirstColumnMinWidth);
+    get => GetProperty(ref _FirstColumnMinWidth, GetBackstageObject()?.FirstColumnMinWidth);
     set => SetProperty(ref _FirstColumnMinWidth, value);
   }
   private int? _FirstColumnMinWidth;
@@ -272,7 +272,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.FirstColumnMaxWidth))]
   public int? FirstColumnMaxWidth
   {
-    get => GetProperty<int>(ref _FirstColumnMaxWidth, GetBackstageObject()?.FirstColumnMaxWidth);
+    get => GetProperty(ref _FirstColumnMaxWidth, GetBackstageObject()?.FirstColumnMaxWidth);
     set => SetProperty(ref _FirstColumnMaxWidth, value);
   }
   private int? _FirstColumnMaxWidth;
@@ -284,7 +284,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMinWidth))]
   public int? SecondColumnMinWidth
   {
-    get => GetProperty<int>(ref _SecondColumnMinWidth, GetBackstageObject()?.SecondColumnMinWidth);
+    get => GetProperty(ref _SecondColumnMinWidth, GetBackstageObject()?.SecondColumnMinWidth);
     set => SetProperty(ref _SecondColumnMinWidth, value);
   }
   private int? _SecondColumnMinWidth;
@@ -296,7 +296,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SecondColumnMaxWidth))]
   public int? SecondColumnMaxWidth
   {
-    get => GetProperty<int>(ref _SecondColumnMaxWidth, GetBackstageObject()?.SecondColumnMaxWidth);
+    get => GetProperty(ref _SecondColumnMaxWidth, GetBackstageObject()?.SecondColumnMaxWidth);
     set => SetProperty(ref _SecondColumnMaxWidth, value);
   }
   private int? _SecondColumnMaxWidth;
@@ -308,7 +308,7 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.BackstageGroups))]
   public BackstageGroups? BackstageGroups
   {
-    get => GetProperty<BackstageGroups>(ref _BackstageGroups, GetBackstageObject()?.BackstageGroups);
+    get => GetProperty(ref _BackstageGroups, GetBackstageObject()?.BackstageGroups);
     set => SetProperty(ref _BackstageGroups, value);
   }
   private BackstageGroups? _BackstageGroups;
@@ -320,8 +320,9 @@ public partial class BackstageTab: ModelElement<DXO10CUI.BackstageTab>
   [OpenXmlProperty(nameof(DXO10CUI.BackstageTab.SimpleGroups))]
   public SimpleGroups? SimpleGroups
   {
-    get => GetProperty<SimpleGroups>(ref _SimpleGroups, GetBackstageObject()?.SimpleGroups);
+    get => GetProperty(ref _SimpleGroups, GetBackstageObject()?.SimpleGroups);
     set => SetProperty(ref _SimpleGroups, value);
   }
   private SimpleGroups? _SimpleGroups;
 }
+

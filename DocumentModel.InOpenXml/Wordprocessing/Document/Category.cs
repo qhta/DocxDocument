@@ -29,7 +29,7 @@ public partial class Category: ModelElement<DXW.Category>
   [OpenXmlProperty(nameof(DXW.Category.Gallery))]
   public DocPartGalleryType? Gallery
   {
-    get => GetProperty<DocPartGalleryType>(ref _Gallery, GetBackstageObject()?.Gallery);
+    get => GetProperty(ref _Gallery, GetBackstageObject()?.Gallery);
     set => SetProperty(ref _Gallery, value);
   }
   private DocPartGalleryType? _Gallery;

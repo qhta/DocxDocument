@@ -63,7 +63,7 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   [OpenXmlProperty(nameof(DXV.TextBox.SingleClick))]
   public bool? SingleClick
   {
-    get => GetProperty<bool>(ref _SingleClick, GetBackstageObject()?.SingleClick);
+    get => GetProperty(ref _SingleClick, GetBackstageObject()?.SingleClick);
     set => SetProperty(ref _SingleClick, value);
   }
   private bool? _SingleClick;

@@ -27,7 +27,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Idx))]
   public UInt32? Idx
   {
-    get => GetProperty<uint>(ref _Idx, GetBackstageObject()?.Idx);
+    get => GetProperty(ref _Idx, GetBackstageObject()?.Idx);
     set => SetProperty(ref _Idx, value);
   }
   private UInt32? _Idx;
@@ -39,7 +39,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.Pos))]
   public DataLabelPos? Pos
   {
-    get => GetProperty<DataLabelPos>(ref _Pos, GetBackstageObject()?.Pos);
+    get => GetProperty(ref _Pos, GetBackstageObject()?.Pos);
     set => SetProperty(ref _Pos, value);
   }
   private DataLabelPos? _Pos;
@@ -51,7 +51,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.NumberFormat))]
   public NumberFormat? NumberFormat
   {
-    get => GetProperty<NumberFormat>(ref _NumberFormat, GetBackstageObject()?.NumberFormat);
+    get => GetProperty(ref _NumberFormat, GetBackstageObject()?.NumberFormat);
     set => SetProperty(ref _NumberFormat, value);
   }
   private NumberFormat? _NumberFormat;
@@ -63,7 +63,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -75,7 +75,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.TxPrTextBody))]
   public TxPrTextBody? TxPrTextBody
   {
-    get => GetProperty<TxPrTextBody>(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
+    get => GetProperty(ref _TxPrTextBody, GetBackstageObject()?.TxPrTextBody);
     set => SetProperty(ref _TxPrTextBody, value);
   }
   private TxPrTextBody? _TxPrTextBody;
@@ -87,7 +87,7 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.DataLabelVisibilities))]
   public DataLabelVisibilities? DataLabelVisibilities
   {
-    get => GetProperty<DataLabelVisibilities>(ref _DataLabelVisibilities, GetBackstageObject()?.DataLabelVisibilities);
+    get => GetProperty(ref _DataLabelVisibilities, GetBackstageObject()?.DataLabelVisibilities);
     set => SetProperty(ref _DataLabelVisibilities, value);
   }
   private DataLabelVisibilities? _DataLabelVisibilities;
@@ -111,8 +111,9 @@ public partial class DataLabel: ModelElement<DXO16DCD.DataLabel>
   [OpenXmlProperty(nameof(DXO16DCD.DataLabel.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }
+

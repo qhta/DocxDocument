@@ -18,7 +18,7 @@ public partial class Break: ModelElement<DXW.Break>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.Break.Type))]
   public BreakType? Type
   {
-    get => GetProperty<BreakType>(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private BreakType? _Type;
@@ -30,7 +30,7 @@ public partial class Break: ModelElement<DXW.Break>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.Break.Clear))]
   public BreakTextRestartLocation? Clear
   {
-    get => GetProperty<BreakTextRestartLocation>(ref _Clear, GetBackstageObject()?.Clear);
+    get => GetProperty(ref _Clear, GetBackstageObject()?.Clear);
     set => SetProperty(ref _Clear, value);
   }
   private BreakTextRestartLocation? _Clear;

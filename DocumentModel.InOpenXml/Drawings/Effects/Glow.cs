@@ -29,7 +29,7 @@ public partial class Glow : ModelElement<DXD.Glow>
   [OpenXmlProperty(nameof(DXD.Glow.Radius))]
   public Int64? Radius
   {
-    get => GetProperty<Int64>(ref _Radius, GetBackstageObject()?.Radius);
+    get => GetProperty(ref _Radius, GetBackstageObject()?.Radius);
     set => SetProperty(ref _Radius, value);
   }
   private Int64? _Radius;
@@ -41,8 +41,9 @@ public partial class Glow : ModelElement<DXD.Glow>
   [OpenXmlProperty(nameof(DXD.Glow.RgbColorModelPercentage))]
   public ColorType? Color
   {
-    get => GetProperty<ColorType>(ref _Color, GetBackstageObject()?.RgbColorModelPercentage);
+    get => GetProperty(ref _Color, GetBackstageObject()?.RgbColorModelPercentage);
     set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;
 }
+

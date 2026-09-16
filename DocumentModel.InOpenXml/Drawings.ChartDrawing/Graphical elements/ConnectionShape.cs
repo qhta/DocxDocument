@@ -38,7 +38,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   [OpenXmlProperty(nameof(DXDCD.ConnectionShape.Published))]
   public bool? Published
   {
-    get => GetProperty<bool>(ref _Published, GetBackstageObject()?.Published);
+    get => GetProperty(ref _Published, GetBackstageObject()?.Published);
     set => SetProperty(ref _Published, value);
   }
   private bool? _Published;
@@ -80,3 +80,4 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   }
   private Style? _Style;
 }
+

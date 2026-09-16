@@ -29,7 +29,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeNonVisualProperties))]
   public GroupShapeNonVisualProperties? GroupShapeNonVisualProperties
   {
-    get => GetProperty<GroupShapeNonVisualProperties>(ref _GroupShapeNonVisualProperties, GetBackstageObject()?.GroupShapeNonVisualProperties);
+    get => GetProperty(ref _GroupShapeNonVisualProperties, GetBackstageObject()?.GroupShapeNonVisualProperties);
     set => SetProperty(ref _GroupShapeNonVisualProperties, value);
   }
   private GroupShapeNonVisualProperties? _GroupShapeNonVisualProperties;
@@ -41,7 +41,7 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   [OpenXmlProperty(nameof(DXOD.GroupShape.GroupShapeProperties))]
   public GroupShapeProperties? GroupShapeProperties
   {
-    get => GetProperty<GroupShapeProperties>(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
+    get => GetProperty(ref _GroupShapeProperties, GetBackstageObject()?.GroupShapeProperties);
     set => SetProperty(ref _GroupShapeProperties, value);
   }
   private GroupShapeProperties? _GroupShapeProperties;
@@ -82,3 +82,4 @@ public partial class GroupShape : ModelElement<DXOD.GroupShape>
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;
 }
+

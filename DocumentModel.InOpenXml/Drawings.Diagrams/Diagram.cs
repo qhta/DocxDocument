@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Diagram to Animate.
@@ -27,7 +27,7 @@ public partial class Diagram: ModelElement<DXD.Diagram>
   [OpenXmlProperty(nameof(DXD.Diagram.BuildStep))]
   public DiagramBuildStep? BuildStep
   {
-    get => GetProperty<DiagramBuildStep>(ref _BuildStep, GetBackstageObject()?.BuildStep);
+    get => GetProperty(ref _BuildStep, GetBackstageObject()?.BuildStep);
     set => SetProperty(ref _BuildStep, value);
   }
   private DiagramBuildStep? _BuildStep;

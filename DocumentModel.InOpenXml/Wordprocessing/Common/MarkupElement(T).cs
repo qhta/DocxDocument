@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///  Abstract base class for markup elements in a WordprocessingML document.
@@ -14,7 +14,7 @@ public abstract partial class MarkupElement<T1> : ModelElement<T1>, IMarkupEleme
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;

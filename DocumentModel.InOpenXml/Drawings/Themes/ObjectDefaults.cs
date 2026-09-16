@@ -25,7 +25,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ShapeDefault))]
   public ShapeDefault? ShapeDefault
   {
-    get => GetProperty<ShapeDefault>(ref _ShapeDefault, GetBackstageObject()?.ShapeDefault);
+    get => GetProperty(ref _ShapeDefault, GetBackstageObject()?.ShapeDefault);
     set => SetProperty(ref _ShapeDefault, value);
   }
   private ShapeDefault? _ShapeDefault;
@@ -37,7 +37,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.LineDefault))]
   public LineDefault? LineDefault
   {
-    get => GetProperty<LineDefault>(ref _LineDefault, GetBackstageObject()?.LineDefault);
+    get => GetProperty(ref _LineDefault, GetBackstageObject()?.LineDefault);
     set => SetProperty(ref _LineDefault, value);
   }
   private LineDefault? _LineDefault;
@@ -49,7 +49,7 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.TextDefault))]
   public TextDefault? TextDefault
   {
-    get => GetProperty<TextDefault>(ref _TextDefault, GetBackstageObject()?.TextDefault);
+    get => GetProperty(ref _TextDefault, GetBackstageObject()?.TextDefault);
     set => SetProperty(ref _TextDefault, value);
   }
   private TextDefault? _TextDefault;
@@ -61,8 +61,9 @@ public partial class ObjectDefaults: ModelElement<DXD.ObjectDefaults>
   [OpenXmlProperty(nameof(DXD.ObjectDefaults.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }
+

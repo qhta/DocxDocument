@@ -23,7 +23,7 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   [OpenXmlProperty(nameof(DXO16DCD.PlotAreaRegion.PlotSurface))]
   public PlotSurface? PlotSurface
   {
-    get => GetProperty<PlotSurface>(ref _PlotSurface, GetBackstageObject()?.PlotSurface);
+    get => GetProperty(ref _PlotSurface, GetBackstageObject()?.PlotSurface);
     set => SetProperty(ref _PlotSurface, value);
   }
   private PlotSurface? _PlotSurface;
@@ -52,3 +52,4 @@ public partial class PlotAreaRegion: ModelElement<DXO16DCD.PlotAreaRegion>
   }
   private ExtensionList? _ExtensionList;
 }
+

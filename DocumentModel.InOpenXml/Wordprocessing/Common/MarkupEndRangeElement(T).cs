@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Defines the abstract class for markup range elements in a WordprocessingML document.
 /// This class is implemented by types such as <see cref = "BookmarkStart"/>, <see cref = "BookmarkEnd"/>, <see cref = "CommentRangeStart"/>, <see cref = "CommentRangeEnd"/>, <see cref = "MoveFromRangeStart"/>, <see cref = "MoveFromRangeEnd"/>, <see cref = "MoveToRangeStart"/>, and <see cref = "MoveToRangeEnd"/>.
@@ -15,7 +15,7 @@ public abstract partial class MarkupEndRangeElement<T1, T2> : ModelElement<T1>, 
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageObject(), "Id");
+    get => GetProperty(ref _Id, GetBackstageObject(), "Id");
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;

@@ -18,7 +18,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [Obsolete("This property is deprecated. Use the individual filter properties instead.")]
   public HexChar? Val
   {
-    get => GetProperty<HexChar>(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;
@@ -30,7 +30,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.AllStyles))]
   public bool? AllStyles
   {
-    get => GetProperty<bool>(ref _AllStyles, GetBackstageObject()?.AllStyles);
+    get => GetProperty(ref _AllStyles, GetBackstageObject()?.AllStyles);
     set => SetProperty(ref _AllStyles, value);
   }
   private bool? _AllStyles;
@@ -42,7 +42,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.CustomStyles))]
   public bool? CustomStyles
   {
-    get => GetProperty<bool>(ref _CustomStyles, GetBackstageObject()?.CustomStyles);
+    get => GetProperty(ref _CustomStyles, GetBackstageObject()?.CustomStyles);
     set => SetProperty(ref _CustomStyles, value);
   }
   private bool? _CustomStyles;
@@ -54,7 +54,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.LatentStyles))]
   public bool? LatentStyles
   {
-    get => GetProperty<bool>(ref _LatentStyles, GetBackstageObject()?.LatentStyles);
+    get => GetProperty(ref _LatentStyles, GetBackstageObject()?.LatentStyles);
     set => SetProperty(ref _LatentStyles, value);
   }
   private bool? _LatentStyles;
@@ -66,7 +66,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.StylesInUse))]
   public bool? StylesInUse
   {
-    get => GetProperty<bool>(ref _StylesInUse, GetBackstageObject()?.StylesInUse);
+    get => GetProperty(ref _StylesInUse, GetBackstageObject()?.StylesInUse);
     set => SetProperty(ref _StylesInUse, value);
   }
   private bool? _StylesInUse;
@@ -78,7 +78,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.HeadingStyles))]
   public bool? HeadingStyles
   {
-    get => GetProperty<bool>(ref _HeadingStyles, GetBackstageObject()?.HeadingStyles);
+    get => GetProperty(ref _HeadingStyles, GetBackstageObject()?.HeadingStyles);
     set => SetProperty(ref _HeadingStyles, value);
   }
   private bool? _HeadingStyles;
@@ -90,7 +90,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.NumberingStyles))]
   public bool? NumberingStyles
   {
-    get => GetProperty<bool>(ref _NumberingStyles, GetBackstageObject()?.NumberingStyles);
+    get => GetProperty(ref _NumberingStyles, GetBackstageObject()?.NumberingStyles);
     set => SetProperty(ref _NumberingStyles, value);
   }
   private bool? _NumberingStyles;
@@ -102,7 +102,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.TableStyles))]
   public bool? TableStyles
   {
-    get => GetProperty<bool>(ref _TableStyles, GetBackstageObject()?.TableStyles);
+    get => GetProperty(ref _TableStyles, GetBackstageObject()?.TableStyles);
     set => SetProperty(ref _TableStyles, value);
   }
   private bool? _TableStyles;
@@ -114,7 +114,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnRuns))]
   public bool? DirectFormattingOnRuns
   {
-    get => GetProperty<bool>(ref _DirectFormattingOnRuns, GetBackstageObject()?.DirectFormattingOnRuns);
+    get => GetProperty(ref _DirectFormattingOnRuns, GetBackstageObject()?.DirectFormattingOnRuns);
     set => SetProperty(ref _DirectFormattingOnRuns, value);
   }
   private bool? _DirectFormattingOnRuns;
@@ -126,7 +126,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnParagraphs))]
   public bool? DirectFormattingOnParagraphs
   {
-    get => GetProperty<bool>(ref _DirectFormattingOnParagraphs, GetBackstageObject()?.DirectFormattingOnParagraphs);
+    get => GetProperty(ref _DirectFormattingOnParagraphs, GetBackstageObject()?.DirectFormattingOnParagraphs);
     set => SetProperty(ref _DirectFormattingOnParagraphs, value);
   }
   private bool? _DirectFormattingOnParagraphs;
@@ -138,7 +138,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnNumbering))]
   public bool? DirectFormattingOnNumbering
   {
-    get => GetProperty<bool>(ref _DirectFormattingOnNumbering, GetBackstageObject()?.DirectFormattingOnNumbering);
+    get => GetProperty(ref _DirectFormattingOnNumbering, GetBackstageObject()?.DirectFormattingOnNumbering);
     set => SetProperty(ref _DirectFormattingOnNumbering, value);
   }
   private bool? _DirectFormattingOnNumbering;
@@ -150,7 +150,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.DirectFormattingOnTables))]
   public bool? DirectFormattingOnTables
   {
-    get => GetProperty<bool>(ref _DirectFormattingOnTables, GetBackstageObject()?.DirectFormattingOnTables);
+    get => GetProperty(ref _DirectFormattingOnTables, GetBackstageObject()?.DirectFormattingOnTables);
     set => SetProperty(ref _DirectFormattingOnTables, value);
   }
   private bool? _DirectFormattingOnTables;
@@ -162,7 +162,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.ClearFormatting))]
   public bool? ClearFormatting
   {
-    get => GetProperty<bool>(ref _ClearFormatting, GetBackstageObject()?.ClearFormatting);
+    get => GetProperty(ref _ClearFormatting, GetBackstageObject()?.ClearFormatting);
     set => SetProperty(ref _ClearFormatting, value);
   }
   private bool? _ClearFormatting;
@@ -174,7 +174,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.Top3HeadingStyles))]
   public bool? Top3HeadingStyles
   {
-    get => GetProperty<bool>(ref _Top3HeadingStyles, GetBackstageObject()?.Top3HeadingStyles);
+    get => GetProperty(ref _Top3HeadingStyles, GetBackstageObject()?.Top3HeadingStyles);
     set => SetProperty(ref _Top3HeadingStyles, value);
   }
   private bool? _Top3HeadingStyles;
@@ -186,7 +186,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.VisibleStyles))]
   public bool? VisibleStyles
   {
-    get => GetProperty<bool>(ref _VisibleStyles, GetBackstageObject()?.VisibleStyles);
+    get => GetProperty(ref _VisibleStyles, GetBackstageObject()?.VisibleStyles);
     set => SetProperty(ref _VisibleStyles, value);
   }
   private bool? _VisibleStyles;
@@ -198,7 +198,7 @@ public partial class StylePaneFormatFilter: ModelElement<DXW.StylePaneFormatFilt
   [OpenXmlProperty(nameof(DXW.StylePaneFormatFilter.AlternateStyleNames))]
   public bool? AlternateStyleNames
   {
-    get => GetProperty<bool>(ref _AlternateStyleNames, GetBackstageObject()?.AlternateStyleNames);
+    get => GetProperty(ref _AlternateStyleNames, GetBackstageObject()?.AlternateStyleNames);
     set => SetProperty(ref _AlternateStyleNames, value);
   }
   private bool? _AlternateStyleNames;

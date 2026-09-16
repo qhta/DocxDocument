@@ -23,7 +23,7 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.PieChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -76,3 +76,4 @@ public partial class PieChart: ModelElement<DXDC.PieChart>, AbstractChart
   }
   private PieChartExtensionList? _PieChartExtensionList;
 }
+

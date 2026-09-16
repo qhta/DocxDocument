@@ -34,7 +34,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.StartFromScratch))]
   public Boolean? StartFromScratch
   {
-    get => GetProperty<bool>(ref _StartFromScratch, GetBackstageObject()?.StartFromScratch);
+    get => GetProperty(ref _StartFromScratch, GetBackstageObject()?.StartFromScratch);
     set => SetProperty(ref _StartFromScratch, value);
   }
   private Boolean? _StartFromScratch;
@@ -46,7 +46,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.QuickAccessToolbar))]
   public QuickAccessToolbar? QuickAccessToolbar
   {
-    get => GetProperty<QuickAccessToolbar>(ref _QuickAccessToolbar, GetBackstageObject()?.QuickAccessToolbar);
+    get => GetProperty(ref _QuickAccessToolbar, GetBackstageObject()?.QuickAccessToolbar);
     set => SetProperty(ref _QuickAccessToolbar, value);
   }
   private QuickAccessToolbar? _QuickAccessToolbar;
@@ -58,7 +58,7 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.Tabs))]
   public Tabs? Tabs
   {
-    get => GetProperty<Tabs>(ref _Tabs, GetBackstageObject()?.Tabs);
+    get => GetProperty(ref _Tabs, GetBackstageObject()?.Tabs);
     set => SetProperty(ref _Tabs, value);
   }
   private Tabs? _Tabs;
@@ -70,8 +70,9 @@ public partial class Ribbon: ModelElement<DXO10CUI.Ribbon>
   [OpenXmlProperty(nameof(DXO10CUI.Ribbon.ContextualTabs))]
   public ContextualTabs? ContextualTabs
   {
-    get => GetProperty<ContextualTabs>(ref _ContextualTabs, GetBackstageObject()?.ContextualTabs);
+    get => GetProperty(ref _ContextualTabs, GetBackstageObject()?.ContextualTabs);
     set => SetProperty(ref _ContextualTabs, value);
   }
   private ContextualTabs? _ContextualTabs;
 }
+

@@ -24,7 +24,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ProjectionType))]
   public GeoProjectionType? ProjectionType
   {
-    get => GetProperty<GeoProjectionType>(ref _ProjectionType, GetBackstageObject()?.ProjectionType);
+    get => GetProperty(ref _ProjectionType, GetBackstageObject()?.ProjectionType);
     set => SetProperty(ref _ProjectionType, value);
   }
   private GeoProjectionType? _ProjectionType;
@@ -36,7 +36,7 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.ViewedRegionType))]
   public GeoMappingLevel? ViewedRegionType
   {
-    get => GetProperty<GeoMappingLevel>(ref _ViewedRegionType, GetBackstageObject()?.ViewedRegionType);
+    get => GetProperty(ref _ViewedRegionType, GetBackstageObject()?.ViewedRegionType);
     set => SetProperty(ref _ViewedRegionType, value);
   }
   private GeoMappingLevel? _ViewedRegionType;
@@ -84,8 +84,9 @@ public partial class Geography: ModelElement<DXO16DCD.Geography>
   [OpenXmlProperty(nameof(DXO16DCD.Geography.GeoCache))]
   public GeoCache? GeoCache
   {
-    get => GetProperty<GeoCache>(ref _GeoCache, GetBackstageObject()?.GeoCache);
+    get => GetProperty(ref _GeoCache, GetBackstageObject()?.GeoCache);
     set => SetProperty(ref _GeoCache, value);
   }
   private GeoCache? _GeoCache;
 }
+

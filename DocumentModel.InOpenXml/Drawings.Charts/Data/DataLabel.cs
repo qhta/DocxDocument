@@ -29,7 +29,7 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   [OpenXmlProperty(nameof(DXDC.DataLabel.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -214,3 +214,4 @@ public partial class DataLabel: ModelElement<DXDC.DataLabel>
   }
   private DLblExtensionList? _DLblExtensionList;
 }
+

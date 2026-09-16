@@ -95,7 +95,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => GetProperty<ItemSize>(ref _ItemSize, GetBackstageObject()?.ItemSize);
+    get => GetProperty(ref _ItemSize, GetBackstageObject()?.ItemSize);
     set => SetProperty(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;
@@ -215,7 +215,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -311,7 +311,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -359,7 +359,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -383,7 +383,7 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   [OpenXmlProperty(nameof(DXO10CUI.MenuWithTitle.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -400,3 +400,4 @@ public partial class MenuWithTitle : ModelElement<DXO10CUI.MenuWithTitle>
   }
   private String? _GetShowImage;
 }
+

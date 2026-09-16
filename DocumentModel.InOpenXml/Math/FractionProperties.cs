@@ -22,7 +22,7 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   [OpenXmlProperty(nameof(DXM.FractionProperties.FractionType))]
   public FractionType? FractionType
   {
-    get => GetProperty<FractionType>(ref _FractionType, GetBackstageObject()?.FractionType);
+    get => GetProperty(ref _FractionType, GetBackstageObject()?.FractionType);
     set => SetProperty(ref _FractionType, value);
   }
   private FractionType? _FractionType;
@@ -34,8 +34,9 @@ public partial class FractionProperties: ModelElement<DXM.FractionProperties>
   [OpenXmlProperty(nameof(DXM.FractionProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }
+

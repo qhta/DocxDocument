@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 ///   Abstract base class for markup range start elements in a WordprocessingML document.
 ///   Implemented by types such as <see cref = "BookmarkStart"/>, <see cref = "CommentRangeStart"/>, <see cref = "MoveFromRangeStart"/>, and <see cref = "MoveToRangeStart"/>.
@@ -15,7 +15,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [DataMember]
   public DisplacedByCustomXml? DisplacedByCustomXml 
   { 
-    get => GetProperty<DisplacedByCustomXml>(ref _DisplacedByCustomXml, GetBackstageObject(), "DisplacedByCustomXml"); 
+    get => GetProperty(ref _DisplacedByCustomXml, GetBackstageObject(), "DisplacedByCustomXml"); 
     set => SetProperty(ref _DisplacedByCustomXml, value); 
   }
   private DisplacedByCustomXml? _DisplacedByCustomXml;
@@ -41,7 +41,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [OpenXmlProperty("Id")]
   public int? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageObject(), "Id"); 
+    get => GetProperty(ref _Id, GetBackstageObject(), "Id"); 
     set => SetProperty(ref _Id, value);
   }
   private int? _Id;
@@ -65,7 +65,7 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   [OpenXmlProperty("Date")]
   public DateTime? Date
   {
-    get => GetProperty<DateTime>(ref _Date, GetBackstageObject(), "Date"); 
+    get => GetProperty(ref _Date, GetBackstageObject(), "Date"); 
     set => SetProperty(ref _Date, value);
   }
   private DateTime? _Date;

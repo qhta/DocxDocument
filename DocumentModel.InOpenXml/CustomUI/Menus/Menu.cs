@@ -47,7 +47,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Size))]
   public Size? Size
   {
-    get => GetProperty<Size>(ref _Size, GetBackstageObject()?.Size);
+    get => GetProperty(ref _Size, GetBackstageObject()?.Size);
     set => SetProperty(ref _Size, value);
   }
   private Size? _Size;
@@ -71,7 +71,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ItemSize))]
   public ItemSize? ItemSize
   {
-    get => GetProperty<ItemSize>(ref _ItemSize, GetBackstageObject()?.ItemSize);
+    get => GetProperty(ref _ItemSize, GetBackstageObject()?.ItemSize);
     set => SetProperty(ref _ItemSize, value);
   }
   private ItemSize? _ItemSize;
@@ -239,7 +239,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -335,7 +335,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -383,7 +383,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -407,7 +407,7 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   [OpenXmlProperty(nameof(DXO10CUI.Menu.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -424,3 +424,4 @@ public partial class Menu : ModelElement<DXO10CUI.Menu>
   }
   private String? _GetShowImage;
 }
+

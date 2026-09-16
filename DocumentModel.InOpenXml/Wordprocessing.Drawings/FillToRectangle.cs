@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Drawings;
+﻿namespace DocumentModel.Wordprocessing.Drawings;
 
 /// <summary>
 /// Represents the rectangle area to which a fill is applied in a Wordprocessing drawing element.
@@ -16,7 +16,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Left))]
   public Int32? Left
   {
-    get => GetProperty<int>(ref _Left, GetBackstageObject()?.Left);
+    get => GetProperty(ref _Left, GetBackstageObject()?.Left);
     set => SetProperty(ref _Left, value);
   }
   private Int32? _Left;
@@ -28,7 +28,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Top))]
   public Int32? Top
   {
-    get => GetProperty<int>(ref _Top, GetBackstageObject()?.Top);
+    get => GetProperty(ref _Top, GetBackstageObject()?.Top);
     set => SetProperty(ref _Top, value);
   }
   private Int32? _Top;
@@ -40,7 +40,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Right))]
   public Int32? Right
   {
-    get => GetProperty<int>(ref _Right, GetBackstageObject()?.Right);
+    get => GetProperty(ref _Right, GetBackstageObject()?.Right);
     set => SetProperty(ref _Right, value);
   }
   private Int32? _Right;
@@ -52,7 +52,7 @@ public partial class FillToRectangle: ModelElement<DXD.FillToRectangle>
   [OpenXmlProperty(nameof(DXD.FillToRectangle.Bottom))]
   public Int32? Bottom
   {
-    get => GetProperty<int>(ref _Bottom, GetBackstageObject()?.Bottom);
+    get => GetProperty(ref _Bottom, GetBackstageObject()?.Bottom);
     set => SetProperty(ref _Bottom, value);
   }
   private Int32? _Bottom;

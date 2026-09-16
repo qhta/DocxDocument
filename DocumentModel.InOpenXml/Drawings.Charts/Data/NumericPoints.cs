@@ -18,7 +18,7 @@ public partial class NumericPoints: ModelElement<DXDC.NumericPoint>
   [OpenXmlProperty(nameof(DXDC.NumericPoint.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;

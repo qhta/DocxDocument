@@ -79,7 +79,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   [OpenXmlProperty(nameof(DXW.Run.RsidRunProperties))]
   public HexInt? RsidProps
   {
-    get => GetProperty<HexInt>(ref _RsidProps, GetBackstageObject()?.RsidRunProperties);
+    get => GetProperty(ref _RsidProps, GetBackstageObject()?.RsidRunProperties);
     set => SetProperty(ref _RsidProps, value);
   }
   private HexInt? _RsidProps;
@@ -91,7 +91,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   [OpenXmlProperty(nameof(DXW.Run.RsidRunDeletion))]
   public HexInt? RsidDel
   {
-    get => GetProperty<HexInt>(ref _RsidDel, GetBackstageObject()?.RsidRunDeletion);
+    get => GetProperty(ref _RsidDel, GetBackstageObject()?.RsidRunDeletion);
     set => SetProperty(ref _RsidDel, value);
   }
   private HexInt? _RsidDel;
@@ -103,7 +103,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   [OpenXmlProperty(nameof(DXW.Run.RsidRunAddition))]
   public HexInt? RsidAdd
   {
-    get => GetProperty<HexInt>(ref _RsidAdd, GetBackstageObject()?.RsidRunAddition);
+    get => GetProperty(ref _RsidAdd, GetBackstageObject()?.RsidRunAddition);
     set => SetProperty(ref _RsidAdd, value);
   }
   private HexInt? _RsidAdd;
@@ -117,7 +117,7 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   [OpenXmlProperty(nameof(DXW.Run.RunProperties))]
   public RunProperties? RunProperties
   {
-    get => GetProperty<RunProperties>(ref _RunProperties, GetBackstageObject()?.RunProperties);
+    get => GetProperty(ref _RunProperties, GetBackstageObject()?.RunProperties);
     set => SetProperty(ref _RunProperties, value);
   }
   private RunProperties? _RunProperties;
@@ -458,3 +458,4 @@ public partial class Run: ModelElementWithItems<DXW.Run>, ITextualElement, ISdtR
   }
 
 }
+

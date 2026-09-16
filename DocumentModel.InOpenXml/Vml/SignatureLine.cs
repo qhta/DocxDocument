@@ -26,7 +26,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -38,7 +38,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.IsSignatureLine))]
   public bool? IsSignatureLine
   {
-    get => GetProperty<bool>(ref _IsSignatureLine, GetBackstageObject()?.IsSignatureLine);
+    get => GetProperty(ref _IsSignatureLine, GetBackstageObject()?.IsSignatureLine);
     set => SetProperty(ref _IsSignatureLine, value);
   }
   private bool? _IsSignatureLine;
@@ -74,7 +74,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.SigningInstructionsSet))]
   public bool? SigningInstructionsSet
   {
-    get => GetProperty<bool>(ref _SigningInstructionsSet, GetBackstageObject()?.SigningInstructionsSet);
+    get => GetProperty(ref _SigningInstructionsSet, GetBackstageObject()?.SigningInstructionsSet);
     set => SetProperty(ref _SigningInstructionsSet, value);
   }
   private bool? _SigningInstructionsSet;
@@ -86,7 +86,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.AllowComments))]
   public bool? AllowComments
   {
-    get => GetProperty<bool>(ref _AllowComments, GetBackstageObject()?.AllowComments);
+    get => GetProperty(ref _AllowComments, GetBackstageObject()?.AllowComments);
     set => SetProperty(ref _AllowComments, value);
   }
   private bool? _AllowComments;
@@ -98,7 +98,7 @@ public partial class SignatureLine: ModelElement<DXVO.SignatureLine>
   [OpenXmlProperty(nameof(DXVO.SignatureLine.ShowSignDate))]
   public bool? ShowSignDate
   {
-    get => GetProperty<bool>(ref _ShowSignDate, GetBackstageObject()?.ShowSignDate);
+    get => GetProperty(ref _ShowSignDate, GetBackstageObject()?.ShowSignDate);
     set => SetProperty(ref _ShowSignDate, value);
   }
   private bool? _ShowSignDate;

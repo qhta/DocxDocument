@@ -24,7 +24,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.Unit))]
   public AxisUnit? Unit
   {
-    get => GetProperty<AxisUnit>(ref _Unit, GetBackstageObject()?.Unit);
+    get => GetProperty(ref _Unit, GetBackstageObject()?.Unit);
     set => SetProperty(ref _Unit, value);
   }
   private AxisUnit? _Unit;
@@ -36,7 +36,7 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.AxisUnitsLabel))]
   public AxisUnitsLabel? AxisUnitsLabel
   {
-    get => GetProperty<AxisUnitsLabel>(ref _AxisUnitsLabel, GetBackstageObject()?.AxisUnitsLabel);
+    get => GetProperty(ref _AxisUnitsLabel, GetBackstageObject()?.AxisUnitsLabel);
     set => SetProperty(ref _AxisUnitsLabel, value);
   }
   private AxisUnitsLabel? _AxisUnitsLabel;
@@ -48,8 +48,9 @@ public partial class AxisUnits: ModelElement<DXO16DCD.AxisUnits>
   [OpenXmlProperty(nameof(DXO16DCD.AxisUnits.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }
+

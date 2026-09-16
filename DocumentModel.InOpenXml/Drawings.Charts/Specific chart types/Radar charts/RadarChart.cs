@@ -23,7 +23,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.RadarChart.RadarStyle))]
   public RadarStyle? RadarStyle
   {
-    get => GetProperty<RadarStyle>(ref _RadarStyle, GetBackstageObject()?.RadarStyle);
+    get => GetProperty(ref _RadarStyle, GetBackstageObject()?.RadarStyle);
     set => SetProperty(ref _RadarStyle, value);
   }
   private RadarStyle? _RadarStyle;
@@ -35,7 +35,7 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.RadarChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -88,3 +88,4 @@ public partial class RadarChart: ModelElement<DXDC.RadarChart>, AbstractChart
   }
   private RadarChartExtensionList? _RadarChartExtensionList;
 }
+

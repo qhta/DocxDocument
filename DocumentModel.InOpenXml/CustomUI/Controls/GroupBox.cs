@@ -89,7 +89,7 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   [OpenXmlProperty(nameof(DXO10CUI.GroupBox.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
+    get => GetProperty(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -118,3 +118,4 @@ public partial class GroupBox : ModelElement<DXO10CUI.GroupBox>
   }
   private String? _GetLabel;
 }
+

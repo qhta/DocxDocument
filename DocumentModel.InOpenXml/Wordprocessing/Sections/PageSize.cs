@@ -55,7 +55,7 @@ public partial class PageSize: ModelElement<DXW.PageSize>, ISectionPropertiesCon
   [OpenXmlProperty(nameof(DXW.PageSize.Code))]
   public PaperSize? PaperSize
   {
-    get => GetProperty<PaperSize>(ref _PaperSize, GetBackstageObject()?.Code);
+    get => GetProperty(ref _PaperSize, GetBackstageObject()?.Code);
     set => SetProperty(ref _PaperSize, value);
   }
   private PaperSize? _PaperSize;

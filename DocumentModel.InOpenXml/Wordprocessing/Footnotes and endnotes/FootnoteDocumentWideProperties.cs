@@ -25,7 +25,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.FootnotePosition))]
   public FootnotePosition? FootnotePosition
   {
-    get => GetProperty<FootnotePosition>(ref _FootnotePosition, GetBackstageObject()?.FootnotePosition);
+    get => GetProperty(ref _FootnotePosition, GetBackstageObject()?.FootnotePosition);
     set => SetProperty(ref _FootnotePosition, value);
   }
   private FootnotePosition? _FootnotePosition;
@@ -37,7 +37,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingFormat))]
   public NumberingFormat? NumberingFormat
   {
-    get => GetProperty<NumberingFormat>(ref _NumberingFormat, GetBackstageObject()?.NumberingFormat);
+    get => GetProperty(ref _NumberingFormat, GetBackstageObject()?.NumberingFormat);
     set => SetProperty(ref _NumberingFormat, value);
   }
   private NumberingFormat? _NumberingFormat;
@@ -49,7 +49,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingStart))]
   public UInt16? NumberingStart
   {
-    get => GetProperty<UInt16>(ref _NumberingStart, GetBackstageObject()?.NumberingStart);
+    get => GetProperty(ref _NumberingStart, GetBackstageObject()?.NumberingStart);
     set => SetProperty(ref _NumberingStart, value);
   }
   private UInt16? _NumberingStart;
@@ -61,7 +61,7 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   [OpenXmlProperty(nameof(DXW.FootnoteDocumentWideProperties.NumberingRestart))]
   public RestartNumber? NumberingRestart
   {
-    get => GetProperty<RestartNumber>(ref _NumberingRestart, GetBackstageObject()?.NumberingRestart);
+    get => GetProperty(ref _NumberingRestart, GetBackstageObject()?.NumberingRestart);
     set => SetProperty(ref _NumberingRestart, value);
   }
   private RestartNumber? _NumberingRestart;
@@ -78,3 +78,4 @@ public partial class FootnoteDocumentWideProperties: ModelElement<DXW.FootnoteDo
   }
   private FootnoteSeparators? _FootnoteSeparators;
 }
+

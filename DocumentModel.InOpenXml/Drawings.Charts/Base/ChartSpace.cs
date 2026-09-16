@@ -30,7 +30,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.Date1904))]
   public bool? Date1904
   {
-    get => GetProperty<bool>(ref _Date1904, GetBackstageObject()?.Date1904);
+    get => GetProperty(ref _Date1904, GetBackstageObject()?.Date1904);
     set => SetProperty(ref _Date1904, value);
   }
   private bool? _Date1904;
@@ -54,7 +54,7 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   [OpenXmlProperty(nameof(DXDC.ChartSpace.RoundedCorners))]
   public bool? RoundedCorners
   {
-    get => GetProperty<bool>(ref _RoundedCorners, GetBackstageObject()?.RoundedCorners);
+    get => GetProperty(ref _RoundedCorners, GetBackstageObject()?.RoundedCorners);
     set => SetProperty(ref _RoundedCorners, value);
   }
   private bool? _RoundedCorners;
@@ -192,3 +192,4 @@ public partial class ChartSpace: ModelElement<DXDC.ChartSpace>
   }
   private ChartSpaceExtensionList? _ChartSpaceExtensionList;
 }
+

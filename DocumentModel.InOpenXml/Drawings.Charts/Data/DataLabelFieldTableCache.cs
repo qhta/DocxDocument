@@ -24,7 +24,7 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableCache.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -53,3 +53,4 @@ public partial class DataLabelFieldTableCache: ModelElement<DXO13DC.DataLabelFie
   }
   private StrDataExtension? _StrDataExtension;
 }
+

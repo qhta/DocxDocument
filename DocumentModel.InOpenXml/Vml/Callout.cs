@@ -27,7 +27,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -39,7 +39,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.On))]
   public bool? On
   {
-    get => GetProperty<bool>(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On, GetBackstageObject()?.On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -75,7 +75,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.Angle))]
   public Angle? Angle
   {
-    get => GetProperty<Angle>(ref _Angle, GetBackstageObject()?.Angle);
+    get => GetProperty(ref _Angle, GetBackstageObject()?.Angle);
     set => SetProperty(ref _Angle, value);
   }
   private Angle? _Angle;
@@ -87,7 +87,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.DropAuto))]
   public bool? DropAuto
   {
-    get => GetProperty<bool>(ref _DropAuto, GetBackstageObject()?.DropAuto);
+    get => GetProperty(ref _DropAuto, GetBackstageObject()?.DropAuto);
     set => SetProperty(ref _DropAuto, value);
   }
   private bool? _DropAuto;
@@ -123,7 +123,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.LengthSpecified))]
   public bool? LengthSpecified
   {
-    get => GetProperty<bool>(ref _lengthSpecified, GetBackstageObject()?.LengthSpecified);
+    get => GetProperty(ref _lengthSpecified, GetBackstageObject()?.LengthSpecified);
     set => SetProperty(ref _lengthSpecified, value);
   }
   private bool? _lengthSpecified;
@@ -147,7 +147,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.AccentBar))]
   public bool? AccentBar
   {
-    get => GetProperty<bool>(ref _AccentBar, GetBackstageObject()?.AccentBar);
+    get => GetProperty(ref _AccentBar, GetBackstageObject()?.AccentBar);
     set => SetProperty(ref _AccentBar, value);
   }
   private bool? _AccentBar;
@@ -159,7 +159,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.TextBorder))]
   public bool? TextBorder
   {
-    get => GetProperty<bool>(ref _TextBorder, GetBackstageObject()?.TextBorder);
+    get => GetProperty(ref _TextBorder, GetBackstageObject()?.TextBorder);
     set => SetProperty(ref _TextBorder, value);
   }
   private bool? _TextBorder;
@@ -171,7 +171,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.MinusX))]
   public bool? MinusX
   {
-    get => GetProperty<bool>(ref _MinusX, GetBackstageObject()?.MinusX);
+    get => GetProperty(ref _MinusX, GetBackstageObject()?.MinusX);
     set => SetProperty(ref _MinusX, value);
   }
   private bool? _MinusX;
@@ -183,7 +183,7 @@ public partial class Callout: ModelElement<DXVO.Callout>
   [OpenXmlProperty(nameof(DXVO.Callout.MinusY))]
   public bool? MinusY
   {
-    get => GetProperty<bool>(ref _MinusY, GetBackstageObject()?.MinusY);
+    get => GetProperty(ref _MinusY, GetBackstageObject()?.MinusY);
     set => SetProperty(ref _MinusY, value);
   }
   private bool? _MinusY;

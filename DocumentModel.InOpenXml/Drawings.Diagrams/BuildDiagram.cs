@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// Represents build diagram options, including build type, reverse animation, and additional extension settings for diagram elements.
@@ -27,7 +27,7 @@ public partial class BuildDiagram: ModelElement<DXD.BuildDiagram> // , Extendabl
   [OpenXmlProperty(nameof(DXD.BuildDiagram.ReverseAnimation))]
   public bool? ReverseAnimation
   {
-    get => GetProperty<bool>(ref _ReverseAnimation, GetBackstageObject()?.ReverseAnimation);
+    get => GetProperty(ref _ReverseAnimation, GetBackstageObject()?.ReverseAnimation);
     set => SetProperty(ref _ReverseAnimation, value);
   }
   private bool? _ReverseAnimation;

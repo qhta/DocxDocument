@@ -33,8 +33,9 @@ public partial class VideoFromFile: ModelElement<DXD.VideoFromFile>
   [OpenXmlProperty(nameof(DXD.VideoFromFile.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }
+

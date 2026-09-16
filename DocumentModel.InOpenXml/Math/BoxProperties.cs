@@ -25,7 +25,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.OperatorEmulator))]
   public bool? OperatorEmulator
   {
-    get => GetProperty<bool>(ref _OperatorEmulator, GetBackstageObject()?.OperatorEmulator);
+    get => GetProperty(ref _OperatorEmulator, GetBackstageObject()?.OperatorEmulator);
     set => SetProperty(ref _OperatorEmulator, value);
   }
   private bool? _OperatorEmulator;
@@ -37,7 +37,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.NoBreak))]
   public bool? NoBreak
   {
-    get => GetProperty<bool>(ref _NoBreak, GetBackstageObject()?.NoBreak);
+    get => GetProperty(ref _NoBreak, GetBackstageObject()?.NoBreak);
     set => SetProperty(ref _NoBreak, value);
   }
   private bool? _NoBreak;
@@ -49,7 +49,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.Differential))]
   public bool? Differential
   {
-    get => GetProperty<bool>(ref _Differential, GetBackstageObject()?.Differential);
+    get => GetProperty(ref _Differential, GetBackstageObject()?.Differential);
     set => SetProperty(ref _Differential, value);
   }
   private bool? _Differential;
@@ -61,7 +61,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.Break))]
   public Break? Break
   {
-    get => GetProperty<Break>(ref _Break, GetBackstageObject()?.Break);
+    get => GetProperty(ref _Break, GetBackstageObject()?.Break);
     set => SetProperty(ref _Break, value);
   }
   private Break? _Break;
@@ -73,7 +73,7 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.Alignment))]
   public bool? Alignment
   {
-    get => GetProperty<bool>(ref _Alignment, GetBackstageObject()?.Alignment);
+    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private bool? _Alignment;
@@ -85,8 +85,9 @@ public partial class BoxProperties: ModelElement<DXM.BoxProperties>
   [OpenXmlProperty(nameof(DXM.BoxProperties.ControlProperties))]
   public ControlProperties? ControlProperties
   {
-    get => GetProperty<ControlProperties>(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
+    get => GetProperty(ref _ControlProperties, GetBackstageObject()?.ControlProperties);
     set => SetProperty(ref _ControlProperties, value);
   }
   private ControlProperties? _ControlProperties;
 }
+

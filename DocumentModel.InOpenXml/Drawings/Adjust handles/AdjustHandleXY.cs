@@ -94,8 +94,9 @@ public partial class AdjustHandleXY: ModelElement<DXD.AdjustHandleXY>
   [OpenXmlProperty(nameof(DXD.AdjustHandleXY.Position))]
   public Point? Position
   {
-    get => GetProperty<Point>(ref _Position, GetBackstageObject()?.Position);
+    get => GetProperty(ref _Position, GetBackstageObject()?.Position);
     set => SetProperty(ref _Position, value);
   }
   private Point? _Position;
 }
+

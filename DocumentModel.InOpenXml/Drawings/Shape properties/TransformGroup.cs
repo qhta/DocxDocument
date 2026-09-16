@@ -18,7 +18,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.Rotation))]
   public Int32? Rotation
   {
-    get => GetProperty<int>(ref _Rotation, GetBackstageObject()?.Rotation);
+    get => GetProperty(ref _Rotation, GetBackstageObject()?.Rotation);
     set => SetProperty(ref _Rotation, value);
   }
   private Int32? _Rotation;
@@ -30,7 +30,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.HorizontalFlip))]
   public bool? HorizontalFlip
   {
-    get => GetProperty<bool>(ref _HorizontalFlip, GetBackstageObject()?.HorizontalFlip);
+    get => GetProperty(ref _HorizontalFlip, GetBackstageObject()?.HorizontalFlip);
     set => SetProperty(ref _HorizontalFlip, value);
   }
   private bool? _HorizontalFlip;
@@ -42,7 +42,7 @@ public partial class TransformGroup: ModelElement<DXD.TransformGroup>
   [OpenXmlProperty(nameof(DXD.TransformGroup.VerticalFlip))]
   public bool? VerticalFlip
   {
-    get => GetProperty<bool>(ref _VerticalFlip, GetBackstageObject()?.VerticalFlip);
+    get => GetProperty(ref _VerticalFlip, GetBackstageObject()?.VerticalFlip);
     set => SetProperty(ref _VerticalFlip, value);
   }
   private bool? _VerticalFlip;

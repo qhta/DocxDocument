@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 ///   Represents a bibliographic source (reference).
@@ -27,7 +27,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlProperty(nameof(DXB.Source.SourceType))]
   public SourceType? SourceType
   {
-    get => GetProperty<SourceType>(ref _SourceType, GetBackstageObject()?.SourceType);
+    get => GetProperty(ref _SourceType, GetBackstageObject()?.SourceType);
     set => SetProperty(ref _SourceType, value);
   }
   private SourceType? _SourceType;

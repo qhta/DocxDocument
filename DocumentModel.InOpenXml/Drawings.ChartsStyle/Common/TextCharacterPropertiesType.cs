@@ -56,7 +56,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kumimoji))]
   public bool? Kumimoji
   {
-    get => GetProperty<bool>(ref _Kumimoji, GetBackstageObject()?.Kumimoji);
+    get => GetProperty(ref _Kumimoji, GetBackstageObject()?.Kumimoji);
     set => SetProperty(ref _Kumimoji, value);
   }
   private bool? _Kumimoji;
@@ -92,7 +92,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.FontSize))]
   public Int32? FontSize
   {
-    get => GetProperty<int>(ref _FontSize, GetBackstageObject()?.FontSize);
+    get => GetProperty(ref _FontSize, GetBackstageObject()?.FontSize);
     set => SetProperty(ref _FontSize, value);
   }
   private Int32? _FontSize;
@@ -104,7 +104,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Bold))]
   public bool? Bold
   {
-    get => GetProperty<bool>(ref _Bold, GetBackstageObject()?.Bold);
+    get => GetProperty(ref _Bold, GetBackstageObject()?.Bold);
     set => SetProperty(ref _Bold, value);
   }
   private bool? _Bold;
@@ -116,7 +116,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Italic))]
   public bool? Italic
   {
-    get => GetProperty<bool>(ref _Italic, GetBackstageObject()?.Italic);
+    get => GetProperty(ref _Italic, GetBackstageObject()?.Italic);
     set => SetProperty(ref _Italic, value);
   }
   private bool? _Italic;
@@ -128,7 +128,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Underline))]
   public TextUnderline? Underline
   {
-    get => GetProperty<TextUnderline>(ref _Underline, GetBackstageObject()?.Underline);
+    get => GetProperty(ref _Underline, GetBackstageObject()?.Underline);
     set => SetProperty(ref _Underline, value);
   }
   private TextUnderline? _Underline;
@@ -140,7 +140,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Strike))]
   public TextStrike? Strike
   {
-    get => GetProperty<TextStrike>(ref _Strike, GetBackstageObject()?.Strike);
+    get => GetProperty(ref _Strike, GetBackstageObject()?.Strike);
     set => SetProperty(ref _Strike, value);
   }
   private TextStrike? _Strike;
@@ -152,7 +152,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Kerning))]
   public Int32? Kerning
   {
-    get => GetProperty<int>(ref _Kerning, GetBackstageObject()?.Kerning);
+    get => GetProperty(ref _Kerning, GetBackstageObject()?.Kerning);
     set => SetProperty(ref _Kerning, value);
   }
   private Int32? _Kerning;
@@ -164,7 +164,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Capital))]
   public TextCaps? Capital
   {
-    get => GetProperty<TextCaps>(ref _Capital, GetBackstageObject()?.Capital);
+    get => GetProperty(ref _Capital, GetBackstageObject()?.Capital);
     set => SetProperty(ref _Capital, value);
   }
   private TextCaps? _Capital;
@@ -176,7 +176,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Spacing))]
   public Int32? Spacing
   {
-    get => GetProperty<int>(ref _Spacing, GetBackstageObject()?.Spacing);
+    get => GetProperty(ref _Spacing, GetBackstageObject()?.Spacing);
     set => SetProperty(ref _Spacing, value);
   }
   private Int32? _Spacing;
@@ -188,7 +188,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NormalizeHeight))]
   public bool? NormalizeHeight
   {
-    get => GetProperty<bool>(ref _NormalizeHeight, GetBackstageObject()?.NormalizeHeight);
+    get => GetProperty(ref _NormalizeHeight, GetBackstageObject()?.NormalizeHeight);
     set => SetProperty(ref _NormalizeHeight, value);
   }
   private bool? _NormalizeHeight;
@@ -200,7 +200,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Baseline))]
   public Int32? Baseline
   {
-    get => GetProperty<int>(ref _Baseline, GetBackstageObject()?.Baseline);
+    get => GetProperty(ref _Baseline, GetBackstageObject()?.Baseline);
     set => SetProperty(ref _Baseline, value);
   }
   private Int32? _Baseline;
@@ -212,7 +212,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.NoProof))]
   public bool? NoProof
   {
-    get => GetProperty<bool>(ref _NoProof, GetBackstageObject()?.NoProof);
+    get => GetProperty(ref _NoProof, GetBackstageObject()?.NoProof);
     set => SetProperty(ref _NoProof, value);
   }
   private bool? _NoProof;
@@ -224,7 +224,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Dirty))]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageObject()?.Dirty);
+    get => GetProperty(ref _Dirty, GetBackstageObject()?.Dirty);
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -236,7 +236,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SpellingError))]
   public bool? SpellingError
   {
-    get => GetProperty<bool>(ref _SpellingError, GetBackstageObject()?.SpellingError);
+    get => GetProperty(ref _SpellingError, GetBackstageObject()?.SpellingError);
     set => SetProperty(ref _SpellingError, value);
   }
   private bool? _SpellingError;
@@ -248,7 +248,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagClean))]
   public bool? SmartTagClean
   {
-    get => GetProperty<bool>(ref _SmartTagClean, GetBackstageObject()?.SmartTagClean);
+    get => GetProperty(ref _SmartTagClean, GetBackstageObject()?.SmartTagClean);
     set => SetProperty(ref _SmartTagClean, value);
   }
   private bool? _SmartTagClean;
@@ -260,7 +260,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.SmartTagId))]
   public UInt32? SmartTagId
   {
-    get => GetProperty<uint>(ref _SmartTagId, GetBackstageObject()?.SmartTagId);
+    get => GetProperty(ref _SmartTagId, GetBackstageObject()?.SmartTagId);
     set => SetProperty(ref _SmartTagId, value);
   }
   private UInt32? _SmartTagId;
@@ -284,7 +284,7 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Outline))]
   public Outline? Outline
   {
-    get => GetProperty<Outline>(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
   private Outline? _Outline;
@@ -469,3 +469,4 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   }
   private IExtensionList? _ExtensionList;
 }
+

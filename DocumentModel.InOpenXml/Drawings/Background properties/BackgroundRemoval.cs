@@ -23,7 +23,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeTop))]
   public Int32? MarqueeTop
   {
-    get => GetProperty<int>(ref _MarqueeTop, GetBackstageObject()?.MarqueeTop);
+    get => GetProperty(ref _MarqueeTop, GetBackstageObject()?.MarqueeTop);
     set => SetProperty(ref _MarqueeTop, value);
   }
   private Int32? _MarqueeTop;
@@ -35,7 +35,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeBottom))]
   public Int32? MarqueeBottom
   {
-    get => GetProperty<int>(ref _MarqueeBottom, GetBackstageObject()?.MarqueeBottom);
+    get => GetProperty(ref _MarqueeBottom, GetBackstageObject()?.MarqueeBottom);
     set => SetProperty(ref _MarqueeBottom, value);
   }
   private Int32? _MarqueeBottom;
@@ -47,7 +47,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeLeft))]
   public Int32? MarqueeLeft
   {
-    get => GetProperty<int>(ref _MarqueeLeft, GetBackstageObject()?.MarqueeLeft);
+    get => GetProperty(ref _MarqueeLeft, GetBackstageObject()?.MarqueeLeft);
     set => SetProperty(ref _MarqueeLeft, value);
   }
   private Int32? _MarqueeLeft;
@@ -59,7 +59,7 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   [OpenXmlProperty(nameof(DXO10D.BackgroundRemoval.MarqueeRight))]
   public Int32? MarqueeRight
   {
-    get => GetProperty<int>(ref _MarqueeRight, GetBackstageObject()?.MarqueeRight);
+    get => GetProperty(ref _MarqueeRight, GetBackstageObject()?.MarqueeRight);
     set => SetProperty(ref _MarqueeRight, value);
   }
   private Int32? _MarqueeRight;
@@ -88,3 +88,4 @@ public partial class BackgroundRemoval: ModelElement<DXO10D.BackgroundRemoval>
   }
   private BackgroundMarks? _BackgroundMarks;
 }
+

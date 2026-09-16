@@ -1,4 +1,4 @@
-using DocumentModel.Drawings.Charts;
+﻿using DocumentModel.Drawings.Charts;
 
 namespace DocumentModel.Drawings.ChartDrawings;
 
@@ -17,7 +17,7 @@ public partial class OpenXmlFormulaElement: ModelElement<DXO16DCD.OpenXmlFormula
   [OpenXmlProperty(nameof(DXO16DCD.OpenXmlFormulaElement.Dir))]
   public FormulaDirection? Dir
   {
-    get => GetProperty<FormulaDirection>(ref _Dir, GetBackstageObject()?.Dir);
+    get => GetProperty(ref _Dir, GetBackstageObject()?.Dir);
     set => SetProperty(ref _Dir, value);
   }
   private FormulaDirection? _Dir;

@@ -23,7 +23,7 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   [OpenXmlProperty(nameof(DXO16DCD.Data.Id))]
   public UInt32? Id
   {
-    get => GetProperty<uint>(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -64,3 +64,4 @@ public partial class Data: ModelElement<DXO16DCD.Data>
   }
   private ExtensionList? _ExtensionList;
 }
+

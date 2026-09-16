@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// An abstract transformation class for color adjustments in drawing elements, specifically for transformations that involve a percentage parameter. This class serves as a base for specific percentage-based color transformations.
@@ -12,7 +12,7 @@ public abstract partial class PercentageTransformation<T> : ColorTransformation,
   /// </summary>
   public Percentage? Value
   {
-    get => GetProperty<Percentage>(ref _Val, (GetBackstageObject("Value") as T), "Distance");
+    get => GetProperty(ref _Val, (GetBackstageObject("Value") as T), "Distance");
     set => SetProperty(ref _Val, value);
   }
   private Percentage? _Val;

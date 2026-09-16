@@ -31,7 +31,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.Index))]
   public uint? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private uint? _Index;
@@ -43,7 +43,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.Order))]
   public uint? Order
   {
-    get => GetProperty<uint>(ref _Order, GetBackstageObject()?.Order);
+    get => GetProperty(ref _Order, GetBackstageObject()?.Order);
     set => SetProperty(ref _Order, value);
   }
   private uint? _Order;
@@ -55,7 +55,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlProperty(nameof(DXDC.AreaChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageObject()?.SeriesText);
+    get => GetProperty(ref _SeriesText, GetBackstageObject()?.SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -108,3 +108,4 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   }
   private AreaSerExtensionList? _AreaSerExtensionList;
 }
+

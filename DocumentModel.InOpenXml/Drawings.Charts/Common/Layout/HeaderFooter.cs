@@ -16,7 +16,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.AlignWithMargins))]
   public bool? AlignWithMargins
   {
-    get => GetProperty<bool>(ref _AlignWithMargins, GetBackstageObject()?.AlignWithMargins);
+    get => GetProperty(ref _AlignWithMargins, GetBackstageObject()?.AlignWithMargins);
     set => SetProperty(ref _AlignWithMargins, value);
   }
   private bool? _AlignWithMargins;
@@ -28,7 +28,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentOddEven))]
   public bool? DifferentOddEven
   {
-    get => GetProperty<bool>(ref _DifferentOddEven, GetBackstageObject()?.DifferentOddEven);
+    get => GetProperty(ref _DifferentOddEven, GetBackstageObject()?.DifferentOddEven);
     set => SetProperty(ref _DifferentOddEven, value);
   }
   private bool? _DifferentOddEven;
@@ -40,7 +40,7 @@ public partial class HeaderFooter: ModelElement<DXDC.HeaderFooter>
   [OpenXmlProperty(nameof(DXDC.HeaderFooter.DifferentFirst))]
   public bool? DifferentFirst
   {
-    get => GetProperty<bool>(ref _DifferentFirst, GetBackstageObject()?.DifferentFirst);
+    get => GetProperty(ref _DifferentFirst, GetBackstageObject()?.DifferentFirst);
     set => SetProperty(ref _DifferentFirst, value);
   }
   private bool? _DifferentFirst;

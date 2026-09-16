@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings.Diagrams;
+﻿namespace DocumentModel.Drawings.Diagrams;
 
 /// <summary>
 ///   Color Transform Category.
@@ -27,7 +27,7 @@ public partial class ColorTransformCategory: ModelElement<DXDD.ColorTransformCat
   [OpenXmlProperty(nameof(DXDD.ColorTransformCategory.Priority))]
   public UInt32? Priority
   {
-    get => GetProperty<uint>(ref _Priority, GetBackstageObject()?.Priority);
+    get => GetProperty(ref _Priority, GetBackstageObject()?.Priority);
     set => SetProperty(ref _Priority, value);
   }
   private UInt32? _Priority;

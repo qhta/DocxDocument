@@ -1,4 +1,4 @@
-namespace DocumentModel.DocumentProperties;
+﻿namespace DocumentModel.DocumentProperties;
 /// <summary>
 ///   Predefined set of metadata properties that are applicable to Office Open XML documents. 
 ///   These properties extend the set of core properties which are common to all packages.
@@ -181,7 +181,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HeadingPairs))]
   public HeadingPairs? HeadingPairs
   {
-    get => GetProperty<HeadingPairs>(ref _HeadingPairs, OpenXmlProperties?.HeadingPairs);
+    get => GetProperty(ref _HeadingPairs, OpenXmlProperties?.HeadingPairs);
     set => SetProperty(ref _HeadingPairs, value);
   }
   private HeadingPairs? _HeadingPairs;
@@ -196,7 +196,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.TitlesOfParts))]
   public TitlesOfParts? TitlesOfParts
   {
-    get => GetProperty<TitlesOfParts>(ref _TitlesOfParts, OpenXmlProperties?.TitlesOfParts);
+    get => GetProperty(ref _TitlesOfParts, OpenXmlProperties?.TitlesOfParts);
     set => SetProperty(ref _TitlesOfParts, value);
   }
   private TitlesOfParts? _TitlesOfParts;
@@ -211,7 +211,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.LinksUpToDate))]
   public bool? LinksUpToDate
   {
-    get => GetProperty<bool>(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
+    get => GetProperty(ref _LinksUpToDate, OpenXmlProperties?.LinksUpToDate);
     set => SetProperty(ref _LinksUpToDate, value);
   }
   private bool? _LinksUpToDate;
@@ -226,7 +226,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.SharedDocument))]
   public bool? SharedDocument
   {
-    get => GetProperty<bool>(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
+    get => GetProperty(ref _SharedDocument, OpenXmlProperties?.SharedDocument);
     set => SetProperty(ref _SharedDocument, value);
   }
   private bool? _SharedDocument;
@@ -255,7 +255,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinkList))]
   public HyperlinkList? HyperlinkList
   {
-    get => GetProperty<HyperlinkList>(ref _HyperlinkList, OpenXmlProperties?.HyperlinkList);
+    get => GetProperty(ref _HyperlinkList, OpenXmlProperties?.HyperlinkList);
     set => SetProperty(ref _HyperlinkList, value);
   }
   private HyperlinkList? _HyperlinkList;
@@ -270,7 +270,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.HyperlinksChanged))]
   public bool? HyperlinksChanged
   {
-    get => GetProperty<bool>(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
+    get => GetProperty(ref _HyperlinksChanged, OpenXmlProperties?.HyperlinksChanged);
     set => SetProperty(ref _HyperlinksChanged, value);
   }
   private bool? _HyperlinksChanged;
@@ -290,7 +290,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.DocumentSecurity))]
   public DocumentSecurity? DocumentSecurity
   {
-    get => GetProperty<DocumentSecurity>(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
+    get => GetProperty(ref _DocumentSecurity, OpenXmlProperties?.DocumentSecurity);
     set => SetProperty(ref _DocumentSecurity, value);
   }
   private DocumentSecurity? _DocumentSecurity;
@@ -307,7 +307,7 @@ public sealed partial class ContentProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(DXEP.Properties.DigitalSignature))]
   public DigitalSignature? DigitalSignature
   {
-    get => GetProperty<DigitalSignature>(ref _DigitalSignature, OpenXmlProperties?.DigitalSignature);
+    get => GetProperty(ref _DigitalSignature, OpenXmlProperties?.DigitalSignature);
     set => SetProperty(ref _DigitalSignature, value);
   }
   private DigitalSignature? _DigitalSignature;

@@ -47,7 +47,7 @@ public partial class ExternalData: ModelElement<DXO16DCD.ExternalData>
   [OpenXmlProperty(nameof(DXO16DCD.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {
-    get => GetProperty<bool>(ref _AutoUpdate, GetBackstageObject()?.AutoUpdate);
+    get => GetProperty(ref _AutoUpdate, GetBackstageObject()?.AutoUpdate);
     set => SetProperty(ref _AutoUpdate, value);
   }
   private bool? _AutoUpdate;

@@ -35,7 +35,7 @@ public partial class ApplicationNonVisualDrawingProperties : ModelElement<DXO10D
   [OpenXmlProperty(nameof(DXO10DCD.ApplicationNonVisualDrawingProperties.Published))]
   public bool? Published
   {
-    get => GetProperty<bool>(ref _Published, GetBackstageObject()?.Published);
+    get => GetProperty(ref _Published, GetBackstageObject()?.Published);
     set => SetProperty(ref _Published, value);
   }
   private bool? _Published;

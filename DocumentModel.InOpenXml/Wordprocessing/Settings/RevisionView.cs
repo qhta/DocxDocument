@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 /// <summary>
 /// Represents the visibility settings for annotation types in a Wordprocessing document.
 /// This class provides properties for controlling the display of markup areas, comments, content revisions, formatting revisions, and ink annotations, enabling advanced configuration of revision and annotation visibility.
@@ -14,7 +14,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Markup))]
   public bool? Markup 
   { 
-    get => GetProperty<bool>(ref _Markup, GetBackstageObject()?.Markup); 
+    get => GetProperty(ref _Markup, GetBackstageObject()?.Markup); 
     set => SetProperty(ref _Markup, value);
   }
   private bool? _Markup;
@@ -26,7 +26,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Comments))]
   public bool? Comments 
   { 
-    get => GetProperty<bool>(ref _Comments, GetBackstageObject()?.Comments); 
+    get => GetProperty(ref _Comments, GetBackstageObject()?.Comments); 
     set => SetProperty(ref _Comments, value);
   }
   private bool? _Comments;
@@ -38,7 +38,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.DisplayRevision))]
   public bool? DisplayRevision
   {
-    get => GetProperty<bool>(ref _DisplayRevision, GetBackstageObject()?.DisplayRevision);
+    get => GetProperty(ref _DisplayRevision, GetBackstageObject()?.DisplayRevision);
     set => SetProperty(ref _DisplayRevision, value);
   }
   private bool? _DisplayRevision;
@@ -50,7 +50,7 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.Formatting))]
   public bool? Formatting
   {
-    get => GetProperty<bool>(ref _Formatting, GetBackstageObject()?.Formatting);
+    get => GetProperty(ref _Formatting, GetBackstageObject()?.Formatting);
     set => SetProperty(ref _Formatting, value);
   }
   private bool? _Formatting;
@@ -62,8 +62,9 @@ public partial class RevisionView : ModelElement<DXW.RevisionView>
   [OpenXmlProperty(nameof(DXW.RevisionView.InkAnnotations))]
   public bool? InkAnnotations 
   {
-    get => GetProperty<bool>(ref _InkAnnotations, GetBackstageObject()?.InkAnnotations);
+    get => GetProperty(ref _InkAnnotations, GetBackstageObject()?.InkAnnotations);
     set => SetProperty(ref _InkAnnotations, value);
   }
   private bool? _InkAnnotations;
 }
+

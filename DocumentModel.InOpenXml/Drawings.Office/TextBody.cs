@@ -24,7 +24,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   [OpenXmlProperty(nameof(DXOD.TextBody.BodyProperties))]
   public BodyProperties? BodyProperties
   {
-    get => GetProperty<BodyProperties>(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
+    get => GetProperty(ref _BodyProperties, GetBackstageObject()?.BodyProperties);
     set => SetProperty(ref _BodyProperties, value);
   }
   private BodyProperties? _BodyProperties;
@@ -36,7 +36,7 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   [OpenXmlProperty(nameof(DXOD.TextBody.ListStyle))]
   public ListStyle? ListStyle
   {
-    get => GetProperty<ListStyle>(ref _ListStyle, GetBackstageObject()?.ListStyle);
+    get => GetProperty(ref _ListStyle, GetBackstageObject()?.ListStyle);
     set => SetProperty(ref _ListStyle, value);
   }
   private ListStyle? _ListStyle;
@@ -53,3 +53,4 @@ public partial class TextBody: ModelElement<DXOD.TextBody>
   }
   private Paragraph? _Paragraph;
 }
+

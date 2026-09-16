@@ -47,8 +47,9 @@ public partial class DataLabelFieldTableEntry: ModelElement<DXO13DC.DataLabelFie
   [OpenXmlProperty(nameof(DXO13DC.DataLabelFieldTableEntry.DataLabelFieldTableCache))]
   public DataLabelFieldTableCache? DataLabelFieldTableCache
   {
-    get => GetProperty<DataLabelFieldTableCache>(ref _DataLabelFieldTableCache, GetBackstageObject()?.DataLabelFieldTableCache);
+    get => GetProperty(ref _DataLabelFieldTableCache, GetBackstageObject()?.DataLabelFieldTableCache);
     set => SetProperty(ref _DataLabelFieldTableCache, value);
   }
   private DataLabelFieldTableCache? _DataLabelFieldTableCache;
 }
+

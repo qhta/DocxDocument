@@ -21,7 +21,7 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.Id))]
   public Int32? Id
   {
-    get => GetProperty<int>(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private Int32? _Id;
@@ -105,9 +105,10 @@ public partial class Div : ModelElementWithItems<DXW.Div>
   [OpenXmlProperty(nameof(DXW.Div.DivBorder))]
   public DivBorders? DivBorder
   {
-    get => GetProperty<DivBorders>(ref _DivBorder, GetBackstageObject()?.DivBorder);
+    get => GetProperty(ref _DivBorder, GetBackstageObject()?.DivBorder);
     set => SetProperty(ref _DivBorder, value);
   }
   private DivBorders? _DivBorder;
 
 }
+

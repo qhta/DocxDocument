@@ -31,7 +31,7 @@ public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
   [OpenXmlProperty(nameof(DXD.PresetGeometry.Preset))]
   public BuiltInShapeType? Preset
   {
-    get => GetProperty<BuiltInShapeType>(ref _Preset, GetBackstageObject()?.Preset);
+    get => GetProperty(ref _Preset, GetBackstageObject()?.Preset);
     set => SetProperty(ref _Preset, value);
   }
   private BuiltInShapeType? _Preset;
@@ -43,8 +43,9 @@ public partial class PresetGeometry: ModelElement<DXD.PresetGeometry>
   [OpenXmlProperty(nameof(DXD.PresetGeometry.AdjustValueList))]
   public AdjustValueList? AdjustValueList
   {
-    get => GetProperty<AdjustValueList>(ref _AdjustValueList, GetBackstageObject()?.AdjustValueList);
+    get => GetProperty(ref _AdjustValueList, GetBackstageObject()?.AdjustValueList);
     set => SetProperty(ref _AdjustValueList, value);
   }
   private AdjustValueList? _AdjustValueList;
 }
+

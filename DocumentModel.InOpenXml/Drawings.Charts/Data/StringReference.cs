@@ -39,7 +39,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlProperty(nameof(DXDC.StringReference.StringCache))]
   public StringCache? StringCache
   {
-    get => GetProperty<StringCache>(ref _StringCache, GetBackstageObject()?.StringCache);
+    get => GetProperty(ref _StringCache, GetBackstageObject()?.StringCache);
     set => SetProperty(ref _StringCache, value);
   }
   private StringCache? _StringCache;
@@ -56,3 +56,4 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   }
   private StrRefExtension? _StrRefExtension;
 }
+

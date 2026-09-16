@@ -23,7 +23,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.Hint))]
   public FontTypeHint? Hint
   {
-    get => GetProperty<FontTypeHint>(ref _Hint, GetBackstageObject()?.Hint);
+    get => GetProperty(ref _Hint, GetBackstageObject()?.Hint);
     set => SetProperty(ref _Hint, value);
   }
   private FontTypeHint? _Hint;
@@ -83,7 +83,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.AsciiTheme))]
   public ThemeFont? AsciiTheme
   {
-    get => GetProperty<ThemeFont>(ref _AsciiTheme, GetBackstageObject()?.AsciiTheme);
+    get => GetProperty(ref _AsciiTheme, GetBackstageObject()?.AsciiTheme);
     set => SetProperty(ref _AsciiTheme, value);
   }
   private ThemeFont? _AsciiTheme;
@@ -95,7 +95,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.HighAnsiTheme))]
   public ThemeFont? HighAnsiTheme
   {
-    get => GetProperty<ThemeFont>(ref _HighAnsiTheme, GetBackstageObject()?.HighAnsiTheme);
+    get => GetProperty(ref _HighAnsiTheme, GetBackstageObject()?.HighAnsiTheme);
     set => SetProperty(ref _HighAnsiTheme, value);
   }
   private ThemeFont? _HighAnsiTheme;
@@ -107,7 +107,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.EastAsiaTheme))]
   public ThemeFont? EastAsiaTheme
   {
-    get => GetProperty<ThemeFont>(ref _EastAsiaTheme, GetBackstageObject()?.EastAsiaTheme);
+    get => GetProperty(ref _EastAsiaTheme, GetBackstageObject()?.EastAsiaTheme);
     set => SetProperty(ref _EastAsiaTheme, value);
   }
   private ThemeFont? _EastAsiaTheme;
@@ -119,7 +119,7 @@ public partial class RunFonts: ModelElement<DXW.RunFonts>
   [OpenXmlProperty(nameof(DXW.RunFonts.ComplexScriptTheme))]
   public ThemeFont? ComplexScriptTheme
   {
-    get => GetProperty<ThemeFont>(ref _ComplexScriptTheme, GetBackstageObject()?.ComplexScriptTheme);
+    get => GetProperty(ref _ComplexScriptTheme, GetBackstageObject()?.ComplexScriptTheme);
     set => SetProperty(ref _ComplexScriptTheme, value);
   }
   private ThemeFont? _ComplexScriptTheme;

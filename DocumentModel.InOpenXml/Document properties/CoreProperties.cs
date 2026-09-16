@@ -1,4 +1,4 @@
-namespace DocumentModel.DocumentProperties;
+﻿namespace DocumentModel.DocumentProperties;
 #pragma warning disable OOXML0001
 /// <summary>
 ///   Collection of core properties, which represents document properties defined in Dublin Core standard
@@ -294,7 +294,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [BuiltInProperty("Revision number")]
   public int? Revision
   {
-    get => GetProperty<int>(ref _Revision, nameof(Revision));
+    get => GetProperty(ref _Revision, nameof(Revision));
     set => SetProperty(ref _Revision, value);
   }
   private int? _Revision;
@@ -308,7 +308,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.LastPrinted))]
   public DateTime? LastPrinted
   {
-    get => GetProperty<DateTime>(ref _LastPrinted, nameof(LastPrinted));
+    get => GetProperty(ref _LastPrinted, nameof(LastPrinted));
     set => SetProperty(ref _LastPrinted, value);
   }
   private DateTime? _LastPrinted;
@@ -322,7 +322,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Created))]
   public DateTime? Created
   {
-    get => GetProperty<DateTime>(ref _Created, nameof(Created));
+    get => GetProperty(ref _Created, nameof(Created));
     set => SetProperty(ref _Created, value);
   }
   private DateTime? _Created;
@@ -336,7 +336,7 @@ public partial class CoreProperties : BaseBuiltInProperties
   [OpenXmlProperty(nameof(PackageProperties.Modified))]
   public DateTime? Modified
   {
-    get => GetProperty<DateTime>(ref _Modified, nameof(Modified));
+    get => GetProperty(ref _Modified, nameof(Modified));
     set => SetProperty(ref _Modified, value);
   }
   private DateTime? _Modified;

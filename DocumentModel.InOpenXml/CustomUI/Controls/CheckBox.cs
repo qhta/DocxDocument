@@ -48,7 +48,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -264,7 +264,7 @@ public partial class CheckBox : ModelElement<DXO10CUI.CheckBox>
   [OpenXmlProperty(nameof(DXO10CUI.CheckBox.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;

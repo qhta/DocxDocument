@@ -31,7 +31,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowItemImage))]
   public Boolean? ShowItemImage
   {
-    get => GetProperty<bool>(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
+    get => GetProperty(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
     set => SetProperty(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
@@ -127,7 +127,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => GetProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
+    get => GetProperty(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
     set => SetProperty(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -139,7 +139,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -199,7 +199,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.MaxLength))]
   public int? MaxLength
   {
-    get => GetProperty<int>(ref _MaxLength, GetBackstageObject()?.MaxLength);
+    get => GetProperty(ref _MaxLength, GetBackstageObject()?.MaxLength);
     set => SetProperty(ref _MaxLength, value);
   }
   private int? _MaxLength;
@@ -403,7 +403,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -451,7 +451,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -475,7 +475,7 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   [OpenXmlProperty(nameof(DXO10CUI.ComboBox.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -492,3 +492,4 @@ public partial class ComboBox : ModelElement<DXO10CUI.ComboBox>
   }
   private String? _GetShowImage;
 }
+

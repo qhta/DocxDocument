@@ -22,7 +22,7 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
   [OpenXmlProperty(nameof(DXDC.DoughnutChart.VaryColors))]
  public bool? VaryColors
  {
-   get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+   get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
    set => SetProperty(ref _VaryColors, value);
  }
  private bool? _VaryColors;
@@ -87,3 +87,4 @@ public partial class DoughnutChart : ModelElement<DXDC.DoughnutChart>
  }
  private IExtensionList? _ExtensionList;
 }
+

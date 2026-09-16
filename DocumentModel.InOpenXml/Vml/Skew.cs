@@ -27,7 +27,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -51,7 +51,7 @@ public partial class Skew: ModelElement<DXVO.Skew>
   [OpenXmlProperty(nameof(DXVO.Skew.On))]
   public bool? On
   {
-    get => GetProperty<bool>(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On, GetBackstageObject()?.On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;

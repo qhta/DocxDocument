@@ -61,7 +61,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => GetProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
+    get => GetProperty(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
     set => SetProperty(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -73,7 +73,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.Columns))]
   public int? Columns
   {
-    get => GetProperty<int>(ref _Columns, GetBackstageObject()?.Columns);
+    get => GetProperty(ref _Columns, GetBackstageObject()?.Columns);
     set => SetProperty(ref _Columns, value);
   }
   private int? _Columns;
@@ -85,7 +85,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.Rows))]
   public int? Rows
   {
-    get => GetProperty<int>(ref _Rows, GetBackstageObject()?.Rows);
+    get => GetProperty(ref _Rows, GetBackstageObject()?.Rows);
     set => SetProperty(ref _Rows, value);
   }
   private int? _Rows;
@@ -97,7 +97,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ItemWidth))]
   public int? ItemWidth
   {
-    get => GetProperty<int>(ref _ItemWidth, GetBackstageObject()?.ItemWidth);
+    get => GetProperty(ref _ItemWidth, GetBackstageObject()?.ItemWidth);
     set => SetProperty(ref _ItemWidth, value);
   }
   private int? _ItemWidth;
@@ -109,7 +109,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ItemHeight))]
   public int? ItemHeight
   {
-    get => GetProperty<int>(ref _ItemHeight, GetBackstageObject()?.ItemHeight);
+    get => GetProperty(ref _ItemHeight, GetBackstageObject()?.ItemHeight);
     set => SetProperty(ref _ItemHeight, value);
   }
   private int? _ItemHeight;
@@ -145,7 +145,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowItemLabel))]
   public Boolean? ShowItemLabel
   {
-    get => GetProperty<bool>(ref _ShowItemLabel, GetBackstageObject()?.ShowItemLabel);
+    get => GetProperty(ref _ShowItemLabel, GetBackstageObject()?.ShowItemLabel);
     set => SetProperty(ref _ShowItemLabel, value);
   }
   private Boolean? _ShowItemLabel;
@@ -157,7 +157,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowInRibbon))]
   public GalleryShowInRibbon? ShowInRibbon
   {
-    get => GetProperty<GalleryShowInRibbon>(ref _ShowInRibbon, GetBackstageObject()?.ShowInRibbon);
+    get => GetProperty(ref _ShowInRibbon, GetBackstageObject()?.ShowInRibbon);
     set => SetProperty(ref _ShowInRibbon, value);
   }
   private GalleryShowInRibbon? _ShowInRibbon;
@@ -181,7 +181,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -241,7 +241,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowItemImage))]
   public Boolean? ShowItemImage
   {
-    get => GetProperty<bool>(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
+    get => GetProperty(ref _ShowItemImage, GetBackstageObject()?.ShowItemImage);
     set => SetProperty(ref _ShowItemImage, value);
   }
   private Boolean? _ShowItemImage;
@@ -529,7 +529,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -577,7 +577,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -601,7 +601,7 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   [OpenXmlProperty(nameof(DXO10CUI.GalleryRegular.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;
@@ -618,3 +618,4 @@ public partial class GalleryRegular : ModelElement<DXO10CUI.GalleryRegular>
   }
   private String? _GetShowImage;
 }
+

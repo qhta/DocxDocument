@@ -29,7 +29,7 @@ public partial class ExternalData: ModelElement<DXDC.ExternalData>
   [OpenXmlProperty(nameof(DXDC.ExternalData.AutoUpdate))]
   public bool? AutoUpdate
   {
-    get => GetProperty<bool>(ref _AutoUpdate, GetBackstageObject()?.AutoUpdate);
+    get => GetProperty(ref _AutoUpdate, GetBackstageObject()?.AutoUpdate);
     set => SetProperty(ref _AutoUpdate, value);
   }
   private bool? _AutoUpdate;

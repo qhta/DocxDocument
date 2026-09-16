@@ -151,7 +151,7 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   [OpenXmlProperty(nameof(DXO10CUI.Tab.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -192,3 +192,4 @@ public partial class Tab : ModelElement<DXO10CUI.Tab>
   }
   private String? _GetKeytip;
 }
+

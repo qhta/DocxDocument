@@ -52,7 +52,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertX))]
   public bool? InvertX
   {
-    get => GetProperty<bool>(ref _InvertX, GetBackstageObject()?.InvertX);
+    get => GetProperty(ref _InvertX, GetBackstageObject()?.InvertX);
     set => SetProperty(ref _InvertX, value);
   }
   private bool? _InvertX;
@@ -64,7 +64,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.InvertY))]
   public bool? InvertY
   {
-    get => GetProperty<bool>(ref _InvertY, GetBackstageObject()?.InvertY);
+    get => GetProperty(ref _InvertY, GetBackstageObject()?.InvertY);
     set => SetProperty(ref _InvertY, value);
   }
   private bool? _InvertY;
@@ -76,7 +76,7 @@ public partial class ShapeHandle: ModelElement<DXV.ShapeHandle>
   [OpenXmlProperty(nameof(DXV.ShapeHandle.Switch))]
   public bool? Switch
   {
-    get => GetProperty<bool>(ref _Switch, GetBackstageObject()?.Switch);
+    get => GetProperty(ref _Switch, GetBackstageObject()?.Switch);
     set => SetProperty(ref _Switch, value);
   }
   private bool? _Switch;

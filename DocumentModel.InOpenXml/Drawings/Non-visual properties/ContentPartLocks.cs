@@ -18,7 +18,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoGrouping))]
   public bool? NoGrouping
   {
-    get => GetProperty<bool>(ref _NoGrouping, GetBackstageObject()?.NoGrouping);
+    get => GetProperty(ref _NoGrouping, GetBackstageObject()?.NoGrouping);
     set => SetProperty(ref _NoGrouping, value);
   }
   private bool? _NoGrouping;
@@ -30,7 +30,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoSelection))]
   public bool? NoSelection
   {
-    get => GetProperty<bool>(ref _NoSelection, GetBackstageObject()?.NoSelection);
+    get => GetProperty(ref _NoSelection, GetBackstageObject()?.NoSelection);
     set => SetProperty(ref _NoSelection, value);
   }
   private bool? _NoSelection;
@@ -42,7 +42,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoRotation))]
   public bool? NoRotation
   {
-    get => GetProperty<bool>(ref _NoRotation, GetBackstageObject()?.NoRotation);
+    get => GetProperty(ref _NoRotation, GetBackstageObject()?.NoRotation);
     set => SetProperty(ref _NoRotation, value);
   }
   private bool? _NoRotation;
@@ -54,7 +54,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeAspect))]
   public bool? NoChangeAspect
   {
-    get => GetProperty<bool>(ref _NoChangeAspect, GetBackstageObject()?.NoChangeAspect);
+    get => GetProperty(ref _NoChangeAspect, GetBackstageObject()?.NoChangeAspect);
     set => SetProperty(ref _NoChangeAspect, value);
   }
   private bool? _NoChangeAspect;
@@ -66,7 +66,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoMove))]
   public bool? NoMove
   {
-    get => GetProperty<bool>(ref _NoMove, GetBackstageObject()?.NoMove);
+    get => GetProperty(ref _NoMove, GetBackstageObject()?.NoMove);
     set => SetProperty(ref _NoMove, value);
   }
   private bool? _NoMove;
@@ -78,7 +78,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoResize))]
   public bool? NoResize
   {
-    get => GetProperty<bool>(ref _NoResize, GetBackstageObject()?.NoResize);
+    get => GetProperty(ref _NoResize, GetBackstageObject()?.NoResize);
     set => SetProperty(ref _NoResize, value);
   }
   private bool? _NoResize;
@@ -90,7 +90,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoEditPoints))]
   public bool? NoEditPoints
   {
-    get => GetProperty<bool>(ref _NoEditPoints, GetBackstageObject()?.NoEditPoints);
+    get => GetProperty(ref _NoEditPoints, GetBackstageObject()?.NoEditPoints);
     set => SetProperty(ref _NoEditPoints, value);
   }
   private bool? _NoEditPoints;
@@ -102,7 +102,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoAdjustHandles))]
   public bool? NoAdjustHandles
   {
-    get => GetProperty<bool>(ref _NoAdjustHandles, GetBackstageObject()?.NoAdjustHandles);
+    get => GetProperty(ref _NoAdjustHandles, GetBackstageObject()?.NoAdjustHandles);
     set => SetProperty(ref _NoAdjustHandles, value);
   }
   private bool? _NoAdjustHandles;
@@ -114,7 +114,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeArrowheads))]
   public bool? NoChangeArrowheads
   {
-    get => GetProperty<bool>(ref _NoChangeArrowheads, GetBackstageObject()?.NoChangeArrowheads);
+    get => GetProperty(ref _NoChangeArrowheads, GetBackstageObject()?.NoChangeArrowheads);
     set => SetProperty(ref _NoChangeArrowheads, value);
   }
   private bool? _NoChangeArrowheads;
@@ -126,7 +126,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.NoChangeShapeType))]
   public bool? NoChangeShapeType
   {
-    get => GetProperty<bool>(ref _NoChangeShapeType, GetBackstageObject()?.NoChangeShapeType);
+    get => GetProperty(ref _NoChangeShapeType, GetBackstageObject()?.NoChangeShapeType);
     set => SetProperty(ref _NoChangeShapeType, value);
   }
   private bool? _NoChangeShapeType;
@@ -138,7 +138,7 @@ public partial class ContentPartLocks: ModelElement<DXO10D.ContentPartLocks>, IO
   [OpenXmlProperty(nameof(DXO10D.ContentPartLocks.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetProperty<OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
+    get => GetProperty(ref _OfficeArtExtensionList, GetBackstageObject()?.OfficeArtExtensionList);
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

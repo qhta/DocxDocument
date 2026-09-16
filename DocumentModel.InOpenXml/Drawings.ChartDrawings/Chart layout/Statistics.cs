@@ -18,7 +18,7 @@ public partial class Statistics: ModelElement<DXO16DCD.Statistics>
   [OpenXmlProperty(nameof(DXO16DCD.Statistics.QuartileMethod))]
   public QuartileMethod? QuartileMethod
   {
-    get => GetProperty<QuartileMethod>(ref _QuartileMethod, GetBackstageObject()?.QuartileMethod);
+    get => GetProperty(ref _QuartileMethod, GetBackstageObject()?.QuartileMethod);
     set => SetProperty(ref _QuartileMethod, value);
   }
   private QuartileMethod? _QuartileMethod;

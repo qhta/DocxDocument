@@ -69,7 +69,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.AlignLabel))]
   public Expand? AlignLabel
   {
-    get => GetProperty<Expand>(ref _AlignLabel, GetBackstageObject()?.AlignLabel);
+    get => GetProperty(ref _AlignLabel, GetBackstageObject()?.AlignLabel);
     set => SetProperty(ref _AlignLabel, value);
   }
   private Expand? _AlignLabel;
@@ -81,7 +81,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Expand))]
   public Expand? Expand
   {
-    get => GetProperty<Expand>(ref _Expand, GetBackstageObject()?.Expand);
+    get => GetProperty(ref _Expand, GetBackstageObject()?.Expand);
     set => SetProperty(ref _Expand, value);
   }
   private Expand? _Expand;
@@ -93,7 +93,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -141,7 +141,7 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   [OpenXmlProperty(nameof(DXO10CUI.BackstageComboBox.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -254,3 +254,4 @@ public partial class BackstageComboBox : ModelElement<DXO10CUI.BackstageComboBox
   }
   private String? _GetItemID;
 }
+

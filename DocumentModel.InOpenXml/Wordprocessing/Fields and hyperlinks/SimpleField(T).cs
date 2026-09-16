@@ -98,7 +98,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [OpenXmlProperty(nameof(DXW.SimpleField.FieldLock))]
   public bool? FieldLock
   {
-    get => GetProperty<bool>(ref _FieldLock, GetBackstageObject(), "FieldLock");
+    get => GetProperty(ref _FieldLock, GetBackstageObject(), "FieldLock");
     set => SetProperty(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -110,7 +110,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   [OpenXmlProperty(nameof(DXW.SimpleField.Dirty))]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageObject(), "Dirty");
+    get => GetProperty(ref _Dirty, GetBackstageObject(), "Dirty");
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -127,3 +127,4 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   }
   private string? _FieldData;
 }
+

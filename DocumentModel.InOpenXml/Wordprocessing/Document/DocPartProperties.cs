@@ -25,7 +25,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartName))]
   public DocPartName? DocPartName
   {
-    get => GetProperty<DocPartName>(ref _DocPartName, GetBackstageObject()?.DocPartName);
+    get => GetProperty(ref _DocPartName, GetBackstageObject()?.DocPartName);
     set => SetProperty(ref _DocPartName, value);
   }
   private DocPartName? _DocPartName;
@@ -49,7 +49,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Category))]
   public Category? Category
   {
-    get => GetProperty<Category>(ref _Category, GetBackstageObject()?.Category);
+    get => GetProperty(ref _Category, GetBackstageObject()?.Category);
     set => SetProperty(ref _Category, value);
   }
   private Category? _Category;
@@ -61,7 +61,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   [OpenXmlProperty(nameof(DXW.DocPartProperties.DocPartTypes))]
   public DocPartTypes? DocPartTypes
   {
-    get => GetProperty<DocPartTypes>(ref _DocPartTypes, GetBackstageObject()?.DocPartTypes);
+    get => GetProperty(ref _DocPartTypes, GetBackstageObject()?.DocPartTypes);
     set => SetProperty(ref _DocPartTypes, value);
   }
   private DocPartTypes? _DocPartTypes;
@@ -73,7 +73,7 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   [OpenXmlProperty(nameof(DXW.DocPartProperties.Behaviors))]
   public Behaviors? Behaviors
   {
-    get => GetProperty<Behaviors>(ref _Behaviors, GetBackstageObject()?.Behaviors);
+    get => GetProperty(ref _Behaviors, GetBackstageObject()?.Behaviors);
     set => SetProperty(ref _Behaviors, value);
   }
   private Behaviors? _Behaviors;
@@ -102,3 +102,4 @@ public partial class DocPartProperties : ModelElement<DXW.DocPartProperties>
   }
   private string? _DocPartId;
 }
+

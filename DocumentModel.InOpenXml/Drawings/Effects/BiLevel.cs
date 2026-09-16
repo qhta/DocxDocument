@@ -20,7 +20,7 @@ public partial class BiLevel: ModelElement<DXD.BiLevel>
   [OpenXmlProperty(nameof(DXD.BiLevel.Threshold))]
   public Int32? Threshold
   {
-    get => GetProperty<int>(ref _Threshold, GetBackstageObject()?.Threshold);
+    get => GetProperty(ref _Threshold, GetBackstageObject()?.Threshold);
     set => SetProperty(ref _Threshold, value);
   }
   private Int32? _Threshold;

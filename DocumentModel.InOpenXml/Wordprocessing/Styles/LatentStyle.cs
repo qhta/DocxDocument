@@ -29,7 +29,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.Locked))]
   public bool? Locked
   {
-    get => GetProperty<bool>(ref _Locked, GetBackstageObject()?.Locked);
+    get => GetProperty(ref _Locked, GetBackstageObject()?.Locked);
     set => SetProperty(ref _Locked, value);
   }
   private bool? _Locked;
@@ -41,7 +41,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UiPriority))]
   public Int32? UiPriority
   {
-    get => GetProperty<int>(ref _UiPriority, GetBackstageObject()?.UiPriority);
+    get => GetProperty(ref _UiPriority, GetBackstageObject()?.UiPriority);
     set => SetProperty(ref _UiPriority, value);
   }
   private Int32? _UiPriority;
@@ -53,7 +53,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.SemiHidden))]
   public bool? SemiHidden
   {
-    get => GetProperty<bool>(ref _SemiHidden, GetBackstageObject()?.SemiHidden);
+    get => GetProperty(ref _SemiHidden, GetBackstageObject()?.SemiHidden);
     set => SetProperty(ref _SemiHidden, value);
   }
   private bool? _SemiHidden;
@@ -65,7 +65,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.UnhideWhenUsed))]
   public bool? UnhideWhenUsed
   {
-    get => GetProperty<bool>(ref _UnhideWhenUsed, GetBackstageObject()?.UnhideWhenUsed);
+    get => GetProperty(ref _UnhideWhenUsed, GetBackstageObject()?.UnhideWhenUsed);
     set => SetProperty(ref _UnhideWhenUsed, value);
   }
   private bool? _UnhideWhenUsed;
@@ -77,7 +77,7 @@ public partial class LatentStyle: ModelElement<DXW.LatentStyleExceptionInfo>
   [OpenXmlProperty(nameof(DXW.LatentStyleExceptionInfo.PrimaryStyle))]
   public bool? PrimaryStyle
   {
-    get => GetProperty<bool>(ref _PrimaryStyle, GetBackstageObject()?.PrimaryStyle);
+    get => GetProperty(ref _PrimaryStyle, GetBackstageObject()?.PrimaryStyle);
     set => SetProperty(ref _PrimaryStyle, value);
   }
   private bool? _PrimaryStyle;

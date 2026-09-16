@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 /// An abstract transformation class for color adjustments in drawing elements, specifically for transformations that involve a degrees parameter. This class serves as a base for specific degrees-based color transformations.
@@ -12,7 +12,7 @@ public abstract partial class DegreesTransformation<T> : ColorTransformation, ID
   /// </summary>
   public Degrees? Value
   {
-    get => GetProperty<Degrees>(ref _Val, (GetBackstageObject("Value") as T), "Distance");
+    get => GetProperty(ref _Val, (GetBackstageObject("Value") as T), "Distance");
     set => SetProperty(ref _Val, value);
   }
   private Degrees? _Val;

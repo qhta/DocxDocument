@@ -22,7 +22,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.Idx))]
   public UInt32? Idx
   {
-    get => GetProperty<uint>(ref _Idx, GetBackstageObject()?.Idx);
+    get => GetProperty(ref _Idx, GetBackstageObject()?.Idx);
     set => SetProperty(ref _Idx, value);
   }
   private UInt32? _Idx;
@@ -34,7 +34,7 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetProperty<ShapeProperties>(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
+    get => GetProperty(ref _ShapeProperties, GetBackstageObject()?.ShapeProperties);
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -46,8 +46,9 @@ public partial class FormatOverride: ModelElement<DXO16DCD.FormatOverride>
   [OpenXmlProperty(nameof(DXO16DCD.FormatOverride.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetProperty<IExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;
 }
+

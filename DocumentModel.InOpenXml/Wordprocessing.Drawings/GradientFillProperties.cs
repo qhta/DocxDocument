@@ -26,7 +26,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   [OpenXmlProperty(nameof(DXO10W.GradientFillProperties.GradientStopList))]
   public GradientStopList? GradientStopList
   {
-    get => GetProperty<GradientStopList>(ref _GradientStopList, GetBackstageObject()?.GradientStopList);
+    get => GetProperty(ref _GradientStopList, GetBackstageObject()?.GradientStopList);
     set => SetProperty(ref _GradientStopList, value);
   }
   private GradientStopList? _GradientStopList;
@@ -55,3 +55,4 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   }
   private PathShadeProperties? _PathShadeProperties;
 }
+

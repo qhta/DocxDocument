@@ -16,7 +16,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   [OpenXmlProperty(nameof(DXVO.Entry.New))]
   public Int32? New
   {
-    get => GetProperty<int>(ref _New, GetBackstageObject()?.New);
+    get => GetProperty(ref _New, GetBackstageObject()?.New);
     set => SetProperty(ref _New, value);
   }
   private Int32? _New;
@@ -28,7 +28,7 @@ public partial class Entry: ModelElement<DXVO.Entry>
   [OpenXmlProperty(nameof(DXVO.Entry.Old))]
   public Int32? Old
   {
-    get => GetProperty<int>(ref _Old, GetBackstageObject()?.Old);
+    get => GetProperty(ref _Old, GetBackstageObject()?.Old);
     set => SetProperty(ref _Old, value);
   }
   private Int32? _Old;

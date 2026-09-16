@@ -22,8 +22,9 @@ public partial class LineTo: ModelElement<DXD.LineTo>
   [OpenXmlProperty(nameof(DXD.LineTo.Point))]
   public Point? Point
   {
-    get => GetProperty<Point>(ref _Point, GetBackstageObject()?.Point);
+    get => GetProperty(ref _Point, GetBackstageObject()?.Point);
     set => SetProperty(ref _Point, value);
   }
   private Point? _Point;
 }
+

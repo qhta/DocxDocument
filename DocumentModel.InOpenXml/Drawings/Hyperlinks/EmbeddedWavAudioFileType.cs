@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents an embedded WAV audio file in a drawing object.
@@ -39,7 +39,7 @@ public partial class EmbeddedWavAudioFileType: ModelElement<DXD.EmbeddedWavAudio
   [OpenXmlProperty(nameof(DXD.EmbeddedWavAudioFileType.BuiltIn))]
   public bool? BuiltIn
   {
-    get => GetProperty<bool>(ref _BuiltIn, GetBackstageObject()?.BuiltIn);
+    get => GetProperty(ref _BuiltIn, GetBackstageObject()?.BuiltIn);
     set => SetProperty(ref _BuiltIn, value);
   }
   private bool? _BuiltIn;

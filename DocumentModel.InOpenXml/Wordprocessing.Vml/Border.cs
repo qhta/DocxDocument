@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing.Vml;
+﻿namespace DocumentModel.Wordprocessing.Vml;
 
 /// <summary>
 /// Represents a border type definition in a WordprocessingML document.
@@ -40,7 +40,7 @@ public partial class Border: ModelElement<DXVW.BorderType>
   [OpenXmlProperty(nameof(DXW.BorderType.Shadow))]
   public bool? Shadow
   {
-    get => GetProperty<bool>(ref _Shadow, GetBackstageObject()?.Shadow);
+    get => GetProperty(ref _Shadow, GetBackstageObject()?.Shadow);
     set => SetProperty(ref _Shadow, value);
   }
   private bool? _Shadow;

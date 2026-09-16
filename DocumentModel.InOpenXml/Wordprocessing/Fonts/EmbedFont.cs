@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Relationship to embedded font part where embedded font data is stored.
@@ -25,13 +25,13 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   /// <summary>
   /// Specifies the key which was used to obfuscate this embedded font. This key can be used
   /// to retrieve the embedded font for the purposes of viewing this WordprocessingML
-  ///  document only, using the algorithm described in Ă‚Â§17.8.1.    
+  ///  document only, using the algorithm described in Ä‚â€šĂ‚Â§17.8.1.    
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.FontKey))]
   public Guid? FontKey
   {
-    get => GetProperty<Guid>(ref _FontKey, GetBackstageObject()?.FontKey);
+    get => GetProperty(ref _FontKey, GetBackstageObject()?.FontKey);
     set => SetProperty(ref _FontKey, value);
   }
   private Guid? _FontKey;
@@ -47,7 +47,7 @@ public partial class EmbedFont: ModelElement<DXW.FontRelationshipType>
   [OpenXmlProperty(nameof(DXW.FontRelationshipType.Subsetted))]
   public bool? Subsetted
   {
-    get => GetProperty<bool>(ref _Subsetted, GetBackstageObject()?.Subsetted);
+    get => GetProperty(ref _Subsetted, GetBackstageObject()?.Subsetted);
     set => SetProperty(ref _Subsetted, value);
   }
   private bool? _Subsetted;

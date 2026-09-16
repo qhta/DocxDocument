@@ -33,7 +33,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Id))]
   public UInt32? Id
   {
-    get => GetProperty<uint>(ref _Id, GetBackstageObject()?.Id);
+    get => GetProperty(ref _Id, GetBackstageObject()?.Id);
     set => SetProperty(ref _Id, value);
   }
   private UInt32? _Id;
@@ -45,7 +45,7 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   [OpenXmlProperty(nameof(DXO16DCD.Axis.Hidden))]
   public bool? Hidden
   {
-    get => GetProperty<bool>(ref _Hidden, GetBackstageObject()?.Hidden);
+    get => GetProperty(ref _Hidden, GetBackstageObject()?.Hidden);
     set => SetProperty(ref _Hidden, value);
   }
   private bool? _Hidden;
@@ -206,3 +206,4 @@ public partial class Axis: ModelElement<DXO16DCD.Axis>
   }
   private ExtensionList? _ExtensionList;
 }
+

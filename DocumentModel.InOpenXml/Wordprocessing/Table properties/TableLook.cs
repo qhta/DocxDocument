@@ -22,7 +22,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.Val))]
   public HexChar? Val
   {
-    get => GetProperty<HexChar>(ref _Val, GetBackstageObject()?.Val);
+    get => GetProperty(ref _Val, GetBackstageObject()?.Val);
     set => SetProperty(ref _Val, value);
   }
   private HexChar? _Val;
@@ -34,7 +34,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.FirstRow))]
   public bool? FirstRow
   {
-    get => GetProperty<bool>(ref _FirstRow, GetBackstageObject()?.FirstRow);
+    get => GetProperty(ref _FirstRow, GetBackstageObject()?.FirstRow);
     set => SetProperty(ref _FirstRow, value);
   }
   private bool? _FirstRow;
@@ -46,7 +46,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.LastRow))]
   public bool? LastRow
   {
-    get => GetProperty<bool>(ref _LastRow, GetBackstageObject()?.LastRow);
+    get => GetProperty(ref _LastRow, GetBackstageObject()?.LastRow);
     set => SetProperty(ref _LastRow, value);
   }
   private bool? _LastRow;
@@ -58,7 +58,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.FirstColumn))]
   public bool? FirstColumn
   {
-    get => GetProperty<bool>(ref _FirstColumn, GetBackstageObject()?.FirstColumn);
+    get => GetProperty(ref _FirstColumn, GetBackstageObject()?.FirstColumn);
     set => SetProperty(ref _FirstColumn, value);
   }
   private bool? _FirstColumn;
@@ -70,7 +70,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.LastColumn))]
   public bool? LastColumn
   {
-    get => GetProperty<bool>(ref _LastColumn, GetBackstageObject()?.LastColumn);
+    get => GetProperty(ref _LastColumn, GetBackstageObject()?.LastColumn);
     set => SetProperty(ref _LastColumn, value);
   }
   private bool? _LastColumn;
@@ -82,7 +82,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.NoHorizontalBand))]
   public bool? NoHorizontalBand
   {
-    get => GetProperty<bool>(ref _NoHorizontalBand, GetBackstageObject()?.NoHorizontalBand);
+    get => GetProperty(ref _NoHorizontalBand, GetBackstageObject()?.NoHorizontalBand);
     set => SetProperty(ref _NoHorizontalBand, value);
   }
   private bool? _NoHorizontalBand;
@@ -94,7 +94,7 @@ public partial class TableLook: ModelElement<DXW.TableLook>
   [OpenXmlProperty(nameof(DXW.TableLook.NoVerticalBand))]
   public bool? NoVerticalBand
   {
-    get => GetProperty<bool>(ref _NoVerticalBand, GetBackstageObject()?.NoVerticalBand);
+    get => GetProperty(ref _NoVerticalBand, GetBackstageObject()?.NoVerticalBand);
     set => SetProperty(ref _NoVerticalBand, value);
   }
   private bool? _NoVerticalBand;

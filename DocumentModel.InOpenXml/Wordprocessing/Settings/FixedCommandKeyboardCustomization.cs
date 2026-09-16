@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents a fixed command keyboard customization in a Wordprocessing document.
@@ -28,7 +28,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.CommandIndex))]
   public HexChar? CommandIndex
   {
-    get => GetProperty<HexChar>(ref _CommandIndex, GetBackstageObject()?.CommandIndex);
+    get => GetProperty(ref _CommandIndex, GetBackstageObject()?.CommandIndex);
     set => SetProperty(ref _CommandIndex, value);
   }
   private HexChar? _CommandIndex;
@@ -40,7 +40,7 @@ public partial class FixedCommandKeyboardCustomization: ModelElement<DXOW.FixedC
   [OpenXmlProperty(nameof(DXOW.FixedCommandKeyboardCustomization.Argument))]
   public HexChar? Argument
   {
-    get => GetProperty<HexChar>(ref _Argument, GetBackstageObject()?.Argument);
+    get => GetProperty(ref _Argument, GetBackstageObject()?.Argument);
     set => SetProperty(ref _Argument, value);
   }
   private HexChar? _Argument;

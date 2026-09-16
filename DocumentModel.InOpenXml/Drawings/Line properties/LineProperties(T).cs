@@ -24,7 +24,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.Width))]
   public Int32? Width
   {
-    get => GetProperty<int>(ref _Width, GetBackstageObject()?.Width);
+    get => GetProperty(ref _Width, GetBackstageObject()?.Width);
     set => SetProperty(ref _Width, value);
   }
   private Int32? _Width;
@@ -36,7 +36,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.CapType))]
   public LineCap? CapType
   {
-    get => GetProperty<LineCap>(ref _CapType, GetBackstageObject()?.CapType);
+    get => GetProperty(ref _CapType, GetBackstageObject()?.CapType);
     set => SetProperty(ref _CapType, value);
   }
   private LineCap? _CapType;
@@ -48,7 +48,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.CompoundLineType))]
   public CompoundLine? CompoundLineType
   {
-    get => GetProperty<CompoundLine>(ref _CompoundLineType, GetBackstageObject()?.CompoundLineType);
+    get => GetProperty(ref _CompoundLineType, GetBackstageObject()?.CompoundLineType);
     set => SetProperty(ref _CompoundLineType, value);
   }
   private CompoundLine? _CompoundLineType;
@@ -60,7 +60,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlProperty(nameof(DXD.LinePropertiesType.Alignment))]
   public PenAlignment? Alignment
   {
-    get => GetProperty<PenAlignment>(ref _Alignment, GetBackstageObject()?.Alignment);
+    get => GetProperty(ref _Alignment, GetBackstageObject()?.Alignment);
     set => SetProperty(ref _Alignment, value);
   }
   private PenAlignment? _Alignment;

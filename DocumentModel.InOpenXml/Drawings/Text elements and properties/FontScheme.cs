@@ -38,7 +38,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>
   [OpenXmlProperty(nameof(DXD.FontScheme.MajorFont))]
   public MajorFont? MajorFont
   {
-    get => GetProperty<MajorFont>(ref _MajorFont, GetBackstageObject()?.MajorFont);
+    get => GetProperty(ref _MajorFont, GetBackstageObject()?.MajorFont);
     set => SetProperty(ref _MajorFont, value);
   }
   private MajorFont? _MajorFont;
@@ -50,7 +50,7 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>
   [OpenXmlProperty(nameof(DXD.FontScheme.MinorFont))]
   public MinorFont? MinorFont
   {
-    get => GetProperty<MinorFont>(ref _MinorFont, GetBackstageObject()?.MinorFont);
+    get => GetProperty(ref _MinorFont, GetBackstageObject()?.MinorFont);
     set => SetProperty(ref _MinorFont, value);
   }
   private MinorFont? _MinorFont;
@@ -62,8 +62,9 @@ public partial class FontScheme: ModelElement<DXD.FontScheme>
   [OpenXmlProperty(nameof(DXD.FontScheme.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;
 }
+

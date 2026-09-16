@@ -22,8 +22,9 @@ public partial class MoveTo: ModelElement<DXD.MoveTo>
   [OpenXmlProperty(nameof(DXD.MoveTo.Point))]
   public Point? Point
   {
-    get => GetProperty<Point>(ref _Point, GetBackstageObject()?.Point);
+    get => GetProperty(ref _Point, GetBackstageObject()?.Point);
     set => SetProperty(ref _Point, value);
   }
   private Point? _Point;
 }
+

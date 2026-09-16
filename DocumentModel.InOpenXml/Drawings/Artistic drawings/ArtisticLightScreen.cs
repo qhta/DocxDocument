@@ -17,7 +17,7 @@ public partial class ArtisticLightScreen: ArtisticEEffectWithTransparency<DXO10D
   [OpenXmlProperty(nameof(DXO10D.ArtisticLightScreen.GridSize))]
   public Int32? GridSize
   {
-    get => GetProperty<int>(ref _GridSize, GetBackstageObject()?.GridSize);
+    get => GetProperty(ref _GridSize, GetBackstageObject()?.GridSize);
     set => SetProperty(ref _GridSize, value);
   }
   private Int32? _GridSize;

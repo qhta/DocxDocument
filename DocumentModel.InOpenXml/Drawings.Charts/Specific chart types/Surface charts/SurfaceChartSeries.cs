@@ -27,7 +27,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Index))]
   public UInt32? Index
   {
-    get => GetProperty<uint>(ref _Index, GetBackstageObject()?.Index);
+    get => GetProperty(ref _Index, GetBackstageObject()?.Index);
     set => SetProperty(ref _Index, value);
   }
   private UInt32? _Index;
@@ -39,7 +39,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Order))]
   public UInt32? Order
   {
-    get => GetProperty<uint>(ref _Order, GetBackstageObject()?.Order);
+    get => GetProperty(ref _Order, GetBackstageObject()?.Order);
     set => SetProperty(ref _Order, value);
   }
   private UInt32? _Order;
@@ -51,7 +51,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SeriesText))]
   public SeriesText? SeriesText
   {
-    get => GetProperty<SeriesText>(ref _SeriesText, GetBackstageObject()?.SeriesText);
+    get => GetProperty(ref _SeriesText, GetBackstageObject()?.SeriesText);
     set => SetProperty(ref _SeriesText, value);
   }
   private SeriesText? _SeriesText;
@@ -63,7 +63,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetProperty<ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
+    get => GetProperty(ref _ChartShapeProperties, GetBackstageObject()?.ChartShapeProperties);
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -75,7 +75,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.PictureOptions))]
   public PictureOptions? PictureOptions
   {
-    get => GetProperty<PictureOptions>(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
+    get => GetProperty(ref _PictureOptions, GetBackstageObject()?.PictureOptions);
     set => SetProperty(ref _PictureOptions, value);
   }
   private PictureOptions? _PictureOptions;
@@ -87,7 +87,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => GetProperty<CategoryAxisData>(ref _CategoryAxisData, GetBackstageObject()?.CategoryAxisData);
+    get => GetProperty(ref _CategoryAxisData, GetBackstageObject()?.CategoryAxisData);
     set => SetProperty(ref _CategoryAxisData, value);
   }
   private CategoryAxisData? _CategoryAxisData;
@@ -99,7 +99,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Values))]
   public Values? Values
   {
-    get => GetProperty<Values>(ref _Values, GetBackstageObject()?.Values);
+    get => GetProperty(ref _Values, GetBackstageObject()?.Values);
     set => SetProperty(ref _Values, value);
   }
   private Values? _Values;
@@ -111,7 +111,7 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.Bubble3D))]
   public bool? Bubble3D
   {
-    get => GetProperty<bool>(ref _Bubble3D, GetBackstageObject()?.Bubble3D);
+    get => GetProperty(ref _Bubble3D, GetBackstageObject()?.Bubble3D);
     set => SetProperty(ref _Bubble3D, value);
   }
   private bool? _Bubble3D;
@@ -123,8 +123,9 @@ public partial class SurfaceChartSeries: ModelElement<DXDC.SurfaceChartSeries>
   [OpenXmlProperty(nameof(DXDC.SurfaceChartSeries.SurfaceSerExtensionList))]
   public SurfaceSerExtensionList? SurfaceSerExtensionList
   {
-    get => GetProperty<SurfaceSerExtensionList>(ref _SurfaceSerExtensionList, GetBackstageObject()?.SurfaceSerExtensionList);
+    get => GetProperty(ref _SurfaceSerExtensionList, GetBackstageObject()?.SurfaceSerExtensionList);
     set => SetProperty(ref _SurfaceSerExtensionList, value);
   }
   private SurfaceSerExtensionList? _SurfaceSerExtensionList;
 }
+

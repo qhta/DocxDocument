@@ -17,7 +17,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   [OpenXmlProperty(nameof(DXW.TextInput.TextBoxFormFieldType))]
   public TextBoxFormField? TextBoxFormFieldType
   {
-    get => GetProperty<TextBoxFormField>(ref _TextBoxFormFieldType, GetBackstageObject()?.TextBoxFormFieldType);
+    get => GetProperty(ref _TextBoxFormFieldType, GetBackstageObject()?.TextBoxFormFieldType);
     set => SetProperty(ref _TextBoxFormFieldType, value);
   }
   private TextBoxFormField? _TextBoxFormFieldType;
@@ -41,7 +41,7 @@ public partial class TextInput: ModelElement<DXW.TextInput>
   [OpenXmlProperty(nameof(DXW.TextInput.MaxLength))]
   public Int16? MaxLength
   {
-    get => GetProperty<Int16>(ref _MaxLength, GetBackstageObject()?.MaxLength);
+    get => GetProperty(ref _MaxLength, GetBackstageObject()?.MaxLength);
     set => SetProperty(ref _MaxLength, value);
   }
   private Int16? _MaxLength;

@@ -26,7 +26,7 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   [OpenXmlProperty(nameof(DXDC.StringLiteral.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -55,3 +55,4 @@ public partial class StringLiteral: ModelElement<DXDC.StringLiteral>
   }
   private StrDataExtension? _StrDataExtension;
 }
+

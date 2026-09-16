@@ -29,7 +29,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.LeadZeros))]
   public bool? LeadZeros
   {
-    get => GetProperty<bool>(ref _LeadZeros, GetBackstageObject()?.LeadZeros);
+    get => GetProperty(ref _LeadZeros, GetBackstageObject()?.LeadZeros);
     set => SetProperty(ref _LeadZeros, value);
   }
   private bool? _LeadZeros;
@@ -41,7 +41,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.NoBullet))]
   public bool? NoBullet
   {
-    get => GetProperty<bool>(ref _NoBullet, GetBackstageObject()?.NoBullet);
+    get => GetProperty(ref _NoBullet, GetBackstageObject()?.NoBullet);
     set => SetProperty(ref _NoBullet, value);
   }
   private bool? _NoBullet;
@@ -53,7 +53,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.AutoNumberedBullet))]
   public AutoNumberedBullet? AutoNumberedBullet
   {
-    get => GetProperty<AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageObject()?.AutoNumberedBullet);
+    get => GetProperty(ref _AutoNumberedBullet, GetBackstageObject()?.AutoNumberedBullet);
     set => SetProperty(ref _AutoNumberedBullet, value);
   }
   private AutoNumberedBullet? _AutoNumberedBullet;
@@ -65,7 +65,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.CharacterBullet))]
   public CharacterBullet? CharacterBullet
   {
-    get => GetProperty<CharacterBullet>(ref _CharacterBullet, GetBackstageObject()?.CharacterBullet);
+    get => GetProperty(ref _CharacterBullet, GetBackstageObject()?.CharacterBullet);
     set => SetProperty(ref _CharacterBullet, value);
   }
   private CharacterBullet? _CharacterBullet;
@@ -77,7 +77,7 @@ public partial class
   [OpenXmlProperty(nameof(DXO19DD1.DiagramAutoBullet.PictureBullet))]
   public PictureBullet? PictureBullet
   {
-    get => GetProperty<PictureBullet>(ref _PictureBullet, GetBackstageObject()?.PictureBullet);
+    get => GetProperty(ref _PictureBullet, GetBackstageObject()?.PictureBullet);
     set => SetProperty(ref _PictureBullet, value);
   }
   private PictureBullet? _PictureBullet;

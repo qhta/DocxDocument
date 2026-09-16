@@ -1,4 +1,4 @@
-namespace DocumentModel.Wordprocessing;
+﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
 /// Represents the document part type configuration for a structured document tag (SDT) in a Wordprocessing document.
@@ -40,7 +40,7 @@ public partial class SdtDocPartType: ModelElement<DXW.SdtDocPartType>
   [OpenXmlProperty(nameof(DXW.SdtDocPartType.DocPartUnique))]
   public bool? DocPartUnique
   {
-    get => GetProperty<bool>(ref _DocPartUnique, GetBackstageObject()?.DocPartUnique);
+    get => GetProperty(ref _DocPartUnique, GetBackstageObject()?.DocPartUnique);
     set => SetProperty(ref _DocPartUnique, value);
   }
   private bool? _DocPartUnique;

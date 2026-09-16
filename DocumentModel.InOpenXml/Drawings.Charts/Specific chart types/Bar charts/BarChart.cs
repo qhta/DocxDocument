@@ -24,7 +24,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.BarDirection))]
   public BarDirection? BarDirection
   {
-    get => GetProperty<BarDirection>(ref _BarDirection, GetBackstageObject()?.BarDirection);
+    get => GetProperty(ref _BarDirection, GetBackstageObject()?.BarDirection);
     set => SetProperty(ref _BarDirection, value);
   }
   private BarDirection? _BarDirection;
@@ -36,7 +36,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.BarGrouping))]
   public BarGrouping? BarGrouping
   {
-    get => GetProperty<BarGrouping>(ref _BarGrouping, GetBackstageObject()?.BarGrouping);
+    get => GetProperty(ref _BarGrouping, GetBackstageObject()?.BarGrouping);
     set => SetProperty(ref _BarGrouping, value);
   }
   private BarGrouping? _BarGrouping;
@@ -48,7 +48,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlProperty(nameof(DXDC.BarChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -137,3 +137,4 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   }
   private BarChartExtensionList? _BarChartExtensionList;
 }
+

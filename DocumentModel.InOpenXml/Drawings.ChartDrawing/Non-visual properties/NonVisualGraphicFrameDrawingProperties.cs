@@ -20,7 +20,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.GraphicFrameLocks))]
   public GraphicFrameLocks? GraphicFrameLocks
   {
-    get => GetProperty<GraphicFrameLocks>(ref _GraphicFrameLocks, GetBackstageObject()?.GraphicFrameLocks);
+    get => GetProperty(ref _GraphicFrameLocks, GetBackstageObject()?.GraphicFrameLocks);
     set => SetProperty(ref _GraphicFrameLocks, value);
   }
   private GraphicFrameLocks? _GraphicFrameLocks;
@@ -32,7 +32,7 @@ public partial class
   [OpenXmlProperty(nameof(DXDW.NonVisualGraphicFrameDrawingProperties.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetProperty<ExtensionList>(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
+    get => GetProperty(ref _ExtensionList, GetBackstageObject()?.ExtensionList);
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

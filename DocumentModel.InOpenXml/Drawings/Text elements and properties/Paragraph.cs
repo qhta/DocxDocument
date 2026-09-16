@@ -33,7 +33,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
   [OpenXmlProperty(nameof(DXD.Paragraph.ParagraphProperties))]
  public ParagraphProperties? ParagraphProperties
  {
-   get => GetProperty<ParagraphProperties>(ref _ParagraphProperties, GetBackstageObject()?.ParagraphProperties);
+   get => GetProperty(ref _ParagraphProperties, GetBackstageObject()?.ParagraphProperties);
    set => SetProperty(ref _ParagraphProperties, value);
  }
  private ParagraphProperties? _ParagraphProperties;
@@ -98,3 +98,4 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  }
  private EndParagraphRunProperties? _EndParagraphRunProperties;
 }
+

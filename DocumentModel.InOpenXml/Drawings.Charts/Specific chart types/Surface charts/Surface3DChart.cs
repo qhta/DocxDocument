@@ -25,7 +25,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.Wireframe))]
   public bool? Wireframe
   {
-    get => GetProperty<bool>(ref _Wireframe, GetBackstageObject()?.Wireframe);
+    get => GetProperty(ref _Wireframe, GetBackstageObject()?.Wireframe);
     set => SetProperty(ref _Wireframe, value);
   }
   private bool? _Wireframe;
@@ -37,7 +37,7 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   [OpenXmlProperty(nameof(DXDC.Surface3DChart.VaryColors))]
   public bool? VaryColors
   {
-    get => GetProperty<bool>(ref _VaryColors, GetBackstageObject()?.VaryColors);
+    get => GetProperty(ref _VaryColors, GetBackstageObject()?.VaryColors);
     set => SetProperty(ref _VaryColors, value);
   }
   private bool? _VaryColors;
@@ -90,3 +90,4 @@ public partial class Surface3DChart: ModelElement<DXDC.Surface3DChart>
   }
   private Surface3DChartExtensionList? _Surface3DChartExtensionList;
 }
+

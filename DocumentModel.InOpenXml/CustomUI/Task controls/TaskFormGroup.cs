@@ -102,7 +102,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -150,7 +150,7 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -174,8 +174,9 @@ public partial class TaskFormGroup : ModelElement<DXO10CUI.TaskFormGroup>
   [OpenXmlProperty(nameof(DXO10CUI.TaskFormGroup.AllowedTaskSizes))]
   public TaskSizesType? AllowedTaskSizes
   {
-    get => GetProperty<TaskSizesType>(ref _AllowedTaskSizes, GetBackstageObject()?.AllowedTaskSizes);
+    get => GetProperty(ref _AllowedTaskSizes, GetBackstageObject()?.AllowedTaskSizes);
     set => SetProperty(ref _AllowedTaskSizes, value);
   }
   private TaskSizesType? _AllowedTaskSizes;
 }
+

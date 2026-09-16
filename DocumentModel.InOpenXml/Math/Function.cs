@@ -42,7 +42,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.MathFunction.FunctionProperties))]
   public FunctionProperties? FunctionProperties
   {
-    get => GetProperty<FunctionProperties>(ref _FunctionProperties, GetBackstageObject()?.FunctionProperties);
+    get => GetProperty(ref _FunctionProperties, GetBackstageObject()?.FunctionProperties);
     set => SetProperty(ref _FunctionProperties, value);
   }
   private FunctionProperties? _FunctionProperties;
@@ -54,7 +54,7 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.MathFunction.FunctionName))]
   public FunctionName? FunctionName
   {
-    get => GetProperty<FunctionName>(ref _FunctionName, GetBackstageObject()?.FunctionName);
+    get => GetProperty(ref _FunctionName, GetBackstageObject()?.FunctionName);
     set => SetProperty(ref _FunctionName, value);
   }
   private FunctionName? _FunctionName;
@@ -66,8 +66,9 @@ public partial class Function: ModelElement<DXM.MathFunction>, ICommonMathConten
   [OpenXmlProperty(nameof(DXM.MathFunction.Base))]
   public Base? Base
   {
-    get => GetProperty<Base>(ref _Base, GetBackstageObject()?.Base);
+    get => GetProperty(ref _Base, GetBackstageObject()?.Base);
     set => SetProperty(ref _Base, value);
   }
   private Base? _Base;
 }
+

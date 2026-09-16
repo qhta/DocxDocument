@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 /// <summary>
 ///   Represents a path gradient fill, which uses a gradient that follows a specified path and can be limited to a rectangle.
 /// </summary>
@@ -38,7 +38,7 @@ public partial class PathGradientFill : Fill<DXD.PathGradientFill>
   [OpenXmlProperty(nameof(DXD.PathGradientFill.Path))]
   public PathShade? Path
   {
-    get => GetProperty<PathShade>(ref _Path, GetBackstageObject()?.Path);
+    get => GetProperty(ref _Path, GetBackstageObject()?.Path);
     set => SetProperty(ref _Path, value);
   }
   private PathShade? _Path;

@@ -46,7 +46,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.East))]
   public Double? East
   {
-    get => GetProperty<Double>(ref _East, GetBackstageObject()?.East);
+    get => GetProperty(ref _East, GetBackstageObject()?.East);
     set => SetProperty(ref _East, value);
   }
   private Double? _East;
@@ -58,7 +58,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.West))]
   public Double? West
   {
-    get => GetProperty<Double>(ref _West, GetBackstageObject()?.West);
+    get => GetProperty(ref _West, GetBackstageObject()?.West);
     set => SetProperty(ref _West, value);
   }
   private Double? _West;
@@ -70,7 +70,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.North))]
   public Double? North
   {
-    get => GetProperty<Double>(ref _North, GetBackstageObject()?.North);
+    get => GetProperty(ref _North, GetBackstageObject()?.North);
     set => SetProperty(ref _North, value);
   }
   private Double? _North;
@@ -82,7 +82,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.South))]
   public Double? South
   {
-    get => GetProperty<Double>(ref _South, GetBackstageObject()?.South);
+    get => GetProperty(ref _South, GetBackstageObject()?.South);
     set => SetProperty(ref _South, value);
   }
   private Double? _South;
@@ -94,7 +94,7 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.GeoPolygons))]
   public GeoPolygons? GeoPolygons
   {
-    get => GetProperty<GeoPolygons>(ref _GeoPolygons, GetBackstageObject()?.GeoPolygons);
+    get => GetProperty(ref _GeoPolygons, GetBackstageObject()?.GeoPolygons);
     set => SetProperty(ref _GeoPolygons, value);
   }
   private GeoPolygons? _GeoPolygons;
@@ -106,8 +106,9 @@ public partial class GeoData: ModelElement<DXO16DCD.GeoData>
   [OpenXmlProperty(nameof(DXO16DCD.GeoData.Copyrights))]
   public Copyrights? Copyrights
   {
-    get => GetProperty<Copyrights>(ref _Copyrights, GetBackstageObject()?.Copyrights);
+    get => GetProperty(ref _Copyrights, GetBackstageObject()?.Copyrights);
     set => SetProperty(ref _Copyrights, value);
   }
   private Copyrights? _Copyrights;
 }
+

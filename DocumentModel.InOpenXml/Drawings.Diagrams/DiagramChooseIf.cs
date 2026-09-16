@@ -41,7 +41,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Axis))]
   public AxisType? Axis
   {
-    get => GetProperty<AxisType>(ref _Axis, GetBackstageObject()?.Axis);
+    get => GetProperty(ref _Axis, GetBackstageObject()?.Axis);
     set => SetProperty(ref _Axis, value);
   }
   private AxisType? _Axis;
@@ -53,7 +53,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.PointType))]
   public ElementType? PointType
   {
-    get => GetProperty<ElementType>(ref _PointType, GetBackstageObject()?.PointType);
+    get => GetProperty(ref _PointType, GetBackstageObject()?.PointType);
     set => SetProperty(ref _PointType, value);
   }
   private ElementType? _PointType;
@@ -65,7 +65,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.HideLastTrans))]
   public bool? HideLastTrans
   {
-    get => GetProperty<bool>(ref _HideLastTrans, GetBackstageObject()?.HideLastTrans);
+    get => GetProperty(ref _HideLastTrans, GetBackstageObject()?.HideLastTrans);
     set => SetProperty(ref _HideLastTrans, value);
   }
   private bool? _HideLastTrans;
@@ -77,7 +77,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Start))]
   public Int32? Start
   {
-    get => GetProperty<int>(ref _Start, GetBackstageObject()?.Start);
+    get => GetProperty(ref _Start, GetBackstageObject()?.Start);
     set => SetProperty(ref _Start, value);
   }
   private Int32? _Start;
@@ -89,7 +89,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Count))]
   public UInt32? Count
   {
-    get => GetProperty<UInt32>(ref _Count, GetBackstageObject()?.Count);
+    get => GetProperty(ref _Count, GetBackstageObject()?.Count);
     set => SetProperty(ref _Count, value);
   }
   private UInt32? _Count;
@@ -101,7 +101,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Step))]
   public Int32? Step
   {
-    get => GetProperty<int>(ref _Step, GetBackstageObject()?.Step);
+    get => GetProperty(ref _Step, GetBackstageObject()?.Step);
     set => SetProperty(ref _Step, value);
   }
   private Int32? _Step;
@@ -113,7 +113,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Function))]
   public Function? Function
   {
-    get => GetProperty<Function>(ref _Function, GetBackstageObject()?.Function);
+    get => GetProperty(ref _Function, GetBackstageObject()?.Function);
     set => SetProperty(ref _Function, value);
   }
   private Function? _Function;
@@ -137,7 +137,7 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   [OpenXmlProperty(nameof(DXDD.DiagramChooseIf.Operator))]
   public FunctionOperator? Operator
   {
-    get => GetProperty<FunctionOperator>(ref _Operator, GetBackstageObject()?.Operator);
+    get => GetProperty(ref _Operator, GetBackstageObject()?.Operator);
     set => SetProperty(ref _Operator, value);
   }
   private FunctionOperator? _Operator;
@@ -262,3 +262,4 @@ public partial class DiagramChooseIf: ModelElement<DXDD.DiagramChooseIf>
   }
   private IExtensionList? _ExtensionList;
 }
+

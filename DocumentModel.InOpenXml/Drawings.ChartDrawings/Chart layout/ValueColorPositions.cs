@@ -23,7 +23,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.Count))]
   public Int32? Count
   {
-    get => GetProperty<int>(ref _Count, GetBackstageObject()?.Count);
+    get => GetProperty(ref _Count, GetBackstageObject()?.Count);
     set => SetProperty(ref _Count, value);
   }
   private Int32? _Count;
@@ -35,7 +35,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MinValueColorEndPosition))]
   public MinValueColorEndPosition? MinValueColorEndPosition
   {
-    get => GetProperty<MinValueColorEndPosition>(ref _MinValueColorEndPosition, GetBackstageObject()?.MinValueColorEndPosition);
+    get => GetProperty(ref _MinValueColorEndPosition, GetBackstageObject()?.MinValueColorEndPosition);
     set => SetProperty(ref _MinValueColorEndPosition, value);
   }
   private MinValueColorEndPosition? _MinValueColorEndPosition;
@@ -47,7 +47,7 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.ValueColorMiddlePosition))]
   public ValueColorMiddlePosition? ValueColorMiddlePosition
   {
-    get => GetProperty<ValueColorMiddlePosition>(ref _ValueColorMiddlePosition, GetBackstageObject()?.ValueColorMiddlePosition);
+    get => GetProperty(ref _ValueColorMiddlePosition, GetBackstageObject()?.ValueColorMiddlePosition);
     set => SetProperty(ref _ValueColorMiddlePosition, value);
   }
   private ValueColorMiddlePosition? _ValueColorMiddlePosition;
@@ -59,8 +59,9 @@ public partial class ValueColorPositions : ModelElement<DXO16DCD.ValueColorPosit
   [OpenXmlProperty(nameof(DXO16DCD.ValueColorPositions.MaxValueColorEndPosition))]
   public MaxValueColorEndPosition? MaxValueColorEndPosition
   {
-    get => GetProperty<MaxValueColorEndPosition>(ref _MaxValueColorEndPosition, GetBackstageObject()?.MaxValueColorEndPosition);
+    get => GetProperty(ref _MaxValueColorEndPosition, GetBackstageObject()?.MaxValueColorEndPosition);
     set => SetProperty(ref _MaxValueColorEndPosition, value);
   }
   private MaxValueColorEndPosition? _MaxValueColorEndPosition;
 }
+

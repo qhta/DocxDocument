@@ -70,8 +70,9 @@ public partial class Comment: ModelElement<DXW.Comment>
   [OpenXmlProperty(nameof(DXW.Comment.Date))]
   public DateTime? Date
   {
-    get => GetProperty<DateTime>(ref _Date, GetBackstageObject()?.Date);
+    get => GetProperty(ref _Date, GetBackstageObject()?.Date);
     set => SetProperty(ref _Date, value);
   }
   private DateTime? _Date;
 }
+

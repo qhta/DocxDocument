@@ -32,7 +32,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   [OpenXmlProperty(nameof(DXD.FillOverlay.Blend))]
   public BlendMode? Blend
   {
-    get => GetProperty<BlendMode>(ref _Blend, GetBackstageObject()?.Blend);
+    get => GetProperty(ref _Blend, GetBackstageObject()?.Blend);
     set => SetProperty(ref _Blend, value);
   }
   private BlendMode? _Blend;
@@ -49,3 +49,4 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   }
   private Fill? _Fill;
 }
+

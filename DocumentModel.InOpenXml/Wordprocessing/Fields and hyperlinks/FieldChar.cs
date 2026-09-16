@@ -25,7 +25,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldCharType))]
   public FieldCharType? FieldCharType
   {
-    get => GetProperty<FieldCharType>(ref _FieldCharType, GetBackstageObject()?.FieldCharType);
+    get => GetProperty(ref _FieldCharType, GetBackstageObject()?.FieldCharType);
     set => SetProperty(ref _FieldCharType, value);
   }
   private FieldCharType? _FieldCharType;
@@ -37,7 +37,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.FieldChar.FieldLock))]
   public bool? FieldLock
   {
-    get => GetProperty<bool>(ref _FieldLock, GetBackstageObject()?.FieldLock);
+    get => GetProperty(ref _FieldLock, GetBackstageObject()?.FieldLock);
     set => SetProperty(ref _FieldLock, value);
   }
   private bool? _FieldLock;
@@ -49,7 +49,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.FieldChar.Dirty))]
   public bool? Dirty
   {
-    get => GetProperty<bool>(ref _Dirty, GetBackstageObject()?.Dirty);
+    get => GetProperty(ref _Dirty, GetBackstageObject()?.Dirty);
     set => SetProperty(ref _Dirty, value);
   }
   private bool? _Dirty;
@@ -73,7 +73,7 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.FieldChar.FormFieldData))]
   public FormFieldData? FormFieldData
   {
-    get => GetProperty<FormFieldData>(ref _FormFieldData, GetBackstageObject()?.FormFieldData);
+    get => GetProperty(ref _FormFieldData, GetBackstageObject()?.FormFieldData);
     set => SetProperty(ref _FormFieldData, value);
   }
   private FormFieldData? _FormFieldData;
@@ -85,8 +85,9 @@ public partial class FieldChar : ModelElement<DXW.FieldChar>, IChildItem<Run>
   //[OpenXmlProperty(nameof(DXW.FieldChar.NumberingChange))]
   //public NumberingChange? NumberingChange 
   //{
-  //  get => GetProperty<NumberingChange>(ref _NumberingChange, _openXmlElement?.NumberingChange);
+  //  get => GetProperty(ref _NumberingChange, _openXmlElement?.NumberingChange);
   //  set => SetProperty(ref _NumberingChange, value);
   //}
   //private NumberingChange? _NumberingChange;
 }
+

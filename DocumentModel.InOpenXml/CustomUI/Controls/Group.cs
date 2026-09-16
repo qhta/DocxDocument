@@ -264,7 +264,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -312,7 +312,7 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.AutoScale))]
   public Boolean? AutoScale
   {
-    get => GetProperty<bool>(ref _AutoScale, GetBackstageObject()?.AutoScale);
+    get => GetProperty(ref _AutoScale, GetBackstageObject()?.AutoScale);
     set => SetProperty(ref _AutoScale, value);
   }
   private Boolean? _AutoScale;
@@ -324,8 +324,9 @@ public partial class Group: ModelElement<DXO10CUI.Group>
   [OpenXmlProperty(nameof(DXO10CUI.Group.CenterVertically))]
   public Boolean? CenterVertically
   {
-    get => GetProperty<bool>(ref _CenterVertically, GetBackstageObject()?.CenterVertically);
+    get => GetProperty(ref _CenterVertically, GetBackstageObject()?.CenterVertically);
     set => SetProperty(ref _CenterVertically, value);
   }
   private Boolean? _CenterVertically;
 }
+

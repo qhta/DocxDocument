@@ -46,7 +46,7 @@ public partial class GeoChildEntitiesQuery: ModelElement<DXO16DCD.GeoChildEntiti
   [OpenXmlProperty(nameof(DXO16DCD.GeoChildEntitiesQuery.GeoChildTypes))]
   public StringList? GeoChildTypes
   {
-    get => GetProperty<StringList>(ref _GeoChildTypes, GetBackstageObject()?.GeoChildTypes);
+    get => GetProperty(ref _GeoChildTypes, GetBackstageObject()?.GeoChildTypes);
     set => SetProperty(ref _GeoChildTypes, value);
   }
   private StringList? _GeoChildTypes;

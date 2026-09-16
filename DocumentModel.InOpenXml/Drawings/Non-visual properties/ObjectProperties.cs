@@ -29,7 +29,7 @@ public partial class ObjectProperties: ModelElement<DXO13D.ObjectProperties>
   [OpenXmlProperty(nameof(DXO13D.ObjectProperties.IsActiveX))]
   public bool? IsActiveX
   {
-    get => GetProperty<bool>(ref _IsActiveX, GetBackstageObject()?.IsActiveX);
+    get => GetProperty(ref _IsActiveX, GetBackstageObject()?.IsActiveX);
     set => SetProperty(ref _IsActiveX, value);
   }
   private bool? _IsActiveX;

@@ -22,7 +22,7 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   [OpenXmlProperty(nameof(DXDC.MultiLevelStringCache.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -51,3 +51,4 @@ public partial class MultiLevelStringCache: ModelElement<DXDC.MultiLevelStringCa
   }
   private IExtensionList? _ExtensionList;
 }
+

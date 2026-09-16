@@ -1,4 +1,4 @@
-namespace DocumentModel.Drawings;
+﻿namespace DocumentModel.Drawings;
 
 /// <summary>
 ///   Represents a 2D point with X and Y coordinates.
@@ -13,7 +13,7 @@ public partial class Point2DType<T>: ModelElement<T> where T: DXD.Point2DType
   [OpenXmlProperty(nameof(DXD.Point2DType.X))]
   public Int64? X
   {
-    get => GetProperty<Int64>(ref _X, GetBackstageObject()?.X);
+    get => GetProperty(ref _X, GetBackstageObject()?.X);
     set => SetProperty(ref _X, value);
   }
   private Int64? _X;
@@ -25,7 +25,7 @@ public partial class Point2DType<T>: ModelElement<T> where T: DXD.Point2DType
   [OpenXmlProperty(nameof(DXD.Point2DType.Y))]
   public Int64? Y
   {
-    get => GetProperty<Int64>(ref _Y, GetBackstageObject()?.Y);
+    get => GetProperty(ref _Y, GetBackstageObject()?.Y);
     set => SetProperty(ref _Y, value);
   }
   private Int64? _Y;
@@ -39,3 +39,4 @@ public partial class Point2DType<T>: ModelElement<T> where T: DXD.Point2DType
 //[XmlRoot("Point2DType", Namespace = "DocumentModel.Drawings")]
 //public partial class Point2DType : Point2DType<DXD.Point2DType>
 //{}
+

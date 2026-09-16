@@ -23,7 +23,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
   [OpenXmlProperty(nameof(DXO10D.ImageProperties.ImageLayer))]
   public ImageLayer? ImageLayer
   {
-    get => GetProperty<ImageLayer>(ref _ImageLayer, GetBackstageObject()?.ImageLayer);
+    get => GetProperty(ref _ImageLayer, GetBackstageObject()?.ImageLayer);
     set => SetProperty(ref _ImageLayer, value);
   }
   private ImageLayer? _ImageLayer;
@@ -64,3 +64,4 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
   }
   private ExtensionList? _ExtensionList;
 }
+

@@ -25,7 +25,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlProperty(nameof(DXDC.Legend.LegendPosition))]
   public LegendPosition? LegendPosition
   {
-    get => GetProperty<LegendPosition>(ref _LegendPosition, GetBackstageObject()?.LegendPosition);
+    get => GetProperty(ref _LegendPosition, GetBackstageObject()?.LegendPosition);
     set => SetProperty(ref _LegendPosition, value);
   }
   private LegendPosition? _LegendPosition;
@@ -90,3 +90,4 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   }
   private TextProperties? _TextProperties;
 }
+

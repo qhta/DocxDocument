@@ -41,7 +41,7 @@ public partial class SymbolChar: ModelElement<DXW.SymbolChar>, IChildItem<Run>
   [OpenXmlProperty(nameof(DXW.SymbolChar.Char))]
   public HexChar? Char
   {
-    get => GetProperty<HexChar>(ref _Char, GetBackstageObject()?.Char);
+    get => GetProperty(ref _Char, GetBackstageObject()?.Char);
     set => SetProperty(ref _Char, value);
   }
   private HexChar? _Char;

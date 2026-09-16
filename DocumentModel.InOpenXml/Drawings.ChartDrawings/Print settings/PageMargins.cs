@@ -16,7 +16,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.L))]
   public Double? L
   {
-    get => GetProperty<Double>(ref _L, GetBackstageObject()?.L);
+    get => GetProperty(ref _L, GetBackstageObject()?.L);
     set => SetProperty(ref _L, value);
   }
   private Double? _L;
@@ -28,7 +28,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.R))]
   public Double? R
   {
-    get => GetProperty<Double>(ref _R, GetBackstageObject()?.R);
+    get => GetProperty(ref _R, GetBackstageObject()?.R);
     set => SetProperty(ref _R, value);
   }
   private Double? _R;
@@ -40,7 +40,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.T))]
   public Double? T
   {
-    get => GetProperty<Double>(ref _T, GetBackstageObject()?.T);
+    get => GetProperty(ref _T, GetBackstageObject()?.T);
     set => SetProperty(ref _T, value);
   }
   private Double? _T;
@@ -52,7 +52,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.B))]
   public Double? B
   {
-    get => GetProperty<Double>(ref _B, GetBackstageObject()?.B);
+    get => GetProperty(ref _B, GetBackstageObject()?.B);
     set => SetProperty(ref _B, value);
   }
   private Double? _B;
@@ -64,7 +64,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.Header))]
   public Double? Header
   {
-    get => GetProperty<Double>(ref _Header, GetBackstageObject()?.Header);
+    get => GetProperty(ref _Header, GetBackstageObject()?.Header);
     set => SetProperty(ref _Header, value);
   }
   private Double? _Header;
@@ -76,7 +76,7 @@ public partial class PageMargins: ModelElement<DXO16DCD.PageMargins>
   [OpenXmlProperty(nameof(DXO16DCD.PageMargins.Footer))]
   public Double? Footer
   {
-    get => GetProperty<Double>(ref _Footer, GetBackstageObject()?.Footer);
+    get => GetProperty(ref _Footer, GetBackstageObject()?.Footer);
     set => SetProperty(ref _Footer, value);
   }
   private Double? _Footer;

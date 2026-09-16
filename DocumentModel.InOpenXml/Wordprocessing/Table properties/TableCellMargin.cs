@@ -28,7 +28,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.TopMargin))]
   public TableMeasure? TopMargin
   {
-    get => GetProperty<TableMeasure>(ref _TopMargin, GetBackstageObject()?.TopMargin);
+    get => GetProperty(ref _TopMargin, GetBackstageObject()?.TopMargin);
     set => SetProperty(ref _TopMargin, value);
   }
   private TableMeasure? _TopMargin;
@@ -40,7 +40,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.LeftMargin))]
   public TableMeasure? LeftMargin
   {
-    get => GetProperty<TableMeasure>(ref _LeftMargin, GetBackstageObject()?.LeftMargin);
+    get => GetProperty(ref _LeftMargin, GetBackstageObject()?.LeftMargin);
     set => SetProperty(ref _LeftMargin, value);
   }
   private TableMeasure? _LeftMargin;
@@ -53,7 +53,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.StartMargin))]
   public TableMeasure? StartMargin
   {
-    get => GetProperty<TableMeasure>(ref _StartMargin, GetBackstageObject()?.StartMargin);
+    get => GetProperty(ref _StartMargin, GetBackstageObject()?.StartMargin);
     set => SetProperty(ref _StartMargin, value);
   }
   private TableMeasure? _StartMargin;
@@ -65,7 +65,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.BottomMargin))]
   public TableMeasure? BottomMargin
   {
-    get => GetProperty<TableMeasure>(ref _BottomMargin, GetBackstageObject()?.BottomMargin);
+    get => GetProperty(ref _BottomMargin, GetBackstageObject()?.BottomMargin);
     set => SetProperty(ref _BottomMargin, value);
   }
   private TableMeasure? _BottomMargin;
@@ -77,7 +77,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.RightMargin))]
   public TableMeasure? RightMargin
   {
-    get => GetProperty<TableMeasure>(ref _RightMargin, GetBackstageObject()?.RightMargin);
+    get => GetProperty(ref _RightMargin, GetBackstageObject()?.RightMargin);
     set => SetProperty(ref _RightMargin, value);
   }
   private TableMeasure? _RightMargin;
@@ -90,7 +90,7 @@ public partial class TableCellMargin: ModelElement<DXW.TableCellMargin>
   [OpenXmlProperty(nameof(DXW.TableCellMargin.EndMargin))]
   public TableMeasure? EndMargin
   {
-    get => GetProperty<TableMeasure>(ref _EndMargin, GetBackstageObject()?.EndMargin);
+    get => GetProperty(ref _EndMargin, GetBackstageObject()?.EndMargin);
     set => SetProperty(ref _EndMargin, value);
   }
   private TableMeasure? _EndMargin;

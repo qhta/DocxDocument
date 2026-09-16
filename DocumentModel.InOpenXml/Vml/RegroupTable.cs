@@ -22,7 +22,7 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   [OpenXmlProperty(nameof(DXVO.RegroupTable.Extension))]
   public ExtensionHandlingBehavior? Extension
   {
-    get => GetProperty<ExtensionHandlingBehavior>(ref _Extension, GetBackstageObject()?.Extension);
+    get => GetProperty(ref _Extension, GetBackstageObject()?.Extension);
     set => SetProperty(ref _Extension, value);
   }
   private ExtensionHandlingBehavior? _Extension;
@@ -39,3 +39,4 @@ public partial class RegroupTable: ModelElement<DXVO.RegroupTable>
   }
   private Entries? _Entries;
 }
+

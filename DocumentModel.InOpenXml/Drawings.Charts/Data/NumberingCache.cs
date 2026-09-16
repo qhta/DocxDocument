@@ -34,7 +34,7 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   [OpenXmlProperty(nameof(DXDC.NumberingCache.PointCount))]
   public UInt32? PointCount
   {
-    get => GetProperty<uint>(ref _PointCount, GetBackstageObject()?.PointCount);
+    get => GetProperty(ref _PointCount, GetBackstageObject()?.PointCount);
     set => SetProperty(ref _PointCount, value);
   }
   private UInt32? _PointCount;
@@ -63,3 +63,4 @@ public partial class NumberingCache: ModelElement<DXDC.NumberingCache>
   }
   private IExtensionList? _ExtensionList;
 }
+

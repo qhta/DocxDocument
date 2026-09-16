@@ -33,8 +33,9 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   [OpenXmlProperty(nameof(DXD.ConnectorLockingExtension.Uri))]
   public UriString? Uri
   {
-    get => GetProperty<UriString>(ref _Uri, GetBackstageObject()?.Uri);
+    get => GetProperty(ref _Uri, GetBackstageObject()?.Uri);
     set => SetProperty(ref _Uri, value);
   }
   private UriString? _Uri;
 }
+

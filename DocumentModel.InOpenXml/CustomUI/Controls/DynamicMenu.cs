@@ -19,7 +19,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.Size))]
   public Size? Size
   {
-    get => GetProperty<Size>(ref _Size, GetBackstageObject()?.Size);
+    get => GetProperty(ref _Size, GetBackstageObject()?.Size);
     set => SetProperty(ref _Size, value);
   }
   private Size? _Size;
@@ -127,7 +127,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.InvalidateContentOnDrop))]
   public Boolean? InvalidateContentOnDrop
   {
-    get => GetProperty<bool>(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
+    get => GetProperty(ref _InvalidateContentOnDrop, GetBackstageObject()?.InvalidateContentOnDrop);
     set => SetProperty(ref _InvalidateContentOnDrop, value);
   }
   private Boolean? _InvalidateContentOnDrop;
@@ -223,7 +223,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.Enabled))]
   public Boolean? Enabled
   {
-    get => GetProperty<bool>(ref _Enabled, GetBackstageObject()?.Enabled);
+    get => GetProperty(ref _Enabled, GetBackstageObject()?.Enabled);
     set => SetProperty(ref _Enabled, value);
   }
   private Boolean? _Enabled;
@@ -319,7 +319,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.Visible))]
   public Boolean? Visible
   {
-    get => GetProperty<bool>(ref _Visible, GetBackstageObject()?.Visible);
+    get => GetProperty(ref _Visible, GetBackstageObject()?.Visible);
     set => SetProperty(ref _Visible, value);
   }
   private Boolean? _Visible;
@@ -367,7 +367,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.ShowLabel))]
   public Boolean? ShowLabel
   {
-    get => GetProperty<bool>(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
+    get => GetProperty(ref _ShowLabel, GetBackstageObject()?.ShowLabel);
     set => SetProperty(ref _ShowLabel, value);
   }
   private Boolean? _ShowLabel;
@@ -391,7 +391,7 @@ public partial class DynamicMenu : ModelElement<DXO10CUI.DynamicMenu>
   [OpenXmlProperty(nameof(DXO10CUI.DynamicMenu.ShowImage))]
   public Boolean? ShowImage
   {
-    get => GetProperty<bool>(ref _ShowImage, GetBackstageObject()?.ShowImage);
+    get => GetProperty(ref _ShowImage, GetBackstageObject()?.ShowImage);
     set => SetProperty(ref _ShowImage, value);
   }
   private Boolean? _ShowImage;

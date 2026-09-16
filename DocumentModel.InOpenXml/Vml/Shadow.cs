@@ -39,7 +39,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.On))]
   public bool? On
   {
-    get => GetProperty<bool>(ref _On, GetBackstageObject()?.On);
+    get => GetProperty(ref _On, GetBackstageObject()?.On);
     set => SetProperty(ref _On, value);
   }
   private bool? _On;
@@ -51,7 +51,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Type))]
   public ShadowType? Type
   {
-    get => GetProperty<ShadowType>(ref _Type, GetBackstageObject()?.Type);
+    get => GetProperty(ref _Type, GetBackstageObject()?.Type);
     set => SetProperty(ref _Type, value);
   }
   private ShadowType? _Type;
@@ -63,7 +63,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Obscured))]
   public bool? Obscured
   {
-    get => GetProperty<bool>(ref _Obscured, GetBackstageObject()?.Obscured);
+    get => GetProperty(ref _Obscured, GetBackstageObject()?.Obscured);
     set => SetProperty(ref _Obscured, value);
   }
   private bool? _Obscured;
@@ -75,7 +75,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color))]
   public VmlColor? Color
   {
-    get => GetProperty<VmlColor>(ref _Color, GetBackstageObject()?.Color);
+    get => GetProperty(ref _Color, GetBackstageObject()?.Color);
     set => SetProperty(ref _Color, value);
   }
   private VmlColor? _Color;
@@ -111,7 +111,7 @@ public partial class Shadow: ModelElement<DXV.Shadow>
   [OpenXmlProperty(nameof(DXV.Shadow.Color2))]
   public VmlColor? Color2
   {
-    get => GetProperty<VmlColor>(ref _Color2, GetBackstageObject()?.Color2);
+    get => GetProperty(ref _Color2, GetBackstageObject()?.Color2);
     set => SetProperty(ref _Color2, value);
   }
   private VmlColor? _Color2;
