@@ -121,8 +121,11 @@ public class XmlComparer
         var testAttribute = testElement.Attribute(validAttribute.Name);
         if (testAttribute == null)
         {
-          EmitDiffEntry(groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
-          ok = false;
+          if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
+          {
+            EmitDiffEntry(groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
+            ok = false;
+          }
         }
         else if (testAttribute.Value != validAttribute.Value)
         {

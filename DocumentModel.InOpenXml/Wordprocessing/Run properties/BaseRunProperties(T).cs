@@ -27,9 +27,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// <summary>
   /// Fonts used to display the text contents of this run, supporting ASCII, High ANSI, Complex Script, and East Asian character ranges.
   /// </summary>
-  [DataMember]
   [OpenXmlElement(typeof(DXW.RunFonts))]
-  [MultiCategory("Fonts and attributes")]
   [XmlIgnore]
   [JsonIgnore]
   public RunFonts? RunFonts
@@ -38,6 +36,150 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
     set => SetProperty(ref _RunFonts, value);
   }
   private RunFonts? _RunFonts;
+
+  /// <summary>
+  /// Font name for the run characters in High ANSI code.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public string? Font
+  {
+    get => RunFonts?.HighAnsi;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.HighAnsi = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font name for the run characters in Ascii code.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public string? FontA
+  {
+    get => RunFonts?.Ascii;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.Ascii = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font name for the run characters in East Asian scripts.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public string? FontEA
+  {
+    get => RunFonts?.EastAsia;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.EastAsia = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font name for the run characters in Complex Script.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public string? FontCS
+  {
+    get => RunFonts?.ComplexScript;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.ComplexScript = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font theme for the run characters in High ANSI code.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public ThemeFont? FontTheme
+  {
+    get => RunFonts?.HighAnsiTheme;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.HighAnsiTheme = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font theme for the run characters in Ascii code.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public ThemeFont? FontThemeA
+  {
+    get => RunFonts?.AsciiTheme;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.AsciiTheme = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font theme for the run characters in East Asian scripts.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public ThemeFont? FontThemeEA
+  {
+    get => RunFonts?.EastAsiaTheme;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.EastAsiaTheme = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font theme for the run characters in Complex Script.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public ThemeFont? FontThemeCS
+  {
+    get => RunFonts?.ComplexScriptTheme;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.ComplexScriptTheme = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
+
+  /// <summary>
+  /// Font hint for the run, which helps to resolve ambiguous script characters.
+  /// </summary>
+  [DataMember]
+  [MultiCategory("Fonts and attributes")]
+  public FontTypeHint? FontTypeHint
+  {
+    get => RunFonts?.Hint;
+    set
+    {
+      if (RunFonts == null) RunFonts = new RunFonts();
+      RunFonts.Hint = value;
+      SetProperty(ref _RunFonts, RunFonts, nameof(RunFonts));
+    }
+  }
 
   /// <summary>
   /// Bold property for characters in the run.
@@ -371,7 +513,6 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [XmlIgnore]
   [JsonIgnore]
   [OpenXmlElement(typeof(DXW.Languages))]
-  [MultiCategory("Languages and proofing")]
   public Languages? Languages
   {
     get => GetElement<Languages?, DXW.Languages>(ref _Languages, GetBackstageObject());
@@ -383,6 +524,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Normal language ID for the run, used for spell checking and grammar. This property is a shortcut to the Val property of the Languages element.
   /// </summary>
   [DataMember]
+  [MultiCategory("Languages and proofing")]
   public string? Language
   {
     get => Languages?.Val;
@@ -398,6 +540,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Language ID for East Asian scripts for the run, used for spell checking and grammar. This property is a shortcut to the EastAsia property of the Languages element.
   /// </summary>
   [DataMember]
+  [MultiCategory("Languages and proofing")]
   public string? LanguageEA
   {
     get { var result = Languages?.EastAsia; return result; }
@@ -413,6 +556,7 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   /// Language ID for bidirectional scripts for the run, used for spell checking and grammar. This property is a shortcut to the Bidi property of the Languages element.
   /// </summary>
   [DataMember]
+  [MultiCategory("Languages and proofing")]
   public string? LanguageBidi
   {
     get => Languages?.Bidi;

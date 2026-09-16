@@ -59,10 +59,10 @@ public abstract partial class BaseSectionProperties<T> : ModelElement<T> where T
   /// Type of the section mark.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXW.SectionMarkValues))]
+  [OpenXmlElement(typeof(DXW.SectionType))]
   public SectionStart? SectionType
   {
-    get => GetProperty<SectionStart>(ref _SectionType, GetBackstageObject(), "SectionType");
+    get => GetElement<SectionStart?, DXW.SectionType>(ref _SectionType, GetBackstageObject());
     set => SetProperty(ref _SectionType, value);
   }
   private SectionStart? _SectionType;

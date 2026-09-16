@@ -61,6 +61,7 @@
 /// <item><description>DocumentModel.Wordprocessing.SubDocumentReference</description></item>
 /// </list>
 /// </remarks>
+[OpenXmlType(typeof(DXW.SimpleField))]
 [ChildOf(typeof(DMM.Base))]
 [ChildOf(typeof(DMM.Degree))]
 [ChildOf(typeof(DMM.Denominator))]
@@ -82,6 +83,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   /// Field codes for the simple field, as defined in the WordprocessingML schema (Ă‚Â§17.16.5).
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.SimpleField.Instruction))]
   public string? Instruction
   {
     get => GetProperty(ref _Instruction,GetBackstageObject(), "Instruction");
@@ -93,6 +95,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   /// Indicates that the parent field should not have its result recalculated, even if a recalculation is requested.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.SimpleField.FieldLock))]
   public bool? FieldLock
   {
     get => GetProperty<bool>(ref _FieldLock, GetBackstageObject(), "FieldLock");
@@ -104,6 +107,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   /// Indicates that the field result is invalidated (dirty) and should be updated before display if supported by the application.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.SimpleField.Dirty))]
   public bool? Dirty
   {
     get => GetProperty<bool>(ref _Dirty, GetBackstageObject(), "Dirty");
@@ -115,6 +119,7 @@ public abstract partial class SimpleField<T> : ModelElementWithItems<T>,
   /// Custom field data associated with the parent field, used to store additional application-defined data.
   /// </summary>
   [DataMember]
+  [OpenXmlProperty(nameof(DXW.SimpleField.FieldData))]
   public string? FieldData
   {
     get => GetProperty(ref _FieldData,GetBackstageObject(), "FieldData");
