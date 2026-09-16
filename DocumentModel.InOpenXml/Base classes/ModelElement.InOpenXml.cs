@@ -76,26 +76,31 @@ public abstract partial class ModelElement
   /// Gets the first element of the specified OpenXmlType from OpenXmlCompositeElement and converts it to ModelType.
   /// </summary>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <typeparam name="OpenXmlType">Type of the OpenXml element to find.</typeparam>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
+  /// <param name="openXmlTypes">An array of OpenXml types to search for. </param>
   /// <returns>The first element of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
-  protected ModelType? GetElement<ModelType, OpenXmlType>(ref ModelType? field,
-    DX.OpenXmlCompositeElement? openXmlParentElement)
-    where OpenXmlType : DX.OpenXmlElement
+  protected ModelType? GetElement<ModelType>(ref ModelType? field,
+    DX.OpenXmlCompositeElement? openXmlParentElement, params Type[] openXmlTypes)
   {
     if (field != null)
       return field;
     if (openXmlParentElement == null)
       return default;
 
-    var openXmlElement = openXmlParentElement.Elements<OpenXmlType>().FirstOrDefault();
-    if (openXmlElement == null)
-      return default;
-    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlElement);
-    field = result;
-    return result;
-  }
+    foreach (var openXmlType in openXmlTypes)
+    {
+      var openXmlElement = openXmlParentElement.Elements().FirstOrDefault(item => item.GetType() == openXmlType);
+      if (openXmlElement != null)
+      {
+        var result = OpenXmlModelConverter.ConvertFrom<ModelType>(openXmlElement);
+        field = result;
+        return result;
+      }
+    }
+    return default;
+  }   
+
 
   /// <summary>
   /// Gets a collection of elements of the specified OpenXmlType from OpenXmlCompositeElement and converts them to ModelType.
