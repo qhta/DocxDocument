@@ -6,6 +6,6 @@
 [DataContract]
 [XmlRoot("LineStyleList", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(FormatScheme))]
-public class LineStyleList : ElementCollection<LineProperties>
+public class LineStyleList : ElementCollection<Outline>
 {
 }

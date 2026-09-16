@@ -127,12 +127,12 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
-    get => GetElement<LineProperties, DXD.Outline>(ref _Outline, GetBackstageObject());
+    get => GetElement<Outline, DXD.Outline>(ref _Outline, GetBackstageObject());
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 
   /// <summary>
   ///   List of visual effects applied to the chart element, such as shadows or glows.

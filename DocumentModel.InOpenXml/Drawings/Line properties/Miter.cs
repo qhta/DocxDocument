@@ -6,7 +6,7 @@
 [DataContract]
 [XmlRoot("Miter", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(HiddenLineProperties))]
-[ChildOf(typeof(LineProperties))]
+[ChildOf(typeof(Outline))]
 public partial class Miter : ModelElement<DXD.Miter>
 {
  /// <summary>

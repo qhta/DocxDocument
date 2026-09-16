@@ -23,12 +23,12 @@ public partial class WholeFormatting : ModelElement<DXO10WDC.WholeFormatting>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO10WDC.WholeFormatting.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
     get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 
   /// <summary>
   /// List of visual effects applied to the drawing element, such as shadows, glows, and reflections.

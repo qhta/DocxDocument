@@ -282,12 +282,12 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXO13DCS.TextCharacterPropertiesType.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
-    get => GetProperty<LineProperties>(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty<Outline>(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 
   /// <summary>
   /// Fill properties for the text.

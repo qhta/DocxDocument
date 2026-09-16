@@ -259,10 +259,10 @@ public partial class TextCharacterPropertiesType: ModelElement<DXD.TextCharacter
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.TextCharacterPropertiesType.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
-    get => GetProperty<LineProperties>(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 }

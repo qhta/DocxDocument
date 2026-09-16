@@ -19,7 +19,7 @@
 [ChildOf(typeof(FillOverlay))]
 [ChildOf(typeof(FillStyleList))]
 [ChildOf(typeof(HiddenLineProperties))]
-[ChildOf(typeof(LineProperties))]
+[ChildOf(typeof(Outline))]
 [ChildOf(typeof(DMDO.GroupShapeProperties))]
 [ChildOf(typeof(DMDO.ShapeProperties))]
 [ChildOf(typeof(DMD.Pictures.ShapeProperties))]
@@ -28,6 +28,11 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public class NoFill : Fill<DXD.NoFill>
+public class NoFill : Fill<DXD.NoFill>, IChildItem
 {
+  /// <summary>
+  /// Indicates that this fill type is not empty, as it does not need any attributes.
+  /// </summary>
+  /// <returns>Always returns false, indicating that the fill is not empty.</returns>
+  public override bool IsEmpty() => false;
 }

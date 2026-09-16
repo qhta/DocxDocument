@@ -22,12 +22,12 @@ public partial class Whole : ModelElement<DXDD.Whole>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXDD.Whole.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
-    get => GetProperty<LineProperties>(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty<Outline>(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 
   /// <summary>
   /// Effect List.

@@ -33,12 +33,12 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Outline))]
-  public LineProperties? Outline
+  public Outline? Outline
   {
-    get => GetProperty<LineProperties>(ref _Outline, GetBackstageObject()?.Outline);
+    get => GetProperty(ref _Outline, GetBackstageObject()?.Outline);
     set => SetProperty(ref _Outline, value);
   }
-  private LineProperties? _Outline;
+  private Outline? _Outline;
 
   /// <summary>
   ///   Fill properties for the text.
@@ -105,12 +105,12 @@ public partial class EndParagraphRunProperties: ModelElement<DXD.EndParagraphRun
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.EndParagraphRunProperties.Underline))]
-  public LineProperties? Underline
+  public Underline? Underline
   {
-    get => GetProperty<LineProperties>(ref _Underline, GetBackstageObject()?.Underline);
+    get => GetProperty(ref _Underline, GetBackstageObject()?.Underline);
     set => SetProperty(ref _Underline, value);
   }
-  private LineProperties? _Underline;
+  private Underline? _Underline;
 
   /// <summary>
   ///   Indicates whether underline uses the text fill.

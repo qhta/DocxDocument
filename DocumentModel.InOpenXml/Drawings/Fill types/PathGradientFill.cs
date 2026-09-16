@@ -19,7 +19,7 @@ namespace DocumentModel.Drawings;
 [ChildOf(typeof(FillOverlay))]
 [ChildOf(typeof(FillStyleList))]
 [ChildOf(typeof(HiddenLineProperties))]
-[ChildOf(typeof(LineProperties))]
+[ChildOf(typeof(Outline))]
 [ChildOf(typeof(DMDO.GroupShapeProperties))]
 [ChildOf(typeof(DMDO.ShapeProperties))]
 [ChildOf(typeof(DMD.Pictures.ShapeProperties))]

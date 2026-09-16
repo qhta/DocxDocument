@@ -73,13 +73,26 @@ public partial class HiddenLineProperties: ModelElement<DXO10D.HiddenLinePropert
   /// Specifies the fill formatting for the line.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXV.Fill))]
+  [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageObject());
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
+
+
+  ///// <summary>
+  ///// Specifies the fill formatting for the line.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXD.Fill))]
+  //public NoFill? NoFill
+  //{
+  //  get => GetElement<NoFill?, DXD.NoFill>(ref _NoFill, GetBackstageObject());
+  //  set => SetProperty(ref _NoFill, value);
+  //}
+  //private NoFill? _NoFill;
 
   /// <summary>
   /// Specifies the preset dash style for the line.

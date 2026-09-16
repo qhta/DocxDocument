@@ -12,7 +12,7 @@
 [DataContract]
 [XmlRoot("CustomDash", Namespace = "DocumentModel.Drawings")]
 [ChildOf(typeof(HiddenLineProperties))]
-[ChildOf(typeof(LineProperties))]
+[ChildOf(typeof(Outline))]
 public class CustomDash : ModelElementCollection<DashStop, DXD.CustomDash, DXD.DashStop>
 {
 }
