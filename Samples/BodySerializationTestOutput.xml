@@ -1834,7 +1834,7 @@
   <w:CommentRangeEnd id="12" />
   <w:Run>
     <runProperties runStyle="CommentReference" fontSize="24" fontSizeCS="24" />
-    <w:CommentReference />
+    <w:CommentReference id="12" />
   </w:Run>
 </w:Paragraph>
 <w:Paragraph paragraphId="094B1A74" textId="77777777" rsidParagraphAddition="00C140C5" rsidParagraphProperties="00C140C5" rsidRunAdditionDefault="00C140C5">

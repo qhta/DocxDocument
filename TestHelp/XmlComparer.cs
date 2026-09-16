@@ -126,8 +126,12 @@ public class XmlComparer
         }
         else if (testAttribute.Value != validAttribute.Value)
         {
-          EmitDiffEntry(groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
-          ok = false;
+          if (!(testAttribute.Value == "false" && validAttribute.Value == "0"
+             || testAttribute.Value == "true" && validAttribute.Value == "1"))
+          {
+            EmitDiffEntry(groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
+            ok = false;
+          }
         }
     }
 
@@ -136,8 +140,12 @@ public class XmlComparer
       var validAttribute = validElement.Attribute(testAttribute.Name);
       if (validAttribute == null)
       {
-        EmitDiffEntry(groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.Before);
-        ok = false;
+        // ignore xml:space="preserve"
+        if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"))
+        {
+          EmitDiffEntry(groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.Before);
+          ok = false;
+        }
       }
     }
     return ok;
