@@ -20,7 +20,7 @@ public partial class AreaChartExtension : Extension<DXDC.AreaChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredAreaSeries))]
  public FilteredAreaSeries? FilteredAreaSeries
  {
-   get => GetElement<FilteredAreaSeries?, DXO13DC.FilteredAreaSeries>(ref _FilteredAreaSeries, GetBackstageObject());
+   get => GetElement(ref _FilteredAreaSeries, GetBackstageObject(), typeof(DXO13DC.FilteredAreaSeries));
    set => SetProperty(ref _FilteredAreaSeries, value);
  }
  private FilteredAreaSeries? _FilteredAreaSeries;

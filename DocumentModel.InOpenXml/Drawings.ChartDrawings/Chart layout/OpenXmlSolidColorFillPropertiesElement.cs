@@ -25,7 +25,7 @@ public partial class OpenXmlSolidColorFillPropertiesElement : ModelElement<DXO16
   [OpenXmlElement(typeof(DXD.ColorType))]
   public ColorType? Color
   {
-    get => GetElement<ColorType?, DXD.ColorType>(ref _Color, GetBackstageObject());
+    get => GetElement(ref _Color, GetBackstageObject(), typeof(DXD.ColorType));
     set => SetProperty(ref _Color, value);
   }
   private ColorType? _Color;

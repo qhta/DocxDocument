@@ -93,7 +93,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
-    get => GetElement<CustomGeometry, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageObject());
+    get => GetElement(ref _CustomGeometry, GetBackstageObject(), typeof(DXD.CustomGeometry));
     set => SetProperty(ref _CustomGeometry, value);
   }
   private CustomGeometry? _CustomGeometry;
@@ -105,7 +105,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
-    get => GetElement<PresetGeometry, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageObject());
+    get => GetElement(ref _PresetGeometry, GetBackstageObject(), typeof(DXD.PresetGeometry));
     set => SetProperty(ref _PresetGeometry, value);
   }
   private PresetGeometry? _PresetGeometry;
@@ -117,7 +117,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -129,7 +129,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.Outline))]
   public Outline? Outline
   {
-    get => GetElement<Outline, DXD.Outline>(ref _Outline, GetBackstageObject());
+    get => GetElement(ref _Outline, GetBackstageObject(), typeof(DXD.Outline));
     set => SetProperty(ref _Outline, value);
   }
   private Outline? _Outline;
@@ -141,7 +141,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageObject());
+    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -153,7 +153,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageObject());
+    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
@@ -165,7 +165,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
+    get => GetElement(ref _Scene3DType, GetBackstageObject(), typeof(DXD.Scene3DType));
     set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
@@ -177,7 +177,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
-    get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageObject());
+    get => GetElement(ref _Shape3DType, GetBackstageObject(), typeof(DXD.Shape3DType));
     set => SetProperty(ref _Shape3DType, value);
   }
   private Shape3DType? _Shape3DType;
@@ -189,7 +189,7 @@ public partial class ChartShapeProperties: ModelElement<DXDC.ChartShapePropertie
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

@@ -64,13 +64,13 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   ///   Data points for the series.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXDC.DataPoint))]
-  public Collection<DataPoint>? DataPoints
+  [OpenXmlElementCollection(typeof(DXDC.DataPoint))]
+  public DataPoints? DataPoints
   {
-    get => GetElement<Collection<DataPoint>?, DXDC.DataPoint>(ref _DataPoints, GetBackstageObject());
+    get => GetElement(ref _DataPoints, GetBackstageObject(), typeof(DXDC.DataPoint));
     set => SetProperty(ref _DataPoints, value);
   }
-  private Collection<DataPoint>? _DataPoints;
+  private DataPoints? _DataPoints;
 
   /// <summary>
   ///   Data labels for the series.
@@ -79,7 +79,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -91,7 +91,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties, DXDC.ChartShapeProperties>(ref _ShapeProperties, GetBackstageObject());
+    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDC.ChartShapeProperties));
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -103,7 +103,7 @@ public partial class AreaChartSeries: ModelElement<DXDC.AreaChartSeries>
   [OpenXmlElement(typeof(DXDC.AreaSerExtensionList))]
   public AreaSerExtensionList? AreaSerExtensionList
   {
-    get => GetElement<AreaSerExtensionList, DXDC.AreaSerExtensionList>(ref _AreaSerExtensionList, GetBackstageObject());
+    get => GetElement(ref _AreaSerExtensionList, GetBackstageObject(), typeof(DXDC.AreaSerExtensionList));
     set => SetProperty(ref _AreaSerExtensionList, value);
   }
   private AreaSerExtensionList? _AreaSerExtensionList;

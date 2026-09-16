@@ -51,7 +51,7 @@ public partial class StringReference: ModelElement<DXDC.StringReference>
   [OpenXmlElement(typeof(DXDC.StrRefExtensionList))]
   public StrRefExtension? StrRefExtension
   {
-    get => GetElement<StrRefExtension, DXDC.StrRefExtensionList>(ref _StrRefExtension, GetBackstageObject());
+    get => GetElement(ref _StrRefExtension, GetBackstageObject(), typeof(DXDC.StrRefExtensionList));
     set => SetProperty(ref _StrRefExtension, value);
   }
   private StrRefExtension? _StrRefExtension;

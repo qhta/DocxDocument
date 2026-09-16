@@ -45,7 +45,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Run))]
  public Run? Run
  {
-   get => GetElement<Run?, DXD.Run>(ref _Run, GetBackstageObject());
+   get => GetElement(ref _Run, GetBackstageObject(), typeof(DXD.Run));
    set => SetProperty(ref _Run, value);
  }
  private Run? _Run;
@@ -57,7 +57,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Break))]
  public Break? Break
  {
-   get => GetElement<Break?, DXD.Break>(ref _Break, GetBackstageObject());
+   get => GetElement(ref _Break, GetBackstageObject(), typeof(DXD.Break));
    set => SetProperty(ref _Break, value);
  }
  private Break? _Break;
@@ -69,7 +69,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.Field))]
  public Field? Field
  {
-   get => GetElement<Field?, DXD.Field>(ref _Field, GetBackstageObject());
+   get => GetElement(ref _Field, GetBackstageObject(), typeof(DXD.Field));
    set => SetProperty(ref _Field, value);
  }
  private Field? _Field;
@@ -81,7 +81,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXO10D.TextMath))]
  public bool? TextMath
  {
-   get => GetElement<bool?, DXO10D.TextMath>(ref _TextMath, GetBackstageObject());
+   get => GetElement(ref _TextMath, GetBackstageObject(), typeof(DXO10D.TextMath));
    set => SetProperty(ref _TextMath, value);
  }
  private bool? _TextMath;
@@ -93,7 +93,7 @@ public partial class Paragraph : ModelElement<DXD.Paragraph>
  [OpenXmlElement(typeof(DXD.EndParagraphRunProperties))]
  public EndParagraphRunProperties? EndParagraphRunProperties
  {
-   get => GetElement<EndParagraphRunProperties?, DXD.EndParagraphRunProperties>(ref _EndParagraphRunProperties, GetBackstageObject());
+   get => GetElement(ref _EndParagraphRunProperties, GetBackstageObject(), typeof(DXD.EndParagraphRunProperties));
    set => SetProperty(ref _EndParagraphRunProperties, value);
  }
  private EndParagraphRunProperties? _EndParagraphRunProperties;

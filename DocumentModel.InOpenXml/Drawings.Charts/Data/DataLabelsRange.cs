@@ -42,7 +42,7 @@ public partial class DataLabelsRange: ModelElement<DXO13DC.DataLabelsRange>
   [OpenXmlElement(typeof(DXO13DC.DataLabelsRangeChache))]
   public DataLabelsRangeCache? DataLabelsRangeCache
   {
-    get => GetElement<DataLabelsRangeCache, DXO13DC.DataLabelsRangeChache>(ref _DataLabelsRangeCache, GetBackstageObject());
+    get => GetElement(ref _DataLabelsRangeCache, GetBackstageObject(), typeof(DXO13DC.DataLabelsRangeChache));
     set => SetProperty(ref _DataLabelsRangeCache, value);
   }
   private DataLabelsRangeCache? _DataLabelsRangeCache;

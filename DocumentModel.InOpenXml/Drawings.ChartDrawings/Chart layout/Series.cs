@@ -149,7 +149,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlElement(typeof(DXO16DCD.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels?, DXO16DCD.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXO16DCD.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -161,7 +161,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlElement(typeof(DXO16DCD.DataId))]
   public UInt32? DataId
   {
-    get => GetElement<UInt32?, DXO16DCD.DataId>(ref _DataId, GetBackstageObject());
+    get => GetElement(ref _DataId, GetBackstageObject(), typeof(DXO16DCD.DataId));
     set => SetProperty(ref _DataId, value);
   }
   private UInt32? _DataId;
@@ -173,7 +173,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlElement(typeof(DXO16DCD.SeriesLayoutProperties))]
   public SeriesLayoutProperties? SeriesLayoutProperties
   {
-    get => GetElement<SeriesLayoutProperties?, DXO16DCD.SeriesLayoutProperties>(ref _SeriesLayoutProperties, GetBackstageObject());
+    get => GetElement(ref _SeriesLayoutProperties, GetBackstageObject(), typeof(DXO16DCD.SeriesLayoutProperties));
     set => SetProperty(ref _SeriesLayoutProperties, value);
   }
   private SeriesLayoutProperties? _SeriesLayoutProperties;
@@ -196,7 +196,7 @@ public partial class Series: ModelElement<DXO16DCD.Series>
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXO16DCD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

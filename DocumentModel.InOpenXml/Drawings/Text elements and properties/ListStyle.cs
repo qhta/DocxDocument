@@ -13,7 +13,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? DefaultParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _DefaultParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _DefaultParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _DefaultParagraphProperties, value);
   }
   private ParagraphProperties? _DefaultParagraphProperties;
@@ -25,7 +25,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level1ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level1ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level1ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level1ParagraphProperties, value);
   }
   private ParagraphProperties? _Level1ParagraphProperties;
@@ -37,7 +37,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level2ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level2ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level2ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level2ParagraphProperties, value);
   }
   private ParagraphProperties? _Level2ParagraphProperties;
@@ -49,7 +49,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level3ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level3ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level3ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level3ParagraphProperties, value);
   }
   private ParagraphProperties? _Level3ParagraphProperties;
@@ -61,7 +61,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level4ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level4ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level4ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level4ParagraphProperties, value);
   }
   private ParagraphProperties? _Level4ParagraphProperties;
@@ -73,7 +73,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level5ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level5ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level5ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level5ParagraphProperties, value);
   }
   private ParagraphProperties? _Level5ParagraphProperties;
@@ -85,7 +85,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level6ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level6ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level6ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level6ParagraphProperties, value);
   }
   private ParagraphProperties? _Level6ParagraphProperties;
@@ -97,7 +97,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level7ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level7ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level7ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level7ParagraphProperties, value);
   }
   private ParagraphProperties? _Level7ParagraphProperties;
@@ -109,7 +109,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level8ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level8ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level8ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level8ParagraphProperties, value);
   }
   private ParagraphProperties? _Level8ParagraphProperties;
@@ -121,7 +121,7 @@ public partial class ListStyle : ModelElement<DXD.ListStyle>
   [OpenXmlElement(typeof(DXW.ParagraphProperties))]
   public ParagraphProperties? Level9ParagraphProperties
   {
-    get => GetElement<ParagraphProperties?, DXW.ParagraphProperties>(ref _Level9ParagraphProperties, GetBackstageObject());
+    get => GetElement(ref _Level9ParagraphProperties, GetBackstageObject(), typeof(DXW.ParagraphProperties));
     set => SetProperty(ref _Level9ParagraphProperties, value);
   }
   private ParagraphProperties? _Level9ParagraphProperties;

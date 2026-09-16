@@ -493,38 +493,38 @@ public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<
   public virtual bool IsEmpty()
   {
     return false;
-    foreach (var modelPropertyInfo in this.GetType().GetModelPropertiesInfo().Properties)
-    {
-      if (modelPropertyInfo.IsDataMember || modelPropertyInfo.IsContentProperty)
-      {
-        var prop = modelPropertyInfo.PropertyInfo;
-        var value = prop.GetValue(this);
-        if (value != null)
-        {
-          if (value is string strValue)
-          {
-            if (!string.IsNullOrEmpty(strValue))
-              return false;
-          }
-          else if (value is IEmptyCheckable emptyCheckValue)
-          {
-            if (!emptyCheckValue.IsEmpty())
-              return false;
-          }
-          else if (value is IEnumerable enumerableValue)
-          {
-            foreach (var item in enumerableValue)
-            {
-              if (item != null)
-                return false;
-            }
-          }
-          else
-            return false;
-        }
-      }
-    }
-    return true;
+    //foreach (var modelPropertyInfo in this.GetType().GetModelPropertiesInfo().Properties)
+    //{
+    //  if (modelPropertyInfo.IsDataMember || modelPropertyInfo.IsContentProperty)
+    //  {
+    //    var prop = modelPropertyInfo.PropertyInfo;
+    //    var value = prop.GetValue(this);
+    //    if (value != null)
+    //    {
+    //      if (value is string strValue)
+    //      {
+    //        if (!string.IsNullOrEmpty(strValue))
+    //          return false;
+    //      }
+    //      else if (value is IEmptyCheckable emptyCheckValue)
+    //      {
+    //        if (!emptyCheckValue.IsEmpty())
+    //          return false;
+    //      }
+    //      else if (value is IEnumerable enumerableValue)
+    //      {
+    //        foreach (var item in enumerableValue)
+    //        {
+    //          if (item != null)
+    //            return false;
+    //        }
+    //      }
+    //      else
+    //        return false;
+    //    }
+    //  }
+    //}
+    //return true;
   }
 
   /// <summary>

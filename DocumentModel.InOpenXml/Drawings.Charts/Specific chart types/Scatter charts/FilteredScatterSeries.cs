@@ -18,7 +18,7 @@ public partial class FilteredScatterSeries: ModelElement<DXO13DC.FilteredScatter
   [OpenXmlType(typeof(DXO13DC.ScatterChartSeries))]
   public ScatterChartSeries? ScatterChartSeries
   {
-    get => GetElement<ScatterChartSeries, DXO13DC.ScatterChartSeries>(ref _ScatterChartSeries, GetBackstageObject());
+    get => GetElement(ref _ScatterChartSeries, GetBackstageObject(), typeof(DXO13DC.ScatterChartSeries));
     set => SetProperty(ref _ScatterChartSeries, value);
   }
   private ScatterChartSeries? _ScatterChartSeries;

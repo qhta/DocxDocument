@@ -35,7 +35,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
   [OpenXmlElement(typeof(DXO10D.BrightnessContrast))]
   public BrightnessContrast? BrightnessContrast
   {
-    get => GetElement<BrightnessContrast?, DXO10D.BrightnessContrast>(ref _BrightnessContrast, GetBackstageObject());
+    get => GetElement(ref _BrightnessContrast, GetBackstageObject(), typeof(DXO10D.BrightnessContrast));
     set => SetProperty(ref _BrightnessContrast, value);
   }
   private BrightnessContrast? _BrightnessContrast;
@@ -47,7 +47,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
   [OpenXmlElement(typeof(DXO10D.ImageEffect))]
   public ImageEffect? ImageEffect
   {
-    get => GetElement<ImageEffect?, DXO10D.ImageEffect>(ref _ImageEffect, GetBackstageObject());
+    get => GetElement(ref _ImageEffect, GetBackstageObject(), typeof(DXO10D.ImageEffect));
     set => SetProperty(ref _ImageEffect, value);
   }
   private ImageEffect? _ImageEffect;
@@ -59,7 +59,7 @@ public partial class ImageProperties: ModelElement<DXO10D.ImageProperties>
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList?, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

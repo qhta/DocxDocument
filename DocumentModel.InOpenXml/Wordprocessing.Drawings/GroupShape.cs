@@ -28,7 +28,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.Shape))]
   public WordprocessingShape? WordprocessingShape
   {
-    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageObject());
+    get => GetElement(ref _WordprocessingShape, GetBackstageObject(), typeof(DXD.Shape));
     set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
@@ -40,7 +40,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? ChildGroupShape
   {
-    get => GetElement<GroupShape?, DXD.GroupShape>(ref _ChildGroupShape, GetBackstageObject());
+    get => GetElement(ref _ChildGroupShape, GetBackstageObject(), typeof(DXD.GroupShape));
     set => SetProperty(ref _ChildGroupShape, value);
   }
   private GroupShape? _ChildGroupShape;
@@ -52,7 +52,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
+    get => GetElement(ref _GraphicFrame, GetBackstageObject(), typeof(DXD.GraphicFrame));
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -64,7 +64,7 @@ public partial class GroupShape : WordprocessingGroupType<DXO10WDG.GroupShape>, 
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<DMD.OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

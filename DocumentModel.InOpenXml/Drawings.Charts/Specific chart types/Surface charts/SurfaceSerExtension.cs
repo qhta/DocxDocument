@@ -22,7 +22,7 @@ public partial class SurfaceSerExtension : Extension<DXDC.SurfaceSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredSeriesTitle))]
  public FilteredSeriesTitle? FilteredSeriesTitle
  {
-   get => GetElement<FilteredSeriesTitle?, DXO13DC.FilteredSeriesTitle>(ref _FilteredSeriesTitle, GetBackstageObject());
+   get => GetElement(ref _FilteredSeriesTitle, GetBackstageObject(), typeof(DXO13DC.FilteredSeriesTitle));
    set => SetProperty(ref _FilteredSeriesTitle, value);
  }
  private FilteredSeriesTitle? _FilteredSeriesTitle;
@@ -34,7 +34,7 @@ public partial class SurfaceSerExtension : Extension<DXDC.SurfaceSerExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredCategoryTitle))]
  public FilteredCategoryTitle? FilteredCategoryTitle
  {
-   get => GetElement<FilteredCategoryTitle?, DXO13DC.FilteredCategoryTitle>(ref _FilteredCategoryTitle, GetBackstageObject());
+   get => GetElement(ref _FilteredCategoryTitle, GetBackstageObject(), typeof(DXO13DC.FilteredCategoryTitle));
    set => SetProperty(ref _FilteredCategoryTitle, value);
  }
  private FilteredCategoryTitle? _FilteredCategoryTitle;
@@ -46,7 +46,7 @@ public partial class SurfaceSerExtension : Extension<DXDC.SurfaceSerExtension>
   [OpenXmlElement(typeof(DXO13DC.CategoryFilterExceptions))]
  public CategoryFilterExceptions? CategoryFilterExceptions
  {
-   get => GetElement<CategoryFilterExceptions?, DXO13DC.CategoryFilterExceptions>(ref _CategoryFilterExceptions, GetBackstageObject());
+   get => GetElement(ref _CategoryFilterExceptions, GetBackstageObject(), typeof(DXO13DC.CategoryFilterExceptions));
    set => SetProperty(ref _CategoryFilterExceptions, value);
  }
  private CategoryFilterExceptions? _CategoryFilterExceptions;

@@ -39,7 +39,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.NormalText))]
   public bool? NormalText
   {
-    get => GetElement<bool?, DXM.NormalText>(ref _NormalText, GetBackstageObject());
+    get => GetElement(ref _NormalText, GetBackstageObject(), typeof(DXM.NormalText));
     set => SetProperty(ref _NormalText, value);
   }
   private bool? _NormalText;
@@ -51,7 +51,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Script))]
   public RunScript? Script
   {
-    get => GetElement<RunScript?, DXM.Script>(ref _Script, GetBackstageObject());
+    get => GetElement(ref _Script, GetBackstageObject(), typeof(DXM.Script));
     set => SetProperty(ref _Script, value);
   }
   private RunScript? _Script;
@@ -63,7 +63,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Style))]
   public RunStyle? Style
   {
-    get => GetElement<RunStyle?, DXM.Style>(ref _Style, GetBackstageObject());
+    get => GetElement(ref _Style, GetBackstageObject(), typeof(DXM.Style));
     set => SetProperty(ref _Style, value);
   }
   private RunStyle? _Style;
@@ -76,7 +76,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Break))]
   public Break? Break
   {
-    get => GetElement<Break?, DXM.Break>(ref _Break, GetBackstageObject());
+    get => GetElement(ref _Break, GetBackstageObject(), typeof(DXM.Break));
     set => SetProperty(ref _Break, value);
   }
   private Break? _Break;
@@ -91,7 +91,7 @@ public partial class RunProperties: ModelElement<DXM.RunProperties>
   [OpenXmlElement(typeof(DXM.Alignment))]
   public bool? Alignment
   {
-    get => GetElement<bool?, DXM.Alignment>(ref _Alignment, GetBackstageObject());
+    get => GetElement(ref _Alignment, GetBackstageObject(), typeof(DXM.Alignment));
     set => SetProperty(ref _Alignment, value);
   }
   private bool? _Alignment;

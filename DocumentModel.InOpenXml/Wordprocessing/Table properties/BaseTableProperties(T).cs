@@ -37,7 +37,7 @@ public partial class BaseTableProperties<T> : ModelElement<T> where T : DX.OpenX
   [OpenXmlElement(typeof(DXW.TableCellSpacing))]
   public TableCellMargin? DefaultTableCellMargin
   {
-    get => GetElement<TableCellMargin?, DXW.TableCellSpacing>(ref _DefaultTableCellMargin, GetBackstageObject());
+    get => GetElement(ref _DefaultTableCellMargin, GetBackstageObject(), typeof(DXW.TableCellSpacing));
     set => SetProperty(ref _DefaultTableCellMargin, value);
   }
   private TableCellMargin? _DefaultTableCellMargin;

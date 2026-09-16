@@ -19,7 +19,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.TableRowHeight))]
   public HeightMeasure? RowHeight
   {
-    get => GetElement<HeightMeasure?, DXW.TableRowHeight>(ref _RowHeight, GetBackstageObject());
+    get => GetElement(ref _RowHeight, GetBackstageObject(), typeof(DXW.TableRowHeight));
     set => SetProperty(ref _RowHeight, value);
   }
   private HeightMeasure? _RowHeight;
@@ -31,7 +31,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.CantSplit))]
   public bool? CantSplit
   {
-    get => GetElement<bool?, DXW.CantSplit>(ref _CantSplit, GetBackstageObject());
+    get => GetElement(ref _CantSplit, GetBackstageObject(), typeof(DXW.CantSplit));
     set => SetProperty(ref _CantSplit, value);
   }
   private bool? _CantSplit;
@@ -43,7 +43,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.TableHeader))]
   public bool? IsHeader
   {
-    get => GetElement<bool?, DXW.TableHeader>(ref _IsHeader, GetBackstageObject());
+    get => GetElement(ref _IsHeader, GetBackstageObject(), typeof(DXW.TableHeader));
     set => SetProperty(ref _IsHeader, value);
   }
   private bool? _IsHeader;
@@ -55,7 +55,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.Hidden))]
   public TableRowAlignment? RowAlignment
   {
-    get => GetElement<TableRowAlignment?, DXW.Hidden>(ref _RowAlignment, GetBackstageObject());
+    get => GetElement(ref _RowAlignment, GetBackstageObject(), typeof(DXW.Hidden));
     set => SetProperty(ref _RowAlignment, value);
   }
   private TableRowAlignment? _RowAlignment;
@@ -67,7 +67,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.TableCellSpacing))]
   public TableMeasure? CellSpacing
   {
-    get => GetElement<TableMeasure?, DXW.TableCellSpacing>(ref _CellSpacing, GetBackstageObject());
+    get => GetElement(ref _CellSpacing, GetBackstageObject(), typeof(DXW.TableCellSpacing));
     set => SetProperty(ref _CellSpacing, value);
   }
   private TableMeasure? _CellSpacing;
@@ -79,7 +79,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.Hidden))]
   public bool? GlyphHidden
   {
-    get => GetElement<bool?, DXW.Hidden>(ref _GlyphHidden, GetBackstageObject());
+    get => GetElement(ref _GlyphHidden, GetBackstageObject(), typeof(DXW.Hidden));
     set => SetProperty(ref _GlyphHidden, value);
   }
   private bool? _GlyphHidden;
@@ -91,7 +91,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.GridBefore))]
   public Int32? GridBefore
   {
-    get => GetElement<Int32?, DXW.GridBefore>(ref _GridBefore, GetBackstageObject());
+    get => GetElement(ref _GridBefore, GetBackstageObject(), typeof(DXW.GridBefore));
     set => SetProperty(ref _GridBefore, value);
   }
   private Int32? _GridBefore;
@@ -103,7 +103,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.GridAfter))]
   public Int32? GridAfter
   {
-    get => GetElement<Int32?, DXW.GridAfter>(ref _GridAfter, GetBackstageObject());
+    get => GetElement(ref _GridAfter, GetBackstageObject(), typeof(DXW.GridAfter));
     set => SetProperty(ref _GridAfter, value);
   }
   private Int32? _GridAfter;
@@ -115,7 +115,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.WidthBeforeTableRow))]
   public TableMeasure? WidthBefore
   {
-    get => GetElement<TableMeasure?, DXW.WidthBeforeTableRow>(ref _WidthBefore, GetBackstageObject());
+    get => GetElement(ref _WidthBefore, GetBackstageObject(), typeof(DXW.WidthBeforeTableRow));
     set => SetProperty(ref _WidthBefore, value);
   }
   private TableMeasure? _WidthBefore;
@@ -127,7 +127,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.WidthAfterTableRow))]
   public TableMeasure? WidthAfter
   {
-    get => GetElement<TableMeasure?, DXW.WidthAfterTableRow>(ref _WidthAfter, GetBackstageObject());
+    get => GetElement(ref _WidthAfter, GetBackstageObject(), typeof(DXW.WidthAfterTableRow));
     set => SetProperty(ref _WidthAfter, value);
   }
   private TableMeasure? _WidthAfter;
@@ -139,7 +139,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.DivId))]
   public string? DivId
   {
-    get => GetElement<string?, DXW.DivId>(ref _DivId, GetBackstageObject());
+    get => GetElement(ref _DivId, GetBackstageObject(), typeof(DXW.DivId));
     set => SetProperty(ref _DivId, value);
   }
   private string? _DivId;
@@ -151,7 +151,7 @@ public abstract partial class BaseTableRowProperties<T> : ModelElement<T> where 
   [OpenXmlElement(typeof(DXW.ConditionalFormatStyle))]
   public ConditionalFormatFlags? ConditionalFormatStyle
   {
-    get => GetElement<ConditionalFormatFlags?, DXW.ConditionalFormatStyle>(ref _ConditionalFormatStyle, GetBackstageObject());
+    get => GetElement(ref _ConditionalFormatStyle, GetBackstageObject(), typeof(DXW.ConditionalFormatStyle));
     set => SetProperty(ref _ConditionalFormatStyle, value);
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;

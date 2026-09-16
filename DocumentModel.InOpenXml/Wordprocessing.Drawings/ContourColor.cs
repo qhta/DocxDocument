@@ -23,7 +23,7 @@ public partial class ContourColor: ModelElement<DXO10W.ContourColor>
   [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
   public RgbColorHex? RgbColor
   {
-    get => GetElement<RgbColorHex?, DXD.RgbColorModelHex>(ref _RgbColor, GetBackstageObject());
+    get => GetElement(ref _RgbColor, GetBackstageObject(), typeof(DXD.RgbColorModelHex));
     set => SetProperty(ref _RgbColor, value);
   }
   private RgbColorHex? _RgbColor;

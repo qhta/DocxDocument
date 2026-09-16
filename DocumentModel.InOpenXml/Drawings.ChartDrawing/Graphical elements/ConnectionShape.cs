@@ -50,8 +50,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   [OpenXmlElement(typeof(DXDCD.NonVisualConnectorShapeDrawingProperties))]
   public NonVisualConnectorShapeDrawingProperties? NonVisualConnectorShapeDrawingProperties
   {
-    get => GetElement<NonVisualConnectorShapeDrawingProperties, DXDCD.NonVisualConnectorShapeDrawingProperties>(
-      ref _NonVisualConnectorShapeDrawingProperties, GetBackstageObject());
+    get => GetElement(ref _NonVisualConnectorShapeDrawingProperties, GetBackstageObject(), typeof(DXDCD.NonVisualConnectorShapeDrawingProperties));
     set => SetProperty(ref _NonVisualConnectorShapeDrawingProperties, value);
   }
   private NonVisualConnectorShapeDrawingProperties? _NonVisualConnectorShapeDrawingProperties;
@@ -63,7 +62,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
+    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDCD.ShapeProperties));
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -75,7 +74,7 @@ public partial class ConnectionShape: ModelElement<DXDCD.ConnectionShape>
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
-    get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageObject());
+    get => GetElement(ref _Style, GetBackstageObject(), typeof(DXDCD.Style));
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;

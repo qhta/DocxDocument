@@ -42,7 +42,7 @@ public partial class ParagraphMarkRunProperties: BaseParagraphMarkRunProperties<
   [OpenXmlElement(typeof(DXW.ParagraphMarkRunPropertiesChange))]
   public ParagraphMarkRunPropertiesChange? ParagraphMarkRunPropertiesChange 
   {
-    get => GetElement<ParagraphMarkRunPropertiesChange?, DXW.ParagraphMarkRunProperties>(ref _ParagraphMarkRunPropertiesChange, GetBackstageObject());
+    get => GetElement(ref _ParagraphMarkRunPropertiesChange, GetBackstageObject(), typeof(DXW.ParagraphMarkRunProperties));
       set => SetProperty(ref _ParagraphMarkRunPropertiesChange, value);
     }
   private ParagraphMarkRunPropertiesChange? _ParagraphMarkRunPropertiesChange;

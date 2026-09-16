@@ -59,7 +59,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.CustomGeometry))]
   public CustomGeometry? CustomGeometry
   {
-    get => GetElement<CustomGeometry?, DXD.CustomGeometry>(ref _CustomGeometry, GetBackstageObject());
+    get => GetElement(ref _CustomGeometry, GetBackstageObject(), typeof(DXD.CustomGeometry));
     set => SetProperty(ref _CustomGeometry, value);
   }
   private CustomGeometry? _CustomGeometry;
@@ -71,7 +71,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.PresetGeometry))]
   public PresetGeometry? PresetGeometry
   {
-    get => GetElement<PresetGeometry?, DXD.PresetGeometry>(ref _PresetGeometry, GetBackstageObject());
+    get => GetElement(ref _PresetGeometry, GetBackstageObject(), typeof(DXD.PresetGeometry));
     set => SetProperty(ref _PresetGeometry, value);
   }
   private PresetGeometry? _PresetGeometry;
@@ -83,7 +83,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.NoFill))]
   public bool? NoFill
   {
-    get => GetElement<bool?, DXD.NoFill>(ref _NoFill, GetBackstageObject());
+    get => GetElement(ref _NoFill, GetBackstageObject(), typeof(DXD.NoFill));
     set => SetProperty(ref _NoFill, value);
   }
   private bool? _NoFill;
@@ -95,7 +95,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.SolidFill))]
   public SolidFill? SolidFill
   {
-    get => GetElement<SolidFill?, DXD.SolidFill>(ref _SolidFill, GetBackstageObject());
+    get => GetElement(ref _SolidFill, GetBackstageObject(), typeof(DXD.SolidFill));
     set => SetProperty(ref _SolidFill, value);
   }
   private SolidFill? _SolidFill;
@@ -107,7 +107,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.GradientFill))]
   public GradientFill? GradientFill
   {
-    get => GetElement<GradientFill?, DXD.GradientFill>(ref _GradientFill, GetBackstageObject());
+    get => GetElement(ref _GradientFill, GetBackstageObject(), typeof(DXD.GradientFill));
     set => SetProperty(ref _GradientFill, value);
   }
   private GradientFill? _GradientFill;
@@ -119,7 +119,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXDP.BlipFill))]
   public Drawings.BlipFill? BlipFill
   {
-    get => GetElement<Drawings.BlipFill?, DXDP.BlipFill>(ref _BlipFill, GetBackstageObject());
+    get => GetElement(ref _BlipFill, GetBackstageObject(), typeof(DXDP.BlipFill));
     set => SetProperty(ref _BlipFill, value);
   }
   private Drawings.BlipFill? _BlipFill;
@@ -131,7 +131,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.PatternFill))]
   public PatternFill? PatternFill
   {
-    get => GetElement<PatternFill?, DXD.PatternFill>(ref _PatternFill, GetBackstageObject());
+    get => GetElement(ref _PatternFill, GetBackstageObject(), typeof(DXD.PatternFill));
     set => SetProperty(ref _PatternFill, value);
   }
   private PatternFill? _PatternFill;
@@ -143,7 +143,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.GroupFill))]
   public bool? GroupFill
   {
-    get => GetElement<bool?, DXD.GroupFill>(ref _GroupFill, GetBackstageObject());
+    get => GetElement(ref _GroupFill, GetBackstageObject(), typeof(DXD.GroupFill));
     set => SetProperty(ref _GroupFill, value);
   }
   private bool? _GroupFill;
@@ -155,7 +155,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.Outline))]
   public Outline? Outline
   {
-    get => GetElement<Outline?, DXD.Outline>(ref _Outline, GetBackstageObject());
+    get => GetElement(ref _Outline, GetBackstageObject(), typeof(DXD.Outline));
     set => SetProperty(ref _Outline, value);
   }
   private Outline? _Outline;
@@ -167,7 +167,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement<EffectList?, DXD.EffectList>(ref _EffectList, GetBackstageObject());
+    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -179,7 +179,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement<EffectDag?, DXD.EffectDag>(ref _EffectDag, GetBackstageObject());
+    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
@@ -191,7 +191,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => GetElement<Scene3DType?, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
+    get => GetElement(ref _Scene3DType, GetBackstageObject(), typeof(DXD.Scene3DType));
     set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
@@ -203,7 +203,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
-    get => GetElement<Shape3DType?, DXD.Shape3DType>(ref _Shape3DType, GetBackstageObject());
+    get => GetElement(ref _Shape3DType, GetBackstageObject(), typeof(DXD.Shape3DType));
     set => SetProperty(ref _Shape3DType, value);
   }
   private Shape3DType? _Shape3DType;
@@ -215,7 +215,7 @@ public partial class ShapeProperties: ModelElement<DXDP.ShapeProperties>
   [OpenXmlElement(typeof(DXD.ShapePropertiesExtensionList))]
   public ShapePropertiesExtensionList? ShapePropertiesExtensionList
   {
-    get => GetElement<ShapePropertiesExtensionList?, DXD.ShapePropertiesExtensionList>(ref _ShapePropertiesExtensionList, GetBackstageObject());
+    get => GetElement(ref _ShapePropertiesExtensionList, GetBackstageObject(), typeof(DXD.ShapePropertiesExtensionList));
     set => SetProperty(ref _ShapePropertiesExtensionList, value);
   }
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;

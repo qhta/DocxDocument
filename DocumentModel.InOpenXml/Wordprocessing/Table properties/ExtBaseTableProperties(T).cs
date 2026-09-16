@@ -23,7 +23,7 @@ public partial class ExtBaseTableProperties<T> : CurrentTableProperties<T> where
   [OpenXmlElement(typeof(DXW.TablePositionProperties))]
   public TablePositionProperties? TablePositionProperties
   {
-    get => GetElement<TablePositionProperties, DXW.TablePositionProperties>(ref _TablePositionProperties, GetBackstageObject());
+    get => GetElement(ref _TablePositionProperties, GetBackstageObject(), typeof(DXW.TablePositionProperties));
     set => SetProperty(ref _TablePositionProperties, value);
   }
   private TablePositionProperties? _TablePositionProperties;

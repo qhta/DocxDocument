@@ -23,7 +23,7 @@ public partial class OfficeStyleSheetExtension: ModelElement<DXD.OfficeStyleShee
   [OpenXmlElement(typeof(DXO13T.ThemeFamily))]
   public ThemeFamily? ThemeFamily
   {
-    get => GetElement<ThemeFamily?, DXO13T.ThemeFamily>(ref _ThemeFamily, GetBackstageObject());
+    get => GetElement(ref _ThemeFamily, GetBackstageObject(), typeof(DXO13T.ThemeFamily));
     set => SetProperty(ref _ThemeFamily, value);
   }
   private ThemeFamily? _ThemeFamily;

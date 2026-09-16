@@ -50,7 +50,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
-    get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageObject());
+    get => GetElement(ref _LineChartSeries, GetBackstageObject(), typeof(DXDC.LineChartSeries));
     set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeriesList? _LineChartSeries;
@@ -62,7 +62,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -74,7 +74,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageObject());
+    get => GetElement(ref _DropLines, GetBackstageObject(), typeof(DXDC.DropLines));
     set => SetProperty(ref _DropLines, value);
   }
   private DropLines? _DropLines;
@@ -86,7 +86,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
-    get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageObject());
+    get => GetElement(ref _HighLowLines, GetBackstageObject(), typeof(DXDC.HighLowLines));
     set => SetProperty(ref _HighLowLines, value);
   }
   private HighLowLines? _HighLowLines;
@@ -98,7 +98,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
-    get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageObject());
+    get => GetElement(ref _UpDownBars, GetBackstageObject(), typeof(DXDC.UpDownBars));
     set => SetProperty(ref _UpDownBars, value);
   }
   private UpDownBars? _UpDownBars;
@@ -110,7 +110,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.ShowMarker))]
   public bool? ShowMarker
   {
-    get => GetElement<bool?, DXDC.ShowMarker>(ref _ShowMarker, GetBackstageObject());
+    get => GetElement(ref _ShowMarker, GetBackstageObject(), typeof(DXDC.ShowMarker));
     set => SetProperty(ref _ShowMarker, value);
   }
   private bool? _ShowMarker;
@@ -122,7 +122,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Smooth))]
   public bool? Smooth
   {
-    get => GetElement<bool?, DXDC.Smooth>(ref _Smooth, GetBackstageObject());
+    get => GetElement(ref _Smooth, GetBackstageObject(), typeof(DXDC.Smooth));
     set => SetProperty(ref _Smooth, value);
   }
   private bool? _Smooth;
@@ -134,7 +134,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
+    get => GetElement(ref _AxisIds, GetBackstageObject(), typeof(DXDC.AxisId));
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -146,7 +146,7 @@ public partial class LineChart: ModelElement<DXDC.LineChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.LineChartExtensionList))]
   public LineChartExtensionList? LineChartExtensionList
   {
-    get => GetElement<LineChartExtensionList, DXDC.LineChartExtensionList>(ref _LineChartExtensionList, GetBackstageObject());
+    get => GetElement(ref _LineChartExtensionList, GetBackstageObject(), typeof(DXDC.LineChartExtensionList));
     set => SetProperty(ref _LineChartExtensionList, value);
   }
   private LineChartExtensionList? _LineChartExtensionList;

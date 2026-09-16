@@ -60,7 +60,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.BarChartSeries))]
   public BarChartSeriesList? BarChartSeries
   {
-    get => GetElement<BarChartSeriesList, DXDC.BarChartSeries>(ref _BarChartSeries, GetBackstageObject());
+    get => GetElement(ref _BarChartSeries, GetBackstageObject(), typeof(DXDC.BarChartSeries));
     set => SetProperty(ref _BarChartSeries, value);
   }
   private BarChartSeriesList? _BarChartSeries;
@@ -72,7 +72,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -84,7 +84,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.GapWidth))]
   public UInt16? GapWidth
   {
-    get => GetElement<UInt16?, DXDC.GapWidth>(ref _GapWidth, GetBackstageObject());
+    get => GetElement(ref _GapWidth, GetBackstageObject(), typeof(DXDC.GapWidth));
     set => SetProperty(ref _GapWidth, value);
   }
   private UInt16? _GapWidth;
@@ -96,7 +96,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.Overlap))]
   public SByte? Overlap
   {
-    get => GetElement<SByte?, DXDC.Overlap>(ref _Overlap, GetBackstageObject());
+    get => GetElement(ref _Overlap, GetBackstageObject(), typeof(DXDC.Overlap));
     set => SetProperty(ref _Overlap, value);
   }
   private SByte? _Overlap;
@@ -108,7 +108,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.SeriesLines))]
   public SeriesLinesList? SeriesLines
   {
-    get => GetElement<SeriesLinesList, DXDC.SeriesLines>(ref _SeriesLines, GetBackstageObject());
+    get => GetElement(ref _SeriesLines, GetBackstageObject(), typeof(DXDC.SeriesLines));
     set => SetProperty(ref _SeriesLines, value);
   }
   private SeriesLinesList? _SeriesLines;
@@ -120,7 +120,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
+    get => GetElement(ref _AxisIds, GetBackstageObject(), typeof(DXDC.AxisId));
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -132,7 +132,7 @@ public partial class BarChart: ModelElement<DXDC.BarChart>, AbstractChart
   [OpenXmlElement(typeof(DXDC.BarChartExtensionList))]
   public BarChartExtensionList? BarChartExtensionList
   {
-    get => GetElement<BarChartExtensionList, DXDC.BarChartExtensionList>(ref _BarChartExtensionList, GetBackstageObject());
+    get => GetElement(ref _BarChartExtensionList, GetBackstageObject(), typeof(DXDC.BarChartExtensionList));
     set => SetProperty(ref _BarChartExtensionList, value);
   }
   private BarChartExtensionList? _BarChartExtensionList;

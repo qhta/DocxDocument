@@ -38,7 +38,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   [OpenXmlElement(typeof(DXO10W.LinearShadeProperties))]
   public LinearShadeProperties? LinearShadeProperties
   {
-    get => GetElement<LinearShadeProperties?, DXO10W.LinearShadeProperties>(ref _LinearShadeProperties, GetBackstageObject());
+    get => GetElement(ref _LinearShadeProperties, GetBackstageObject(), typeof(DXO10W.LinearShadeProperties));
     set => SetProperty(ref _LinearShadeProperties, value);
   }
   private LinearShadeProperties? _LinearShadeProperties;
@@ -50,7 +50,7 @@ public partial class GradientFillProperties: ModelElement<DXO10W.GradientFillPro
   [OpenXmlElement(typeof(DXO10W.PathShadeProperties))]
   public PathShadeProperties? PathShadeProperties
   {
-    get => GetElement<PathShadeProperties?, DXO10W.PathShadeProperties>(ref _PathShadeProperties, GetBackstageObject());
+    get => GetElement(ref _PathShadeProperties, GetBackstageObject(), typeof(DXO10W.PathShadeProperties));
     set => SetProperty(ref _PathShadeProperties, value);
   }
   private PathShadeProperties? _PathShadeProperties;

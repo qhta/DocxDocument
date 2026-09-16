@@ -50,7 +50,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDCD.Style))]
   public Style? Style
   {
-    get => GetElement<Style, DXDCD.Style>(ref _Style, GetBackstageObject());
+    get => GetElement(ref _Style, GetBackstageObject(), typeof(DXDCD.Style));
     set => SetProperty(ref _Style, value);
   }
   private Style? _Style;
@@ -62,8 +62,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDCD.NonVisualPictureProperties))]
   public NonVisualPictureProperties? NonVisualPictureProperties
   {
-    get => GetElement<NonVisualPictureProperties, DXDCD.NonVisualPictureProperties>(
-      ref _NonVisualPictureProperties, GetBackstageObject());
+    get => GetElement(ref _NonVisualPictureProperties, GetBackstageObject(), typeof(DXDCD.NonVisualPictureProperties));
     set => SetProperty(ref _NonVisualPictureProperties, value);
   }
   private NonVisualPictureProperties? _NonVisualPictureProperties;
@@ -75,7 +74,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDCD.BlipFill))]
   public BlipFill? BlipFill
   {
-    get => GetElement<BlipFill, DXDCD.BlipFill>(ref _BlipFill, GetBackstageObject());
+    get => GetElement(ref _BlipFill, GetBackstageObject(), typeof(DXDCD.BlipFill));
     set => SetProperty(ref _BlipFill, value);
   }
   private BlipFill? _BlipFill;
@@ -87,7 +86,7 @@ public partial class Picture: ModelElement<DXDCD.Picture>, IChildItem<GraphicDat
   [OpenXmlElement(typeof(DXDCD.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties, DXDCD.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
+    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDCD.ShapeProperties));
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;

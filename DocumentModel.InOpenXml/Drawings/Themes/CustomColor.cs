@@ -114,7 +114,7 @@ public partial class CustomColor: ColorHolder<DXD.CustomColor>
   [OpenXmlElement(typeof(DXD.ColorType))]
   public new ColorType? Color
   {
-    get => GetElement<ColorType?, DXD.ColorType>(ref _color, GetBackstageObject());
+    get => GetElement(ref _color, GetBackstageObject(), typeof(DXD.ColorType));
     set => SetProperty(ref _color, value);
   }
   private ColorType? _color;

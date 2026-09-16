@@ -21,7 +21,7 @@ public partial class PtExtension : Extension<DXD.PtExtension>
   [OpenXmlElement(typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetElement<NonVisualDrawingProperties?, DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageObject());
+    get => GetElement(ref _NonVisualDrawingProperties, GetBackstageObject(), typeof(DocumentFormat.OpenXml.Office2010.Drawing.Diagram.NonVisualDrawingProperties));
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;

@@ -14,7 +14,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   [OpenXmlElement(typeof(DXB.First))]
  public string? First
  {
-   get => GetElement<string?, DXB.First>(ref _First, GetBackstageObject());
+   get => GetElement(ref _First, GetBackstageObject(), typeof(DXB.First));
    set => SetProperty(ref _First, value);
  }
  private string? _First;
@@ -26,7 +26,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   [OpenXmlElement(typeof(DXB.Middle))]
  public string? Middle
  {
-   get => GetElement<string?, DXB.Middle>(ref _Middle, GetBackstageObject());
+   get => GetElement(ref _Middle, GetBackstageObject(), typeof(DXB.Middle));
    set => SetProperty(ref _Middle, value);
  }
  private string? _Middle;
@@ -38,7 +38,7 @@ public partial class Contributor : ModelElement<DXB.Person>
   [OpenXmlElement(typeof(DXB.Last))]
  public string? Last
  {
-   get => GetElement<string?, DXB.Last>(ref _Last, GetBackstageObject());
+   get => GetElement(ref _Last, GetBackstageObject(), typeof(DXB.Last));
    set => SetProperty(ref _Last, value);
  }
  private string? _Last;

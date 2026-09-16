@@ -52,7 +52,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape?, DXOD.Shape>(ref _Shape, GetBackstageObject());
+    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXOD.Shape));
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -64,7 +64,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement<GroupShape?, DXOD.GroupShape>(ref _GroupShape, GetBackstageObject());
+    get => GetElement(ref _GroupShape, GetBackstageObject(), typeof(DXOD.GroupShape));
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -76,7 +76,7 @@ public partial class ShapeTree: ModelElement<DXOD.ShapeTree>
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

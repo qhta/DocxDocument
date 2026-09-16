@@ -15,7 +15,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   [OpenXmlElement(typeof(DXO16DCD.Formula))]
   public OpenXmlFormulaElement? Formula
   {
-    get => GetElement<OpenXmlFormulaElement?, DXO16DCD.Formula>(ref _Formula, GetBackstageObject());
+    get => GetElement(ref _Formula, GetBackstageObject(), typeof(DXO16DCD.Formula));
     set => SetProperty(ref _Formula, value);
   }
   private OpenXmlFormulaElement? _Formula;
@@ -27,7 +27,7 @@ public partial class TextData : ModelElement<DXO16DCD.TextData>
   [OpenXmlElement(typeof(DXO16DCD.VXsdstring))]
   public string? VXsdString
   {
-    get => GetElement<string?, DXO16DCD.VXsdstring>(ref _VXsdString, GetBackstageObject());
+    get => GetElement(ref _VXsdString, GetBackstageObject(), typeof(DXO16DCD.VXsdstring));
     set => SetProperty(ref _VXsdString, value);
   }
   private string? _VXsdString;

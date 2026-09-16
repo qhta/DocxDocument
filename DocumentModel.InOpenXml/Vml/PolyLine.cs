@@ -681,7 +681,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.Path))]
   public Path? Path
   {
-    get => GetElement<Path?, DXV.Path>(ref _Path, GetBackstageObject());
+    get => GetElement(ref _Path, GetBackstageObject(), typeof(DXV.Path));
     set => SetProperty(ref _Path, value);
   }
   private Path? _Path;
@@ -693,7 +693,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.Formulas))]
   public Formulas? Formulas
   {
-    get => GetElement<Formulas?, DXV.Formulas>(ref _Formulas, GetBackstageObject());
+    get => GetElement(ref _Formulas, GetBackstageObject(), typeof(DXV.Formulas));
     set => SetProperty(ref _Formulas, value);
   }
   private Formulas? _Formulas;
@@ -705,7 +705,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.ShapeHandles))]
   public ShapeHandles? ShapeHandles
   {
-    get => GetElement<ShapeHandles?, DXV.ShapeHandles>(ref _ShapeHandles, GetBackstageObject());
+    get => GetElement(ref _ShapeHandles, GetBackstageObject(), typeof(DXV.ShapeHandles));
     set => SetProperty(ref _ShapeHandles, value);
   }
   private ShapeHandles? _ShapeHandles;
@@ -717,7 +717,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXV.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXV.Fill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -729,7 +729,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.Stroke))]
   public Stroke? Stroke
   {
-    get => GetElement<Stroke?, DXV.Stroke>(ref _Stroke, GetBackstageObject());
+    get => GetElement(ref _Stroke, GetBackstageObject(), typeof(DXV.Stroke));
     set => SetProperty(ref _Stroke, value);
   }
   private Stroke? _Stroke;
@@ -741,7 +741,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.Shadow))]
   public Shadow? Shadow
   {
-    get => GetElement<Shadow?, DXV.Shadow>(ref _Shadow, GetBackstageObject());
+    get => GetElement(ref _Shadow, GetBackstageObject(), typeof(DXV.Shadow));
     set => SetProperty(ref _Shadow, value);
   }
   private Shadow? _Shadow;
@@ -753,7 +753,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.TextBox))]
   public TextBox? TextBox
   {
-    get => GetElement<TextBox?, DXV.TextBox>(ref _TextBox, GetBackstageObject());
+    get => GetElement(ref _TextBox, GetBackstageObject(), typeof(DXV.TextBox));
     set => SetProperty(ref _TextBox, value);
   }
   private TextBox? _TextBox;
@@ -765,7 +765,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.TextPath))]
   public TextPath? TextPath
   {
-    get => GetElement<TextPath?, DXV.TextPath>(ref _TextPath, GetBackstageObject());
+    get => GetElement(ref _TextPath, GetBackstageObject(), typeof(DXV.TextPath));
     set => SetProperty(ref _TextPath, value);
   }
   private TextPath? _TextPath;
@@ -777,7 +777,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXV.ImageData))]
   public ImageData? ImageData
   {
-    get => GetElement<ImageData?, DXV.ImageData>(ref _ImageData, GetBackstageObject());
+    get => GetElement(ref _ImageData, GetBackstageObject(), typeof(DXV.ImageData));
     set => SetProperty(ref _ImageData, value);
   }
   private ImageData? _ImageData;
@@ -789,7 +789,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.Skew))]
   public Skew? Skew
   {
-    get => GetElement<Skew?, DXVO.Skew>(ref _Skew, GetBackstageObject());
+    get => GetElement(ref _Skew, GetBackstageObject(), typeof(DXVO.Skew));
     set => SetProperty(ref _Skew, value);
   }
   private Skew? _Skew;
@@ -801,7 +801,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.Extrusion))]
   public Extrusion? Extrusion
   {
-    get => GetElement<Extrusion?, DXVO.Extrusion>(ref _Extrusion, GetBackstageObject());
+    get => GetElement(ref _Extrusion, GetBackstageObject(), typeof(DXVO.Extrusion));
     set => SetProperty(ref _Extrusion, value);
   }
   private Extrusion? _Extrusion;
@@ -813,7 +813,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.Callout))]
   public Callout? Callout
   {
-    get => GetElement<Callout?, DXVO.Callout>(ref _Callout, GetBackstageObject());
+    get => GetElement(ref _Callout, GetBackstageObject(), typeof(DXVO.Callout));
     set => SetProperty(ref _Callout, value);
   }
   private Callout? _Callout;
@@ -825,7 +825,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock
   {
-    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageObject());
+    get => GetElement(ref _Lock, GetBackstageObject(), typeof(DXVO.Lock));
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -837,7 +837,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath
   {
-    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageObject());
+    get => GetElement(ref _ClipPath, GetBackstageObject(), typeof(DXVO.ClipPath));
     set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
@@ -849,7 +849,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageObject());
+    get => GetElement(ref _SignatureLine, GetBackstageObject(), typeof(DXO13D.SignatureLine));
     set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
@@ -861,7 +861,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap
   {
-    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageObject());
+    get => GetElement(ref _TextWrap, GetBackstageObject(), typeof(DXVW.TextWrap));
     set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
@@ -873,7 +873,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageObject());
+    get => GetElement(ref _AnchorLock, GetBackstageObject(), typeof(DXVW.AnchorLock));
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
@@ -885,7 +885,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public DMWV.Border? TopBorder
   {
-    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _TopBorder, GetBackstageObject());
+    get => GetElement(ref _TopBorder, GetBackstageObject(), typeof(DXVW.BorderType));
     set => SetProperty(ref _TopBorder, value);
   }
   private DMWV.Border? _TopBorder;
@@ -897,7 +897,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public DMWV.Border? BottomBorder
   {
-    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _BottomBorder, GetBackstageObject());
+    get => GetElement(ref _BottomBorder, GetBackstageObject(), typeof(DXVW.BorderType));
     set => SetProperty(ref _BottomBorder, value);
   }
   private DMWV.Border? _BottomBorder;
@@ -909,7 +909,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public DMWV.Border? LeftBorder
   {
-    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _LeftBorder, GetBackstageObject());
+    get => GetElement(ref _LeftBorder, GetBackstageObject(), typeof(DXVW.BorderType));
     set => SetProperty(ref _LeftBorder, value);
   }
   private DMWV.Border? _LeftBorder;
@@ -921,7 +921,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVW.BorderType))]
   public DMWV.Border? RightBorder
   {
-    get => GetElement<DMWV.Border?, DXVW.BorderType>(ref _RightBorder, GetBackstageObject());
+    get => GetElement(ref _RightBorder, GetBackstageObject(), typeof(DXVW.BorderType));
     set => SetProperty(ref _RightBorder, value);
   }
   private DMWV.Border? _RightBorder;
@@ -933,7 +933,7 @@ public partial class PolyLine: ModelElement<DXV.PolyLine>, IEmbeddedObjectConten
   [OpenXmlElement(typeof(DXVO.Ink))]
   public Ink? Ink
   {
-    get => GetElement<Ink?, DXVO.Ink>(ref _Ink, GetBackstageObject());
+    get => GetElement(ref _Ink, GetBackstageObject(), typeof(DXVO.Ink));
     set => SetProperty(ref _Ink, value);
   }
   private Ink? _Ink;

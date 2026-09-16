@@ -44,7 +44,7 @@ public partial class FillOverlay: ModelElement<DXD.FillOverlay>
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;

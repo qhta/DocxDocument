@@ -27,7 +27,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO10D.CameraTool))]
   public CameraTool? CameraTool
   {
-    get => GetElement<CameraTool?, DXO10D.CameraTool>(ref _CameraTool, GetBackstageObject());
+    get => GetElement(ref _CameraTool, GetBackstageObject(), typeof(DXO10D.CameraTool));
     set => SetProperty(ref _CameraTool, value);
   }
   private CameraTool? _CameraTool;
@@ -39,7 +39,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.SignatureLine))]
   public SignatureLine? SignatureLine
   {
-    get => GetElement<SignatureLine?, DXO13D.SignatureLine>(ref _SignatureLine, GetBackstageObject());
+    get => GetElement(ref _SignatureLine, GetBackstageObject(), typeof(DXO13D.SignatureLine));
     set => SetProperty(ref _SignatureLine, value);
   }
   private SignatureLine? _SignatureLine;
@@ -51,7 +51,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO13D.ObjectProperties))]
   public ObjectProperties? ObjectProperties
   {
-    get => GetElement<ObjectProperties?, DXO13D.ObjectProperties>(ref _ObjectProperties, GetBackstageObject());
+    get => GetElement(ref _ObjectProperties, GetBackstageObject(), typeof(DXO13D.ObjectProperties));
     set => SetProperty(ref _ObjectProperties, value);
   }
   private ObjectProperties? _ObjectProperties;
@@ -63,7 +63,7 @@ public partial class NonVisualPicturePropertiesExtension: ModelElement<DXD.NonVi
   [OpenXmlElement(typeof(DXO21DL.LiveFeedProperties))]
   public LiveFeedProperties? LiveFeedProperties
   {
-    get => GetElement<LiveFeedProperties?, DXO21DL.LiveFeedProperties>(ref _LiveFeedProperties, GetBackstageObject());
+    get => GetElement(ref _LiveFeedProperties, GetBackstageObject(), typeof(DXO21DL.LiveFeedProperties));
     set => SetProperty(ref _LiveFeedProperties, value);
   }
   private LiveFeedProperties? _LiveFeedProperties;

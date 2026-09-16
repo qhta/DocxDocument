@@ -126,7 +126,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellInsertion? CellInsertion
   {
-    get => GetElement<CellInsertion?, DXW.TableCellProperties>(ref _CellInsertion, GetBackstageObject());
+    get => GetElement(ref _CellInsertion, GetBackstageObject(), typeof(DXW.TableCellProperties));
     set => SetProperty(ref _CellInsertion, value);
   }
   private CellInsertion? _CellInsertion;
@@ -138,7 +138,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellDeletion? CellDeletion
   {
-    get => GetElement<CellDeletion?, DXW.TableCellProperties>(ref _CellDeletion, GetBackstageObject());
+    get => GetElement(ref _CellDeletion, GetBackstageObject(), typeof(DXW.TableCellProperties));
     set => SetProperty(ref _CellDeletion, value);
   }
   private CellDeletion? _CellDeletion;
@@ -150,7 +150,7 @@ public partial class CurrentTableCellProperties<T> : BaseTableCellProperties<T> 
   [OpenXmlElement(typeof(DXW.TableCellProperties))]
   public CellMerge? CellMerge
   {
-    get => GetElement<CellMerge?, DXW.TableCellProperties>(ref _CellMerge, GetBackstageObject());
+    get => GetElement(ref _CellMerge, GetBackstageObject(), typeof(DXW.TableCellProperties));
     set => SetProperty(ref _CellMerge, value);
   }
   private CellMerge? _CellMerge;

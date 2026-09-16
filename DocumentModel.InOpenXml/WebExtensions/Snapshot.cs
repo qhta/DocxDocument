@@ -73,7 +73,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaBiLevel))]
   public DMD.AlphaBiLevel? AlphaBiLevel
   {
-    get => GetElement<DMD.AlphaBiLevel?, DXD.AlphaBiLevel>(ref _AlphaBiLevel, GetBackstageObject());
+    get => GetElement(ref _AlphaBiLevel, GetBackstageObject(), typeof(DXD.AlphaBiLevel));
     set => SetProperty(ref _AlphaBiLevel, value);
   }
   private DMD.AlphaBiLevel? _AlphaBiLevel;
@@ -85,7 +85,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaCeiling))]
   public bool? AlphaCeiling
   {
-    get => GetElement<bool?, DXD.AlphaCeiling>(ref _AlphaCeiling, GetBackstageObject());
+    get => GetElement(ref _AlphaCeiling, GetBackstageObject(), typeof(DXD.AlphaCeiling));
     set => SetProperty(ref _AlphaCeiling, value);
   }
   private bool? _AlphaCeiling;
@@ -97,7 +97,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaFloor))]
   public bool? AlphaFloor
   {
-    get => GetElement<bool?, DXD.AlphaFloor>(ref _AlphaFloor, GetBackstageObject());
+    get => GetElement(ref _AlphaFloor, GetBackstageObject(), typeof(DXD.AlphaFloor));
     set => SetProperty(ref _AlphaFloor, value);
   }
   private bool? _AlphaFloor;
@@ -109,7 +109,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaInverse))]
   public DMD.AlphaInverse? AlphaInverse
   {
-    get => GetElement<DMD.AlphaInverse?, DXD.AlphaInverse>(ref _AlphaInverse, GetBackstageObject());
+    get => GetElement(ref _AlphaInverse, GetBackstageObject(), typeof(DXD.AlphaInverse));
     set => SetProperty(ref _AlphaInverse, value);
   }
   private DMD.AlphaInverse? _AlphaInverse;
@@ -121,7 +121,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaModulationEffect))]
   public DMD.AlphaModulationEffect? AlphaModulationEffect
   {
-    get => GetElement<DMD.AlphaModulationEffect?, DXD.AlphaModulationEffect>(ref _AlphaModulationEffect, GetBackstageObject());
+    get => GetElement(ref _AlphaModulationEffect, GetBackstageObject(), typeof(DXD.AlphaModulationEffect));
     set => SetProperty(ref _AlphaModulationEffect, value);
   }
   private DMD.AlphaModulationEffect? _AlphaModulationEffect;
@@ -133,7 +133,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaModulationFixed))]
   public DMD.AlphaModulationFixed? AlphaModulationFixed
   {
-    get => GetElement<DMD.AlphaModulationFixed?, DXD.AlphaModulationFixed>(ref _AlphaModulationFixed, GetBackstageObject());
+    get => GetElement(ref _AlphaModulationFixed, GetBackstageObject(), typeof(DXD.AlphaModulationFixed));
     set => SetProperty(ref _AlphaModulationFixed, value);
   }
   private DMD.AlphaModulationFixed? _AlphaModulationFixed;
@@ -145,7 +145,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.AlphaReplace))]
   public DMD.AlphaReplace? AlphaReplace
   {
-    get => GetElement<DMD.AlphaReplace?, DXD.AlphaReplace>(ref _AlphaReplace, GetBackstageObject());
+    get => GetElement(ref _AlphaReplace, GetBackstageObject(), typeof(DXD.AlphaReplace));
     set => SetProperty(ref _AlphaReplace, value);
   }
   private DMD.AlphaReplace? _AlphaReplace;
@@ -157,7 +157,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.BiLevel))]
   public DMD.BiLevel? BiLevel
   {
-    get => GetElement<DMD.BiLevel?, DXD.BiLevel>(ref _BiLevel, GetBackstageObject());
+    get => GetElement(ref _BiLevel, GetBackstageObject(), typeof(DXD.BiLevel));
     set => SetProperty(ref _BiLevel, value);
   }
   private DMD.BiLevel? _BiLevel;
@@ -169,7 +169,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.Blur))]
   public DMD.Blur? Blur
   {
-    get => GetElement<DMD.Blur?, DXD.Blur>(ref _Blur, GetBackstageObject());
+    get => GetElement(ref _Blur, GetBackstageObject(), typeof(DXD.Blur));
     set => SetProperty(ref _Blur, value);
   }
   private DMD.Blur? _Blur;
@@ -181,7 +181,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.ColorChange))]
   public DMD.ColorChange? ColorChange
   {
-    get => GetElement<DMD.ColorChange?, DXD.ColorChange>(ref _ColorChange, GetBackstageObject());
+    get => GetElement(ref _ColorChange, GetBackstageObject(), typeof(DXD.ColorChange));
     set => SetProperty(ref _ColorChange, value);
   }
   private DMD.ColorChange? _ColorChange;
@@ -193,7 +193,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.ColorReplacement))]
   public DMD.ColorReplacement? ColorReplacement
   {
-    get => GetElement<DMD.ColorReplacement?, DXD.ColorReplacement>(ref _ColorReplacement, GetBackstageObject());
+    get => GetElement(ref _ColorReplacement, GetBackstageObject(), typeof(DXD.ColorReplacement));
     set => SetProperty(ref _ColorReplacement, value);
   }
   private DMD.ColorReplacement? _ColorReplacement;
@@ -205,7 +205,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.Duotone))]
   public DMD.Duotone? Duotone
   {
-    get => GetElement<DMD.Duotone?, DXD.Duotone>(ref _Duotone, GetBackstageObject());
+    get => GetElement(ref _Duotone, GetBackstageObject(), typeof(DXD.Duotone));
     set => SetProperty(ref _Duotone, value);
   }
   private DMD.Duotone? _Duotone;
@@ -217,7 +217,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.FillOverlay))]
   public DMD.FillOverlay? FillOverlay
   {
-    get => GetElement<DMD.FillOverlay?, DXD.FillOverlay>(ref _FillOverlay, GetBackstageObject());
+    get => GetElement(ref _FillOverlay, GetBackstageObject(), typeof(DXD.FillOverlay));
     set => SetProperty(ref _FillOverlay, value);
   }
   private DMD.FillOverlay? _FillOverlay;
@@ -229,7 +229,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.Grayscale))]
   public Boolean? Grayscale
   {
-    get => GetElement<Boolean?, DXD.Grayscale>(ref _Grayscale, GetBackstageObject());
+    get => GetElement(ref _Grayscale, GetBackstageObject(), typeof(DXD.Grayscale));
     set => SetProperty(ref _Grayscale, value);
   }
   private Boolean? _Grayscale;
@@ -241,7 +241,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.Hsl))]
   public DMD.Hsl? Hsl
   {
-    get => GetElement<DMD.Hsl?, DXD.Hsl>(ref _Hsl, GetBackstageObject());
+    get => GetElement(ref _Hsl, GetBackstageObject(), typeof(DXD.Hsl));
     set => SetProperty(ref _Hsl, value);
   }
   private DMD.Hsl? _Hsl;
@@ -253,7 +253,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.LuminanceEffect))]
   public DMD.LuminanceEffect? LuminanceEffect
   {
-    get => GetElement<DMD.LuminanceEffect?, DXD.LuminanceEffect>(ref _LuminanceEffect, GetBackstageObject());
+    get => GetElement(ref _LuminanceEffect, GetBackstageObject(), typeof(DXD.LuminanceEffect));
     set => SetProperty(ref _LuminanceEffect, value);
   }
   private DMD.LuminanceEffect? _LuminanceEffect;
@@ -265,7 +265,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.TintEffect))]
   public DMD.TintEffect? TintEffect
   {
-    get => GetElement<DMD.TintEffect?, DXD.TintEffect>(ref _TintEffect, GetBackstageObject());
+    get => GetElement(ref _TintEffect, GetBackstageObject(), typeof(DXD.TintEffect));
     set => SetProperty(ref _TintEffect, value);
   }
   private DMD.TintEffect? _TintEffect;
@@ -277,7 +277,7 @@ public class Snapshot: ModelElement<DXO13WE.Snapshot>
   [OpenXmlElement(typeof(DXD.BlipExtensionList))]
   public DMD.BlipExtensionList? BlipExtensionList
   {
-    get => GetElement<DMD.BlipExtensionList?, DXD.BlipExtensionList>(ref _BlipExtensionList, GetBackstageObject());
+    get => GetElement(ref _BlipExtensionList, GetBackstageObject(), typeof(DXD.BlipExtensionList));
     set => SetProperty(ref _BlipExtensionList, value);
   }
   private DMD.BlipExtensionList? _BlipExtensionList;

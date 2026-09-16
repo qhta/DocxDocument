@@ -27,7 +27,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXD.NonVisualDrawingProperties))]
   public NonVisualDrawingProperties? NonVisualDrawingProperties
   {
-    get => GetElement<NonVisualDrawingProperties?, DXD.NonVisualDrawingProperties>(ref _NonVisualDrawingProperties, GetBackstageObject());
+    get => GetElement(ref _NonVisualDrawingProperties, GetBackstageObject(), typeof(DXD.NonVisualDrawingProperties));
     set => SetProperty(ref _NonVisualDrawingProperties, value);
   }
   private NonVisualDrawingProperties? _NonVisualDrawingProperties;
@@ -75,7 +75,7 @@ public partial class GraphicFrame: ModelElement<DXD.GraphicFrame>, IOfficeArtExt
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private OfficeArtExtensionList? _OfficeArtExtensionList;

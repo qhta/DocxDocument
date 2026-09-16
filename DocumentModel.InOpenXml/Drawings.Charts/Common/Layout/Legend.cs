@@ -37,7 +37,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.LegendEntry))]
   public LegendEntries? LegendEntries
   {
-    get => GetElement<LegendEntries, DXDC.LegendEntry>(ref _LegendEntries, GetBackstageObject());
+    get => GetElement(ref _LegendEntries, GetBackstageObject(), typeof(DXDC.LegendEntry));
     set => SetProperty(ref _LegendEntries, value);
   }
   private LegendEntries? _LegendEntries;
@@ -49,7 +49,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageObject());
+    get => GetElement(ref _Layout, GetBackstageObject(), typeof(DXDC.Layout));
     set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
@@ -61,7 +61,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.Overlay))]
   public bool? Overlay
   {
-    get => GetElement<bool?, DXDC.Overlay>(ref _Overlay, GetBackstageObject());
+    get => GetElement(ref _Overlay, GetBackstageObject(), typeof(DXDC.Overlay));
     set => SetProperty(ref _Overlay, value);
   }
   private bool? _Overlay;
@@ -73,7 +73,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
   public ChartShapeProperties? ChartShapeProperties
   {
-    get => GetElement<ChartShapeProperties, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject());
+    get => GetElement(ref _ChartShapeProperties, GetBackstageObject(), typeof(DXDC.ChartShapeProperties));
     set => SetProperty(ref _ChartShapeProperties, value);
   }
   private ChartShapeProperties? _ChartShapeProperties;
@@ -85,7 +85,7 @@ public partial class Legend: ModelElement<DXDC.Legend> //: ExtendableElement
   [OpenXmlElement(typeof(DXDC.TextProperties))]
   public TextProperties? TextProperties
   {
-    get => GetElement<TextProperties, DXDC.TextProperties>(ref _TextProperties, GetBackstageObject());
+    get => GetElement(ref _TextProperties, GetBackstageObject(), typeof(DXDC.TextProperties));
     set => SetProperty(ref _TextProperties, value);
   }
   private TextProperties? _TextProperties;

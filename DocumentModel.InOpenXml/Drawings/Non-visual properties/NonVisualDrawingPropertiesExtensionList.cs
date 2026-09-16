@@ -30,7 +30,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO10D.CompatExtension))]
   public CompatExtension? CompatExtension
   {
-    get => GetElement<CompatExtension?, DXO10D.CompatExtension>(ref _CompatExtension, GetBackstageObject());
+    get => GetElement(ref _CompatExtension, GetBackstageObject(), typeof(DXO10D.CompatExtension));
     set => SetProperty(ref _CompatExtension, value);
   }
   private CompatExtension? _CompatExtension;
@@ -42,7 +42,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO13D.BackgroundProperties))]
   public BackgroundProperties? BackgroundProperties
   {
-    get => GetElement<BackgroundProperties?, DXO13D.BackgroundProperties>(ref _BackgroundProperties, GetBackstageObject());
+    get => GetElement(ref _BackgroundProperties, GetBackstageObject(), typeof(DXO13D.BackgroundProperties));
     set => SetProperty(ref _BackgroundProperties, value);
   }
   private BackgroundProperties? _BackgroundProperties;
@@ -54,7 +54,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO16D.CreationId))]
   public CreationId? CreationId
   {
-    get => GetElement<CreationId?, DXO16D.CreationId>(ref _CreationId, GetBackstageObject());
+    get => GetElement(ref _CreationId, GetBackstageObject(), typeof(DXO16D.CreationId));
     set => SetProperty(ref _CreationId, value);
   }
   private CreationId? _CreationId;
@@ -66,7 +66,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO16D.PredecessorDrawingElementReference))]
   public PredecessorDrawingElementReference? PredecessorDrawingElementReference
   {
-    get => GetElement<PredecessorDrawingElementReference?, DXO16D.PredecessorDrawingElementReference>(ref _PredecessorDrawingElementReference, GetBackstageObject());
+    get => GetElement(ref _PredecessorDrawingElementReference, GetBackstageObject(), typeof(DXO16D.PredecessorDrawingElementReference));
     set => SetProperty(ref _PredecessorDrawingElementReference, value);
   }
   private PredecessorDrawingElementReference? _PredecessorDrawingElementReference;
@@ -78,7 +78,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO19D.Decorative))]
   public bool? Decorative
   {
-    get => GetElement<bool?, DXO19D.Decorative>(ref _Decorative, GetBackstageObject());
+    get => GetElement(ref _Decorative, GetBackstageObject(), typeof(DXO19D.Decorative));
     set => SetProperty(ref _Decorative, value);
   }
   private bool? _Decorative;
@@ -90,7 +90,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXO21DDC.ClassificationOutcome))]
   public ClassificationOutcome? ClassificationOutcome
   {
-    get => GetElement<ClassificationOutcome?, DXO21DDC.ClassificationOutcome>(ref _ClassificationOutcome, GetBackstageObject());
+    get => GetElement(ref _ClassificationOutcome, GetBackstageObject(), typeof(DXO21DDC.ClassificationOutcome));
     set => SetProperty(ref _ClassificationOutcome, value);
   }
   private ClassificationOutcome? _ClassificationOutcome;
@@ -102,7 +102,7 @@ public partial class NonVisualDrawingPropertiesExtensionList : ModelElementColle
   [OpenXmlElement(typeof(DXODY21SL.ScriptLink))]
   public ScriptLink? ScriptLink
   {
-    get => GetElement<ScriptLink?, DXODY21SL.ScriptLink>(ref _ScriptLink, GetBackstageObject());
+    get => GetElement(ref _ScriptLink, GetBackstageObject(), typeof(DXODY21SL.ScriptLink));
     set => SetProperty(ref _ScriptLink, value);
   }
   private ScriptLink? _ScriptLink;

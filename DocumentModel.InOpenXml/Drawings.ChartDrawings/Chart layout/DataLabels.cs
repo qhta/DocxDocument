@@ -111,7 +111,7 @@ public partial class DataLabels : ModelElementCollection<DataLabel, DXO16DCD.Dat
   [OpenXmlElement(typeof(DXO16DCD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList?, DXO16DCD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXO16DCD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

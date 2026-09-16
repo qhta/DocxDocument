@@ -65,7 +65,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.Title))]
   public Titles? Titles
   {
-    get => GetElement<Titles, DXDD.Title>(ref _Titles, GetBackstageObject());
+    get => GetElement(ref _Titles, GetBackstageObject(), typeof(DXDD.Title));
     set => SetProperty(ref _Titles, value);
   }
   private Titles? _Titles;
@@ -77,7 +77,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.Description))]
   public Descriptions? Descriptions
   {
-    get => GetElement<Descriptions, DXDD.Description>(ref _Descriptions, GetBackstageObject());
+    get => GetElement(ref _Descriptions, GetBackstageObject(), typeof(DXDD.Description));
     set => SetProperty(ref _Descriptions, value);
   }
   private Descriptions? _Descriptions;
@@ -89,7 +89,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.CategoryList))]
   public CategoryList? CategoryList
   {
-    get => GetElement<CategoryList, DXDD.CategoryList>(ref _CategoryList, GetBackstageObject());
+    get => GetElement(ref _CategoryList, GetBackstageObject(), typeof(DXDD.CategoryList));
     set => SetProperty(ref _CategoryList, value);
   }
   private CategoryList? _CategoryList;
@@ -101,7 +101,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.SampleData))]
   public SampleData? SampleData
   {
-    get => GetElement<SampleData, DXDD.SampleData>(ref _SampleData, GetBackstageObject());
+    get => GetElement(ref _SampleData, GetBackstageObject(), typeof(DXDD.SampleData));
     set => SetProperty(ref _SampleData, value);
   }
   private SampleData? _SampleData;
@@ -113,7 +113,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.StyleData))]
   public StyleData? StyleData
   {
-    get => GetElement<StyleData, DXDD.StyleData>(ref _StyleData, GetBackstageObject());
+    get => GetElement(ref _StyleData, GetBackstageObject(), typeof(DXDD.StyleData));
     set => SetProperty(ref _StyleData, value);
   }
   private StyleData? _StyleData;
@@ -125,7 +125,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.ColorData))]
   public ColorData? ColorData
   {
-    get => GetElement<ColorData, DXDD.ColorData>(ref _ColorData, GetBackstageObject());
+    get => GetElement(ref _ColorData, GetBackstageObject(), typeof(DXDD.ColorData));
     set => SetProperty(ref _ColorData, value);
   }
   private ColorData? _ColorData;
@@ -137,7 +137,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.LayoutNode))]
   public LayoutNode? LayoutNode
   {
-    get => GetElement<LayoutNode, DXDD.LayoutNode>(ref _LayoutNode, GetBackstageObject());
+    get => GetElement(ref _LayoutNode, GetBackstageObject(), typeof(DXDD.LayoutNode));
     set => SetProperty(ref _LayoutNode, value);
   }
   private LayoutNode? _LayoutNode;
@@ -149,7 +149,7 @@ public partial class LayoutDefinition: ModelElement<DXDD.LayoutDefinition>
   [OpenXmlElement(typeof(DXDD.DiagramDefinitionExtensionList))]
   public DiagramDefinitionExtensionList? DiagramDefinitionExtensionList
   {
-    get => GetElement<DiagramDefinitionExtensionList, DXDD.DiagramDefinitionExtensionList>(ref _DiagramDefinitionExtensionList, GetBackstageObject());
+    get => GetElement(ref _DiagramDefinitionExtensionList, GetBackstageObject(), typeof(DXDD.DiagramDefinitionExtensionList));
     set => SetProperty(ref _DiagramDefinitionExtensionList, value);
   }
   private DiagramDefinitionExtensionList? _DiagramDefinitionExtensionList;

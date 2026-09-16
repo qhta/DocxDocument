@@ -50,8 +50,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXDCD.NonVisualGraphicFrameProperties))]
   public NonVisualGraphicFrameProperties? NonVisualGraphicFrameProperties
   {
-    get => GetElement<NonVisualGraphicFrameProperties, DXDCD.NonVisualGraphicFrameProperties>(
-      ref _NonVisualGraphicFrameProperties, GetBackstageObject());
+    get => GetElement(ref _NonVisualGraphicFrameProperties, GetBackstageObject(), typeof(DXDCD.NonVisualGraphicFrameProperties));
     set => SetProperty(ref _NonVisualGraphicFrameProperties, value);
   }
   private NonVisualGraphicFrameProperties? _NonVisualGraphicFrameProperties;
@@ -63,7 +62,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXDCD.Transform))]
   public Transform? Transform
   {
-    get => GetElement<Transform, DXDCD.Transform>(ref _Transform, GetBackstageObject());
+    get => GetElement(ref _Transform, GetBackstageObject(), typeof(DXDCD.Transform));
     set => SetProperty(ref _Transform, value);
   }
   private Transform? _Transform;
@@ -75,7 +74,7 @@ public partial class GraphicFrame: ModelElement<DXDCD.GraphicFrame>
   [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic
   {
-    get => GetElement<Graphic, DXD.Graphic>(ref _Graphic, GetBackstageObject());
+    get => GetElement(ref _Graphic, GetBackstageObject(), typeof(DXD.Graphic));
     set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;

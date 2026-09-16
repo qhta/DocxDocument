@@ -200,7 +200,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.AutoNumberedBullet))]
   public Boolean? AutoNumberedBullet
   {
-    get => GetElement<Boolean?, DXD.AutoNumberedBullet>(ref _AutoNumberedBullet, GetBackstageObject());
+    get => GetElement(ref _AutoNumberedBullet, GetBackstageObject(), typeof(DXD.AutoNumberedBullet));
     set => SetProperty(ref _AutoNumberedBullet, value);
   }
   private Boolean? _AutoNumberedBullet;
@@ -212,7 +212,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletColor))]
   public ColorType? BulletColor
   {
-    get => GetElement<ColorType, DXD.BulletColor>(ref _BulletColor, GetBackstageObject());
+    get => GetElement(ref _BulletColor, GetBackstageObject(), typeof(DXD.BulletColor));
     set => SetProperty(ref _BulletColor, value);
   }
   private ColorType? _BulletColor;
@@ -224,7 +224,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletColorText))]
   public Boolean? BulletColorText
   {
-    get => GetElement<Boolean?, DXD.BulletColorText>(ref _BulletColorText, GetBackstageObject());
+    get => GetElement(ref _BulletColorText, GetBackstageObject(), typeof(DXD.BulletColorText));
     set => SetProperty(ref _BulletColorText, value);
   }
   private Boolean? _BulletColorText;
@@ -236,7 +236,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletFont))]
   public string? BulletFont
   {
-    get => GetElement<string, DXD.BulletFont>(ref _BulletFont, GetBackstageObject());
+    get => GetElement(ref _BulletFont, GetBackstageObject(), typeof(DXD.BulletFont));
     set => SetProperty(ref _BulletFont, value);
   }
   private string? _BulletFont;
@@ -248,7 +248,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletFontText))]
   public Boolean? BulletFontText
   {
-    get => GetElement<Boolean?, DXD.BulletFontText>(ref _BulletFontText, GetBackstageObject());
+    get => GetElement(ref _BulletFontText, GetBackstageObject(), typeof(DXD.BulletFontText));
     set => SetProperty(ref _BulletFontText, value);
   }
   private Boolean? _BulletFontText;
@@ -260,7 +260,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletSizePercentage))]
   public Percentage? BulletSizePercentage
   {
-    get => GetElement<Percentage?, DXD.BulletSizePercentage>(ref _BulletSizePercentage, GetBackstageObject());
+    get => GetElement(ref _BulletSizePercentage, GetBackstageObject(), typeof(DXD.BulletSizePercentage));
     set => SetProperty(ref _BulletSizePercentage, value);
   }
   private Percentage? _BulletSizePercentage;
@@ -272,7 +272,7 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   [OpenXmlElement(typeof(DXD.BulletSizePoints))]
   public CPS? BulletSizePoints
   {
-    get => GetElement<CPS, DXD.BulletSizePoints>(ref _BulletSizePoints, GetBackstageObject());
+    get => GetElement(ref _BulletSizePoints, GetBackstageObject(), typeof(DXD.BulletSizePoints));
     set => SetProperty(ref _BulletSizePoints, value);
   }
   private CPS? _BulletSizePoints;

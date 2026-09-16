@@ -20,7 +20,7 @@ public partial class ScatterChartExtension : Extension<DXDC.ScatterChartExtensio
   [OpenXmlElement(typeof(DXO13DC.FilteredScatterSeries))]
  public FilteredScatterSeries? FilteredScatterSeries
  {
-   get => GetElement<FilteredScatterSeries?, DXO13DC.FilteredScatterSeries>(ref _FilteredScatterSeries, GetBackstageObject());
+   get => GetElement(ref _FilteredScatterSeries, GetBackstageObject(), typeof(DXO13DC.FilteredScatterSeries));
    set => SetProperty(ref _FilteredScatterSeries, value);
  }
  private FilteredScatterSeries? _FilteredScatterSeries;

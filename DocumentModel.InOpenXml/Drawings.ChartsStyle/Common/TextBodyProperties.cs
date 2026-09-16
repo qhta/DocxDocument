@@ -254,7 +254,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.PresetTextWarp))]
   public PresetTextWarp? PresetTextWrap
   {
-    get => GetElement<PresetTextWarp, DXD.PresetTextWarp>(ref _PresetTextWrap, GetBackstageObject());
+    get => GetElement(ref _PresetTextWrap, GetBackstageObject(), typeof(DXD.PresetTextWarp));
     set => SetProperty(ref _PresetTextWrap, value);
   }
   private PresetTextWarp? _PresetTextWrap;
@@ -266,7 +266,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.NoAutoFit))]
   public bool? NoAutoFit
   {
-    get => GetElement<bool?, DXD.NoAutoFit>(ref _NoAutoFit, GetBackstageObject());
+    get => GetElement(ref _NoAutoFit, GetBackstageObject(), typeof(DXD.NoAutoFit));
     set => SetProperty(ref _NoAutoFit, value);
   }
   private bool? _NoAutoFit;
@@ -278,7 +278,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.NormalAutoFit))]
   public NormalAutoFit? NormalAutoFit
   {
-    get => GetElement<NormalAutoFit, DXD.NormalAutoFit>(ref _NormalAutoFit, GetBackstageObject());
+    get => GetElement(ref _NormalAutoFit, GetBackstageObject(), typeof(DXD.NormalAutoFit));
     set => SetProperty(ref _NormalAutoFit, value);
   }
   private NormalAutoFit? _NormalAutoFit;
@@ -290,7 +290,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.ShapeAutoFit))]
   public bool? ShapeAutoFit
   {
-    get => GetElement<bool?, DXD.ShapeAutoFit>(ref _ShapeAutoFit, GetBackstageObject());
+    get => GetElement(ref _ShapeAutoFit, GetBackstageObject(), typeof(DXD.ShapeAutoFit));
     set => SetProperty(ref _ShapeAutoFit, value);
   }
   private bool? _ShapeAutoFit;
@@ -302,7 +302,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
+    get => GetElement(ref _Scene3DType, GetBackstageObject(), typeof(DXD.Scene3DType));
     set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
@@ -314,7 +314,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.Shape3DType))]
   public Shape3DType? Shape3DType
   {
-    get => GetElement<Shape3DType, DXD.Shape3DType>(ref _Shape3DType, GetBackstageObject());
+    get => GetElement(ref _Shape3DType, GetBackstageObject(), typeof(DXD.Shape3DType));
     set => SetProperty(ref _Shape3DType, value);
   }
   private Shape3DType? _Shape3DType;
@@ -326,7 +326,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.FlatText))]
   public FlatText? FlatText
   {
-    get => GetElement<FlatText, DXD.FlatText>(ref _FlatText, GetBackstageObject());
+    get => GetElement(ref _FlatText, GetBackstageObject(), typeof(DXD.FlatText));
     set => SetProperty(ref _FlatText, value);
   }
   private FlatText? _FlatText;
@@ -338,7 +338,7 @@ public partial class TextBodyProperties: ModelElement<DXO13DCS.TextBodyPropertie
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

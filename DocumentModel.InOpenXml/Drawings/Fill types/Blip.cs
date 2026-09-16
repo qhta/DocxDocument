@@ -75,7 +75,7 @@ public partial class Blip : ModelElementWithItems<DXD.Blip>
   [OpenXmlElement(typeof(DXD.BlipExtensionList))]
   public BlipExtensionList? ExtensionList
   {
-    get => GetElement<BlipExtensionList?, DXD.BlipExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.BlipExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private BlipExtensionList? _ExtensionList;

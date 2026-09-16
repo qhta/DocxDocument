@@ -21,7 +21,7 @@ public partial class Surface3DChartExtensionList : ModelElementCollection<Surfac
   [OpenXmlElement(typeof(DXDC.Surface3DChartExtension))]
   public Surface3DChartExtensions? Surface3DChartExtensions
   {
-    get => GetElement<Surface3DChartExtensions?, DXDC.Surface3DChartExtension>(ref _Surface3DChartExtensions, GetBackstageObject());
+    get => GetElement(ref _Surface3DChartExtensions, GetBackstageObject(), typeof(DXDC.Surface3DChartExtension));
     set => SetProperty(ref _Surface3DChartExtensions, value);
   }
   private Surface3DChartExtensions? _Surface3DChartExtensions;

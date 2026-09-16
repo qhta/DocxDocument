@@ -21,7 +21,7 @@ public partial class ConnectorLockingExtension: ModelElement<DXD.ConnectorLockin
   [OpenXmlElement(typeof(DXD.Graphic))]
   public Graphic? Graphic
   {
-    get => GetElement<Graphic?, DXD.Graphic>(ref _Graphic, GetBackstageObject());
+    get => GetElement(ref _Graphic, GetBackstageObject(), typeof(DXD.Graphic));
     set => SetProperty(ref _Graphic, value);
   }
   private Graphic? _Graphic;

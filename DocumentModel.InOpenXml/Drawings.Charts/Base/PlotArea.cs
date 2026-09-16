@@ -42,7 +42,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.Layout))]
   public Layout? Layout
   {
-    get => GetElement<Layout, DXDC.Layout>(ref _Layout, GetBackstageObject());
+    get => GetElement(ref _Layout, GetBackstageObject(), typeof(DXDC.Layout));
     set => SetProperty(ref _Layout, value);
   }
   private Layout? _Layout;
@@ -54,7 +54,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.BarChart))]
   public Charts? Charts
   {
-    get => GetElement<Charts, DXDC.BarChart>(ref _Charts, GetBackstageObject());
+    get => GetElement(ref _Charts, GetBackstageObject(), typeof(DXDC.BarChart));
     set => SetProperty(ref _Charts, value);
   }
   private Charts? _Charts;
@@ -66,7 +66,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DateAxis))]
   public AxisList? Axes
   {
-    get => GetElement<AxisList, DXDC.DateAxis>(ref _Axes, GetBackstageObject());
+    get => GetElement(ref _Axes, GetBackstageObject(), typeof(DXDC.DateAxis));
     set => SetProperty(ref _Axes, value);
   }
   private AxisList? _Axes;
@@ -78,7 +78,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.DataTable))]
   public DataTable? DataTable
   {
-    get => GetElement<DataTable, DXDC.DataTable>(ref _DataTable, GetBackstageObject());
+    get => GetElement(ref _DataTable, GetBackstageObject(), typeof(DXDC.DataTable));
     set => SetProperty(ref _DataTable, value);
   }
   private DataTable? _DataTable;
@@ -90,7 +90,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ShapeProperties))]
   public ShapeProperties? ShapeProperties
   {
-    get => GetElement<ShapeProperties, DXDC.ShapeProperties>(ref _ShapeProperties, GetBackstageObject());
+    get => GetElement(ref _ShapeProperties, GetBackstageObject(), typeof(DXDC.ShapeProperties));
     set => SetProperty(ref _ShapeProperties, value);
   }
   private ShapeProperties? _ShapeProperties;
@@ -102,7 +102,7 @@ public partial class PlotArea: ModelElement<DXDC.PlotArea>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
   public IExtensionList? ExtensionList
   {
-    get => GetElement<IExtensionList, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private IExtensionList? _ExtensionList;

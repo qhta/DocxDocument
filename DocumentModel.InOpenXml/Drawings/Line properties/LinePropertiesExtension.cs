@@ -21,7 +21,7 @@ public partial class LinePropertiesExtension: ModelElement<DXD.LinePropertiesExt
   [OpenXmlElement(typeof(DXO21DSS.LineSketchStyleProperties))]
   public LineSketchStyleProperties? LineSketchStyleProperties
   {
-    get => GetElement<LineSketchStyleProperties?, DXO21DSS.LineSketchStyleProperties>(ref _LineSketchStyleProperties, GetBackstageObject());
+    get => GetElement(ref _LineSketchStyleProperties, GetBackstageObject(), typeof(DXO21DSS.LineSketchStyleProperties));
     set => SetProperty(ref _LineSketchStyleProperties, value);
   }
   private LineSketchStyleProperties? _LineSketchStyleProperties;

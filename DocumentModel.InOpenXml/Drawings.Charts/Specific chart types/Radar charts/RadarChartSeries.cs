@@ -101,7 +101,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageObject());
+    get => GetElement(ref _DataPoints, GetBackstageObject(), typeof(DXDC.DataPoint));
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -113,7 +113,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -125,7 +125,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageObject());
+    get => GetElement(ref _CategoryAxisData, GetBackstageObject(), typeof(DXDC.CategoryAxisData));
     set => SetProperty(ref _CategoryAxisData, value);
   }
   private CategoryAxisData? _CategoryAxisData;
@@ -137,7 +137,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
-    get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageObject());
+    get => GetElement(ref _Values, GetBackstageObject(), typeof(DXDC.Values));
     set => SetProperty(ref _Values, value);
   }
   private Values? _Values;
@@ -149,7 +149,7 @@ public partial class RadarChartSeries: ModelElement<DXDC.RadarChartSeries>
   [OpenXmlElement(typeof(DXDC.RadarSerExtensionList))]
   public RadarSerExtensionList? RadarSerExtensionList
   {
-    get => GetElement<RadarSerExtensionList, DXDC.RadarSerExtensionList>(ref _RadarSerExtensionList, GetBackstageObject());
+    get => GetElement(ref _RadarSerExtensionList, GetBackstageObject(), typeof(DXDC.RadarSerExtensionList));
     set => SetProperty(ref _RadarSerExtensionList, value);
   }
   private RadarSerExtensionList? _RadarSerExtensionList;

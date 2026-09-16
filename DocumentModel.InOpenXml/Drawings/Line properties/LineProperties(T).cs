@@ -72,7 +72,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill?, DXD.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -84,7 +84,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.PresetDash))]
   public PresetLineDash? PresetDash
   {
-    get => GetElement<PresetLineDash?, DXD.PresetDash>(ref _PresetDash, GetBackstageObject());
+    get => GetElement(ref _PresetDash, GetBackstageObject(), typeof(DXD.PresetDash));
     set => SetProperty(ref _PresetDash, value);
   }
   private PresetLineDash? _PresetDash;
@@ -96,7 +96,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.CustomDash))]
   public CustomDash? CustomDash
   {
-    get => GetElement<CustomDash?, DXD.CustomDash>(ref _CustomDash, GetBackstageObject());
+    get => GetElement(ref _CustomDash, GetBackstageObject(), typeof(DXD.CustomDash));
     set => SetProperty(ref _CustomDash, value);
   }
   private CustomDash? _CustomDash;
@@ -107,9 +107,9 @@ where T: DXD.LinePropertiesType
   [DefaultValue(false)]
   [DataMember]
   [OpenXmlElement(typeof(DXD.Round))]
-  public Boolean Round
+  public Boolean? Round
   {
-    get => GetElement<bool?, DXD.Round>(ref _Round, GetBackstageObject()) ?? false;
+    get => GetElement(ref _Round, GetBackstageObject(), typeof(DXD.Round));
     set => SetProperty(ref _Round, value);
   }
   private bool? _Round;
@@ -120,9 +120,9 @@ where T: DXD.LinePropertiesType
   [DefaultValue(false)]
   [DataMember]
   [OpenXmlElement(typeof(DXD.LineJoinBevel))]
-  public Boolean LineJoinBevel
+  public Boolean? LineJoinBevel
   {
-    get => GetElement<bool?, DXD.LineJoinBevel>(ref _LineJoinBevel, GetBackstageObject()) ?? false;
+    get => GetElement(ref _LineJoinBevel, GetBackstageObject(), typeof(DXD.LineJoinBevel));
     set => SetProperty(ref _LineJoinBevel, value);
   }
   private bool? _LineJoinBevel;
@@ -134,7 +134,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.Miter))]
   public Miter? Miter
   {
-    get => GetElement<Miter?, DXD.Miter>(ref _Miter, GetBackstageObject());
+    get => GetElement(ref _Miter, GetBackstageObject(), typeof(DXD.Miter));
     set => SetProperty(ref _Miter, value);
   }
   private Miter? _Miter;
@@ -146,7 +146,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.HeadEnd))]
   public LineEndPropertiesType? HeadEnd
   {
-    get => GetElement<LineEndPropertiesType?, DXD.HeadEnd>(ref _HeadEnd, GetBackstageObject());
+    get => GetElement(ref _HeadEnd, GetBackstageObject(), typeof(DXD.HeadEnd));
     set => SetProperty(ref _HeadEnd, value);
   }
   private LineEndPropertiesType? _HeadEnd;
@@ -158,7 +158,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.TailEnd))]
   public LineEndPropertiesType? TailEnd
   {
-    get => GetElement<LineEndPropertiesType?, DXD.TailEnd>(ref _TailEnd, GetBackstageObject());
+    get => GetElement(ref _TailEnd, GetBackstageObject(), typeof(DXD.TailEnd));
     set => SetProperty(ref _TailEnd, value);
   }
   private LineEndPropertiesType? _TailEnd;
@@ -170,7 +170,7 @@ where T: DXD.LinePropertiesType
   [OpenXmlElement(typeof(DXD.LinePropertiesExtensionList))]
   public LinePropertiesExtensionList? LinePropertiesExtensionList
   {
-    get => GetElement<LinePropertiesExtensionList?, DXD.LinePropertiesExtensionList>(ref _LinePropertiesExtensionList, GetBackstageObject());
+    get => GetElement(ref _LinePropertiesExtensionList, GetBackstageObject(), typeof(DXD.LinePropertiesExtensionList));
     set => SetProperty(ref _LinePropertiesExtensionList, value);
   }
   private LinePropertiesExtensionList? _LinePropertiesExtensionList;

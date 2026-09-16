@@ -103,7 +103,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.DataPoint))]
   public DataPoints? DataPoints
   {
-    get => GetElement<DataPoints, DXDC.DataPoint>(ref _DataPoints, GetBackstageObject());
+    get => GetElement(ref _DataPoints, GetBackstageObject(), typeof(DXDC.DataPoint));
     set => SetProperty(ref _DataPoints, value);
   }
   private DataPoints? _DataPoints;
@@ -115,7 +115,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -127,7 +127,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.CategoryAxisData))]
   public CategoryAxisData? CategoryAxisData
   {
-    get => GetElement<CategoryAxisData, DXDC.CategoryAxisData>(ref _CategoryAxisData, GetBackstageObject());
+    get => GetElement(ref _CategoryAxisData, GetBackstageObject(), typeof(DXDC.CategoryAxisData));
     set => SetProperty(ref _CategoryAxisData, value);
   }
   private CategoryAxisData? _CategoryAxisData;
@@ -139,7 +139,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.Values))]
   public Values? Values
   {
-    get => GetElement<Values, DXDC.Values>(ref _Values, GetBackstageObject());
+    get => GetElement(ref _Values, GetBackstageObject(), typeof(DXDC.Values));
     set => SetProperty(ref _Values, value);
   }
   private Values? _Values;
@@ -151,7 +151,7 @@ public partial class PieChartSeries: ModelElement<DXDC.PieChartSeries>
   [OpenXmlElement(typeof(DXDC.PieSerExtensionList))]
   public PieSerExtensionList? PieSerExtensionList
   {
-    get => GetElement<PieSerExtensionList, DXDC.PieSerExtensionList>(ref _PieSerExtensionList, GetBackstageObject());
+    get => GetElement(ref _PieSerExtensionList, GetBackstageObject(), typeof(DXDC.PieSerExtensionList));
     set => SetProperty(ref _PieSerExtensionList, value);
   }
   private PieSerExtensionList? _PieSerExtensionList;

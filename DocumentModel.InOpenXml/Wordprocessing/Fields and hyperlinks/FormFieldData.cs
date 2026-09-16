@@ -27,7 +27,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.FormFieldName))]
   public string? FormFieldName
   {
-    get => GetElement<string?, DXW.FormFieldName>(ref _FormFieldName, GetBackstageObject());
+    get => GetElement(ref _FormFieldName, GetBackstageObject(), typeof(DXW.FormFieldName));
     set => SetProperty(ref _FormFieldName, value);
   }
   private string? _FormFieldName;
@@ -39,7 +39,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.Enabled))]
   public bool? Enabled
   {
-    get => GetElement<bool?, DXW.Enabled>(ref _Enabled, GetBackstageObject());
+    get => GetElement(ref _Enabled, GetBackstageObject(), typeof(DXW.Enabled));
     set => SetProperty(ref _Enabled, value);
   }
   private bool? _Enabled;
@@ -51,7 +51,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.CalculateOnExit))]
   public bool? CalculateOnExit
   {
-    get => GetElement<bool?, DXW.CalculateOnExit>(ref _CalculateOnExit, GetBackstageObject());
+    get => GetElement(ref _CalculateOnExit, GetBackstageObject(), typeof(DXW.CalculateOnExit));
     set => SetProperty(ref _CalculateOnExit, value);
   }
   private bool? _CalculateOnExit;
@@ -63,7 +63,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.EntryMacro))]
   public string? EntryMacro
   {
-    get => GetElement<string?, DXW.EntryMacro>(ref _EntryMacro, GetBackstageObject());
+    get => GetElement(ref _EntryMacro, GetBackstageObject(), typeof(DXW.EntryMacro));
     set => SetProperty(ref _EntryMacro, value);
   }
   private string? _EntryMacro;
@@ -75,7 +75,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.ExitMacro))]
   public string? ExitMacro
   {
-    get => GetElement<string?, DXW.ExitMacro>(ref _ExitMacro, GetBackstageObject());
+    get => GetElement(ref _ExitMacro, GetBackstageObject(), typeof(DXW.ExitMacro));
     set => SetProperty(ref _ExitMacro, value);
   }
   private string? _ExitMacro;
@@ -87,7 +87,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.HelpText))]
   public HelpText? HelpText
   {
-    get => GetElement<HelpText?, DXW.HelpText>(ref _HelpText, GetBackstageObject());
+    get => GetElement(ref _HelpText, GetBackstageObject(), typeof(DXW.HelpText));
     set => SetProperty(ref _HelpText, value);
   }
   private HelpText? _HelpText;
@@ -99,7 +99,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.StatusText))]
   public StatusText? StatusText
   {
-    get => GetElement<StatusText?, DXW.StatusText>(ref _StatusText, GetBackstageObject());
+    get => GetElement(ref _StatusText, GetBackstageObject(), typeof(DXW.StatusText));
     set => SetProperty(ref _StatusText, value);
   }
   private StatusText? _StatusText;
@@ -111,7 +111,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.CheckBox))]
   public CheckBox? CheckBox
   {
-    get => GetElement<CheckBox?, DXW.CheckBox>(ref _CheckBox, GetBackstageObject());
+    get => GetElement(ref _CheckBox, GetBackstageObject(), typeof(DXW.CheckBox));
     set => SetProperty(ref _CheckBox, value);
   }
   private CheckBox? _CheckBox;
@@ -123,7 +123,7 @@ public partial class FormFieldData : ModelElement<DXW.FormFieldData>
   [OpenXmlElement(typeof(DXW.DropDownListFormField))]
   public DropDownListFormField? DropDownListFormField
   {
-    get => GetElement<DropDownListFormField?, DXW.DropDownListFormField>(ref _DropDownListFormField, GetBackstageObject());
+    get => GetElement(ref _DropDownListFormField, GetBackstageObject(), typeof(DXW.DropDownListFormField));
     set => SetProperty(ref _DropDownListFormField, value);
   }
   private DropDownListFormField? _DropDownListFormField;

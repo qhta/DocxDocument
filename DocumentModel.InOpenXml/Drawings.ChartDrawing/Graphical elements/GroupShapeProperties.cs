@@ -56,7 +56,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.Fill))]
   public Fill? Fill
   {
-    get => GetElement<Fill, DXD.Fill>(ref _Fill, GetBackstageObject());
+    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -68,7 +68,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.EffectList))]
   public EffectList? EffectList
   {
-    get => GetElement<EffectList, DXD.EffectList>(ref _EffectList, GetBackstageObject());
+    get => GetElement(ref _EffectList, GetBackstageObject(), typeof(DXD.EffectList));
     set => SetProperty(ref _EffectList, value);
   }
   private EffectList? _EffectList;
@@ -80,7 +80,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.EffectDag))]
   public EffectDag? EffectDag
   {
-    get => GetElement<EffectDag, DXD.EffectDag>(ref _EffectDag, GetBackstageObject());
+    get => GetElement(ref _EffectDag, GetBackstageObject(), typeof(DXD.EffectDag));
     set => SetProperty(ref _EffectDag, value);
   }
   private EffectDag? _EffectDag;
@@ -92,7 +92,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.Scene3DType))]
   public Scene3DType? Scene3DType
   {
-    get => GetElement<Scene3DType, DXD.Scene3DType>(ref _Scene3DType, GetBackstageObject());
+    get => GetElement(ref _Scene3DType, GetBackstageObject(), typeof(DXD.Scene3DType));
     set => SetProperty(ref _Scene3DType, value);
   }
   private Scene3DType? _Scene3DType;
@@ -104,7 +104,7 @@ public partial class GroupShapeProperties: ModelElement<DXDCD.GroupShapeProperti
   [OpenXmlElement(typeof(DXD.ExtensionList))]
   public ExtensionList? ExtensionList
   {
-    get => GetElement<ExtensionList, DXD.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+    get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXD.ExtensionList));
     set => SetProperty(ref _ExtensionList, value);
   }
   private ExtensionList? _ExtensionList;

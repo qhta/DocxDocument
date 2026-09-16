@@ -47,7 +47,7 @@ public partial class TextBody: ModelElement<DXDD.TextBody>
   [OpenXmlElement(typeof(DXD.Paragraph))]
   public Paragraph? Paragraph
   {
-    get => GetElement<Paragraph, DXD.Paragraph>(ref _Paragraph, GetBackstageObject());
+    get => GetElement(ref _Paragraph, GetBackstageObject(), typeof(DXD.Paragraph));
     set => SetProperty(ref _Paragraph, value);
   }
   private Paragraph? _Paragraph;

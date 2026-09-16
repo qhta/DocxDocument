@@ -27,7 +27,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ErrorDirection))]
  public XlErrorBarDirection? ErrorDirection
  {
-   get => GetElement<XlErrorBarDirection?, DXDC.ErrorDirection>(ref _ErrorDirection, GetBackstageObject());
+   get => GetElement(ref _ErrorDirection, GetBackstageObject(), typeof(DXDC.ErrorDirection));
    set => SetProperty(ref _ErrorDirection, value);
  }
  private XlErrorBarDirection? _ErrorDirection;
@@ -39,7 +39,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ErrorBarType))]
  public XlErrorBarType? ErrorBarType
  {
-   get => GetElement<XlErrorBarType?, DXDC.ErrorBarType>(ref _ErrorBarType, GetBackstageObject());
+   get => GetElement(ref _ErrorBarType, GetBackstageObject(), typeof(DXDC.ErrorBarType));
    set => SetProperty(ref _ErrorBarType, value);
  }
  private XlErrorBarType? _ErrorBarType;
@@ -51,7 +51,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ErrorBarValueType))]
  public ErrorType? ErrorBarValueType
  {
-   get => GetElement<ErrorType?, DXDC.ErrorBarValueType>(ref _ErrorBarValueType, GetBackstageObject());
+   get => GetElement(ref _ErrorBarValueType, GetBackstageObject(), typeof(DXDC.ErrorBarValueType));
    set => SetProperty(ref _ErrorBarValueType, value);
  }
  private ErrorType? _ErrorBarValueType;
@@ -63,7 +63,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.NoEndCap))]
  public bool? NoEndCap
  {
-   get => GetElement<bool?, DXDC.NoEndCap>(ref _NoEndCap, GetBackstageObject());
+   get => GetElement(ref _NoEndCap, GetBackstageObject(), typeof(DXDC.NoEndCap));
    set => SetProperty(ref _NoEndCap, value);
  }
  private bool? _NoEndCap;
@@ -75,7 +75,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.Plus))]
  public Plus? Plus
  {
-   get => GetElement<Plus?, DXDC.Plus>(ref _Plus, GetBackstageObject());
+   get => GetElement(ref _Plus, GetBackstageObject(), typeof(DXDC.Plus));
    set => SetProperty(ref _Plus, value);
  }
  private Plus? _Plus;
@@ -87,7 +87,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.Minus))]
  public Minus? Minus
  {
-   get => GetElement<Minus?, DXDC.Minus>(ref _Minus, GetBackstageObject());
+   get => GetElement(ref _Minus, GetBackstageObject(), typeof(DXDC.Minus));
    set => SetProperty(ref _Minus, value);
  }
  private Minus? _Minus;
@@ -99,7 +99,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ErrorBarValue))]
  public Double? ErrorBarValue
  {
-   get => GetElement<Double?, DXDC.ErrorBarValue>(ref _ErrorBarValue, GetBackstageObject());
+   get => GetElement(ref _ErrorBarValue, GetBackstageObject(), typeof(DXDC.ErrorBarValue));
    set => SetProperty(ref _ErrorBarValue, value);
  }
  private Double? _ErrorBarValue;
@@ -111,7 +111,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ChartShapeProperties))]
  public ChartShapeProperties? ChartShapeProperties
  {
-   get => GetElement<ChartShapeProperties?, DXDC.ChartShapeProperties>(ref _ChartShapeProperties, GetBackstageObject());
+   get => GetElement(ref _ChartShapeProperties, GetBackstageObject(), typeof(DXDC.ChartShapeProperties));
    set => SetProperty(ref _ChartShapeProperties, value);
  }
  private ChartShapeProperties? _ChartShapeProperties;
@@ -123,7 +123,7 @@ public partial class ErrorBars : ModelElement<DXDC.ErrorBars>
   [OpenXmlElement(typeof(DXDC.ExtensionList))]
  public IExtensionList? ExtensionList
  {
-   get => GetElement<IExtensionList?, DXDC.ExtensionList>(ref _ExtensionList, GetBackstageObject());
+   get => GetElement(ref _ExtensionList, GetBackstageObject(), typeof(DXDC.ExtensionList));
    set => SetProperty(ref _ExtensionList, value);
  }
  private IExtensionList? _ExtensionList;

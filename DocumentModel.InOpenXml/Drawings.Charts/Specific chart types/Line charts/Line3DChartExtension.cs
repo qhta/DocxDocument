@@ -20,7 +20,7 @@ public partial class Line3DChartExtension : Extension<DXDC.Line3DChartExtension>
   [OpenXmlElement(typeof(DXO13DC.FilteredLineSeriesExtension))]
  public FilteredLineSeriesExtension? FilteredLineSeriesExtension
  {
-   get => GetElement<FilteredLineSeriesExtension?, DXO13DC.FilteredLineSeriesExtension>(ref _FilteredLineSeriesExtension, GetBackstageObject());
+   get => GetElement(ref _FilteredLineSeriesExtension, GetBackstageObject(), typeof(DXO13DC.FilteredLineSeriesExtension));
    set => SetProperty(ref _FilteredLineSeriesExtension, value);
  }
  private FilteredLineSeriesExtension? _FilteredLineSeriesExtension;

@@ -75,7 +75,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlElement(typeof(DXD.Tile))]
   public Tile? Tile
   {
-    get => GetElement<Tile?, DXD.Tile>(ref _Tile, GetBackstageObject());
+    get => GetElement(ref _Tile, GetBackstageObject(), typeof(DXD.Tile));
     set => SetProperty(ref _Tile, value);
   }
   private Tile? _Tile;
@@ -87,7 +87,7 @@ public partial class BlipFill: ModelElement<DXDP.BlipFill>
   [OpenXmlElement(typeof(DXD.Stretch))]
   public Stretch? Stretch
   {
-    get => GetElement<Stretch?, DXD.Stretch>(ref _Stretch, GetBackstageObject());
+    get => GetElement(ref _Stretch, GetBackstageObject(), typeof(DXD.Stretch));
     set => SetProperty(ref _Stretch, value);
   }
   private Stretch? _Stretch;

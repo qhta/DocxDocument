@@ -26,7 +26,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.LineChartSeries))]
   public LineChartSeriesList? LineChartSeries
   {
-    get => GetElement<LineChartSeriesList, DXDC.LineChartSeries>(ref _LineChartSeries, GetBackstageObject());
+    get => GetElement(ref _LineChartSeries, GetBackstageObject(), typeof(DXDC.LineChartSeries));
     set => SetProperty(ref _LineChartSeries, value);
   }
   private LineChartSeriesList? _LineChartSeries;
@@ -38,7 +38,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.DataLabels))]
   public DataLabels? DataLabels
   {
-    get => GetElement<DataLabels, DXDC.DataLabels>(ref _DataLabels, GetBackstageObject());
+    get => GetElement(ref _DataLabels, GetBackstageObject(), typeof(DXDC.DataLabels));
     set => SetProperty(ref _DataLabels, value);
   }
   private DataLabels? _DataLabels;
@@ -50,7 +50,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.DropLines))]
   public DropLines? DropLines
   {
-    get => GetElement<DropLines, DXDC.DropLines>(ref _DropLines, GetBackstageObject());
+    get => GetElement(ref _DropLines, GetBackstageObject(), typeof(DXDC.DropLines));
     set => SetProperty(ref _DropLines, value);
   }
   private DropLines? _DropLines;
@@ -62,7 +62,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.HighLowLines))]
   public HighLowLines? HighLowLines
   {
-    get => GetElement<HighLowLines, DXDC.HighLowLines>(ref _HighLowLines, GetBackstageObject());
+    get => GetElement(ref _HighLowLines, GetBackstageObject(), typeof(DXDC.HighLowLines));
     set => SetProperty(ref _HighLowLines, value);
   }
   private HighLowLines? _HighLowLines;
@@ -74,7 +74,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.UpDownBars))]
   public UpDownBars? UpDownBars
   {
-    get => GetElement<UpDownBars, DXDC.UpDownBars>(ref _UpDownBars, GetBackstageObject());
+    get => GetElement(ref _UpDownBars, GetBackstageObject(), typeof(DXDC.UpDownBars));
     set => SetProperty(ref _UpDownBars, value);
   }
   private UpDownBars? _UpDownBars;
@@ -86,7 +86,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.AxisId))]
   public AxisIds? AxisIds
   {
-    get => GetElement<AxisIds, DXDC.AxisId>(ref _AxisIds, GetBackstageObject());
+    get => GetElement(ref _AxisIds, GetBackstageObject(), typeof(DXDC.AxisId));
     set => SetProperty(ref _AxisIds, value);
   }
   private AxisIds? _AxisIds;
@@ -98,7 +98,7 @@ public partial class StockChart: ModelElement<DXDC.StockChart>
   [OpenXmlElement(typeof(DXDC.StockChartExtensionList))]
   public StockChartExtensionList? StockChartExtensionList
   {
-    get => GetElement<StockChartExtensionList, DXDC.StockChartExtensionList>(ref _StockChartExtensionList, GetBackstageObject());
+    get => GetElement(ref _StockChartExtensionList, GetBackstageObject(), typeof(DXDC.StockChartExtensionList));
     set => SetProperty(ref _StockChartExtensionList, value);
   }
   private StockChartExtensionList? _StockChartExtensionList;

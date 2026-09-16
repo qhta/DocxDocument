@@ -27,7 +27,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.Shape))]
   public WordprocessingShape? WordprocessingShape
   {
-    get => GetElement<WordprocessingShape?, DXD.Shape>(ref _WordprocessingShape, GetBackstageObject());
+    get => GetElement(ref _WordprocessingShape, GetBackstageObject(), typeof(DXD.Shape));
     set => SetProperty(ref _WordprocessingShape, value);
   }
   private WordprocessingShape? _WordprocessingShape;
@@ -39,7 +39,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.GroupShape))]
   public GroupShape? GroupShape
   {
-    get => GetElement<GroupShape?, DXD.GroupShape>(ref _GroupShape, GetBackstageObject());
+    get => GetElement(ref _GroupShape, GetBackstageObject(), typeof(DXD.GroupShape));
     set => SetProperty(ref _GroupShape, value);
   }
   private GroupShape? _GroupShape;
@@ -51,7 +51,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.GraphicFrame))]
   public GraphicFrame? GraphicFrame
   {
-    get => GetElement<GraphicFrame?, DXD.GraphicFrame>(ref _GraphicFrame, GetBackstageObject());
+    get => GetElement(ref _GraphicFrame, GetBackstageObject(), typeof(DXD.GraphicFrame));
     set => SetProperty(ref _GraphicFrame, value);
   }
   private GraphicFrame? _GraphicFrame;
@@ -63,7 +63,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXD.Picture))]
   public DocumentModel.Drawings.Pictures.Picture? Picture
   {
-    get => GetElement<DocumentModel.Drawings.Pictures.Picture?, DXD.Picture>(ref _Picture, GetBackstageObject());
+    get => GetElement(ref _Picture, GetBackstageObject(), typeof(DXD.Picture));
     set => SetProperty(ref _Picture, value);
   }
   private DocumentModel.Drawings.Pictures.Picture? _Picture;
@@ -75,7 +75,7 @@ public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.Word
   [OpenXmlElement(typeof(DXOD.OfficeArtExtensionList))]
   public DMD.OfficeArtExtensionList? OfficeArtExtensionList
   {
-    get => GetElement<DMD.OfficeArtExtensionList?, DXOD.OfficeArtExtensionList>(ref _OfficeArtExtensionList, GetBackstageObject());
+    get => GetElement(ref _OfficeArtExtensionList, GetBackstageObject(), typeof(DXOD.OfficeArtExtensionList));
     set => SetProperty(ref _OfficeArtExtensionList, value);
   }
   private DMD.OfficeArtExtensionList? _OfficeArtExtensionList;

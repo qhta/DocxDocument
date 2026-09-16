@@ -51,7 +51,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlElement(typeof(DXB.Author))]
   public Contributor? Author
   {
-    get => GetElement<Contributor?, DXB.Author>(ref _Author, GetBackstageObject());
+    get => GetElement(ref _Author, GetBackstageObject(), typeof(DXB.Author));
     set => SetProperty(ref _Author, value);
   }
   private Contributor? _Author;
@@ -63,7 +63,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlElement(typeof(DXB.AuthorList))]
   public Contributors? Authors
   {
-    get => GetElement<Contributors?, DXB.AuthorList>(ref _Authors, GetBackstageObject());
+    get => GetElement(ref _Authors, GetBackstageObject(), typeof(DXB.AuthorList));
     set => SetProperty(ref _Authors, value);
   }
   private Contributors? _Authors;
@@ -75,7 +75,7 @@ public partial class Source: ModelElement<DXB.Source>
   [OpenXmlElement(typeof(DXB.Editor))]
   public Contributors? Editors
   {
-    get => GetElement<Contributors?, DXB.Editor>(ref _Editors, GetBackstageObject());
+    get => GetElement(ref _Editors, GetBackstageObject(), typeof(DXB.Editor));
     set => SetProperty(ref _Editors, value);
   }
   private Contributors? _Editors;
@@ -87,7 +87,7 @@ public partial class Source: ModelElement<DXB.Source>
   //[OpenXmlElement(typeof(DMW.Contributor))]
   //public Contributors? Contributors
   //{
-  //  get => GetElement<Contributors?, DXB.Contributors>(ref _Contributors, GetBackstageObject());
+  //  get => GetElement(ref _Contributors, GetBackstageObject(), typeof(DXB.Contributors));
   //  set => SetProperty(ref _Contributors, value);
   //}
   //private Contributors? _Contributors;

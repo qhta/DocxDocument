@@ -35,7 +35,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlElement(typeof(DXDC.StringPoint))]
   public StringPoints? StringPoints
   {
-    get => GetElement<StringPoints, DXDC.StringPoint>(ref _StringPoints, GetBackstageObject());
+    get => GetElement(ref _StringPoints, GetBackstageObject(), typeof(DXDC.StringPoint));
     set => SetProperty(ref _StringPoints, value);
   }
   private StringPoints? _StringPoints;
@@ -47,7 +47,7 @@ public partial class StringCache: ModelElement<DXDC.StringCache>
   [OpenXmlElement(typeof(DXDC.StrDataExtensionList))]
   public StrDataExtension? StrDataExtension
   {
-    get => GetElement<StrDataExtension, DXDC.StrDataExtensionList>(ref _StrDataExtension, GetBackstageObject());
+    get => GetElement(ref _StrDataExtension, GetBackstageObject(), typeof(DXDC.StrDataExtensionList));
     set => SetProperty(ref _StrDataExtension, value);
   }
   private StrDataExtension? _StrDataExtension;

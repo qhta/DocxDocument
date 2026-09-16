@@ -29,7 +29,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
   [OpenXmlElement(typeof(DXDC.CrossBetween))]
  public CrossBetween? CrossBetween
  {
-   get => GetElement<CrossBetween?, DXDC.CrossBetween>(ref _CrossBetween, GetBackstageObject());
+   get => GetElement(ref _CrossBetween, GetBackstageObject(), typeof(DXDC.CrossBetween));
    set => SetProperty(ref _CrossBetween, value);
  }
  private CrossBetween? _CrossBetween;
@@ -41,7 +41,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
   [OpenXmlElement(typeof(DXDC.MajorUnit))]
  public Double? MajorUnit
  {
-   get => GetElement<Double?, DXDC.MajorUnit>(ref _MajorUnit, GetBackstageObject());
+   get => GetElement(ref _MajorUnit, GetBackstageObject(), typeof(DXDC.MajorUnit));
    set => SetProperty(ref _MajorUnit, value);
  }
  private Double? _MajorUnit;
@@ -53,7 +53,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
   [OpenXmlElement(typeof(DXDC.MinorUnit))]
  public Double? MinorUnit
  {
-   get => GetElement<Double?, DXDC.MinorUnit>(ref _MinorUnit, GetBackstageObject());
+   get => GetElement(ref _MinorUnit, GetBackstageObject(), typeof(DXDC.MinorUnit));
    set => SetProperty(ref _MinorUnit, value);
  }
  private Double? _MinorUnit;
@@ -65,7 +65,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
   [OpenXmlElement(typeof(DXDC.DisplayUnits))]
  public DisplayUnits? DisplayUnits
  {
-   get => GetElement<DisplayUnits?, DXDC.DisplayUnits>(ref _DisplayUnits, GetBackstageObject());
+   get => GetElement(ref _DisplayUnits, GetBackstageObject(), typeof(DXDC.DisplayUnits));
    set => SetProperty(ref _DisplayUnits, value);
  }
  private DisplayUnits? _DisplayUnits;
@@ -77,7 +77,7 @@ public partial class ValueAxis : AbstractAxis<DXDC.ValueAxis>
   [OpenXmlElement(typeof(DXDC.ValAxExtensionList))]
  public ValAxExtensionList? ValAxExtensionList
  {
-   get => GetElement<ValAxExtensionList?, DXDC.ValAxExtensionList>(ref _ValAxExtensionList, GetBackstageObject());
+   get => GetElement(ref _ValAxExtensionList, GetBackstageObject(), typeof(DXDC.ValAxExtensionList));
    set => SetProperty(ref _ValAxExtensionList, value);
  }
  private ValAxExtensionList? _ValAxExtensionList;

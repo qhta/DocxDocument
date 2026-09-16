@@ -450,7 +450,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Group))]
   public Group? ChildGroup
   {
-    get => GetElement<Group?, DXV.Group>(ref _ChildGroup, GetBackstageObject());
+    get => GetElement(ref _ChildGroup, GetBackstageObject(), typeof(DXV.Group));
     set => SetProperty(ref _ChildGroup, value);
   }
   private Group? _ChildGroup;
@@ -462,7 +462,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Shape))]
   public Shape? Shape
   {
-    get => GetElement<Shape?, DXV.Shape>(ref _Shape, GetBackstageObject());
+    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXV.Shape));
     set => SetProperty(ref _Shape, value);
   }
   private Shape? _Shape;
@@ -474,7 +474,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Shapetype))]
   public ShapeType? ShapeType
   {
-    get => GetElement<ShapeType?, DXV.Shapetype>(ref _ShapeType, GetBackstageObject());
+    get => GetElement(ref _ShapeType, GetBackstageObject(), typeof(DXV.Shapetype));
     set => SetProperty(ref _ShapeType, value);
   }
   private ShapeType? _ShapeType;
@@ -486,7 +486,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Arc))]
   public Arc? Arc
   {
-    get => GetElement<Arc?, DXV.Arc>(ref _Arc, GetBackstageObject());
+    get => GetElement(ref _Arc, GetBackstageObject(), typeof(DXV.Arc));
     set => SetProperty(ref _Arc, value);
   }
   private Arc? _Arc;
@@ -498,7 +498,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Curve))]
   public Curve? Curve
   {
-    get => GetElement<Curve?, DXV.Curve>(ref _Curve, GetBackstageObject());
+    get => GetElement(ref _Curve, GetBackstageObject(), typeof(DXV.Curve));
     set => SetProperty(ref _Curve, value);
   }
   private Curve? _Curve;
@@ -510,7 +510,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.ImageFile))]
   public ImageFile? ImageFile
   {
-    get => GetElement<ImageFile?, DXV.ImageFile>(ref _ImageFile, GetBackstageObject());
+    get => GetElement(ref _ImageFile, GetBackstageObject(), typeof(DXV.ImageFile));
     set => SetProperty(ref _ImageFile, value);
   }
   private ImageFile? _ImageFile;
@@ -522,7 +522,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Line))]
   public Line? Line
   {
-    get => GetElement<Line?, DXV.Line>(ref _Line, GetBackstageObject());
+    get => GetElement(ref _Line, GetBackstageObject(), typeof(DXV.Line));
     set => SetProperty(ref _Line, value);
   }
   private Line? _Line;
@@ -534,7 +534,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Oval))]
   public Oval? Oval
   {
-    get => GetElement<Oval?, DXV.Oval>(ref _Oval, GetBackstageObject());
+    get => GetElement(ref _Oval, GetBackstageObject(), typeof(DXV.Oval));
     set => SetProperty(ref _Oval, value);
   }
   private Oval? _Oval;
@@ -546,7 +546,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.PolyLine))]
   public PolyLine? PolyLine
   {
-    get => GetElement<PolyLine?, DXV.PolyLine>(ref _PolyLine, GetBackstageObject());
+    get => GetElement(ref _PolyLine, GetBackstageObject(), typeof(DXV.PolyLine));
     set => SetProperty(ref _PolyLine, value);
   }
   private PolyLine? _PolyLine;
@@ -558,7 +558,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.Rectangle))]
   public Rectangle? Rectangle
   {
-    get => GetElement<Rectangle?, DXV.Rectangle>(ref _Rectangle, GetBackstageObject());
+    get => GetElement(ref _Rectangle, GetBackstageObject(), typeof(DXV.Rectangle));
     set => SetProperty(ref _Rectangle, value);
   }
   private Rectangle? _Rectangle;
@@ -570,7 +570,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXV.RoundRectangle))]
   public RoundRectangle? RoundRectangle
   {
-    get => GetElement<RoundRectangle?, DXV.RoundRectangle>(ref _RoundRectangle, GetBackstageObject());
+    get => GetElement(ref _RoundRectangle, GetBackstageObject(), typeof(DXV.RoundRectangle));
     set => SetProperty(ref _RoundRectangle, value);
   }
   private RoundRectangle? _RoundRectangle;
@@ -582,7 +582,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXD.Diagram))]
   public Diagram? Diagram
   {
-    get => GetElement<Diagram?, DXD.Diagram>(ref _Diagram, GetBackstageObject());
+    get => GetElement(ref _Diagram, GetBackstageObject(), typeof(DXD.Diagram));
     set => SetProperty(ref _Diagram, value);
   }
   private Diagram? _Diagram;
@@ -594,7 +594,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXVO.Lock))]
   public Lock? Lock
   {
-    get => GetElement<Lock?, DXVO.Lock>(ref _Lock, GetBackstageObject());
+    get => GetElement(ref _Lock, GetBackstageObject(), typeof(DXVO.Lock));
     set => SetProperty(ref _Lock, value);
   }
   private Lock? _Lock;
@@ -606,7 +606,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXVO.ClipPath))]
   public ClipPath? ClipPath
   {
-    get => GetElement<ClipPath?, DXVO.ClipPath>(ref _ClipPath, GetBackstageObject());
+    get => GetElement(ref _ClipPath, GetBackstageObject(), typeof(DXVO.ClipPath));
     set => SetProperty(ref _ClipPath, value);
   }
   private ClipPath? _ClipPath;
@@ -618,7 +618,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXVW.TextWrap))]
   public TextWrap? TextWrap
   {
-    get => GetElement<TextWrap?, DXVW.TextWrap>(ref _TextWrap, GetBackstageObject());
+    get => GetElement(ref _TextWrap, GetBackstageObject(), typeof(DXVW.TextWrap));
     set => SetProperty(ref _TextWrap, value);
   }
   private TextWrap? _TextWrap;
@@ -630,7 +630,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   [OpenXmlElement(typeof(DXVW.AnchorLock))]
   public bool? AnchorLock
   {
-    get => GetElement<bool?, DXVW.AnchorLock>(ref _AnchorLock, GetBackstageObject());
+    get => GetElement(ref _AnchorLock, GetBackstageObject(), typeof(DXVW.AnchorLock));
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
