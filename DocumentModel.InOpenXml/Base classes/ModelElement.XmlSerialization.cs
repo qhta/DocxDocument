@@ -111,17 +111,39 @@ public partial class ModelElement : IXmlSerializableObject
       var propertyType = property.PropertyType.GetNotNullableType();
       if (property.CanWrite)
       {
-        var value = property.GetValue(this) ?? Activator.CreateInstance(propertyType);
-        if (value is IXmlSerializable xmlSerializable)
+        if (propertyType.IsAbstract)
         {
-          xmlSerializable.ReadXml(reader);
-          property.SetValue(this, value);
+          reader.ReadStartElement();
+          var elementName = reader.LocalName;
+          var prefix = reader.Prefix;
+          var ns = reader.LookupNamespace(prefix);
+          var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
+          var value = Activator.CreateInstance(elementType)!;
+          if (value is IXmlSerializable xmlSerializable)
+          {
+            xmlSerializable.ReadXml(reader);
+            property.SetValue(this, value);
+          }
+          else
+          {
+            reader.Skip();
+          }
+          if (reader.NodeType == XmlNodeType.EndElement && reader.LocalName == propName)
+            reader.ReadEndElement();
         }
         else
         {
-          reader.Skip();
+          var value = property.GetValue(this) ?? Activator.CreateInstance(propertyType);
+          if (value is IXmlSerializable xmlSerializable)
+          {
+            xmlSerializable.ReadXml(reader);
+            property.SetValue(this, value);
+          }
+          else
+          {
+            reader.Skip();
+          }
         }
-
       }
       else
       {
@@ -131,12 +153,6 @@ public partial class ModelElement : IXmlSerializableObject
         else
           reader.Skip();
       }
-      //if (!isEmptyElement)
-      //{
-      //  if (reader.NodeType != XmlNodeType.EndElement || reader.Name != propName)
-      //    throw new XmlException($"Unexpected XML node. Expected end element for '{propName}', but found '{reader.Name}'.");
-      //  reader.ReadEndElement();
-      //}
     }
   }
 
@@ -302,6 +318,7 @@ public partial class ModelElement : IXmlSerializableObject
     }
   }
 
+
   /// <summary>
   /// Writes the properties of the current instance to the specified <see cref="XmlWriter"/> as child elements.
   /// </summary>
@@ -333,7 +350,15 @@ public partial class ModelElement : IXmlSerializableObject
             if (value is IXmlSerializableObject xmlSerializable && xmlSerializable.ShouldSerialize())
             {
               writer.WriteStartElement(elementName);
-              xmlSerializable.WriteXml(writer);
+              if (property.PropertyType.IsAbstract)
+              {
+                var (instanceElementName, elementNamespace) = GetElementNameAndNamespace(value.GetType(), value.GetType().Name);
+                WriteStartElement(writer, instanceElementName, elementNamespace);
+                xmlSerializable.WriteXml(writer);
+                writer.WriteEndElement();
+              }
+              else
+                xmlSerializable.WriteXml(writer);
               writer.WriteEndElement();
             }
           }
@@ -341,6 +366,7 @@ public partial class ModelElement : IXmlSerializableObject
       }
     }
   }
+
 
   /// <summary>
   /// Writes the child elements of the current instance to the specified <see cref="XmlWriter"/>.

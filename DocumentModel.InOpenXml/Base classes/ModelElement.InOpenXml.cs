@@ -81,19 +81,22 @@ public abstract partial class ModelElement
   /// <param name="openXmlTypes">An array of OpenXml types to search for. </param>
   /// <returns>The first element of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
   protected ModelType? GetElement<ModelType>(ref ModelType? field,
-    DX.OpenXmlCompositeElement? openXmlParentElement, params Type[] openXmlTypes)
+    DX.OpenXmlElement? openXmlParentElement, params Type[] openXmlTypes)
   {
     if (field != null)
       return field;
     if (openXmlParentElement == null)
       return default;
 
+    var modelType = typeof(ModelType);
     foreach (var openXmlType in openXmlTypes)
     {
       var openXmlElement = openXmlParentElement.Elements().FirstOrDefault(item => item.GetType() == openXmlType);
       if (openXmlElement != null)
       {
-        var result = OpenXmlModelConverter.ConvertFrom<ModelType>(openXmlElement);
+        if (modelType.IsAbstract)
+          modelType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+        var result = (ModelType?)OpenXmlModelConverter.ConvertFrom(openXmlElement, modelType);
         field = result;
         return result;
       }
@@ -111,7 +114,7 @@ public abstract partial class ModelElement
   /// <param name="openXmlParentElement">Composite element to search for the specified OpenXmlType.</param>
   /// <returns>The collection of elements of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
   protected ModelType? GetElementCollection<ModelType, OpenXmlType>(ref ModelType? field,
-    DX.OpenXmlCompositeElement? openXmlParentElement)
+    DX.OpenXmlElement? openXmlParentElement)
     where OpenXmlType : DX.OpenXmlElement
   {
     if (field != null)
@@ -167,7 +170,30 @@ public abstract partial class ModelElement
     {
       var valValue = valProperty.GetValue(openXmlElement);
       if (valValue != null)
-        return GetProperty<ModelType>(ref field, valValue);
+        return GetProperty(ref field, valValue);
+    }
+    return null;
+  }
+
+  /// <summary>
+  /// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
+  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
+  {
+    if (openXmlElement == null)
+      return null;
+
+    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+    if (valProperty != null)
+    {
+      var valValue = valProperty.GetValue(openXmlElement);
+      if (valValue != null)
+        return GetProperty(ref field, valValue);
     }
     return null;
   }

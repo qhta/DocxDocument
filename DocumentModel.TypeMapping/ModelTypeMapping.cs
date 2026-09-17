@@ -278,9 +278,9 @@ public static class ModelTypeMapping
       {
         if (modelPropertyInfo.IsSerializable)
         {
-          var openXmlElementAttribute = property.GetCustomAttribute<OpenXmlElementAttribute>();
-          if (openXmlElementAttribute != null)
-            modelPropertyInfo.OpenXmlElementType = openXmlElementAttribute.OpenXmlType;
+          var openXmlElementAttributes = property.GetCustomAttributes<OpenXmlElementAttribute>().ToArray();
+          if (openXmlElementAttributes.Length > 0)
+            modelPropertyInfo.OpenXmlElementTypes = openXmlElementAttributes.Select(attr => attr.OpenXmlType).ToArray();
 
           if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
           {

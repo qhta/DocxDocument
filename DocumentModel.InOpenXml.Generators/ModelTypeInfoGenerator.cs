@@ -101,8 +101,8 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
           source.AppendLine($"        OpenXmlPropertyName = {ToNullableStringLiteral(propertyInfo.OpenXmlPropertyName)},");
         if (propertyInfo.OpenXmlPropertyDirectAccess)
           source.AppendLine($"        OpenXmlPropertyDirectAccess = {ToLowerInvariant(propertyInfo.OpenXmlPropertyDirectAccess)},");
-        if (propertyInfo.OpenXmlElementTypeName != null)
-          source.AppendLine($"        OpenXmlElementTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlElementTypeName)},");
+        if (propertyInfo.OpenXmlElementTypeNames.Length > 0)
+          source.AppendLine($"        OpenXmlElementTypeNames = {ToStringArrayLiteral(propertyInfo.OpenXmlElementTypeNames)},");
         if (propertyInfo.OpenXmlElementCollectionTypeName != null)
           source.AppendLine($"        OpenXmlElementCollectionTypeName = {ToNullableStringLiteral(propertyInfo.OpenXmlElementCollectionTypeName)},");
         if (propertyInfo.OpenXmlItemTypeName != null)
@@ -148,10 +148,18 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("        modelPropertyInfo.IsNotMapped = features.IsNotMapped;");
     source.AppendLine("        modelPropertyInfo.OpenXmlPropertyName = features.OpenXmlPropertyName;");
     source.AppendLine("        modelPropertyInfo.OpenXmlPropertyDirectAccess = features.OpenXmlPropertyDirectAccess;");
-    source.AppendLine("        if (features.OpenXmlElementTypeName != null)");
+    source.AppendLine("        if (features.OpenXmlElementTypeNames.Length > 0)");
     source.AppendLine("        {");
-    source.AppendLine("          var openXmlElementTypeName = features.OpenXmlElementTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? features.OpenXmlElementTypeName.Substring(8) : features.OpenXmlElementTypeName;");
-    source.AppendLine("          modelPropertyInfo.OpenXmlElementType = ResolveType(openXmlElementTypeName, modelType);");
+    source.AppendLine("          var resolvedElementTypes = new global::System.Collections.Generic.List<global::System.Type>(features.OpenXmlElementTypeNames.Length);");
+    source.AppendLine("          foreach (var openXmlElementTypeName in features.OpenXmlElementTypeNames)");
+    source.AppendLine("          {");
+    source.AppendLine("            var normalizedOpenXmlElementTypeName = openXmlElementTypeName.StartsWith(\"global::\", global::System.StringComparison.Ordinal) ? openXmlElementTypeName.Substring(8) : openXmlElementTypeName;");
+    source.AppendLine("            var resolvedElementType = ResolveType(normalizedOpenXmlElementTypeName, modelType);");
+    source.AppendLine("            if (resolvedElementType != null)");
+    source.AppendLine("              resolvedElementTypes.Add(resolvedElementType);");
+    source.AppendLine("          }");
+    source.AppendLine("          if (resolvedElementTypes.Count > 0)");
+    source.AppendLine("            modelPropertyInfo.OpenXmlElementTypes = resolvedElementTypes.ToArray();");
     source.AppendLine("        }");
     source.AppendLine("        if (features.OpenXmlElementCollectionTypeName != null)");
     source.AppendLine("        {");
@@ -225,7 +233,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     source.AppendLine("    public bool IsNotMapped { get; init; }");
     source.AppendLine("    public string? OpenXmlPropertyName { get; init; }");
     source.AppendLine("    public bool OpenXmlPropertyDirectAccess { get; init; }");
-    source.AppendLine("    public string? OpenXmlElementTypeName { get; init; }");
+    source.AppendLine("    public string[] OpenXmlElementTypeNames { get; init; } = global::System.Array.Empty<string>();");
     source.AppendLine("    public string? OpenXmlElementCollectionTypeName { get; init; }");
     source.AppendLine("    public string? OpenXmlItemTypeName { get; init; }");
     source.AppendLine("    public string? XmlName { get; init; }");
@@ -336,7 +344,7 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
       var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
       generated.OpenXmlPropertyName = openXmlPropertyName;
       generated.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
-      generated.OpenXmlElementTypeName = GetOpenXmlElementTypeName(property);
+      generated.OpenXmlElementTypeNames = GetOpenXmlElementTypeNames(property);
       generated.OpenXmlElementCollectionTypeName = GetOpenXmlElementCollectionTypeName(property);
       generated.OpenXmlItemTypeName = GetOpenXmlItemTypeName(property);
 
@@ -682,20 +690,29 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     => TryGetXmlName(property, "System.Xml.Serialization.XmlElementAttribute", "ElementName", out xmlName);
 
   /// <summary>
-  /// Gets the Open XML element type name configured for a property.
+  /// Gets all Open XML element type names configured for a property.
   /// </summary>
   /// <param name="property">The property to inspect.</param>
-  /// <returns>The fully qualified Open XML element type name, or <see langword="null"/> when not configured.</returns>
-  private static string? GetOpenXmlElementTypeName(IPropertySymbol property)
+  /// <returns>The fully qualified Open XML element type names, or an empty array when not configured.</returns>
+  private static string[] GetOpenXmlElementTypeNames(IPropertySymbol property)
   {
-    if (!TryFindPropertyAttribute(property, "DocumentModel.OpenXmlElementAttribute", out var attribute) ||
-        attribute is null || attribute.ConstructorArguments.Length == 0)
-      return null;
+    var typeNames = new List<string>();
 
-    if (attribute.ConstructorArguments[0].Value is ITypeSymbol typeSymbol)
-      return typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+    foreach (var attribute in property.GetAttributes())
+    {
+      if (!IsAttributeMatch(attribute, "DocumentModel.OpenXmlElementAttribute") ||
+          attribute.ConstructorArguments.Length == 0)
+        continue;
 
-    return null;
+      if (attribute.ConstructorArguments[0].Value is ITypeSymbol typeSymbol)
+      {
+        var typeName = typeSymbol.ToDisplayString(SymbolDisplayFormat.FullyQualifiedFormat);
+        if (!string.IsNullOrEmpty(typeName))
+          typeNames.Add(typeName);
+      }
+    }
+
+    return [.. typeNames];
   }
 
   /// <summary>
@@ -1016,6 +1033,14 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     => value.HasValue ? value.Value.ToString() : "null";
 
   /// <summary>
+  /// Converts a sequence of strings to a C# string-array literal representation.
+  /// </summary>
+  /// <param name="values">The string values to convert.</param>
+  /// <returns>A C# string-array literal.</returns>
+  private static string ToStringArrayLiteral(IEnumerable<string> values)
+    => $"[{string.Join(", ", values.Select(ToNullableStringLiteral))}]";
+
+  /// <summary>
   /// Converts a type name to a C# <c>typeof</c> expression literal.
   /// </summary>
   /// <param name="typeName">The fully qualified type name.</param>
@@ -1089,9 +1114,9 @@ public sealed class ModelTypeInfoGenerator : IIncrementalGenerator
     /// </summary>
     public bool OpenXmlPropertyDirectAccess { get; set; }
     /// <summary>
-    /// Gets or sets the Open XML element type name.
+    /// Gets or sets the Open XML element type names.
     /// </summary>
-    public string? OpenXmlElementTypeName { get; set; }
+    public string[] OpenXmlElementTypeNames { get; set; } = [];
     /// <summary>
     /// Gets or sets the Open XML collection element type name.
     /// </summary>

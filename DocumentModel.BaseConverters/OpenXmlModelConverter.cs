@@ -115,6 +115,8 @@ public static partial class OpenXmlModelConverter
     if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
       return result;
 
+    if (modelType.IsAbstract)
+      modelType = OpenXmlElementMapper.GetModelElementType(openXmlType);
     if (ModelTypeMapping.HasDirectAccess(modelType)
         && modelType.GetConstructor([typeof(DX.OpenXmlCompositeElement)]) != null)
     {
@@ -188,7 +190,7 @@ public static partial class OpenXmlModelConverter
         ConvertFromOpenXmlDelegates.TryGetValue(openXmlType, out convertFromOpenXml))
       return (ModelElementType?)convertFromOpenXml(openXmlObject, modelType);
 
-    //if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementType>(openXmlObject, out var result))
+    //if (SimpleValueConverter.TryConvertFrom<ModelElementType, OpenXmlElementTypes>(openXmlObject, out var result))
     //  return result;
 
     object? modelObject = Activator.CreateInstance(modelType)!;
@@ -422,7 +424,7 @@ public static partial class OpenXmlModelConverter
   /// <remarks>This method checks for the presence of an OpenXmlElementAttribute on the specified property. If
   /// the attribute is found, the property is updated using the corresponding OpenXml element type.</remarks>
   /// <param name="modelObject">The object whose property is to be updated with data from the OpenXml element.</param>
-  /// <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementType not null to be processed.</param>
+  /// <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementTypes not null to be processed.</param>
   /// <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
   /// <param name="openXmlType">The type of the OpenXml element being processed.</param>
   /// <param name="modelValue"></param>
@@ -430,10 +432,10 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingElementAttribute
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    if (modelProperty?.OpenXmlElementType != null)
+    if (modelProperty?.OpenXmlElementTypes != null)
     {
       UpdateChildElement(modelObject, modelProperty, (DX.OpenXmlElement)openXmlObject, openXmlType,
-        modelProperty.OpenXmlElementType, modelValue);
+        modelProperty.OpenXmlElementTypes.First(), modelValue);
       return true;
     }
     return false;
@@ -914,9 +916,9 @@ public static partial class OpenXmlModelConverter
   public static bool TryLoadUsingElementAttribute
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject)
   {
-    if (modelProperty?.OpenXmlElementType != null && openXmlObject is DX.OpenXmlCompositeElement compositeElement)
+    if (modelProperty?.OpenXmlElementTypes != null && openXmlObject is DX.OpenXmlCompositeElement compositeElement)
     {
-      LoadChildElement(modelObject, modelProperty, compositeElement, modelProperty.OpenXmlElementType);
+      LoadChildElement(modelObject, modelProperty, compositeElement, modelProperty.OpenXmlElementTypes.First());
       return true;
     }
     return false;

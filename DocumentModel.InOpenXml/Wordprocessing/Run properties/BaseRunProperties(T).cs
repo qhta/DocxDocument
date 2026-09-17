@@ -16,10 +16,10 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   protected BaseRunProperties() : base() { }
 
   /// <summary>
-  /// Initializes a new instance of the BaseRunProperties class with the specified parent element and OpenXmlElementType.
+  /// Initializes a new instance of the BaseRunProperties class with the specified parent element and OpenXmlElementTypes.
   /// </summary>
   /// <param name="parent">The parent ModelElement that contains this element. Can be null if this is a root element.</param>
-  /// <param name="element">The OpenXmlElementType that provides the underlying element for the run properties.</param>
+  /// <param name="element">The OpenXmlElementTypes that provides the underlying element for the run properties.</param>
   protected BaseRunProperties(ModelElement parent, OpenXmlElementType? element) : base(parent, element) { }
 
   #region Common run properties

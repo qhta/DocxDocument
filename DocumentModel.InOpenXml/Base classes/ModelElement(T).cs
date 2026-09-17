@@ -11,7 +11,7 @@ namespace DocumentModel;
 public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   IUpdatableElement, IDirectAccessElement
   where OpenXmlElementType: class
-  //where OpenXmlElementType : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
+  //where OpenXmlElementTypes : DX.OpenXmlElement // this constraint can cause issue with PackageProperties
 {
 
   /// <summary>
@@ -77,8 +77,6 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   /// </summary>
   public override OpenXmlElementType? GetBackstageObject([CallerMemberName] string context = "")
   {
-    //if (this.GetType()== typeof(DocumentModel.Drawings.Point2DType))
-    //  Debug.Assert(true);
     var openXmlElement = base.GetBackstageObject(context) as OpenXmlElementType;
     if (openXmlElement == null)
     {

@@ -39,19 +39,30 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class SolidFill : Fill<DXD.SolidFill>
+public partial class SolidFill : Fill
 {
+  /// <summary>
+  ///  Specifies the OpenXmlElement type for the SolidFill class, which is DXD.SolidFill.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(DXD.SolidFill);
+
   /// <summary>
   ///   RGB Color Model - Percentage Variant.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.SolidFill.RgbColorModelPercentage))]
-  public ColorType? Color
+  [OpenXmlElement(typeof(DXD.HslColor))]
+  [OpenXmlElement(typeof(DXD.PresetColor))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelPercentage))]
+  [OpenXmlElement(typeof(DXD.SchemeColor))]
+  [OpenXmlElement(typeof(DXD.SystemColor))]
+  public Color? Color
   {
-    get => GetProperty(ref _color, GetBackstageObject(), "RgbColorModelPercentage");
+    get => GetElement(ref _color, GetBackstageObject(), 
+      typeof(DXD.HslColor),typeof(DXD.PresetColor),typeof(DXD.RgbColorModelHex),typeof(DXD.RgbColorModelPercentage),typeof(DXD.SchemeColor),typeof(DXD.SystemColor));
     set => SetProperty(ref _color, value);
   }
-  private ColorType? _color;
+  private Color? _color;
 
   ///// <summary>
   ///// Gets or sets the effective color value of the scheme color.

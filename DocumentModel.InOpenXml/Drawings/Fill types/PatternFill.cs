@@ -36,8 +36,13 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class PatternFill: ModelElement<DXD.PatternFill>
+public partial class PatternFill: Fill
 {
+  /// <summary>
+  ///  Specifies the OpenXmlElement type for this PatternFill class.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(DXD.PatternFill);
+
   /// <summary>
   ///   Preset pattern type used for the fill.
   /// </summary>
@@ -45,7 +50,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   [OpenXmlProperty(nameof(DXD.PatternFill.Preset))]
   public PresetPattern? Preset
   {
-    get => GetProperty(ref _Preset, GetBackstageObject()?.Preset);
+    get => GetProperty(ref _Preset, GetBackstageObject(), "Preset");
     set => SetProperty(ref _Preset, value);
   }
   private PresetPattern? _Preset;
@@ -57,7 +62,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   [OpenXmlProperty(nameof(DXD.PatternFill.ForegroundColor))]
   public ForegroundColor? ForegroundColor
   {
-    get => GetProperty(ref _ForegroundColor, GetBackstageObject()?.ForegroundColor);
+    get => GetProperty(ref _ForegroundColor, GetBackstageObject(), "ForegroundColor");
     set => SetProperty(ref _ForegroundColor, value);
   }
   private ForegroundColor? _ForegroundColor;
@@ -69,7 +74,7 @@ public partial class PatternFill: ModelElement<DXD.PatternFill>
   [OpenXmlProperty(nameof(DXD.PatternFill.BackgroundColor))]
   public BackgroundColor? BackgroundColor
   {
-    get => GetProperty(ref _BackgroundColor, GetBackstageObject()?.BackgroundColor);
+    get => GetProperty(ref _BackgroundColor, GetBackstageObject(), "BackgroundColor");
     set => SetProperty(ref _BackgroundColor, value);
   }
   private BackgroundColor? _BackgroundColor;

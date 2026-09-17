@@ -4936,7 +4936,7 @@
             <remarks>This method checks for the presence of an OpenXmlElementAttribute on the specified property. If
             the attribute is found, the property is updated using the corresponding OpenXml element type.</remarks>
             <param name="modelObject">The object whose property is to be updated with data from the OpenXml element.</param>
-            <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementType not null to be processed.</param>
+            <param name="modelProperty">The property of the model object to update. Must have OpenXmlElementTypes not null to be processed.</param>
             <param name="openXmlObject">The OpenXml element containing the data to update the model property.</param>
             <param name="openXmlType">The type of the OpenXml element being processed.</param>
             <param name="modelValue"></param>
@@ -6107,7 +6107,7 @@
         </member>
         <member name="M:DocumentModel.OpenXml.SimpleValueConverter.TryConvertFrom``2(``1,``0@)">
             <summary>
-            Generic method to attempt conversion from an OpenXmlElementType to a ModelElementType. It first checks for null values, then attempts implicit conversion if a base type mapping exists, and finally uses the conversion map to perform the conversion.
+            Generic method to attempt conversion from an OpenXmlElementTypes to a ModelElementType. It first checks for null values, then attempts implicit conversion if a base type mapping exists, and finally uses the conversion map to perform the conversion.
             </summary>
             <typeparam name="ModelElementType"></typeparam>
             <typeparam name="OpenXmlElementType"></typeparam>

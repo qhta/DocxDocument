@@ -152,7 +152,7 @@
             Gets or sets a value indicating whether OpenXml property mapping should use direct access.
             </summary>
         </member>
-        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementType">
+        <member name="P:DocumentModel.ModelPropertyInfo.OpenXmlElementTypes">
             <summary>
             Gets or sets the Type of the <see cref="T:DocumentModel.OpenXmlElementAttribute"/> associated with the model property, if any.
             </summary>

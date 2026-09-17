@@ -4,8 +4,32 @@ namespace DocumentModel.Drawings;
 /// These modifications include tinting, shading, alpha transparency, hue/saturation/luminance adjustments
 /// and so on.
 /// </summary>
-public abstract partial class DrawingsColorBase<T> : AnyColor<T> where T : DX.OpenXmlElement
+public abstract partial class DrawingsColorBase<T> : Color where T : DX.OpenXmlElement
 {
+  /// <summary>
+  ///  Specifies the OpenXmlElementTypes for the GradientFill class.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(T);
+
+  /// <summary>
+  /// Gets or sets the underlying Open XML element that can be updated by this model element.
+  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  /// If null, a new OpenXmlType element is created.
+  /// </summary>
+  public override T? GetBackstageObject([CallerMemberName] string context = "")
+  {
+    var openXmlElement = base.GetBackstageObject(context) as T;
+    if (openXmlElement == null)
+    {
+      var modelItemType = this.GetType();
+      var openXmlItemType = OpenXmlElementType;
+      if (openXmlItemType.IsAbstract)
+        return null;
+      openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
+      base.SetBackstageObject(openXmlElement);
+    }
+    return openXmlElement;
+  }
 
   /// <summary>
   /// Collection of color transformation operations that can be applied to the base color.

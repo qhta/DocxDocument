@@ -104,7 +104,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementAttribute"/> associated with the model property, if any.
   /// </summary>
-  public Type? OpenXmlElementType { [DebuggerStepThrough] get; set; }
+  public Type[]? OpenXmlElementTypes { [DebuggerStepThrough] get; set; }
 
   /// <summary>
   /// Gets or sets the Type of the <see cref="OpenXmlElementCollectionAttribute"/> associated with the model property, if any.

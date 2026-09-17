@@ -34,30 +34,77 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class BlipFill : Fill<DXD.BlipFill>
+public partial class BlipFill : ModelElement<DXD.BlipFill>
 {
   /// <summary>
   /// DPI (dots per inch) setting for the blip fill.
   /// </summary>
-  public UInt32? Dpi { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.BlipFill.Dpi))]
+  public UInt32? Dpi
+  {
+    get => GetProperty(ref _Dpi, GetBackstageObject(), "Dpi");
+    set => SetProperty(ref _Dpi, value);
+  }
+  private UInt32? _Dpi;
+
   /// <summary>
   /// Gets or sets a value indicating whether the fill rotates with the shape.
   /// </summary>
-  public bool? RotateWithShape { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.BlipFill.RotateWithShape))] 
+  public bool? RotateWithShape
+  {
+    get => GetProperty(ref _RotateWithShape, GetBackstageObject(), "RotateWithShape");
+    set => SetProperty(ref _RotateWithShape, value);
+  }
+  private bool? _RotateWithShape;
+
   /// <summary>
   /// Blip (image) used for the fill.
   /// </summary>
-  public Blip? Blip { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.BlipFill.Blip))]
+  public Blip? Blip
+  {
+    get => GetProperty(ref _Blip, GetBackstageObject(), "Blip");
+    set => SetProperty(ref _Blip, value);
+  }
+  private Blip? _Blip;
+
   /// <summary>
   /// Source rectangle, which defines the portion of the image to use.
   /// </summary>
-  public SourceRectangle? SourceRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.BlipFill.SourceRectangle))]
+  public SourceRectangle? SourceRectangle
+  {
+    get => GetProperty(ref _SourceRectangle, GetBackstageObject(), "SourceRectangle");
+    set => SetProperty(ref _SourceRectangle, value);
+  }
+  private SourceRectangle? _SourceRectangle;
+
   /// <summary>
   /// Tile settings for the blip fill.
   /// </summary>
-  public Tile? Tile { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.Tile))]
+  public Tile? Tile
+  {
+    get => GetElement(ref _Tile, GetBackstageObject(), typeof(DXD.Tile));
+    set => SetProperty(ref _Tile, value);
+  }
+  private Tile? _Tile;
+
   /// <summary>
   /// Stretch settings for the blip fill.
   /// </summary>
-  public Stretch? Stretch { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.Stretch))]
+  public Stretch? Stretch 
+  {
+    get => GetElement(ref _Stretch, GetBackstageObject(), typeof(DXD.Stretch));
+    set => SetProperty(ref _Stretch, value);
+  }
+  private Stretch? _Stretch;
 }

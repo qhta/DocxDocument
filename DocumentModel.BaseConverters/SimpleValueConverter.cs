@@ -271,7 +271,7 @@ public static class SimpleValueConverter
   }
 
   /// <summary>
-  /// Generic method to attempt conversion from an OpenXmlElementType to a ModelElementType. It first checks for null values, then attempts implicit conversion if a base type mapping exists, and finally uses the conversion map to perform the conversion.
+  /// Generic method to attempt conversion from an OpenXmlElementTypes to a ModelElementType. It first checks for null values, then attempts implicit conversion if a base type mapping exists, and finally uses the conversion map to perform the conversion.
   /// </summary>
   /// <typeparam name="ModelElementType"></typeparam>
   /// <typeparam name="OpenXmlElementType"></typeparam>

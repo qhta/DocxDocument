@@ -215,8 +215,9 @@ public static partial class EnumTypeConverter
         if (mappedName == null || mappedName == string.Empty)
           mappedName = modelEnumField.Name;
         if (!openXmlEnumProperties.TryGetValue(mappedName, out var openXmlProperty))
-          throw new InvalidOperationException(
-            $"Enum value '{mappedName}' not found in Enum type '{openXmlEnumValuesType.Name}'.");
+          continue;
+          //throw new InvalidOperationException(
+          //  $"Enum value '{mappedName}' not found in Enum type '{openXmlEnumValuesType.Name}'.");
 
         var modelEnumValue = modelEnumField.GetValue(null)!;
         var openXmlEnumValue = openXmlProperty.GetValue(null)!;

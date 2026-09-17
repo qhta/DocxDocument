@@ -33,23 +33,83 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class GradientFill : Fill<DXD.GradientFill>
+public partial class GradientFill : Fill
 {
- /// <summary>
- ///   Tile Flip
- /// </summary>
- public TileFlip? Flip { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
- /// <summary>
- ///   Rotate With Shape
- /// </summary>
- public bool? RotateWithShape { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
- /// <summary>
- ///   Gradient Stop List.
- /// </summary>
- public GradientStopList? GradientStopList { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
- /// <summary>
- /// Relative rectangle coordinates.
- /// </summary>
- public TileRectangle? TileRectangle { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  /// <summary>
+  ///  Specifies the OpenXmlElementTypes for the GradientFill class.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(DXD.GradientFill);
+
+  /// <summary>
+  ///   Tile Flip
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.GradientFill.Flip))]
+  public TileFlip? Flip
+  {
+    get => GetProperty(ref _Flip, GetBackstageObject(), "Flip");
+    set => SetProperty(ref _Flip, value);
+  }
+  private TileFlip? _Flip;
+
+  /// <summary>
+  ///   Rotate With Shape
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.GradientFill.RotateWithShape))]
+  public bool? RotateWithShape
+  {
+    get => GetProperty(ref _RotateWithShape, GetBackstageObject(), "RotateWithShape");
+    set => SetProperty(ref _RotateWithShape, value);
+  }
+  private bool? _RotateWithShape;
+
+  /// <summary>
+  ///   Gradient Stop List.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.GradientFill.GradientStopList))]
+  public GradientStopList? GradientStopList
+  {
+    get => GetProperty(ref _GradientStopList, GetBackstageObject(), "GradientStopList");
+    set => SetProperty(ref _GradientStopList, value);
+  }
+  private GradientStopList? _GradientStopList;
+
+  /// <summary>
+  /// Relative rectangle coordinates.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.TileRectangle))]
+  public TileRectangle? TileRectangle
+  {
+    get => GetElement(ref _TileRectangle, GetBackstageObject(), typeof(DXD.TileRectangle));
+    set => SetProperty(ref _TileRectangle, value);
+  }
+  private TileRectangle? _TileRectangle;
+
+  /// <summary>
+  ///  Specifies the linear gradient fill properties.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.LinearGradientFill))]
+  public LinearGradient? LinearGradient
+  {
+    get => GetElement(ref _LinearGradient, GetBackstageObject(), typeof(DXD.LinearGradientFill));
+    set => SetProperty(ref _LinearGradient, value);
+  }
+  private LinearGradient? _LinearGradient;
+
+  /// <summary>
+  ///  Specifies the path gradient fill properties.
+  /// </summary>
+  [DataMember]
+  [OpenXmlElement(typeof(DXD.PathGradientFill))]
+  public PathGradient? PathGradient
+  {
+    get => GetElement(ref _PathGradient, GetBackstageObject(), typeof(DXD.PathGradientFill));
+    set => SetProperty(ref _PathGradient, value);
+  }
+  private PathGradient? _PathGradient;
 }
 

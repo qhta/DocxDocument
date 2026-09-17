@@ -4,7 +4,8 @@ namespace DocumentModel.Drawings;
 /// </summary>
 [DataContract]
 [XmlRoot("LinearGradientFill", Namespace = "DocumentModel.Drawings")]
-public partial class LinearGradientFill : GradientFill
+[ChildOf(typeof(DMD.GradientFill))]
+public partial class LinearGradient : ModelElement<DXD.LinearGradientFill>
 {
  /// <summary>
  ///   Angle
