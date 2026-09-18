@@ -53,46 +53,46 @@ public partial class PageBorders: ModelElement<DXW.PageBorders>, ISectionPropert
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.TopBorder))]
-  public Border? TopBorder
+  public Border<DXW.TopBorder>? TopBorder
   {
     get => GetProperty(ref _TopBorder, GetBackstageObject()?.TopBorder);
     set => SetProperty(ref _TopBorder, value);
   }
-  private Border? _TopBorder;
+  private Border<DXW.TopBorder>? _TopBorder;
 
   /// <summary>
   /// Left border of the page, specifying the style and appearance of the left edge.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.LeftBorder))]
-  public Border? LeftBorder
+  public Border<DXW.LeftBorder>? LeftBorder
   {
     get => GetProperty(ref _LeftBorder, GetBackstageObject()?.LeftBorder);
     set => SetProperty(ref _LeftBorder, value);
   }
-  private Border? _LeftBorder;
+  private Border<DXW.LeftBorder>? _LeftBorder;
 
   /// <summary>
   /// Bottom border of the page, specifying the style and appearance of the bottom edge.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.BottomBorder))]
-  public Border? BottomBorder
+  public Border<DXW.BottomBorder>? BottomBorder
   {
     get => GetProperty(ref _BottomBorder, GetBackstageObject()?.BottomBorder);
     set => SetProperty(ref _BottomBorder, value);
   }
-  private Border? _BottomBorder;
+  private Border<DXW.BottomBorder>? _BottomBorder;
 
   /// <summary>
   /// Right border of the page, specifying the style and appearance of the right edge.
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXW.PageBorders.RightBorder))]
-  public Border? RightBorder
+  public Border<DXW.RightBorder>? RightBorder
   {
     get => GetProperty(ref _RightBorder, GetBackstageObject()?.RightBorder);
     set => SetProperty(ref _RightBorder, value);
   }
-  private Border? _RightBorder;
+  private Border<DXW.RightBorder>? _RightBorder;
 }

@@ -600,12 +600,12 @@ public abstract partial class BaseRunProperties<OpenXmlElementType> : ModelEleme
   [DataMember]
   [OpenXmlElement(typeof(DXW.Border))]
   [MultiCategory("Effects and Border")]
-  public Border? Border
+  public Border<DXW.Border>? Border
   {
     get => GetElement(ref _Border, GetBackstageObject(), typeof(DXW.Border));
     set => SetProperty(ref _Border, value);
   }
-  private Border? _Border;
+  private Border<DXW.Border>? _Border;
 
   /// <summary>
   /// Animated text effect for the run.
