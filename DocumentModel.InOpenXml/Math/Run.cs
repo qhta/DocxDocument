@@ -68,7 +68,7 @@ namespace DocumentModel.Math;
 [ChildOf(typeof(DMW.RunTrackChangeType))]
 [ChildOf(typeof(DMW.SimpleField))]
 [ChildOf(typeof(DMW.SimpleFieldRuby))]
-public partial class Run: ModelElement<DXM.Run>, IBidirectionalContent, IMathArgumentContent, IChildItem<OfficeMath>,
+public partial class Run: ModelElementWithItems<DXM.Run>, IBidirectionalContent, IMathArgumentContent, IChildItem<OfficeMath>,
   IMathParagraphContent
 {
   /// <summary>

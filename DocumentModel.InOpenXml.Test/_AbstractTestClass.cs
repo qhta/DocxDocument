@@ -160,6 +160,8 @@ public abstract class _AbstractTestClass
     var rootNamespace = xmlElement.Name.Namespace.NamespaceName;
 
     var concreteType = XmlSerializationHelper.ResolveType(rootName, rootNamespace);
+    if (concreteType == null)
+      throw new InvalidOperationException($"Could not resolve type for XML element '{rootName}' in namespace '{rootNamespace}'.");
     if (!typeof(ModelElement).IsAssignableFrom(concreteType))
       throw new InvalidOperationException($"Resolved type {concreteType.FullName} is not a ModelElement.");
 

@@ -118,6 +118,9 @@ public partial class ModelElement : IXmlSerializableObject
           var prefix = reader.Prefix;
           var ns = reader.LookupNamespace(prefix);
           var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
+          if (elementType == null)
+            throw new ApplicationException(
+              $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
           var value = Activator.CreateInstance(elementType)!;
           if (value is IXmlSerializable xmlSerializable)
           {
@@ -173,6 +176,9 @@ public partial class ModelElement : IXmlSerializableObject
       var prefix = reader.Prefix;
       var ns = reader.LookupNamespace(prefix);
       var elementType = XmlSerializationHelper.ResolveType(elementName, ns);
+      if (elementType == null)
+        throw new ApplicationException(
+          $"Cannot resolve type for element '{elementName}' in namespace '{ns}'");
       if (!AcceptsXmlItem(elementType))
       {
         reader.Skip();
