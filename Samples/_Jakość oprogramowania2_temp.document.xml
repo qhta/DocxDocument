@@ -4752,10 +4752,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -4790,10 +4790,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -4835,10 +4835,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -4880,10 +4880,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -4925,10 +4925,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -4963,10 +4963,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -5008,10 +5008,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -5053,10 +5053,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -5098,10 +5098,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -5136,10 +5136,10 @@
           <w:numId w:val="12" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
@@ -38174,10 +38174,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38192,10 +38192,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38210,10 +38210,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38228,10 +38228,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38252,10 +38252,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38270,10 +38270,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38292,10 +38292,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38310,10 +38310,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38328,10 +38328,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38346,10 +38346,10 @@
           <w:numId w:val="23" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38403,10 +38403,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38423,10 +38423,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38448,10 +38448,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38470,10 +38470,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38488,10 +38488,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38506,10 +38506,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38524,10 +38524,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38542,10 +38542,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38560,10 +38560,10 @@
           <w:numId w:val="24" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38599,10 +38599,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38617,10 +38617,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38635,10 +38635,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38653,10 +38653,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38671,10 +38671,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38689,10 +38689,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38707,10 +38707,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38725,10 +38725,10 @@
           <w:numId w:val="25" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38767,10 +38767,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38785,10 +38785,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38803,10 +38803,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38821,10 +38821,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38839,10 +38839,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38857,10 +38857,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38875,10 +38875,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38893,10 +38893,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38911,10 +38911,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38929,10 +38929,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -38947,10 +38947,10 @@
           <w:numId w:val="26" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39003,10 +39003,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39021,10 +39021,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39039,10 +39039,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39057,10 +39057,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39076,10 +39076,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39094,10 +39094,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39112,10 +39112,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -39130,10 +39130,10 @@
           <w:numId w:val="78" />
         </w:numPr>
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
@@ -115272,10 +115272,10 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:pBdr>
-          <w:top w:sz="4" w:space="1" />
-          <w:left w:sz="4" w:space="4" />
-          <w:bottom w:sz="4" w:space="1" />
-          <w:right w:sz="4" w:space="4" />
+          <w:top w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:left w:val="single" w:color="auto" w:sz="4" w:space="4" />
+          <w:bottom w:val="single" w:color="auto" w:sz="4" w:space="1" />
+          <w:right w:val="single" w:color="auto" w:sz="4" w:space="4" />
         </w:pBdr>
         <w:rPr>
           <w:i />

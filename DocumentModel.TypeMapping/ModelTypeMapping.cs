@@ -286,6 +286,16 @@ public static class ModelTypeMapping
           modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
           modelPropertyInfo.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
 
+          var loadMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlLoadDataAttribute");
+          if (!string.IsNullOrEmpty(loadMethodName))
+            modelPropertyInfo.LoadMethod = aType.GetMethod(loadMethodName,
+              BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+
+          var updateMethodName = GetPropertyMethodName(property, "DocumentModel.OpenXmlUpdateDataAttribute");
+          if (!string.IsNullOrEmpty(updateMethodName))
+            modelPropertyInfo.UpdateMethod = aType.GetMethod(updateMethodName,
+              BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic);
+
           if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
           {
             modelPropertyInfo.IsXmlAttribute = true;
@@ -620,6 +630,26 @@ public static class ModelTypeMapping
     }
 
     return (propertyName, directAccess);
+  }
+
+  private static string? GetPropertyMethodName(PropertyInfo property, string attributeTypeFullName)
+  {
+    var attr = property.CustomAttributes.FirstOrDefault(a => a.AttributeType.FullName == attributeTypeFullName);
+    if (attr is null)
+      return null;
+
+    if (attr.ConstructorArguments.Count > 0 && attr.ConstructorArguments[0].ArgumentType == typeof(string)
+        && attr.ConstructorArguments[0].Value is string constructorName && !string.IsNullOrEmpty(constructorName))
+      return constructorName;
+
+    foreach (var namedArgument in attr.NamedArguments)
+    {
+      if (namedArgument.MemberName == "MethodName" && namedArgument.TypedValue.Value is string namedName
+          && !string.IsNullOrEmpty(namedName))
+        return namedName;
+    }
+
+    return null;
   }
 
   private static Type? GetOpenXmlElementCollectionType(PropertyInfo property)
