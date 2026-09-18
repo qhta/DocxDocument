@@ -6,18 +6,79 @@ using System.Xml.XPath;
 namespace TestHelp;
 
 /// <summary>
+/// Where to add the comment in the XML element when reporting differences.
+/// </summary>
+public enum WhereToAdd
+{
+  /// <summary>
+  /// Add before tested element.
+  /// </summary>
+  Before,
+  /// <summary>
+  /// Add as first child of tested element.
+  /// </summary>
+  FirstItem,
+  /// <summary>
+  /// Add as last child of tested element.
+  /// </summary>
+  LastItem,
+  /// <summary>
+  /// Add after tested element.
+  /// </summary>
+  After
+}
+
+/// <summary>
+/// Entry representing a difference found during XML comparison.
+/// </summary>
+public class DiffEntry
+{
+  /// <summary>
+  /// Root element of the current comparison context, if applicable. It is used to copy namespace attributes when writing the diff entry.
+  /// </summary>
+  public XElement? RootElement { get; set; } = null!;
+
+  /// <summary>
+  /// Head element of the current comparison context, if applicable. It is used to show at the beginning of the diff entry when writing the diff entry.
+  /// </summary>
+  public XElement? HeadElement { get; set; } = null!;
+
+  /// <summary>
+  /// Group element of the current comparison context. It is used to group diff entries. Only the last entry is written.
+  /// </summary>
+  public XElement GroupElement { get; set; } = null!;
+
+  /// <summary>
+  /// Test element being compared. It is used to add comments describing the difference when writing the diff entry.
+  /// </summary>
+  public XElement TestElement { get; set; } = null!;
+
+  /// <summary>
+  /// The message describing the difference.
+  /// </summary>
+  public string Message { get; set; } = null!;
+
+  /// <summary>
+  /// Where to add the comment in the XML element when reporting differences.
+  /// </summary>
+  public WhereToAdd WhereToAdd { get; set; }
+
+}
+
+/// <summary>
+/// Represents a collection of differences found during XML comparison.
+/// </summary>
+public class Differences : List<DiffEntry>
+{
+
+}
+
+/// <summary>
 /// Provides functionality to compare two XML files and report differences.
 /// </summary>
 public class XmlComparer
 {
 
-  public enum WhereToAdd
-  {
-    Before,
-    FirstItem,
-    LastItem,
-    After
-  }
   /// <summary>
   /// Gets the name of the test XML file being compared.
   /// </summary>
@@ -26,17 +87,12 @@ public class XmlComparer
   /// Gets the name of the valid XML file being compared.
   /// </summary>  
   public string ValidFileName { get; private set; } = null!;
-
   private StreamWriter diffWriter { get; set; } = null!;
   private XElement? TestRoot;
   private XElement? ValidRoot;
-
   private readonly string[] IdAttributes = ["ID", "key"];
-
-  private readonly Dictionary<XElement, string> diffEntries = new();
-
+  private readonly Differences diffEntries = new();
   private bool _verbose;
-
   private int elementsChecked = 0;
 
   /// <summary>
@@ -44,11 +100,12 @@ public class XmlComparer
   /// </summary>
   /// <param name="testFileName">The path to the test XML file.</param>
   /// <param name="validFileName">The path to the valid XML file.</param>
-  /// <param name="diffFileName">The path to the diff XML file.</param>
   /// <param name="verbose">If true, enables verbose output to console.</param>
+  /// <param name="differences">The collection of differences found during the comparison.</param>
   /// <returns>True if the XML files are identical; otherwise, false.</returns>
-  public bool CompareXmlFiles(string testFileName, string validFileName, string? diffFileName = null, bool verbose=false)
+  public bool CompareXmlFiles(string testFileName, string validFileName, bool verbose, out Differences? differences)
   {
+    differences = null;
     _verbose = verbose;
     TestFileName = testFileName;
     ValidFileName = validFileName;
@@ -63,32 +120,17 @@ public class XmlComparer
     var ok = true;
     if (TestRoot.Name != ValidRoot.Name)
     {
-      EmitDiffEntry(TestRoot,TestRoot, TestRoot, 
+      EmitDiffEntry(TestRoot, TestRoot, TestRoot,
         $"Element {TestRoot.GetStartTag()} should be a {ValidRoot.GetStartTag()}", WhereToAdd.Before);
       ok = false;
     }
     if (ok)
-      if (!CompareXmlElements(TestRoot, null, TestRoot,ValidRoot))
+      if (!CompareXmlElements(null, null, TestRoot, ValidRoot))
         ok = false;
-
-    if (diffFileName != null)
+    if (!ok)
     {
-      if (!ok)
-        using (diffWriter = File.CreateText(diffFileName))
-        {
-          foreach (var diffEntry in diffEntries)
-          {
-            WriteDiffEntry(diffEntry.Key, diffEntry.Value);
-          }
-        }
-      else
-      {
-        if (File.Exists(diffFileName))
-          File.Delete(diffFileName);
-      }
+      differences = diffEntries;
     }
-    if (!_verbose)
-      Console.WriteLine();
     return ok;
   }
 
@@ -102,6 +144,9 @@ public class XmlComparer
   /// <returns>True if the XML elements are identical; otherwise, false.</returns>
   private bool CompareXmlElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
+    if (headElement == null)
+      if (testElement.Name.LocalName == "p")
+        headElement = testElement;
     var ok = CompareAttributes(headElement, groupElement, testElement, validElement);
     if (!CompareChildElements(headElement, groupElement, testElement, validElement))
       ok = false;
@@ -123,24 +168,24 @@ public class XmlComparer
       groupElement = testElement.Parent ?? testElement;
     foreach (var validAttribute in validElement.Attributes())
     {
-        var testAttribute = testElement.Attribute(validAttribute.Name);
-        if (testAttribute == null)
+      var testAttribute = testElement.Attribute(validAttribute.Name);
+      if (testAttribute == null)
+      {
+        if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
-          if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
-          {
-            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
-            ok = false;
-          }
+          EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
+          ok = false;
         }
-        else if (testAttribute.Value != validAttribute.Value)
+      }
+      else if (testAttribute.Value != validAttribute.Value)
+      {
+        if (!(testAttribute.Value == "false" && validAttribute.Value == "0"
+           || testAttribute.Value == "true" && validAttribute.Value == "1"))
         {
-          if (!(testAttribute.Value == "false" && validAttribute.Value == "0"
-             || testAttribute.Value == "true" && validAttribute.Value == "1"))
-          {
-            EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
-            ok = false;
-          }
+          EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
+          ok = false;
         }
+      }
     }
 
     foreach (var testAttribute in testElement.Attributes())
@@ -169,7 +214,7 @@ public class XmlComparer
   /// <returns>True if the child elements are identical; otherwise, false.</returns>
   private bool CompareChildElements(XElement? headElement, XElement? groupElement, XElement testElement, XElement validElement)
   {
-    if (groupElement==null)
+    if (groupElement == null)
     {
       if (!_verbose)
       {
@@ -177,11 +222,11 @@ public class XmlComparer
           Console.Write(".");
         elementsChecked++;
       }
-    }    
+    }
     bool ok = true;
     var validElementsGrouping = validElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
     var testElementsGrouping = testElement.Elements().GroupBy(item => item.Name).ToDictionary(item => item.Key);
-    
+
     foreach (var validElementGroup in validElementsGrouping)
     {
       var validItem = validElementGroup.Value.First();
@@ -231,7 +276,7 @@ public class XmlComparer
         {
           if (groupElement == null)
             groupElement = testElement.Parent ?? testElement;
-          EmitDiffEntry(headElement, groupElement, testElement, 
+          EmitDiffEntry(headElement, groupElement, testElement,
             $"Different type: {testItem.GetStartTag()} should be {validItem.NodeType}", WhereToAdd.Before);
           ok = false;
           continue;
@@ -243,7 +288,7 @@ public class XmlComparer
           continue;
         }
       }
-      if (testElements.Count()>validElements.Count())
+      if (testElements.Count() > validElements.Count())
       {
         if (groupElement == null)
           groupElement = testElement.Parent ?? testElement;
@@ -284,58 +329,72 @@ public class XmlComparer
   /// <param name="whereToAdd">Specifies where to add the comment in the XML element.</param>
   public void EmitDiffEntry(XElement? headElement, XElement groupElement, XElement testElement, string testItemMessage, WhereToAdd whereToAdd)
   {
-    string testString;
-
-    switch (whereToAdd)
-    {
-      case WhereToAdd.Before:
-        testElement.AddBeforeSelf(new XComment(testItemMessage));
-        break;
-      case WhereToAdd.FirstItem:
-        testElement.AddFirst(new XComment(testItemMessage));
-        break;
-      case WhereToAdd.LastItem:
-        testElement.Add(new XComment(testItemMessage));
-        break;
-      case WhereToAdd.After:
-        testElement.AddAfterSelf(new XComment(testItemMessage));
-        break;
-    }
     if (_verbose)
       Console.WriteLine(testItemMessage);
-    using (var strWriter = new StringWriter())
-    using (XmlWriter xmlWriter =
-           XmlWriter.Create(strWriter, new XmlWriterSettings { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
-    {
-      if (headElement != null)
-        headElement.CopyNamespaceAttributes(groupElement);
-      groupElement.Save(xmlWriter);
-      xmlWriter.Flush();
-      testString = strWriter.ToString();
-      //testString = testString.RemoveNamespaceAttributes();
-    }
-
-    if (headElement != null)
-      testString = $"<!-- {headElement.GetStartTag()} -->\r\n{testString}";
-    diffEntries[groupElement] = testString;
+    var diffEntry = new DiffEntry { RootElement = TestRoot, HeadElement = headElement, 
+      GroupElement = groupElement, TestElement = testElement, 
+      Message = testItemMessage, WhereToAdd = whereToAdd };
+    diffEntries.Add(diffEntry);
   }
-
-
-  /// <summary>
-  /// Writes a difference entry to the diff file, including the test string and a separator.
-  /// </summary>
-  /// <param name="groupElement"></param>
-  /// <param name="testString"></param>
-  private void WriteDiffEntry(XElement groupElement, string testString)
-  {
-    diffWriter.WriteLine($"{testString}");
-    diffWriter.WriteLine($"=======================");
-  }
-
 }
 
+
+/// <summary>
+/// Static extending methods to use along with XmlComparer
+/// </summary>
 public static class XmlComparerTools
 {
+  /// <summary>
+  /// Adds comment with a message to the diff entry test element based on the specified WhereToAdd value.
+  /// </summary>
+  /// <param name="diffEntry"></param>
+  public static void AddMessageToTestElement(this DiffEntry diffEntry)
+  {
+    switch (diffEntry.WhereToAdd)
+    {
+      case WhereToAdd.Before:
+        diffEntry.TestElement.AddBeforeSelf(new XComment(diffEntry.Message));
+        break;
+      case WhereToAdd.FirstItem:
+        diffEntry.TestElement.AddFirst(new XComment(diffEntry.Message));
+        break;
+      case WhereToAdd.LastItem:
+        diffEntry.TestElement.Add(new XComment(diffEntry.Message));
+        break;
+      case WhereToAdd.After:
+        diffEntry.TestElement.AddAfterSelf(new XComment(diffEntry.Message));
+        break;
+    }
+  }
+
+  /// <summary>
+  /// Writes a difference entry to the diff file.
+  /// </summary>
+  /// <param name="diffWriter">The TextWriter to which the difference entry will be written.</param>
+  /// <param name="diffEntry">The DiffEntry object containing the details of the difference.</param>
+  public static void WriteDiffEntry(this DiffEntry diffEntry, TextWriter diffWriter)
+  {
+    using (var strWriter = new StringWriter())
+    using (XmlWriter xmlWriter = XmlWriter.Create(strWriter,
+             new XmlWriterSettings
+               { Indent = true, OmitXmlDeclaration = true, NamespaceHandling = NamespaceHandling.OmitDuplicates }))
+    {
+      if (diffEntry.RootElement != null)
+        diffEntry.RootElement.CopyNamespaceAttributes(diffEntry.GroupElement);
+      diffEntry.GroupElement.Save(xmlWriter);
+      xmlWriter.Flush();
+      var testString = strWriter.ToString();
+
+      testString = testString.RemoveNamespaceAttributes();
+
+
+      if (diffEntry.HeadElement != null)
+        diffWriter.WriteLine($"---- {diffEntry.HeadElement.GetStartTag()} ----");
+      diffWriter.WriteLine($"{testString}");
+      diffWriter.WriteLine($"=======================");
+    }
+  }
+
   /// <summary>
   /// Gets the start tag of an XElement as a string, excluding namespace declarations and xml: attributes.
   /// </summary>

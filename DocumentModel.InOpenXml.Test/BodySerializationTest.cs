@@ -252,8 +252,13 @@ public class BodySerializationTest : _AbstractTestClass
     var diffFileName = Path.ChangeExtension(testFileName, "diff");
 
     var comparer = new XmlComparer();
-    if (!comparer.CompareXmlFiles(testFileName, validFileName, diffFileName, verbose))
+    if (!comparer.CompareXmlFiles(testFileName, validFileName, verbose, out var differences))
     {
+      if (differences != null)
+      {
+        Console.WriteLine("\nGenerating diff File");
+        EmitDiffFile(differences, diffFileName, verbose, 100);
+      }
       Console.WriteLine($"  Deserialized body differs from source.");
       Console.WriteLine($"  Differences written to {diffFileName}\n");
       Console.WriteLine($"✗ {TestName} {testMethodName} test failed\n");
@@ -261,6 +266,37 @@ public class BodySerializationTest : _AbstractTestClass
     }
     Console.WriteLine($"✓ {TestName} {testMethodName} test passed\n");
     return true;
+  }
+
+  private void EmitDiffFile(Differences differences, string diffFileName, bool verbose, int diffLimit = 0)
+  {
+    var diffCounter = 0;
+    using (var diffWriter = File.CreateText(diffFileName))
+    {
+      foreach (var groupElement in differences.GroupBy(de => de.GroupElement))
+      {
+        foreach (var entry in groupElement)
+          entry.AddMessageToTestElement();
+        var diffEntry = groupElement.Last();
+        if (!verbose)
+        {
+          if (diffCounter % 10 == 0)
+            Console.Write(".");
+
+        }
+        diffEntry.WriteDiffEntry(diffWriter);
+        diffCounter++;
+        if (diffCounter==diffLimit)
+          break;
+      }
+    }
+    if (!verbose)
+      Console.WriteLine();
+  }
+
+  private void AddComment(DiffEntry diffEntry)
+  {
+    // Implementation for adding a comment based on the diffEntry
   }
 
   /// <summary>
