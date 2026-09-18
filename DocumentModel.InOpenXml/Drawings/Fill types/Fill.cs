@@ -1,14 +1,6 @@
 namespace DocumentModel.Drawings;
 
 /// <summary>
-///   Generic abstract base class for fill formatting in DrawingML, parameterized by the specific OpenXml fill element type.
-///   Enables type-safe modeling and manipulation of fill properties for shapes and graphical elements in Office Open XML documents.
-/// </summary>
-public abstract class Fill<T> : ModelElement<T>, IDrawingProperty where T : DX.OpenXmlElement
-{
-}
-
-/// <summary>
 ///  Represents an abstract non-generic fill formatting element in DrawingML.
 /// </summary>
 public abstract class Fill : ModelElement

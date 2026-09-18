@@ -18,7 +18,6 @@
 [ChildOf(typeof(Picture))]
 public partial class BlipFill: ModelElement<DXDP.BlipFill>
 {
-  public BlipFill() { }
 
   /// <summary>
   ///   Dots per inch (DPI) setting for the picture fill, controlling image resolution and scaling.

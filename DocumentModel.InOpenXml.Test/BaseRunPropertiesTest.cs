@@ -57,7 +57,7 @@ namespace DocumentModel.InOpenXml.Test
         NoProof = true,
         Kern = isUpdated ? new HPS("10 pt") : new HPS("12 pt"),
         Languages = isUpdated ? "en-US" : new Languages("fr-FR", "ar-SA", "ja-JP"),
-        Border = new DMW.Border
+        Border = new DMW.Border<DXW.Border>
         {
           Type = isUpdated ? null : BorderType.Dashed,
           ArtStyle = isUpdated ? "Apples" : null,

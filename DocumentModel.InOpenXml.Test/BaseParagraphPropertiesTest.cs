@@ -66,10 +66,10 @@ namespace DocumentModel.InOpenXml.Test
         SpacingInterline = new Interline { Distance = isUpdated ? "360" : "240", Rule = LineSpacingRule.AtLeast },
         Borders = new ParagraphBorders
         {
-          TopBorder = new Border { Type = BorderType.Single, /* Color = "FF0000", Width = 4, Space = "2mm"*/ },
-          LeftBorder = new Border { Type = BorderType.Dashed, Color = "00FF00", Width = 2, Space = "2mm" },
-          BottomBorder = new Border { Type = BorderType.DotDash, Color = "0000FF", Width = 3, Space = "2mm" },
-          RightBorder = new Border { Type = BorderType.Double, Color = "FFFF00", Width = 5, Space = "2mm" }
+          TopBorder = new Border<DXW.TopBorder> { Type = BorderType.Single, /* Color = "FF0000", Width = 4, Space = "2mm"*/ },
+          LeftBorder = new Border<DXW.LeftBorder> { Type = BorderType.Dashed, Color = "00FF00", Width = 2, Space = "2mm" },
+          BottomBorder = new Border<DXW.BottomBorder> { Type = BorderType.DotDash, Color = "0000FF", Width = 3, Space = "2mm" },
+          RightBorder = new Border<DXW.RightBorder> { Type = BorderType.Double, Color = "FFFF00", Width = 5, Space = "2mm" }
         },
         Shading = new Shading { Pattern = ShadingPattern.Percent10, ForegroundColor = "CCCCCC", BackgroundColor = "333333", },
         Tabs = new Tabs(

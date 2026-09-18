@@ -358,7 +358,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingPropertyMapping
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(openXmlType);
+    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(),openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
       //if (modelObject is IUpdatableElement updatableElement)
@@ -846,7 +846,7 @@ public static partial class OpenXmlModelConverter
     if (modelProperty.OpenXmlPropertyDirectAccess == true)
       return false;
     var openXmlType = openXmlObject.GetType();
-    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(openXmlType);
+    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(), openXmlType);
     if (openXmlProperty is not null)
     {
       var openXmlValue = openXmlProperty.GetValue(openXmlObject);

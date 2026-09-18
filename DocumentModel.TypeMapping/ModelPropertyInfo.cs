@@ -133,7 +133,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   /// <returns>The value of the model property.</returns>
   public object? GetValue(object modelInstance)
   {
-    return PropertyInfo.GetValueDiag(modelInstance);
+    return PropertyInfo.GetValue(modelInstance);
   }
 
   /// <summary>
@@ -146,7 +146,7 @@ public class ModelPropertyInfo(PropertyInfo propertyInfo)
   {
     if (!CanWrite)
       throw new InvalidOperationException($"Property {Name} is read-only and cannot be set.");
-    PropertyInfo.SetValueDiag(modelInstance, value);
+    PropertyInfo.SetValue(modelInstance, value);
   }
 
   /// <inheritdoc />

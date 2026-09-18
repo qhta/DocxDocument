@@ -75,7 +75,7 @@
 [ChildOf(typeof(SchemeColorDef))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class SystemColor : DrawingsColorBase<DXD.SystemColor>, ISchemeBaseColor, IDrawingColor
+public partial class SystemColor : DrawingColor<DXD.SystemColor>, ISchemeBaseColor, IDrawingColor
 {
 
   /// <summary>

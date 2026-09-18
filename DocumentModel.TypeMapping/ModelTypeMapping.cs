@@ -282,6 +282,10 @@ public static class ModelTypeMapping
           if (openXmlElementAttributes.Length > 0)
             modelPropertyInfo.OpenXmlElementTypes = openXmlElementAttributes.Select(attr => attr.OpenXmlType).ToArray();
 
+          var (openXmlPropertyName, openXmlPropertyDirectAccess) = GetOpenXmlPropertyInfo(property);
+          modelPropertyInfo.OpenXmlPropertyName = openXmlPropertyName;
+          modelPropertyInfo.OpenXmlPropertyDirectAccess = openXmlPropertyDirectAccess;
+
           if (property.GetCustomAttributeDiag<XmlAttributeAttribute>() is { } xmlAttributeAttribute)
           {
             modelPropertyInfo.IsXmlAttribute = true;
@@ -636,12 +640,15 @@ public static class ModelTypeMapping
   /// Gets the OpenXmlPropertyInfo for the specified model property and OpenXml type. If the model property has an OpenXmlPropertyName defined, it retrieves the corresponding property from the OpenXml type and creates an OpenXmlPropertyInfo instance. The result is cached in the model property for future use.
   /// </summary>
   /// <param name="modelProperty">The model property for which to get the OpenXmlPropertyInfo.</param>
+  /// <param name="modelElementType">Type of model element in which to search the property</param>
   /// <param name="openXmlType">The OpenXml type from which to retrieve the property.</param>
   /// <returns>The OpenXmlPropertyInfo for the specified model property and OpenXml type, or null if not found.</returns>
-  public static OpenXmlPropertyInfo? GetOpenXmlPropertyInfo(this ModelPropertyInfo modelProperty, Type openXmlType)
+  public static OpenXmlPropertyInfo? GetOpenXmlPropertyInfo(this ModelPropertyInfo modelProperty, Type modelElementType, Type openXmlType)
   {
-    if (modelProperty.OpenXmlPropertyName == null) return null;
-    var modelPropertyInfo = modelProperty.DeclaringType?.GetModelPropertyInfo(modelProperty.Name);
+    //if (modelProperty.Name == "Width")
+    //  Debug.Assert(true);
+    //if (modelProperty.OpenXmlPropertyName == null) return null;
+    var modelPropertyInfo = modelElementType.GetModelPropertyInfo(modelProperty.Name);
     var openXmlPropertyName = modelPropertyInfo?.OpenXmlPropertyName ?? modelProperty.Name;
     var openXmlProperty = openXmlType.GetProperty(openXmlPropertyName, BindingFlags.Public | BindingFlags.Instance);
     if (openXmlProperty == null) return null;

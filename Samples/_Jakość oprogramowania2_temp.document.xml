@@ -4751,8 +4751,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4782,8 +4789,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4820,8 +4834,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4858,8 +4879,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4896,8 +4924,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4927,8 +4962,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -4965,8 +5007,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -5003,8 +5052,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -5041,8 +5097,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -5072,8 +5135,15 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="12" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:spacing w:before="0" w:after="0" />
         <w:ind w:right="425" />
+        <w:contextualSpacing w:val="false" />
         <w:rPr>
           <w:i />
           <w:iCs />
@@ -38103,6 +38173,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Oceniajcie produkt, a nie jego twórcę.</w:t>
@@ -38115,6 +38191,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Ustalcie agendę przeglądu i trzymajcie się jej.</w:t>
@@ -38127,6 +38209,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Ograniczcie debatę i odpieranie zarzutów.</w:t>
@@ -38139,6 +38227,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Wskażcie obszary problemowe, </w:t>
@@ -38157,6 +38251,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Zapisujcie zgłaszane uwagi.</w:t>
@@ -38169,6 +38269,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Ograniczcie listę uczestników dyskusji i nalegajcie na wcześniejsze przygo</w:t>
@@ -38185,6 +38291,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Opracujcie listę kontrolną do sprawdzenia dla każdego dokumentu.</w:t>
@@ -38197,6 +38309,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Zaplanujcie przeglądy techniczne i zapewnijcie zasoby do ich przeprowadzania.</w:t>
@@ -38209,6 +38327,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Przeprowadzajcie odpowiednie szkolenia dla osób oceniających.</w:t>
@@ -38221,6 +38345,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="23" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Zapoznajcie się z wcześniejszymi przeglądami.</w:t>
@@ -38272,6 +38402,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:lastRenderedPageBreak />
@@ -38286,6 +38422,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Czy odpowiednio </w:t>
@@ -38305,6 +38447,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy interfejsy zewnętrzne i wewnętrzne systemu zostały poprawnie zdefi</w:t>
@@ -38321,6 +38469,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy model danych odpowiada obiektom, ich atrybutom i relacjom?</w:t>
@@ -38333,6 +38487,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy wszystkie wymagania znalazły odwzorowanie na poziomie systemowym?</w:t>
@@ -38345,6 +38505,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy wykonano prototyp i przedstawiono dla klienta/użytkowników?</w:t>
@@ -38357,6 +38523,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy wydajność jest osiągalna w kontekście ograniczeń wprowadzanych przez inne aspekty systemu?</w:t>
@@ -38369,6 +38541,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy wymagania są spójne z planowanym harmonogramem, zasobami i kosztami?</w:t>
@@ -38381,6 +38559,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="24" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy kryteria walidacyjne są kompletne?</w:t>
@@ -38414,6 +38598,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy wymagania dla oprogramowania znalazły odwzorowanie w jego architekturze?</w:t>
@@ -38426,6 +38616,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zastosowano odpowiedni podział na moduły? Czy moduły są funkcjonalnie niezależne?</w:t>
@@ -38438,6 +38634,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy architektura programu jest sfaktoryzowana?</w:t>
@@ -38450,6 +38652,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zdefiniowano interfejsy dla modułów oraz systemów zewnętrznych?</w:t>
@@ -38462,6 +38670,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy struktura danych jest spójna z dziedziną informacji?</w:t>
@@ -38474,6 +38688,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy struktura danych jest spójna ze specyfikacją wymagań?</w:t>
@@ -38486,6 +38706,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy w projekcie uwzględniono łatwość pielęgnacji?</w:t>
@@ -38498,6 +38724,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="25" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy czynniki jakości zostały jawnie oszacowane?</w:t>
@@ -38534,6 +38766,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy algorytmy realizują wymagane funkcje?</w:t>
@@ -38546,6 +38784,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy algorytmy są logicznie poprawne?</w:t>
@@ -38558,6 +38802,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy interfejs jest spójny z projektem architektury?</w:t>
@@ -38570,6 +38820,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy logiczna złożoność jest rozsądna?</w:t>
@@ -38582,6 +38838,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy uwzględniono obsługę błędów i ochronę przed błędami?</w:t>
@@ -38594,6 +38856,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy lokalne struktury danych są poprawnie zdefiniowane?</w:t>
@@ -38606,6 +38874,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zachowano konstrukcje programowania strukturalnego?</w:t>
@@ -38618,6 +38892,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy poziom szczegółowości projektowania jest odpowiedni dla języka implementacji?</w:t>
@@ -38630,6 +38910,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy projekt uzależniono od cechy systemu operacyjnego, czy języka programowania?</w:t>
@@ -38642,6 +38928,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zastosowano projektowanie komponentowe lub podejście oparte o odwrócenie sterowania?</w:t>
@@ -38654,6 +38946,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="26" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy uwzględniono łatwość pielęgnacji?</w:t>
@@ -38704,6 +39002,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy projekt został odpowiednio przetłumaczony na kod?</w:t>
@@ -38716,6 +39020,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy występują błędy syntaktyczne lub literówki w kodzie?</w:t>
@@ -38728,6 +39038,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zastosowano odpowiednie konwencje języka programowania?</w:t>
@@ -38740,6 +39056,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:lastRenderedPageBreak />
@@ -38753,6 +39075,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy nie ma niepoprawnych lub niejednoznacznych komentarzy?</w:t>
@@ -38765,6 +39093,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy typy danych i ich deklaracje zostały odpowiednio dobrane?</w:t>
@@ -38777,6 +39111,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy stałe fizyczne zostały poprawnie zdefiniowane?</w:t>
@@ -38789,6 +39129,12 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="78" />
         </w:numPr>
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Czy zostały spełnione wszystkie wymagane elementy listy kontrolnej dla projektowania szczegółowego?</w:t>
@@ -52757,6 +53103,7 @@
           <w:numId w:val="29" />
         </w:numPr>
         <w:ind w:hanging="357" />
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>użytkownicy:</w:t>
@@ -52769,6 +53116,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="79" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>dużo funkcjonalności</w:t>
@@ -52784,6 +53132,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="79" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>użyteczność</w:t>
@@ -52799,6 +53148,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="79" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>wydajność, wiarygodność</w:t>
@@ -52814,6 +53164,7 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="29" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>klienci:</w:t>
@@ -52826,6 +53177,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="80" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="007E0575">
         <w:t>krótki termin realizacji</w:t>
@@ -52841,6 +53193,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="80" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="007E0575">
         <w:t>niski koszt, niska cena</w:t>
@@ -52856,6 +53209,7 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="29" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r>
         <w:t>kierownictwo</w:t>
@@ -52871,6 +53225,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="81" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>ambitne cele</w:t>
@@ -52886,6 +53241,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="81" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>utrzymanie harmonogramu i budżetu</w:t>
@@ -52901,6 +53257,7 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="29" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>deweloperzy:</w:t>
@@ -52913,6 +53270,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="82" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>szybka ścieżka kariery</w:t>
@@ -52928,6 +53286,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="82" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>preferencja dla kodowania</w:t>
@@ -52943,6 +53302,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="82" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>niechęć dla dokumentacji</w:t>
@@ -52958,6 +53318,7 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="29" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>zespół utrzymania</w:t>
@@ -52970,6 +53331,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="83" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>jak najmniej błędów</w:t>
@@ -52985,6 +53347,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="83" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>dobra dokumentacja</w:t>
@@ -53000,6 +53363,7 @@
           <w:ilvl w:val="1" />
           <w:numId w:val="83" />
         </w:numPr>
+        <w:contextualSpacing />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>łatwość modyfikacji</w:t>
@@ -114907,6 +115271,12 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="0092171E" w:rsidRDefault="00DC5A5D" w14:paraId="6C4F8EBA" w14:textId="0F9A1DBB">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
+        <w:pBdr>
+          <w:top w:sz="4" w:space="1" />
+          <w:left w:sz="4" w:space="4" />
+          <w:bottom w:sz="4" w:space="1" />
+          <w:right w:sz="4" w:space="4" />
+        </w:pBdr>
         <w:rPr>
           <w:i />
           <w:iCs w:val="false" />
@@ -136130,6 +136500,7 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="19D33BCC" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r w:rsidRPr="00630D35">
         <w:rPr>
@@ -136152,6 +136523,7 @@
           <w:numId w:val="0" />
         </w:numPr>
         <w:ind w:left="1069" w:firstLine="347" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:t xml:space="preserve">Przykład dla </w:t>
@@ -136170,6 +136542,7 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="2716D26C" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r w:rsidRPr="00630D35">
         <w:rPr>
@@ -136191,6 +136564,7 @@
           <w:numId w:val="0" />
         </w:numPr>
         <w:ind w:left="1429" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:t xml:space="preserve">Przykład dla </w:t>
@@ -136209,6 +136583,7 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="77C5012A" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r w:rsidRPr="00630D35">
         <w:rPr>
@@ -136231,6 +136606,7 @@
           <w:numId w:val="0" />
         </w:numPr>
         <w:ind w:left="1429" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:t xml:space="preserve">Przykład dla </w:t>
@@ -136249,6 +136625,7 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="05EA686F" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r w:rsidRPr="002909BF">
         <w:rPr>
@@ -136271,6 +136648,7 @@
           <w:numId w:val="0" />
         </w:numPr>
         <w:ind w:left="1429" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:lastRenderedPageBreak />
@@ -136290,6 +136668,7 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="18F20DEB" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -136312,6 +136691,7 @@
           <w:numId w:val="0" />
         </w:numPr>
         <w:ind w:left="1429" />
+        <w:contextualSpacing w:val="false" />
       </w:pPr>
       <w:r>
         <w:t xml:space="preserve">Przykład dla </w:t>

@@ -1,14 +1,69 @@
 ﻿namespace DocumentModel.Wordprocessing;
 
 /// <summary>
+/// Represents an abstract non-generic border formatting element in WordprocessingML.
+/// </summary>
+public abstract class Border: ModelElement
+{
+  /// <summary>
+  ///  Gets the specific OpenXml element type associated with this border instance, enabling type-safe operations and interactions with the underlying OpenXml structure.
+  /// </summary>
+  protected abstract Type OpenXmlElementType { get; }
+
+  /// <summary>
+  /// Gets or sets the underlying Open XML element that can be updated by this model element.
+  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  /// If null, a new OpenXmlType element is created.
+  /// </summary>
+  public override DXW.BorderType? GetBackstageObject([CallerMemberName] string context = "")
+  {
+    var openXmlElement = base.GetBackstageObject(context) as DXW.BorderType;
+    if (openXmlElement == null)
+    {
+      var modelItemType = this.GetType();
+      var openXmlItemType = OpenXmlElementType;
+      if (openXmlItemType.IsAbstract)
+        return null;
+      openXmlElement = Activator.CreateInstance(openXmlItemType) as DXW.BorderType;
+      base.SetBackstageObject(openXmlElement);
+    }
+    return openXmlElement;
+  }
+}
+
+/// <summary>
 /// Represents a border definition for elements in a WordprocessingML document.
 /// This class provides properties for border style, color, width, spacing, shadow, and frame effect, enabling advanced formatting and visual separation of document content.
 /// </summary>
 [OpenXmlType(typeof(DXW.BorderType))]
-[DataContract]
-[XmlRoot("Border", Namespace = "DocumentModel.Wordprocessing")]
-public partial class Border: ModelElement<DXW.BorderType>
+public partial class Border<T>: Border where T: DXW.BorderType
 {
+  /// <summary>
+  ///  Specifies the OpenXmlElementTypes for the GradientFill class.
+  /// </summary>
+  protected override Type OpenXmlElementType => typeof(T);
+
+  /// <summary>
+  /// Gets or sets the underlying Open XML element that can be updated by this model element.
+  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
+  /// If null, a new OpenXmlType element is created.
+  /// </summary>
+  public override T? GetBackstageObject([CallerMemberName] string context = "")
+  {
+    var openXmlElement = base.GetBackstageObject(context) as T;
+    if (openXmlElement == null)
+    {
+      var modelItemType = this.GetType();
+      var openXmlItemType = OpenXmlElementType;
+      if (openXmlItemType.IsAbstract)
+        return null;
+      openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
+      base.SetBackstageObject(openXmlElement);
+    }
+    return openXmlElement;
+  }
+
+
   /// <summary>
   /// Border style, specifying the type of border (e.g., single, double, dashed).
   /// </summary>
@@ -18,10 +73,10 @@ public partial class Border: ModelElement<DXW.BorderType>
   [Required]
   public BorderType? Type
   {
-    get => _type;
-    set => SetProperty(ref _type, value);
+    get => _Type;
+    set => SetProperty(ref _Type, value);
   }
-  private BorderType? _type;
+  private BorderType? _Type;
 
   /// <summary>
   /// Border art style, specifying the type of decorative border (e.g., Apples, Clocks, ZigZag).

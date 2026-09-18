@@ -4,7 +4,7 @@ namespace DocumentModel.Drawings;
 /// These modifications include tinting, shading, alpha transparency, hue/saturation/luminance adjustments
 /// and so on.
 /// </summary>
-public abstract partial class DrawingsColorBase<T> : Color where T : DX.OpenXmlElement
+public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElement
 {
   /// <summary>
   ///  Specifies the OpenXmlElementTypes for the GradientFill class.

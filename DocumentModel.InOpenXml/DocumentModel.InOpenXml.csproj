@@ -24,9 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj"
-                      OutputItemType="Analyzer"
-                      ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\DocumentModel.InOpenXml.Generators\DocumentModel.InOpenXml.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
   </ItemGroup>
 
   <PropertyGroup>
@@ -51,7 +49,6 @@
     <Compile Remove="Drawings\Colors\ColorMappingType.ShouldSerialize.cs" />
     <Compile Remove="Drawings\Colors\ColorType.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\ColorTypeJsonConverter.cs" />
-    <Compile Remove="Drawings\Colors\DrawingColor.cs" />
     <Compile Remove="Drawings\Colors\DrawingsColorBase.ShouldSerialize.cs" />
     <Compile Remove="Drawings\Colors\DrowingsColorBase.XmlSerialization.cs" />
     <Compile Remove="Drawings\Colors\HslColor.XmlSerialization.cs" />
@@ -94,7 +91,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="..\NamespaceMappings\OpenXmlUsings.cs" Link="OpenXmlUsings.cs" />
-    <Compile Include="Drawings\Colors\DrawingsColorBase.Imp.cs" />
+    <Compile Include="Drawings\Colors\DrawingColor.Imp.cs" />
     <Compile Include="Drawings\Colors\HslColor.Imp.cs" />
     <Compile Include="Drawings\Colors\PresetColor.Imp.cs" />
     <Compile Include="Drawings\Colors\RgbColorModelHex.Imp.cs" />

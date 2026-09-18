@@ -76,10 +76,10 @@ namespace DocumentModel.InOpenXml.Test
         },
         PageBorders = new PageBorders
         {
-          TopBorder = new Border { Type = BorderType.Single, Color = "000000", Width = 4, Space = "2mm" },
-          LeftBorder = new Border { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
-          BottomBorder = new Border { Type = BorderType.Double, Color = "0000AA", Width = 4, Space = "2mm" },
-          RightBorder = new Border { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" }
+          TopBorder = new Border<DXW.TopBorder> { Type = BorderType.Single, Color = "000000", Width = 4, Space = "2mm" },
+          LeftBorder = new Border<DXW.LeftBorder> { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
+          BottomBorder = new Border<DXW.BottomBorder> { Type = BorderType.Double, Color = "0000AA", Width = 4, Space = "2mm" },
+          RightBorder = new Border<DXW.RightBorder> { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" }
         },
         LineNumberType = new LineNumberType
         {

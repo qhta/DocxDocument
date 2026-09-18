@@ -133,7 +133,7 @@ public partial class ModelElement : IXmlSerializableObject
         }
         else
         {
-          var value = property.GetValue(this) ?? Activator.CreateInstance(propertyType);
+          var value = /*property.GetValue(this) ?? */Activator.CreateInstance(propertyType);
           if (value is IXmlSerializable xmlSerializable)
           {
             xmlSerializable.ReadXml(reader);

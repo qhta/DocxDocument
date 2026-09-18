@@ -620,7 +620,7 @@ public static class XmlSerializationHelper
   /// <param name="preferredNamespace">The @namespace to use when resolving the type. If multiple types with the same name exist, the type in the namespace corresponding to the @namespace will be returned.</param>
   /// <returns>The resolved type.</returns>
   /// <exception cref="TypeLoadException"></exception>
-  public static Type ResolveType(string typeName, string? preferredNamespace)
+  public static Type? ResolveType(string typeName, string? preferredNamespace)
   {
     if (!_typeCache.Any())
       InitTypeCache();
@@ -640,7 +640,7 @@ public static class XmlSerializationHelper
         throw new TypeLoadException($"Ambiguous type '{typeName}' could not be resolved.");
       }
     }
-    throw new TypeLoadException($"Type '{typeName}' could not be found in known types.");
+    return null;
   }
 
   /// <summary>

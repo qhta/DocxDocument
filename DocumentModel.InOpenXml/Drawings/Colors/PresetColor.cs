@@ -76,7 +76,7 @@
 [ChildOf(typeof(SchemeColorDef))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class PresetColor : DrawingsColorBase<DXD.PresetColor>, ISchemeBaseColor, IDrawingColor
+public partial class PresetColor : DrawingColor<DXD.PresetColor>, ISchemeBaseColor, IDrawingColor
 {
 
   /// <summary>

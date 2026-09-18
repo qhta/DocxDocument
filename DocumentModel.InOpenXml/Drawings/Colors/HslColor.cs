@@ -73,7 +73,7 @@
 [ChildOf(typeof(SchemeColorDef))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class HslColor : DrawingsColorBase<DXD.HslColor>, ISchemeBaseColor, IDrawingColor
+public partial class HslColor : DrawingColor<DXD.HslColor>, ISchemeBaseColor, IDrawingColor
 {
 
   /// <summary>

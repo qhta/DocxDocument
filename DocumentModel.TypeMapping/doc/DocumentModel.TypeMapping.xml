@@ -458,11 +458,12 @@
             <param name="attributeTypeFullName"></param>
             <returns></returns>
         </member>
-        <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlPropertyInfo(DocumentModel.ModelPropertyInfo,System.Type)">
+        <member name="M:DocumentModel.ModelTypeMapping.GetOpenXmlPropertyInfo(DocumentModel.ModelPropertyInfo,System.Type,System.Type)">
             <summary>
             Gets the OpenXmlPropertyInfo for the specified model property and OpenXml type. If the model property has an OpenXmlPropertyName defined, it retrieves the corresponding property from the OpenXml type and creates an OpenXmlPropertyInfo instance. The result is cached in the model property for future use.
             </summary>
             <param name="modelProperty">The model property for which to get the OpenXmlPropertyInfo.</param>
+            <param name="modelElementType">Type of model element in which to search the property</param>
             <param name="openXmlType">The OpenXml type from which to retrieve the property.</param>
             <returns>The OpenXmlPropertyInfo for the specified model property and OpenXml type, or null if not found.</returns>
         </member>

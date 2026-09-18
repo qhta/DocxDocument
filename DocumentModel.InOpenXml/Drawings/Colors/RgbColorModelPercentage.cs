@@ -76,7 +76,7 @@
 [ChildOf(typeof(SchemeColorDef))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class RgbColorModelPercentage : DrawingsColorBase<DXD.RgbColorModelPercentage>, ISchemeBaseColor, IDrawingColor
+public partial class RgbColorModelPercentage : DrawingColor<DXD.RgbColorModelPercentage>, ISchemeBaseColor, IDrawingColor
 {
 
   /// <summary>

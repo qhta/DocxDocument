@@ -1,6 +1,6 @@
 ﻿namespace DocumentModel.Drawings;
 
-public abstract partial class DrawingsColorBase<T> : IColor, ITintableColor, ITransformableColor
+public abstract partial class DrawingColor<T> : IColor, ITintableColor, ITransformableColor
 {
   /// <summary>
   /// Value of the color as RGB uint.

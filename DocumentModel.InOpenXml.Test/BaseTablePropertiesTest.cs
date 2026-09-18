@@ -47,14 +47,14 @@ namespace DocumentModel.InOpenXml.Test
         TableCellSpacing = isUpdated ? new TableMeasure(80) : new TableMeasure(40),
         TableBorders = new TableBorders
         {
-          TopBorder = new Border { Type = BorderType.Single, Color = "000000", Width = 4, Space = "2mm" },
-          LeftBorder = new Border { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
-          StartBorder = new Border { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
-          BottomBorder = new Border { Type = BorderType.Double, Color = "0000AA", Width = 4, Space = "2mm" },
-          RightBorder = new Border { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" },
-          EndBorder = new Border { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" },
-          InsideHorizontalBorder = new Border { Type = BorderType.Single, Color = "777777", Width = 2, Space = "1mm" },
-          InsideVerticalBorder = new Border { Type = BorderType.Single, Color = "777777", Width = 2, Space = "1mm" }
+          TopBorder = new Border<DXW.TopBorder> { Type = BorderType.Single, Color = "000000", Width = 4, Space = "2mm" },
+          LeftBorder = new Border<DXW.LeftBorder> { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
+          StartBorder = new Border<DXW.StartBorder> { Type = BorderType.Dashed, Color = "00AA00", Width = 3, Space = "2mm" },
+          BottomBorder = new Border<DXW.BottomBorder> { Type = BorderType.Double, Color = "0000AA", Width = 4, Space = "2mm" },
+          RightBorder = new Border<DXW.RightBorder> { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" },
+          EndBorder = new Border<DXW.EndBorder> { Type = BorderType.DotDash, Color = "AA0000", Width = 3, Space = "2mm" },
+          InsideHorizontalBorder = new Border<DXW.InsideHorizontalBorder> { Type = BorderType.Single, Color = "777777", Width = 2, Space = "1mm" },
+          InsideVerticalBorder = new Border<DXW.InsideVerticalBorder> { Type = BorderType.Single, Color = "777777", Width = 2, Space = "1mm" }
         },
         Shading = new Shading
         {

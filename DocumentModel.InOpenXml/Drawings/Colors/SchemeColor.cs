@@ -76,7 +76,7 @@
 [ChildOf(typeof(PresetShadow))]
 [ChildOf(typeof(SolidFill))]
 [ChildOf(typeof(StyleMatrixReferenceType))]
-public partial class SchemeColor: DrawingsColorBase<DXD.SchemeColor>, IDrawingColor
+public partial class SchemeColor: DrawingColor<DXD.SchemeColor>, IDrawingColor
 {
 
   /// <summary>
