@@ -165,7 +165,9 @@ public abstract partial class ModelElement
     if (openXmlElement == null)
       return null;
 
-    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+    var openXmlType = openXmlElement.GetType();
+
+    var valProperty = openXmlType.GetProperty(propertyName);
     if (valProperty != null)
     {
       var valValue = valProperty.GetValue(openXmlElement);

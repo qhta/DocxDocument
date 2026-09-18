@@ -8,14 +8,21 @@ namespace DocumentModel.Wordprocessing;
 public partial class ExtBaseRunProperties<T>: BaseRunProperties<T>
   where T: DX.OpenXmlCompositeElement
 {
+  public bool BreakTest;
+
   /// <summary>
   /// GroupStyle ID of the character style used to format the contents of this paragraph.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXW.RunProperties.RunStyle))]
+  [OpenXmlElement(typeof(DXW.RunStyle))]
   public string? RunStyle
   {
-    get => GetProperty(ref _RunStyle, GetBackstageObject(), "RunStyle");
+    get
+    {
+      if (BreakTest)
+        Debug.Assert(true);
+      return GetElement(ref _RunStyle, GetBackstageObject(), typeof(DXW.RunStyle));
+    }
     set => SetProperty(ref _RunStyle, value);
   }
   private string? _RunStyle;

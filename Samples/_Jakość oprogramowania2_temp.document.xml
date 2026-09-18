@@ -9018,7 +9018,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="1A546394" w14:textId="36D4C402">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="Emphasis" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>„</w:t>
@@ -15090,7 +15092,9 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="15" />
         </w:numPr>
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -17290,6 +17294,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -17494,7 +17499,9 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:keepNext />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -18314,7 +18321,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="4BECB25C" w14:textId="5221F45E">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -18441,7 +18450,9 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="21" />
         </w:numPr>
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -18465,7 +18476,9 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="21" />
         </w:numPr>
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -18489,7 +18502,9 @@
           <w:ilvl w:val="0" />
           <w:numId w:val="21" />
         </w:numPr>
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -18515,7 +18530,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00D26370" w:rsidP="00F90BAE" w:rsidRDefault="00D26370" w14:paraId="2D0FBF5A" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="Intitle" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -25049,7 +25066,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="17463876" w14:textId="5A019103">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -25639,7 +25658,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet2" />
         <w:ind w:left="1701" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -26079,7 +26100,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet2" />
         <w:ind w:left="1701" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -26104,7 +26127,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet2" />
         <w:ind w:left="1701" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>w inżynierii oprogramowania</w:t>
@@ -26161,7 +26186,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="163270BF" w14:textId="3D9680F9">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -27549,6 +27576,7 @@
           <w:numId w:val="20" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:iCs w:val="false" />
           <w:lang w:val="en-GB" />
@@ -27575,6 +27603,7 @@
           <w:numId w:val="20" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -33559,6 +33588,7 @@
         </w:numPr>
         <w:ind w:left="1134" w:hanging="425" />
         <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
           <w:i w:val="false" />
           <w:iCs w:val="false" />
           <w:lang w:eastAsia="pl-PL" />
@@ -45211,6 +45241,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:lang w:val="en-GB" />
         </w:rPr>
@@ -45271,6 +45302,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:lang w:val="en-GB" />
         </w:rPr>
@@ -45312,7 +45344,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="24531876" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -45337,7 +45371,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="22DE2DAD" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -55726,7 +55762,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="68378B4A" w14:textId="76FFAED2">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="reference-text" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Model V był równolegle rozwijany pod koniec lat osiemdziesiątych w Niemczech (pod nazwą „V-Modell”) i Stanach Zjednoczonych. W Niemczech w 1992 roku stał się standardem wytwarzania oprogramowania dla </w:t>
@@ -55909,6 +55947,7 @@
       <w:pPr>
         <w:pStyle w:val="Heading3" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:iCs w:val="false" />
           <w:lang w:val="en-GB" />
@@ -56389,7 +56428,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="0BD30A6D" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56401,7 +56442,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="3A43A814" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56413,7 +56456,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="5093E5BD" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56425,7 +56470,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="54E17673" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56437,7 +56484,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="6889FE1B" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56502,7 +56551,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="3FAB484D" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56514,7 +56565,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="29017C9A" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56526,7 +56579,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="3915F67D" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56551,7 +56606,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="1A9DEB62" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56563,7 +56620,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="375BDD80" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56575,7 +56634,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="5A4D5B9A" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56627,7 +56688,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="7FA0F946" w14:textId="2B7D6EA0">
       <w:pPr>
         <w:pStyle w:val="Intitle" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56655,7 +56718,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="5D87F4BA" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -56667,7 +56732,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00D26095" w14:paraId="43C47EFA" w14:textId="28D28441">
       <w:pPr>
         <w:pStyle w:val="Intitle" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -66443,7 +66510,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="5A59B70B" w14:textId="4AD727D9">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -66700,7 +66769,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="30EFB95B" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -66901,7 +66972,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="56305835" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -67139,7 +67212,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="0B497BAF" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -67313,7 +67388,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="34B5A8EF" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -71051,7 +71128,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="004A251F" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Aby jednak zewnętrzne wymagania jakościowe mogły być spełnione, trzeba je przełożyć na </w:t>
@@ -71116,7 +71195,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="377EB6B5" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -74909,6 +74990,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:lang w:val="en-GB" />
         </w:rPr>
@@ -84717,7 +84799,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00086D21" w14:paraId="1C94DC90" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="texhtml" />
+        </w:rPr>
       </w:pPr>
       <m:oMathPara>
         <m:oMath>
@@ -84806,7 +84890,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="15DE31FE" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="texhtml" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -84818,7 +84904,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00086D21" w14:paraId="0830A12A" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="texhtml" />
+        </w:rPr>
       </w:pPr>
       <m:oMathPara>
         <m:oMath>
@@ -85698,6 +85786,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -87703,6 +87792,7 @@
       <w:pPr>
         <w:pStyle w:val="Heading3" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -92707,6 +92797,7 @@
       <w:pPr>
         <w:pStyle w:val="Podpispodrysunkiem" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -98134,6 +98225,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -99091,6 +99183,7 @@
       <w:pPr>
         <w:pStyle w:val="Intitle" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -105287,7 +105380,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="3D96B845" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Standardy rodziny ISO 330xx zawierają wymagania, wytyczne i wskazówki do  oceny procesu. Zasadniczo nadają się do oceny dowolnego procesu, ale standardy ISO 3305x zawierają modele referencyjne różnych procesów zarządzania, a standardy od ISO 33060 wzwyż – modele oceny procesu do stosowania w inżynierii systemów i oprogramowania. Wstęp do tej rodziny standardów stanowi ISO 29169, który opisuje z</w:t>
@@ -105558,7 +105653,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="215985C7" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Standard ISO 24773-1 opisuje wymagania dla certyfikacji </w:t>
@@ -105573,7 +105670,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="026DEF46" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -105656,7 +105755,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="2D676A16" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Stary, lecz aktualny standard ISO 14756 z 1999 dotyczy pomiaru wydajności systemów informatycznych. Nowy standard ISO 15939 </w:t>
@@ -106219,7 +106320,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="3CC2FB0C" w14:textId="5D5CB276">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>ISO 9000 to rodzina standardów poświęcona systemom zarządzania jakością.</w:t>
@@ -106337,7 +106440,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="1F25C89D" w14:textId="70BABDD4">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:rPr>
@@ -107730,7 +107835,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00702E2F">
         <w:rPr>
@@ -107844,7 +107951,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00702E2F">
         <w:rPr>
@@ -108054,7 +108163,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00702E2F">
         <w:rPr>
@@ -108125,7 +108236,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00702E2F">
         <w:rPr>
@@ -108197,7 +108310,9 @@
       <w:pPr>
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="003975E8">
         <w:rPr>
@@ -114034,6 +114149,7 @@
           <w:numId w:val="54" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114134,6 +114250,7 @@
           <w:numId w:val="54" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114339,6 +114456,7 @@
           <w:numId w:val="54" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114357,6 +114475,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114378,6 +114497,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114447,6 +114567,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114496,6 +114617,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114535,6 +114657,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114601,6 +114724,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114641,6 +114765,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114663,6 +114788,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114685,6 +114811,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114707,6 +114834,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114729,6 +114857,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114750,6 +114879,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114772,6 +114902,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114794,6 +114925,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114816,6 +114948,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114858,6 +114991,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114880,6 +115014,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114922,6 +115057,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114947,6 +115083,7 @@
           <w:numId w:val="54" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114964,6 +115101,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -114986,6 +115124,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115008,6 +115147,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115031,6 +115171,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115053,6 +115194,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115075,6 +115217,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115100,6 +115243,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115125,6 +115269,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115150,6 +115295,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115175,6 +115321,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115200,6 +115347,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115245,6 +115393,7 @@
           <w:numId w:val="2" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115267,6 +115416,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115289,6 +115439,7 @@
         <w:pStyle w:val="ListBullet" />
         <w:ind w:hanging="295" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115314,6 +115465,7 @@
           <w:numId w:val="54" />
         </w:numPr>
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115331,6 +115483,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -115352,6 +115505,7 @@
       <w:pPr>
         <w:pStyle w:val="ListContinue" />
         <w:rPr>
+          <w:rStyle w:val="wyrnienie" />
           <w:b w:val="false" />
           <w:bCs w:val="false" />
           <w:i w:val="false" />
@@ -135618,7 +135772,9 @@
       <w:pPr>
         <w:pStyle w:val="Heading4" />
         <w:ind w:left="1134" w:hanging="648" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -135630,7 +135786,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="49F37683" w14:textId="5A99D992">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00316D67">
         <w:rPr>
@@ -136082,7 +136240,9 @@
       <w:pPr>
         <w:pStyle w:val="Heading4" />
         <w:ind w:left="1134" w:hanging="648" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -136602,7 +136762,9 @@
       <w:pPr>
         <w:pStyle w:val="Heading4" />
         <w:ind w:left="1134" w:hanging="648" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -137169,7 +137331,9 @@
       <w:pPr>
         <w:pStyle w:val="Heading4" />
         <w:ind w:left="1134" w:hanging="648" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -138828,7 +138992,9 @@
       <w:pPr>
         <w:pStyle w:val="Heading4" />
         <w:ind w:left="1134" w:hanging="648" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -138840,7 +139006,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="5FD8D9E0" w14:textId="0EB07429">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="006324F7">
         <w:rPr>
@@ -143587,7 +143755,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="38490EFD" w14:textId="1E679467">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -143658,7 +143828,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="65D0CA76" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -143670,7 +143842,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="15F406CF" w14:textId="77777777">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:rPr>
@@ -146464,7 +146638,9 @@
     <w:p w:rsidR="000F7F70" w:rsidP="00DA772A" w:rsidRDefault="000F7F70" w14:paraId="469724DA" w14:textId="7036E952">
       <w:pPr>
         <w:pStyle w:val="Ramkaprzykadu" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r>
         <w:t>Przykładem błędnej analizy jest historia samochodu Forda Pinto</w:t>
@@ -158709,6 +158885,7 @@
       <w:pPr>
         <w:pStyle w:val="Heading2" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:iCs w:val="false" />
           <w:lang w:val="en-GB" />
@@ -164120,7 +164297,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="018CE3EA" w14:textId="066265AB">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="tlid-translation" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t xml:space="preserve">Stara technika </w:t>
@@ -164423,7 +164602,9 @@
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="07189BCE" w14:textId="4F6ABE75">
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
-        <w:rPr />
+        <w:rPr>
+          <w:rStyle w:val="NazwaProgramowa" />
+        </w:rPr>
       </w:pPr>
       <w:r w:rsidRPr="00001019">
         <w:t>Łatwość dokonywania zmian przez refaktoryzację wpływa też na zakres zmian</w:t>
@@ -165323,6 +165504,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>
@@ -167157,6 +167339,7 @@
       <w:pPr>
         <w:pStyle w:val="NormalIndent" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:i w:val="false" />
           <w:lang w:val="en-GB" />
         </w:rPr>
@@ -173347,6 +173530,7 @@
       <w:pPr>
         <w:pStyle w:val="Heading3" />
         <w:rPr>
+          <w:rStyle w:val="angielskawstawka" />
           <w:lang w:val="en-GB" />
         </w:rPr>
       </w:pPr>

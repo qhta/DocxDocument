@@ -37,7 +37,7 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   {
     SetParent(parent);
   }
-
+  
   /// <summary>
   /// GroupStyle ID of the paragraph style used to format the contents of this paragraph.
   /// </summary>
@@ -74,6 +74,8 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   }
   private ConditionalFormatFlags? _ConditionalFormatStyle;
 
+  public bool BreakTest;
+
   /// <summary>
   /// Run properties for the paragraph mark, specifying formatting for the paragraph end character.
   /// </summary>
@@ -81,10 +83,16 @@ public partial class ParagraphProperties: BaseParagraphProperties<DXW.ParagraphP
   [OpenXmlProperty(nameof(DXW.ParagraphProperties.ParagraphMarkRunProperties))]
   public ParagraphMarkRunProperties? ParagraphMarkRunProperties
   {
-    get => GetProperty(ref _ParagraphMarkRunProperties, GetBackstageObject()
-        ?.ParagraphMarkRunProperties);
+    get
+    {
+      var result = GetProperty(ref _ParagraphMarkRunProperties, GetBackstageObject()?.ParagraphMarkRunProperties);
+      if (BreakTest && result!=null)
+        result.BreakTest = true;
+      return result;
+    }
     set => SetProperty(ref _ParagraphMarkRunProperties, value);
   }
+
   private ParagraphMarkRunProperties? _ParagraphMarkRunProperties;
 
   /// <summary>

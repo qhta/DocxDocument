@@ -7015,7 +7015,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1A546394" textId="36D4C402" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="Emphasis" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="„" />
@@ -11997,7 +11997,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6381B576" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
     <numberingProperties numberingLevelReference="Level1" numberingId="15" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -13744,7 +13744,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="421FDDD6" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Dla przykładu edytor tekstów powinien mieć możliwość otwierania, edycji i zapisywania dokumentów przygotowanych przy pomocy innych edytorów tekstów. System obsługi sprzedaży (przyjmowania i realizacji zamówień) powinien mieć możliwość współdziałania z systemem finansowo-księgowym dla wystawiania i rejestracji faktur." />
@@ -13900,7 +13900,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0CE97E87" textId="4E754A64" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent" keepNext="true">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties boldCS="true" />
@@ -14473,7 +14473,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="4BECB25C" textId="5221F45E" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" bold="true" boldCS="true" />
@@ -14559,7 +14559,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="191240EB" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
     <numberingProperties numberingLevelReference="Level1" numberingId="21" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -14573,7 +14573,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6C5127C6" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
     <numberingProperties numberingLevelReference="Level1" numberingId="21" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -14587,7 +14587,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="006FBDCF" textId="032FD949" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
     <numberingProperties numberingLevelReference="Level1" numberingId="21" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -14605,7 +14605,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2D0FBF5A" textId="77777777" rsidParagraphAddition="00D26370" rsidParagraphProperties="00F90BAE" rsidRunAdditionDefault="00D26370" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -19340,7 +19340,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="17463876" textId="5A019103" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties bold="true" boldCS="true" />
@@ -19770,7 +19770,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="399ABCCB" textId="4021CE57" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet2" leftIndent="85.05 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -20079,7 +20079,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1F9F909E" textId="03D9C82F" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet2" leftIndent="85.05 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -20096,7 +20096,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="477BC82D" textId="67D174E0" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet2" leftIndent="85.05 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="w inżynierii oprogramowania" />
@@ -20137,7 +20137,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="163270BF" textId="3D9680F9" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties bold="true" boldCS="true" />
@@ -21225,7 +21225,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="572FC947" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties italic="false" italicCS="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" italicCS="false" language="en-GB" />
     <numberingProperties numberingLevelReference="Level1" numberingId="20" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -21241,7 +21241,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5F498EC5" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
     <numberingProperties numberingLevelReference="Level1" numberingId="20" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -26278,7 +26278,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="31212526" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Ramkacytatu" leftIndent="56.7 pt" hangingIndent="21.25 pt">
-    <paragraphMarkRunProperties italic="false" italicCS="false" languageEA="pl-PL" />
+    <paragraphMarkRunProperties runStyle="tlid-translation" italic="false" italicCS="false" languageEA="pl-PL" />
     <numberingProperties numberingLevelReference="Level1" numberingId="22" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -35670,7 +35670,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1B3A8D2D" textId="5CD3FCAA" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties italic="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties italic="true" />
@@ -35708,7 +35708,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3046B9CF" textId="30FB76B7" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties italic="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Brytyjski instytut standaryzacji " />
@@ -35741,7 +35741,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="24531876" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -35758,7 +35758,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="22DE2DAD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45185,7 +45185,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="68378B4A" textId="76FFAED2" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="reference-text" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Model V był równolegle rozwijany pod koniec lat osiemdziesiątych w Niemczech (pod nazwą „V-Modell”) i Stanach Zjednoczonych. W Niemczech w 1992 roku stał się standardem wytwarzania oprogramowania dla " />
@@ -45306,7 +45306,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0F8146A9" textId="715F5F99" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00134F0B" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Heading3">
-    <paragraphMarkRunProperties italic="false" italicCS="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" italicCS="false" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Toc17100198" id="348" />
   <w:BookmarkStart name="_Toc19863911" id="349" />
@@ -45684,7 +45684,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0BD30A6D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45693,7 +45693,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3A43A814" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45702,7 +45702,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5093E5BD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45711,7 +45711,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="54E17673" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45720,7 +45720,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6889FE1B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45769,7 +45769,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3FAB484D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45778,7 +45778,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="29017C9A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45787,7 +45787,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3915F67D" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45804,7 +45804,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1A9DEB62" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45813,7 +45813,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="375BDD80" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45822,7 +45822,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5A4D5B9A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45860,7 +45860,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="7FA0F946" textId="2B7D6EA0" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45880,7 +45880,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5D87F4BA" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -45889,7 +45889,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="43C47EFA" textId="28D28441" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00D26095" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Intitle">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -54659,7 +54659,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5A59B70B" textId="4AD727D9" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="wyrnienie" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" />
@@ -54831,7 +54831,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="30EFB95B" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="wyrnienie" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" />
@@ -54966,7 +54966,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="56305835" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="wyrnienie" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" />
@@ -55128,7 +55128,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0B497BAF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="wyrnienie" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" />
@@ -55251,7 +55251,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="34B5A8EF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="wyrnienie" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" />
@@ -58076,7 +58076,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="004A251F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Aby jednak zewnętrzne wymagania jakościowe mogły być spełnione, trzeba je przełożyć na " />
@@ -58116,7 +58116,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="377EB6B5" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -61252,7 +61252,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="7A3120D7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties italic="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Uważny czytelnik zauważy, że terminy metryki, miary i pomiaru są w tym rozdziale używane dość swobodnie, a często zamiennie. Pozwolimy sobie na taką swobodę ze względu na to, że w literaturze anglojęzycznej pojęcia te są często nieodróżniane od siebie. Nawet w normie ISO 9126 stosowane są tabele, w których definiowane są od razu metryki, miary i sposoby pomiaru. Odróżnienie metryki od miary jest potrzebne przy konstruowaniu matematycznego modelu jakości, zwłaszcza modelu drzewiastego. Wówczas, aby przeliczać metryki na czynniki jakości, musimy mieć metryki w postaci znormalizowanej do skali od 0 do 1. Jeśli natomiast potrzebujemy jedynie porównywać metryki wyznaczone za pomocą takich samych miar, to nie musimy normalizować wyników pomiaru i wówczas pojęcia metryki i miary się ze sobą łączą w sposób nieodróżnialny." />
@@ -69236,7 +69236,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1C94DC90" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00086D21" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="texhtml" />
   </paragraphProperties>
   <m:Paragraph>
     <m:OfficeMath>
@@ -69295,7 +69295,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="15DE31FE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="texhtml" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="texhtml" />
@@ -69304,7 +69304,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0830A12A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00086D21" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="texhtml" />
   </paragraphProperties>
   <m:Paragraph>
     <m:OfficeMath>
@@ -69930,7 +69930,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="21757115" textId="23F30621" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00227631">
     <runProperties bold="true" boldCS="true" italic="true" />
@@ -71552,7 +71552,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="29F2F71A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Heading3">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Toc19863940" id="527" />
   <w:BookmarkStart name="_Toc21675148" id="528" />
@@ -75812,7 +75812,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3FE30036" textId="05CBD374" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00116675" rsidRunAdditionDefault="008C16D7" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Podpispodrysunkiem">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Ref21427030" id="566" />
   <w:Run>
@@ -80344,7 +80344,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="18A1FFB2" textId="2FFD6BE4" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Organizacja, która chce osiągnąć trzeci poziom dojrzałości, musi położyć nacisk na koordynację działań związanych z opracowywaniem i ulepszaniem procesów wytwarzania oprogramowania w całej organizacji. Musi opracować i zapisać politykę w tym zakresie i musi postępować zgodnie z tą polityką. Zazwyczaj w organizacji powołuje się grupę inżynierów procesu oprogramowania (" />
@@ -81080,7 +81080,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3A45CFFA" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Intitle">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Toc22666507" id="626" />
   <w:Run rsidProps="00001019">
@@ -85636,7 +85636,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3D96B845" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Standardy rodziny ISO 330xx zawierają wymagania, wytyczne i wskazówki do  oceny procesu. Zasadniczo nadają się do oceny dowolnego procesu, ale standardy ISO 3305x zawierają modele referencyjne różnych procesów zarządzania, a standardy od ISO 33060 wzwyż – modele oceny procesu do stosowania w inżynierii systemów i oprogramowania. Wstęp do tej rodziny standardów stanowi ISO 29169, który opisuje z" />
@@ -85837,7 +85837,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="215985C7" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Standard ISO 24773-1 opisuje wymagania dla certyfikacji " />
@@ -85849,7 +85849,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="026DEF46" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -85913,7 +85913,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2D676A16" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Stary, lecz aktualny standard ISO 14756 z 1999 dotyczy pomiaru wydajności systemów informatycznych. Nowy standard ISO 15939 " />
@@ -86371,7 +86371,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3CC2FB0C" textId="5D5CB276" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="ISO 9000 to rodzina standardów poświęcona systemom zarządzania jakością." />
@@ -86455,7 +86455,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1F25C89D" textId="70BABDD4" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="tlid-translation" />
@@ -87696,7 +87696,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="470BB7B6" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00702E2F">
     <runProperties runStyle="wyrnienie" italic="false" italicCS="false" />
@@ -87768,7 +87768,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="7F4D40FF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00702E2F">
     <runProperties runStyle="wyrnienie" italic="false" italicCS="false" />
@@ -87896,7 +87896,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="3249CCB5" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00702E2F">
     <runProperties runStyle="wyrnienie" italic="false" italicCS="false" />
@@ -87941,7 +87941,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="17988E6E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00702E2F">
     <runProperties runStyle="wyrnienie" italic="false" italicCS="false" />
@@ -87987,7 +87987,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="032F186A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="003975E8">
     <runProperties runStyle="wyrnienie" italic="false" italicCS="false" />
@@ -93353,7 +93353,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="48F1E7FD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Listanumerowanazrozwiniciem">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="true" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="true" />
     <numberingProperties numberingLevelReference="Level1" numberingId="54" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93418,7 +93418,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6B67E604" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Listanumerowanazrozwiniciem">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="true" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="true" />
     <numberingProperties numberingLevelReference="Level1" numberingId="54" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93554,7 +93554,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="04DF51B0" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Listanumerowanazrozwiniciem">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="true" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="true" />
     <numberingProperties numberingLevelReference="Level1" numberingId="54" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93565,7 +93565,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="064D73D4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93574,7 +93574,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="646149E8" textId="64138867" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00D233DC">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" />
@@ -93603,7 +93603,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="035D2479" textId="225D8FB2" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00D233DC">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" />
@@ -93624,7 +93624,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="274CEB9C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93641,7 +93641,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="4CF7753F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93676,7 +93676,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="4705290E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93693,7 +93693,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2C04C891" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93702,7 +93702,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="4E8F2B48" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93711,7 +93711,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="657C435E" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93720,7 +93720,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6B3161A9" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93729,7 +93729,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="607C7B8A" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93738,7 +93738,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="229C53BF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93747,7 +93747,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="62458E77" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93756,7 +93756,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="21776165" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93765,7 +93765,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="7BE02453" textId="1379B1C8" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93782,7 +93782,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="60DE6CAD" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93791,7 +93791,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="4FFC11AC" textId="03053FFD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93808,7 +93808,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="143ED1BF" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93817,7 +93817,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="49015332" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Listanumerowanazrozwiniciem">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="true" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="true" />
     <numberingProperties numberingLevelReference="Level1" numberingId="54" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93827,7 +93827,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="52E17197" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93836,7 +93836,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2DCF9230" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93845,7 +93845,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0F27F73C" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93855,7 +93855,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0B446A54" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93864,7 +93864,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5AAFCE76" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93873,7 +93873,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="25907CAE" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93882,7 +93882,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="330BE3B2" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93892,7 +93892,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="6A2AFE40" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93902,7 +93902,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0E68CE3F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93912,7 +93912,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="65BCF710" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93922,7 +93922,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1D5F1926" textId="409ED9EE" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93940,7 +93940,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="645495B4" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="00DB6C95" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
     <numberingProperties numberingLevelReference="Level2" numberingId="2" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93950,7 +93950,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1BFFFE7F" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93959,7 +93959,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="46D31B63" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListBullet" hangingIndent="14.75 pt">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93968,7 +93968,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2BCE8938" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="003F38B4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="Listanumerowanazrozwiniciem">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="true" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="true" />
     <numberingProperties numberingLevelReference="Level1" numberingId="54" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
@@ -93978,7 +93978,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2D730488" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -93987,7 +93987,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="7A8031CE" textId="74919FBD" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="ListContinue">
-    <paragraphMarkRunProperties bold="false" boldCS="false" italic="false" italicCS="false" />
+    <paragraphMarkRunProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <runProperties runStyle="wyrnienie" bold="false" boldCS="false" italic="false" italicCS="false" />
@@ -109140,7 +109140,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="0F7D0347" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -109149,7 +109149,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="49F37683" textId="5A99D992" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00316D67">
     <runProperties runStyle="tlid-translation" italic="true" italicCS="false" />
@@ -109476,7 +109476,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1EE5CA77" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -109901,7 +109901,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="67BD6DD1" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -110318,7 +110318,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="65B42CD4" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -112205,7 +112205,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="591042A0" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="000F7F70" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Heading4" leftIndent="56.7 pt" hangingIndent="32.4 pt">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -112214,7 +112214,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="5FD8D9E0" textId="0EB07429" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="006324F7">
     <runProperties runStyle="tlid-translation" italic="true" italicCS="false" />
@@ -116222,7 +116222,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="38490EFD" textId="1E679467" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -116269,7 +116269,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="65D0CA76" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -116278,7 +116278,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="15F406CF" textId="77777777" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <runProperties runStyle="tlid-translation" />
@@ -118460,7 +118460,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="469724DA" textId="7036E952" rsidParagraphAddition="000F7F70" rsidParagraphProperties="00DA772A" rsidRunAdditionDefault="000F7F70">
   <paragraphProperties paragraphStyleId="Ramkaprzykadu">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run>
     <w:Text text="Przykładem błędnej analizy jest historia samochodu Forda Pinto" />
@@ -129232,7 +129232,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="61202589" textId="49DE358D" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00234451" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Heading2">
-    <paragraphMarkRunProperties italic="false" italicCS="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" italicCS="false" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Toc29749378" id="787" />
   <w:Run>
@@ -133236,7 +133236,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="018CE3EA" textId="066265AB" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="tlid-translation" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Stara technika " />
@@ -133474,7 +133474,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="07189BCE" textId="4F6ABE75" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="00001019">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties />
+    <paragraphMarkRunProperties runStyle="NazwaProgramowa" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Łatwość dokonywania zmian przez refaktoryzację wpływa też na zakres zmian" />
@@ -134166,7 +134166,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="2365DEFA" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="Pełne pokrycie kodu testami wymaga też znacznej dyscypliny. Po modyfikacji metody, która już kiedyś była przetestowana, trzeba sprawdzić i ewentualnie zmodyfikować test tak, aby pokrył też nowo utworzone ścieżki wykonania." />
@@ -135562,7 +135562,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="71F4DC46" textId="6B13E951" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="006201E4" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="NormalIndent">
-    <paragraphMarkRunProperties italic="false" language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" italic="false" language="en-GB" />
   </paragraphProperties>
   <w:Run rsidProps="00001019">
     <w:Text text="TMM jest " />
@@ -140385,7 +140385,7 @@
 </w:Paragraph>
 <w:Paragraph paragraphId="1B2FEBF1" textId="77777777" rsidParagraphAddition="00DC5A5D" rsidParagraphProperties="008D02FF" rsidRunAdditionDefault="00DC5A5D" rsidParagraphMarkRevision="001F40F5">
   <paragraphProperties paragraphStyleId="Heading3">
-    <paragraphMarkRunProperties language="en-GB" />
+    <paragraphMarkRunProperties runStyle="angielskawstawka" language="en-GB" />
   </paragraphProperties>
   <w:BookmarkStart name="_Toc29749396" id="822" />
   <w:BookmarkStart name="_Toc34547071" id="823" />
