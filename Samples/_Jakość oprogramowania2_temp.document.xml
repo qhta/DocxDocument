@@ -10017,7 +10017,12 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="8422" w:dyaOrig="5825" w14:anchorId="4160FA74" />
+        <w:object w:dxaOrig="8422" w:dyaOrig="5825" w14:anchorId="4160FA74">
+          <v:shape id="_x0000_i1025" style="width:388.5pt;height:266.25pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId34" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1025" DrawAspect="Content" ObjectID="_1834316799" r:id="rId35" />
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="4E247C44" w14:textId="1D2696DD">
@@ -10187,7 +10192,12 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="6461" w:dyaOrig="3665" w14:anchorId="4074F8AA" />
+        <w:object w:dxaOrig="6461" w:dyaOrig="3665" w14:anchorId="4074F8AA">
+          <v:shape id="_x0000_i1026" style="width:324pt;height:180pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId36" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1026" DrawAspect="Content" ObjectID="_1834316800" r:id="rId37" />
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="7668775F" w14:textId="560CF8B9">
@@ -10380,7 +10390,12 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="9412" w:dyaOrig="4350" w14:anchorId="62745CAF" />
+        <w:object w:dxaOrig="9412" w:dyaOrig="4350" w14:anchorId="62745CAF">
+          <v:shape id="_x0000_i1027" style="width:403.5pt;height:187.5pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId38" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="CorelDRAWHome.Graphic.18" ShapeID="_x0000_i1027" DrawAspect="Content" ObjectID="_1834316801" r:id="rId39" />
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="25C7B00D" w14:textId="0768D665">
@@ -58738,7 +58753,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="8364" w:dyaOrig="5898" w14:anchorId="251497FE" />
+        <w:object w:dxaOrig="8364" w:dyaOrig="5898" w14:anchorId="251497FE">
+          <v:shape id="_x0000_i1028" style="width:417.75pt;height:295.5pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId83" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1028" DrawAspect="Content" ObjectID="_1834316802" r:id="rId84">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="28B7CD55" w14:textId="0275D70A">
@@ -58930,7 +58952,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="8506" w:dyaOrig="6438" w14:anchorId="2217ACC3" />
+        <w:object w:dxaOrig="8506" w:dyaOrig="6438" w14:anchorId="2217ACC3">
+          <v:shape id="_x0000_i1029" style="width:424.5pt;height:324pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId85" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1029" DrawAspect="Content" ObjectID="_1834316803" r:id="rId86">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="07BA940B" w14:textId="0B9AC233">
@@ -59430,7 +59459,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="6663" w:dyaOrig="8600" w14:anchorId="014B853E" />
+        <w:object w:dxaOrig="6663" w:dyaOrig="8600" w14:anchorId="014B853E">
+          <v:shape id="_x0000_i1030" style="width:331.5pt;height:6in" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId87" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1030" DrawAspect="Content" ObjectID="_1834316804" r:id="rId88">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="004B4D18" w14:paraId="3478361C" w14:textId="51DF7ECA">
@@ -59813,7 +59849,14 @@
         <w:jc w:val="center" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="7797" w:dyaOrig="11999" w14:anchorId="49434B2D" />
+        <w:object w:dxaOrig="7797" w:dyaOrig="11999" w14:anchorId="49434B2D">
+          <v:shape id="_x0000_i1031" style="width:388.5pt;height:597.75pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId89" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1031" DrawAspect="Content" ObjectID="_1834316805" r:id="rId90">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="006201E4" w:rsidRDefault="00DC5A5D" w14:paraId="5AD54826" w14:textId="20AD2814">
@@ -59875,7 +59918,14 @@
         <w:pStyle w:val="NormalIndent" />
       </w:pPr>
       <w:r w:rsidRPr="00001019">
-        <w:object w:dxaOrig="8506" w:dyaOrig="6409" w14:anchorId="35A7EB45" />
+        <w:object w:dxaOrig="8506" w:dyaOrig="6409" w14:anchorId="35A7EB45">
+          <v:shape id="_x0000_i1032" style="width:424.5pt;height:317.25pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId91" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1032" DrawAspect="Content" ObjectID="_1834316806" r:id="rId92">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00E96225" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="380B8C14" w14:textId="188CCA81">
@@ -79611,7 +79661,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="7797" w:dyaOrig="2636" w14:anchorId="0F7A434F" />
+        <w:object w:dxaOrig="7797" w:dyaOrig="2636" w14:anchorId="0F7A434F">
+          <v:shape id="_x0000_i1033" style="width:388.5pt;height:129pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId139" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1033" DrawAspect="Content" ObjectID="_1834316807" r:id="rId140">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="0EE377D8" w14:textId="10FBC52F">
@@ -93909,7 +93966,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="6402" w:dyaOrig="845" w14:anchorId="3864F0A8" />
+        <w:object w:dxaOrig="6402" w:dyaOrig="845" w14:anchorId="3864F0A8">
+          <v:shape id="_x0000_i1034" style="width:320.25pt;height:42pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId156" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1034" DrawAspect="Content" ObjectID="_1834316808" r:id="rId157">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidR="00DC5A5D" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="55DD1FBE" w14:textId="71B1384D">
@@ -94373,7 +94437,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="6942" w:dyaOrig="1496" w14:anchorId="71D9E360" />
+        <w:object w:dxaOrig="6942" w:dyaOrig="1496" w14:anchorId="71D9E360">
+          <v:shape id="_x0000_i1036" style="width:345.75pt;height:74.25pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId160" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1036" DrawAspect="Content" ObjectID="_1834316810" r:id="rId161">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="002441A7" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="048480BA" w14:textId="7575F900">
@@ -95547,7 +95618,14 @@
         <w:keepNext />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="8487" w:dyaOrig="2985" w14:anchorId="17BF0869" />
+        <w:object w:dxaOrig="8487" w:dyaOrig="2985" w14:anchorId="17BF0869">
+          <v:shape id="_x0000_i1037" style="width:424.5pt;height:149.25pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId163" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1037" DrawAspect="Content" ObjectID="_1834316811" r:id="rId164">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00001019" w:rsidR="00F92EC7" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="6B2F78E5" w14:textId="66273C90">
@@ -136705,7 +136783,14 @@
         <w:rPr>
           <w:lang w:val="en-US" />
         </w:rPr>
-        <w:object w:dxaOrig="7542" w:dyaOrig="4270" w14:anchorId="21BD29E5" />
+        <w:object w:dxaOrig="7542" w:dyaOrig="4270" w14:anchorId="21BD29E5">
+          <v:shape id="_x0000_i1038" style="width:373.5pt;height:3in" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId409" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1038" DrawAspect="Content" ObjectID="_1834316812" r:id="rId410">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidR="000F7F70" w:rsidP="00116675" w:rsidRDefault="007A1A24" w14:paraId="0B851F1C" w14:textId="6DD53603">
@@ -136913,7 +136998,14 @@
         <w:keepNext />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="7938" w:dyaOrig="6529" w14:anchorId="1884909F" />
+        <w:object w:dxaOrig="7938" w:dyaOrig="6529" w14:anchorId="1884909F">
+          <v:shape id="_x0000_i1039" style="width:396pt;height:326.25pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId411" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1039" DrawAspect="Content" ObjectID="_1834316813" r:id="rId412">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidRPr="00900CAB" w:rsidR="000F7F70" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="0B565CE9" w14:textId="1B59BE80">
@@ -137241,7 +137333,14 @@
         <w:pStyle w:val="Figure" />
       </w:pPr>
       <w:r>
-        <w:object w:dxaOrig="7407" w:dyaOrig="1683" w14:anchorId="32160532" />
+        <w:object w:dxaOrig="7407" w:dyaOrig="1683" w14:anchorId="32160532">
+          <v:shape id="_x0000_i1040" style="width:366pt;height:85.5pt" o:ole="false" type="#_x0000_t75">
+            <v:imagedata r:id="rId413" />
+          </v:shape>
+          <o:OLEObject Type="Embed" ProgID="Word.Document.12" ShapeID="_x0000_i1040" DrawAspect="Content" ObjectID="_1834316814" r:id="rId414">
+            <o:FieldCodes>\s</o:FieldCodes>
+          </o:OLEObject>
+        </w:object>
       </w:r>
     </w:p>
     <w:p w:rsidR="000F7F70" w:rsidP="00116675" w:rsidRDefault="008C16D7" w14:paraId="5AA0B199" w14:textId="6AC5201B">

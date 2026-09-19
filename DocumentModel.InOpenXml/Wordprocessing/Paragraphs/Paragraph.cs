@@ -220,8 +220,8 @@ public partial class Paragraph: ModelElementWithItems<DXW.Paragraph>, IHexIdentO
     get
     {
       var result = GetProperty(ref _ParagraphProperties, _openXmlParagraph?.ParagraphProperties);
-      if (ParagraphId == 0x1A546394 && result!=null)
-        result.BreakTest = true;
+      //if (ParagraphId == 0x1A546394 && result!=null)
+      //  result.BreakTest = true;
       return result;
     }
     set => SetProperty(ref _ParagraphProperties, value);

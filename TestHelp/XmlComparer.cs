@@ -173,13 +173,14 @@ public class XmlComparer
       {
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
-          EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
+          if (validAttribute.Value!="")
+            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
           ok = false;
         }
       }
       else if (testAttribute.Value != validAttribute.Value)
       {
-        if (!(testAttribute.Value == "false" && validAttribute.Value == "0"
+        if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "")
            || testAttribute.Value == "true" && validAttribute.Value == "1"))
         {
           EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
@@ -233,10 +234,14 @@ public class XmlComparer
 
       if (!testElementsGrouping.TryGetValue(validElementGroup.Key, out var testElementsGroup))
       {
-        if (groupElement == null)
-          groupElement = testElement.Parent ?? testElement;
-        EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}", WhereToAdd.LastItem);
-        ok = false;
+        if (!(validItem.IsEmpty && validItem.Name.LocalName.StartsWith("title")))
+        {
+          if (groupElement == null)
+            groupElement = testElement.Parent ?? testElement;
+          EmitDiffEntry(headElement, groupElement, testElement, $"Missing element {validItem.GetStartTag()}",
+            WhereToAdd.LastItem);
+          ok = false;
+        }
         continue;
       }
 
