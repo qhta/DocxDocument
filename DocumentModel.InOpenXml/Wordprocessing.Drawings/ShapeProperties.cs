@@ -6,7 +6,8 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// This class provides configuration for geometry, fill, outline, effects, 3D settings, and other visual aspects of a shape.
 /// </summary>
 [DataContract]
+[OpenXmlType(typeof(DXO10WDS.ShapeProperties))]
 [XmlRoot("ShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
-public class ShapeProperties : DocumentModel.Drawings.ShapeProperties
+public class ShapeProperties : DocumentModel.Drawings.ShapeProperties<DXO10WDS.ShapeProperties>
 {
 }

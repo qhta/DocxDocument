@@ -210,12 +210,12 @@ public partial class ParagraphProperties: ModelElement<DXD.ParagraphProperties>
   /// </summary>
   [DataMember]
   [OpenXmlElement(typeof(DXD.BulletColor))]
-  public ColorType? BulletColor
+  public Color? BulletColor
   {
     get => GetElement(ref _BulletColor, GetBackstageObject(), typeof(DXD.BulletColor));
     set => SetProperty(ref _BulletColor, value);
   }
-  private ColorType? _BulletColor;
+  private Color? _BulletColor;
 
   /// <summary>
   ///  Specifies the color of the bullets should be the same as of the text run.

@@ -21,54 +21,6 @@
 public partial class WordprocessingGroup : WordprocessingGroupType<DXO10WDG.WordprocessingGroup>
 {
   /// <summary>
-  /// A shape element contained within the group, representing an individual graphical object.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.Shape))]
-  public WordprocessingShape? WordprocessingShape
-  {
-    get => GetElement(ref _WordprocessingShape, GetBackstageObject(), typeof(DXD.Shape));
-    set => SetProperty(ref _WordprocessingShape, value);
-  }
-  private WordprocessingShape? _WordprocessingShape;
-
-  /// <summary>
-  /// A child group shape element, enabling nested grouping of shapes for hierarchical organization.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.GroupShape))]
-  public GroupShape? GroupShape
-  {
-    get => GetElement(ref _GroupShape, GetBackstageObject(), typeof(DXD.GroupShape));
-    set => SetProperty(ref _GroupShape, value);
-  }
-  private GroupShape? _GroupShape;
-
-  /// <summary>
-  /// A graphic frame element contained within the group, used for advanced graphical content such as images, charts, or diagrams.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.GraphicFrame))]
-  public GraphicFrame? GraphicFrame
-  {
-    get => GetElement(ref _GraphicFrame, GetBackstageObject(), typeof(DXD.GraphicFrame));
-    set => SetProperty(ref _GraphicFrame, value);
-  }
-  private GraphicFrame? _GraphicFrame;
-
-  /// <summary>
-  /// A picture element contained within the group, representing an embedded image.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.Picture))]
-  public DocumentModel.Drawings.Pictures.Picture? Picture
-  {
-    get => GetElement(ref _Picture, GetBackstageObject(), typeof(DXD.Picture));
-    set => SetProperty(ref _Picture, value);
-  }
-  private DocumentModel.Drawings.Pictures.Picture? _Picture;
-
-  /// <summary>
   /// List of OfficeArt extensions associated with the group, allowing for additional metadata or custom features.
   /// </summary>
   [DataMember]

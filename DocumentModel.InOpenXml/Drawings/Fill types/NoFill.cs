@@ -28,13 +28,8 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public class NoFill : Fill
+public class NoFill : Fill<DXD.NoFill>
 {
-  /// <summary>
-  /// Defines the OpenXmlElementTypes for this fill type, which is DXD.NoFill.
-  /// </summary>
-  protected override Type OpenXmlElementType => typeof(DXD.NoFill);
-
   /// <summary>
   /// Indicates that this fill type is not empty, as it does not need any attributes.
   /// </summary>

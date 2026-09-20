@@ -5,7 +5,7 @@ namespace DocumentModel;
 ///   Represents a collection of model elements associated with an OpenXml element, which loads separate elements on demand.
 /// </summary>
 [LazyLoad]
-public abstract partial class ContentItemsCollection<ItemType> : ModelElementCollection<ItemType, DX.OpenXmlCompositeElement>
+public abstract partial class ContentItemsCollection<ItemType> : ContentItemsCollection, IEnumerable<ItemType>
   where ItemType : ModelElement
 {
 
@@ -24,9 +24,8 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
   /// <param name="parent">The parent ModelElement that owns this collection. Cannot be null.</param>
   /// <param name="dataSource">The underlying OpenXmlCompositeElement that provides the XML structure for the collection. Can be null.</param>
   protected ContentItemsCollection(ModelElement parent, DX.OpenXmlCompositeElement? dataSource) :
-    base(parent)
+    base(parent, dataSource)
   {
-    SetDataSource(dataSource);
   }
 
   /// <summary>
@@ -118,4 +117,12 @@ public abstract partial class ContentItemsCollection<ItemType> : ModelElementCol
     return true;
   }
 
+  /// <summary>
+  /// Returns an enumerator that iterates through the collection of model elements.
+  /// </summary>
+  /// <returns></returns>
+  public new IEnumerator<ItemType> GetEnumerator()
+  {
+    return base.GetTypedEnumerator<ItemType>();
+  }
 }

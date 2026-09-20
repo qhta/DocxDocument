@@ -212,11 +212,23 @@ public abstract partial class DrawingColor<T> : IColor, ITintableColor, ITransfo
   /// </summary>
   /// <param name="transformation">The transformation to add.</param>
   /// <returns>True if the transformation was added successfully; otherwise, false.</returns>
-  public bool AddTransformation(IColorTransformation transformation)
+  public bool AddTransformation(ColorTransformation transformation)
   {
     if (this.ColorTransformations.Contains(transformation))
       return false;
     this.ColorTransformations.Add((transformation as ColorTransformation)!);
     return true;
+  }
+
+  /// <summary>
+  /// Adds a color transformation to the collection of transformations applied to the color (interface overload).
+  /// </summary>
+  /// <param name="transformation">The transformation to add.</param>
+  /// <returns>True if the transformation was added successfully; otherwise, false.</returns>
+  public bool AddTransformation(IColorTransformation transformation)
+  {
+    if (transformation is ColorTransformation ct)
+      return AddTransformation(ct);
+    return false;
   }
 }

@@ -36,12 +36,8 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class PatternFill: Fill
+public partial class PatternFill: Fill<DXD.PatternFill>
 {
-  /// <summary>
-  ///  Specifies the OpenXmlElement type for this PatternFill class.
-  /// </summary>
-  protected override Type OpenXmlElementType => typeof(DXD.PatternFill);
 
   /// <summary>
   ///   Preset pattern type used for the fill.

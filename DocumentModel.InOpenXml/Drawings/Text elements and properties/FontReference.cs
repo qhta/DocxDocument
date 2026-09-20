@@ -42,11 +42,23 @@ public partial class FontReference: ModelElement<DXD.FontReference>
   /// </summary>
   [DataMember]
   [OpenXmlProperty(nameof(DXD.FontReference.RgbColorModelPercentage))]
-  public ColorType? Color
+  [OpenXmlElement(typeof(DXD.HslColor))]
+  [OpenXmlElement(typeof(DXD.PresetColor))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelPercentage))]
+  [OpenXmlElement(typeof(DXD.SchemeColor))]
+  [OpenXmlElement(typeof(DXD.SystemColor))]
+  public Color? Color
   {
-    get => GetProperty(ref _Color, GetBackstageObject()?.RgbColorModelPercentage);
+    get => GetElement(ref _Color, GetBackstageObject(), 
+      typeof(DXD.HslColor),
+      typeof(DXD.PresetColor),
+      typeof(DXD.RgbColorModelHex),
+      typeof(DXD.RgbColorModelPercentage),
+      typeof(DXD.SchemeColor),
+      typeof(DXD.SystemColor));
     set => SetProperty(ref _Color, value);
   }
-  private ColorType? _Color;
+  private Color? _Color;
 }
 

@@ -22,5 +22,5 @@ public interface ILazyLoadable
   /// <summary>
   /// If LazyLoad is enabled, this method loads the related data from the data source and disables lazy loading.
   /// </summary>
-  public void TryLazyLoad();
+  public bool TryLazyLoad();
 }

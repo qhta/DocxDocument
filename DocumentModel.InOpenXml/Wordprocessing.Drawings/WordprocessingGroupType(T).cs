@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing.Drawings;
 /// This class provides access to non-visual properties and group properties, enabling configuration and management of grouped graphical content.
 /// </summary>
 [OpenXmlType(typeof(DXO10WDG.WordprocessingGroupType))]
-public abstract partial class WordprocessingGroupType<T> : ModelElement<T> where T : DXO10WDG.WordprocessingGroupType
+public abstract partial class WordprocessingGroupType<T> : ModelElementWithItems<T> where T : DXO10WDG.WordprocessingGroupType
 {
   /// <summary>
   /// Non-visual properties for the group type, including identifiers, names, and descriptive information.

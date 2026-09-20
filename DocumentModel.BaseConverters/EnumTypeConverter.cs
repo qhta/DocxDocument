@@ -46,8 +46,13 @@ public static partial class EnumTypeConverter
   /// Maps enum types to their name-value bidirectional dictionaries.
   /// The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to openXmlEnumValues objects.
   /// </summary>
-  private static readonly Dictionary<Type, BiDiDictionary<object, object>> mappingEnumValues = new();
+  private static readonly Dictionary<(Type, Type), BiDiDictionary<object, object>> mappingEnumValues = new();
 
+  /// <summary>
+  /// Maps enum types to their name-value bidirectional dictionaries for string conversions.
+  /// The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to string values.
+  /// </summary>
+  private static readonly Dictionary<Type, BiDiDictionary<object, object>> enumValuesToString = new();
 
   /// <summary>
   /// Creates a mapping between model enum values and target type values.
@@ -73,29 +78,28 @@ public static partial class EnumTypeConverter
 
 
   /// <summary>
-  /// Creates a mapping between model enum values and OpenXml enum values.
+  /// Creates a mapping between model enum values and string values.
   /// </summary>
   /// <param name="modelEnumType">The model enum type.</param>
-  /// <returns>Mapping between model enum values and OpenXml enum values.</returns>
+  /// <returns>Mapping between model enum values and string values.</returns>
   /// <exception cref="InvalidOperationException"></exception>
   private static BiDiDictionary<object, object> GetEnumValuesMapToStringType(Type modelEnumType)
   {
-
     var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
     if (modelEnumFields.Length == 0)
       throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
 
-    if (!mappingEnumValues.TryGetValue(modelEnumType, out var enumValuesMap))
+    if (!enumValuesToString.TryGetValue(modelEnumType, out var enumValuesMap))
     {
       enumValuesMap = new BiDiDictionary<object, object>();
       foreach (var modelEnumField in modelEnumFields)
       {
         var modelEnumValue = modelEnumField.GetValue(null)!;
-        string mappedName = modelEnumField.GetCustomAttributeDiag<OpenXmlEnumValueAttribute>()?.EnumValueName ??
+        string mappedName = modelEnumField.GetCustomAttribute<OpenXmlEnumValueAttribute>()?.EnumValueName ??
                             modelEnumField.Name;
         enumValuesMap.Add(modelEnumValue, mappedName);
       }
-      if (modelEnumType.GetCustomAttributeDiag<FlagsAttribute>() != null)
+      if (modelEnumType.GetCustomAttribute<FlagsAttribute>() != null)
       {
         var existingValues = new HashSet<long>(modelEnumFields
           .Select(value => Convert.ToInt64(value.GetValue(null))));
@@ -137,9 +141,8 @@ public static partial class EnumTypeConverter
           }
         }
       }
-      mappingEnumValues[modelEnumType] = enumValuesMap;
+      enumValuesToString[modelEnumType] = enumValuesMap;
     }
-
     return enumValuesMap;
   }
 
@@ -157,7 +160,7 @@ public static partial class EnumTypeConverter
     if (openXmlEnumValuesProps.Length == 0)
       throw new InvalidOperationException($"Public static properties of type {openXmlEnumValuesType} not found.");
 
-    if (!mappingEnumValues.TryGetValue(openXmlEnumValuesType, out var enumValuesMap))
+    if (!enumValuesToString.TryGetValue(openXmlEnumValuesType, out var enumValuesMap))
     {
       enumValuesMap = new BiDiDictionary<object, object>();
       foreach (var openXmlEnumValuesProp in openXmlEnumValuesProps)
@@ -166,7 +169,7 @@ public static partial class EnumTypeConverter
         string mappedName = openXmlEnumValuesProp.Name;
         enumValuesMap.Add(openXmlEnumValue, mappedName);
       }
-      mappingEnumValues[openXmlEnumValuesType] = enumValuesMap;
+      enumValuesToString[openXmlEnumValuesType] = enumValuesMap;
     }
     return enumValuesMap;
   }
@@ -180,19 +183,15 @@ public static partial class EnumTypeConverter
   /// <exception cref="InvalidOperationException"></exception>
   private static BiDiDictionary<object, object> GetEnumValuesMapToEnumValuesType(Type modelEnumType, Type openXmlEnumValuesType)
   {
-    if (openXmlEnumValuesType.Name == "TextWrappingValues")
-      Debug.Assert(true);
-    var openXmlEnumProperties = openXmlEnumValuesType.GetProperties(BindingFlags.Public | BindingFlags.Static)
-      .ToDictionary(prop => prop.Name, prop => prop);
-    if (openXmlEnumProperties.Count == 0)
-      throw new InvalidOperationException($"Public static properties of type {openXmlEnumValuesType} not found.");
-
-    var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
-    if (modelEnumFields.Length == 0)
-      throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
-
-    if (!mappingEnumValues.TryGetValue(modelEnumType, out var enumValuesMap))
+    if (!mappingEnumValues.TryGetValue((modelEnumType, openXmlEnumValuesType), out var enumValuesMap))
     {
+      var openXmlEnumProperties = openXmlEnumValuesType.GetProperties(BindingFlags.Public | BindingFlags.Static)
+        .ToDictionary(prop => prop.Name, prop => prop);
+      if (openXmlEnumProperties.Count == 0)
+        throw new InvalidOperationException($"Public static properties of type {openXmlEnumValuesType} not found.");
+      var modelEnumFields = modelEnumType.GetFields(BindingFlags.Public | BindingFlags.Static);
+      if (modelEnumFields.Length == 0)
+        throw new InvalidOperationException($"Public static fields of type {modelEnumType} not found.");
       enumValuesMap = new BiDiDictionary<object, object>();
       foreach (var modelEnumField in modelEnumFields)
       {
@@ -216,14 +215,14 @@ public static partial class EnumTypeConverter
           mappedName = modelEnumField.Name;
         if (!openXmlEnumProperties.TryGetValue(mappedName, out var openXmlProperty))
           continue;
-          //throw new InvalidOperationException(
-          //  $"Enum value '{mappedName}' not found in Enum type '{openXmlEnumValuesType.Name}'.");
+        //throw new InvalidOperationException(
+        //  $"Enum value '{mappedName}' not found in Enum type '{openXmlEnumValuesType.Name}'.");
 
         var modelEnumValue = modelEnumField.GetValue(null)!;
         var openXmlEnumValue = openXmlProperty.GetValue(null)!;
         enumValuesMap.Add(modelEnumValue, openXmlEnumValue);
       }
-      mappingEnumValues[modelEnumType] = enumValuesMap;
+      mappingEnumValues[(modelEnumType, openXmlEnumValuesType)] = enumValuesMap;
     }
     return enumValuesMap;
   }
@@ -257,6 +256,8 @@ public static partial class EnumTypeConverter
       return null;
 
     var openXmlEnumValuesType = openXmlEnumValuesObject.GetType();
+    //if (modelEnumType.Name == "SchemeColors")
+    //  Debug.Assert(true);
     var enumValuesMap = GetEnumValuesMap(modelEnumType, openXmlEnumValuesType);
     var enumValue = enumValuesMap.GetValue1(valObject);
     return (Enum)enumValue;
@@ -726,7 +727,7 @@ public static partial class EnumTypeConverter
     if (value == null) return null;
 
     var modelEnumType = value.GetType()!;
-    if (modelEnumType.GetCustomAttributeDiag<OpenXmlEnumTypeAttribute>()?.TargetTypeName == typeof(Int32).FullName)
+    if (modelEnumType.GetCustomAttribute<OpenXmlEnumTypeAttribute>()?.TargetTypeName == typeof(Int32).FullName)
     {
       var intValue = Convert.ToInt32(value);
       return intValue.ToString();

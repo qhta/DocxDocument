@@ -561,8 +561,8 @@ public static class XmlSerializationHelper
     var knownTypes = GetModelTypes();
     foreach (var type in knownTypes)
     {
-      if (type.ContainsGenericParameters)
-        throw new ApplicationException($"In InitTypeCache {type} contains generic parameters");
+      //if (type.ContainsGenericParameters)
+      //  throw new ApplicationException($"In InitTypeCache {type} contains generic parameters");
       if (type.IsAbstract)
         throw new ApplicationException($"In InitTypeCache {type} is an abstract type");
       var elementName = type.GetElementName();

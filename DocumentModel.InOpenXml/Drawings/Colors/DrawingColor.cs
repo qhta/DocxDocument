@@ -4,51 +4,29 @@ namespace DocumentModel.Drawings;
 /// These modifications include tinting, shading, alpha transparency, hue/saturation/luminance adjustments
 /// and so on.
 /// </summary>
-public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElement
+[ContentProperty(nameof(ColorTransformations))]
+public abstract partial class DrawingColor<T> : Color<T> where T : DX.OpenXmlCompositeElement
 {
-  /// <summary>
-  ///  Specifies the OpenXmlElementTypes for the GradientFill class.
-  /// </summary>
-  protected override Type OpenXmlElementType => typeof(T);
-
-  /// <summary>
-  /// Gets or sets the underlying Open XML element that can be updated by this model element.
-  /// It can be an OpenXmlElement or any other object that represents the data source for this model.
-  /// If null, a new OpenXmlType element is created.
-  /// </summary>
-  public override T? GetBackstageObject([CallerMemberName] string context = "")
-  {
-    var openXmlElement = base.GetBackstageObject(context) as T;
-    if (openXmlElement == null)
-    {
-      var modelItemType = this.GetType();
-      var openXmlItemType = OpenXmlElementType;
-      if (openXmlItemType.IsAbstract)
-        return null;
-      openXmlElement = Activator.CreateInstance(openXmlItemType) as T;
-      base.SetBackstageObject(openXmlElement);
-    }
-    return openXmlElement;
-  }
 
   /// <summary>
   /// Collection of color transformation operations that can be applied to the base color.
   /// </summary>
-  [XmlIgnore]
-  [JsonIgnore]
-  public ColorTransformations ColorTransformations => _ColorTransformations ??= new ColorTransformations(this);
+  //[XmlIgnore]
+  //[JsonIgnore]
+  public ColorTransformations ColorTransformations =>
+  _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject());
 
-  /// <summary>
-  /// ColorTransformations as serialized, but ignored if null or empty.
-  /// </summary>
-  [XmlArray(null)]
-  [JsonPropertyName(nameof(ColorTransformations))]
-  [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-  public ColorTransformations? SerializedColorTransformations
-  {
-    get => _ColorTransformations is not null && _ColorTransformations.Any() ? _ColorTransformations : null;
-    set => _ColorTransformations = value;
-  }
+  ///// <summary>
+  ///// ColorTransformations as serialized, but ignored if null or empty.
+  ///// </summary>
+  //[XmlArray(null)]
+  //[JsonPropertyName(nameof(ColorTransformations))]
+  //[JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+  //public ColorTransformations? SerializedColorTransformations
+  //{
+  //  get => _ColorTransformations is { Count: > 0 } ? _ColorTransformations : null;
+  //  set => _ColorTransformations = value;
+  //}
   private ColorTransformations? _ColorTransformations;
 
   /// <summary>
@@ -108,7 +86,10 @@ public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElemen
   [JsonIgnore]
   public Percentage? Shade
   {
-    get => GetPercentage<DMD.Shade, DXD.Shade>();
+    get
+    {
+      return GetPercentage<DMD.Shade, DXD.Shade>();
+    }
     set => SetPercentage<DMD.Shade, DXD.Shade>(value);
   }
 
@@ -140,10 +121,10 @@ public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElemen
   {
     if (_ColorTransformations != null)
     {
-      var transformation = _ColorTransformations?.FirstOrDefault(ct => ct is TTrans);
-      if (transformation != null)
+      foreach (var transformation in _ColorTransformations)
       {
-        return ((IPercentageTransformation)transformation).Value;
+        if (transformation is TTrans)
+          return ((IPercentageTransformation)transformation).Value;
       }
     }
     return null;
@@ -161,7 +142,7 @@ public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElemen
   {
     if (value is not null)
     {
-      _ColorTransformations ??= new ColorTransformations(this);
+      _ColorTransformations ??= new ColorTransformations(this, GetBackstageObject());
 
       var transformation = new TTrans();
       ((IPercentageTransformation)transformation).Value = value.Value;
@@ -171,11 +152,17 @@ public abstract partial class DrawingColor<T> : Color where T : DX.OpenXmlElemen
     {
       if (_ColorTransformations != null)
       {
-        var transformation = ColorTransformations.FirstOrDefault(ct => ct is TTrans);
-        if (transformation != null)
+        ColorTransformation? transformationToRemove = null;
+        foreach (var transformation in _ColorTransformations)
         {
-          ColorTransformations.Remove(transformation);
+          if (transformation is TTrans)
+          {
+            transformationToRemove = transformation;
+            break;
+          }
         }
+        if (transformationToRemove != null)
+          ColorTransformations.Remove(transformationToRemove);
       }
     }
   }

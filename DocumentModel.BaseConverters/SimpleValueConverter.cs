@@ -138,7 +138,7 @@ public static class SimpleValueConverter
   /// <returns>true if the type can be converted using the simple value conversion mechanism; otherwise, false.</returns>
   public static bool IsSimpleValueType(this Type type)
   {
-    return type.IsValueType || type.IsEnum || type.GetCustomAttributeDiag<SimpleTypeAttribute>() != null ||
+    return type.IsValueType || type.IsEnum || type.GetCustomAttribute<SimpleTypeAttribute>() != null ||
            specificConverters.ContainsKey(type);
   }
 

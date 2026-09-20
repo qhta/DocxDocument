@@ -4,7 +4,7 @@ namespace DocumentModel.Wordprocessing;
 /// Base class for Wordprocessing RgbColorHex and SchemeColor types,
 /// providing Tint and Shade common properties and methods for color transformations.
 /// </summary>
-public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where T : DX.OpenXmlElement
+public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where T : DX.OpenXmlCompositeElement
 {
   /// <summary>
   /// Tint value to lighten the color.
@@ -66,7 +66,7 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   /// </summary>
   [XmlIgnore]
   [JsonIgnore]
-  public DMD.ColorTransformations ColorTransformations => _ColorTransformations ??= new DMD.ColorTransformations(this);
+  public DMD.ColorTransformations ColorTransformations => _ColorTransformations ??= new DMD.ColorTransformations(this, GetBackstageObject());
 
   /// <summary>
   /// ColorTransformations as serialized, but ignored if null or empty.
@@ -76,7 +76,7 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
   public DMD.ColorTransformations? SerializedColorTransformations
   {
-    get => _ColorTransformations is not null && _ColorTransformations.Any() ? _ColorTransformations : null;
+    get => _ColorTransformations is { Count: > 0 } ? _ColorTransformations : null;
     set => _ColorTransformations = value;
   }
   private DMD.ColorTransformations? _ColorTransformations;
@@ -104,10 +104,10 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   {
     if (_ColorTransformations != null)
     {
-      var transformation = _ColorTransformations?.FirstOrDefault(ct => ct is TTrans);
-      if (transformation != null)
+      foreach (var transformation in _ColorTransformations)
       {
-        return ((DMD.IPercentageTransformation)transformation).Value;
+        if (transformation is TTrans)
+          return ((DMD.IPercentageTransformation)transformation).Value;
       }
     }
     return null;
@@ -125,7 +125,7 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
   {
     if (value is not null)
     {
-      _ColorTransformations ??= new DMD.ColorTransformations(this);
+      _ColorTransformations ??= new DMD.ColorTransformations(this, GetBackstageObject());
 
       var transformation = new TTrans();
       ((DMD.IPercentageTransformation)transformation).Value = value.Value;
@@ -135,11 +135,17 @@ public abstract partial class WordDrawingsColorBase<T> : WordColorBase<T> where 
     {
       if (_ColorTransformations != null)
       {
-        var transformation = ColorTransformations.FirstOrDefault(ct => ct is TTrans);
-        if (transformation != null)
+        DMD.ColorTransformation? transformationToRemove = null;
+        foreach (var transformation in _ColorTransformations)
         {
-          ColorTransformations.Remove(transformation);
+          if (transformation is TTrans)
+          {
+            transformationToRemove = transformation;
+            break;
+          }
         }
+        if (transformationToRemove != null)
+          ColorTransformations.Remove(transformationToRemove);
       }
     }
   }

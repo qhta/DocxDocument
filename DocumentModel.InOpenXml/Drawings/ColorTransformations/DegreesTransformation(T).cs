@@ -4,7 +4,7 @@
 /// An abstract transformation class for color adjustments in drawing elements, specifically for transformations that involve a degrees parameter. This class serves as a base for specific degrees-based color transformations.
 /// </summary>
 /// <typeparam name="T">Type of the underlying OpenXML element representing the degrees transformation.</typeparam>
-public abstract partial class DegreesTransformation<T> : ColorTransformation, IDegreesTransformation
+public abstract partial class DegreesTransformation<T> : ColorTransformation<T>, IDegreesTransformation
   where T : DX.OpenXmlLeafElement
 {
   /// <summary>

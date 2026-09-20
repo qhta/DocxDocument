@@ -237,18 +237,6 @@ public partial class EffectContainer : ModelElement<DXD.EffectContainer>
  private Duotone? _Duotone;
 
  /// <summary>
- ///   Gets or sets a fill effect that applies a solid or gradient fill.
- /// </summary>
- [DataMember]
- [OpenXmlElement(typeof(DXD.Fill))]
- public Fill? Fill
- {
-   get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
-   set => SetProperty(ref _Fill, value);
- }
- private Fill? _Fill;
-
- /// <summary>
  ///   Gets or sets a fill overlay effect that layers a fill over the object.
  /// </summary>
  [DataMember]

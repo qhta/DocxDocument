@@ -16,7 +16,7 @@
 [DataContract]
 [XmlRoot("BlipFill", Namespace = "DocumentModel.Drawings.Pictures")]
 [ChildOf(typeof(Picture))]
-public partial class BlipFill: ModelElement<DXDP.BlipFill>
+public partial class BlipFill: Fill<DXDP.BlipFill>
 {
 
   /// <summary>

@@ -13,6 +13,8 @@
 [ChildOf(typeof(SystemColor))]
 public class Shade : PercentageTransformation<DXD.Shade>
 {
+  public Shade() : base() { }
+
   /// <summary>
   /// Transforms the given color by applying the shade transformation based on the specified value.
   /// </summary>

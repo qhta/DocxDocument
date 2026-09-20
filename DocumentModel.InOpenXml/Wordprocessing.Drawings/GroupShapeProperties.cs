@@ -58,10 +58,21 @@ public partial class GroupShapeProperties: ModelElement<DXOD.GroupShapePropertie
   /// Fill settings for the group shape, specifying color, gradient, or pattern fills.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXV.Fill))]
+  [OpenXmlElement(typeof(DXD.BlipFill))]
+  [OpenXmlElement(typeof(DXD.GradientFill))]
+  [OpenXmlElement(typeof(DXD.GroupFill))]
+  [OpenXmlElement(typeof(DXD.NoFill))]
+  [OpenXmlElement(typeof(DXD.PatternFill))]
+  [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXV.Fill));
+    get => GetElement(ref _Fill, GetBackstageObject(), 
+      typeof(DXD.BlipFill),
+      typeof(DXD.GradientFill),
+      typeof(DXD.GroupFill),
+      typeof(DXD.NoFill),
+      typeof(DXD.PatternFill),
+      typeof(DXD.SolidFill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;

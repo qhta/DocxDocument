@@ -293,7 +293,12 @@ public partial class TextCharacterPropertiesType: ModelElement<DXO13DCS.TextChar
   /// Fill properties for the text.
   /// </summary>
   [DataMember]
+  [OpenXmlElement(typeof(DXD.BlipFill))]
+  [OpenXmlElement(typeof(DXD.GradientFill))]
+  [OpenXmlElement(typeof(DXD.GroupFill))]
   [OpenXmlElement(typeof(DXD.NoFill))]
+  [OpenXmlElement(typeof(DXD.PatternFill))]
+  [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
     get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.NoFill));

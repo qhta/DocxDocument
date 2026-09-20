@@ -1915,6 +1915,12 @@
             The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to openXmlEnumValues objects.
             </summary>
         </member>
+        <member name="F:DocumentModel.OpenXml.EnumTypeConverter.enumValuesToString">
+            <summary>
+            Maps enum types to their name-value bidirectional dictionaries for string conversions.
+            The key is the model enum Type, and the value is a BiDiDictionary mapping model enum values to string values.
+            </summary>
+        </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetEnumValuesMap(System.Type,System.Type)">
             <summary>
             Creates a mapping between model enum values and target type values.
@@ -1928,10 +1934,10 @@
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetEnumValuesMapToStringType(System.Type)">
             <summary>
-            Creates a mapping between model enum values and OpenXml enum values.
+            Creates a mapping between model enum values and string values.
             </summary>
             <param name="modelEnumType">The model enum type.</param>
-            <returns>Mapping between model enum values and OpenXml enum values.</returns>
+            <returns>Mapping between model enum values and string values.</returns>
             <exception cref="T:System.InvalidOperationException"></exception>
         </member>
         <member name="M:DocumentModel.OpenXml.EnumTypeConverter.GetOpenXmlEnumValuesMapToString(System.Type)">

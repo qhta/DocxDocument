@@ -39,12 +39,8 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class SolidFill : Fill
+public partial class SolidFill : Fill<DXD.SolidFill>
 {
-  /// <summary>
-  ///  Specifies the OpenXmlElement type for the SolidFill class, which is DXD.SolidFill.
-  /// </summary>
-  protected override Type OpenXmlElementType => typeof(DXD.SolidFill);
 
   /// <summary>
   ///   RGB Color Model - Percentage Variant.

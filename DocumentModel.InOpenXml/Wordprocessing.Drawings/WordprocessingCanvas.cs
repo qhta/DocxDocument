@@ -21,77 +21,29 @@
 [ChildOf(typeof(DMD.GraphicData))]
 public partial class WordprocessingCanvas : ModelElementWithItems<DXO10WDC.WordprocessingCanvas>
 {
-  /// <summary>
-  /// Background formatting settings for the canvas, specifying fill, effects, and other background properties.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.BackgroundFormatting))]
-  public BackgroundFormatting? BackgroundFormatting
-  {
-    get => GetProperty(ref _BackgroundFormatting, GetBackstageObject()?.BackgroundFormatting);
-    set => SetProperty(ref _BackgroundFormatting, value);
-  }
-  private BackgroundFormatting? _BackgroundFormatting;
-
-  /// <summary>
-  /// Whole formatting settings for the canvas, specifying outline and effects applied to the entire canvas.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.WholeFormatting))]
-  public WholeFormatting? WholeFormatting
-  {
-    get => GetProperty(ref _WholeFormatting, GetBackstageObject()?.WholeFormatting);
-    set => SetProperty(ref _WholeFormatting, value);
-  }
-  private WholeFormatting? _WholeFormatting;
-
   ///// <summary>
-  ///// A shape element contained within the canvas, representing an individual graphical object.
+  ///// Background formatting settings for the canvas, specifying fill, effects, and other background properties.
   ///// </summary>
   //[DataMember]
-  //[OpenXmlElement(typeof(DXD.Shape))]
-  //public WordprocessingShape? WordprocessingShape
+  //[OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.BackgroundFormatting))]
+  //public BackgroundFormatting? BackgroundFormatting
   //{
-  //  get => GetElement(ref _WordprocessingShape, GetBackstageObject(), typeof(DXD.Shape));
-  //  set => SetProperty(ref _WordprocessingShape, value);
+  //  get => GetProperty(ref _BackgroundFormatting, GetBackstageObject()?.BackgroundFormatting);
+  //  set => SetProperty(ref _BackgroundFormatting, value);
   //}
-  //private WordprocessingShape? _WordprocessingShape;
+  //private BackgroundFormatting? _BackgroundFormatting;
 
   ///// <summary>
-  ///// A picture element contained within the canvas, representing an embedded image.
+  ///// Whole formatting settings for the canvas, specifying outline and effects applied to the entire canvas.
   ///// </summary>
   //[DataMember]
-  //[OpenXmlElement(typeof(DXD.Picture))]
-  //public DocumentModel.Drawings.Pictures.Picture? Picture
+  //[OpenXmlProperty(nameof(DXO10WDC.WordprocessingCanvas.WholeFormatting))]
+  //public WholeFormatting? WholeFormatting
   //{
-  //  get => GetElement(ref _Picture, GetBackstageObject(), typeof(DXD.Picture));
-  //  set => SetProperty(ref _Picture, value);
+  //  get => GetProperty(ref _WholeFormatting, GetBackstageObject()?.WholeFormatting);
+  //  set => SetProperty(ref _WholeFormatting, value);
   //}
-  //private DocumentModel.Drawings.Pictures.Picture? _Picture;
-
-  ///// <summary>
-  ///// A group of drawing elements contained within the canvas, enabling hierarchical organization of graphical content.
-  ///// </summary>
-  //[DataMember]
-  //[OpenXmlElement(typeof(DXO10WDG.WordprocessingGroup))]
-  //public WordprocessingGroup? WordprocessingGroup
-  //{
-  //  get => GetElement(ref _WordprocessingGroup, GetBackstageObject(), typeof(DXO10WDG.WordprocessingGroup));
-  //  set => SetProperty(ref _WordprocessingGroup, value);
-  //}
-  //private WordprocessingGroup? _WordprocessingGroup;
-
-  ///// <summary>
-  ///// A graphic frame type element contained within the canvas, used for advanced graphical content such as images, charts, or diagrams.
-  ///// </summary>
-  //[DataMember]
-  //[OpenXmlElement(typeof(DXO10WDC.GraphicFrameType))]
-  //public GraphicFrameType? GraphicFrameType
-  //{
-  //  get => GetElement(ref _GraphicFrameType, GetBackstageObject(), typeof(DXO10WDC.GraphicFrameType));
-  //  set => SetProperty(ref _GraphicFrameType, value);
-  //}
-  //private GraphicFrameType? _GraphicFrameType;
+  //private WholeFormatting? _WholeFormatting;
 
   /// <summary>
   /// List of OfficeArt extensions associated with the canvas, allowing for additional metadata or custom features.

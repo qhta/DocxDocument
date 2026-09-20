@@ -8,7 +8,7 @@ namespace DocumentModel;
 /// <summary>
 /// Base class for all model elements, providing property change notification support.
 /// </summary>
-public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>, IChildItem,
+public abstract partial class ModelElement : INotifyPropertyChanged, IEquatable<ModelElement>,/* IChildItem,*/
   ICollectionItem, IModifiable, IUpdatableElement, INotificationSource, ILoadable, ISerializationEnabling, IEmptyCheckable,
   IPropertiesProvider, IWordprocessingDocumentAware
 {

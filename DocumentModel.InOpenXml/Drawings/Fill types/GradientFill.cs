@@ -33,12 +33,8 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class GradientFill : Fill
+public partial class GradientFill : Fill<DXD.GradientFill>
 {
-  /// <summary>
-  ///  Specifies the OpenXmlElementTypes for the GradientFill class.
-  /// </summary>
-  protected override Type OpenXmlElementType => typeof(DXD.GradientFill);
 
   /// <summary>
   ///   Tile Flip

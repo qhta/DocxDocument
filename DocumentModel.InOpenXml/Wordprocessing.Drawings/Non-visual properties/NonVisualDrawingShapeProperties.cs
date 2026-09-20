@@ -10,10 +10,15 @@
 /// <item><description>DocumentModel.Drawings.ShapeLocks</description></item>
 /// </list>
 /// </remarks>
-[OpenXmlType(typeof(DXOD.NonVisualDrawingShapeProperties))]
+[OpenXmlType(typeof(DXO10WDS.NonVisualDrawingShapeProperties))]
 [DataContract]
 [XmlRoot("NonVisualDrawingShapeProperties", Namespace = "DocumentModel.Wordprocessing.Drawings")]
 [ChildOf(typeof(DMDO.ShapeNonVisualProperties))]
-public partial class NonVisualDrawingShapeProperties : DMD.NonVisualDrawingShapeProperties<DXOD.NonVisualDrawingShapeProperties>
+public partial class NonVisualDrawingShapeProperties : DMD.NonVisualDrawingShapeProperties<DXO10WDS.NonVisualDrawingShapeProperties>
 {
+  ///// <inheritdoc />
+  //public override DXO10WDS.NonVisualDrawingShapeProperties GetBackstageObject([CallerMemberName] string context = "")
+  //{
+  //  return base.GetBackstageObject(context)!;
+  //}
 }

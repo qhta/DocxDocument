@@ -5,6 +5,6 @@ namespace DocumentModel.Wordprocessing;
 /// </summary>
 [DataContract]
 [XmlRoot("TextBoxContent", Namespace = "DocumentModel.Wordprocessing")]
-public class TextBoxContent : Story<DXW.TextBoxContent>
+public class TextBoxContent : ModelElementWithItems<DXW.TextBoxContent>
 {
 }

@@ -81,6 +81,20 @@ public static class OpenXmlElementMapper
   {
     if (ModelType2OpenXmlElementMapping.TryGetValue(modelType, out var openXmlTypes))
       return openXmlTypes;
+
+    var derivedTypeOpenXmlMappings = new List<Type>();
+    foreach (var knownTypeAttribute in modelType.GetCustomAttributes<KnownTypeAttribute>())
+    {
+      var derivedType = knownTypeAttribute.Type;
+      if (ModelType2OpenXmlElementMapping.TryGetValue(derivedType, out var derivedOpenXmlTypes))
+        derivedTypeOpenXmlMappings.AddRange(derivedOpenXmlTypes);
+    }
+    if (derivedTypeOpenXmlMappings.Count > 0)
+    {
+      var result = derivedTypeOpenXmlMappings.ToArray();
+      ModelType2OpenXmlElementMapping[modelType] = result;
+      return result;
+    }
     throw new ApplicationException($"No OpenXml element type mapping found for model type {modelType.FullName}");
   }
 

@@ -22,13 +22,7 @@
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXD.ShapeProperties))]
-[DataContract]
-[XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings")]
-[ChildOf(typeof(DefaultShapeDefinitionType))]
-[ChildOf(typeof(LineDefault))]
-[ChildOf(typeof(ShapeDefault))]
-[ChildOf(typeof(TextDefault))]
-public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
+public abstract partial class ShapeProperties<T>: ModelElement<T> where T: DX.OpenXmlElement
 {
   /// <summary>
   ///   Black and white rendering mode for the shape.
@@ -37,7 +31,7 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   [OpenXmlProperty(nameof(DXD.ShapeProperties.BlackWhiteMode))]
   public BlackWhiteMode? BlackWhiteMode
   {
-    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject()?.BlackWhiteMode);
+    get => GetProperty(ref _BlackWhiteMode, GetBackstageObject(), "BlackWhiteMode");
     set => SetProperty(ref _BlackWhiteMode, value);
   }
   private BlackWhiteMode? _BlackWhiteMode;
@@ -46,10 +40,10 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   ///   2D transformation applied to the shape.
   /// </summary>
   [DataMember]
-  [OpenXmlProperty(nameof(DXD.ShapeProperties.Transform2D))]
+  [OpenXmlElement(typeof(DXD.Transform2D))]
   public Transform2D? Transform2D
   {
-    get => GetProperty(ref _Transform2D, GetBackstageObject()?.Transform2D);
+    get => GetElement(ref _Transform2D, GetBackstageObject(), typeof(DXD.Transform2D));
     set => SetProperty(ref _Transform2D, value);
   }
   private Transform2D? _Transform2D;
@@ -82,10 +76,21 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   ///   Fill formatting for the shape.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.Fill))]
+  [OpenXmlElement(typeof(DXD.BlipFill))]
+  [OpenXmlElement(typeof(DXD.GradientFill))]
+  [OpenXmlElement(typeof(DXD.GroupFill))]
+  [OpenXmlElement(typeof(DXD.NoFill))]
+  [OpenXmlElement(typeof(DXD.PatternFill))]
+  [OpenXmlElement(typeof(DXD.SolidFill))]
   public Fill? Fill
   {
-    get => GetElement(ref _Fill, GetBackstageObject(), typeof(DXD.Fill));
+    get => GetElement(ref _Fill, GetBackstageObject(), 
+      typeof(DXD.BlipFill),
+      typeof(DXD.GradientFill),
+      typeof(DXD.GroupFill),
+      typeof(DXD.NoFill),
+      typeof(DXD.PatternFill),
+      typeof(DXD.SolidFill));
     set => SetProperty(ref _Fill, value);
   }
   private Fill? _Fill;
@@ -163,3 +168,14 @@ public partial class ShapeProperties: ModelElement<DXD.ShapeProperties>
   private ShapePropertiesExtensionList? _ShapePropertiesExtensionList;
 }
 
+/// <summary>
+///  Represents visual properties for a shape, including geometry, fill, outline, effects, 2D and 3D transforms, and extension lists.
+/// </summary>
+[OpenXmlType(typeof(DXD.ShapeProperties))]
+[DataContract]
+[XmlRoot("ShapeProperties", Namespace = "DocumentModel.Drawings")]
+[ChildOf(typeof(TextDefault))]
+public partial class ShapeProperties: ShapeProperties<DXD.ShapeProperties>
+{
+
+}

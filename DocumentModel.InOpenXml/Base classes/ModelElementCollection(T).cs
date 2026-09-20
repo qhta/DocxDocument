@@ -7,7 +7,8 @@ namespace DocumentModel;
 /// </summary>
 /// <typeparam name = "ItemType">Specifies the type of model elements contained in the collection.</typeparam>
 [LazyLoad]
-public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement
+public abstract partial class ModelElementCollection<ItemType> : ElementCollection<ItemType>, IDirectAccessElement, ILazyLoadable
+
   where ItemType : ModelElement
 {
 
@@ -37,9 +38,9 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   protected ModelElementCollection(ModelElement parent, DX.OpenXmlElement? openXmlElement) : base(parent)
   {
     SetDataSource(openXmlElement);
-    IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(this.GetType()) &&
-                        this is ILazyLoadable;
-    HasDirectAccess = ModelTypeMapping.HasDirectAccess(this.GetType());
+    var instanceType = this.GetType();
+    IsLazyLoadEnabled = ModelTypeMapping.IsLazyLoad(instanceType);
+    HasDirectAccess = ModelTypeMapping.HasDirectAccess(instanceType);
   }
 
   /// <summary>
@@ -249,7 +250,9 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   [XmlIgnore]
   [JsonIgnore]
   [NotMapped]
-  public object? DataSource { [DebuggerStepThrough] get => _DataSource;}
+  public object? DataSource { [DebuggerStepThrough] get => _DataSource;
+    set => SetDataSource(value);
+  }
   private object? _DataSource;
 
   /// <summary>

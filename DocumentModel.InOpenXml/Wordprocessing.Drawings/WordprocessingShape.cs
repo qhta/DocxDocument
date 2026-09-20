@@ -9,9 +9,13 @@
 /// <list type="bullet">
 /// <item><description>DocumentModel.Wordprocessing.Drawings.LinkedTextBox</description></item>
 /// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualConnectorProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualDrawingProperties</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.NonVisualDrawingShapeProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.Drawings.ShapeStyle</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.ShapeProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.Drawings.TextBodyProperties</description></item>
 /// <item><description>DocumentModel.Wordprocessing.Drawings.TextBoxInfo2</description></item>
+/// <item><description>DocumentModel.Wordprocessing.Drawings.OfficeArtExtensionList</description></item>
 /// </list>
 /// </remarks>
 [OpenXmlType(typeof(DXO10WDS.WordprocessingShape))]

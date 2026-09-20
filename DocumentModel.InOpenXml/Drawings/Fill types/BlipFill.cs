@@ -34,7 +34,7 @@
 [ChildOf(typeof(TextCharacterPropertiesType))]
 [ChildOf(typeof(DMWD.BackgroundFormatting))]
 [ChildOf(typeof(DMWD.GroupShapeProperties))]
-public partial class BlipFill : ModelElement<DXD.BlipFill>
+public partial class BlipFill : Fill<DXD.BlipFill>
 {
   /// <summary>
   /// DPI (dots per inch) setting for the blip fill.

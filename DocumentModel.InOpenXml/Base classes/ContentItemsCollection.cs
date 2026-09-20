@@ -19,7 +19,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// </summary>
   /// <param name="parent">The parent ModelElement that owns this collection. Cannot be null.</param>
   /// <param name="dataSource">The underlying OpenXmlCompositeElement that provides the XML structure for the collection. Can be null.</param>
-  public ContentItemsCollection(ModelElement parent, DX.OpenXmlCompositeElement? dataSource) :
+  public ContentItemsCollection(ModelElement parent, DX.OpenXmlCompositeElement? dataSource=null) :
     base(parent, dataSource)
   {
   }

@@ -336,7 +336,42 @@ public static partial class OpenXmlModelConverter
     if (TryUpdateUsingElementAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingElementCollectionAttribute(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
     if (TryUpdateUsingPropertyMapping(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    if (TryUpdateUsingValueConversion(modelObject, modelProperty, openXmlObject, openXmlType, modelValue)) return true;
+    return false;
+  }
 
+  public static bool TryUpdateUsingValueConversion
+    (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
+  {
+    PropertyInfo[] openXmlProps;
+    do
+    {
+      openXmlProps = openXmlType.GetProperties(BindingFlags.Instance | BindingFlags.Public | BindingFlags.DeclaredOnly);
+      if (openXmlProps.Length > 1)
+        return false;
+
+      if (openXmlProps.Length == 1)
+        break;
+
+      if (openXmlType.BaseType != null && openXmlType.BaseType != typeof(object))
+        openXmlType = openXmlType.BaseType;
+      else
+        return false;
+
+    } while (true);
+
+    if (openXmlProps.Length == 1)
+    {
+      var valProperty = openXmlProps[0];
+      if (valProperty.CanWrite)
+      {
+        if (SimpleValueConverter.TryConvertTo(modelValue, valProperty.PropertyType, out var openXmlValue))
+        {
+          valProperty.SetValue(openXmlObject, openXmlValue);
+          return true;
+        }
+      }
+    }
     return false;
   }
 
@@ -358,7 +393,7 @@ public static partial class OpenXmlModelConverter
   public static bool TryUpdateUsingPropertyMapping
     (object modelObject, ModelPropertyInfo modelProperty, object openXmlObject, Type openXmlType, object? modelValue)
   {
-    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(),openXmlType);
+    var openXmlProperty = modelProperty.GetOpenXmlPropertyInfo(modelObject.GetType(), openXmlType);
     if (openXmlProperty is not null && openXmlProperty.CanWrite)
     {
       //if (modelObject is IUpdatableElement updatableElement)
@@ -559,9 +594,9 @@ public static partial class OpenXmlModelConverter
       openXmlChildElement = (DX.OpenXmlElement)updatableValue.GetBackstageObject()!;
     if (openXmlChildElement == null)
       openXmlChildElement = (DX.OpenXmlElement)ConvertTo(modelValue, openXmlChildType)!;
-    if (openXmlChildElement is not DX.OpenXmlElement o)
-      throw new InvalidOperationException($"Converted Open XML child element " +
-                                          $"is not of type DX.OpenXmlElement for model property {modelProperty.Name}");
+    //if (openXmlChildElement is not DX.OpenXmlElement o)
+    //  throw new InvalidOperationException($"Converted Open XML child element " +
+    //                                      $"is not of type DX.OpenXmlElement for model property {modelProperty.Name}");
 
     var children = openXmlElement.ChildElements.Where(item => item.GetType() == openXmlChildType).ToArray();
     if (children.Length > 1)
@@ -574,7 +609,7 @@ public static partial class OpenXmlModelConverter
         return false;
       openXmlElement.RemoveChild(child);
     }
-    openXmlElement.AddChildUsingSchemaOrder(o);
+    openXmlElement.AddChildUsingSchemaOrder(openXmlChildElement);
     return UpdateData(modelValue, openXmlChildElement);
   }
 
@@ -814,13 +849,16 @@ public static partial class OpenXmlModelConverter
     if (propertyType.Implements(typeof(ILazyLoadable)) && openXmlObject is DX.OpenXmlCompositeElement openXmlCompositeElement)
     {
       var propertyValue = modelProperty.GetValue(modelObject);
-      if (propertyValue == null)
+      //if (propertyValue == null)
+      //{
+      //  propertyValue = Activator.CreateInstance(propertyType)!;
+      //  modelProperty.SetValue(modelObject, propertyValue);
+      //}
+      if (propertyValue!=null)
       {
-        propertyValue = Activator.CreateInstance(propertyType)!;
-        modelProperty.SetValue(modelObject, propertyValue);
+        TryRegisterLazyLoad(propertyValue, openXmlCompositeElement);
+        return true;
       }
-      TryRegisterLazyLoad(propertyValue, openXmlCompositeElement);
-      return true;
     }
     if (TryLoadUsingPropertyLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;
     if (TryLoadUsingTypeLoadDataMethod(modelObject, modelProperty, openXmlObject)) return true;

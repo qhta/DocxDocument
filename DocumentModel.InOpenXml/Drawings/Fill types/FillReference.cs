@@ -25,15 +25,39 @@
 [ChildOf(typeof(DMWD.ShapeStyle))]
 public partial class FillReference : ModelElement<DXD.FillReference>
 {
+
+  /// <summary>
+  ///   Index into the style matrix for the line style.
+  /// </summary>
+  [DataMember]
+  [OpenXmlProperty(nameof(DXD.FillReference.Index))]
+  public int? StyleMatrixIndex
+  {
+    get => GetProperty(ref _StyleMatrixIndex, GetBackstageObject()?.Index);
+    set => SetProperty(ref _StyleMatrixIndex, value);
+  }
+  private int? _StyleMatrixIndex;
+
   /// <summary>
   ///   Fill color specified using the RGB color model with percentage values for each channel.
   /// </summary>
   [DataMember]
-  [OpenXmlElement(typeof(DXD.ColorType))]
-  public ColorType? Color
+  [OpenXmlElement(typeof(DXD.HslColor))]
+  [OpenXmlElement(typeof(DXD.PresetColor))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelHex))]
+  [OpenXmlElement(typeof(DXD.RgbColorModelPercentage))]
+  [OpenXmlElement(typeof(DXD.SchemeColor))]
+  [OpenXmlElement(typeof(DXD.SystemColor))]
+  public Color? Color
   {
-    get => GetElement(ref _Color, GetBackstageObject(), typeof(DXD.ColorType));
+    get => GetElement(ref _Color, GetBackstageObject(), 
+      typeof(DXD.HslColor),
+      typeof(DXD.PresetColor),
+      typeof(DXD.RgbColorModelHex),
+      typeof(DXD.RgbColorModelPercentage),
+      typeof(DXD.SchemeColor),
+      typeof(DXD.SystemColor));
     set => SetProperty(ref _Color, value);
   }
-  private ColorType? _Color;
+  private Color? _Color;
 }
