@@ -18,6 +18,7 @@
 [ChildOf(typeof(Shape))]
 [ChildOf(typeof(ShapeDefaults))]
 [ChildOf(typeof(ShapeType))]
+[DirectAccess]
 public partial class TextBox: ModelElement<DXV.TextBox>
 {
   /// <summary>
@@ -72,37 +73,35 @@ public partial class TextBox: ModelElement<DXV.TextBox>
   /// Content of the text box, including paragraphs and runs.
   /// </summary>
   [DataMember]
-  [XmlIgnore]
-  [OpenXmlUpdateData(nameof(UpdateContent))]
-  [OpenXmlLoadData(nameof(LoadContent))]
-  public TextBoxContent? TextBoxContent
+  [OpenXmlElement(typeof(DXW.TextBoxContent))]
+  public DMW.TextBoxContent? TextBoxContent
   {
-    get => _TextBoxContent;
+    get => GetElement(ref _TextBoxContent, GetBackstageObject(), typeof(DXW.TextBoxContent));
     set => SetProperty(ref _TextBoxContent, value);
   }
-  private TextBoxContent? _TextBoxContent;
+  private DMW.TextBoxContent? _TextBoxContent;
 
-  /// <summary>
-  /// Updates the content of the text box element with the current TextBoxContent.
-  /// </summary>
-  /// <param name="element">The OpenXmlElement representing the text box.</param>
-  public void UpdateContent(DX.OpenXmlElement element)
-  {
-    if (TextBoxContent is not null && element is DXV.TextBox textBoxElement)
-    {
-      textBoxElement.InnerXml = TextBoxContent.ToString() ?? string.Empty;
-    }
-  }
+  ///// <summary>
+  ///// Updates the content of the text box element with the current TextBoxContent.
+  ///// </summary>
+  ///// <param name="element">The OpenXmlElement representing the text box.</param>
+  //public void UpdateContent(DX.OpenXmlElement element)
+  //{
+  //  if (TextBoxContent is not null && element is DXV.TextBox textBoxElement)
+  //  {
+  //    textBoxElement.InnerXml = TextBoxContent.ToString() ?? string.Empty;
+  //  }
+  //}
 
-  /// <summary>
-  /// Loads the content of the text box element into the TextBoxContent property.
-  /// </summary>
-  /// <param name="element">The OpenXmlElement representing the text box.</param>
-  public void LoadContent(DX.OpenXmlElement element)
-  {
-    if (element is DXV.TextBox textBoxElement)
-    {
-      TextBoxContent = TextBoxContent.Parse(textBoxElement.InnerXml);
-    }
-  }
+  ///// <summary>
+  ///// Loads the content of the text box element into the TextBoxContent property.
+  ///// </summary>
+  ///// <param name="element">The OpenXmlElement representing the text box.</param>
+  //public void LoadContent(DX.OpenXmlElement element)
+  //{
+  //  if (element is DXV.TextBox textBoxElement)
+  //  {
+  //    TextBoxContent = TextBoxContent.Parse(textBoxElement.InnerXml);
+  //  }
+  //}
 }

@@ -41,10 +41,10 @@ public partial class TextBox : IXmlSerializableObject
 
     var innerXml = reader.NodeType == XmlNodeType.Text ? reader.ReadContentAsString() :
       reader.ReadInnerXml();
-    if (string.IsNullOrWhiteSpace(innerXml))
-      TextBoxContent = null;
-    else
-      TextBoxContent = TextBoxContent.Parse(innerXml);
+    //if (string.IsNullOrWhiteSpace(innerXml))
+    //  TextBoxContent = null;
+    //else
+    //  TextBoxContent = TextBoxContent.Parse(innerXml);
 
     if (reader.NodeType == XmlNodeType.EndElement)
       reader.ReadEndElement();

@@ -115,17 +115,21 @@ public static partial class OpenXmlModelConverter
     if (SimpleValueConverter.TryConvertFrom(openXmlObject, modelType, out var result))
       return result;
 
+    Type? currentModelType = modelType;
     if (modelType.IsAbstract)
-      modelType = OpenXmlElementMapper.GetModelElementType(openXmlType);
-    if (ModelTypeMapping.HasDirectAccess(modelType)
-        && modelType.GetConstructor([typeof(DX.OpenXmlCompositeElement)]) != null)
+      currentModelType = OpenXmlElementMapper.GetModelElementType(openXmlType);
+    Debug.Assert(currentModelType != null, "currentModelType should not be null");
+    if (currentModelType == null)
+      throw new InvalidOperationException($"Cannot find a concrete model type for {modelType} and OpenXml type {openXmlType}");
+    if (ModelTypeMapping.HasDirectAccess(currentModelType)
+        && currentModelType.GetConstructor([typeof(DX.OpenXmlCompositeElement)]) != null)
     {
-      var modelObject = Activator.CreateInstance(modelType, openXmlObject)!;
+      var modelObject = Activator.CreateInstance(currentModelType, openXmlObject)!;
       return modelObject;
     }
     else
     {
-      object? modelObject = Activator.CreateInstance(modelType)!;
+      object? modelObject = Activator.CreateInstance(currentModelType)!;
       if (modelObject is ILoadable loadable)
         loadable.LoadData(openXmlObject, null);
       return modelObject;

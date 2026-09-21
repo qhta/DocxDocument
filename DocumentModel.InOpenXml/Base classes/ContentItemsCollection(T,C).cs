@@ -51,7 +51,12 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
   /// </summary>
   /// <param name="openXmlElement">The OpenXml element to get the target model item type for.</param>
   /// <returns>The target model item type.</returns>
-  public override Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+  public override Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
+  {
+    var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+    Debug.Assert(modelItemType != null, "modelItemType should not be null");
+    return modelItemType!;
+  }
 
   /// <summary>
   /// Loads model elements from the specified Open XML composite element and populates the collection.
@@ -68,6 +73,7 @@ public partial class ContentItemsCollection<ItemType, OpenXmlElementType> : Mode
     {
       var openXmlItemType = openXmlElement.GetType();
       var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlItemType);
+      Debug.Assert(modelItemType != null, "modelItemType should not be null");
       var constructor = modelItemType.GetConstructor([modelItemType, openXmlItemType]);
       ItemType modelObject;
       if (constructor != null)

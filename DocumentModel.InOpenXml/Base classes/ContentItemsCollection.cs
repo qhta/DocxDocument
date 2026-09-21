@@ -94,7 +94,11 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
   /// </summary>
   /// <param name="openXmlElement">The OpenXml element to get the target model item type for.</param>
   /// <returns>The target model item type.</returns>
-  public override Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+  public override Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
+  {
+    var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+    return modelItemType;
+  }
 
   /// <summary>
   /// Creates a model element of the specified type from the given OpenXml child element, ensuring that the converted item is compatible with the expected model type.
@@ -136,6 +140,7 @@ public partial class ContentItemsCollection : ModelElementCollection<ModelElemen
     {
       var openXmlItemType = openXmlElement.GetType();
       var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlItemType);
+      Debug.Assert(modelItemType != null, "modelItemType should not be null");
       var constructor = modelItemType.GetConstructor([modelItemType, openXmlItemType]);
       ModelElement modelObject;
       if (constructor != null)

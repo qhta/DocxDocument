@@ -67,7 +67,9 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
   /// <exception cref="NotSupportedException"></exception>
   public virtual Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement)
   {
-    return OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+    var modelItemType = OpenXmlElementMapper.GetModelElementType(openXmlElement.GetType());
+    Debug.Assert(modelItemType != null, "modelItemType should not be null");
+    return modelItemType!;
   }
 
   /// <summary>
@@ -175,7 +177,11 @@ public abstract partial class ModelElement<OpenXmlElementType> : ModelElement,
       {
         var nextElement = compositeElement.NextElement();
         if (nextElement != null)
-          return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, directAccessElement.GetTargetModelItemType(nextElement));
+        {
+          var modelItemType = directAccessElement.GetTargetModelItemType(nextElement);
+          Debug.Assert(modelItemType != null, "modelItemType should not be null");
+          return (ModelElement?)OpenXmlElementConverter.ConvertFrom(nextElement, modelItemType);
+        }
       }
 
     }

@@ -71,6 +71,9 @@
     <Compile Remove="Vml\RgbColor.XmlSerialization.cs" />
     <Compile Remove="Vml\RgbColorJsonConverter.cs" />
     <Compile Remove="Vml\Rules.JsonConversion.cs" />
+    <Compile Remove="Vml\TextBox.XmlSerialize.cs" />
+    <Compile Remove="Vml\TextBoxContent.cs" />
+    <Compile Remove="Vml\TextBoxContentJsonConverter.cs" />
     <Compile Remove="Wordprocessing\Colors\Color.ShouldSerialize.cs" />
     <Compile Remove="Wordprocessing\Colors\RgbColorHex.XmlSerialization.cs" />
     <Compile Remove="Wordprocessing\Colors\RgbColorModelHex.ShouldSerialize.cs" />

@@ -442,10 +442,10 @@ public static class TestHelper
       {
         prop.SetValue(instance, CreateVariant(VariantSupportedTypes[Random.Shared.Next(VariantSupportedTypes.Length)]));
       }
-      else if (propType == typeof(Vml.TextBoxContent))
-      {
-        prop.SetValue(instance, new Vml.TextBoxContent("Sample Text"));
-      }
+      //else if (propType == typeof(Vml.TextBoxContent))
+      //{
+      //  prop.SetValue(instance, new Vml.TextBoxContent("Sample Text"));
+      //}
       else if (propType == typeof(StringList))
       {
         prop.SetValue(instance, new StringList("Item 1,Item 2,Item 3"));
