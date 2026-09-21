@@ -37,7 +37,7 @@ public partial class SectionProperties : BaseSectionProperties<DXW.SectionProper
   [OpenXmlElementCollection(typeof(DXW.HeaderReference))]
   public HeaderReferences? HeaderReferences
   {
-    get => _HeaderReferences;
+    get => GetElementCollection<HeaderReferences, DXW.HeaderReference>(ref _HeaderReferences, GetBackstageObject());
     set => SetProperty(ref _HeaderReferences, value);
   }
   private HeaderReferences? _HeaderReferences;

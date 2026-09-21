@@ -5,7 +5,7 @@
 ///   Provides properties for linking paired range elements, tracking annotation metadata, and managing the placement of custom XML elements within the document.
 /// </summary>
 [DirectAccess]
-public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>, IIdentifiedChange, IMarkupElement, IChildItem<Paragraph>
+public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>, /*IIdentifiedChange,*/ IMarkupElement, IChildItem<Paragraph>
   where T1 : DX.OpenXmlElement where T2 : DX.OpenXmlElement
 {
   /// <summary>
@@ -46,27 +46,27 @@ public abstract partial class MarkupStartRangeElement<T1, T2> : ModelElement<T1>
   }
   private int? _Id;
 
-  /// <summary>
-  ///   Name of the author or user who created or modified the markup range annotation.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty("Author")]
-  public string? Author
-  {
-    get => GetProperty(ref _Author,GetBackstageObject(), "Author"); 
-    set => SetProperty(ref _Author, value);
-  }
-  private string? _Author;
+  ///// <summary>
+  /////   Name of the author or user who created or modified the markup range annotation.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlProperty("Author")]
+  //public string? Author
+  //{
+  //  get => GetProperty(ref _Author,GetBackstageObject(), "Author"); 
+  //  set => SetProperty(ref _Author, value);
+  //}
+  //private string? _Author;
 
-  /// <summary>
-  ///   Date and time when the markup range annotation was created or last modified.
-  /// </summary>
-  [DataMember]
-  [OpenXmlProperty("Date")]
-  public DateTime? Date
-  {
-    get => GetProperty(ref _Date, GetBackstageObject(), "Date"); 
-    set => SetProperty(ref _Date, value);
-  }
-  private DateTime? _Date;
+  ///// <summary>
+  /////   Date and time when the markup range annotation was created or last modified.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlProperty("Date")]
+  //public DateTime? Date
+  //{
+  //  get => GetProperty(ref _Date, GetBackstageObject(), "Date"); 
+  //  set => SetProperty(ref _Date, value);
+  //}
+  //private DateTime? _Date;
 }

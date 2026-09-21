@@ -102,8 +102,7 @@ public abstract partial class ModelElement
       }
     }
     return default;
-  }   
-
+  }
 
   /// <summary>
   /// Gets a collection of elements of the specified OpenXmlType from OpenXmlCompositeElement and converts them to ModelType.
@@ -115,6 +114,7 @@ public abstract partial class ModelElement
   /// <returns>The collection of elements of the specified OpenXmlType converted to ModelType, or null if not found.</returns>
   protected ModelType? GetElementCollection<ModelType, OpenXmlType>(ref ModelType? field,
     DX.OpenXmlElement? openXmlParentElement)
+    where ModelType: IList, new()
     where OpenXmlType : DX.OpenXmlElement
   {
     if (field != null)
@@ -122,7 +122,25 @@ public abstract partial class ModelElement
     if (openXmlParentElement == null)
       return default;
 
-    var result = OpenXmlModelConverter.ConvertFrom<ModelType, OpenXmlType>(openXmlParentElement.Elements<OpenXmlType>());
+    var openXmlElements = openXmlParentElement.Elements<OpenXmlType>().ToArray();
+    if (!openXmlElements.Any())
+      return default;
+
+    var modelTypeInterface =
+      typeof(ModelType).GetInterfaces().FirstOrDefault(intf => intf.Name.StartsWith("ICollection`"));
+    if (modelTypeInterface == null)
+      throw new InvalidOperationException("ModelType does not implement ICollection<>");
+
+    var modelItemType = modelTypeInterface.GenericTypeArguments.FirstOrDefault();
+    if (modelItemType == null)
+      throw new InvalidOperationException("ModelType does not have a generic type argument");
+    var result = new ModelType();
+    foreach (var openXmlElement in openXmlElements)
+    {
+      var modelElement = OpenXmlModelConverter.ConvertFrom(openXmlElement, modelItemType);
+      if (modelElement != null)
+        result.Add(modelElement);
+    }
     field = result;
     return result;
   }
@@ -158,69 +176,117 @@ public abstract partial class ModelElement
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
-  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <param name="propertyNames">An array of property names associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field, DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : class
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlElement, params string[] propertyNames) where ModelType : class
   {
+    if (propertyNames.Length == 0)
+      return GetValue(ref field, openXmlElement);
+
     if (openXmlElement == null)
       return null;
 
     var openXmlType = openXmlElement.GetType();
 
-    var valProperty = openXmlType.GetProperty(propertyName);
-    if (valProperty != null)
+    foreach (var propertyName in propertyNames)
     {
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
-        return GetProperty(ref field, valValue);
+      var valProperty = openXmlType.GetProperty(propertyName);
+      if (valProperty != null)
+      {
+        var valValue = valProperty.GetValue(openXmlElement);
+        if (valValue != null)
+          return GetValue(ref field, valValue);
+      }
     }
     return null;
   }
 
-  /// <summary>
-  /// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
-  /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
-  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
-  /// <param name="propertyName">The name of the property associated with the value.</param>
-  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field, DX.OpenXmlElement? openXmlElement, string propertyName) where ModelType : struct
-  {
-    if (openXmlElement == null)
-      return null;
+  ///// <summary>
+  ///// Gets a property of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
+  ///// </summary>
+  ///// <typeparam name="ModelType">Type of the output model value</typeparam>
+  ///// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
+  ///// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  ///// <param name="propertyNames">An array of property names associated with the value.</param>
+  ///// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  //protected ModelType? GetProperty<ModelType>(ref ModelType? field, DX.OpenXmlElement? openXmlElement, params string[] propertyNames) where ModelType : struct
+  //{
+  //  if (openXmlElement == null)
+  //    return null;
 
-    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
-    if (valProperty != null)
-    {
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
-        return GetProperty(ref field, valValue);
-    }
-    return null;
-  }
+  //  foreach (var propertyName in propertyNames)
+  //  {
+  //    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+  //    if (valProperty != null)
+  //    {
+  //      var valValue = valProperty.GetValue(openXmlElement);
+  //      if (valValue != null)
+  //        return GetValue(ref field, valValue);
+  //    }
+  //  }
+  //  return GetValue(ref field, openXmlElement);
+  //}
 
   /// <summary>
   /// Gets a string property of the specified name from the specified OpenXmlElement. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to a string and stored in the field.
   /// </summary>
   /// <param name="field">A reference to the field to be read. If the field is not null, its value will be returned first.</param>
   /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
-  /// <param name="propertyName">The name of the property associated with the value.</param>
+  /// <param name="propertyNames">An array of property names associated with the value.</param>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected string? GetProperty(ref String? field, object? openXmlElement, string propertyName)
+  protected string? GetProperty(ref String? field, object? openXmlElement, params string[] propertyNames)
   {
+    if (propertyNames.Length == 0)
+      return GetValue(ref field, openXmlElement);
+
     if (openXmlElement == null)
       return null;
 
-    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
-    if (valProperty != null)
+    foreach (var propertyName in propertyNames)
     {
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
-        return GetProperty<string>(ref field, valValue);
+      var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+      if (valProperty != null)
+      {
+        var valValue = valProperty.GetValue(openXmlElement);
+        if (valValue != null)
+          return GetValue<string>(ref field, valValue);
+      }
     }
     return null;
   }
+
+  /// <summary>
+  /// Gets a property value of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
+  /// </summary>
+  /// <typeparam name="ModelType">Type of the output model value</typeparam>
+  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
+  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
+  /// <param name="propertyNames">An array of property names associated with the value. </param>
+  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
+  protected ModelType? GetProperty<ModelType>(ref ModelType? field,
+    object? openXmlElement, params string[] propertyNames) where ModelType : struct
+  {
+    if (propertyNames.Length==0)
+      return GetValue(ref field, openXmlElement);
+
+    if (field != null)
+      return field;
+    if (openXmlElement == null)
+      return null;
+
+    foreach (var propertyName in propertyNames)
+    {
+      var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
+      if (valProperty != null)
+      {
+        var valValue = valProperty.GetValue(openXmlElement);
+        if (valValue != null)
+          return GetValue(ref field, valValue);
+      }
+    }
+    return null;
+  }
+
   /// <summary>
   /// Gets a property value from an OpenXml value, converting it if necessary. If the field is already set, its value is returned directly. If the OpenXml value is null, null is returned. Otherwise, the OpenXml value is converted to the specified ModelType and stored in the field.
   /// </summary>
@@ -228,7 +294,7 @@ public abstract partial class ModelElement
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: class
+  protected ModelType? GetValue<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType : class
   {
     if (field != null)
       return field;
@@ -245,39 +311,13 @@ public abstract partial class ModelElement
   }
 
   /// <summary>
-  /// Gets a property value of the specified name from the specified OpenXmlElement and converts it to ModelType. If the field is already set, its value is returned directly. If the OpenXmlElement is null or the property is not found, null is returned. Otherwise, the property value is converted to the specified ModelType and stored in the field.
-  /// </summary>
-  /// <typeparam name="ModelType">Type of the output model value</typeparam>
-  /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
-  /// <param name="openXmlElement">The OpenXml element associated with the property.</param>
-  /// <param name="propertyName">The name of the property associated with the value.</param>
-  /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field,
-    object? openXmlElement, string propertyName) where ModelType : struct
-  {
-    if (field != null)
-      return field;
-    if (openXmlElement == null)
-      return null;
-
-    var valProperty = openXmlElement.GetType()?.GetProperty(propertyName);
-    if (valProperty != null)
-    {
-      var valValue = valProperty.GetValue(openXmlElement);
-      if (valValue != null)
-        return GetProperty(ref field, valValue);
-    }
-    return null;
-  }
-
-  /// <summary>
   /// Gets a value property from an OpenXml value, converting it if necessary. If the field is already set, its value is returned directly. If the OpenXml value is null, null is returned. Otherwise, the OpenXml value is converted to the specified ModelType and stored in the field.
   /// </summary>
   /// <param name="field">A reference to the field to be updated. The field will be set to the converted value if the OpenXml value is not null.</param>
   /// <param name="openXmlValue">The OpenXml value to convert.</param>
   /// <typeparam name="ModelType">Type of the output model value</typeparam>
   /// <returns>The converted model value, or null if the OpenXml value is null.</returns>
-  protected ModelType? GetProperty<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: struct
+  protected ModelType? GetValue<ModelType>(ref ModelType? field, object? openXmlValue) where ModelType: struct
   {
     if (field != null)
       return field;
