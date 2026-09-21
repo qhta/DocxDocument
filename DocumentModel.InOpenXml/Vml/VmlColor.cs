@@ -1,7 +1,7 @@
 namespace DocumentModel.Vml;
 
 /// <summary>
-/// Represents a color value that can be specified as a hexadecimal RGB value or as a named theme color, and provides
+/// Represents a color value that can be specified as a hexadecimal RGB value, or decimal Value, or as a named theme color, and provides
 /// methods and conversions for working with color representations in OpenXML documents.  
 /// </summary>
 /// <remarks>The Color class supports initialization and parsing from both hexadecimal RGB strings and theme color
@@ -49,25 +49,25 @@ public partial class VmlColor : ModelElement
   /// </remarks>
   [DataMember]
   [OpenXmlNotMapped]
-  public HexColor? Value
+  public string? Value
   {
     get => _Value;
     set => SetProperty(ref _Value, value);
   }
-  private HexColor? _Value;
+  private string? _Value;
 
-  /// <summary>
-  /// Name of the color, which can be used to specify a color by name, such as "Red", "Black", etc.
-  /// If the color is not found in the PresetColors enumeration, an exception is raised.
-  /// </summary>
-  [DataMember]
-  [OpenXmlNotMapped]
-  public string? Name
-  {
-    get => _Name;
-    set => SetProperty(ref _Name, value);
-  }
-  private string? _Name;
+  ///// <summary>
+  ///// Name of the color, which can be used to specify a color by name, such as "Red", "Black", etc.
+  ///// If the color is not found in the PresetColors enumeration, an exception is raised.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlNotMapped]
+  //public string? Name
+  //{
+  //  get => _Name;
+  //  set => SetProperty(ref _Name, value);
+  //}
+  //private string? _Name;
 
   /// <summary>
   /// Implicitly converts a string to a <see cref = "VmlColor"/> value.
@@ -96,21 +96,23 @@ public partial class VmlColor : ModelElement
     if (string.IsNullOrEmpty(colorString))
       throw new ArgumentException("Color string cannot be null or empty.", nameof(colorString));
 
-    if (HexColor.TryParse(colorString, out var hexColor))
-      Value = hexColor;
-    else
-      if (Enum.TryParse<PresetColors>(colorString, out var presetColor))
-      {
-        Name = presetColor.ToString();
-        Value = new HexColor((uint)presetColor ^ 0xFF000000);
-      }
-      else
-        if (HexColor.TryParse(colorString, out var hexColor2))
-        {
-          Value = hexColor2;
-        }
-        else
-          Name = colorString; // Fallback to storing the raw string if no known format matches
+    Value = colorString;
+
+    //if (HexColor.TryParse(colorString, out var hexColor))
+    //  Value = hexColor;
+    //else
+    //  if (Enum.TryParse<PresetColors>(colorString, out var presetColor))
+    //  {
+    //    Name = presetColor.ToString();
+    //    Value = new HexColor((uint)presetColor ^ 0xFF000000);
+    //  }
+    //  else
+    //    if (HexColor.TryParse(colorString, out var hexColor2))
+    //    {
+    //      Value = hexColor2;
+    //    }
+    //    else
+    //      Name = colorString; // Fallback to storing the raw string if no known format matches
   }
 
   /// <summary>

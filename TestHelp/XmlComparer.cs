@@ -174,16 +174,16 @@ public class XmlComparer
         if (testElement == TestRoot || !validAttribute.IsNamespaceDeclaration)
         {
           if (validAttribute.Value!="")
-            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.Before);
+            EmitDiffEntry(headElement, groupElement, testElement, $"Missing attribute {validAttribute}", WhereToAdd.FirstItem);
           ok = false;
         }
       }
-      else if (testAttribute.Value != validAttribute.Value)
+      else if (testAttribute.Value.Replace("\x0A", "") != validAttribute.Value.Replace("\x0A", ""))
       {
         if (!(testAttribute.Value == "false" && (validAttribute.Value == "0" || validAttribute.Value == "")
            || testAttribute.Value == "true" && validAttribute.Value == "1"))
         {
-          EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.Before);
+          EmitDiffEntry(headElement, groupElement, testElement, $"Attribute {testAttribute} should be {validAttribute}", WhereToAdd.FirstItem);
           ok = false;
         }
       }
@@ -197,7 +197,7 @@ public class XmlComparer
         // ignore xml:space="preserve"
         if (!(testAttribute.Name == XNamespace.Xml + "space" && testAttribute.Value == "preserve"))
         {
-          EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.Before);
+          EmitDiffEntry(headElement, groupElement, testElement, $"Excessive attribute {testAttribute}", WhereToAdd.FirstItem);
           ok = false;
         }
       }

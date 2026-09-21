@@ -186,7 +186,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
         continue;
       var modelItemType = GetTargetModelItemType(openXmlItem);
       if (modelItemType == null)
-        throw new ApplicationException($"Model item type unknown for {openXmlItem}");
+        continue;
       var modelItem = OpenXmlElementConverter.ConvertFrom(openXmlItem, modelItemType);
       if (modelItem is not ItemType item)
         throw new ApplicationException($"Failed to convert OpenXmlElement {openXmlItem} to {typeof(ItemType).Name}");
@@ -341,7 +341,7 @@ public abstract partial class ModelElementCollection<ItemType> : ElementCollecti
   /// </summary>
   /// <param name="openXmlElement">The OpenXmlElement to get the target model item type for.</param>
   /// <returns>The target model item type.  </returns>
-  public virtual Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
+  public virtual Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement) => typeof(ItemType);
 
   /// <summary>
   /// Checks if the specified OpenXmlElement should be accepted as a valid source item for this collection.

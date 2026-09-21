@@ -33,7 +33,7 @@ namespace DocumentModel.Vml;
 [ChildOf(typeof(DMW.EmbeddedObject))]
 [ChildOf(typeof(DMW.Picture))]
 [ChildOf(typeof(DMWV.PictureBulletBase))]
-public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.OpenXmlElement>, IEmbeddedObjectContent
+public partial class Group : ModelElementWithItems<DXV.Group>, IEmbeddedObjectContent
 {
   /// <summary>
   ///   Unique identifier for the group element.
@@ -443,150 +443,7 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
   }
   private string? _TableLimits;
 
-  /// <summary>
-  ///   Nested group element within this group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Group))]
-  public Group? ChildGroup
-  {
-    get => GetElement(ref _ChildGroup, GetBackstageObject(), typeof(DXV.Group));
-    set => SetProperty(ref _ChildGroup, value);
-  }
-  private Group? _ChildGroup;
-
-  /// <summary>
-  ///   Shape element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Shape))]
-  public Shape? Shape
-  {
-    get => GetElement(ref _Shape, GetBackstageObject(), typeof(DXV.Shape));
-    set => SetProperty(ref _Shape, value);
-  }
-  private Shape? _Shape;
-
-  /// <summary>
-  ///   Shape type definition for the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Shapetype))]
-  public ShapeType? ShapeType
-  {
-    get => GetElement(ref _ShapeType, GetBackstageObject(), typeof(DXV.Shapetype));
-    set => SetProperty(ref _ShapeType, value);
-  }
-  private ShapeType? _ShapeType;
-
-  /// <summary>
-  ///   Arc element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Arc))]
-  public Arc? Arc
-  {
-    get => GetElement(ref _Arc, GetBackstageObject(), typeof(DXV.Arc));
-    set => SetProperty(ref _Arc, value);
-  }
-  private Arc? _Arc;
-
-  /// <summary>
-  ///   Curve element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Curve))]
-  public Curve? Curve
-  {
-    get => GetElement(ref _Curve, GetBackstageObject(), typeof(DXV.Curve));
-    set => SetProperty(ref _Curve, value);
-  }
-  private Curve? _Curve;
-
-  /// <summary>
-  ///   Image file element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.ImageFile))]
-  public ImageFile? ImageFile
-  {
-    get => GetElement(ref _ImageFile, GetBackstageObject(), typeof(DXV.ImageFile));
-    set => SetProperty(ref _ImageFile, value);
-  }
-  private ImageFile? _ImageFile;
-
-  /// <summary>
-  ///   Distance element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Line))]
-  public Line? Line
-  {
-    get => GetElement(ref _Line, GetBackstageObject(), typeof(DXV.Line));
-    set => SetProperty(ref _Line, value);
-  }
-  private Line? _Line;
-
-  /// <summary>
-  ///   Oval element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Oval))]
-  public Oval? Oval
-  {
-    get => GetElement(ref _Oval, GetBackstageObject(), typeof(DXV.Oval));
-    set => SetProperty(ref _Oval, value);
-  }
-  private Oval? _Oval;
-
-  /// <summary>
-  ///   Polyline element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.PolyLine))]
-  public PolyLine? PolyLine
-  {
-    get => GetElement(ref _PolyLine, GetBackstageObject(), typeof(DXV.PolyLine));
-    set => SetProperty(ref _PolyLine, value);
-  }
-  private PolyLine? _PolyLine;
-
-  /// <summary>
-  ///   Rectangle element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.Rectangle))]
-  public Rectangle? Rectangle
-  {
-    get => GetElement(ref _Rectangle, GetBackstageObject(), typeof(DXV.Rectangle));
-    set => SetProperty(ref _Rectangle, value);
-  }
-  private Rectangle? _Rectangle;
-
-  /// <summary>
-  ///   Rounded rectangle element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXV.RoundRectangle))]
-  public RoundRectangle? RoundRectangle
-  {
-    get => GetElement(ref _RoundRectangle, GetBackstageObject(), typeof(DXV.RoundRectangle));
-    set => SetProperty(ref _RoundRectangle, value);
-  }
-  private RoundRectangle? _RoundRectangle;
-
-  /// <summary>
-  ///   Diagram element contained in the group.
-  /// </summary>
-  [DataMember]
-  [OpenXmlElement(typeof(DXD.Diagram))]
-  public Diagram? Diagram
-  {
-    get => GetElement(ref _Diagram, GetBackstageObject(), typeof(DXD.Diagram));
-    set => SetProperty(ref _Diagram, value);
-  }
-  private Diagram? _Diagram;
-
+  
   /// <summary>
   ///   Contains locking flags that restrict editing.
   /// </summary>
@@ -634,4 +491,16 @@ public partial class Group : ModelElementCollection<ModelElement, DXV.Group, DX.
     set => SetProperty(ref _AnchorLock, value);
   }
   private bool? _AnchorLock;
+
+  ///// <summary>
+  ///// Identifier for the anchor.
+  ///// </summary>
+  //[DataMember]
+  //[OpenXmlElement(typeof(DXW.AnchorId)]
+  //public HexBinary? AnchorId
+  //{
+  //  get => GetProperty(ref _AnchorId, GetBackstageObject(), "AnchorId");
+  //  set => SetProperty(ref _AnchorId, value);
+  //}
+  //private HexBinary? _AnchorId;
 }

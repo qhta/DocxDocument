@@ -28,12 +28,17 @@
 [OpenXmlType(typeof(DXW.Picture))]
 [ChildOf(typeof(DMM.Run))]
 [ChildOf(typeof(Run))]
-public class Picture: ModelElement<DXW.Picture>
+public class Picture: ModelElementWithItems<DXW.Picture>
 {
   /// <summary>
   /// Identifier for the anchor.
   /// </summary>
   [DataMember]
   [OpenXmlProperty("AnchorId")]
-  public HexBinary? AnchorId { [DebuggerStepThrough] get; [DebuggerStepThrough] set; }
+  public HexBinary? AnchorId
+  {
+    get => GetProperty(ref _AnchorId, GetBackstageObject()?.AnchorId);
+    set => SetProperty(ref _AnchorId, value);
+  }
+  private HexBinary? _AnchorId;
 }

@@ -31,5 +31,5 @@ public interface IDirectAccessElement
   /// </summary>
   /// <param name="openXmlElement">The OpenXml element for which to get the corresponding model item type.</param>
   /// <returns>The target model item type corresponding to the specified OpenXml element.</returns>
-  public Type GetTargetModelItemType(DX.OpenXmlElement openXmlElement);
+  public Type? GetTargetModelItemType(DX.OpenXmlElement openXmlElement);
 }

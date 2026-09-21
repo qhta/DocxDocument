@@ -10,8 +10,36 @@ public partial class VmlColor : IColor, INamedColor
   [JsonIgnore]
   public UInt32 ARGB
   {
-    get => (Value is not null) ? (uint)this.Value ^ 0xFF000000 : (uint)PresetColors.Auto ^ 0xFF000000;
-    set => this.Value = value;
+    get
+    {
+      if (Value is not null)
+      {
+        if (TryParseHex(this.Value, out var parsedValue))
+          return parsedValue ^ 0xFF000000;
+        if (Enum.TryParse<PresetColors>(this.Value, out var presetColor))
+        {
+          return new HexColor((uint)presetColor ^ 0xFF000000);
+        }
+
+      }
+      return (uint)PresetColors.Auto ^ 0xFF000000;
+    }
+  
+    set => this.Value = (value ^ 0xFF000000).ToString("X6");
+  }
+
+  private bool TryParseHex(string str, out UInt32 value)
+  {
+    var k = str.IndexOf(" [");
+    if (k >= 0)
+      str = str.Substring(0, k);
+    if (UInt32.TryParse(str, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out var byteValue))
+    {
+      value = byteValue;
+      return true;
+    }
+    value = 0;
+    return false; 
   }
 
   /// <summary>
